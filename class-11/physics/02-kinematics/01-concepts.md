@@ -67,6 +67,49 @@ Kinematics describes *how* things move — without asking *why* (that's dynamics
 > Velocity and acceleration need **not** point the same way: when they're opposite, the object slows
 > (retardation); a thrown-up ball has upward velocity but downward acceleration throughout.
 
+### The angle between $\vec{v}$ and $\vec{a}$ — speeding up or slowing down?
+
+Whether an object speeds up or slows down is decided **not** by acceleration alone, but by how $\vec{a}$ is
+oriented relative to $\vec{v}$. The clean way to capture this is the **dot product**:
+
+$$\vec{v} \cdot \vec{a} = |\vec{v}|\,|\vec{a}|\cos\phi$$
+
+where $\phi$ is the angle between the velocity and acceleration vectors. In fact the **rate of change of speed**
+is exactly the component of acceleration along the velocity:
+
+$$\frac{d|\vec{v}|}{dt} = \frac{\vec{v} \cdot \vec{a}}{|\vec{v}|} = |\vec{a}|\cos\phi.$$
+
+So the **sign of $\vec{v}\cdot\vec{a}$** (equivalently, the angle $\phi$) tells you everything:
+
+| Angle $\phi$ | $\vec{v}\cdot\vec{a}$ | What happens | 
+|---|---|---|
+| $\phi < 90°$ (acute) | $> 0$ | **speeding up** (acceleration has a forward component) |
+| $\phi = 90°$ (perpendicular) | $= 0$ | speed **momentarily unchanged** — only the *direction* turns |
+| $\phi > 90°$ (obtuse) | $< 0$ | **slowing down** (retardation) |
+
+> [!IMPORTANT]
+> **"Acceleration" does not mean "speeding up."** An object slows whenever $\vec{a}$ has a component
+> *opposite* to $\vec{v}$ (obtuse angle, negative dot product). When $\vec{v} \perp \vec{a}$ the speed is
+> constant and acceleration only bends the path — this is exactly **uniform circular motion**, where the
+> centripetal acceleration stays perpendicular to the velocity throughout.
+
+**In rectilinear (1D) motion** the two vectors lie on the same line, so $\phi$ is only ever $0°$ or $180°$ — i.e.
+the whole question reduces to the **sign of the product $v\cdot a$**: same sign (both +, or both −) → speeding up;
+opposite signs → slowing down. (This is why "negative acceleration" is *not* the same as "slowing down": a body
+moving in the $-x$ direction with $a<0$ is actually speeding up.)
+
+**Examples:**
+- **Ball thrown straight up.** Going up: $\vec{v}$ up, $\vec{a}=\vec{g}$ down → $\phi = 180°$, $\vec{v}\cdot\vec{a}<0$ → slowing. At the top $v=0$. Coming down: $\vec{v}$ down, $\vec{a}$ down → $\phi = 0°$ → speeding up.
+- **Car braking.** Velocity forward, acceleration backward → $\vec{v}\cdot\vec{a}<0$ → deceleration, whichever way the car points.
+- **Uniform circular motion.** Velocity is tangential, acceleration points to the centre → always $\phi = 90°$, $\vec{v}\cdot\vec{a}=0$ → speed constant, direction continuously changing.
+- **Projectile.** The angle between $\vec{v}$ and $\vec{g}$ changes continuously: obtuse on the way up (slowing), exactly $90°$ at the very top (speed is minimum and momentarily unchanging), acute on the way down (speeding up).
+
+> [!TIP]
+> This also splits acceleration into two jobs. The component **along** the velocity,
+> $a_t = |\vec{a}|\cos\phi = \dfrac{d|\vec v|}{dt}$ (**tangential**), changes the *speed*; the component
+> **perpendicular** to it, $a_n = |\vec{a}|\sin\phi = \dfrac{v^2}{r}$ (**normal/centripetal**), changes the
+> *direction*. Pure 1D motion has only $a_t$; uniform circular motion has only $a_n$.
+
 ---
 
 <a id="3-motion-graphs"></a>
