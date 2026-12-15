@@ -16,7 +16,7 @@ by copying [`/templates/TOPIC_TEMPLATE/`](../../templates/TOPIC_TEMPLATE/).
 | 08 | Mechanical Properties of Fluids | ⬜ planned |
 | 09 | Thermal Properties of Matter | ⬜ planned |
 | 10 | Thermodynamics | ⬜ planned |
-| 11 | [Kinetic Theory of Gases](./11-kinetic-theory/) | ✅ built |
+| 11 | [Kinetic Theory of Gases](./11-Kinetic-Theory-of-Gases/) | ✅ built |
 | 12 | Oscillations | ⬜ planned |
 | 13 | Waves | ⬜ planned |
 
