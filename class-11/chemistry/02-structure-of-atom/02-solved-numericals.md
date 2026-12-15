@@ -477,9 +477,33 @@ Related: [Concepts](./01-concepts.md) · [Practice Range](./03-practice.md) · [
 > series). I'll add a full **🧭 Strategy + step-by-step solution** in the same style, and tag each
 > with its difficulty and sub-topic (Bohr / spectra / dual nature / quantum numbers / configuration).
 
+### Q1 · Photons per second from a 50 W bulb · 🟡 · dual (photon energy)
+> ❓ **Question.** _(added 2026-11-30)_ A 50 watt bulb emits monochromatic red light of wavelength $795\ \mathrm{nm}$. The number of photons emitted per second by the bulb is $x \times 10^{20}$. Find the value of $x$.
+> **Given:** $h = 6.63\times10^{-34}\ \mathrm{J\,s}$, $c = 3.0\times10^{8}\ \mathrm{m\,s^{-1}}$.
+
+> [!TIP]
+> 🧭 **Strategy.** Power is *energy per second*. Each photon carries energy $E = \dfrac{hc}{\lambda}$. So the number of photons per second is the total energy emitted per second (the wattage) divided by the energy of one photon: $n = \dfrac{P}{E} = \dfrac{P\lambda}{hc}$.
+
+**Steps.**
+
+1. **List the data in SI units.**
+   $$P = 50\ \mathrm{W} = 50\ \mathrm{J\,s^{-1}}, \qquad \lambda = 795\ \mathrm{nm} = 795\times10^{-9}\ \mathrm{m} = 7.95\times10^{-7}\ \mathrm{m}.$$
+
+2. **Energy of one photon** $E = \dfrac{hc}{\lambda}$:
+   $$E = \frac{(6.63\times10^{-34})(3.0\times10^{8})}{7.95\times10^{-7}} = \frac{1.989\times10^{-25}}{7.95\times10^{-7}}\ \mathrm{J} \approx 2.50\times10^{-19}\ \mathrm{J}.$$
+
+3. **Photons emitted per second** = total energy per second ÷ energy per photon:
+   $$n = \frac{P}{E} = \frac{50}{2.50\times10^{-19}} \approx 2.0\times10^{20}\ \text{photons s}^{-1}.$$
+
+4. **Match to the required form** $n = x \times 10^{20}$:
+   $$x \times 10^{20} = 2.0\times10^{20} \;\Rightarrow\; x \approx 2.$$
+
 > [!NOTE]
-> _No questions added yet._ Drop a problem in `notes/scans/` (photo) or paste the text, and it will
-> be solved and logged here with the date.
+> **Why this works.** A watt is a joule per second, so a 50 W bulb pours out $50\ \mathrm{J}$ of light energy every second. Light energy is quantised into photons, each worth only $E = hc/\lambda$. Dividing the second's worth of energy by the per-photon packet size counts how many packets were sent — hence $n = P/E$. Combining the steps in one formula, $n = \dfrac{P\lambda}{hc}$, shows the count rises with wavelength: redder (longer-$\lambda$) light has *lower-energy* photons, so **more** of them are needed to carry the same 50 W.
+
+**✅ Answer.** $x \approx 2$ (precisely $n \approx 1.998\times10^{20}$ photons per second).
+
+---
 
 <!--
 TEMPLATE for each entry — copy below when adding one:
