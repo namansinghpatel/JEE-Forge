@@ -16,7 +16,7 @@ by copying [`/templates/TOPIC_TEMPLATE/`](../../templates/TOPIC_TEMPLATE/).
 | 08 | Mechanical Properties of Fluids | ⬜ planned |
 | 09 | Thermal Properties of Matter | ⬜ planned |
 | 10 | Thermodynamics | ⬜ planned |
-| 11 | Kinetic Theory of Gases | ⬜ planned |
+| 11 | [Kinetic Theory of Gases](./11-kinetic-theory/) | ✅ built |
 | 12 | Oscillations | ⬜ planned |
 | 13 | Waves | ⬜ planned |
 
@@ -69,6 +69,20 @@ WEP 50-point master sheet, collisions formula sheet, and the full chapter notes 
 Concepts (9 sections, LaTeX + Mermaid + 6 SVGs) · 35 solved numericals (10/15/10, with strategy steps) ·
 35 practice problems (approach-hints + collapsible solutions) · deep-dive · formula recap ·
 notes entry point (`notes/notes.md`) · "JEE Questions by Me" log.
+
+### 11 — Kinetic Theory of Gases ✅
+Covers **the molecular model & ideal gas, the ideal-gas equation and gas laws, kinetic pressure
+$P=\tfrac13\rho\overline{v^2}$, the kinetic interpretation of temperature, molecular speeds (rms/avg/mp),
+degrees of freedom & equipartition, and specific heats ($C_V$, $C_P$, $\gamma$)**. Concepts (10 sections: 7 core
++ a 3-section Advanced cluster — mean free path & collision frequency, the Maxwell–Boltzmann speed distribution,
+real gases / van der Waals / Dalton's & Graham's laws / Brownian motion; LaTeX + 1 SVG concept map) · 35 solved
+numericals (10/15/10, with strategy steps) · 35 practice problems (approach-hints + collapsible solutions) ·
+deep-dive (pressure derivation from first principles, pressure→temperature, the three speeds, the
+$f\to C_V\to\gamma$ chain, the $\sqrt2$ in mean free path, reading the Maxwell curve, deriving the gas laws) ·
+formula recap · notes entry point (`notes/notes.md`) · "JEE Questions by Me" log. Google Drive source material
+filed in `notes/scans/`: the 50-point KTG formula/revision sheet and a 31-page scanned additional-notes set
+(`additional-notes/`). The full ~24 MB chapter notes PDF is linked from `notes/notes.md` (too large to mirror
+through the Drive connector).
 
 ---
 
