@@ -444,9 +444,72 @@ Related: [Concepts](./01-concepts.md) · [Practice Range](./03-practice.md) · [
 > full **🧭 Strategy + step-by-step solution** in this style and tag each with its difficulty and sub-topic
 > (ideal-gas / speeds / equipartition / specific-heats / mean-free-path / maxwell).
 
-> [!NOTE]
-> _No questions added yet._ Drop a problem in `notes/scans/` (photo) or paste the text, and it will be solved
-> and logged here with the date.
+<a id="jee-q1"></a>
+### Q1 · Mean free path at a higher temperature · 🟡 · mean-free-path
+> ❓ **Question.** _(added 2026-12-21)_ The mean free path of molecules of a certain gas at STP is $1500\,d$, where $d$ is the diameter of a gas molecule. While the **standard pressure is maintained**, find (approximately) the mean free path of the molecules at $373\ \mathrm{K}$.
+
+> [!TIP]
+> 🧭 **Strategy.** Write the mean free path as $\lambda=\dfrac{k_BT}{\sqrt2\,\pi d^2 P}$. The molecule size $d$ and the pressure $P$ are both held fixed, so **everything except $T$ is constant** — hence $\lambda\propto T$. Just scale the given value by the temperature ratio (temperatures in kelvin).
+
+**Steps.**
+1. **Identify the two states.** STP means $T_1=273\ \mathrm{K}$ at standard pressure, with $\lambda_1=1500\,d$. The new state is $T_2=373\ \mathrm{K}$ at the *same* pressure.
+2. **Use the proportionality.** Since $\lambda\propto T$ at constant $P$ (and fixed $d$):
+$$\frac{\lambda_2}{\lambda_1}=\frac{T_2}{T_1}=\frac{373}{273}\approx 1.366.$$
+3. **Scale the given value.**
+$$\lambda_2=1500\,d\times\frac{373}{273}=1500\,d\times1.366\approx 2049\,d.$$
+
+**✅ Answer.** $\lambda_2\approx \boxed{2049\,d}$ (about $2050\,d$). *Hotter gas at the same pressure is more spread out, so molecules travel farther between collisions.*
+
+---
+
+<a id="jee-q2"></a>
+### Q2 · Two-compartment container with a spring-loaded piston · 🔴 · ideal-gas + equilibrium · _(JEE Advanced 2025)_
+> ❓ **Question.** _(added 2026-12-21)_ The left and right compartments of a thermally isolated container of length $L$ are separated by a **thermally conducting, movable** piston of area $A$. The left and right compartments are filled with $\tfrac32$ and $1$ moles of an ideal gas respectively. In the left compartment the piston is attached by a spring of spring constant $k$ and natural length $\tfrac{2L}{5}$. In thermodynamic equilibrium the piston sits at a distance $\tfrac{L}{2}$ from both the left and right edges. If the pressure in the right compartment is $P=\dfrac{kL}{A}\,\alpha$, find $\alpha$.
+
+> [!TIP]
+> 🧭 **Strategy.** Two ideas combine: (i) a **thermally conducting** piston forces both gases to the *same temperature* $T$, and with *equal volumes* this makes pressure proportional to moles, $P\propto n$; (ii) the piston is a mechanical body in equilibrium, so the **net force on it is zero** — balance the two gas pressures against the spring force.
+
+**Steps.**
+1. **Geometry → equal volumes.** The piston is $\tfrac{L}{2}$ from each wall, so each compartment has length $\tfrac{L}{2}$ and volume $V=A\cdot\tfrac{L}{2}$ — the *same* on both sides.
+2. **Thermal + gas law → pressure ratio.** The conducting piston gives one common temperature $T$. With equal $V$ and $T$, $PV=nRT$ gives $P\propto n$:
+$$\frac{P_L}{P_R}=\frac{n_L}{n_R}=\frac{3/2}{1}=\frac32\;\Rightarrow\; P_L=\tfrac32\,P_R.$$
+3. **Spring state.** The spring (in the left compartment, from the left wall to the piston) has length $=\tfrac{L}{2}$ but natural length $\tfrac{2L}{5}$. Its extension is
+$$e=\frac{L}{2}-\frac{2L}{5}=\frac{5L-4L}{10}=\frac{L}{10}\;(>0,\text{ so it is stretched}).$$
+A **stretched** spring pulls its ends together, so it pulls the piston **toward the left wall** with force $F_{\text{sp}}=k\,e=\dfrac{kL}{10}$.
+4. **Free-body balance on the piston** (take rightward as positive):
+   - left gas pushes the piston **right**: $+P_L A$
+   - right gas pushes the piston **left**: $-P_R A$
+   - stretched spring pulls **left**: $-\dfrac{kL}{10}$
+
+$$P_L A-P_R A-\frac{kL}{10}=0\;\Rightarrow\;(P_L-P_R)A=\frac{kL}{10}.$$
+5. **Substitute the pressure ratio** $P_L=\tfrac32 P_R$:
+$$\left(\tfrac32P_R-P_R\right)A=\frac{kL}{10}\;\Rightarrow\;\frac12 P_R A=\frac{kL}{10}\;\Rightarrow\;P_R=\frac{kL}{5A}.$$
+6. **Match the required form** $P_R=\dfrac{kL}{A}\,\alpha$: compare $\dfrac{kL}{5A}=\dfrac{kL}{A}\cdot\dfrac15$.
+
+**✅ Answer.** $\boxed{\alpha=\dfrac15=0.2}$. *Check: the left gas has more moles, so it needs higher pressure — consistent with $P_L=1.5P_R$ and the spring also pulling left.*
+
+---
+
+<a id="jee-q3"></a>
+### Q3 · Isothermal expansion of two different gas masses · 🟡 · ideal-gas
+> ❓ **Question.** _(added 2026-12-21)_ Two identical containers $A$ and $B$ with frictionless pistons contain the **same ideal gas** at the **same temperature** and the **same volume** $V$. The mass of gas in $A$ is $m_A$ and in $B$ is $m_B$. Each gas is allowed to expand **isothermally** to the same final volume $2V$. The changes in pressure in $A$ and $B$ are found to be $\Delta p$ and $1.5\,\Delta p$ respectively. Find the relation between $m_A$ and $m_B$.
+
+> [!TIP]
+> 🧭 **Strategy.** For an isothermal change, $PV=\text{const}$, so doubling the volume halves the pressure. The **drop** in pressure is therefore $\tfrac12$ of the *initial* pressure, and the initial pressure is itself $\propto n$ (moles) at fixed $V,T$. Comparing the two drops gives the ratio of moles, and $n\propto m$ for the same gas.
+
+**Steps.**
+1. **Isothermal law for each container.** At constant $T$, $P_iV=P_f(2V)\Rightarrow P_f=\tfrac12 P_i$.
+2. **Pressure drop = half the initial pressure.**
+$$\text{(drop)}=P_i-P_f=P_i-\tfrac12P_i=\tfrac12 P_i=\frac{nRT}{2V}.$$
+3. **Write the drop for each container** (same $R,T,V$):
+$$\Delta p=\frac{n_A RT}{2V},\qquad 1.5\,\Delta p=\frac{n_B RT}{2V}.$$
+4. **Divide the two equations** (everything except $n$ cancels):
+$$\frac{1.5\,\Delta p}{\Delta p}=\frac{n_B}{n_A}\;\Rightarrow\;\frac{n_B}{n_A}=\frac32.$$
+5. **Convert moles to mass.** Same gas ⇒ same molar mass $M$, and $n=\dfrac{m}{M}$, so $\dfrac{n_B}{n_A}=\dfrac{m_B}{m_A}=\dfrac32$.
+
+**✅ Answer.** $\dfrac{m_A}{m_B}=\dfrac23$, i.e. $\boxed{3\,m_A=2\,m_B}$. *Container $B$ holds more gas (higher starting pressure), so it shows the larger pressure change $1.5\,\Delta p$.*
+
+---
 
 <!--
 TEMPLATE for each entry:
