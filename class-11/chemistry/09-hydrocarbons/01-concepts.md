@@ -4,6 +4,8 @@
 > **Prerequisites:** [Organic Basics](../08-organic-basic-principles/01-concepts.md) (names, carbocations and radicals, resonance, isomers)
 > **JEE weightage:** High: at least one question in every JEE Main paper, and the reactions return in all of Class 12 organic chemistry.
 
+> 🌱 **New to this chapter? Start with [Learn It Step by Step](./00-learn.md).** This page is for revision.
+
 > 🖨️ **Print it in colour:** [concepts.pdf](./assets/concepts.pdf)
 
 ## 📑 Index
