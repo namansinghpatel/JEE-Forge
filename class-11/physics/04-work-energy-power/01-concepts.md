@@ -60,8 +60,9 @@ where $\theta$ is the angle between force and displacement. Work is a **scalar**
 
 > [!IMPORTANT]
 > Three ways work is **zero**: no displacement ($d=0$), force perpendicular to motion ($\theta=90°$, e.g.
-> centripetal force, or normal force on a flat path), or no force. Friction and gravity-against-rise do
-> **negative** work. For a **variable** force, $W = \int \vec F \cdot d\vec r$ (Section 8).
+> centripetal force, or normal force on a flat path), or no force. Gravity does **negative**
+> work on a rising body, and so does kinetic friction on a body sliding over a fixed surface. Friction can also do positive
+> work (Section 11). For a **variable** force, $W = \int \vec F \cdot d\vec r$ (Section 8).
 
 </details>
 

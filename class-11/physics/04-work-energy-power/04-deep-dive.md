@@ -174,7 +174,7 @@ Instantaneous power $P = \vec F \cdot \vec v$. Two common uses:
 <details><summary>📝 Text version (copy / search, clickable links)</summary>
 
 > [!WARNING]
-> - **Work can be zero or negative** — perpendicular force (centripetal, normal on flat path) does zero work; friction and gravity-against-rise do negative work.
+> - **Work can be zero or negative** — perpendicular force (centripetal, normal on flat path) does zero work; gravity does negative work on a rising body, and kinetic friction does negative work on a body sliding over a **fixed** surface. Friction can also do positive work, for example on a box carried by a truck.
 > - **Friction loss uses path length**, not displacement; it's never a potential energy.
 > - **Spring PE is $\tfrac12 kx^2$** (always positive), with force $F = -kx$; don't forget the factor $\tfrac12$.
 > - **Collisions: momentum first**, energy/restitution second; KE is conserved only if elastic.

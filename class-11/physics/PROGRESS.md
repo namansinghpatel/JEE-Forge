@@ -8,7 +8,7 @@ by copying [`/templates/TOPIC_TEMPLATE/`](../../templates/TOPIC_TEMPLATE/).
 |---|---|---|
 | 01 | [Units & Measurements](./01-units-measurements/) | ✅ built |
 | 02 | [Kinematics](./02-kinematics/) | ✅ built |
-| 03 | [Laws of Motion](./03-laws-of-motion/) | ✅ built |
+| 03 | [Laws of Motion](./03-laws-of-motion/) | ✅ built · ⭐ new standard |
 | 04 | [Work, Energy & Power](./04-work-energy-power/) | ✅ built · ⭐ new standard |
 | 05 | [System of Particles & Rotational Motion](./05-rotational-motion/) | ✅ built |
 | 06 | Gravitation | ⬜ planned |
@@ -46,15 +46,12 @@ motion graphs, projectile, relative velocity) · 35 solved numericals (10/15/10,
 35 practice problems (approach-hints + collapsible solutions) · deep-dive · formula recap ·
 notes entry point (`notes/notes.md`) · "JEE Questions by Me" log.
 
-### 03 — Laws of Motion ✅
-Covers **Newton's three laws, friction, connected bodies (pulleys), and circular-motion dynamics**.
-Concepts (10 sections: 7 core + a 3-section Advanced cluster — pseudo-forces & non-inertial frames,
-angle of repose / inclines / two-block systems, vertical circle / banking / conical pendulum; LaTeX +
-3 SVGs: concept map, free-body diagrams, friction graph) · 35 solved numericals (10/15/10, with strategy
-steps) · 35 practice problems (approach-hints + collapsible solutions) · deep-dive · formula recap ·
-notes entry point (`notes/notes.md`) · "JEE Questions by Me" log. Google Drive source material filed in
-`notes/scans/`: NLM 60-point master sheet, "30 connected cases" FBD reference, circular-motion sheet, and
-the full chapter notes PDF.
+### 03 — Laws of Motion ✅ (reworked 2026-12-24, new standard)
+Same standard as Chapter 04. Concepts (13 sections: 7 core + Advanced on pseudo force, friction, circular motion, constraints and
+variable mass, with a **Go deeper** map) · **45 solved** (15/15/15) · **45 practice** (15/15/15, hints + solutions) · deep dive
+(9 sections) · one-page printable formula sheet. All shown as handwritten-style colour cards with a text version under each card,
+plus printable PDFs in `assets/`. Coaching notes are linked from `notes/README.md` (Google Drive), together with a list of
+**mistakes found in the coaching sheets**. Own handwritten pages go in `notes/my-pages/`.
 
 ### 04 — Work, Energy & Power ✅ (reworked 2026-12-24, new standard)
 First chapter on the new standard. Concepts (12 sections, including frames and internal work, and a **Go deeper** map from

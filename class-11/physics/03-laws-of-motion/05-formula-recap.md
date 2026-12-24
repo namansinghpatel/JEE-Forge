@@ -1,116 +1,66 @@
-# Laws of Motion — Quick Formula Recap
+# Laws of Motion — Formula Sheet
 
-> One-page revision for Newton's laws, friction, connected bodies and circular motion. If anything is
-> unfamiliar, jump back to [Concepts](./01-concepts.md) or the [Deep Dive](./04-deep-dive.md).
+> One page for the night before a test. **Print it:** [formula-sheet.pdf](./assets/formula-sheet.pdf)
+> Not sure where a formula comes from? Go to [Concepts](./01-concepts.md).
 
-<!-- RENDERING: inside math use \cdot (not ·), \perp as plain words, \to for arrows. g = 10 m/s². -->
-
----
-
-## 📑 Index
-
-- [Newton's laws](#laws)
-- [Momentum & impulse](#momentum)
-- [Friction](#friction)
-- [Inclined plane](#incline)
-- [Connected bodies & lift](#connected)
-- [Circular motion](#circular)
-- [Non-inertial frames](#frames)
+![Laws of Motion formula sheet](./assets/formula-sheet.png)
 
 ---
 
-<a id="laws"></a>
-## Newton's laws
+# Same formulas as text (for copy and search)
 
-$$\vec F_{\text{net}} = 0 \Rightarrow \vec v = \text{const} \quad(\text{1st}) \qquad \vec F_{\text{net}} = \frac{d\vec p}{dt} = m\vec a \quad(\text{2nd}) \qquad \vec F_{AB} = -\vec F_{BA} \quad(\text{3rd})$$
+## Newton's laws, momentum, impulse
 
-- Weight $W = mg$ (down); normal $N \perp$ surface; tension $T$ along string.
-- Equilibrium: $\sum F_x = 0$, $\sum F_y = 0$.
+$$\vec F_{net} = \frac{d\vec p}{dt} = m\vec a, \qquad \vec F_{AB} = -\vec F_{BA}, \qquad \vec J = \int\vec F\,dt = \Delta\vec p$$
 
----
+- No net external force: total momentum is constant.
+- Variable mass: $m\dfrac{d\vec v}{dt} = \vec F_{ext}+\vec v_{rel}\dfrac{dm}{dt}$. Rocket thrust $= u\left|\dfrac{dm}{dt}\right|$.
 
-<a id="momentum"></a>
-## Momentum & impulse
-
-$$\vec p = m\vec v, \qquad \vec J = \int \vec F\,dt = \Delta\vec p = \vec F_{\text{avg}}\Delta t$$
-
-- No external force → $\vec p_{\text{total}} = $ const (recoil: $m_g v_g = m_b v_b$).
-- Variable mass: $F = v\dfrac{dm}{dt} + m\dfrac{dv}{dt}$.
-
----
-
-<a id="friction"></a>
 ## Friction
 
-$$f_s \le \mu_s N \ (\text{max } \mu_s N), \qquad f_k = \mu_k N, \qquad \mu_s > \mu_k$$
-
-- Angle of friction: $\tan\lambda = \mu_s$. Angle of repose $\alpha$: $\tan\alpha = \mu_s$ (equal).
-- Independent of contact area and (approximately) speed.
-
----
-
-<a id="incline"></a>
-## Inclined plane (angle $\theta$)
+$$f_s \le \mu_sN, \qquad f_k = \mu_kN, \qquad \tan(\text{angle of repose}) = \mu_s$$
 
 | Situation | Result |
 |---|---|
-| Frictionless, sliding | $a = g\sin\theta$ |
-| Stays at rest | $\tan\theta \le \mu_s$ |
-| Sliding down (rough) | $a = g(\sin\theta - \mu_k\cos\theta)$ |
-| Pushed up (rough) | $a = g(\sin\theta + \mu_k\cos\theta)$ |
-| Normal force | $N = mg\cos\theta$ |
+| Slides down an incline | $a = g(\sin\theta-\mu_k\cos\theta)$ |
+| Moving up an incline (no push) | slows at $g(\sin\theta+\mu_k\cos\theta)$ |
+| Least force to start on a level floor | $\dfrac{\mu_smg}{\sqrt{1+\mu_s^2}}$ at $\tan\theta = \mu_s$ |
+| $m$ on $M$, smooth floor, pull $m$ | together up to $\mu_smg(m+M)/M$ |
+| $m$ on $M$, smooth floor, pull $M$ | together up to $\mu_s(m+M)g$ |
+| Held by the front of a moving cart | $a \ge g/\mu_s$ |
 
----
+## Connected bodies
 
-<a id="connected"></a>
-## Connected bodies & lift
+| Situation | Result |
+|---|---|
+| Atwood machine | $a = \dfrac{(m_2-m_1)g}{m_1+m_2}$, $T = \dfrac{2m_1m_2g}{m_1+m_2}$ |
+| Table block $m_1$ + hanging $m_2$ (smooth) | $a = \dfrac{m_2g}{m_1+m_2}$, $T = \dfrac{m_1m_2g}{m_1+m_2}$ |
+| Movable pulley | $a_{free} = 2a_{load}$, pull on load $2T$ |
+| Pair on a light hanging pulley | acts like $\dfrac{4m_1m_2}{m_1+m_2}$ |
 
-$$\text{System: } a = \frac{F_{\text{ext}}}{\sum m} \qquad \text{Atwood: } a = \frac{(m_2 - m_1)g}{m_1 + m_2}$$
+## Accelerating frames
 
-- Table block $m_1$ + hanging $m_2$ (frictionless): $a = \dfrac{m_2 g}{m_1+m_2}$, $T = \dfrac{m_1 m_2 g}{m_1+m_2}$.
-- Lift apparent weight: up $N = m(g+a)$; down $N = m(g-a)$; free fall $N = 0$.
+- Add $-m\vec a_0$. Lift: $N = m(g\pm a)$, $+$ if the acceleration is up.
+- Bob in a car: $\tan\theta = a_0/g$, $T = m\sqrt{g^2+a_0^2}$.
+- Block at rest on a smooth wedge: $a_0 = g\tan\theta$, $N = mg/\cos\theta$.
+- Free smooth wedge $M$: $A = \dfrac{mg\sin\theta\cos\theta}{M+m\sin^2\theta}$.
 
----
-
-<a id="circular"></a>
 ## Circular motion
 
-$$a_c = \frac{v^2}{r} = \omega^2 r, \qquad F_c = \frac{mv^2}{r} = m\omega^2 r$$
-
-| Case | Result |
+| Situation | Result |
 |---|---|
-| Flat road (friction) | $v_{\max} = \sqrt{\mu_s g r}$ |
-| Banking (no friction) | $\tan\theta = \dfrac{v^2}{rg}$ |
-| Vertical circle, top (min) | $v_{\text{top}} = \sqrt{gr}$, $T=0$ |
-| Vertical circle, bottom (min) | $v_{\text{bot}} = \sqrt{5gr}$, $T = 6mg$ |
-| Conical pendulum | $\tan\theta = \dfrac{v^2}{rg}$, $T_{\text{period}} = 2\pi\sqrt{\dfrac{L\cos\theta}{g}}$ |
+| Centripetal acceleration | $v^2/r = \omega^2r$ |
+| Flat curve | $v_{max} = \sqrt{\mu_sgr}$ |
+| Banked, no friction needed | $v_0 = \sqrt{rg\tan\theta}$ |
+| Banked, limits | $v^2 = rg\,\dfrac{\tan\theta\pm\mu_s}{1\mp\mu_s\tan\theta}$ |
+| Conical pendulum | $\omega = \sqrt{g/(L\cos\theta)}$, $T = mg/\cos\theta$ |
+| Rotor | $\omega_{min} = \sqrt{g/(\mu_sr)}$ |
+| Vertical circle (string), just complete | $v_{top} = \sqrt{g\ell}$, $v_{bottom} = \sqrt{5g\ell}$ |
+| Any complete vertical circle | $T_{bottom}-T_{top} = 6mg$ |
+| Bridge / dip | $N = mg\mp mv^2/r$ |
 
 ---
 
-<a id="frames"></a>
-## Non-inertial frames
-
-$$\vec F_{\text{real}} + (-m\vec a_0) = m\vec a_{\text{rel}}$$
-
-- Pendulum in a horizontally accelerating car: $\tan\theta = a_0/g$.
-- Rotating frame: centrifugal pseudo-force $m\omega^2 r$ outward (not real in ground frame).
-
-> [!TIP]
-> If stuck: **draw the FBD, resolve on smart axes, apply $\sum F = ma$ per body.** For friction use the
-> assume-check-correct loop; for circular motion set the net inward force $= mv^2/r$.
-
----
-
-## 📸 Handwritten Notes (originals)
-
-Scanned reference sheets for this chapter, filed under [`notes/scans/`](./notes/scans/). These are the original formula sheets that back up the formulas above, plus the full chapter notes PDF.
-
-![Newton's laws of motion](./notes/scans/Class_11_PH_Newtons_Laws_Of_Motion.jpg)
-![Force, motion and balance](./notes/scans/Class_11_PH_Force_Motion_And_Balance_01.jpg)
-![Circular motion](./notes/scans/Class_11_PH_Circular_Motion.jpg)
-
-📄 Full chapter notes (from Google Drive): [`class_11_phy_ch03_laws-of-motion.pdf`](./notes/scans/class_11_phy_ch03_laws-of-motion.pdf)
-
----
+📎 Original coaching notes, and a list of mistakes found in them: see [notes/README.md](./notes/README.md).
 
 **Back to:** [Concepts](./01-concepts.md) · [Solved Numericals](./02-solved-numericals.md) · [Practice](./03-practice.md) · [Deep Dive](./04-deep-dive.md)
