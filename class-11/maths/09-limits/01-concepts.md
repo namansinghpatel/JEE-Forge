@@ -4,6 +4,8 @@
 > **Prerequisites:** factorising, trigonometric identities, exponent and logarithm, binomial series
 > **JEE weightage:** High: one question a year in JEE Main directly, and the entrance to all of calculus in Class 12.
 
+> 🌱 **New to this chapter? Start with [Learn It Step by Step](./00-learn.md).** This page is for revision.
+
 > 🖨️ **Print it in colour:** [concepts.pdf](./assets/concepts.pdf)
 
 ## 📑 Index
