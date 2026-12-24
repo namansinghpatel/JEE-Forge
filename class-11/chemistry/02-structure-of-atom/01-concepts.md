@@ -4,6 +4,8 @@
 > **Prerequisites:** [Mole Concept](../01-mole-concept/01-concepts.md), powers of ten
 > **JEE weightage:** Very high. Bohr's model, photoelectric effect, quantum numbers and configurations are asked every year.
 
+> 🌱 **New to this chapter? Start with [Learn It Step by Step](./00-learn.md).** This page is for revision.
+
 > 🖨️ **Print it in colour:** [concepts.pdf](./assets/concepts.pdf)
 
 ## 📑 Index
