@@ -16,7 +16,7 @@ by copying [`/templates/TOPIC_TEMPLATE/`](../../templates/TOPIC_TEMPLATE/).
 | 08 | Mechanical Properties of Fluids | ⬜ planned |
 | 09 | Thermal Properties of Matter | ⬜ planned |
 | 10 | Thermodynamics | ⬜ planned |
-| 11 | [Kinetic Theory of Gases](./11-Kinetic-Theory-of-Gases/) | ✅ built |
+| 11 | [Kinetic Theory of Gases](./11-Kinetic-Theory-of-Gases/) | ✅ built · ⭐ new standard |
 | 12 | Oscillations | ⬜ planned |
 | 13 | Waves | ⬜ planned |
 
@@ -64,19 +64,13 @@ shown as handwritten-style colour cards with a text version under each card, plu
 linked from `notes/README.md` (Google Drive), together with a list of **mistakes found in the coaching sheets**. Own handwritten
 pages go in `notes/my-pages/`.
 
-### 11 — Kinetic Theory of Gases ✅
-Covers **the molecular model & ideal gas, the ideal-gas equation and gas laws, kinetic pressure
-$P=\tfrac13\rho\overline{v^2}$, the kinetic interpretation of temperature, molecular speeds (rms/avg/mp),
-degrees of freedom & equipartition, and specific heats ($C_V$, $C_P$, $\gamma$)**. Concepts (10 sections: 7 core
-+ a 3-section Advanced cluster — mean free path & collision frequency, the Maxwell–Boltzmann speed distribution,
-real gases / van der Waals / Dalton's & Graham's laws / Brownian motion; LaTeX + 1 SVG concept map) · 35 solved
-numericals (10/15/10, with strategy steps) · 35 practice problems (approach-hints + collapsible solutions) ·
-deep-dive (pressure derivation from first principles, pressure→temperature, the three speeds, the
-$f\to C_V\to\gamma$ chain, the $\sqrt2$ in mean free path, reading the Maxwell curve, deriving the gas laws) ·
-formula recap · notes entry point (`notes/notes.md`) · "JEE Questions by Me" log. Google Drive source material
-filed in `notes/scans/`: the 50-point KTG formula/revision sheet and a 31-page scanned additional-notes set
-(`additional-notes/`). The full ~24 MB chapter notes PDF is linked from `notes/notes.md` (too large to mirror
-through the Drive connector).
+### 11 — Kinetic Theory of Gases ✅ (reworked 2026-12-24, new standard)
+Same standard as Chapters 01 to 05. Concepts (13 sections: 8 core, from the gas laws to mixtures, + Advanced on the speed
+distribution, mean free path, pistons and joined vessels, leaks and real gases, with a **Go deeper** map) · **45 solved** (15/15/15)
++ 3 own JEE questions · **45 practice** (15/15/15, hints + solutions) · deep dive (10 sections, including why the Moon has no air) ·
+one-page printable formula sheet. All shown as handwritten-style colour cards with a text version under each card, plus printable
+PDFs in `assets/`. Coaching notes are linked from `notes/README.md` (Google Drive), together with a list of **mistakes found in the
+coaching sheets**. Own handwritten pages go in `notes/my-pages/`.
 
 ---
 

@@ -1,439 +1,1095 @@
 # Kinetic Theory of Gases — Solved Numericals
 
-> **35 worked problems**, split **Basic (10) · Medium (15) · Advanced (10)**, spanning the ideal-gas equation,
-> pressure & temperature from kinetic theory, molecular speeds, equipartition, specific heats, mean free path and
-> the Maxwell distribution. Every problem marks the **❓ Question** and **✅ Answer**; Medium and Advanced carry a
-> **🧭 Strategy** block.
+> **45 worked problems**: 🟢 Basic (15) · 🟡 Medium (15, JEE Main level) · 🔴 Advanced (15, two or three ideas in one problem).
+> Cover the solution, try for 5 minutes (10 for Advanced), then read **Think first** before the steps.
+> **Print it in colour:** [solved-numericals.pdf](./assets/solved-numericals.pdf)
 
-<!-- RENDERING: inside math use \cdot, \to, \sqrt, \frac, \overline{v^2}, \gamma, subscripts. -->
+> **Convention:** $R = 8.3\ \mathrm{J/(mol\ K)}$, $k_B = 1.38\times10^{-23}$ J/K, $N_A = 6.02\times10^{23}$. Gases are ideal. Diatomic gases do not vibrate unless stated.
 
-> **Constants:** $R = 8.314\ \mathrm{J\,mol^{-1}K^{-1}}$, $k_B = 1.38\times10^{-23}\ \mathrm{J\,K^{-1}}$, $N_A = 6.022\times10^{23}\ \mathrm{mol^{-1}}$.
-> **Key formulas:** $PV=nRT=Nk_BT$; $P=\tfrac13\rho\overline{v^2}$; $\tfrac12 m\overline{v^2}=\tfrac32 k_BT$; $v_{rms}=\sqrt{3RT/M}$; $U=\tfrac f2 nRT$; $\gamma=1+\tfrac2f$; $\lambda=\tfrac{1}{\sqrt2\pi d^2 n}$.
+Related: [Concepts](./01-concepts.md) · [Practice Range](./03-practice.md) · [Deep Dive](./04-deep-dive.md) · [Formula Sheet](./05-formula-recap.md)
 
 ---
 
 ## 📑 Index
 
-- [Basic (B1–B10)](#basic) — ideal gas, rms speed, KE, specific heats
-- [Medium (M1–M15)](#medium) — speed ratios, equipartition, $C_P/C_V$, mixtures
-- [Advanced (A1–A10)](#advanced) — mean free path, Maxwell, Graham, van der Waals
-- [⭐ JEE Questions by Me](#jee-questions-by-me)
+**🟢 Basic** — [B1](#b1) Moles and molecules · [B2](#b2) Molecules in one cubic centimetre · [B3](#b3) Pressure after a change · [B4](#b4) Density of a gas · [B5](#b5) Energy of one molecule · [B6](#b6) rms speed of oxygen · [B7](#b7) Doubling the speed · [B8](#b8) Speed from pressure and density · [B9](#b9) Mean and rms of a few speeds · [B10](#b10) Light and heavy gas · [B11](#b11) Counting degrees of freedom · [B12](#b12) Internal energy · [B13](#b13) Specific heats of a diatomic gas · [B14](#b14) Heating at constant pressure · [B15](#b15) Partial pressures
 
-Related: [Concepts](./01-concepts.md) · [Practice Range](./03-practice.md) · [Formula Recap](./05-formula-recap.md)
+**🟡 Medium** — [M1](#m1) Hydrogen as slow as oxygen · [M2](#m2) Air escapes from an open bottle · [M3](#m3) Two vessels are joined · [M4](#m4) One bulb is heated · [M5](#m5) Mixture of two gases · [M6](#m6) Mixing at different temperatures · [M7](#m7) Stopping a moving vessel · [M8](#m8) Bubble rising in a lake · [M9](#m9) Mean free path in air · [M10](#m10) What changes the mean free path? · [M11](#m11) Oxygen taken from a cylinder · [M12](#m12) An unusual expansion · [M13](#m13) Molecules break into atoms · [M14](#m14) Where does the heat go? · [M15](#m15) Molecules hitting a wall
+
+**🔴 Advanced** — [A1](#a1) Piston between hot and cold · [A2](#a2) Heating against a spring · [A3](#a3) A made-up speed distribution · [A4](#a4) Air rushes into a vacuum · [A5](#a5) Leaking through a pinhole · [A6](#a6) Same temperature, different gases · [A7](#a7) Matching: gases and their numbers · [A8](#a8) How high for half the pressure? · [A9](#a9) How good must a vacuum be? · [A10](#a10) Partly broken molecules · [A11](#a11) Small hole or wide tube? · [A12](#a12) Mean free path statements · [A13](#a13) Heat along a straight line · [A14](#a14) Why is there no hydrogen in our air? · [A15](#a15) Hits on a wall
+
+**⭐ My own** — [JEE Questions by Me](#jee-questions-by-me)
 
 ---
 
 <a id="basic"></a>
-## 🟢 Basic (B1–B10)
+## 🟢 Basic
 
 <a id="b1"></a>
-### B1
-> ❓ **Question.** Find the number of moles in $8\ \mathrm{g}$ of helium ($M = 4\ \mathrm{g/mol}$).
+### B1 · Moles and molecules
 
-**✅ Answer.** $n = 8/4 = 2\ \mathrm{mol}$.
+![B1 Moles and molecules](./assets/cards/b1.webp)
+
+<details><summary>📝 Text version (copy / search)</summary>
+
+> ❓ **Question.** How many moles and how many molecules are there in $8$ g of helium ($M=4$ g/mol)?
+
+**Step 1.** $n=\dfrac{8}{4}=2$ mol.
+
+**Step 2.** $N=nN_A=2\times6.02\times10^{23}$.
+
+**✅ Answer.** $2$ mol; $1.2\times10^{24}$ molecules
+
+</details>
 
 ---
 
 <a id="b2"></a>
-### B2
-> ❓ **Question.** What is the average translational KE of one molecule at $300\ \mathrm{K}$?
+### B2 · Molecules in one cubic centimetre
 
-**✅ Answer.** $\overline{\varepsilon} = \tfrac32 k_B T = \tfrac32(1.38\times10^{-23})(300) \approx 6.21\times10^{-21}\ \mathrm{J}$.
+![B2 Molecules in one cubic centimetre](./assets/cards/b2.webp)
+
+<details><summary>📝 Text version (copy / search)</summary>
+
+> ❓ **Question.** One mole of any ideal gas fills $22.4$ litres at STP. How many molecules are there in $1\ \mathrm{cm^3}$ at STP?
+
+**Step 1.** $22.4$ L $=22400\ \mathrm{cm^3}$.
+
+**Step 2.** $\dfrac{6.02\times10^{23}}{22400}$.
+
+**✅ Answer.** $2.7\times10^{19}$, the same for every ideal gas
+
+</details>
 
 ---
 
 <a id="b3"></a>
-### B3
-> ❓ **Question.** Give $C_V$, $C_P$ and $\gamma$ for a monatomic ideal gas.
+### B3 · Pressure after a change
 
-**✅ Answer.** $C_V = \tfrac32 R$, $C_P = \tfrac52 R$, $\gamma = \tfrac53$.
+![B3 Pressure after a change](./assets/cards/b3.webp)
+
+<details><summary>📝 Text version (copy / search)</summary>
+
+> ❓ **Question.** A gas fills $2$ L at $1$ atm and $300$ K. It is compressed to $1$ L and heated to $450$ K. Find the new pressure.
+
+**Step 1.** $\dfrac{P_1V_1}{T_1}=\dfrac{P_2V_2}{T_2}$.
+
+**Step 2.** $P_2=1\times\dfrac21\times\dfrac{450}{300}$.
+
+**✅ Answer.** $3$ atm
+
+</details>
 
 ---
 
 <a id="b4"></a>
-### B4
-> ❓ **Question.** How many degrees of freedom does a diatomic molecule have at ordinary temperature?
+### B4 · Density of a gas
 
-**✅ Answer.** $5$ (3 translational + 2 rotational).
+![B4 Density of a gas](./assets/cards/b4.webp)
+
+<details><summary>📝 Text version (copy / search)</summary>
+
+> ❓ **Question.** Find the density of nitrogen ($M=28$ g/mol) at $10^5$ Pa and $300$ K.
+
+**Step 1.** $PV=\dfrac mMRT\Rightarrow\rho=\dfrac{PM}{RT}$.
+
+**Step 2.** $\dfrac{10^5(0.028)}{8.3(300)}$.
+
+**✅ Answer.** $1.12\ \mathrm{kg/m^3}$
+
+</details>
 
 ---
 
 <a id="b5"></a>
-### B5
-> ❓ **Question.** State the ratio $v_{rms} : v_{avg} : v_{mp}$.
+### B5 · Energy of one molecule
 
-**✅ Answer.** $\sqrt3 : \sqrt{8/\pi} : \sqrt2 \approx 1.73 : 1.60 : 1.41$.
+![B5 Energy of one molecule](./assets/cards/b5.webp)
+
+<details><summary>📝 Text version (copy / search)</summary>
+
+> ❓ **Question.** Find the average translational kinetic energy of a gas molecule at $300$ K, in joule and in electron volt.
+
+**Step 1.** $\tfrac32k_BT=1.5(1.38\times10^{-23})(300)$.
+
+**Step 2.** Divide by $1.6\times10^{-19}$.
+
+**✅ Answer.** $6.21\times10^{-21}$ J $=0.039$ eV, for **any** gas
+
+</details>
 
 ---
 
 <a id="b6"></a>
-### B6
-> ❓ **Question.** At constant temperature, if volume is halved, what happens to pressure? (Boyle's law)
+### B6 · rms speed of oxygen
 
-**✅ Answer.** Pressure doubles ($P \propto 1/V$).
+![B6 rms speed of oxygen](./assets/cards/b6.webp)
+
+<details><summary>📝 Text version (copy / search)</summary>
+
+> ❓ **Question.** Find the rms speed of oxygen molecules ($M=32$ g/mol) at $300$ K.
+
+**Step 1.** $v_{rms}=\sqrt{\dfrac{3RT}{M}}$ with $M=0.032$ kg/mol.
+
+**Step 2.** $\sqrt{\dfrac{3(8.3)(300)}{0.032}}$.
+
+**✅ Answer.** $483$ m/s
+
+</details>
 
 ---
 
 <a id="b7"></a>
-### B7
-> ❓ **Question.** Write the kinetic expression for the pressure of a gas in terms of density.
+### B7 · Doubling the speed
 
-**✅ Answer.** $P = \tfrac13\rho\,\overline{v^2}$.
+![B7 Doubling the speed](./assets/cards/b7.webp)
+
+<details><summary>📝 Text version (copy / search)</summary>
+
+> ❓ **Question.** At what temperature is the rms speed of a gas twice its value at $27$ °C?
+
+**Step 1.** $v_{rms}\propto\sqrt T$, so $T$ must be $4$ times larger.
+
+**Step 2.** $4\times300$ K.
+
+**✅ Answer.** $1200$ K $=927$ °C (not $108$ °C)
+
+</details>
 
 ---
 
 <a id="b8"></a>
-### B8
-> ❓ **Question.** What volume does $1\ \mathrm{mol}$ of an ideal gas occupy at STP?
+### B8 · Speed from pressure and density
 
-**✅ Answer.** $22.4\ \mathrm{L}$.
+![B8 Speed from pressure and density](./assets/cards/b8.webp)
+
+<details><summary>📝 Text version (copy / search)</summary>
+
+> ❓ **Question.** A gas has pressure $10^5$ Pa and density $1.2\ \mathrm{kg/m^3}$. Find its rms speed.
+
+**Step 1.** $P=\tfrac13\rho v_{rms}^2\Rightarrow v_{rms}=\sqrt{\dfrac{3P}{\rho}}$.
+
+**✅ Answer.** $500$ m/s
+
+</details>
 
 ---
 
 <a id="b9"></a>
-### B9
-> ❓ **Question.** What is the internal energy of $2\ \mathrm{mol}$ of a monatomic gas at temperature $T$?
+### B9 · Mean and rms of a few speeds
 
-**✅ Answer.** $U = \tfrac32 nRT = \tfrac32(2)RT = 3RT$.
+![B9 Mean and rms of a few speeds](./assets/cards/b9.webp)
+
+<details><summary>📝 Text version (copy / search)</summary>
+
+> ❓ **Question.** Five molecules have speeds $2,3,4,5,6$ (in units of $100$ m/s). Find their mean speed and rms speed.
+
+**Step 1.** Mean $=\dfrac{20}{5}=4$.
+
+**Step 2.** Mean square $=\dfrac{4+9+16+25+36}{5}=18$.
+
+**✅ Answer.** $400$ m/s; $424$ m/s
+
+</details>
 
 ---
 
 <a id="b10"></a>
-### B10
-> ❓ **Question.** By what factor does $v_{rms}$ change if absolute temperature is quadrupled?
+### B10 · Light and heavy gas
 
-**✅ Answer.** $v_{rms} \propto \sqrt T$, so it **doubles**.
+![B10 Light and heavy gas](./assets/cards/b10.webp)
+
+<details><summary>📝 Text version (copy / search)</summary>
+
+> ❓ **Question.** Find the ratio of the rms speeds of helium ($M=4$) and oxygen ($M=32$) at the same temperature.
+
+**Step 1.** $v_{rms}\propto\dfrac1{\sqrt M}$: $\sqrt{\dfrac{32}{4}}$.
+
+**✅ Answer.** $2.83:1$
+
+</details>
+
+---
+
+<a id="b11"></a>
+### B11 · Counting degrees of freedom
+
+![B11 Counting degrees of freedom](./assets/cards/b11.webp)
+
+<details><summary>📝 Text version (copy / search)</summary>
+
+> ❓ **Question.** Give the degrees of freedom, without vibration, of He, $\mathrm{N_2}$, $\mathrm{CO_2}$ and $\mathrm{H_2O}$.
+
+**Step 1.** All have $3$ translational.
+
+**Step 2.** Straight molecules ($\mathrm{N_2}$, $\mathrm{CO_2}$) have $2$ rotational. Bent ones ($\mathrm{H_2O}$) have $3$.
+
+**✅ Answer.** $3,\ 5,\ 5,\ 6$
+
+</details>
+
+---
+
+<a id="b12"></a>
+### B12 · Internal energy
+
+![B12 Internal energy](./assets/cards/b12.webp)
+
+<details><summary>📝 Text version (copy / search)</summary>
+
+> ❓ **Question.** Find the internal energy of $2$ mol of a monatomic gas at $300$ K.
+
+**Step 1.** $U=\tfrac f2nRT=\tfrac32(2)(8.3)(300)$.
+
+**✅ Answer.** $7470$ J
+
+</details>
+
+---
+
+<a id="b13"></a>
+### B13 · Specific heats of a diatomic gas
+
+![B13 Specific heats of a diatomic gas](./assets/cards/b13.webp)
+
+<details><summary>📝 Text version (copy / search)</summary>
+
+> ❓ **Question.** Find $C_V$, $C_P$ and $\gamma$ of a diatomic gas (no vibration).
+
+**Step 1.** $C_V=\tfrac52R$, $\thickspace C_P=\tfrac52R+R$.
+
+**Step 2.** $\gamma=\dfrac{7}{5}$.
+
+**✅ Answer.** $20.75$ and $29.05$ J/(mol K); $1.4$
+
+</details>
+
+---
+
+<a id="b14"></a>
+### B14 · Heating at constant pressure
+
+![B14 Heating at constant pressure](./assets/cards/b14.webp)
+
+<details><summary>📝 Text version (copy / search)</summary>
+
+> ❓ **Question.** $2$ mol of a diatomic gas are heated by $10$ K at constant pressure. Find the heat given, the rise in internal energy and the work done by the gas.
+
+**Step 1.** $Q=nC_P\Delta T=2(29.05)(10)=581$ J.
+
+**Step 2.** $\Delta U=nC_V\Delta T=415$ J. $\thickspace W=nR\Delta T=166$ J.
+
+**✅ Answer.** $581$ J $=415$ J $+\ 166$ J
+
+</details>
+
+---
+
+<a id="b15"></a>
+### B15 · Partial pressures
+
+![B15 Partial pressures](./assets/cards/b15.webp)
+
+<details><summary>📝 Text version (copy / search)</summary>
+
+> ❓ **Question.** A vessel holds $32$ g of oxygen and $84$ g of nitrogen at a total pressure of $4$ atm. Find the partial pressure of each.
+
+**Step 1.** Moles: $\dfrac{32}{32}=1$ and $\dfrac{84}{28}=3$.
+
+**Step 2.** Pressure is shared in the ratio of **moles**: $1:3$.
+
+**✅ Answer.** $1$ atm and $3$ atm
+
+</details>
 
 ---
 
 <a id="medium"></a>
-## 🟡 Medium (M1–M15)
+## 🟡 Medium (JEE Main level)
 
 <a id="m1"></a>
-### M1
-> ❓ **Question.** Find the rms speed of oxygen molecules at $300\ \mathrm{K}$ ($M = 32\ \mathrm{g/mol}$).
+### M1 · Hydrogen as slow as oxygen
+
+![M1 Hydrogen as slow as oxygen](./assets/cards/m1.webp)
+
+<details><summary>📝 Text version (copy / search)</summary>
+
+> ❓ **Question.** At what temperature is the rms speed of hydrogen ($M=2$) equal to that of oxygen ($M=32$) at $300$ K?
 
 > [!TIP]
-> 🧭 **Strategy.** $v_{rms} = \sqrt{3RT/M}$ with $M$ in kg/mol.
+> 🧭 **Think first.** $v_{rms}$ depends only on $\dfrac TM$.
 
-**Steps.** $v_{rms} = \sqrt{\dfrac{3(8.314)(300)}{0.032}} = \sqrt{2.34\times10^5} \approx 483\ \mathrm{m/s}$.
+**Step 1.** $\dfrac{T}{2}=\dfrac{300}{32}$.
 
-**✅ Answer.** $\approx 483\ \mathrm{m/s}$.
+**Step 2.** $T=\dfrac{600}{32}$.
+
+**✅ Answer.** $18.75$ K
+
+> [!WARNING]
+> **Trap.** Turning the ratio over, which gives $4800$ K.
+
+</details>
 
 ---
 
 <a id="m2"></a>
-### M2
-> ❓ **Question.** At what temperature is the rms speed of hydrogen ($M = 2\ \mathrm{g/mol}$) equal to that of oxygen ($M = 32$) at $300\ \mathrm{K}$?
+### M2 · Air escapes from an open bottle
+
+![M2 Air escapes from an open bottle](./assets/cards/m2.webp)
+
+<details><summary>📝 Text version (copy / search)</summary>
+
+> ❓ **Question.** An open bottle of air at $27$ °C is heated to $127$ °C. What fraction of the air escapes?
 
 > [!TIP]
-> 🧭 **Strategy.** Set $\sqrt{3RT_{H}/M_{H}} = \sqrt{3RT_{O}/M_{O}} \Rightarrow T_H/M_H = T_O/M_O$.
+> 🧭 **Think first.** Open means that pressure and volume stay the same. So $nT$ is constant.
 
-**Steps.** $T_H = T_O\cdot\dfrac{M_H}{M_O} = 300\cdot\dfrac{2}{32} = 18.75\ \mathrm{K}$.
+**Step 1.** $n_1(300)=n_2(400)\Rightarrow n_2=\tfrac34n_1$.
 
-**✅ Answer.** $\approx 18.75\ \mathrm{K}$.
+**Step 2.** Escaped: $1-\tfrac34$.
+
+**✅ Answer.** $25\%$
+
+> [!WARNING]
+> **Trap.** Using $\dfrac{27}{127}$. Always use kelvin.
+
+</details>
 
 ---
 
 <a id="m3"></a>
-### M3
-> ❓ **Question.** Find $C_P$ for a diatomic ideal gas, and the heat needed to raise $2\ \mathrm{mol}$ by $10\ \mathrm{K}$ at constant pressure.
+### M3 · Two vessels are joined
+
+![M3 Two vessels are joined](./assets/cards/m3.webp)
+
+<details><summary>📝 Text version (copy / search)</summary>
+
+> ❓ **Question.** A $2$ L vessel at $3$ atm and a $3$ L vessel at $1$ atm hold gases at the same temperature. They are joined by a thin tube. Find the final pressure.
 
 > [!TIP]
-> 🧭 **Strategy.** $C_P = \tfrac72 R$; $Q = nC_P\Delta T$.
+> 🧭 **Think first.** The total number of moles does not change. At one temperature, moles $\propto PV$.
 
-**Steps.** $C_P = \tfrac72(8.314) = 29.1\ \mathrm{J\,mol^{-1}K^{-1}}$; $Q = 2(29.1)(10) = 582\ \mathrm{J}$.
+**Step 1.** $P(2+3)=3(2)+1(3)$.
 
-**✅ Answer.** $C_P \approx 29.1\ \mathrm{J\,mol^{-1}K^{-1}}$; $Q \approx 582\ \mathrm{J}$.
+**Step 2.** $P=\dfrac95$.
+
+**✅ Answer.** $1.8$ atm
+
+> [!WARNING]
+> **Trap.** Taking the average of the pressures, $2$ atm. The volumes are different.
+
+</details>
 
 ---
 
 <a id="m4"></a>
-### M4
-> ❓ **Question.** The rms speed of a gas at $27°\mathrm{C}$ is $v$. Find the temperature at which it becomes $2v$.
+### M4 · One bulb is heated
+
+![M4 One bulb is heated](./assets/cards/m4.webp)
+
+<details><summary>📝 Text version (copy / search)</summary>
+
+> ❓ **Question.** Two equal bulbs joined by a thin tube hold gas at $1$ atm and $300$ K. One bulb is kept at $300$ K and the other is heated to $600$ K. Find the new pressure.
 
 > [!TIP]
-> 🧭 **Strategy.** $v \propto \sqrt T$, so $T_2/T_1 = (v_2/v_1)^2$. Use kelvin.
+> 🧭 **Think first.** Gas moves until the **pressures** are equal. The number of moles in the two bulbs is then different.
 
-**Steps.** $T_1 = 300\ \mathrm{K}$; $T_2 = 300(2)^2 = 1200\ \mathrm{K}$ ($= 927°\mathrm{C}$).
+**Step 1.** Moles before: $\dfrac{2(1)V}{300R}$. After: $\dfrac{PV}{300R}+\dfrac{PV}{600R}$.
 
-**✅ Answer.** $1200\ \mathrm{K}$.
+**Step 2.** $\dfrac{2}{300}=P\cdot\dfrac{3}{600}$.
+
+**✅ Answer.** $\tfrac43=1.33$ atm
+
+> [!WARNING]
+> **Trap.** Using the average temperature $450$ K, which gives $1.5$ atm.
+
+</details>
 
 ---
 
 <a id="m5"></a>
-### M5
-> ❓ **Question.** Find the total translational KE of $1\ \mathrm{mol}$ of any ideal gas at $300\ \mathrm{K}$.
+### M5 · Mixture of two gases
+
+![M5 Mixture of two gases](./assets/cards/m5.webp)
+
+<details><summary>📝 Text version (copy / search)</summary>
+
+> ❓ **Question.** $2$ mol of a monatomic gas are mixed with $3$ mol of a diatomic gas. Find $\gamma$ of the mixture.
 
 > [!TIP]
-> 🧭 **Strategy.** $E_{trans} = \tfrac32 nRT$ (translational only, independent of atomicity).
+> 🧭 **Think first.** Average $C_V$ over the moles. **Never** average $\gamma$.
 
-**Steps.** $\tfrac32(1)(8.314)(300) = 3741\ \mathrm{J}$.
+**Step 1.** $C_V=\dfrac{2(1.5R)+3(2.5R)}{5}=2.1R$.
 
-**✅ Answer.** $\approx 3741\ \mathrm{J}$.
+**Step 2.** $C_P=3.1R$. $\thickspace \gamma=\dfrac{3.1}{2.1}$.
+
+**✅ Answer.** $1.48$
+
+> [!WARNING]
+> **Trap.** Averaging $\gamma$ values: $\dfrac{2(1.67)+3(1.4)}{5}=1.51$.
+
+</details>
 
 ---
 
 <a id="m6"></a>
-### M6
-> ❓ **Question.** A gas has $\gamma = 1.4$. How many degrees of freedom does each molecule have?
+### M6 · Mixing at different temperatures
+
+![M6 Mixing at different temperatures](./assets/cards/m6.webp)
+
+<details><summary>📝 Text version (copy / search)</summary>
+
+> ❓ **Question.** In an insulated vessel, $2$ mol of helium at $300$ K are mixed with $1$ mol of oxygen at $600$ K. Find the final temperature.
 
 > [!TIP]
-> 🧭 **Strategy.** $\gamma = 1 + 2/f \Rightarrow f = 2/(\gamma - 1)$.
+> 🧭 **Think first.** No heat, no work: the total internal energy stays the same.
 
-**Steps.** $f = 2/0.4 = 5$ (diatomic).
+**Step 1.** $2(1.5R)(300)+1(2.5R)(600)=\left[2(1.5R)+2.5R\right]T$.
 
-**✅ Answer.** $f = 5$.
+**Step 2.** $T=\dfrac{900+1500}{5.5}$.
+
+**✅ Answer.** $436$ K
+
+> [!WARNING]
+> **Trap.** Averaging over moles only, which gives $400$ K. Oxygen stores more energy per mole.
+
+</details>
 
 ---
 
 <a id="m7"></a>
-### M7
-> ❓ **Question.** Find the ratio of rms speeds of helium ($M=4$) to oxygen ($M=32$) at the same temperature.
+### M7 · Stopping a moving vessel
+
+![M7 Stopping a moving vessel](./assets/cards/m7.webp)
+
+<details><summary>📝 Text version (copy / search)</summary>
+
+> ❓ **Question.** An insulated vessel of helium ($M=4$ g/mol) moves at $100$ m/s and is suddenly stopped. By how much does the temperature of the gas rise?
 
 > [!TIP]
-> 🧭 **Strategy.** $v_{rms} \propto 1/\sqrt M$.
+> 🧭 **Think first.** The ordered kinetic energy of the gas becomes random energy.
 
-**Steps.** $\dfrac{v_{He}}{v_{O}} = \sqrt{\dfrac{M_O}{M_{He}}} = \sqrt{\dfrac{32}{4}} = \sqrt8 = 2\sqrt2 \approx 2.83$.
+**Step 1.** Per mole: $\tfrac12Mv^2=C_V\Delta T=\tfrac32R\Delta T$.
 
-**✅ Answer.** $2\sqrt2 \approx 2.83$.
+**Step 2.** $\Delta T=\dfrac{Mv^2}{3R}=\dfrac{0.004(10^4)}{24.9}$.
+
+**✅ Answer.** $1.6$ K
+
+> [!WARNING]
+> **Trap.** Using the mass in grams.
+
+</details>
 
 ---
 
 <a id="m8"></a>
-### M8
-> ❓ **Question.** Calculate the average speed $v_{avg}$ of nitrogen ($M = 28\ \mathrm{g/mol}$) at $300\ \mathrm{K}$.
+### M8 · Bubble rising in a lake
+
+![M8 Bubble rising in a lake](./assets/cards/m8.webp)
+
+<details><summary>📝 Text version (copy / search)</summary>
+
+> ❓ **Question.** A bubble rises from a depth of $40$ m, where the water is at $7$ °C, to the surface at $27$ °C. By what factor does its volume grow? (Atmospheric pressure $10^5$ Pa, $g=10\ \mathrm{m/s^2}$)
 
 > [!TIP]
-> 🧭 **Strategy.** $v_{avg} = \sqrt{8RT/\pi M}$.
+> 🧭 **Think first.** Pressure below $=P_0+\rho gh$. The amount of gas is fixed.
 
-**Steps.** $v_{avg} = \sqrt{\dfrac{8(8.314)(300)}{\pi(0.028)}} = \sqrt{2.27\times10^5} \approx 476\ \mathrm{m/s}$.
+**Step 1.** $P=10^5+1000(10)(40)=5\times10^5$ Pa.
 
-**✅ Answer.** $\approx 476\ \mathrm{m/s}$.
+**Step 2.** $\dfrac{V_2}{V_1}=\dfrac{P_1T_2}{P_2T_1}=5\times\dfrac{300}{280}$.
+
+**✅ Answer.** $5.4$ times
+
+> [!WARNING]
+> **Trap.** Forgetting the atmospheric pressure, which gives $4$.
+
+</details>
 
 ---
 
 <a id="m9"></a>
-### M9
-> ❓ **Question.** A vessel contains $1\ \mathrm{mol}$ of $\mathrm{O_2}$ and $2\ \mathrm{mol}$ of $\mathrm{He}$ at temperature $T$. Find the total internal energy. (O₂ diatomic $f=5$, He monatomic $f=3$.)
+### M9 · Mean free path in air
+
+![M9 Mean free path in air](./assets/cards/m9.webp)
+
+<details><summary>📝 Text version (copy / search)</summary>
+
+> ❓ **Question.** Find the mean free path of air molecules at $273$ K and $1.01\times10^5$ Pa. Take $d=3\times10^{-10}$ m. How many diameters is this?
 
 > [!TIP]
-> 🧭 **Strategy.** $U = \sum \tfrac{f_i}{2}n_i RT$.
+> 🧭 **Think first.** $\lambda=\dfrac{k_BT}{\sqrt2\pi d^2P}$.
 
-**Steps.** $U = \tfrac52(1)RT + \tfrac32(2)RT = \tfrac52 RT + 3RT = \tfrac{11}{2}RT$.
+**Step 1.** $\lambda=\dfrac{1.38\times10^{-23}(273)}{1.414\pi(9\times10^{-20})(1.01\times10^5)}$.
 
-**✅ Answer.** $U = \tfrac{11}{2}RT = 5.5\,RT$.
+**Step 2.** $\dfrac{9.3\times10^{-8}}{3\times10^{-10}}$.
+
+**✅ Answer.** $9.3\times10^{-8}$ m, about $310$ diameters
+
+> [!WARNING]
+> **Trap.** Using the radius for $d$, which makes $\lambda$ four times too big.
+
+</details>
 
 ---
 
 <a id="m10"></a>
-### M10
-> ❓ **Question.** The pressure of a gas is $10^5\ \mathrm{Pa}$ and its density is $1.2\ \mathrm{kg/m^3}$. Find $v_{rms}$.
+### M10 · What changes the mean free path?
+
+![M10 What changes the mean free path?](./assets/cards/m10.webp)
+
+<details><summary>📝 Text version (copy / search)</summary>
+
+> ❓ **Question.** A gas has mean free path $\lambda$ and collision frequency $f$. Find the new values if (i) the pressure is made $3$ times at constant temperature, (ii) the temperature is made $4$ times at constant volume.
 
 > [!TIP]
-> 🧭 **Strategy.** $P = \tfrac13\rho v_{rms}^2 \Rightarrow v_{rms} = \sqrt{3P/\rho}$.
+> 🧭 **Think first.** $\lambda$ depends only on **how crowded** the gas is, $\dfrac NV$. $\thickspace f=\dfrac{v_{avg}}{\lambda}$.
 
-**Steps.** $v_{rms} = \sqrt{\dfrac{3(10^5)}{1.2}} = \sqrt{2.5\times10^5} \approx 500\ \mathrm{m/s}$.
+**Step 1.** (i) $3$ times as crowded, same speed.
 
-**✅ Answer.** $\approx 500\ \mathrm{m/s}$.
+**Step 2.** (ii) Same crowding, speeds doubled.
+
+**✅ Answer.** (i) $\dfrac\lambda3$, $3f$; (ii) $\lambda$, $2f$
+
+> [!WARNING]
+> **Trap.** Saying $\lambda\propto T$ always. That is true only at constant pressure.
+
+</details>
 
 ---
 
 <a id="m11"></a>
-### M11
-> ❓ **Question.** How much heat raises the temperature of $1\ \mathrm{mol}$ of a monatomic gas by $100\ \mathrm{K}$ at constant volume?
+### M11 · Oxygen taken from a cylinder
+
+![M11 Oxygen taken from a cylinder](./assets/cards/m11.webp)
+
+<details><summary>📝 Text version (copy / search)</summary>
+
+> ❓ **Question.** A $40$ L cylinder holds oxygen at $12\times10^5$ Pa and $300$ K. After some is used, the pressure is $8\times10^5$ Pa and the temperature $290$ K. What mass was used?
 
 > [!TIP]
-> 🧭 **Strategy.** $Q = nC_V\Delta T$, $C_V = \tfrac32 R$.
+> 🧭 **Think first.** Find the moles before and after.
 
-**Steps.** $Q = 1\cdot\tfrac32(8.314)(100) = 1247\ \mathrm{J}$.
+**Step 1.** $n_1=\dfrac{12\times10^5(0.04)}{8.3(300)}=19.3$ mol.
 
-**✅ Answer.** $\approx 1247\ \mathrm{J}$.
+**Step 2.** $n_2=\dfrac{8\times10^5(0.04)}{8.3(290)}=13.3$ mol.
+
+**Step 3.** $5.98\times32$ g.
+
+**✅ Answer.** $191$ g
+
+> [!WARNING]
+> **Trap.** Leaving the volume in litres.
+
+</details>
 
 ---
 
 <a id="m12"></a>
-### M12
-> ❓ **Question.** At what temperature will the average translational KE of a molecule equal that at $27°\mathrm{C}$ doubled?
+### M12 · An unusual expansion
+
+![M12 An unusual expansion](./assets/cards/m12.webp)
+
+<details><summary>📝 Text version (copy / search)</summary>
+
+> ❓ **Question.** A gas at $400$ K expands so that $PV^2$ stays constant. Its volume doubles. Find the final temperature.
 
 > [!TIP]
-> 🧭 **Strategy.** $\overline{\varepsilon} \propto T$, so double KE means double $T$ (in kelvin).
+> 🧭 **Think first.** Combine with $PV=nRT$ to get a relation between $T$ and $V$.
 
-**Steps.** $T_1 = 300\ \mathrm{K} \Rightarrow T_2 = 600\ \mathrm{K} = 327°\mathrm{C}$.
+**Step 1.** $PV^2=(PV)V=nRT\cdot V$, so $TV=$ constant.
 
-**✅ Answer.** $600\ \mathrm{K}$ ($327°\mathrm{C}$).
+**Step 2.** $T=\dfrac{400}{2}$.
+
+**✅ Answer.** $200$ K: it cools while expanding
+
+> [!WARNING]
+> **Trap.** Assuming that an expanding gas keeps its temperature.
+
+</details>
 
 ---
 
 <a id="m13"></a>
-### M13
-> ❓ **Question.** Find the kinetic energy of $1\ \mathrm{g}$ of helium at $300\ \mathrm{K}$ (monatomic, $M=4\ \mathrm{g/mol}$).
+### M13 · Molecules break into atoms
+
+![M13 Molecules break into atoms](./assets/cards/m13.webp)
+
+<details><summary>📝 Text version (copy / search)</summary>
+
+> ❓ **Question.** A diatomic gas is heated until its absolute temperature is doubled. All molecules break into atoms. By what factor does the rms speed change?
 
 > [!TIP]
-> 🧭 **Strategy.** $n = 1/4\ \mathrm{mol}$; $U = \tfrac32 nRT$.
+> 🧭 **Think first.** Two things change: $T$ and the mass of a particle.
 
-**Steps.** $U = \tfrac32(0.25)(8.314)(300) = 935\ \mathrm{J}$.
+**Step 1.** $v_{rms}\propto\sqrt{\dfrac TM}$.
 
-**✅ Answer.** $\approx 935\ \mathrm{J}$.
+**Step 2.** $T\to2T$, $\thickspace M\to\dfrac M2$: $\sqrt{4}$.
+
+**✅ Answer.** $2$ times
+
+> [!WARNING]
+> **Trap.** Using only the temperature: $\sqrt2$.
+
+</details>
 
 ---
 
 <a id="m14"></a>
-### M14
-> ❓ **Question.** A gas mixture has $2\ \mathrm{mol}$ monatomic and $3\ \mathrm{mol}$ diatomic gas. Find the effective $\gamma$ of the mixture.
+### M14 · Where does the heat go?
+
+![M14 Where does the heat go?](./assets/cards/m14.webp)
+
+<details><summary>📝 Text version (copy / search)</summary>
+
+> ❓ **Question.** A gas is heated at constant pressure. What fraction of the heat is used for work, if the gas is (i) monatomic, (ii) diatomic?
 
 > [!TIP]
-> 🧭 **Strategy.** $C_{V,\text{mix}} = \dfrac{n_1 C_{V1} + n_2 C_{V2}}{n_1 + n_2}$, then $\gamma = (C_V + R)/C_V$.
+> 🧭 **Think first.** $W=nR\Delta T$ and $Q=nC_P\Delta T$.
 
-**Steps.** $C_{V,\text{mix}} = \dfrac{2(\tfrac32 R) + 3(\tfrac52 R)}{5} = \dfrac{3R + 7.5R}{5} = 2.1R$. $\gamma = \dfrac{2.1R + R}{2.1R} = \dfrac{3.1}{2.1} \approx 1.48$.
+**Step 1.** Fraction $=\dfrac{R}{C_P}=1-\dfrac1\gamma$.
 
-**✅ Answer.** $\gamma \approx 1.48$.
+**Step 2.** (i) $\dfrac{1}{5/2}$. (ii) $\dfrac1{7/2}$.
+
+**✅ Answer.** $\tfrac25$; $\tfrac27$
+
+> [!WARNING]
+> **Trap.** Writing $\dfrac{R}{C_V}$, which compares work with $\Delta U$.
+
+</details>
 
 ---
 
 <a id="m15"></a>
-### M15
-> ❓ **Question.** The rms speed of a gas is $400\ \mathrm{m/s}$. Find its most probable speed.
+### M15 · Molecules hitting a wall
+
+![M15 Molecules hitting a wall](./assets/cards/m15.webp)
+
+<details><summary>📝 Text version (copy / search)</summary>
+
+> ❓ **Question.** $10^{23}$ hydrogen molecules per second hit $2\ \mathrm{cm^2}$ of a wall at $45°$ to the normal with speed $1000$ m/s and bounce back elastically. Find the pressure. Mass of a molecule: $3.32\times10^{-27}$ kg.
 
 > [!TIP]
-> 🧭 **Strategy.** $v_{mp}/v_{rms} = \sqrt2/\sqrt3 = \sqrt{2/3}$.
+> 🧭 **Think first.** Only the momentum perpendicular to the wall changes.
 
-**Steps.** $v_{mp} = 400\sqrt{2/3} = 400(0.816) \approx 327\ \mathrm{m/s}$.
+**Step 1.** Change per molecule: $2mv\cos45°$.
 
-**✅ Answer.** $\approx 327\ \mathrm{m/s}$.
+**Step 2.** $F=10^{23}\times2(3.32\times10^{-27})(1000)(0.707)=0.47$ N.
+
+**Step 3.** $P=\dfrac{0.47}{2\times10^{-4}}$.
+
+**✅ Answer.** $2.35\times10^3$ Pa
+
+> [!WARNING]
+> **Trap.** Leaving out the factor $2$ of an elastic bounce.
+
+</details>
 
 ---
 
 <a id="advanced"></a>
-## 🔴 Advanced (A1–A10)
+## 🔴 Advanced (JEE Advanced pattern)
 
 <a id="a1"></a>
-### A1
-> ❓ **Question.** Estimate the mean free path of an air molecule at STP: $d = 3\times10^{-10}\ \mathrm{m}$, $n = 2.7\times10^{25}\ \mathrm{m^{-3}}$.
+### A1 · Piston between hot and cold
+
+![A1 Piston between hot and cold](./assets/cards/a1.webp)
+
+<details><summary>📝 Text version (copy / search)</summary>
+
+> ❓ **Question.** *(Numerical)* A closed cylinder is divided into two equal parts by a smooth, heat-insulating piston. Both parts hold gas at $300$ K. The left part is slowly heated, the right part is kept at $300$ K, until the left volume has become $1.5$ times. Find the temperature on the left.
 
 > [!TIP]
-> 🧭 **Strategy.** $\lambda = \dfrac{1}{\sqrt2\,\pi d^2 n}$.
+> 🧭 **Think first.** The piston moves freely, so the **pressures are equal** at every moment.
 
-**Steps.** $\pi d^2 = \pi(9\times10^{-20}) = 2.83\times10^{-19}$; $\sqrt2\,\pi d^2 n = 1.414(2.83\times10^{-19})(2.7\times10^{25}) = 1.08\times10^{7}$; $\lambda = 1/1.08\times10^7 \approx 9.3\times10^{-8}\ \mathrm{m}$.
+**Step 1.** Right: $V\to0.5V$ at constant $T$, so the pressure doubles: $2P_0$.
 
-**✅ Answer.** $\lambda \approx 9.3\times10^{-8}\ \mathrm{m}$ ($\sim 0.1\ \mathrm{\mu m}$).
+**Step 2.** Left: $\dfrac{P_0V}{300}=\dfrac{(2P_0)(1.5V)}{T}$.
+
+**✅ Answer.** $900$ K
+
+> [!WARNING]
+> **Trap.** Assuming constant pressure on the left, which gives $450$ K.
+
+</details>
 
 ---
 
 <a id="a2"></a>
-### A2
-> ❓ **Question.** Compare the rates of effusion of $\mathrm{H_2}$ and $\mathrm{O_2}$ through a small hole (Graham's law).
+### A2 · Heating against a spring
+
+![A2 Heating against a spring](./assets/cards/a2.webp)
+
+<details><summary>📝 Text version (copy / search)</summary>
+
+> ❓ **Question.** *(Numerical)* Monatomic gas in a cylinder (area $0.01\ \mathrm{m^2}$) holds a light piston at $10^5$ Pa (outside pressure also $10^5$ Pa), $V=2.4\times10^{-3}\ \mathrm{m^3}$, $T=300$ K. A spring ($k=8000$ N/m) just touches the piston from outside. The gas is heated until the piston has moved $0.1$ m. Find the final temperature and the heat given. *(See the figure on the card.)*
 
 > [!TIP]
-> 🧭 **Strategy.** $\dfrac{r_1}{r_2} = \sqrt{\dfrac{M_2}{M_1}}$.
+> 🧭 **Think first.** The final pressure balances the atmosphere **and** the spring. The gas works on both.
 
-**Steps.** $\dfrac{r_{H_2}}{r_{O_2}} = \sqrt{\dfrac{32}{2}} = \sqrt{16} = 4$.
+**Step 1.** $P_2=10^5+\dfrac{8000(0.1)}{0.01}=1.8\times10^5$ Pa. $\thickspace V_2=3.4\times10^{-3}\ \mathrm{m^3}$.
 
-**✅ Answer.** Hydrogen effuses **4 times** faster than oxygen.
+**Step 2.** $T_2=300\times\dfrac{1.8(3.4)}{1(2.4)}=765$ K.
+
+**Step 3.** $W=P_0\Delta V+\tfrac12kx^2=100+40=140$ J.
+
+**Step 4.** $\Delta U=\tfrac32(P_2V_2-P_1V_1)=\tfrac32(612-240)=558$ J.
+
+**✅ Answer.** $765$ K; $698$ J
+
+> [!WARNING]
+> **Trap.** Using $W=P_2\Delta V$. The pressure grows during the motion.
+
+</details>
 
 ---
 
 <a id="a3"></a>
-### A3
-> ❓ **Question.** A diatomic gas is heated so its vibrational mode switches on ($f: 5 \to 7$). Find the new $\gamma$.
+### A3 · A made-up speed distribution
+
+![A3 A made-up speed distribution](./assets/cards/a3.webp)
+
+<details><summary>📝 Text version (copy / search)</summary>
+
+> ❓ **Question.** *(Paragraph)* For $N$ particles the number per unit speed rises in a straight line from $0$ at $v=0$ to $a$ at $v_0$, stays at $a$ up to $2v_0$, and is zero beyond. Find (i) $a$, (ii) the number with speeds between $1.2v_0$ and $1.8v_0$, (iii) the average speed, (iv) the rms speed. *(See the figure on the card.)*
 
 > [!TIP]
-> 🧭 **Strategy.** $\gamma = 1 + 2/f$ with $f = 7$.
+> 🧭 **Think first.** The area under the graph is a **number of particles**. Averages are integrals: $\bar v=\dfrac1N\int v\thinspace dN$.
 
-**Steps.** $\gamma = 1 + 2/7 = 9/7 \approx 1.29$.
+**Step 1.** (i) $\tfrac12av_0+av_0=N$.
 
-**✅ Answer.** $\gamma = 9/7 \approx 1.29$.
+**Step 2.** (ii) $a(0.6v_0)$.
+
+**Step 3.** (iii) $\int v\thinspace dN=\tfrac13av_0^2+\tfrac32av_0^2=\tfrac{11}6av_0^2$. Divide by $N=\tfrac32av_0$.
+
+**Step 4.** (iv) $\int v^2dN=\tfrac14av_0^3+\tfrac73av_0^3=\tfrac{31}{12}av_0^3$. Divide by $N$ and take the root.
+
+**✅ Answer.** $\dfrac{2N}{3v_0}$; $0.4N$; $\tfrac{11}9v_0$; $1.31v_0$
+
+> [!WARNING]
+> **Trap.** Taking the middle of the graph as the average.
+
+</details>
 
 ---
 
 <a id="a4"></a>
-### A4
-> ❓ **Question.** Find the collision frequency $Z$ for the air molecule of A1, taking $v_{avg} = 460\ \mathrm{m/s}$.
+### A4 · Air rushes into a vacuum
+
+![A4 Air rushes into a vacuum](./assets/cards/a4.webp)
+
+<details><summary>📝 Text version (copy / search)</summary>
+
+> ❓ **Question.** *(Numerical)* An evacuated, heat-insulated bottle is opened in air at $300$ K. Air ($\gamma=1.4$) rushes in until the pressures are equal. Find the temperature of the air inside just then.
 
 > [!TIP]
-> 🧭 **Strategy.** $Z = v_{avg}/\lambda$.
+> 🧭 **Think first.** The outside air **pushes** the gas in. This work becomes internal energy.
 
-**Steps.** $Z = \dfrac{460}{9.3\times10^{-8}} \approx 4.9\times10^{9}\ \mathrm{s^{-1}}$.
+**Step 1.** For the $n$ moles that enter, the atmosphere does work $P_0V_0=nRT_0$.
 
-**✅ Answer.** $\approx 4.9\times10^{9}$ collisions per second.
+**Step 2.** $nC_VT_0+nRT_0=nC_VT$.
+
+**Step 3.** $T=\dfrac{C_P}{C_V}T_0=\gamma T_0$.
+
+**✅ Answer.** $420$ K
+
+> [!WARNING]
+> **Trap.** Treating it as free expansion, with $T=300$ K. There the gas is not pushed from behind.
+
+</details>
 
 ---
 
 <a id="a5"></a>
-### A5
-> ❓ **Question.** Two moles of a gas at $300\ \mathrm{K}$ is a mixture such that its $C_V = 2R$. Is this gas effectively monatomic, diatomic, or in between? Give its $f$.
+### A5 · Leaking through a pinhole
+
+![A5 Leaking through a pinhole](./assets/cards/a5.webp)
+
+<details><summary>📝 Text version (copy / search)</summary>
+
+> ❓ **Question.** *(Numerical)* A vessel holds equal numbers of hydrogen ($M=2$) and oxygen ($M=32$) molecules. They leak into vacuum through a very small hole. In the gas that comes out first, find the ratio of hydrogen to oxygen (i) by number, (ii) by mass.
 
 > [!TIP]
-> 🧭 **Strategy.** $C_V = \tfrac f2 R \Rightarrow f = 2C_V/R$.
+> 🧭 **Think first.** Leak rate $\propto$ number per volume × average speed $\propto\dfrac{1}{\sqrt M}$.
 
-**Steps.** $f = 2(2R)/R = 4$ — between monatomic (3) and diatomic (5), as expected for a mixture.
+**Step 1.** (i) $\sqrt{\dfrac{32}{2}}=4$.
 
-**✅ Answer.** Effective $f = 4$ (an intermediate value from mixing).
+**Step 2.** (ii) $\dfrac{4\times2}{1\times32}$.
+
+**✅ Answer.** $4:1$; $1:4$
+
+> [!WARNING]
+> **Trap.** Saying hydrogen comes out more by mass too.
+
+</details>
 
 ---
 
 <a id="a6"></a>
-### A6
-> ❓ **Question.** The mean free path at pressure $P$ is $\lambda$. Find it when the gas is compressed isothermally to pressure $3P$.
+### A6 · Same temperature, different gases
+
+![A6 Same temperature, different gases](./assets/cards/a6.webp)
+
+<details><summary>📝 Text version (copy / search)</summary>
+
+> ❓ **Question.** *(One or more correct)* Helium and nitrogen are kept at the same temperature.<br>(A) Their molecules have the same average translational kinetic energy.<br>(B) Helium molecules have the larger rms speed.<br>(C) One mole of each has the same internal energy.<br>(D) If the number of molecules per unit volume is the same, the pressures are the same.
 
 > [!TIP]
-> 🧭 **Strategy.** $\lambda = \dfrac{k_B T}{\sqrt2\,\pi d^2 P}$, so at constant $T$, $\lambda \propto 1/P$.
+> 🧭 **Think first.** Separate what depends on $T$ alone from what depends on mass and on $f$.
 
-**Steps.** $\lambda' = \lambda/3$.
+**Step 1.** $\tfrac32k_BT$ for both. **(A) true.**
 
-**✅ Answer.** $\lambda/3$ (one-third the original).
+**Step 2.** $v_{rms}\propto\dfrac{1}{\sqrt M}$. **(B) true.**
+
+**Step 3.** $\tfrac32RT$ and $\tfrac52RT$. **(C) false.**
+
+**Step 4.** $P=\dfrac NVk_BT$. **(D) true.**
+
+**✅ Answer.** A, B, D
+
+> [!WARNING]
+> **Trap.** Taking $\tfrac32k_BT$ as the total energy of a nitrogen molecule.
+
+</details>
 
 ---
 
 <a id="a7"></a>
-### A7
-> ❓ **Question.** Using the Maxwell distribution, explain why heating a gas increases the number of very fast molecules even though all speeds spread out.
+### A7 · Matching: gases and their numbers
+
+![A7 Matching: gases and their numbers](./assets/cards/a7.webp)
+
+<details><summary>📝 Text version (copy / search)</summary>
+
+> ❓ **Question.** *(Matching)* Match each gas with its property.
+>
+> | Gas | Property |
+> |---|---|
+> | (P) Argon | (1) $C_V=\dfrac72R$ |
+> | (Q) Oxygen, no vibration | (2) $\gamma=\dfrac43$ |
+> | (R) Oxygen, with vibration | (3) $C_P=\dfrac52R$ |
+> | (S) Water vapour, no vibration | (4) $\gamma=1.4$ |
 
 > [!TIP]
-> 🧭 **Strategy.** Consider how the curve changes with $T$ and what the tail represents.
+> 🧭 **Think first.** Find $f$ first. Then $C_V=\tfrac f2R$, $C_P=C_V+R$, $\gamma=1+\tfrac2f$.
 
-**Steps.** Raising $T$ shifts the peak to higher speed and broadens the curve; the **high-speed tail** extends and fattens, so a larger fraction of molecules exceed any given high speed, even though the peak height drops (total area fixed).
+**Step 1.** P: $f=3$, $C_P=\tfrac52R$ → 3. Q: $f=5$, $\gamma=1.4$ → 4.
 
-**✅ Answer.** The distribution's high-speed tail grows with temperature, increasing the fraction of fast molecules.
+**Step 2.** R: $f=7$, $C_V=\tfrac72R$ → 1. S: bent molecule, $f=6$, $\gamma=\tfrac43$ → 2.
+
+**✅ Answer.** P→3, Q→4, R→1, S→2
+
+> [!WARNING]
+> **Trap.** Counting vibration as one degree of freedom. It has two: kinetic and potential.
+
+</details>
 
 ---
 
 <a id="a8"></a>
-### A8
-> ❓ **Question.** For $\mathrm{CO_2}$ (non-linear-treatment polyatomic, $f = 6$), find $C_P$ and $\gamma$.
+### A8 · How high for half the pressure?
+
+![A8 How high for half the pressure?](./assets/cards/a8.webp)
+
+<details><summary>📝 Text version (copy / search)</summary>
+
+> ❓ **Question.** *(Numerical)* Take the atmosphere at a constant $300$ K with $M=29$ g/mol. At what height is the pressure half of that at sea level? $(g=10\ \mathrm{m/s^2},\ \ln2=0.693)$
 
 > [!TIP]
-> 🧭 **Strategy.** $C_V = \tfrac f2 R = 3R$; $C_P = C_V + R$; $\gamma = C_P/C_V$.
+> 🧭 **Think first.** A thin layer: $dP=-\rho g\thinspace dh$, and $\rho=\dfrac{PM}{RT}$.
 
-**Steps.** $C_V = 3R$, $C_P = 4R$, $\gamma = 4/3 \approx 1.33$.
+**Step 1.** $\dfrac{dP}{P}=-\dfrac{Mg}{RT}dh\Rightarrow P=P_0e^{-Mgh/RT}$.
 
-**✅ Answer.** $C_P = 4R$, $\gamma = 4/3$.
+**Step 2.** $h=\dfrac{RT}{Mg}\ln2=\dfrac{8.3(300)(0.693)}{0.029(10)}$.
+
+**✅ Answer.** $5.95$ km
+
+> [!WARNING]
+> **Trap.** Using $P=P_0-\rho gh$ with constant density, which gives about $4.3$ km.
+
+</details>
 
 ---
 
 <a id="a9"></a>
-### A9
-> ❓ **Question.** A real gas obeys van der Waals. Explain physically what the constants $a$ and $b$ correct for, and which dominates at high pressure.
+### A9 · How good must a vacuum be?
+
+![A9 How good must a vacuum be?](./assets/cards/a9.webp)
+
+<details><summary>📝 Text version (copy / search)</summary>
+
+> ❓ **Question.** *(Numerical)* Molecules of diameter $3\times10^{-10}$ m are at $300$ K in a box $1$ m wide. Below what pressure is their mean free path larger than the box?
 
 > [!TIP]
-> 🧭 **Strategy.** Relate $a$ to attraction, $b$ to molecular volume.
+> 🧭 **Think first.** Solve $\lambda=\dfrac{k_BT}{\sqrt2\pi d^2P}$ for $P$.
 
-**Steps.** $a$ corrects for **intermolecular attraction** (reduces wall pressure); $b$ corrects for the **finite volume** of molecules (reduces free volume). At **high pressure** molecules are packed close, so the volume correction $b$ dominates and $PV/nRT > 1$.
+**Step 1.** $P=\dfrac{1.38\times10^{-23}(300)}{1.414\pi(9\times10^{-20})(1)}$.
 
-**✅ Answer.** $a$ = attraction, $b$ = molecular volume; at high pressure $b$ dominates (gas less compressible than ideal).
+**Step 2.** $=\dfrac{4.14\times10^{-21}}{4.0\times10^{-19}}$.
+
+**✅ Answer.** about $0.010$ Pa, a ten-millionth of an atmosphere
+
+> [!WARNING]
+> **Trap.** Thinking that the molecules then stop hitting anything. They still hit the walls, so there is still pressure.
+
+</details>
 
 ---
 
 <a id="a10"></a>
-### A10
-> ❓ **Question.** At what common temperature would the rms speed of $\mathrm{SO_2}$ ($M = 64$) equal the rms speed of $\mathrm{He}$ ($M = 4$) at $300\ \mathrm{K}$?
+### A10 · Partly broken molecules
+
+![A10 Partly broken molecules](./assets/cards/a10.webp)
+
+<details><summary>📝 Text version (copy / search)</summary>
+
+> ❓ **Question.** *(Numerical)* $1$ mol of $\mathrm{N_2O_4}$ is at $300$ K and $1$ atm in a closed vessel. At $600$ K, $20\%$ of it has split: $\mathrm{N_2O_4}\to2\mathrm{NO_2}$. Find the pressure.
 
 > [!TIP]
-> 🧭 **Strategy.** $\dfrac{T_{SO_2}}{M_{SO_2}} = \dfrac{T_{He}}{M_{He}}$ for equal $v_{rms}$.
+> 🧭 **Think first.** The volume is fixed, so $P\propto nT$. Count the moles again.
 
-**Steps.** $T_{SO_2} = 300\cdot\dfrac{64}{4} = 4800\ \mathrm{K}$.
+**Step 1.** $0.8$ mol are left and $0.4$ mol of $\mathrm{NO_2}$ are formed: $1.2$ mol.
 
-**✅ Answer.** $4800\ \mathrm{K}$ (the heavier gas needs a much higher temperature).
+**Step 2.** $P=1\times\dfrac{1.2}{1}\times\dfrac{600}{300}$.
+
+**✅ Answer.** $2.4$ atm
+
+> [!WARNING]
+> **Trap.** Using only the temperature: $2$ atm.
+
+</details>
+
+---
+
+<a id="a11"></a>
+### A11 · Small hole or wide tube?
+
+![A11 Small hole or wide tube?](./assets/cards/a11.webp)
+
+<details><summary>📝 Text version (copy / search)</summary>
+
+> ❓ **Question.** *(Numerical)* Two large vessels at $300$ K and $1200$ K hold the same gas. They are joined (i) by a wide tube, (ii) by a hole much smaller than the mean free path. In the steady state find $\dfrac{P_1}{P_2}$ in each case.
+
+> [!TIP]
+> 🧭 **Think first.** Wide tube: the gas flows until pressures are equal. Tiny hole: molecules cross one by one, so the **leak rates** must be equal.
+
+**Step 1.** (i) $P_1=P_2$.
+
+**Step 2.** (ii) Rate $\propto\dfrac NV\bar v\propto\dfrac PT\sqrt T=\dfrac{P}{\sqrt T}$.
+
+**Step 3.** $\dfrac{P_1}{P_2}=\sqrt{\dfrac{300}{1200}}$.
+
+**✅ Answer.** $1$; $\tfrac12$
+
+> [!WARNING]
+> **Trap.** Assuming that equal pressure is always the rule.
+
+</details>
+
+---
+
+<a id="a12"></a>
+### A12 · Mean free path statements
+
+![A12 Mean free path statements](./assets/cards/a12.webp)
+
+<details><summary>📝 Text version (copy / search)</summary>
+
+> ❓ **Question.** *(One or more correct)* For a fixed amount of an ideal gas:<br>(A) If the volume doubles at constant temperature, $\lambda$ doubles.<br>(B) If the temperature doubles at constant volume, $\lambda$ stays the same.<br>(C) If the temperature doubles at constant pressure, $\lambda$ doubles.<br>(D) If the temperature is made four times at constant pressure, the collision frequency doubles.
+
+> [!TIP]
+> 🧭 **Think first.** $\lambda\propto\dfrac VN$. Collision frequency $=\dfrac{\bar v}{\lambda}$.
+
+**Step 1.** $\lambda\propto V$. **(A) true.** $V$ constant. **(B) true.**
+
+**Step 2.** $V\propto T$ at constant $P$. **(C) true.**
+
+**Step 3.** $\bar v$ becomes $2$ times and $\lambda$ $4$ times, so the frequency becomes **half**. **(D) false.**
+
+**✅ Answer.** A, B, C
+
+> [!WARNING]
+> **Trap.** Forgetting that at constant pressure the gas also spreads out.
+
+</details>
+
+---
+
+<a id="a13"></a>
+### A13 · Heat along a straight line
+
+![A13 Heat along a straight line](./assets/cards/a13.webp)
+
+<details><summary>📝 Text version (copy / search)</summary>
+
+> ❓ **Question.** *(Numerical)* $1$ mol of a monatomic gas is taken from $300$ K to $600$ K along a path on which $P$ is proportional to $V$. Find the work done and the heat given.
+
+> [!TIP]
+> 🧭 **Think first.** The path is a straight line through the origin. The work is the area below it.
+
+**Step 1.** $P=cV$: $W=\tfrac12c(V_2^2-V_1^2)=\tfrac12(P_2V_2-P_1V_1)=\tfrac12R\Delta T$.
+
+**Step 2.** $W=\tfrac12(8.3)(300)=1245$ J.
+
+**Step 3.** $\Delta U=\tfrac32R\Delta T=3735$ J.
+
+**✅ Answer.** $1245$ J; $4980$ J (molar heat capacity $2R$)
+
+> [!WARNING]
+> **Trap.** Using $C_P$ or $C_V$. The path is neither.
+
+</details>
+
+---
+
+<a id="a14"></a>
+### A14 · Why is there no hydrogen in our air?
+
+![A14 Why is there no hydrogen in our air?](./assets/cards/a14.webp)
+
+<details><summary>📝 Text version (copy / search)</summary>
+
+> ❓ **Question.** *(Numerical)* The escape speed from the Earth is $11.2$ km/s. At what temperature would the rms speed of (i) hydrogen, (ii) oxygen be equal to it? Why is there almost no hydrogen in the air, although the air is far colder?
+
+> [!TIP]
+> 🧭 **Think first.** $T=\dfrac{Mv^2}{3R}$. Then think of the fast tail of the distribution.
+
+**Step 1.** (i) $\dfrac{0.002(1.12\times10^4)^2}{3(8.3)}$. (ii) $16$ times as much.
+
+**Step 2.** In the high, thin and hot air a small fraction of hydrogen molecules is always fast enough. Over billions of years nearly all of it has escaped.
+
+**✅ Answer.** $1.0\times10^4$ K; $1.6\times10^5$ K
+
+> [!WARNING]
+> **Trap.** Thinking that all molecules move with the rms speed.
+
+</details>
+
+---
+
+<a id="a15"></a>
+### A15 · Hits on a wall
+
+![A15 Hits on a wall](./assets/cards/a15.webp)
+
+<details><summary>📝 Text version (copy / search)</summary>
+
+> ❓ **Question.** *(Numerical)* The number of molecules hitting $1\ \mathrm{m^2}$ of a wall per second is $\tfrac14\cdot\dfrac NV\bar v$. Find it for nitrogen ($m=4.65\times10^{-26}$ kg) at $10^5$ Pa and $300$ K.
+
+> [!TIP]
+> 🧭 **Think first.** $\dfrac NV=\dfrac{P}{k_BT}$ and $\bar v=\sqrt{\dfrac{8k_BT}{\pi m}}$.
+
+**Step 1.** $\dfrac NV=\dfrac{10^5}{4.14\times10^{-21}}=2.42\times10^{25}\ \mathrm{m^{-3}}$.
+
+**Step 2.** $\bar v=\sqrt{\dfrac{8(4.14\times10^{-21})}{\pi(4.65\times10^{-26})}}=476$ m/s.
+
+**Step 3.** $\tfrac14(2.42\times10^{25})(476)$.
+
+**✅ Answer.** $2.9\times10^{27}$ per second
+
+> [!WARNING]
+> **Trap.** Using $\tfrac12$ or $\tfrac16$. The $\tfrac14$ comes from averaging over all directions.
+
+</details>
 
 ---
 
@@ -528,4 +1184,4 @@ TEMPLATE for each entry:
 
 ---
 
-**Next:** [Practice Range →](./03-practice.md) · [Formula Recap →](./05-formula-recap.md)
+**Next:** [Practice Range →](./03-practice.md) · [Formula Sheet →](./05-formula-recap.md)
