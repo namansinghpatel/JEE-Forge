@@ -4,6 +4,8 @@
 > **Prerequisites:** [Chemical Bonding](../04-chemical-bonding/01-concepts.md) (hybridisation, resonance) and [Mole Concept](../01-mole-concept/01-concepts.md) (simplest formula)
 > **JEE weightage:** Very high. About a third of JEE Chemistry is organic, and every organic chapter of Class 11 and 12 uses these ideas.
 
+> 🌱 **New to this chapter? Start with [Learn It Step by Step](./00-learn.md).** This page is for revision.
+
 > 🖨️ **Print it in colour:** [concepts.pdf](./assets/concepts.pdf)
 
 ## 📑 Index
