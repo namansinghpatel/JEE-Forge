@@ -4,6 +4,8 @@
 > **Prerequisites:** forces and energy (Chapters 3 and 4), stress (Chapter 7)
 > **JEE weightage:** High: one or two questions in JEE Main (Bernoulli, terminal speed, surface tension), and a regular topic in Advanced.
 
+> 🌱 **New to this chapter? Start with [Learn It Step by Step](./00-learn.md).** This page is for revision.
+
 > 🖨️ **Print it in colour:** [concepts.pdf](./assets/concepts.pdf)
 
 ## 📑 Index
