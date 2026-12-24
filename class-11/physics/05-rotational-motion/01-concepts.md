@@ -4,6 +4,8 @@
 > **Prerequisites:** [Laws of Motion](../03-laws-of-motion/01-concepts.md), [Work, Energy & Power](../04-work-energy-power/01-concepts.md), vectors
 > **JEE weightage:** Very high. One of the most important mechanics chapters in Main and Advanced.
 
+> 🌱 **New to this chapter? Start with [Learn It Step by Step](./00-learn.md).** This page is for revision.
+
 > 🖨️ **Print it in colour:** [concepts.pdf](./assets/concepts.pdf)
 
 ## 📑 Index
