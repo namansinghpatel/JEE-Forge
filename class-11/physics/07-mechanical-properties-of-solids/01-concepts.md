@@ -4,6 +4,8 @@
 > **Prerequisites:** forces and torque (Chapters 3 and 5), energy of a spring (Chapter 4)
 > **JEE weightage:** Medium: about one question in JEE Main, mostly on $\Delta L=\frac{FL}{AY}$, energy or thermal stress.
 
+> 🌱 **New to this chapter? Start with [Learn It Step by Step](./00-learn.md).** This page is for revision.
+
 > 🖨️ **Print it in colour:** [concepts.pdf](./assets/concepts.pdf)
 
 ## 📑 Index
