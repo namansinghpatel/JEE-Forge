@@ -1,35 +1,47 @@
 # Notes — Thermodynamics
 
-Your personal notes for this topic. Three kinds live here:
+## ✍️ My notes
 
-- **[notes.md](./notes.md)** — the **entry point**: a plain-English quick summary of the
-  whole topic plus your running "what I learned" and "doubts" lists. Start here.
-- **Typed notes** — dated markdown files you (or Claude) write, e.g. `2026-11-21-gibbs-doubts.md`.
-- **Scanned notes** — drop a photo/scan of a handwritten note into [`scans/`](./scans/), then ask Claude to rewrite it into a clean, formatted, dated markdown note here. The original scan stays in `scans/` and is linked from the rewritten note.
+- **[notes.md](./notes.md)** — my summary, takeaways and doubts. **Start here.**
+- **My handwritten pages** — scroll down, they open right here.
 
-## Index
+<!-- MY-PAGES: one line per photo, newest last. Example:
+### 2026-12-24 · Hess's law
+![Hess's law](./my-pages/2026-12-24-hess-law-01.jpg)
+-->
 
-| Date | Note | Type |
+_No pages yet._ To add one: put the photo in `my-pages/`, named like `2026-12-24-hess-law-01.jpg`, and ask Claude to add it here.
+
+---
+
+## ⚠️ Mistakes found in the coaching sheets
+
+These sheets are useful, but please correct these points on your copy:
+
+| Sheet | It says | Correct |
 |---|---|---|
-| 2026-11-20 | [notes.md](./notes.md) — topic quick summary + takeaways | entry point |
-| — | *(add dated notes as you study…)* | — |
+| Chapter PDF, page 17, box 2 | $\Delta H = \Delta H+\Delta n_gRT$ | $\Delta H = \Delta U+\Delta n_gRT$ |
+| Chapter PDF, pages 16 and 18 | $\Delta G = -RT\ln K$, and "$\Delta G = 0$, $K = 1$ (equilibrium)" | $\Delta G^\circ = -RT\ln K$. At equilibrium $\Delta G = 0$ for **every** $K$. $K = 1$ belongs to $\Delta G^\circ = 0$ |
+| Chapter PDF, page 16, examples | $\mathrm{2H_2+O_2\to2H_2O(l)}$ is spontaneous at all $T$ | $\Delta H<0$ and $\Delta S<0$: only **below** a certain temperature |
+| Chapter PDF, page 6, adiabatic work | $w = \dfrac{P_1V_1-P_2V_2}{\gamma-1}$ | with the signs of that page: $w = \dfrac{P_2V_2-P_1V_1}{\gamma-1}$ |
+| Chapter PDF, page 9, graph | the steep line is called "smaller slope (large $C$)" and the flat line "larger slope (small $C$)" | exchange the labels. Steep line = small $C$ |
+| Chapter PDF, page 13, methane | $\Delta H_f^\circ = -890.3$ kJ/mol | this is $\Delta_cH^\circ$ (combustion). $\Delta_fH^\circ$ is $-74.8$ |
+| Chapter PDF, page 17, box 8 | endothermic: $\Delta S>0$, $\Delta G<0$; exothermic: $\Delta S<0$, $\Delta G>0$ | there is no such rule. The signs are independent |
+| Chapter PDF, page 18, box 11 | $\Delta S>0$ for spontaneous processes | $\Delta S_{total}>0$. The system alone may have $\Delta S<0$ |
+| Formula poster 2, no. 5 | adiabatic work $\dfrac{P_2V_2-P_1V_1}{1-\gamma}$ | $\dfrac{P_2V_2-P_1V_1}{\gamma-1}$ for work done **on** the gas, as on the rest of the poster |
+| Formula poster 2, no. 8 | $\Delta H_{rxn}$ − (broken over formed) | $\Delta H_{rxn} = \sum(\text{broken})-\sum(\text{formed})$ |
+
+> [!NOTE]
+> Posters 4 and 5 use the **physics** signs ($Q = \Delta U+W$, work done **by** the gas). They are correct, but do not mix them with the chemistry formula $\Delta U = q+w$. See [Deep Dive 3](../04-deep-dive.md#3-signs).
 
 ---
 
-### How to add a note
+## 📎 Coaching notes (Google Drive)
 
-**Typed:** create a file `YYYY-MM-DD-short-title.md`, write your note, add a row to the table above.
+Sign in with the Google account these files are shared with.
 
-**From a scan:**
-1. Save the image/PDF into `scans/` (any name).
-2. Tell Claude: *"revise my scanned note in notes/scans/<file> for Thermodynamics."*
-3. Claude produces `YYYY-MM-DD-<title>.md` here — cleaned up, with callouts, boxed formulas, and a link back to the scan — and adds it to the index.
-
----
-
-### Source files in `scans/`
-
-| File | What it is |
+| What | Open |
 |---|---|
-| `Class_11_CH_Thermodynamics_01.jpg` … `_05.jpg` | Your own formula sheets — thermodynamics |
-| `class_11_chem_ch05_thermodynamics.pdf` | Full chapter notes PDF (from Google Drive) |
+| Chapter notes (PDF) | [Open in Drive](https://drive.google.com/file/d/126HC4iLFa85pRHh6_gd0Nmdb-lyX9z7B/view) |
+| Same notes as pictures | [Open folder](https://drive.google.com/drive/folders/1suYmTLHfz439HF3FkwYZqefD_H3AZX3l) |
+| Formula posters 1 to 5 | [Open folder](https://drive.google.com/drive/folders/1mfoIha5Yuo0SAfdF_1pgN5MBv13FqseD) |

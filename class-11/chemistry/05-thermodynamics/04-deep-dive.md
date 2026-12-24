@@ -1,142 +1,275 @@
 # Thermodynamics — Deep Dive
 
-> The methods that make thermodynamics fast: nailing the sign convention, choosing $\Delta U$ vs $\Delta H$,
-> treating thermochemistry as algebra (Hess), the three-way spontaneity test, and the reversible/irreversible
-> work distinction. Read once you're comfortable with the [Concepts](./01-concepts.md).
+> The habits that keep the signs right, and the ideas behind the formulas. Read after the [Concepts](./01-concepts.md).
 
-<!-- RENDERING: inside math use \cdot (not ·), \Delta, \to, ^\circ. -->
-
----
+> 🖨️ **Print it in colour:** [deep-dive.pdf](./assets/deep-dive.pdf)
 
 ## 📑 Index
 
-1. [The sign convention, pinned down](#1-signs)
-2. [ΔU vs ΔH: which, and when](#2-du-dh)
-3. [Thermochemistry is algebra](#3-algebra)
-4. [The three-way spontaneity test](#4-spontaneity)
-5. [ΔG, ΔG° and the equilibrium bridge](#5-dg-k)
-6. [Reversible vs irreversible work](#6-work)
-7. [Exam traps checklist](#7-exam-traps)
+1. [Which quantity is zero?](#1-which-is-zero)
+2. [Why reversible work is the greatest](#2-reversible)
+3. [Chemistry signs and physics signs](#3-signs)
+4. [Hess's law as a map](#4-hess-map)
+5. [Combustion or formation: which way round?](#5-which-way)
+6. [Isothermal, adiabatic, free: side by side](#6-side-by-side)
+7. [Why ΔG hides the whole universe](#7-delta-g)
+8. [ΔG against T: read the graph](#8-ellingham)
+9. [Stars, planets and thermodynamics](#9-astronomy)
+10. [Exam traps checklist](#10-exam-traps)
 
-Related: [Concepts](./01-concepts.md) · [Formula Recap](./05-formula-recap.md)
+Related: [Concepts](./01-concepts.md) · [Solved Numericals](./02-solved-numericals.md) · [Formula Sheet](./05-formula-recap.md)
 
 ---
 
-<a id="1-signs"></a>
-## 1. The sign convention, pinned down
+<a id="1-which-is-zero"></a>
+## 1. Which quantity is zero?
 
-The first law $\Delta U = q + w$ only works if signs are consistent. In the **IUPAC** convention:
-- **$q > 0$:** heat flows **into** the system.
-- **$w > 0$:** work done **on** the system (compression).
-- So a gas **expanding** does work on the surroundings → $w = -P_{\text{ext}}\Delta V < 0$.
+![1. Which quantity is zero?](./assets/cards/d1.webp)
+
+<details><summary>📝 Text version (copy / search, clickable links)</summary>
+
+Find the zero first. The rest follows from $\Delta U = q+w$.
+
+| Words in the question | Zero |
+|---|---|
+| rigid vessel, bomb, constant volume | $w$ |
+| insulated, thermos, sudden, adiabatic | $q$ |
+| ideal gas at constant temperature | $\Delta U$ and $\Delta H$ |
+| cycle, returns to the start | $\Delta U$, $\Delta H$, $\Delta S$, $\Delta G$ |
+| into a vacuum | $w$ |
+| equilibrium at constant $T$, $P$ | $\Delta G$ |
+| reversible | $\Delta S_{total}$ |
+
+> [!TIP]
+> "Ideal gas, insulated, into a vacuum": three zeros at once ($q$, $w$, $\Delta U$). So $\Delta T = 0$ too.
 
 > [!WARNING]
-> Many Indian textbooks use the older form $\Delta U = q - W$ where $W$ is work done **by** the system. Both
-> are correct if used consistently — but mixing them flips a sign and ruins the answer. Decide which your
-> source uses and stick to it; this prompt uses IUPAC ($w = -P_{\text{ext}}\Delta V$).
+> At constant temperature $q$ is **not** zero. Heat must flow to keep the temperature constant.
+
+</details>
 
 ---
 
-<a id="2-du-dh"></a>
-## 2. ΔU vs ΔH: which, and when
+<a id="2-reversible"></a>
+## 2. Why reversible work is the greatest
 
-- **Constant volume** → no PV work → $q_V = \Delta U$.
-- **Constant pressure** → $q_P = \Delta H = \Delta U + \Delta(PV)$.
-- For ideal gases, $\Delta(PV) = \Delta n_g RT$, so:
-$$\Delta H = \Delta U + \Delta n_g RT.$$
+![2. Why reversible work is the greatest](./assets/cards/d2.webp)
 
-| $\Delta n_g$ | $\Delta H$ vs $\Delta U$ |
-|---|---|
-| $> 0$ | $\Delta H > \Delta U$ |
-| $= 0$ | $\Delta H = \Delta U$ |
-| $< 0$ | $\Delta H < \Delta U$ |
+<details><summary>📝 Text version (copy / search, clickable links)</summary>
 
-> [!TIP]
-> Count **only gaseous** moles for $\Delta n_g$ (solids/liquids don't contribute). Bomb-calorimeter data give
-> $\Delta U$ (constant volume); convert to $\Delta H$ with $\Delta n_g RT$ when the question wants constant-pressure heat.
+A piston carries a pile of sand. The gas lifts the sand.
 
----
+- **One step:** remove all sand at once. The gas lifts only the empty piston: little work.
+- **Two steps:** remove half, wait, remove the rest. More work.
+- **Grain by grain:** at each moment the gas lifts the heaviest load it can. This is the reversible way, with the most work.
 
-<a id="3-algebra"></a>
-## 3. Thermochemistry is algebra
+On a $P$–$V$ diagram the work is the area. Steps lie **below** the smooth curve in expansion. In compression they lie **above** it, so more work is needed.
 
-Because $H$ is a state function, thermochemical equations behave like algebraic equations:
-- **Reverse** a reaction → flip the sign of $\Delta H$.
-- **Multiply** by $n$ → multiply $\Delta H$ by $n$.
-- **Add** reactions → add their $\Delta H$ values (Hess's law).
-
-Three routes to a reaction enthalpy:
-$$\Delta_r H = \sum\Delta_f H(\text{prod}) - \sum\Delta_f H(\text{react}) \quad(\text{formation})$$
-$$\Delta_r H = \sum BE(\text{broken}) - \sum BE(\text{formed}) \quad(\text{bond enthalpy, gas phase})$$
-$$\Delta_r H = \text{sum of a Hess cycle} \quad(\text{combustion data, Born–Haber})$$
-
-> [!IMPORTANT]
-> Mind the **opposite order** in the two main rules: formation enthalpies are **products − reactants**; bond
-> enthalpies are **broken − formed**. Swapping these is the single most common thermochemistry error.
-
----
-
-<a id="4-spontaneity"></a>
-## 4. The three-way spontaneity test
-
-$\Delta G = \Delta H - T\Delta S$ compresses the second law into a system-only test:
-
-| $\Delta H$ | $\Delta S$ | Spontaneous? |
-|---|---|---|
-| $-$ | $+$ | always ($\Delta G < 0$ at all $T$) |
-| $+$ | $-$ | never |
-| $-$ | $-$ | only **below** $T = \Delta H/\Delta S$ |
-| $+$ | $+$ | only **above** $T = \Delta H/\Delta S$ |
-
-> [!TIP]
-> For the two "mixed" cases, the crossover temperature is $T = \Delta H/\Delta S$ (the point where $\Delta G =
-> 0$). "Enthalpy-favoured, entropy-opposed" reactions ($-,-$) switch off when heated; "entropy-favoured,
-> enthalpy-opposed" ($+,+$) switch on when heated (e.g. CaCO₃ decomposition).
-
----
-
-<a id="5-dg-k"></a>
-## 5. ΔG, ΔG° and the equilibrium bridge
-
-- **Standard** Gibbs energy ties to the equilibrium constant: $\Delta G^\circ = -RT\ln K = -2.303\,RT\log K$.
-- **Non-standard:** $\Delta G = \Delta G^\circ + RT\ln Q$; at equilibrium $Q = K$ and $\Delta G = 0$.
-- This connects to electrochemistry next year: $\Delta G^\circ = -nFE^\circ$.
+$$\boxed{\lvert w_{rev}\rvert>\lvert w_{irr}\rvert\ \text{(expansion)} \qquad w_{rev}<w_{irr}\ \text{(compression)}}$$
 
 > [!NOTE]
-> Sign logic: $\Delta G^\circ < 0 \Rightarrow \ln K > 0 \Rightarrow K > 1$ (products favoured). $\Delta G$ (not
-> $\Delta G^\circ$) is what's zero at equilibrium — $\Delta G^\circ$ is a fixed number for the standard
-> reaction, while $\Delta G$ varies with the actual composition through $Q$.
+> For the same change of state $\Delta U$ is the same. So the reversible way also takes in the **most** heat: $q_{rev}>q_{irr}$.
+
+</details>
 
 ---
 
-<a id="6-work"></a>
-## 6. Reversible vs irreversible work
+<a id="3-signs"></a>
+## 3. Chemistry signs and physics signs
 
-For an **ideal gas** between the same two states:
-- **Reversible isothermal:** $w = -nRT\ln(V_2/V_1)$ — the system stays in near-equilibrium, pressure matched at every step, so it does (or absorbs) the **maximum** work.
-- **Irreversible (against constant $P_{\text{ext}}$):** $w = -P_{\text{ext}}\Delta V$ — a single step against a lower pressure, so **less** work.
+![3. Chemistry signs and physics signs](./assets/cards/d3.webp)
 
-Zero-quantity shortcuts:
-- **Isothermal** ideal gas: $\Delta U = 0 \Rightarrow q = -w$.
-- **Adiabatic:** $q = 0 \Rightarrow \Delta U = w = nC_V\Delta T$.
+<details><summary>📝 Text version (copy / search, clickable links)</summary>
+
+| | Chemistry (IUPAC) | Physics |
+|---|---|---|
+| First law | $\Delta U = q+w$ | $\Delta U = Q-W$ |
+| Work means | done **on** the gas | done **by** the gas |
+| Expansion | $w<0$ | $W>0$ |
+| Formula | $w = -\int P\thinspace dV$ | $W = \int P\thinspace dV$ |
+
+Heat has the same sign in both.
+
+> [!TIP]
+> Write at the top of the page which one you use. In a chemistry paper use the left column, unless the question says "work done **by** the gas". Then give that number: it is $-w$.
+
+</details>
+
+---
+
+<a id="4-hess-map"></a>
+## 4. Hess's law as a map
+
+![4. Hess's law as a map](./assets/cards/d4.webp)
+
+<details><summary>📝 Text version (copy / search, clickable links)</summary>
+
+Think of enthalpy as height. Every substance (with its state) is a place on the map.
+
+1. Put the **reactants** at one place and the **products** at another.
+2. Draw a third place that both can reach: elements, combustion products, or free atoms.
+3. Walk from reactants to products over the third place.
+
+| Third place | You need |
+|---|---|
+| elements | enthalpies of formation |
+| $\mathrm{CO_2}$ and $\mathrm{H_2O}$ | enthalpies of combustion |
+| gas atoms | bond enthalpies |
+| gas ions | lattice enthalpy |
+
+**All formulas of this chapter with** $\Sigma$ **signs come from this one picture.**
+
+> [!TIP]
+> When equations are given, look for a substance that appears in only **one** of them. It tells you at once how to use that equation.
+
+</details>
+
+---
+
+<a id="5-which-way"></a>
+## 5. Combustion or formation: which way round?
+
+![5. Combustion or formation: which way round?](./assets/cards/d5.webp)
+
+<details><summary>📝 Text version (copy / search, clickable links)</summary>
+
+For **formation** the arrows start at the elements and go **to** the substances. You walk the reactant arrow backward, the product arrow forward: products − reactants.
+
+For **combustion** the arrows start at the substances and go to $\mathrm{CO_2}$ and $\mathrm{H_2O}$. Now the reactant arrow is forward and the product arrow backward: reactants − products.
+
+For **bonds** you first break the reactants into atoms (forward), then build the products (backward): broken − formed.
 
 > [!IMPORTANT]
-> $|w_{\text{reversible}}| > |w_{\text{irreversible}}|$ always (for expansion, reversible gives more work out;
-> for compression, reversible needs less work in). Spotting which quantity ($\Delta U$ or $q$) is **zero** —
-> isothermal vs adiabatic — turns most of these problems into one line.
+> One question decides everything: **do the arrows of my data start or end at my substances?**
+
+**Quick test:** combustion of graphite is the same reaction as formation of $\mathrm{CO_2}$: both $-393.5$. Combustion of $\mathrm{H_2}$ is the same as formation of liquid water: both $-285.8$.
+
+</details>
 
 ---
 
-<a id="7-exam-traps"></a>
-## 7. Exam traps checklist
+<a id="6-side-by-side"></a>
+## 6. Isothermal, adiabatic, free: side by side
+
+![6. Isothermal, adiabatic, free: side by side](./assets/cards/d6.webp)
+
+<details><summary>📝 Text version (copy / search, clickable links)</summary>
+
+$1$ mol of a monatomic gas starts at $300$ K, $10$ atm and expands to $1$ atm:
+
+| Way | Final $T$ | $w$ | $q$ |
+|---|---|---|---|
+| Isothermal, reversible | $300$ K | $-5.74$ kJ | $+5.74$ kJ |
+| Isothermal, against $1$ atm | $300$ K | $-2.24$ kJ | $+2.24$ kJ |
+| Adiabatic, reversible | $119$ K | $-2.25$ kJ | $0$ |
+| Adiabatic, against $1$ atm | $192$ K | $-1.35$ kJ | $0$ |
+| Free, insulated | $300$ K | $0$ | $0$ |
+
+**What to notice:**
+
+- Heat from outside helps: the isothermal gas does more work.
+- The two adiabatic ways end at **different** temperatures. A reversible and an irreversible adiabatic change can never connect the same two states.
+- On the diagram the adiabatic curve is **steeper** than the isothermal one.
 
 > [!WARNING]
-> - **Sign convention:** IUPAC $w = -P_{\text{ext}}\Delta V$; expansion → $w < 0$. Don't mix conventions.
-> - **$\Delta n_g$ counts gases only** in $\Delta H = \Delta U + \Delta n_g RT$.
-> - **Formation rule = products − reactants; bond rule = broken − formed** (opposite orders).
-> - **Element in standard state → $\Delta_f H^\circ = 0$.**
-> - **Spontaneity is $\Delta G < 0$** (system test) ⇔ $\Delta S_{\text{universe}} > 0$.
-> - **Crossover temperature** $T = \Delta H/\Delta S$ for mixed-sign reactions.
-> - **$\Delta G = 0$ at equilibrium / phase transitions** → $\Delta S = \Delta H/T$.
-> - **Reversible work is maximum;** isothermal → $\Delta U = 0$, adiabatic → $q = 0$.
-> - **Unit care:** keep $\Delta H$ (kJ) and $T\Delta S$ (J → kJ) in the same unit before subtracting.
+> Between the same starting point and the same final **pressure** the irreversible adiabatic gas ends hotter and larger.
+
+</details>
+
+---
+
+<a id="7-delta-g"></a>
+## 7. Why ΔG hides the whole universe
+
+![7. Why ΔG hides the whole universe](./assets/cards/d7.webp)
+
+<details><summary>📝 Text version (copy / search, clickable links)</summary>
+
+Start with the second law at constant $T$ and $P$:
+$$\Delta S_{total} = \Delta S_{sys}-\frac{\Delta H_{sys}}T$$
+
+Multiply by $-T$:
+$$-T\Delta S_{total} = \Delta H-T\Delta S = \Delta G$$
+
+So $\Delta G<0$ **means exactly** $\Delta S_{total}>0$. The surroundings are hidden inside $\Delta H$.
+
+- An exothermic reaction helps itself by heating the surroundings.
+- At high temperature the surroundings are already restless. The same heat adds less entropy there. So $\Delta H$ matters less and $\Delta S$ matters more.
+
+> [!IMPORTANT]
+> Low temperature: $\Delta H$ decides. High temperature: $\Delta S$ decides.
+
+</details>
+
+---
+
+<a id="8-ellingham"></a>
+## 8. ΔG against T: read the graph
+
+![8. ΔG against T: read the graph](./assets/cards/d8.webp)
+
+<details><summary>📝 Text version (copy / search, clickable links)</summary>
+
+$\Delta G = \Delta H-T\Delta S$ is a straight line (if $\Delta H$ and $\Delta S$ hardly change):
+
+- It meets the axis $T = 0$ at $\Delta H$.
+- Its slope is $-\Delta S$.
+- It crosses zero at $T = \dfrac{\Delta H}{\Delta S}$.
+
+| Line | $\Delta S$ | Example |
+|---|---|---|
+| falls | positive | $\mathrm{CaCO_3}$ breaking up |
+| rises | negative | $\mathrm{NH_3}$ formation |
+| nearly flat | about zero | $\mathrm{C+O_2\to CO_2}$ |
+
+> [!NOTE]
+> You will meet these lines again in metallurgy (Ellingham diagram). The line of $\mathrm{2C+O_2\to2CO}$ falls, because gas moles increase. This is why hot carbon can win metals from their oxides.
+
+</details>
+
+---
+
+<a id="9-astronomy"></a>
+## 9. Stars, planets and thermodynamics
+
+![9. Stars, planets and thermodynamics](./assets/cards/d9.webp)
+
+<details><summary>📝 Text version (copy / search, clickable links)</summary>
+
+**Why are there no molecules in hot stars?** For $\mathrm{H_2\to2H}$ both $\Delta H$ and $\Delta S$ are positive. Heat favours atoms. At $1$ bar the change-over is near $4400$ K. The Sun's surface ($5800$ K) holds nearly only atoms, while cool red stars show bands of molecules such as TiO.
+
+**Between the stars** it is as cold as $10$ K. There $T\Delta S$ is tiny, so even weakly bound molecules survive.
+
+**A planet's rain.** Water condenses when $\Delta G$ of the vapour → liquid change becomes negative. On Titan, at $94$ K, water is a rock and **methane** rains.
+
+**The Sun pays the bill.** Plants build ordered sugar from $\mathrm{CO_2}$ and water. The entropy of the plant falls. Sunlight makes this possible, and the total entropy still grows.
+
+> [!NOTE]
+> The second law gives time its direction. Films of falling and breaking glass look strange backwards, because the total entropy would fall. Try [P40](./03-practice.md#p40).
+
+</details>
+
+---
+
+<a id="10-exam-traps"></a>
+## 10. Exam traps checklist
+
+![10. Exam traps checklist](./assets/cards/d10.webp)
+
+<details><summary>📝 Text version (copy / search, clickable links)</summary>
+
+- [ ] $\Delta H$ in kJ, $\Delta S$ in J: change one of them.
+- [ ] $\Delta n_g$ counts **gases** only.
+- [ ] $P_{ext}$ in the work formula, not the gas pressure.
+- [ ] $PV^\gamma$ only for **reversible** adiabatic changes.
+- [ ] Constant $T$ does not mean $q = 0$.
+- [ ] Per mole of what? "$\Delta H$ for $\mathrm{2CO}$" is twice the value for one CO.
+- [ ] $\Delta_fH^\circ$ of an element: zero only in its **most stable** form.
+- [ ] $S^\circ$ of an element is **not** zero.
+- [ ] Bonds: broken − formed. Formation: products − reactants.
+- [ ] $\Delta G = 0$ at equilibrium, not $\Delta G^\circ$.
+- [ ] $\Delta S = \dfrac{\Delta H}T$ only at the equilibrium temperature.
+- [ ] Spontaneous is not the same as fast.
+
+</details>
+

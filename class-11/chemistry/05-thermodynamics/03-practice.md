@@ -1,521 +1,1112 @@
 # Thermodynamics — Practice Range
 
-> **35 problems to solve yourself**, split **Basic (10) · Medium (15) · Advanced (10)** across the first
-> law, enthalpy, thermochemistry, entropy, Gibbs energy and reversible work. Each has a **💡 Approach hint**
-> (reveal only if stuck) and a **collapsible answer**. Attempt with pen and paper first.
+> **45 problems to solve yourself**: 🟢 Basic (P1–P15) · 🟡 Medium (P16–P30, JEE Main level) · 🔴 Advanced (P31–P45, JEE Advanced pattern).
+> Use pen and paper. Open the hint only after an honest try.
+> **Print it in colour:** [practice.pdf](./assets/practice.pdf) (questions first, then hints, then solutions)
 
-<!-- RENDERING: inside math use \cdot (not ·), \Delta, \to, ^\circ. -->
+> **Convention:** chemistry signs, $\Delta U = q+w$ with $w = -P_{ext}\Delta V$. $R = 8.314$ J/(mol K), $1$ L atm $= 101.3$ J, $2.303RT = 5.71$ kJ/mol at $298$ K. Gases are ideal.
 
-> **Constants:** $R = 8.314\ \mathrm{J\,K^{-1}mol^{-1}}$; $1\ \mathrm{L\,atm} = 101.3\ \mathrm{J}$; $2.303R = 19.15\ \mathrm{J\,K^{-1}mol^{-1}}$.
+Related: [Concepts](./01-concepts.md) · [Solved Numericals](./02-solved-numericals.md) · [Formula Sheet](./05-formula-recap.md)
 
 ---
 
 ## 📑 Index
 
-- [Basic (P1–P10)](#basic)
-- [Medium (P11–P25)](#medium)
-- [Advanced (P26–P35)](#advanced)
-- [How to log your attempts](#log)
+**🟢 Basic** — [P1](#p1) Squeezing a gas · [P2](#p2) Units of work · [P3](#p3) Three systems · [P4](#p4) Cooling salt · [P5](#p5) Heating water · [P6](#p6) Counting gas moles · [P7](#p7) Zero by definition · [P8](#p8) Reverse and halve · [P9](#p9) Spirit lamp · [P10](#p10) More entropy · [P11](#p11) Always spontaneous · [P12](#p12) Boiling benzene · [P13](#p13) Ammonia from bonds · [P14](#p14) Left alone · [P15](#p15) Heating at constant volume
 
-Related: [Concepts](./01-concepts.md) · [Solved Numericals](./02-solved-numericals.md) · [Formula Recap](./05-formula-recap.md)
+**🟡 Medium (JEE Main level)** — [P16](#p16) Larger expansion · [P17](#p17) Methane at constant volume · [P18](#p18) Water gas · [P19](#p19) Formation of ethanol · [P20](#p20) Hot copper in water · [P21](#p21) Change-over temperature · [P22](#p22) From K to Gibbs energy · [P23](#p23) The O–H bond · [P24](#p24) Entropy of a reaction · [P25](#p25) Diamond into graphite · [P26](#p26) Warm neutralisation · [P27](#p27) Too hot · [P28](#p28) Limestone at 1000 K · [P29](#p29) Boiling point of mercury · [P30](#p30) Heating at constant pressure
+
+**🔴 Advanced (JEE Advanced pattern)** — [P31](#p31) Two electrons for oxygen · [P32](#p32) Fire by pressure · [P33](#p33) Triangle on the diagram · [P34](#p34) Best fuel by mass · [P35](#p35) Dissolving common salt · [P36](#p36) Adiabatic statements · [P37](#p37) Matching: signs · [P38](#p38) Warming and entropy · [P39](#p39) Hotter and larger · [P40](#p40) Hydrogen on the Sun · [P41](#p41) Coupled reactions in the body · [P42](#p42) Pushing hard · [P43](#p43) Equilibrium at another temperature · [P44](#p44) Heat flows down · [P45](#p45) The C–C bond in ethane
+
+[How to log your attempts](#log)
 
 ---
 
 <a id="basic"></a>
-## 🟢 Basic (P1–P10)
+## 🟢 Basic
 
-**P1.** A system releases $60\ \mathrm{J}$ of heat and $20\ \mathrm{J}$ of work is done on it. Find $\Delta U$.
+<a id="p1"></a>
+### P1 · Squeezing a gas
 
-<details><summary>💡 Approach hint</summary>
+![P1 Squeezing a gas](./assets/cards/p1.webp)
 
-$\Delta U = q + w$; heat released → $q$ negative.
+<details><summary>💡 Hint</summary>
+
+$w=+300$, $q=-120$.
 </details>
 
-<details><summary>✅ Answer</summary>
+<details><summary>✅ Solution</summary>
 
-$\Delta U = -60 + 20 = \mathbf{-40\ J}$.
+![P1 solution](./assets/cards/p1-solution.webp)
 </details>
 
----
+<details><summary>📝 Text version (question and solution)</summary>
 
-**P2.** A gas expands $5\ \mathrm{L}$ against $2\ \mathrm{atm}$. Find the work (L·atm).
+**Question.** $300$ J of work is done on a gas while it gives $120$ J of heat to the surroundings. Find $\Delta U$.
 
-<details><summary>💡 Approach hint</summary>
-
-$w = -P_{\text{ext}}\Delta V$.
-</details>
-
-<details><summary>✅ Answer</summary>
-
-$-2(5) = \mathbf{-10\ L\,atm}$.
+**Solution.** $\mathbf{+180\ J}$
 </details>
 
 ---
 
-**P3.** Convert $-10\ \mathrm{L\,atm}$ to joules.
+<a id="p2"></a>
+### P2 · Units of work
 
-<details><summary>💡 Approach hint</summary>
+![P2 Units of work](./assets/cards/p2.webp)
 
-$\times 101.3$.
+<details><summary>💡 Hint</summary>
+
+$1$ L atm $=101.3$ J.
 </details>
 
-<details><summary>✅ Answer</summary>
+<details><summary>✅ Solution</summary>
 
-$\mathbf{-1013\ J}$.
+![P2 solution](./assets/cards/p2-solution.webp)
 </details>
 
----
+<details><summary>📝 Text version (question and solution)</summary>
 
-**P4.** For a reaction $\Delta n_g = +1$ at $300\ \mathrm{K}$, $\Delta U = 50\ \mathrm{kJ}$. Find $\Delta H$.
+**Question.** Change $2$ L atm into joule.
 
-<details><summary>💡 Approach hint</summary>
-
-$\Delta H = \Delta U + \Delta n_g RT$.
-</details>
-
-<details><summary>✅ Answer</summary>
-
-$50 + (1)(8.314\times10^{-3})(300) = 50 + 2.49 = \mathbf{52.5\ kJ}$.
+**Solution.** $\mathbf{203\ J}$
 </details>
 
 ---
 
-**P5.** Classify: $\Delta H = -200\ \mathrm{kJ}$.
+<a id="p3"></a>
+### P3 · Three systems
 
-<details><summary>💡 Approach hint</summary>
+![P3 Three systems](./assets/cards/p3.webp)
 
-Sign of $\Delta H$.
+<details><summary>💡 Hint</summary>
+
+Can matter leave? Can heat leave?
 </details>
 
-<details><summary>✅ Answer</summary>
+<details><summary>✅ Solution</summary>
 
-**Exothermic.**
+![P3 solution](./assets/cards/p3-solution.webp)
 </details>
 
----
+<details><summary>📝 Text version (question and solution)</summary>
 
-**P6.** Heat to raise $100\ \mathrm{g}$ water by $20\ \mathrm{K}$ ($c = 4.18$).
+**Question.** Which kind of system is (i) hot tea in an open cup, (ii) tea in a closed metal bottle, (iii) tea in a perfect thermos flask?
 
-<details><summary>💡 Approach hint</summary>
-
-$q = mc\Delta T$.
-</details>
-
-<details><summary>✅ Answer</summary>
-
-$100(4.18)(20) = \mathbf{8360\ J}$.
+**Solution.** (i) **open** (ii) **closed** (iii) **isolated**
 </details>
 
 ---
 
-**P7.** Is $\Delta H > 0$, $\Delta S < 0$ ever spontaneous?
+<a id="p4"></a>
+### P4 · Cooling salt
 
-<details><summary>💡 Approach hint</summary>
+![P4 Cooling salt](./assets/cards/p4.webp)
 
-$\Delta G = \Delta H - T\Delta S$.
+<details><summary>💡 Hint</summary>
+
+The process takes heat from the water.
 </details>
 
-<details><summary>✅ Answer</summary>
+<details><summary>✅ Solution</summary>
 
-**No** — $\Delta G > 0$ at all $T$.
+![P4 solution](./assets/cards/p4-solution.webp)
 </details>
 
----
+<details><summary>📝 Text version (question and solution)</summary>
 
-**P8.** $\Delta_f H^\circ$ of graphite?
+**Question.** Water becomes cold when $\mathrm{NH_4Cl}$ dissolves in it. What is the sign of $\Delta H$?
 
-<details><summary>💡 Approach hint</summary>
-
-Standard-state element.
-</details>
-
-<details><summary>✅ Answer</summary>
-
-**0.**
+**Solution.** **Positive** (endothermic)
 </details>
 
 ---
 
-**P9.** For an ideal gas isothermal process, what is $\Delta U$?
+<a id="p5"></a>
+### P5 · Heating water
 
-<details><summary>💡 Approach hint</summary>
+![P5 Heating water](./assets/cards/p5.webp)
 
-$U$ depends only on $T$.
+<details><summary>💡 Hint</summary>
+
+$q=mc\Delta T$.
 </details>
 
-<details><summary>✅ Answer</summary>
+<details><summary>✅ Solution</summary>
 
-$\mathbf{0}$.
+![P5 solution](./assets/cards/p5-solution.webp)
+</details>
+
+<details><summary>📝 Text version (question and solution)</summary>
+
+**Question.** How much heat warms $100$ g of water from $25$ °C to $35$ °C? ($4.184$ J/(g K))
+
+**Solution.** $\mathbf{4.18\ kJ}$
 </details>
 
 ---
 
-**P10.** At constant volume, heat absorbed equals which state-function change?
+<a id="p6"></a>
+### P6 · Counting gas moles
 
-<details><summary>💡 Approach hint</summary>
+![P6 Counting gas moles](./assets/cards/p6.webp)
 
-$q_V = ?$
+<details><summary>💡 Hint</summary>
+
+Only gases.
 </details>
 
-<details><summary>✅ Answer</summary>
+<details><summary>✅ Solution</summary>
 
-$\Delta U$.
+![P6 solution](./assets/cards/p6-solution.webp)
+</details>
+
+<details><summary>📝 Text version (question and solution)</summary>
+
+**Question.** Find $\Delta n_g$ for (i) $\mathrm{2CO(g)+O_2(g)\to2CO_2(g)}$ (ii) $\mathrm{C(s)+O_2(g)\to CO_2(g)}$ (iii) $\mathrm{CaCO_3(s)\to CaO(s)+CO_2(g)}$.
+
+**Solution.** $\mathbf{-1,\ 0,\ +1}$
+</details>
+
+---
+
+<a id="p7"></a>
+### P7 · Zero by definition
+
+![P7 Zero by definition](./assets/cards/p7.webp)
+
+<details><summary>💡 Hint</summary>
+
+The element in its most stable form at $1$ bar.
+</details>
+
+<details><summary>✅ Solution</summary>
+
+![P7 solution](./assets/cards/p7-solution.webp)
+</details>
+
+<details><summary>📝 Text version (question and solution)</summary>
+
+**Question.** For which of these is $\Delta_fH^\circ=0$: $\mathrm{O_3(g)}$, $\mathrm{O_2(g)}$, diamond, graphite, $\mathrm{Br_2(l)}$?
+
+**Solution.** $\mathbf{O_2(g)}$, **graphite**, $\mathbf{Br_2(l)}$
+</details>
+
+---
+
+<a id="p8"></a>
+### P8 · Reverse and halve
+
+![P8 Reverse and halve](./assets/cards/p8.webp)
+
+<details><summary>💡 Hint</summary>
+
+Reverse the sign, divide by $2$.
+</details>
+
+<details><summary>✅ Solution</summary>
+
+![P8 solution](./assets/cards/p8-solution.webp)
+</details>
+
+<details><summary>📝 Text version (question and solution)</summary>
+
+**Question.** $\mathrm{N_2+3H_2\to2NH_3}$ has $\Delta H=-92.2$ kJ. Find $\Delta H$ for splitting **one** mole of ammonia into the elements.
+
+**Solution.** $\mathbf{+46.1\ kJ}$
+</details>
+
+---
+
+<a id="p9"></a>
+### P9 · Spirit lamp
+
+![P9 Spirit lamp](./assets/cards/p9.webp)
+
+<details><summary>💡 Hint</summary>
+
+$0.1$ mol.
+</details>
+
+<details><summary>✅ Solution</summary>
+
+![P9 solution](./assets/cards/p9-solution.webp)
+</details>
+
+<details><summary>📝 Text version (question and solution)</summary>
+
+**Question.** How much heat is given out when $4.6$ g of ethanol burns? ($\Delta_cH=-1367$ kJ/mol, $M=46$)
+
+**Solution.** $\mathbf{136.7\ kJ}$
+</details>
+
+---
+
+<a id="p10"></a>
+### P10 · More entropy
+
+![P10 More entropy](./assets/cards/p10.webp)
+
+<details><summary>💡 Hint</summary>
+
+Where can the molecules move more freely?
+</details>
+
+<details><summary>✅ Solution</summary>
+
+![P10 solution](./assets/cards/p10-solution.webp)
+</details>
+
+<details><summary>📝 Text version (question and solution)</summary>
+
+**Question.** Which has the larger entropy: $1$ mol of liquid water or $1$ mol of steam at $373$ K?
+
+**Solution.** **Steam**, by $109$ J/K
+</details>
+
+---
+
+<a id="p11"></a>
+### P11 · Always spontaneous
+
+![P11 Always spontaneous](./assets/cards/p11.webp)
+
+<details><summary>💡 Hint</summary>
+
+Both terms are negative.
+</details>
+
+<details><summary>✅ Solution</summary>
+
+![P11 solution](./assets/cards/p11-solution.webp)
+</details>
+
+<details><summary>📝 Text version (question and solution)</summary>
+
+**Question.** A reaction has $\Delta H=-50$ kJ and $\Delta S=+100$ J/K. Find $\Delta G$ at $298$ K. Is there a temperature where it stops?
+
+**Solution.** $-50-29.8=\mathbf{-79.8\ kJ}$; no, it is spontaneous at every temperature
+</details>
+
+---
+
+<a id="p12"></a>
+### P12 · Boiling benzene
+
+![P12 Boiling benzene](./assets/cards/p12.webp)
+
+<details><summary>💡 Hint</summary>
+
+$\dfrac{\Delta H}T$.
+</details>
+
+<details><summary>✅ Solution</summary>
+
+![P12 solution](./assets/cards/p12-solution.webp)
+</details>
+
+<details><summary>📝 Text version (question and solution)</summary>
+
+**Question.** Benzene boils at $353$ K with $\Delta H=30.8$ kJ/mol. Find $\Delta S$.
+
+**Solution.** $\mathbf{87.3\ J/(K\thinspace mol)}$
+</details>
+
+---
+
+<a id="p13"></a>
+### P13 · Ammonia from bonds
+
+![P13 Ammonia from bonds](./assets/cards/p13.webp)
+
+<details><summary>💡 Hint</summary>
+
+$6$ N–H bonds are formed.
+</details>
+
+<details><summary>✅ Solution</summary>
+
+![P13 solution](./assets/cards/p13-solution.webp)
+</details>
+
+<details><summary>📝 Text version (question and solution)</summary>
+
+**Question.** Estimate $\Delta H$ for $\mathrm{N_2+3H_2\to2NH_3}$. (N≡N $945$, H–H $436$, N–H $391$ kJ/mol)
+
+**Solution.** $945+1308-2346=\mathbf{-93\ kJ}$
+</details>
+
+---
+
+<a id="p14"></a>
+### P14 · Left alone
+
+![P14 Left alone](./assets/cards/p14.webp)
+
+<details><summary>💡 Hint</summary>
+
+No heat, no work.
+</details>
+
+<details><summary>✅ Solution</summary>
+
+![P14 solution](./assets/cards/p14-solution.webp)
+</details>
+
+<details><summary>📝 Text version (question and solution)</summary>
+
+**Question.** Something happens by itself in an isolated system. What are $\Delta U$ and the sign of $\Delta S$?
+
+**Solution.** $\Delta U=\mathbf0$, $\Delta S$ **positive**
+</details>
+
+---
+
+<a id="p15"></a>
+### P15 · Heating at constant volume
+
+![P15 Heating at constant volume](./assets/cards/p15.webp)
+
+<details><summary>💡 Hint</summary>
+
+$q=nC_V\Delta T$ with $C_V=\tfrac32R$.
+</details>
+
+<details><summary>✅ Solution</summary>
+
+![P15 solution](./assets/cards/p15-solution.webp)
+</details>
+
+<details><summary>📝 Text version (question and solution)</summary>
+
+**Question.** $2$ mol of a monatomic ideal gas is heated by $50$ K at constant volume. Find $q$.
+
+**Solution.** $\mathbf{1.25\ kJ}$
 </details>
 
 ---
 
 <a id="medium"></a>
-## 🟡 Medium (P11–P25)
+## 🟡 Medium (JEE Main level)
 
-**P11.** For $2\text{CO} + \text{O}_2 \to 2\text{CO}_2$, find $\Delta n_g$ and whether $\Delta H$ is greater or less than $\Delta U$.
+<a id="p16"></a>
+### P16 · Larger expansion
 
-<details><summary>💡 Approach hint</summary>
+![P16 Larger expansion](./assets/cards/p16.webp)
 
-$\Delta n_g = $ gas products − reactants.
+<details><summary>💡 Hint</summary>
+
+$-2.303nRT\log\dfrac{V_2}{V_1}$.
 </details>
 
-<details><summary>✅ Answer</summary>
+<details><summary>✅ Solution</summary>
 
-$\Delta n_g = 2 - 3 = -1$; $\Delta H < \Delta U$.
+![P16 solution](./assets/cards/p16-solution.webp)
+</details>
+
+<details><summary>📝 Text version (question and solution)</summary>
+
+**Question.** $5$ mol of an ideal gas expand reversibly at $298$ K from $1$ L to $10$ L. Find the work.
+
+**Solution.** $\mathbf{-28.5\ kJ}$
 </details>
 
 ---
 
-**P12.** Using $\Delta_f H^\circ$: CO₂ $=-393.5$, H₂O(l) $=-285.8$, C₂H₅OH(l) $=-277.7$; find $\Delta_c H$ of ethanol ($\text{C}_2\text{H}_5\text{OH} + 3\text{O}_2 \to 2\text{CO}_2 + 3\text{H}_2\text{O}$).
+<a id="p17"></a>
+### P17 · Methane at constant volume
 
-<details><summary>💡 Approach hint</summary>
+![P17 Methane at constant volume](./assets/cards/p17.webp)
+
+<details><summary>💡 Hint</summary>
+
+$\Delta n_g=1-3$.
+</details>
+
+<details><summary>✅ Solution</summary>
+
+![P17 solution](./assets/cards/p17-solution.webp)
+</details>
+
+<details><summary>📝 Text version (question and solution)</summary>
+
+**Question.** The combustion of methane to liquid water has $\Delta H=-890.3$ kJ/mol at $298$ K. Find $\Delta U$.
+
+**Solution.** $-890.3+4.96=\mathbf{-885.3\ kJ/mol}$
+</details>
+
+---
+
+<a id="p18"></a>
+### P18 · Water gas
+
+![P18 Water gas](./assets/cards/p18.webp)
+
+<details><summary>💡 Hint</summary>
 
 Products − reactants.
 </details>
 
-<details><summary>✅ Answer</summary>
+<details><summary>✅ Solution</summary>
 
-$[2(-393.5) + 3(-285.8)] - (-277.7) = (-787 - 857.4) + 277.7 = \mathbf{-1366.7\ kJ/mol}$.
+![P18 solution](./assets/cards/p18-solution.webp)
+</details>
+
+<details><summary>📝 Text version (question and solution)</summary>
+
+**Question.** Find $\Delta H$ for $\mathrm{C(s)+H_2O(g)\to CO(g)+H_2(g)}$. ($\Delta_fH$: $\mathrm{H_2O(g)}$ $-241.8$, CO $-110.5$)
+
+**Solution.** $\mathbf{+131.3\ kJ}$
 </details>
 
 ---
 
-**P13.** Given C+O₂→CO₂ ($-393.5$) and H₂+½O₂→H₂O ($-285.8$) and C+2H₂+... — use Hess: find $\Delta_f H$ of CH₄ given $\Delta_c H(\text{CH}_4) = -890.3$.
+<a id="p19"></a>
+### P19 · Formation of ethanol
 
-<details><summary>💡 Approach hint</summary>
+![P19 Formation of ethanol](./assets/cards/p19.webp)
 
-$\Delta_f(\text{CH}_4) = \Delta_f(\text{CO}_2) + 2\Delta_f(\text{H}_2\text{O}) - \Delta_c(\text{CH}_4)$.
+<details><summary>💡 Hint</summary>
+
+$\mathrm{C_2H_5OH+3O_2\to2CO_2+3H_2O}$.
 </details>
 
-<details><summary>✅ Answer</summary>
+<details><summary>✅ Solution</summary>
 
-$-393.5 + 2(-285.8) - (-890.3) = -965.1 + 890.3 = \mathbf{-74.8\ kJ/mol}$.
+![P19 solution](./assets/cards/p19-solution.webp)
 </details>
 
----
+<details><summary>📝 Text version (question and solution)</summary>
 
-**P14.** A reaction has $\Delta H = +50\ \mathrm{kJ}$ at $250\ \mathrm{K}$. Find $\Delta S_{\text{surr}}$.
+**Question.** $\Delta_cH$ of ethanol is $-1367$ kJ/mol. Find its $\Delta_fH$. ($\mathrm{CO_2}$ $-393.5$, $\mathrm{H_2O(l)}$ $-285.8$)
 
-<details><summary>💡 Approach hint</summary>
-
-$-\Delta H/T$.
-</details>
-
-<details><summary>✅ Answer</summary>
-
-$-50000/250 = \mathbf{-200\ J/K}$.
+**Solution.** $-787.0-857.4+1367=\mathbf{-277.4\ kJ/mol}$
 </details>
 
 ---
 
-**P15.** $\Delta H = -80\ \mathrm{kJ}$, $\Delta S = -100\ \mathrm{J/K}$. Find $\Delta G$ at $300\ \mathrm{K}$.
+<a id="p20"></a>
+### P20 · Hot copper in water
 
-<details><summary>💡 Approach hint</summary>
+![P20 Hot copper in water](./assets/cards/p20.webp)
 
-$\Delta G = \Delta H - T\Delta S$.
+<details><summary>💡 Hint</summary>
+
+Heat lost = heat gained.
 </details>
 
-<details><summary>✅ Answer</summary>
+<details><summary>✅ Solution</summary>
 
-$-80 - 300(-0.1) = -80 + 30 = \mathbf{-50\ kJ}$ (spontaneous).
+![P20 solution](./assets/cards/p20-solution.webp)
 </details>
 
----
+<details><summary>📝 Text version (question and solution)</summary>
 
-**P16.** For the above, find the crossover temperature.
+**Question.** $100$ g of copper at $100$ °C is dropped into $100$ g of water at $20$ °C. Find the final temperature. ($c$: Cu $0.385$, water $4.184$ J/(g K))
 
-<details><summary>💡 Approach hint</summary>
-
-$T = \Delta H/\Delta S$.
-</details>
-
-<details><summary>✅ Answer</summary>
-
-$-80000/-100 = \mathbf{800\ K}$ (spontaneous below this).
+**Solution.** $38.5(100-T)=418.4(T-20) \Rightarrow \mathbf{26.7}$ °C
 </details>
 
 ---
 
-**P17.** Heat of neutralisation is $-57.1\ \mathrm{kJ/mol}$. Heat released forming $0.25\ \mathrm{mol}$ water?
+<a id="p21"></a>
+### P21 · Change-over temperature
 
-<details><summary>💡 Approach hint</summary>
+![P21 Change-over temperature](./assets/cards/p21.webp)
 
-$\propto$ moles water.
+<details><summary>💡 Hint</summary>
+
+$\Delta G=0$ first.
 </details>
 
-<details><summary>✅ Answer</summary>
+<details><summary>✅ Solution</summary>
 
-$0.25 \times 57.1 = \mathbf{14.3\ kJ}$.
+![P21 solution](./assets/cards/p21-solution.webp)
 </details>
 
----
+<details><summary>📝 Text version (question and solution)</summary>
 
-**P18.** $\Delta S_{\text{sys}} = +120\ \mathrm{J/K}$, $\Delta S_{\text{surr}} = -80\ \mathrm{J/K}$. Spontaneous?
+**Question.** A reaction has $\Delta H=+30$ kJ and $\Delta S=+100$ J/K. When is it spontaneous?
 
-<details><summary>💡 Approach hint</summary>
-
-$\Delta S_{\text{univ}} > 0$?
-</details>
-
-<details><summary>✅ Answer</summary>
-
-$+40\ \mathrm{J/K} > 0$ → **yes**.
+**Solution.** Above $\mathbf{300\ K}$
 </details>
 
 ---
 
-**P19.** One mole ideal gas heated at constant $P$, $300\to350\ \mathrm{K}$, $C_P = \tfrac72 R$. Find $\Delta H$.
+<a id="p22"></a>
+### P22 · From K to Gibbs energy
 
-<details><summary>💡 Approach hint</summary>
+![P22 From K to Gibbs energy](./assets/cards/p22.webp)
 
-$\Delta H = nC_P\Delta T$.
+<details><summary>💡 Hint</summary>
+
+$-5.71\times\log K$ kJ.
 </details>
 
-<details><summary>✅ Answer</summary>
+<details><summary>✅ Solution</summary>
 
-$\tfrac72(8.314)(50) = \mathbf{1455\ J}$.
+![P22 solution](./assets/cards/p22-solution.webp)
 </details>
 
----
+<details><summary>📝 Text version (question and solution)</summary>
 
-**P20.** For $K = 100$ at $300\ \mathrm{K}$, find $\Delta G^\circ$.
+**Question.** A reaction has $K=10^5$ at $298$ K. Find $\Delta G^\circ$.
 
-<details><summary>💡 Approach hint</summary>
-
-$\Delta G^\circ = -2.303RT\log K$.
-</details>
-
-<details><summary>✅ Answer</summary>
-
-$-2.303(8.314)(300)(2) = \mathbf{-11.5\ kJ/mol}$.
+**Solution.** $\mathbf{-28.5\ kJ/mol}$
 </details>
 
 ---
 
-**P21.** At $373\ \mathrm{K}$, $\Delta_{vap}H$ of water $= 40.7\ \mathrm{kJ/mol}$. Find $\Delta S_{vap}$.
+<a id="p23"></a>
+### P23 · The O–H bond
 
-<details><summary>💡 Approach hint</summary>
+![P23 The O–H bond](./assets/cards/p23.webp)
 
-$\Delta S = \Delta H/T$ (equilibrium transition).
+<details><summary>💡 Hint</summary>
+
+$\mathrm{H_2O(g)\to2H+O}$ through the elements.
 </details>
 
-<details><summary>✅ Answer</summary>
+<details><summary>✅ Solution</summary>
 
-$40700/373 = \mathbf{109\ J\,K^{-1}mol^{-1}}$ (Trouton's rule).
+![P23 solution](./assets/cards/p23-solution.webp)
 </details>
 
----
+<details><summary>📝 Text version (question and solution)</summary>
 
-**P22.** A reaction at constant volume releases $100\ \mathrm{kJ}$. What is $\Delta U$?
+**Question.** Find the average O–H bond enthalpy in water vapour. ($\Delta_fH$ $-241.8$; H–H $436$; O=O $498$ kJ/mol)
 
-<details><summary>💡 Approach hint</summary>
-
-$q_V = \Delta U$.
-</details>
-
-<details><summary>✅ Answer</summary>
-
-$\mathbf{-100\ kJ}$.
+**Solution.** $\dfrac{241.8+436+249}2=\mathbf{463\ kJ/mol}$
 </details>
 
 ---
 
-**P23.** $\Delta H = +100\ \mathrm{kJ}$, $\Delta S = +250\ \mathrm{J/K}$. Spontaneous at $298\ \mathrm{K}$?
+<a id="p24"></a>
+### P24 · Entropy of a reaction
 
-<details><summary>💡 Approach hint</summary>
+![P24 Entropy of a reaction](./assets/cards/p24.webp)
 
-Compare $T$ with $\Delta H/\Delta S$.
+<details><summary>💡 Hint</summary>
+
+Elements do **not** have $S^\circ=0$.
 </details>
 
-<details><summary>✅ Answer</summary>
+<details><summary>✅ Solution</summary>
 
-Crossover $T = 400\ \mathrm{K}$; at 298 K < 400 K → **not spontaneous**.
+![P24 solution](./assets/cards/p24-solution.webp)
 </details>
 
----
+<details><summary>📝 Text version (question and solution)</summary>
 
-**P24.** One mole ideal gas, constant $V$, $300\to400\ \mathrm{K}$, $C_V = \tfrac52 R$. Find $\Delta U$.
+**Question.** Find $\Delta S^\circ$ for $\mathrm{N_2+3H_2\to2NH_3}$. ($S^\circ$ in J/(K mol): $\mathrm{N_2}$ $191.6$, $\mathrm{H_2}$ $130.7$, $\mathrm{NH_3}$ $192.5$)
 
-<details><summary>💡 Approach hint</summary>
-
-$\Delta U = nC_V\Delta T$.
-</details>
-
-<details><summary>✅ Answer</summary>
-
-$\tfrac52(8.314)(100) = \mathbf{2079\ J}$.
+**Solution.** $385.0-191.6-392.1=\mathbf{-198.7\ J/K}$
 </details>
 
 ---
 
-**P25.** $\Delta G^\circ = 0$ for a reaction. What is $K$?
+<a id="p25"></a>
+### P25 · Diamond into graphite
 
-<details><summary>💡 Approach hint</summary>
+![P25 Diamond into graphite](./assets/cards/p25.webp)
 
-$\Delta G^\circ = -RT\ln K$.
+<details><summary>💡 Hint</summary>
+
+Reactant − product, for combustion data.
 </details>
 
-<details><summary>✅ Answer</summary>
+<details><summary>✅ Solution</summary>
 
-$K = \mathbf{1}$.
+![P25 solution](./assets/cards/p25-solution.webp)
+</details>
+
+<details><summary>📝 Text version (question and solution)</summary>
+
+**Question.** Enthalpies of combustion: diamond $-395.4$, graphite $-393.5$ kJ/mol. Find $\Delta H$ for diamond → graphite.
+
+**Solution.** $\mathbf{-1.9\ kJ/mol}$: graphite is more stable
+</details>
+
+---
+
+<a id="p26"></a>
+### P26 · Warm neutralisation
+
+![P26 Warm neutralisation](./assets/cards/p26.webp)
+
+<details><summary>💡 Hint</summary>
+
+$5.71$ kJ is given out.
+</details>
+
+<details><summary>✅ Solution</summary>
+
+![P26 solution](./assets/cards/p26-solution.webp)
+</details>
+
+<details><summary>📝 Text version (question and solution)</summary>
+
+**Question.** $100$ mL of $1$ M HCl and $100$ mL of $1$ M NaOH, both at the same temperature, are mixed. By how much does the temperature rise? (Treat the solution as $200$ g of water.)
+
+**Solution.** $\dfrac{5710}{200\times4.184}=\mathbf{6.8\ K}$
+</details>
+
+---
+
+<a id="p27"></a>
+### P27 · Too hot
+
+![P27 Too hot](./assets/cards/p27.webp)
+
+<details><summary>💡 Hint</summary>
+
+Entropy works against it. Heat helps entropy.
+</details>
+
+<details><summary>✅ Solution</summary>
+
+![P27 solution](./assets/cards/p27-solution.webp)
+</details>
+
+<details><summary>📝 Text version (question and solution)</summary>
+
+**Question.** A reaction has $\Delta H=-100$ kJ and $\Delta S=-200$ J/K. When is it spontaneous?
+
+**Solution.** Below $\mathbf{500\ K}$
+</details>
+
+---
+
+<a id="p28"></a>
+### P28 · Limestone at 1000 K
+
+![P28 Limestone at 1000 K](./assets/cards/p28.webp)
+
+<details><summary>💡 Hint</summary>
+
+$\Delta H-T\Delta S$.
+</details>
+
+<details><summary>✅ Solution</summary>
+
+![P28 solution](./assets/cards/p28-solution.webp)
+</details>
+
+<details><summary>📝 Text version (question and solution)</summary>
+
+**Question.** Find $\Delta G$ at $1000$ K for the reaction of M9 ($\Delta H=178.3$ kJ, $\Delta S=160.5$ J/K).
+
+**Solution.** $\mathbf{+17.8\ kJ}$: not yet spontaneous at $1$ bar
+</details>
+
+---
+
+<a id="p29"></a>
+### P29 · Boiling point of mercury
+
+![P29 Boiling point of mercury](./assets/cards/p29.webp)
+
+<details><summary>💡 Hint</summary>
+
+$T=\dfrac{\Delta H}{\Delta S}$.
+</details>
+
+<details><summary>✅ Solution</summary>
+
+![P29 solution](./assets/cards/p29-solution.webp)
+</details>
+
+<details><summary>📝 Text version (question and solution)</summary>
+
+**Question.** For the boiling of mercury $\Delta H=59.1$ kJ/mol and $\Delta S=94$ J/(K mol). Find the boiling point.
+
+**Solution.** $\mathbf{629\ K}$
+</details>
+
+---
+
+<a id="p30"></a>
+### P30 · Heating at constant pressure
+
+![P30 Heating at constant pressure](./assets/cards/p30.webp)
+
+<details><summary>💡 Hint</summary>
+
+$C_P=\tfrac72R$. $w=-nR\Delta T$.
+</details>
+
+<details><summary>✅ Solution</summary>
+
+![P30 solution](./assets/cards/p30-solution.webp)
+</details>
+
+<details><summary>📝 Text version (question and solution)</summary>
+
+**Question.** $1$ mol of a diatomic ideal gas (no vibration) is heated by $100$ K at constant pressure. Find $q$, $w$ and $\Delta U$.
+
+**Solution.** $\mathbf{+2.91}$, $\mathbf{-0.83}$, $\mathbf{+2.08\ kJ}$
 </details>
 
 ---
 
 <a id="advanced"></a>
-## 🔴 Advanced (P26–P35)
+## 🔴 Advanced (JEE Advanced pattern)
 
-**P26.** Estimate $\Delta H$ for $\text{CH}_4 + \text{Cl}_2 \to \text{CH}_3\text{Cl} + \text{HCl}$. Bonds (kJ/mol): C–H $=413$, Cl–Cl $=242$, C–Cl $=328$, H–Cl $=431$.
+<a id="p31"></a>
+### P31 · Two electrons for oxygen
 
-<details><summary>💡 Approach hint</summary>
+![P31 Two electrons for oxygen](./assets/cards/p31.webp)
 
-Broken − formed (only the bonds that change).
+<details><summary>💡 Hint</summary>
+
+One unknown in the Born–Haber sum.
 </details>
 
-<details><summary>✅ Answer</summary>
+<details><summary>✅ Solution</summary>
 
-Broken: C–H(413)+Cl–Cl(242)=655; formed: C–Cl(328)+H–Cl(431)=759; $\Delta H = 655-759 = \mathbf{-104\ kJ/mol}$.
+![P31 solution](./assets/cards/p31-solution.webp)
 </details>
 
----
+<details><summary>📝 Text version (question and solution)</summary>
 
-**P27.** One mole ideal gas expands reversibly isothermally at $300\ \mathrm{K}$, $V_1\to 2V_1$. Find $w$.
+**Question.** *(Numerical)* Find the enthalpy for $\mathrm{O(g)+2e^-\to O^{2-}(g)}$ from the cycle of MgO. (kJ/mol: $\Delta_fH$ $-601.7$; sublimation of Mg $147.7$; first and second ionisation together $2188.4$; $\mathrm{O_2\to2O}$ $498$; lattice enthalpy $3795$)
 
-<details><summary>💡 Approach hint</summary>
-
-$w = -2.303nRT\log(V_2/V_1)$.
-</details>
-
-<details><summary>✅ Answer</summary>
-
-$-2.303(8.314)(300)\log 2 = -5744(0.301) = \mathbf{-1729\ J}$.
+**Solution.** $-601.7=147.7+2188.4+249+x-3795 \Rightarrow x=\mathbf{+608\ kJ/mol}$
 </details>
 
 ---
 
-**P28.** $\Delta H = +60\ \mathrm{kJ}$, $\Delta S = +150\ \mathrm{J/K}$. Above what $T$ is it spontaneous?
+<a id="p32"></a>
+### P32 · Fire by pressure
 
-<details><summary>💡 Approach hint</summary>
+![P32 Fire by pressure](./assets/cards/p32.webp)
 
-$T = \Delta H/\Delta S$.
+<details><summary>💡 Hint</summary>
+
+$TV^{0.4}$ is constant. $32=2^5$.
 </details>
 
-<details><summary>✅ Answer</summary>
+<details><summary>✅ Solution</summary>
 
-$60000/150 = \mathbf{400\ K}$ (spontaneous above).
+![P32 solution](./assets/cards/p32-solution.webp)
 </details>
 
----
+<details><summary>📝 Text version (question and solution)</summary>
 
-**P29.** $\Delta G^\circ = -23\ \mathrm{kJ/mol}$ at $298\ \mathrm{K}$. Find $K$.
+**Question.** *(Numerical)* Air ($\gamma=1.4$) at $300$ K is compressed quickly but smoothly to $\dfrac1{32}$ of its volume, without loss of heat. Find the temperature.
 
-<details><summary>💡 Approach hint</summary>
-
-$\log K = -\Delta G^\circ/(2.303RT)$.
-</details>
-
-<details><summary>✅ Answer</summary>
-
-$\log K = 23000/5706 \approx 4.03$; $K \approx \mathbf{10^4}$.
+**Solution.** $300\times32^{0.4}=300\times4=\mathbf{1200\ K}$. A diesel engine uses this.
 </details>
 
 ---
 
-**P30.** Ideal gas expands adiabatically reversibly, $n=2$, $C_V=\tfrac32 R$, $T: 500\to350\ \mathrm{K}$. Find $w$.
+<a id="p33"></a>
+### P33 · Triangle on the diagram
 
-<details><summary>💡 Approach hint</summary>
+![P33 Triangle on the diagram](./assets/cards/p33.webp)
 
-Adiabatic: $q=0$, $w=\Delta U = nC_V\Delta T$.
+<details><summary>💡 Hint</summary>
+
+Area of a triangle. Which direction?
 </details>
 
-<details><summary>✅ Answer</summary>
+<details><summary>✅ Solution</summary>
 
-$2(\tfrac32)(8.314)(-150) = 3(8.314)(-150) = \mathbf{-3741\ J}$.
+![P33 solution](./assets/cards/p33-solution.webp)
 </details>
 
----
+<details><summary>📝 Text version (question and solution)</summary>
 
-**P31.** Born–Haber: $\Delta_f H(\text{KCl}) = -437$, sub(K)$=+89$, ½D(Cl₂)$=+121$, IE(K)$=+419$, $\Delta_{eg}(\text{Cl})=-349$. Find lattice enthalpy.
+**Question.** *(Numerical)* A gas goes ($1$ atm, $1$ L) → ($4$ atm, $1$ L) → in a straight line to ($1$ atm, $4$ L) → back to the start. Find the net work in joule.
 
-<details><summary>💡 Approach hint</summary>
-
-$\Delta_f H = \text{sub} + \tfrac12 D + IE + \Delta_{eg} + U$.
-</details>
-
-<details><summary>✅ Answer</summary>
-
-$-437 = 89+121+419-349 + U = 280 + U \Rightarrow U = \mathbf{-717\ kJ/mol}$.
+**Solution.** $\tfrac12(3)(3)=4.5$ L atm, clockwise: $w=\mathbf{-456\ J}$
 </details>
 
 ---
 
-**P32.** $\Delta H = -90\ \mathrm{kJ}$, $\Delta G = -100\ \mathrm{kJ}$ at $250\ \mathrm{K}$. Find $\Delta S$.
+<a id="p34"></a>
+### P34 · Best fuel by mass
 
-<details><summary>💡 Approach hint</summary>
+![P34 Best fuel by mass](./assets/cards/p34.webp)
 
-$\Delta S = (\Delta H - \Delta G)/T$.
+<details><summary>💡 Hint</summary>
+
+Divide by the molar mass.
 </details>
 
-<details><summary>✅ Answer</summary>
+<details><summary>✅ Solution</summary>
 
-$(-90+100)/250 = 10000/250 = \mathbf{+40\ J/K}$.
+![P34 solution](./assets/cards/p34-solution.webp)
 </details>
 
----
+<details><summary>📝 Text version (question and solution)</summary>
 
-**P33.** One mole ideal gas expands irreversibly against $P_{\text{ext}} = 2\ \mathrm{atm}$ from $4$ to $9\ \mathrm{L}$ at constant $T$. Find $q$.
+**Question.** *(Numerical)* Compare the heat per gram from $\mathrm{H_2}$ ($-286$ kJ/mol), $\mathrm{CH_4}$ ($-890$) and ethanol ($-1367$).
 
-<details><summary>💡 Approach hint</summary>
-
-$w = -P_{\text{ext}}\Delta V$; isothermal $\Delta U=0 \Rightarrow q=-w$.
-</details>
-
-<details><summary>✅ Answer</summary>
-
-$w = -2(5) = -10\ \mathrm{L\,atm} = -1013\ \mathrm{J}$; $q = \mathbf{+1013\ J}$.
+**Solution.** $\mathbf{143}$, $\mathbf{55.6}$, $\mathbf{29.7\ kJ/g}$: hydrogen is best
 </details>
 
 ---
 
-**P34.** For CaCO₃ → CaO + CO₂: $\Delta H = 178\ \mathrm{kJ}$, $\Delta S = 161\ \mathrm{J/K}$. Decomposition temperature?
+<a id="p35"></a>
+### P35 · Dissolving common salt
 
-<details><summary>💡 Approach hint</summary>
+![P35 Dissolving common salt](./assets/cards/p35.webp)
 
-$T = \Delta H/\Delta S$.
+<details><summary>💡 Hint</summary>
+
+Break the crystal, then surround the ions.
 </details>
 
-<details><summary>✅ Answer</summary>
+<details><summary>✅ Solution</summary>
 
-$178000/161 \approx \mathbf{1106\ K}$.
+![P35 solution](./assets/cards/p35-solution.webp)
+</details>
+
+<details><summary>📝 Text version (question and solution)</summary>
+
+**Question.** *(Numerical)* The lattice enthalpy of NaCl is $+788$ kJ/mol. The hydration enthalpy of its ions is $-784$ kJ/mol. Find the enthalpy of solution. Why does NaCl still dissolve?
+
+**Solution.** $\mathbf{+4\ kJ/mol}$. It dissolves because the **entropy** grows.
 </details>
 
 ---
 
-**P35.** Which does more work: a gas expanding $V_1\to V_2$ reversibly or irreversibly (isothermal)? Explain in one line.
+<a id="p36"></a>
+### P36 · Adiabatic statements
 
-<details><summary>💡 Approach hint</summary>
+![P36 Adiabatic statements](./assets/cards/p36.webp)
 
-Area under the isotherm vs a rectangle at the lower pressure.
+<details><summary>💡 Hint</summary>
+
+$\Delta S=\dfrac{q_{rev}}T$. $\Delta H=nC_P\Delta T$.
 </details>
 
-<details><summary>✅ Answer</summary>
+<details><summary>✅ Solution</summary>
 
-**Reversible** — it stays at higher pressure throughout, giving the maximum work.
+![P36 solution](./assets/cards/p36-solution.webp)
+</details>
+
+<details><summary>📝 Text version (question and solution)</summary>
+
+**Question.** *(One or more correct)* An ideal gas expands reversibly and adiabatically. (A) $q=0$. (B) The temperature falls. (C) $\Delta S$ of the gas is zero. (D) $\Delta H=0$.
+
+**Solution.** **A, B, C**. (D) is false because $T$ changes.
+</details>
+
+---
+
+<a id="p37"></a>
+### P37 · Matching: signs
+
+![P37 Matching: signs](./assets/cards/p37.webp)
+
+<details><summary>💡 Hint</summary>
+
+$\Delta G=\Delta H-T\Delta S$.
+</details>
+
+<details><summary>✅ Solution</summary>
+
+![P37 solution](./assets/cards/p37-solution.webp)
+</details>
+
+<details><summary>📝 Text version (question and solution)</summary>
+
+**Question.** *(Matching)* Match (P) $\Delta H<0$, $\Delta S>0$ (Q) $\Delta H>0$, $\Delta S<0$ (R) $\Delta H<0$, $\Delta S<0$ (S) $\Delta H>0$, $\Delta S>0$ — with spontaneous (1) never (2) only at high $T$ (3) always (4) only at low $T$.
+
+**Solution.** **P→3, Q→1, R→4, S→2**
+</details>
+
+---
+
+<a id="p38"></a>
+### P38 · Warming and entropy
+
+![P38 Warming and entropy](./assets/cards/p38.webp)
+
+<details><summary>💡 Hint</summary>
+
+$\Delta S=C_P\ln\dfrac{T_2}{T_1}$.
+</details>
+
+<details><summary>✅ Solution</summary>
+
+![P38 solution](./assets/cards/p38-solution.webp)
+</details>
+
+<details><summary>📝 Text version (question and solution)</summary>
+
+**Question.** *(Numerical)* $1$ mol of water is warmed from $298$ K to $373$ K. Find $\Delta S$. ($C_P=75.3$ J/(mol K))
+
+**Solution.** $75.3\times0.2245=\mathbf{16.9\ J/K}$
+</details>
+
+---
+
+<a id="p39"></a>
+### P39 · Hotter and larger
+
+![P39 Hotter and larger](./assets/cards/p39.webp)
+
+<details><summary>💡 Hint</summary>
+
+$\Delta S=nC_V\ln\dfrac{T_2}{T_1}+nR\ln\dfrac{V_2}{V_1}$.
+</details>
+
+<details><summary>✅ Solution</summary>
+
+![P39 solution](./assets/cards/p39-solution.webp)
+</details>
+
+<details><summary>📝 Text version (question and solution)</summary>
+
+**Question.** *(Numerical)* $2$ mol of a diatomic ideal gas ($C_V=\tfrac52R$) goes from $300$ K, $V$ to $600$ K, $2V$. Find $\Delta S$.
+
+**Solution.** $2\times\tfrac72R\ln2=\mathbf{40.3\ J/K}$
+</details>
+
+---
+
+<a id="p40"></a>
+### P40 · Hydrogen on the Sun
+
+![P40 Hydrogen on the Sun](./assets/cards/p40.webp)
+
+<details><summary>💡 Hint</summary>
+
+$T=\dfrac{\Delta H}{\Delta S}$.
+</details>
+
+<details><summary>✅ Solution</summary>
+
+![P40 solution](./assets/cards/p40-solution.webp)
+</details>
+
+<details><summary>📝 Text version (question and solution)</summary>
+
+**Question.** *(Numerical)* For $\mathrm{H_2\to2H}$: $\Delta H=436$ kJ and $\Delta S=98.7$ J/K, taken as constant. Above which temperature do atoms win (at $1$ bar)? The surface of the Sun has $5800$ K. What do you expect there?
+
+**Solution.** $\mathbf{4400\ K}$. On the Sun hydrogen is nearly all **atoms**.
+</details>
+
+---
+
+<a id="p41"></a>
+### P41 · Coupled reactions in the body
+
+![P41 Coupled reactions in the body](./assets/cards/p41.webp)
+
+<details><summary>💡 Hint</summary>
+
+Add the Gibbs energies.
+</details>
+
+<details><summary>✅ Solution</summary>
+
+![P41 solution](./assets/cards/p41-solution.webp)
+</details>
+
+<details><summary>📝 Text version (question and solution)</summary>
+
+**Question.** *(Numerical)* Glucose + phosphate has $\Delta G^\circ=+13.8$ kJ/mol. The breaking of ATP has $-30.5$ kJ/mol. Find $\Delta G^\circ$ and $K$ for both together at $310$ K.
+
+**Solution.** $\mathbf{-16.7\ kJ/mol}$; $\ln K=6.48$, $K\approx\mathbf{650}$
+</details>
+
+---
+
+<a id="p42"></a>
+### P42 · Pushing hard
+
+![P42 Pushing hard](./assets/cards/p42.webp)
+
+<details><summary>💡 Hint</summary>
+
+$w=-P_{ext}\Delta V$ and $-RT\ln\dfrac{V_2}{V_1}$.
+</details>
+
+<details><summary>✅ Solution</summary>
+
+![P42 solution](./assets/cards/p42-solution.webp)
+</details>
+
+<details><summary>📝 Text version (question and solution)</summary>
+
+**Question.** *(Numerical)* $1$ mol of an ideal gas at $300$ K is compressed at constant temperature from $1$ atm to $10$ atm (i) by a constant $10$ atm, (ii) reversibly. Compare the work.
+
+**Solution.** $9RT=\mathbf{22.4\ kJ}$ and $2.303RT=\mathbf{5.74\ kJ}$: reversible compression costs **least**
+</details>
+
+---
+
+<a id="p43"></a>
+### P43 · Equilibrium at another temperature
+
+![P43 Equilibrium at another temperature](./assets/cards/p43.webp)
+
+<details><summary>💡 Hint</summary>
+
+$\ln\dfrac{K_2}{K_1}=\dfrac{\Delta H^\circ}R\left(\dfrac1{T_1}-\dfrac1{T_2}\right)$.
+</details>
+
+<details><summary>✅ Solution</summary>
+
+![P43 solution](./assets/cards/p43-solution.webp)
+</details>
+
+<details><summary>📝 Text version (question and solution)</summary>
+
+**Question.** *(Numerical)* For $\mathrm{N_2O_4\to2NO_2}$, $K=1$ at $325$ K and $\Delta H^\circ=57.2$ kJ. Find $K$ at $350$ K.
+
+**Solution.** $\ln K=1.51$: $\mathbf{4.5}$
+</details>
+
+---
+
+<a id="p44"></a>
+### P44 · Heat flows down
+
+![P44 Heat flows down](./assets/cards/p44.webp)
+
+<details><summary>💡 Hint</summary>
+
+$\dfrac qT$ for each, with signs.
+</details>
+
+<details><summary>✅ Solution</summary>
+
+![P44 solution](./assets/cards/p44-solution.webp)
+</details>
+
+<details><summary>📝 Text version (question and solution)</summary>
+
+**Question.** *(Numerical)* $1000$ J of heat flows from a body at $400$ K to a body at $300$ K. Both are very large. Find the change of the total entropy.
+
+**Solution.** $-2.50+3.33=\mathbf{+0.83\ J/K}$
+</details>
+
+---
+
+<a id="p45"></a>
+### P45 · The C–C bond in ethane
+
+![P45 The C–C bond in ethane](./assets/cards/p45.webp)
+
+<details><summary>💡 Hint</summary>
+
+Energy to split ethane into atoms, minus $6$ C–H bonds.
+</details>
+
+<details><summary>✅ Solution</summary>
+
+![P45 solution](./assets/cards/p45-solution.webp)
+</details>
+
+<details><summary>📝 Text version (question and solution)</summary>
+
+**Question.** *(Numerical)* Find the C–C bond enthalpy. ($\Delta_fH$ of $\mathrm{C_2H_6}$ $-84.7$; $\mathrm{C(s)\to C(g)}$ $716.7$; H–H $435.8$; C–H $415.8$ kJ/mol)
+
+**Solution.** $84.7+1433.4+1307.4-2494.8=\mathbf{331\ kJ/mol}$
 </details>
 
 ---
@@ -533,4 +1124,4 @@ Area under the isotherm vs a rectangle at the lower pressure.
 
 ---
 
-**Next:** [Deep Dive →](./04-deep-dive.md) · [Formula Recap →](./05-formula-recap.md)
+**Next:** [Deep Dive →](./04-deep-dive.md) · [Formula Sheet →](./05-formula-recap.md)

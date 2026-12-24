@@ -3,34 +3,20 @@
 > **Entry point for this topic.** A short, plain-English summary of the big ideas, plus space for
 > your own takeaways. Edit freely; ask Claude to extend it as your son learns more.
 
-_Last updated: 2026-11-20_
+_Last updated: 2026-12-24_
 
 ---
 
 ## 🎯 Quick summary (the whole topic in a nutshell)
 
-Thermodynamics is the **energy bookkeeping** of chemistry: how much heat a reaction releases or needs, and
-whether it will happen at all.
+1. **First law:** $\Delta U = q+w$. What the system receives is $+$, what it gives is $-$. $w = -P_{ext}\Delta V$.
+2. **Reversible** expansion gives the most work: $-nRT\ln\dfrac{V_2}{V_1}$ at constant $T$.
+3. **Enthalpy** is the heat at constant pressure: $\Delta H = \Delta U+\Delta n_gRT$ (count gases only).
+4. **Hess:** equations can be added, turned round and multiplied. Formation data: products − reactants. Bonds: broken − formed.
+5. **Second law:** the **total** entropy grows. For the system alone this means $\Delta G = \Delta H-T\Delta S<0$.
+6. **Link to equilibrium:** $\Delta G^\circ = -RT\ln K$. At equilibrium $\Delta G = 0$, not $\Delta G^\circ$.
 
-**The seven things to really understand:**
-
-1. **System & state functions.** $U, H, S, G$ depend only on the state (path cancels — this is why Hess's
-   law works); $q$ and $w$ depend on the path.
-2. **First law:** $\Delta U = q + w$, with $w = -P_{\text{ext}}\Delta V$ (IUPAC: expansion → $w$ negative).
-3. **Enthalpy:** at constant pressure the heat is $\Delta H = \Delta U + \Delta n_g RT$ (count only gas
-   moles). Exothermic $\Delta H < 0$, endothermic $\Delta H > 0$.
-4. **Thermochemistry:** reaction enthalpy from formation enthalpies (**products − reactants**) or bond
-   enthalpies (**broken − formed**); **Hess's law** lets you add/reverse/scale equations.
-5. **Entropy & second law:** a process is spontaneous if $\Delta S_{\text{universe}} > 0$. Entropy rises:
-   solid → liquid → gas, mixing, more gas moles.
-6. **Gibbs energy:** $\Delta G = \Delta H - T\Delta S$. Negative → spontaneous; this is the single
-   system-only test. The crossover temperature is $T = \Delta H/\Delta S$.
-7. **Equilibrium link:** $\Delta G^\circ = -RT\ln K$ — the bridge to equilibrium (and electrochemistry next
-   year).
-
-**The master trick (advanced):** identify the constraint first — **constant V → $\Delta U$**, **constant P →
-$\Delta H$**, **isothermal → $\Delta U = 0$**, **adiabatic → $q = 0$** — and the problem usually collapses to
-one equation. Reversible work is always the maximum.
+Full theory: [Concepts](../01-concepts.md) · one page: [Formula Sheet](../05-formula-recap.md) · coaching notes and their mistakes: [README](./README.md)
 
 ---
 

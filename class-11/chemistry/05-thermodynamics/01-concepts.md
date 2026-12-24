@@ -1,246 +1,435 @@
 # Thermodynamics — Concepts
 
-> **Class 11 · Chemistry · Chapter 5** — Chemical Thermodynamics (first law, enthalpy, thermochemistry, entropy, Gibbs energy)
-> **Branch:** Physical Chemistry
-> **Prerequisites:** [Mole concept](../01-mole-concept/01-concepts.md), ideal-gas idea, basic calculus/logarithms, sign conventions
-> **JEE weightage:** Very High — first-law numericals, Hess's law, bond enthalpy and ΔG spontaneity appear every year in Main, and the ΔG°–K link feeds equilibrium and electrochemistry in Advanced.
+> **Class 11 · Chemistry · Chapter 5** — heat, work, enthalpy, Hess's law, entropy, Gibbs energy
+> **Prerequisites:** [Mole Concept](../01-mole-concept/01-concepts.md); gas laws and $C_V$, $C_P$ from [Kinetic Theory](../../physics/11-Kinetic-Theory-of-Gases/01-concepts.md)
+> **JEE weightage:** Very high. Work, enthalpy cycles and $\Delta G$ are asked every year. Equilibrium and Electrochemistry build on this chapter.
 
-<!-- RENDERING: inside math use \cdot (not ·), \Delta for change, \to for arrows, degree sign as ^\circ. Concept map is an SVG. -->
-
----
+> 🖨️ **Print it in colour:** [concepts.pdf](./assets/concepts.pdf)
 
 ## 📑 Index
 
-1. [System, surroundings and state functions](#1-system)
-2. [Internal energy, work and the first law](#2-first-law)
-3. [Enthalpy and heat capacities](#3-enthalpy)
-4. [Thermochemistry: enthalpies of reaction](#4-thermochemistry)
-5. [Hess's law](#5-hess)
-6. [Entropy and the second law](#6-entropy)
-7. [Gibbs energy and spontaneity](#7-gibbs)
+1. [System and state functions](#1-system)
+2. [The first law and its signs](#2-first-law)
+3. [Work of expansion](#3-work)
+4. [Enthalpy and heat capacity](#4-enthalpy)
+5. [Hess's law and enthalpies of formation](#5-hess)
+6. [Bond enthalpy and other enthalpies](#6-bond)
+7. [Entropy](#7-entropy)
+8. [Gibbs energy: will it happen?](#8-gibbs)
 
 **Advanced (JEE Main & Advanced depth):**
 
-8. [Bond enthalpy, Kirchhoff and thermochemical cycles](#8-bond-enthalpy)
-9. [ΔG°, the equilibrium constant and the spontaneity switch](#9-dg-k)
-10. [Reversible vs irreversible work; isothermal and adiabatic expansion](#10-work)
+9. [Adiabatic changes and cycles](#9-adiabatic)
+10. [Gibbs energy and the equilibrium constant](#10-dg-k)
+11. [Born–Haber, solution and resonance](#11-cycles)
+12. [Calculating entropy changes](#12-entropy-calc)
+13. [🔭 Go deeper: which problem trains which idea](#13-go-deeper)
 
-Related: [Solved Numericals](./02-solved-numericals.md) · [Practice Range](./03-practice.md) · [Deep Dive](./04-deep-dive.md) · [Formula Recap](./05-formula-recap.md)
+Related: [Solved Numericals](./02-solved-numericals.md) · [Practice Range](./03-practice.md) · [Deep Dive](./04-deep-dive.md) · [Formula Sheet](./05-formula-recap.md)
 
 ---
 
 ## 🗺️ Concept map
 
-![Thermodynamics concept map](./assets/concept-map.svg)
+![Thermodynamics concept map](./assets/cards/c0.webp)
 
 ---
 
 <a id="1-system"></a>
-## 1. System, surroundings and state functions
+## 1. System and state functions
 
-- **System:** the part of the universe under study. **Surroundings:** everything else. **Boundary:** separates them.
-- **Types:** **open** (exchanges matter + energy), **closed** (energy only), **isolated** (neither).
+![1. System and state functions](./assets/cards/c1.webp)
 
-| Term | Meaning |
-|---|---|
-| **State function** | depends only on state, not path ($U, H, S, G, T, P, V$) |
-| **Path function** | depends on how the change is made ($q$ heat, $w$ work) |
-| **Extensive** | depends on amount ($U, H, V, n$, mass) |
-| **Intensive** | independent of amount ($T, P$, density, molar quantities) |
+<details><summary>📝 Text version (copy / search, clickable links)</summary>
 
-> [!IMPORTANT]
-> **State functions** ($\Delta U, \Delta H$) depend only on initial and final states — the path cancels,
-> which is exactly what lets Hess's law work. **Heat $q$ and work $w$ are path functions** — their values
-> depend on how the process is carried out, even between the same two states.
+The **system** is what we study. Everything else is the **surroundings**.
+
+| System | Matter crosses | Energy crosses | Example |
+|---|---|---|---|
+| Open | yes | yes | tea in an open cup |
+| Closed | no | yes | tea in a closed bottle |
+| Isolated | no | no | perfect thermos flask |
+
+**State functions** depend only on the state, not on the way to it: $U$, $H$, $S$, $G$, $T$, $P$, $V$. **Path functions** depend on the way: heat $q$ and work $w$.
+
+- Around a closed cycle every state function returns to its value: $\Delta U = 0$, $\Delta H = 0$, $\Delta S = 0$.
+- **Extensive** (grow with the amount): $U$, $H$, $S$, $G$, $V$, mass.
+- **Intensive** (do not): $T$, $P$, density, all **molar** quantities.
+
+> [!TIP]
+> Climbing a hill: the height gained is a state function. The distance walked is a path function.
+
+</details>
 
 ---
 
 <a id="2-first-law"></a>
-## 2. Internal energy, work and the first law
+## 2. The first law and its signs
 
-**Internal energy $U$** is the total energy of a system. The **first law** (conservation of energy):
-$$\boxed{\Delta U = q + w}$$
+![2. The first law and its signs](./assets/cards/c2.webp)
 
-**Sign convention (IUPAC):** heat absorbed by the system and work done **on** the system are **positive**.
+<details><summary>📝 Text version (copy / search, clickable links)</summary>
 
-For pressure–volume work (gas expanding against external pressure $P_{\text{ext}}$):
-$$w = -P_{\text{ext}}\,\Delta V$$
+**Internal energy** $U$ is all the energy inside the system. Only changes of $U$ can be measured.
+$$\boxed{\Delta U = q+w}$$
+
+| | Positive | Negative |
+|---|---|---|
+| $q$ | heat goes **into** the system | heat goes out |
+| $w$ | work done **on** the system (compression) | work done **by** it (expansion) |
+
+- Isolated system: $\Delta U = 0$.
+- No heat (adiabatic): $\Delta U = w$.
+- Constant volume, only $P$–$V$ work: $\Delta U = q_V$.
 
 > [!WARNING]
-> Watch the sign convention — in the modern (IUPAC) convention, $w = -P_{\text{ext}}\Delta V$: a gas
-> **expanding** ($\Delta V > 0$) does work *on* the surroundings, so $w$ is **negative**. (Older texts write
-> $\Delta U = q - w$ with $w$ = work done *by* the system; be consistent with whichever your book uses.)
-
----
-
-<a id="3-enthalpy"></a>
-## 3. Enthalpy and heat capacities
-
-Most reactions happen at **constant pressure**, where the heat exchanged is the **enthalpy change**:
-$$\boxed{H = U + PV}, \qquad \Delta H = \Delta U + \Delta(PV)$$
-
-For ideal gases, $\Delta(PV) = \Delta n_g RT$, so:
-$$\boxed{\Delta H = \Delta U + \Delta n_g RT}$$
-where $\Delta n_g$ = (moles of gaseous products − gaseous reactants).
-
-| Condition | Heat exchanged |
-|---|---|
-| Constant volume | $q_V = \Delta U$ |
-| Constant pressure | $q_P = \Delta H$ |
-
-**Heat capacities:** $C_P - C_V = R$ (ideal gas, per mole); $q = nC\,\Delta T$.
-
-> [!NOTE]
-> $\Delta H$ and $\Delta U$ are nearly equal for reactions with no change in gas moles ($\Delta n_g = 0$) or
-> only solids/liquids. When gas moles change, the $\Delta n_g RT$ term matters — a very common exam point.
-> **Exothermic:** $\Delta H < 0$ (heat released); **endothermic:** $\Delta H > 0$.
-
----
-
-<a id="4-thermochemistry"></a>
-## 4. Thermochemistry: enthalpies of reaction
-
-Standard enthalpy changes (at $298\ \mathrm{K}$, $1\ \mathrm{bar}$, denoted $\Delta H^\circ$):
-
-| Type | Definition |
-|---|---|
-| **Formation** $\Delta_f H^\circ$ | 1 mole of compound from elements in standard states |
-| **Combustion** $\Delta_c H^\circ$ | 1 mole burned completely in O₂ (always exothermic) |
-| **Neutralisation** | acid + base → 1 mole water ($\approx -57.1\ \mathrm{kJ}$ for strong acid + strong base) |
-| **Sublimation / fusion / vaporisation** | phase changes |
-
-The enthalpy of a reaction from formation enthalpies:
-$$\Delta_r H^\circ = \sum \Delta_f H^\circ(\text{products}) - \sum \Delta_f H^\circ(\text{reactants})$$
+> **Physics books write** $\Delta U = Q-W$, where $W$ is the work done **by** the gas. Chemistry (IUPAC) uses $w$ done **on** the gas, so $w = -W$. Both are right. Never mix them in one problem.
 
 > [!IMPORTANT]
-> By definition, $\Delta_f H^\circ$ of an **element in its standard state is zero** (e.g. O₂(g), C(graphite),
-> H₂(g)). The "products minus reactants" rule with formation enthalpies is the workhorse for computing any
-> reaction enthalpy.
+> Everything is seen from the **system**. What it receives is $+$, what it gives away is $-$.
+
+</details>
+
+---
+
+<a id="3-work"></a>
+## 3. Work of expansion
+
+![3. Work of expansion](./assets/cards/c3.webp)
+
+<details><summary>📝 Text version (copy / search, clickable links)</summary>
+
+The gas works against the **outside** pressure:
+$$\boxed{w = -P_{ext}\thinspace \Delta V}$$
+
+| Way (ideal gas) | Work |
+|---|---|
+| Into a vacuum (free expansion) | $0$ |
+| Against constant $P_{ext}$ | $-P_{ext}(V_2-V_1)$ |
+| Reversible, constant $T$ | $-nRT\ln\dfrac{V_2}{V_1} = -nRT\ln\dfrac{P_1}{P_2}$ |
+| Constant volume | $0$ |
+
+**Reversible** means: so slowly that the outside pressure is always only a tiny bit different from the gas pressure. The change can be turned back at any moment.
+
+$$\text{Units:}\quad 1\ \text{L atm} = 101.3\ \text{J} \qquad 1\ \text{L bar} = 100\ \text{J}$$
+
+> [!IMPORTANT]
+> Between the same two states at constant $T$, the reversible way gives the **most** work in expansion, and needs the **least** work in compression.
+
+> [!WARNING]
+> Use the outside pressure, not the pressure of the gas. They are equal only in a reversible change.
+
+> [!TIP]
+> Ideal gas at constant $T$: $\Delta U = 0$ and $\Delta H = 0$, so $q = -w$. True for reversible **and** irreversible changes.
+
+</details>
+
+---
+
+<a id="4-enthalpy"></a>
+## 4. Enthalpy and heat capacity
+
+![4. Enthalpy and heat capacity](./assets/cards/c4.webp)
+
+<details><summary>📝 Text version (copy / search, clickable links)</summary>
+
+Most reactions happen in open vessels, at constant pressure. There the heat is the change of **enthalpy**, $H = U+PV$:
+$$\boxed{\Delta H = q_P \qquad \Delta U = q_V \qquad \Delta H = \Delta U+\Delta n_g RT}$$
+
+$\Delta n_g$ = moles of **gas** in products − moles of gas in reactants.
+
+- $\Delta H<0$: **exothermic**, heat comes out. $\Delta H>0$: **endothermic**.
+
+**Heat capacity:** $q = nC\Delta T = mc\Delta T$. For an ideal gas $C_P-C_V = R$ per mole, and always
+$$\Delta U = nC_V\Delta T \qquad \Delta H = nC_P\Delta T$$
+
+**Measuring heat:**
+
+| Calorimeter | Constant | Gives |
+|---|---|---|
+| Bomb (closed steel vessel) | volume | $\Delta U$ |
+| Open cup | pressure | $\Delta H$ |
+
+$$q_{reaction} = -C_{cal}\thinspace \Delta T$$
+
+> [!WARNING]
+> In $\Delta n_gRT$ use $R = 8.314$ J and change to kJ. At $298$ K, $RT = 2.48$ kJ/mol.
+
+</details>
 
 ---
 
 <a id="5-hess"></a>
-## 5. Hess's law
+## 5. Hess's law and enthalpies of formation
 
-> **Hess's law:** the total enthalpy change of a reaction is the same whether it occurs in one step or
-> several — because $H$ is a state function.
+![5. Hess's law and enthalpies of formation](./assets/cards/c5.webp)
 
-So you can **add, reverse and scale** thermochemical equations (reversing flips the sign of $\Delta H$;
-scaling multiplies it) to build a target reaction whose $\Delta H$ you want.
+<details><summary>📝 Text version (copy / search, clickable links)</summary>
 
-![Hess's law: alternative paths give the same total enthalpy change](./assets/hess.svg)
+**Hess's law:** the enthalpy change is the same in one step or in many, because $H$ is a state function.
+
+- Turn an equation round: change the sign of $\Delta H$.
+- Multiply an equation: multiply $\Delta H$.
+- Add equations: add their $\Delta H$.
+
+**Standard enthalpy of formation** $\Delta_fH^\circ$: **one** mole of a compound from its elements in their most stable form at $1$ bar. For those elements it is **zero**: $\mathrm{O_2(g)}$, graphite, $\mathrm{Br_2(l)}$, but not $\mathrm{O_3}$ or diamond.
+
+$$\boxed{\Delta_rH^\circ = \sum\Delta_fH^\circ(\text{products})-\sum\Delta_fH^\circ(\text{reactants})}$$
+
+With enthalpies of **combustion** (one mole burnt completely) it is the other way round:
+$$\Delta_rH^\circ = \sum\Delta_cH^\circ(\text{reactants})-\sum\Delta_cH^\circ(\text{products})$$
 
 > [!TIP]
-> Treat thermochemical equations like algebra: line up the given reactions so that unwanted species cancel,
-> reversing (flip sign) and multiplying (scale $\Delta H$) as needed, then add. The sum's $\Delta H$ is your
-> answer — this is how enthalpies that can't be measured directly are found.
+> Do not learn the second rule by heart. Draw the cycle: elements at the bottom for formation, $\mathrm{CO_2}$ and $\mathrm{H_2O}$ at the bottom for combustion.
+
+> [!WARNING]
+> Look at the state: $\mathrm{H_2O(l)}$ $-285.8$, $\mathrm{H_2O(g)}$ $-241.8$ kJ/mol. The difference, $44$ kJ, is the vaporisation at $298$ K.
+
+</details>
 
 ---
 
-<a id="6-entropy"></a>
-## 6. Entropy and the second law
+<a id="6-bond"></a>
+## 6. Bond enthalpy and other enthalpies
 
-**Entropy $S$** measures disorder/randomness (a state function). The **second law**: the entropy of the
-**universe** increases in any spontaneous process:
-$$\Delta S_{\text{universe}} = \Delta S_{\text{system}} + \Delta S_{\text{surroundings}} > 0 \ (\text{spontaneous})$$
+![6. Bond enthalpy and other enthalpies](./assets/cards/c6.webp)
 
-- Entropy increases: solid → liquid → gas, dissolving, mixing, more moles of gas.
-- $\Delta S_{\text{surr}} = -\dfrac{\Delta H_{\text{sys}}}{T}$ (at constant $T, P$).
+<details><summary>📝 Text version (copy / search, clickable links)</summary>
+
+**Bond enthalpy:** energy to break one mole of a bond in the **gas**. Breaking costs, forming pays.
+$$\boxed{\Delta_rH = \sum(\text{bonds broken})-\sum(\text{bonds formed})}$$
+
+This gives only an estimate, because average values are used. All substances must be gases.
+
+| Enthalpy of | Process (one mole) | Sign |
+|---|---|---|
+| Fusion, vaporisation, sublimation | solid → liquid, liquid → gas, solid → gas | $+$ |
+| Atomisation | one mole of substance → free gas atoms | $+$ |
+| Combustion | burning in excess $\mathrm{O_2}$ | $-$ for fuels |
+| Neutralisation (strong acid + strong base) | one mole of water formed | $-57.1$ kJ |
+| Solution | dissolving in much water | $+$ or $-$ |
+| Lattice | ionic solid → free gas ions | $+$ |
+
+$$\Delta_{sub}H = \Delta_{fus}H+\Delta_{vap}H$$
 
 > [!NOTE]
-> A process can be spontaneous even if the **system's** entropy decreases, provided the surroundings gain
-> more (e.g. freezing water below 0 °C). The real criterion is always $\Delta S_{\text{universe}} > 0$ —
-> which Gibbs energy repackages into a system-only test (Section 7).
+> With a **weak** acid or base less heat comes out, because some is needed to ionise it. (HF is an exception: its small ions bind water very strongly.)
+
+> [!WARNING]
+> Formation: products − reactants. Bonds: broken − formed. The order is opposite. Mixing them up is the most common mistake here.
+
+</details>
 
 ---
 
-<a id="7-gibbs"></a>
-## 7. Gibbs energy and spontaneity
+<a id="7-entropy"></a>
+## 7. Entropy
 
-**Gibbs free energy** combines enthalpy and entropy into a single, system-only spontaneity criterion:
-$$\boxed{\Delta G = \Delta H - T\Delta S}$$
+![7. Entropy](./assets/cards/c7.webp)
 
-| $\Delta G$ | Process |
-|---|---|
-| $< 0$ | spontaneous (feasible) |
-| $= 0$ | at equilibrium |
-| $> 0$ | non-spontaneous |
+<details><summary>📝 Text version (copy / search, clickable links)</summary>
 
-> [!IMPORTANT]
-> Spontaneity depends on all three of $\Delta H$, $\Delta S$ and $T$:
-> - $\Delta H < 0, \Delta S > 0$: spontaneous at **all** temperatures.
-> - $\Delta H > 0, \Delta S < 0$: non-spontaneous at **all** temperatures.
-> - Mixed signs: temperature decides — there is a crossover $T = \Delta H/\Delta S$ where $\Delta G$ changes sign.
+**Entropy** $S$ measures in how many ways energy and particles can be spread. More freedom of movement means more entropy.
+$$\boxed{\Delta S = \frac{q_{rev}}{T}}$$
 
----
+**It grows when:** solid → liquid → gas; more moles of gas are formed; the gas gets more space; temperature rises; substances mix.
 
-<!-- ===== ADVANCED CLUSTER (required on every chapter) ===== -->
+**The second law:** in every spontaneous change the **total** entropy grows:
+$$\Delta S_{total} = \Delta S_{sys}+\Delta S_{surr}>0 \qquad \Delta S_{surr} = -\frac{\Delta H}{T}$$
 
-<a id="8-bond-enthalpy"></a>
-## 8. Bond enthalpy, Kirchhoff and thermochemical cycles
+(The last formula holds at constant $T$ and $P$.) At equilibrium $\Delta S_{total} = 0$.
 
-**Bond enthalpy** is the energy to break one mole of a bond in the gas phase. For a gaseous reaction:
-$$\Delta_r H = \sum (\text{bond enthalpies of bonds broken}) - \sum (\text{bond enthalpies of bonds formed})$$
+**Third law:** a perfect crystal at $0$ K has $S = 0$. So entropies are **absolute**: even elements have $S^\circ>0$.
 
-**Born–Haber cycle:** a Hess's-law cycle for ionic-compound formation (sublimation + ionisation + dissociation
-+ electron gain + lattice enthalpy). **Kirchhoff's equation** gives the temperature dependence of $\Delta H$:
-$$\Delta H_{T_2} = \Delta H_{T_1} + \Delta C_P\,(T_2 - T_1)$$
-
-> [!IMPORTANT]
-> Bond-enthalpy calculations are "broken minus formed" (note the order is reversed from the formation-enthalpy
-> rule). The Born–Haber cycle is just Hess's law applied to a loop, letting you solve for a quantity that
-> can't be measured directly (usually lattice or electron-gain enthalpy).
-
----
-
-<a id="9-dg-k"></a>
-## 9. ΔG°, the equilibrium constant and the spontaneity switch
-
-Standard Gibbs energy links thermodynamics to **equilibrium**:
-$$\boxed{\Delta G^\circ = -RT\ln K}$$
-
-- $\Delta G^\circ < 0 \Rightarrow K > 1$ (products favoured); $\Delta G^\circ > 0 \Rightarrow K < 1$.
-- Under non-standard conditions: $\Delta G = \Delta G^\circ + RT\ln Q$.
-
-**Temperature of the spontaneity switch** (where $\Delta G = 0$):
-$$T = \frac{\Delta H}{\Delta S}$$
-Above/below this $T$, a reaction with mixed $\Delta H, \Delta S$ signs flips between spontaneous and not.
+> [!WARNING]
+> The entropy of the **system** may fall in a spontaneous change. Water freezes at $-10$ °C because the heat it gives raises the entropy of the surroundings even more.
 
 > [!TIP]
-> $\Delta G^\circ = -RT\ln K$ is the bridge from this chapter to equilibrium and electrochemistry
-> ($\Delta G^\circ = -nFE^\circ$). A negative $\Delta G^\circ$ means a large $K$ (reaction goes forward); the
-> crossover temperature $\Delta H/\Delta S$ answers "above what temperature does this become feasible?"
+> For a change of state at its equilibrium temperature: $\Delta S = \dfrac{\Delta H}T$. Many liquids have $\Delta_{vap}S$ near $88$ J/(K mol). Water has $109$, because of its hydrogen bonds.
+
+</details>
 
 ---
 
-<a id="10-work"></a>
-## 10. Reversible vs irreversible work; isothermal and adiabatic expansion
+<a id="8-gibbs"></a>
+## 8. Gibbs energy: will it happen?
 
-Work depends on the path. For an **ideal gas** expanding:
+![8. Gibbs energy: will it happen?](./assets/cards/c8.webp)
 
-| Process | Work done by gas |
-|---|---|
-| Irreversible (against constant $P_{\text{ext}}$) | $w = -P_{\text{ext}}\,\Delta V$ |
-| Reversible isothermal | $w = -nRT\ln\dfrac{V_2}{V_1} = -2.303\,nRT\log\dfrac{V_2}{V_1}$ |
-| Reversible adiabatic | $q = 0$, so $\Delta U = w = nC_V\Delta T$ |
+<details><summary>📝 Text version (copy / search, clickable links)</summary>
 
-- **Isothermal** (constant $T$): for an ideal gas $\Delta U = 0$, so $q = -w$.
-- **Adiabatic** (no heat exchange): $q = 0$, so $\Delta U = w$; temperature changes; $PV^\gamma = $ const.
+At constant $T$ and $P$ one number of the **system** decides:
+$$\boxed{\Delta G = \Delta H-T\Delta S}$$
+
+$\Delta G<0$: spontaneous. $\Delta G = 0$: equilibrium. $\Delta G>0$: the reverse is spontaneous.
+
+| $\Delta H$ | $\Delta S$ | Spontaneous | Example |
+|---|---|---|---|
+| $-$ | $+$ | always | burning of petrol |
+| $+$ | $-$ | never | $\mathrm{3O_2\to2O_3}$ |
+| $-$ | $-$ | at **low** $T$ | freezing, $\mathrm{NH_3}$ formation |
+| $+$ | $+$ | at **high** $T$ | melting, breaking of $\mathrm{CaCO_3}$ |
+
+**Change-over temperature:** $T = \dfrac{\Delta H}{\Delta S}$.
+
+From tables: $\Delta_rG^\circ = \sum\Delta_fG^\circ(\text{products})-\sum\Delta_fG^\circ(\text{reactants})$.
 
 > [!IMPORTANT]
-> **Reversible work is the maximum** work a system can do — the reversible isothermal path extracts more work
-> than any irreversible one between the same states. In an **isothermal** ideal-gas process $\Delta U = 0$
-> (so $q = -w$); in an **adiabatic** one $q = 0$ (so $\Delta U = w$). Knowing which quantity is zero is half
-> the battle in these problems.
+> **Spontaneous does not mean fast.** Diamond should turn into graphite, but we never see it. Speed is another chapter.
+
+> [!NOTE]
+> $-\Delta G$ is also the greatest useful work (other than $P$–$V$ work) that the change can give, for example in a battery.
+
+</details>
+
+---
+
+<a id="9-adiabatic"></a>
+## 9. Adiabatic changes and cycles
+
+![9. Adiabatic changes and cycles](./assets/cards/c9.webp)
+
+<details><summary>📝 Text version (copy / search, clickable links)</summary>
+
+**Adiabatic:** $q = 0$. For an ideal gas in **any** adiabatic change:
+$$\boxed{w = \Delta U = nC_V(T_2-T_1) = \frac{P_2V_2-P_1V_1}{\gamma-1}}$$
+
+| | How to find $T_2$ |
+|---|---|
+| Reversible | $TV^{\gamma-1}$, $PV^\gamma$ and $T^\gamma P^{1-\gamma}$ are constant |
+| Irreversible against constant $P_{ext}$ | $nC_V(T_2-T_1) = -P_{ext}(V_2-V_1)$ |
+
+- An expanding gas cools, because it pays for the work from its own energy.
+- The reversible expansion does more work, so it cools **more**.
+
+**Cycles on a** $P$–$V$ **diagram.** $\Delta U = 0$, so $q = -w$. The size of the net work is the **area inside**.
+
+- Clockwise: the gas does net work, $w<0$ (an engine).
+- Anticlockwise: $w>0$ (a refrigerator).
+
+> [!WARNING]
+> Never use $PV^\gamma$ = constant for a sudden expansion. This is the favourite trap of JEE Advanced.
+
+</details>
+
+---
+
+<a id="10-dg-k"></a>
+## 10. Gibbs energy and the equilibrium constant
+
+![10. Gibbs energy and the equilibrium constant](./assets/cards/c10.webp)
+
+<details><summary>📝 Text version (copy / search, clickable links)</summary>
+
+$$\boxed{\Delta G = \Delta G^\circ+RT\ln Q \qquad \Delta G^\circ = -RT\ln K = -2.303\thinspace RT\log K}$$
+
+| $\Delta G^\circ$ | $K$ | At equilibrium |
+|---|---|---|
+| negative | above $1$ | more products |
+| zero | $1$ | neither side wins |
+| positive | below $1$ | more reactants |
+
+At $298$ K: $\Delta G^\circ = -5.71\log K$ kJ/mol. So every $5.71$ kJ changes $K$ by a factor of $10$.
+
+**Temperature and** $K$ (van 't Hoff):
+$$\ln\frac{K_2}{K_1} = \frac{\Delta H^\circ}{R}\left(\frac1{T_1}-\frac1{T_2}\right)$$
+
+> [!WARNING]
+> At equilibrium $\Delta G = 0$, **not** $\Delta G^\circ = 0$. $\Delta G^\circ$ is a fixed number for a reaction at one temperature.
+
+> [!NOTE]
+> $\Delta G^\circ>0$ does not mean that nothing happens. Some product always forms, until $Q = K$.
+
+</details>
+
+---
+
+<a id="11-cycles"></a>
+## 11. Born–Haber, solution and resonance
+
+![11. Born–Haber, solution and resonance](./assets/cards/c11.webp)
+
+<details><summary>📝 Text version (copy / search, clickable links)</summary>
+
+All three are Hess's law with other names.
+
+**Born–Haber cycle** for NaCl:
+$$\Delta_fH = \Delta_{sub}H+IE+\tfrac12\Delta_{bond}H+\Delta_{eg}H-\Delta_{lattice}H$$
+
+Here the lattice enthalpy is for $\mathrm{NaCl(s)\to Na^+(g)+Cl^-(g)}$, so it is positive.
+
+**Dissolving a salt:** break the crystal, then surround the ions with water:
+$$\Delta_{sol}H = \Delta_{lattice}H+\Delta_{hyd}H$$
+
+**Hydration of a salt:** $\Delta H$(anhydrous salt dissolves) − $\Delta H$(hydrated crystal dissolves).
+
+**Resonance energy** = how much lower the real molecule lies than its best single structure. For benzene about $150$ kJ/mol.
+
+**Reaction enthalpy at another temperature** (Kirchhoff):
+$$\Delta H_2 = \Delta H_1+\Delta C_P(T_2-T_1)$$
+
+> [!TIP]
+> Draw the cycle as a map with arrows. Going along an arrow: $+\Delta H$. Against it: $-\Delta H$. Around the whole loop the sum is zero.
+
+</details>
+
+---
+
+<a id="12-entropy-calc"></a>
+## 12. Calculating entropy changes
+
+![12. Calculating entropy changes](./assets/cards/c12.webp)
+
+<details><summary>📝 Text version (copy / search, clickable links)</summary>
+
+| Change | $\Delta S$ of the system |
+|---|---|
+| Ideal gas, any change | $nC_V\ln\dfrac{T_2}{T_1}+nR\ln\dfrac{V_2}{V_1}$ |
+| Ideal gas, constant $T$ | $nR\ln\dfrac{V_2}{V_1}$ |
+| Heating at constant $P$ | $nC_P\ln\dfrac{T_2}{T_1}$ |
+| Change of state at equilibrium | $\dfrac{\Delta H}T$ |
+| Reversible adiabatic | $0$ |
+| Reaction | $\sum S^\circ(\text{products})-\sum S^\circ(\text{reactants})$ |
+
+**For an irreversible change** find a reversible detour between the **same** two states. $S$ is a state function, so the detour gives the right $\Delta S$.
+
+**Surroundings:** they are large and stay at $T$. Use the **real** heat: $\Delta S_{surr} = -\dfrac{q_{real}}T$.
+
+| Isothermal expansion | Gas | Surroundings | Total |
+|---|---|---|---|
+| reversible | $nR\ln\frac{V_2}{V_1}$ | $-nR\ln\frac{V_2}{V_1}$ | $0$ |
+| into a vacuum | $nR\ln\frac{V_2}{V_1}$ | $0$ | positive |
+
+> [!IMPORTANT]
+> Isentropic ($\Delta S = 0$) is only the **reversible** adiabatic change. A fast adiabatic expansion has $q = 0$, but $\Delta S>0$.
+
+</details>
+
+---
+
+<a id="13-go-deeper"></a>
+## 13. 🔭 Go deeper: which problem trains which idea
+
+| Idea | Start here | Then this | Go deeper |
+|---|---|---|---|
+| Signs of heat and work | [B1](./02-solved-numericals.md#b1), [B2](./02-solved-numericals.md#b2) | [P1](./03-practice.md#p1) | [A2](./02-solved-numericals.md#a2), [P33](./03-practice.md#p33) |
+| Reversible and irreversible | [M1](./02-solved-numericals.md#m1) | [M2](./02-solved-numericals.md#m2) | [A1](./02-solved-numericals.md#a1), [P42](./03-practice.md#p42) |
+| $\Delta H$ and $\Delta U$ | [B7](./02-solved-numericals.md#b7) | [M3](./02-solved-numericals.md#m3), [M4](./02-solved-numericals.md#m4) | [M13](./02-solved-numericals.md#m13) |
+| Hess's law | [B8](./02-solved-numericals.md#b8), [B10](./02-solved-numericals.md#b10) | [M5](./02-solved-numericals.md#m5), [M6](./02-solved-numericals.md#m6) | [A14](./02-solved-numericals.md#a14) |
+| Bond enthalpy | [B11](./02-solved-numericals.md#b11) | [M7](./02-solved-numericals.md#m7), [P23](./03-practice.md#p23) | [P45](./03-practice.md#p45) |
+| Heat and calorimetry | [B6](./02-solved-numericals.md#b6) | [M8](./02-solved-numericals.md#m8), [M12](./02-solved-numericals.md#m12) | [P26](./03-practice.md#p26), [A12](./02-solved-numericals.md#a12) |
+| Born–Haber and resonance | [P35](./03-practice.md#p35) | [A5](./02-solved-numericals.md#a5) | [A6](./02-solved-numericals.md#a6), [P31](./03-practice.md#p31) |
+| Adiabatic changes | [P32](./03-practice.md#p32) | [A3](./02-solved-numericals.md#a3) | [A4](./02-solved-numericals.md#a4) |
+| Entropy | [B13](./02-solved-numericals.md#b13), [B15](./02-solved-numericals.md#b15) | [P38](./03-practice.md#p38), [P39](./03-practice.md#p39) | [A7](./02-solved-numericals.md#a7), [A13](./02-solved-numericals.md#a13) |
+| Gibbs energy | [B14](./02-solved-numericals.md#b14) | [M9](./02-solved-numericals.md#m9), [M10](./02-solved-numericals.md#m10) | [P40](./03-practice.md#p40), [P41](./03-practice.md#p41) |
+| $\Delta G^\circ$ and $K$ | [M11](./02-solved-numericals.md#m11) | [P22](./03-practice.md#p22) | [A11](./02-solved-numericals.md#a11), [P43](./03-practice.md#p43) |
 
 ---
 
 ## ✅ One-line summary
 
-> The **first law** $\Delta U = q + w$ (with $w = -P_{\text{ext}}\Delta V$) conserves energy; at constant
-> pressure the heat is the **enthalpy** $\Delta H = \Delta U + \Delta n_g RT$. Reaction enthalpies come from
-> formation enthalpies, **Hess's law** and bond enthalpies. Spontaneity is set by
-> $\Delta S_{\text{universe}} > 0$, repackaged as $\boxed{\Delta G = \Delta H - T\Delta S}$ (negative =
-> spontaneous), and $\Delta G^\circ = -RT\ln K$ links it all to equilibrium.
+![The whole chapter in one box](./assets/cards/c14.webp)
+
+> $\Delta U = q+w$, seen from the system, with $w = -P_{ext}\Delta V$. At constant pressure the heat is $\Delta H$, and $\Delta H = \Delta U+\Delta n_gRT$. $H$ is a state function, so equations can be added like algebra. A change happens by itself if the total entropy grows, which means $\Delta G = \Delta H-T\Delta S<0$. And $\Delta G^\circ = -RT\ln K$.
 
 **Next:** [Solved Numericals →](./02-solved-numericals.md)

@@ -9,10 +9,10 @@ Chapters are tagged **Physical / Organic / Inorganic**, since that is how JEE ch
 | # | Chapter | Branch | Status |
 |---|---|---|---|
 | 01 | [Some Basic Concepts (Mole Concept)](./01-mole-concept/) | Physical | ✅ built · ⭐ new standard |
-| 02 | [Structure of Atom](./02-structure-of-atom/) | Physical | ✅ built |
+| 02 | [Structure of Atom](./02-structure-of-atom/) | Physical | ✅ built · ⭐ new standard |
 | 03 | [Classification of Elements & Periodicity](./03-classification-periodicity/) | Inorganic | ✅ built |
 | 04 | [Chemical Bonding & Molecular Structure](./04-chemical-bonding/) | Inorganic | ✅ built |
-| 05 | [Thermodynamics (chemical)](./05-thermodynamics/) | Physical | ✅ built |
+| 05 | [Thermodynamics (chemical)](./05-thermodynamics/) | Physical | ✅ built · ⭐ new standard |
 | 06 | [Equilibrium (Chemical Equilibrium)](./06-chemical-equilibrium/) | Physical | ✅ built (chemical) |
 | 07 | Redox Reactions | Physical | ⬜ planned |
 | 08 | [Organic Chemistry — Basic Principles (GOC)](./08-organic-basic-principles/) | Organic | ✅ built |
@@ -32,14 +32,13 @@ astronomy connection) · one-page printable formula sheet. All shown as handwrit
 card, plus printable PDFs in `assets/`. Coaching notes are linked from `notes/README.md` (Google Drive), together with a list of
 **mistakes found in the coaching sheets** (5 wrong answers in their MCQ key). Own handwritten pages go in `notes/my-pages/`.
 
-### 02 — Structure of Atom ✅
-Covers **atomic models, Bohr theory, dual nature, Heisenberg uncertainty, quantum numbers and
-electronic configuration**. Concepts (10 sections: 7 core + a 3-section Advanced cluster — spectral
-series & Rydberg, nodes/orbital counting, numerical depth incl. accelerated-electron λ and configuration
-exceptions; LaTeX + 2 SVGs: concept map, orbital shapes) · 35 solved numericals (10/15/10, with strategy
-steps) · 35 practice problems (approach-hints + collapsible solutions) · deep-dive · formula recap ·
-notes entry point (`notes/notes.md`) · "JEE Questions by Me" log. Google Drive source material filed in
-`notes/scans/`: two of the user's own full-overview formula sheets, plus the full chapter notes PDF.
+### 02 — Structure of Atom ✅ (reworked 2026-12-24, new standard)
+Same standard as Chapter 01. Concepts (13 sections: 8 core, from the discoveries to filling the orbitals, + Advanced on photoelectric
+graphs, Bohr's atom in depth, reading orbital graphs, exchange energy and magnetism, with a **Go deeper** map) · **45 solved**
+(15/15/15) + 1 own JEE question · **45 practice** (15/15/15, hints + solutions) · deep dive (10 sections, including reading starlight) ·
+one-page printable formula sheet. All shown as handwritten-style colour cards with a text version under each card, plus printable PDFs
+in `assets/`. Coaching notes are linked from `notes/README.md` (Google Drive), together with a list of **mistakes found in the coaching
+sheets**. Own handwritten pages go in `notes/my-pages/`.
 
 ### 03 — Classification of Elements & Periodicity ✅
 Covers **the modern periodic law, long-form table, s/p/d/f blocks, and all periodic trends** (atomic/ionic
@@ -63,14 +62,13 @@ formal-charge procedure, VSEPR steric-number method & lone-pair placement, hybri
 tables) · notes entry point (`notes/notes.md`) · "JEE Questions by Me" log. Google Drive source material filed in
 `notes/scans/`: the concept/formula sheet (rendered PNG + vector PDF) and the full chapter notes PDF (~26 MB).
 
-### 05 — Thermodynamics ✅
-Covers **the first law, enthalpy, thermochemistry (Hess, formation, bond enthalpy), entropy, and Gibbs
-energy / spontaneity**. Concepts (10 sections: 7 core + a 3-section Advanced cluster — bond enthalpy /
-Kirchhoff / Born–Haber, ΔG°–K & the spontaneity-switch temperature, reversible vs irreversible &
-isothermal/adiabatic work; LaTeX + 2 SVGs: concept map, Hess's-law cycle) · 35 solved numericals
-(10/15/10, with strategy steps) · 35 practice problems (approach-hints + collapsible solutions) · deep-dive
-· formula recap · notes entry point (`notes/notes.md`) · "JEE Questions by Me" log. Google Drive source
-material filed in `notes/scans/`: two of the user's own full formula sheets, plus the full chapter notes PDF.
+### 05 — Thermodynamics ✅ (reworked 2026-12-24, new standard)
+Same standard as Chapters 01 and 02. Concepts (13 sections: 8 core, from state functions to Gibbs energy, + Advanced on adiabatic
+changes and cycles, Gibbs energy and K, Born–Haber and resonance, calculating entropy changes, with a **Go deeper** map) · **45
+solved** (15/15/15) · **45 practice** (15/15/15, hints + solutions) · deep dive (10 sections, including stars and planets) · one-page
+printable formula sheet. All shown as handwritten-style colour cards with a text version under each card, plus printable PDFs in
+`assets/`. Coaching notes are linked from `notes/README.md` (Google Drive), together with a list of **mistakes found in the coaching
+sheets**. Own handwritten pages go in `notes/my-pages/`.
 
 ### 06 — Equilibrium (Chemical Equilibrium half) ✅
 Concepts (8 sections: dynamic equilibrium, Kc, Kp = Kc(RT)^Δn, properties of K, Q vs K,
