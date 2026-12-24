@@ -4,6 +4,8 @@
 > **Prerequisites:** forces and energy (Chapters 3 and 4), rotation (Chapter 5), derivatives of sine and cosine
 > **JEE weightage:** Very high: one or two questions in every JEE Main paper. In Advanced often mixed with rotation, collisions or friction.
 
+> 🌱 **New to this chapter? Start with [Learn It Step by Step](./00-learn.md).** This page is for revision.
+
 > 🖨️ **Print it in colour:** [concepts.pdf](./assets/concepts.pdf)
 
 ## 📑 Index
