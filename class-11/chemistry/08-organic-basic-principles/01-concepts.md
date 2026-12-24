@@ -1,253 +1,462 @@
-# Organic Chemistry — Basic Principles (GOC) — Concepts
+# Organic Chemistry Basics — Concepts
 
-> **Class 11 · Chemistry · Chapter 8** — Organic Chemistry: Some Basic Principles and Techniques
-> **Branch:** Organic Chemistry
-> **Prerequisites:** [Structure of Atom](../02-structure-of-atom/01-concepts.md) (hybridisation, electronegativity), chemical bonding (covalent bonds, shapes), [Classification & Periodicity](../03-classification-periodicity/01-concepts.md)
-> **JEE weightage:** Very High — GOC is the foundation of **all** organic chemistry. IUPAC naming, electronic effects, intermediate stability and acid/base reasoning are asked every year and underpin every reaction mechanism in Classes 11–12.
+> **Class 11 · Chemistry · Chapter 8** — names, isomers, electron effects, intermediates, acids and bases, purification and analysis
+> **Prerequisites:** [Chemical Bonding](../04-chemical-bonding/01-concepts.md) (hybridisation, resonance) and [Mole Concept](../01-mole-concept/01-concepts.md) (simplest formula)
+> **JEE weightage:** Very high. About a third of JEE Chemistry is organic, and every organic chapter of Class 11 and 12 uses these ideas.
 
-<!-- RENDERING: inside math use \cdot (not ·), \to for arrows, \delta for partial charge, \text{} for groups/formulas, curly arrows described in words. Structures are SVGs. -->
-
----
+> 🖨️ **Print it in colour:** [concepts.pdf](./assets/concepts.pdf)
 
 ## 📑 Index
 
-1. [Classification, hybridisation and shapes](#1-classification)
-2. [IUPAC nomenclature](#2-iupac)
-3. [Isomerism](#3-isomerism)
-4. [Bond fission and reaction intermediates](#4-fission)
-5. [Electronic effects: inductive, resonance, hyperconjugation](#5-electronic-effects)
-6. [Types of organic reactions and reagents](#6-reactions)
-7. [Stability of intermediates and acid–base strength](#7-stability)
+1. [Carbon and the degree of unsaturation](#1-carbon)
+2. [Functional groups and homologous series](#2-groups)
+3. [IUPAC names](#3-names)
+4. [Isomerism](#4-isomerism)
+5. [Breaking bonds: who gives, who takes?](#5-fission)
+6. [Inductive effect](#6-inductive)
+7. [Resonance effect](#7-resonance)
+8. [Hyperconjugation and stable intermediates](#8-stability)
+9. [Types of reactions](#9-reactions)
+10. [Purification and analysis](#10-analysis)
 
 **Advanced (JEE Main & Advanced depth):**
 
-8. [Resonance, aromaticity and resonance energy](#8-resonance)
-9. [Carbocation stability, hyperconjugation counting and rearrangements](#9-carbocation)
-10. [Acidity and basicity, reasoned from all effects together](#10-acidity)
+11. [Aromaticity](#11-aromatic)
+12. [Strength of acids and bases](#12-acids)
+13. [Rearrangements and counting stereoisomers](#13-rearrangement)
+14. [🔭 Go deeper: which problem trains which idea](#14-go-deeper)
 
-Related: [Solved Problems](./02-solved-numericals.md) · [Practice Range](./03-practice.md) · [Deep Dive](./04-deep-dive.md) · [Formula Recap](./05-formula-recap.md)
+Related: [Solved Numericals](./02-solved-numericals.md) · [Practice Range](./03-practice.md) · [Deep Dive](./04-deep-dive.md) · [Formula Sheet](./05-formula-recap.md)
 
 ---
 
 ## 🗺️ Concept map
 
-![GOC concept map](./assets/concept-map.svg)
+![Organic chemistry basics concept map](./assets/cards/c0.webp)
 
 ---
 
-<a id="1-classification"></a>
-## 1. Classification, hybridisation and shapes
+<a id="1-carbon"></a>
+## 1. Carbon and the degree of unsaturation
 
-Organic compounds are carbon compounds. Carbon's versatility comes from **catenation** (C–C chains) and
-**tetravalency** with three hybridisation states:
+![1. Carbon and the degree of unsaturation](./assets/cards/c1.webp)
 
-| Hybridisation | Shape | Bond angle | σ/π | Example |
+<details><summary>📝 Text version (copy / search, clickable links)</summary>
+
+Carbon makes **four** bonds and joins with itself in chains and rings (**catenation**), because C–C bonds are strong.
+
+| $\sigma$ bonds of the carbon | Hybrid | Shape | $s$ character | Example |
 |---|---|---|---|---|
-| $sp^3$ | tetrahedral | $109.5°$ | 4σ | methane, alkanes |
-| $sp^2$ | trigonal planar | $120°$ | 3σ + 1π | ethene, benzene |
-| $sp$ | linear | $180°$ | 2σ + 2π | ethyne |
+| 4 | $sp^3$ | tetrahedral | $25\%$ | ethane |
+| 3 | $sp^2$ | flat, $120°$ | $33\%$ | ethene |
+| 2 | $sp$ | linear | $50\%$ | ethyne |
 
-- A **σ bond** is a head-on overlap (strong, free rotation); a **π bond** is a sideways overlap (weaker, no rotation, source of unsaturation).
-- Compounds are classified as **acyclic (open-chain)** or **cyclic**; and by **functional group** (the reactive site: –OH, –CHO, –COOH, etc.).
+More $s$ character → shorter bonds, and the carbon is **more electronegative**.
+
+**Degree of unsaturation** = number of rings + number of $\pi$ bonds:
+$$\boxed{DU = C+1-\frac{H+X-N}2}$$
+
+$X$ = halogens. O and S do not count.
+
+> [!TIP]
+> $DU = 4$ or more with six or more carbons: think of a **benzene ring** (one ring + three double bonds).
+
+> [!WARNING]
+> Halogens count like **hydrogen**. They are not left out.
+
+</details>
+
+---
+
+<a id="2-groups"></a>
+## 2. Functional groups and homologous series
+
+![2. Functional groups and homologous series](./assets/cards/c2.webp)
+
+<details><summary>📝 Text version (copy / search, clickable links)</summary>
+
+The **functional group** decides the chemistry. A **homologous series** has the same group and a common formula. Neighbours differ by $\mathrm{CH_2}$ ($14$ g/mol).
+
+**Rank for naming, highest first:**
+
+| Rank | Group | Ending | As a prefix |
+|---|---|---|---|
+| 1 | $\mathrm{-COOH}$ | -oic acid | carboxy |
+| 2 | $\mathrm{-SO_3H}$ | -sulphonic acid | sulpho |
+| 3 | $\mathrm{-COOR}$ | alkyl …-oate | |
+| 4 | $\mathrm{-COCl}$ | -oyl chloride | |
+| 5 | $\mathrm{-CONH_2}$ | -amide | |
+| 6 | $\mathrm{-CN}$ | -nitrile | cyano |
+| 7 | $\mathrm{-CHO}$ | -al | oxo, formyl |
+| 8 | C=O (ketone) | -one | oxo |
+| 9 | $\mathrm{-OH}$ | -ol | hydroxy |
+| 10 | $\mathrm{-NH_2}$ | -amine | amino |
+
+**Always prefixes:** fluoro, chloro, bromo, iodo, nitro, alkoxy ($\mathrm{-OR}$), alkyl.
 
 > [!NOTE]
-> **% s-character** rises $sp^3 (25\%) < sp^2 (33\%) < sp (50\%)$. More s-character → electrons held closer
-> to the nucleus → shorter/stronger bonds, higher electronegativity of the carbon, and greater acidity of a
-> C–H bond (ethyne's terminal H is weakly acidic for this reason).
+> C=C and C≡C are not in this list. They change the middle of the name: **-en-**, **-yn-**.
+
+</details>
 
 ---
 
-<a id="2-iupac"></a>
-## 2. IUPAC nomenclature
+<a id="3-names"></a>
+## 3. IUPAC names
 
-A systematic name has: **(substituent prefixes) + (longest-chain root) + (suffix for the principal functional group)**.
+![3. IUPAC names](./assets/cards/c3.webp)
+
+<details><summary>📝 Text version (copy / search, clickable links)</summary>
+
+$$\text{prefixes}+\text{root}+\text{an / en / yn}+\text{ending}$$
+
+Roots: meth, eth, prop, but, pent, hex, hept, oct, non, dec.
 
 **Steps:**
-1. Find the **longest continuous chain** containing the principal functional group → root (meth, eth, prop, but, pent…).
-2. Number from the end giving the **principal functional group the lowest locant** (then lowest set of locants overall).
-3. Name substituents as prefixes (alphabetical order), with locants.
-4. Add the suffix for the functional group.
 
-**Priority of functional groups (suffix order, highest first):**
-$$\text{–COOH} > \text{–SO}_3\text{H} > \text{ester} > \text{amide} > \text{–CN} > \text{–CHO} > \text{>C=O} > \text{–OH} > \text{–NH}_2$$
+1. Find the group with the **highest rank**. It gives the ending.
+2. Main chain: contains this group; then the longest one; then most multiple bonds.
+3. Number so that the **highest group** gets the lowest number. Then multiple bonds. Then the branches.
+4. Put the prefixes in **alphabetical** order. di, tri, tetra are not counted for the alphabet.
 
-> [!IMPORTANT]
-> The **principal functional group** (highest priority present) gets the suffix and the lowest locant;
-> everything else becomes a prefix. Double/triple bonds get locants too. Alphabetical ordering of prefixes
-> ignores multiplying prefixes (di, tri) — "ethyl" before "dimethyl" compares e vs m.
-
----
-
-<a id="3-isomerism"></a>
-## 3. Isomerism
-
-**Isomers** have the same molecular formula but differ in structure or arrangement.
-
-![Structural and stereo isomerism overview](./assets/isomerism.svg)
-
-**Structural (constitutional) isomerism:**
-- **Chain** (different carbon skeleton), **position** (functional group at a different carbon), **functional** (different functional group, e.g. alcohol vs ether), **metamerism** (different alkyl groups around a central atom), **tautomerism** (keto–enol interconversion).
-
-**Stereoisomerism** (same connectivity, different spatial arrangement):
-- **Geometrical (cis–trans)**: restricted rotation about a C=C (needs two different groups on each doubly-bonded carbon).
-- **Optical**: non-superimposable mirror images (chirality), from a carbon with four different groups.
-
-> [!TIP]
-> To spot **functional isomerism**, compute the degree of unsaturation and look for different groups fitting
-> the same formula ($\text{C}_2\text{H}_6\text{O}$ = ethanol or dimethyl ether). **Geometrical isomerism**
-> needs a rigid double bond (or ring) *and* two different substituents on each end.
-
----
-
-<a id="4-fission"></a>
-## 4. Bond fission and reaction intermediates
-
-A covalent bond breaks in two ways:
-- **Homolytic fission:** each atom keeps one electron → **free radicals** (shown with single-barb "fish-hook" arrows). Favoured by non-polar bonds, heat/light.
-- **Heterolytic fission:** one atom takes both electrons → **ions** (carbocation + anion, or carbanion + cation).
-
-| Intermediate | Charge on C | Hybridisation | Geometry | Electron count at C |
-|---|---|---|---|---|
-| **Carbocation** | $+$ | $sp^2$ | trigonal planar | 6 (electron-deficient) |
-| **Carbanion** | $-$ | $sp^3$ | pyramidal | 8 (lone pair) |
-| **Free radical** | neutral | $sp^2$ (≈planar) | planar | 7 (one unpaired) |
-| **Carbene** | neutral | $sp^2$ | bent | 6 |
+| Structure | Name |
+|---|---|
+| $\mathrm{CH_3CH(OH)CH_2CHO}$ | 3-hydroxybutanal |
+| $\mathrm{CH_2{=}CHCH(OH)CH_3}$ | but-3-en-2-ol |
+| $\mathrm{CH_3COCH_2COOH}$ | 3-oxobutanoic acid |
 
 > [!IMPORTANT]
-> **Electrophiles** are electron-pair *acceptors* (electron-loving: $\text{H}^+$, $\text{NO}_2^+$,
-> carbocations); **nucleophiles** are electron-pair *donors* (nucleus-loving: $\text{OH}^-$,
-> $\text{CN}^-$, $\text{NH}_3$, water). A curly (double-barb) arrow always shows movement of an **electron
-> pair** from the nucleophile to the electrophile.
-
----
-
-<a id="5-electronic-effects"></a>
-## 5. Electronic effects: inductive, resonance, hyperconjugation
-
-These effects redistribute electron density and explain almost every stability/reactivity trend.
-
-![Inductive, resonance and hyperconjugation](./assets/electronic-effects.svg)
-
-- **Inductive effect (I):** permanent polarisation through σ bonds, falling off with distance. **–I** groups withdraw electrons ($\text{–NO}_2$, $\text{–CN}$, halogens, $\text{–COOH}$); **+I** groups donate (alkyl groups). Acts through bonds, decreasing along the chain.
-- **Resonance / mesomeric effect (M):** delocalisation of π/lone-pair electrons over a conjugated system. **–M** (withdraw: $\text{–NO}_2$, $\text{–C=O}$, $\text{–CN}$); **+M** (donate: $\text{–OH}$, $\text{–NH}_2$, $\text{–OR}$, halogens). Stronger than inductive and not distance-limited (needs conjugation).
-- **Hyperconjugation:** delocalisation of σ(C–H) electrons into an adjacent empty p-orbital or π system ("no-bond resonance"). More **α-hydrogens** → more hyperconjugation → more stability.
-- **Electromeric effect (E):** a temporary, complete π-electron shift in the presence of an attacking reagent.
+> **Tie-breakers:** double and triple bond tie → the double bond gets the lower number. Two branches tie → the first in the alphabet gets the lower number.
 
 > [!WARNING]
-> **Resonance generally outweighs inductive** when both operate (resonance is not distance-limited). The
-> classic case: in phenol and aniline, the +M (lone-pair donation into the ring) competes with the –I of the
-> electronegative O/N — resonance wins for ring activation, but acidity/basicity needs you to weigh them
-> carefully (Section 10).
+> The carbon of CHO, COOH, CN and $\mathrm{CONH_2}$ is number **1** of the chain and counts for the root.
+
+</details>
 
 ---
 
-<a id="6-reactions"></a>
-## 6. Types of organic reactions and reagents
+<a id="4-isomerism"></a>
+## 4. Isomerism
 
-| Reaction type | What happens |
+![4. Isomerism](./assets/cards/c4.webp)
+
+<details><summary>📝 Text version (copy / search, clickable links)</summary>
+
+Same molecular formula, different molecules.
+
+| Structural isomers | Difference | Example |
+|---|---|---|
+| chain | skeleton | butane, 2-methylpropane |
+| position | place of the group | propan-1-ol, propan-2-ol |
+| functional | group | ethanol, methoxymethane |
+| metamers | alkyl groups on both sides of O, S, NH, CO | ethoxyethane, 1-methoxypropane |
+| tautomers | an H moves, both in balance | $\mathrm{CH_3CHO}$, $\mathrm{CH_2{=}CHOH}$ |
+
+**Stereoisomers** have the same connections but a different arrangement in space:
+
+- **Geometrical (cis, trans):** no free rotation (C=C or ring), and each of the two carbons carries **two different** groups.
+- **Optical:** the molecule and its mirror image do not match. The usual reason: a **chiral** carbon with four different groups.
+
+> [!TIP]
+> Cis and trans need equal groups to compare. If all four differ, use $Z$ (higher groups on the same side) and $E$ (opposite).
+
+> [!WARNING]
+> $\mathrm{CH_3CH{=}CHCH_3}$ **does** have cis and trans forms: each carbon carries H and $\mathrm{CH_3}$. What is forbidden is two equal groups on the **same** carbon.
+
+</details>
+
+---
+
+<a id="5-fission"></a>
+## 5. Breaking bonds: who gives, who takes?
+
+![5. Breaking bonds: who gives, who takes?](./assets/cards/c5.webp)
+
+<details><summary>📝 Text version (copy / search, clickable links)</summary>
+
+| | Homolysis | Heterolysis |
+|---|---|---|
+| Who gets the electrons | one each | one partner gets both |
+| Products | free radicals | cation and anion |
+| Helped by | light, heat, peroxides | polar solvents |
+
+| Intermediate | Outer electrons of C | Shape |
+|---|---|---|
+| carbocation $\mathrm{R_3C^+}$ | $6$ | $sp^2$, flat |
+| radical $\mathrm{R_3C^\bullet}$ | $7$ | nearly flat |
+| carbanion $\mathrm{R_3C^-}$ | $8$ | $sp^3$, pyramid |
+| carbene $\mathrm{:CR_2}$ | $6$, neutral | $sp^2$ or $sp$ |
+
+**Nucleophile:** gives an electron pair: $\mathrm{OH^-}$, $\mathrm{CN^-}$, $\mathrm{NH_3}$, $\mathrm{H_2O}$, C=C.
+**Electrophile:** takes an electron pair: $\mathrm{H^+}$, $\mathrm{NO_2^+}$, $\mathrm{BF_3}$, $\mathrm{AlCl_3}$, $\mathrm{R_3C^+}$, the C of C=O.
+
+> [!IMPORTANT]
+> A curved arrow shows the way of an **electron pair**. It starts at the pair (lone pair or bond) and ends where the pair goes. Never start an arrow at a positive charge.
+
+</details>
+
+---
+
+<a id="6-inductive"></a>
+## 6. Inductive effect
+
+![6. Inductive effect](./assets/cards/c6.webp)
+
+<details><summary>📝 Text version (copy / search, clickable links)</summary>
+
+Electrons in $\sigma$ bonds are pulled toward the more electronegative atom. The effect is **permanent**, and it dies out after about three bonds.
+
+| Effect | Groups, strongest first |
 |---|---|
-| **Substitution** | one atom/group replaced by another (e.g. halogenation of alkanes) |
-| **Addition** | two groups add across a multiple bond (alkenes, alkynes) |
-| **Elimination** | a small molecule removed to form a multiple bond (e.g. dehydrohalogenation) |
-| **Rearrangement** | atoms reorganise within a molecule (e.g. carbocation shifts) |
+| $-I$ (pull) | $\mathrm{NR_3^+}$ > $\mathrm{NO_2}$ > CN > COOH > F > Cl > Br > I > OR > OH > $\mathrm{C_6H_5}$ |
+| $+I$ (push) | $\mathrm{O^-}$ > $\mathrm{(CH_3)_3C}$ > $\mathrm{(CH_3)_2CH}$ > $\mathrm{C_2H_5}$ > $\mathrm{CH_3}$ |
 
-Reagents are **electrophilic** (seek electrons) or **nucleophilic** (donate electrons); mechanisms are named
-accordingly ($S_N$, $S_E$, $A_E$, $A_N$, $E1/E2$).
+H is the zero point.
+
+> [!WARNING]
+> tert-Butyl pushes **more** than methyl. The coaching sheet has this order the wrong way round.
 
 > [!NOTE]
-> Markovnikov's rule (addition of HX to an unsymmetrical alkene): H adds to the carbon with **more** H's, so
-> the more stable (more substituted) carbocation forms. Anti-Markovnikov (peroxide/radical) reverses this.
-> These follow directly from **carbocation/radical stability** (Section 9).
+> The **electromeric effect** is different: a $\pi$ pair moves completely to one atom, but only **while** a reagent attacks. It is temporary.
+
+</details>
 
 ---
 
-<a id="7-stability"></a>
-## 7. Stability of intermediates and acid–base strength
+<a id="7-resonance"></a>
+## 7. Resonance effect
 
-**Carbocation stability** (most to least): $3° > 2° > 1° > \text{methyl}$ — more alkyl groups (+I and
-hyperconjugation) stabilise the positive charge; **resonance** (allyl, benzyl) stabilises even more.
+![7. Resonance effect](./assets/cards/c7.webp)
 
-**Carbanion/free-radical stability:** carbanions are *opposite* for inductive (electron-withdrawing groups
-stabilise them); radical stability parallels carbocations ($3° > 2° > 1°$).
+<details><summary>📝 Text version (copy / search, clickable links)</summary>
 
-**Acidity & basicity** (preview of Section 10): a species is a **stronger acid** if its conjugate base is
-more stable (by –I, resonance, or more s-character). Carboxylic acids > phenols > water > alcohols > alkynes.
+$\pi$ electrons and lone pairs move along a **conjugated** chain: single and double bonds in turn, or a lone pair or empty orbital beside a double bond. Also permanent, and it works over long distances.
+
+| Effect | Groups |
+|---|---|
+| $+R$ (push), lone pair on the atom next to the ring | $\mathrm{O^-}$, $\mathrm{NH_2}$, $\mathrm{NR_2}$, OH, OR, NHCOR, halogens |
+| $-R$ (pull), multiple bond next to the ring | $\mathrm{NO_2}$, CN, CHO, COR, COOH, $\mathrm{SO_3H}$ |
+
+$$\boxed{\text{resonance acts only on the ortho and para places of the ring}}$$
+
+**Which structure counts more?** (1) all octets full, (2) fewer charges, (3) negative charge on the more electronegative atom, (4) unlike charges close together.
 
 > [!TIP]
-> One unifying rule: **anything that stabilises the product (intermediate, conjugate base, or conjugate
-> acid) drives the equilibrium/reactivity that way.** Stabilise a carbocation → faster reaction via it;
-> stabilise a conjugate base → stronger acid. Electronic effects are just the tools that do the stabilising.
+> OH and $\mathrm{NH_2}$: $+R$ is much stronger than $-I$ → they push. Halogens: $-I$ is stronger than $+R$ → they pull, but still guide to ortho and para.
+
+</details>
 
 ---
 
-<!-- ===== ADVANCED CLUSTER (required on every chapter) ===== -->
+<a id="8-stability"></a>
+## 8. Hyperconjugation and stable intermediates
 
-<a id="8-resonance"></a>
-## 8. Resonance, aromaticity and resonance energy
+![8. Hyperconjugation and stable intermediates](./assets/cards/c8.webp)
 
-**Resonance** describes a real molecule as a hybrid of contributing structures (not rapidly interconverting
-forms). Rules for a **major** contributor: more covalent bonds, every atom with an octet, minimal/most
-favourably-placed formal charges, negative charge on the more electronegative atom.
+<details><summary>📝 Text version (copy / search, clickable links)</summary>
 
-**Aromaticity (Hückel's rule):** a cyclic, planar, fully conjugated system with $(4n+2)$ π electrons is
-**aromatic** and unusually stable (benzene: 6 π electrons, $n=1$). $(4n)$ π electrons → **antiaromatic**
-(destabilised); non-planar/non-conjugated → **non-aromatic**.
+A C–H bond beside an $sp^2$ carbon shares its electrons with the empty or half-empty $p$ orbital. More $\alpha$ hydrogens → more stable.
 
-**Resonance energy** is the extra stability of the real hybrid over the best single structure (benzene ≈
-$150\ \mathrm{kJ/mol}$).
+Count them: $\mathrm{C_2H_5^+}$ has $3$, $\mathrm{(CH_3)_2CH^+}$ has $6$, $\mathrm{(CH_3)_3C^+}$ has $9$.
+
+The C–H bond must lie parallel to the $p$ orbital. This also makes the C–C bond a little shorter.
+
+$$\text{alkenes, cations and radicals:}\quad \boxed{\text{more }\alpha\text{ hydrogens}\Rightarrow\text{more stable}}$$
+
+| Particle | Order of stability |
+|---|---|
+| Carbocation | $\mathrm{(C_6H_5)_3C^+}$ > benzyl ≈ allyl ≈ tertiary > secondary > primary > $\mathrm{CH_3^+}$ > vinyl, phenyl |
+| Radical | benzyl, allyl > tertiary > secondary > primary > $\mathrm{CH_3^\bullet}$ |
+| Carbanion | benzyl, allyl > $\mathrm{CH_3^-}$ > primary > secondary > tertiary |
+| Alkene | more alkyl groups on C=C; trans > cis |
+
+**Order of the effects:** aromaticity > resonance > hyperconjugation > inductive effect.
 
 > [!IMPORTANT]
-> Test aromaticity in order: **cyclic → planar → fully conjugated (every ring atom has a p-orbital) →
-> count π electrons → $4n+2$?** Lone pairs in the ring p-system count (e.g. pyrrole's N lone pair makes 6 π
-> electrons). This single checklist handles every "is it aromatic?" question.
+> Carbanions go the **other way round**: alkyl groups push electrons to a carbon that already has too many. $\mathrm{NO_2}$, CN and CO make carbanions stable.
+
+</details>
 
 ---
 
-<a id="9-carbocation"></a>
-## 9. Carbocation stability, hyperconjugation counting and rearrangements
+<a id="9-reactions"></a>
+## 9. Types of reactions
 
-**Order of carbocation stability:**
-$$\text{benzyl} \approx \text{allyl} > 3° > 2° > 1° > \text{methyl} > \text{vinyl}$$
-Resonance (benzyl/allyl) beats hyperconjugation/inductive (3°).
+![9. Types of reactions](./assets/cards/c9.webp)
 
-**Hyperconjugation counting:** stability increases with the number of **α C–H bonds**. A *tert*-butyl cation
-has 9 α-hydrogens (very stable); ethyl cation has 3.
+<details><summary>📝 Text version (copy / search, clickable links)</summary>
 
-**Rearrangements:** a less stable carbocation rearranges to a more stable one via a **1,2-hydride or
-1,2-methyl shift** — a signature of carbocation mechanisms (and a trap when predicting products).
+| Type | What happens | Example |
+|---|---|---|
+| Substitution | one group takes the place of another | $\mathrm{CH_3Br+OH^-\to CH_3OH+Br^-}$ |
+| Addition | $\pi$ bond opens, two groups join | $\mathrm{C_2H_4+Br_2\to C_2H_4Br_2}$ |
+| Elimination | two groups leave, $\pi$ bond forms | $\mathrm{C_2H_5OH\to C_2H_4+H_2O}$ |
+| Rearrangement | the skeleton changes | butane → 2-methylpropane |
+
+**Named after the attacking particle:** electrophilic addition (alkenes), electrophilic substitution (benzene), nucleophilic addition (C=O), nucleophilic substitution (R–X), radical substitution (alkanes with $\mathrm{Cl_2}$ in light).
+
+> [!TIP]
+> Electron-rich molecules (alkenes, benzene) are attacked by **electrophiles**. Electron-poor carbons (C=O, C–X) are attacked by **nucleophiles**.
+
+> [!NOTE]
+> Oxidation in organic chemistry: more bonds to O or fewer to H. Alcohol → aldehyde → acid.
+
+</details>
+
+---
+
+<a id="10-analysis"></a>
+## 10. Purification and analysis
+
+![10. Purification and analysis](./assets/cards/c10.webp)
+
+<details><summary>📝 Text version (copy / search, clickable links)</summary>
+
+| Method | For |
+|---|---|
+| Crystallisation | solids: soluble in the hot solvent, little in the cold one |
+| Sublimation | camphor, naphthalene, benzoic acid |
+| Simple / fractional distillation | boiling points far apart / close together |
+| Reduced pressure | liquids that break up when boiling (glycerol) |
+| Steam distillation | does not mix with water, goes with steam (aniline) |
+| Chromatography | small amounts, similar substances: $R_f=\dfrac{\text{way of the substance}}{\text{way of the solvent}}$ |
+
+**Which elements? Lassaigne's test:** melt with sodium → NaCN, $\mathrm{Na_2S}$, NaX. N: Prussian blue. S: violet with nitroprusside. X: AgX (first boil with $\mathrm{HNO_3}$).
+
+**How much?** ($m$ = mass of the sample)
+
+| Element | Method | Percentage |
+|---|---|---|
+| C, H | burning (Liebig) | $\dfrac{12}{44}\dfrac{m_{\mathrm{CO_2}}}m\times100$, $\ \dfrac2{18}\dfrac{m_{\mathrm{H_2O}}}m\times100$ |
+| N | Dumas: volume of $\mathrm{N_2}$ | $\dfrac{28\thinspace n(\mathrm{N_2})}m\times100$ |
+| N | Kjeldahl: $\mathrm{NH_3}$ into acid | $\dfrac{14\thinspace n(\mathrm{NH_3})}m\times100$ |
+| Halogen | Carius: AgX | $\dfrac{M_X}{M_{AgX}}\dfrac{m_{AgX}}m\times100$ |
+| S | Carius: $\mathrm{BaSO_4}$ | $\dfrac{32}{233}\dfrac{m_{\mathrm{BaSO_4}}}m\times100$ |
 
 > [!WARNING]
-> Whenever a reaction goes through a carbocation (e.g. HX addition, $S_N1$, dehydration), **check for a
-> possible 1,2-shift** to a more stable cation — the major product often comes from the *rearranged* cation,
-> not the one you first draw. This is a favourite JEE "unexpected product" question.
+> Lassaigne's test only **detects** nitrogen. It does not measure it. Kjeldahl's method fails for $\mathrm{NO_2}$, N=N and N in a ring like pyridine.
+
+</details>
 
 ---
 
-<a id="10-acidity"></a>
-## 10. Acidity and basicity, reasoned from all effects together
+<a id="11-aromatic"></a>
+## 11. Aromaticity
 
-**Acidity** = stability of the conjugate base (after losing H⁺):
-- **Carboxylic acids** are strong (the carboxylate is resonance-stabilised over two equivalent O's).
-- **Electron-withdrawing groups (–I)** increase acidity (trichloroacetic acid ≫ acetic acid).
-- **Phenol > water > alcohol** (phenoxide is resonance-stabilised; alkyl +I destabilises alkoxide).
+![11. Aromaticity](./assets/cards/c11.webp)
 
-**Basicity** = availability of a lone pair / stability of the conjugate acid:
-- **Aliphatic amines** are more basic than ammonia (+I of alkyl); **aniline is weaker** (the N lone pair is delocalised into the ring, so less available).
-- In water, the order of amine basicity is complicated by solvation: often $2° > 1° > 3°$ for the lower members.
+<details><summary>📝 Text version (copy / search, clickable links)</summary>
+
+**Four conditions:** ring, flat, a $p$ orbital on **every** ring atom, and
+$$\boxed{4n+2\ \pi\text{ electrons}:\quad 2, 6, 10, 14,\dots}$$
+
+| Kind | Condition | Example |
+|---|---|---|
+| Aromatic: very stable | all four | benzene, $\mathrm{C_5H_5^-}$, $\mathrm{C_7H_7^+}$, pyridine |
+| Antiaromatic: very unstable | flat, conjugated, $4n$ electrons | cyclobutadiene, $\mathrm{C_5H_5^+}$ |
+| Non-aromatic | a condition fails (not flat or not conjugated) | cyclohexene, cyclooctatetraene |
+
+**Counting:** double bond $2$; negative charge $2$; positive charge $0$; a lone pair counts only if the atom has **no** double bond in the ring.
+
+- Pyrrole, furan: one lone pair counts → $6$.
+- Pyridine: the lone pair does **not** count, it lies in the plane → $6$ from the double bonds.
+
+> [!TIP]
+> A molecule goes far to become aromatic: cyclopentadiene gives off $\mathrm{H^+}$ easily, and bromocycloheptatriene is a **salt**, $\mathrm{C_7H_7^+Br^-}$.
+
+</details>
+
+---
+
+<a id="12-acids"></a>
+## 12. Strength of acids and bases
+
+![12. Strength of acids and bases](./assets/cards/c12.webp)
+
+<details><summary>📝 Text version (copy / search, clickable links)</summary>
+
+**One rule for acids:** look at the **anion**. The better its charge is spread, the stronger the acid. Small $\mathrm pK_a$ = strong.
+
+| Acid | $\mathrm pK_a$ | Anion |
+|---|---|---|
+| $\mathrm{Cl_3CCOOH}$ | $0.7$ | $-I$ of three Cl |
+| $\mathrm{HCOOH}$ | $3.75$ | charge on two equal O, nothing pushes |
+| $\mathrm{C_6H_5COOH}$ | $4.20$ | ring pushes a little by resonance |
+| $\mathrm{CH_3COOH}$ | $4.76$ | $+I$ of $\mathrm{CH_3}$ |
+| Phenol | $10.0$ | spread into the ring |
+| Water | $15.7$ | charge stays on O |
+| Ethanol | $16$ | charge on O, $+I$ of the alkyl group |
+| Ethyne | $25$ | $sp$ carbon |
+
+- $-I$ and $-R$ groups make acids stronger, $+I$ and $+R$ weaker.
+- **Ortho effect:** nearly every group in the ortho place makes benzoic acid **stronger**.
+
+**Bases:** how free is the lone pair?
+
+$$\text{in water:}\quad \mathrm{(CH_3)_2NH>CH_3NH_2>(CH_3)_3N>NH_3>C_6H_5NH_2}$$
+
+> [!WARNING]
+> For **ethyl** groups the order in water is $\mathrm{(C_2H_5)_2NH>(C_2H_5)_3N>C_2H_5NH_2>NH_3}$. Learn both.
+
+</details>
+
+---
+
+<a id="13-rearrangement"></a>
+## 13. Rearrangements and counting stereoisomers
+
+![13. Rearrangements and counting stereoisomers](./assets/cards/c13.webp)
+
+<details><summary>📝 Text version (copy / search, clickable links)</summary>
+
+**A carbocation moves to a better place** if it can: an H or an alkyl group of the **neighbour** carbon jumps over with its electron pair.
+
+| Before | Shift | After |
+|---|---|---|
+| $\mathrm{(CH_3)_2CH{-}CH_2^+}$ primary | H | $\mathrm{(CH_3)_3C^+}$ tertiary |
+| $\mathrm{(CH_3)_3C{-}CH_2^+}$ primary | $\mathrm{CH_3}$ | $\mathrm{(CH_3)_2C^+{-}C_2H_5}$ tertiary |
+
+**Number of stereoisomers** with $n$ centres (chiral carbons and C=C with two forms):
+
+- the two halves of the molecule are **different**: $2^n$
+- two **equal** halves, $n$ chiral carbons, $n$ even: $2^{n-1}$ optically active $+\ 2^{\frac n2-1}$ meso
+
+Tartaric acid: $n=2$: $2+1=3$.
 
 > [!IMPORTANT]
-> Weigh the effects in order: **resonance (if present) usually dominates, then inductive, then
-> hybridisation/s-character, then solvation.** For acids, ask "how stable is the conjugate base?"; for bases,
-> "how available is the lone pair?". Every GOC acidity/basicity ranking reduces to these two questions.
+> **Meso** = has chiral carbons, but also a mirror plane inside. It does not turn polarised light.
+
+> [!NOTE]
+> A chiral molecule can also exist without a chiral carbon: allenes with two different groups at each end ([P31](./03-practice.md#p31)).
+
+</details>
+
+---
+
+<a id="14-go-deeper"></a>
+## 14. 🔭 Go deeper: which problem trains which idea
+
+| Idea | Start here | Then this | Go deeper |
+|---|---|---|---|
+| Degree of unsaturation | [B2](./02-solved-numericals.md#b2) | [P1](./03-practice.md#p1) | [P44](./03-practice.md#p44) |
+| Names | [B3](./02-solved-numericals.md#b3), [B4](./02-solved-numericals.md#b4) | [M1](./02-solved-numericals.md#m1), [M2](./02-solved-numericals.md#m2), [M3](./02-solved-numericals.md#m3) | [A13](./02-solved-numericals.md#a13) |
+| Counting isomers | [B6](./02-solved-numericals.md#b6), [P7](./03-practice.md#p7) | [M4](./02-solved-numericals.md#m4), [M5](./02-solved-numericals.md#m5) | [A3](./02-solved-numericals.md#a3), [P32](./03-practice.md#p32) |
+| Stereoisomers | [B7](./02-solved-numericals.md#b7) | [P28](./03-practice.md#p28) | [A2](./02-solved-numericals.md#a2), [P45](./03-practice.md#p45) |
+| Intermediates | [B9](./02-solved-numericals.md#b9), [B10](./02-solved-numericals.md#b10) | [M12](./02-solved-numericals.md#m12) | [A6](./02-solved-numericals.md#a6), [A14](./02-solved-numericals.md#a14) |
+| Hyperconjugation | [P13](./03-practice.md#p13) | [M6](./02-solved-numericals.md#m6) | [A1](./02-solved-numericals.md#a1), [A10](./02-solved-numericals.md#a10) |
+| Resonance | [M11](./02-solved-numericals.md#m11) | [P27](./03-practice.md#p27) | [A15](./02-solved-numericals.md#a15), [P41](./03-practice.md#p41) |
+| Aromaticity | [B13](./02-solved-numericals.md#b13) | [P36](./03-practice.md#p36) | [A4](./02-solved-numericals.md#a4), [A5](./02-solved-numericals.md#a5) |
+| Acids | [B12](./02-solved-numericals.md#b12) | [M7](./02-solved-numericals.md#m7), [M8](./02-solved-numericals.md#m8), [M9](./02-solved-numericals.md#m9) | [A7](./02-solved-numericals.md#a7), [P42](./03-practice.md#p42) |
+| Bases | [M10](./02-solved-numericals.md#m10) | [P26](./03-practice.md#p26) | [A8](./02-solved-numericals.md#a8), [P37](./03-practice.md#p37) |
+| Purification | [B14](./02-solved-numericals.md#b14) | [P14](./03-practice.md#p14) | [A11](./02-solved-numericals.md#a11) |
+| Analysis | [B15](./02-solved-numericals.md#b15) | [M13](./02-solved-numericals.md#m13), [M14](./02-solved-numericals.md#m14), [M15](./02-solved-numericals.md#m15) | [A9](./02-solved-numericals.md#a9), [A12](./02-solved-numericals.md#a12) |
 
 ---
 
 ## ✅ One-line summary
 
-> Organic behaviour follows from **carbon's hybridisation** (sp³/sp²/sp), systematic **IUPAC naming**, and
-> **isomerism**. Bonds break homolytically (radicals) or heterolytically (carbocation/carbanion); reactivity
-> is governed by **electronic effects** (inductive, resonance, hyperconjugation) that stabilise intermediates
-> and conjugate bases. Carbocation stability ($3° >2°>1°$, resonance best), aromaticity ($4n+2$), and
-> acid/base strength all reduce to **"what stabilises the key species?"**
+![The whole chapter in one box](./assets/cards/c15.webp)
 
-**Next:** [Solved Problems →](./02-solved-numericals.md)
+> Name the molecule by its highest group, count rings and double bonds, and then ask one question: where are electrons missing and where are there too many? Inductive effect, resonance, hyperconjugation and aromaticity decide how stable each particle is. The more stable the particle, the easier it forms: this explains acids, bases and nearly every reaction.
+
+**Next:** [Solved Numericals →](./02-solved-numericals.md)

@@ -10,12 +10,12 @@ Chapters are tagged **Physical / Organic / Inorganic**, since that is how JEE ch
 |---|---|---|---|
 | 01 | [Some Basic Concepts (Mole Concept)](./01-mole-concept/) | Physical | ✅ built · ⭐ new standard |
 | 02 | [Structure of Atom](./02-structure-of-atom/) | Physical | ✅ built · ⭐ new standard |
-| 03 | [Classification of Elements & Periodicity](./03-classification-periodicity/) | Inorganic | ✅ built |
-| 04 | [Chemical Bonding & Molecular Structure](./04-chemical-bonding/) | Inorganic | ✅ built |
+| 03 | [Classification of Elements & Periodicity](./03-classification-periodicity/) | Inorganic | ✅ built · ⭐ new standard |
+| 04 | [Chemical Bonding & Molecular Structure](./04-chemical-bonding/) | Inorganic | ✅ built · ⭐ new standard |
 | 05 | [Thermodynamics (chemical)](./05-thermodynamics/) | Physical | ✅ built · ⭐ new standard |
 | 06 | [Equilibrium (Chemical Equilibrium)](./06-chemical-equilibrium/) | Physical | ✅ built · ⭐ new standard (chemical) |
 | 07 | Redox Reactions | Physical | ⬜ planned |
-| 08 | [Organic Chemistry — Basic Principles (GOC)](./08-organic-basic-principles/) | Organic | ✅ built |
+| 08 | [Organic Chemistry — Basic Principles (GOC)](./08-organic-basic-principles/) | Organic | ✅ built · ⭐ new standard |
 | 09 | Hydrocarbons | Organic | ⬜ planned |
 
 **Legend:** ✅ built · 🟨 in progress · ⬜ planned
@@ -40,27 +40,21 @@ one-page printable formula sheet. All shown as handwritten-style colour cards wi
 in `assets/`. Coaching notes are linked from `notes/README.md` (Google Drive), together with a list of **mistakes found in the coaching
 sheets**. Own handwritten pages go in `notes/my-pages/`.
 
-### 03 — Classification of Elements & Periodicity ✅
-Covers **the modern periodic law, long-form table, s/p/d/f blocks, and all periodic trends** (atomic/ionic
-radius, ionisation enthalpy, electron gain enthalpy, electronegativity). Concepts (10 sections: 7 core + a
-3-section Advanced cluster — effective nuclear charge & Slater's rules, half/fully-filled anomalies &
-successive ionisation, diagonal relationships & position→properties; LaTeX + 2 SVGs: concept map, trend
-map) · 35 solved problems (10/15/10, reasoning + a few numericals: Z_eff, position-from-config,
-successive-IE group assignment) · 35 practice problems (approach-hints + collapsible solutions) · deep-dive
-· formula recap · notes entry point (`notes/notes.md`) · "JEE Questions by Me" log. Google Drive source
-material filed in `notes/scans/`: the formula sheet (rendered PNG + vector PDF) and the full chapter notes PDF.
+### 03 — Classification of Elements & Periodicity ✅ (reworked 2026-12-24, new standard)
+Same standard as Chapters 01, 02, 05 and 06. Concepts (14 sections: 9 core, from triads to oxides, + Advanced on Slater's rules,
+poor screening by d and f electrons, diagonal pairs, three scales of electronegativity, with a **Go deeper** map) · **45 solved**
+(15/15/15) · **45 practice** (15/15/15, hints + solutions) · deep dive (10 sections, including where the elements come from) ·
+one-page printable formula sheet. All shown as handwritten-style colour cards with a text version under each card, plus printable
+PDFs in `assets/`. Coaching notes are linked from `notes/README.md` (Google Drive), together with a list of **mistakes found in the
+coaching sheets**. Own handwritten pages go in `notes/my-pages/`.
 
-### 04 — Chemical Bonding & Molecular Structure ✅
-Covers **the octet rule & its exceptions, ionic bonding & lattice enthalpy, covalent bonding / Lewis structures
-/ formal charge, bond parameters, VSEPR shapes, valence-bond theory & hybridisation, and molecular orbital
-theory**. Concepts (10 sections: 7 core + a 3-section Advanced cluster — resonance & the best contributor,
-dipole moment / % ionic character / Fajans' rules, hydrogen bonding; LaTeX + 1 SVG concept map) · 35 solved
-problems (10/15/10: formal charge, VSEPR shape, hybridisation, MOT bond order & magnetism, dipole vectors,
-Fajans, H-bonding) · 35 practice problems (approach-hints + collapsible solutions) · deep-dive (Lewis +
-formal-charge procedure, VSEPR steric-number method & lone-pair placement, hybridisation shortcut, MOT filling
-& the σ/π ordering switch, polarity from shape, VBT-vs-MOT-vs-VSEPR, Fajans) · formula recap (VSEPR & hybridisation
-tables) · notes entry point (`notes/notes.md`) · "JEE Questions by Me" log. Google Drive source material filed in
-`notes/scans/`: the concept/formula sheet (rendered PNG + vector PDF) and the full chapter notes PDF (~26 MB).
+### 04 — Chemical Bonding & Molecular Structure ✅ (reworked 2026-12-24, new standard)
+Same standard as Chapters 01, 02, 03, 05 and 06. Concepts (14 sections: 10 core, from the octet rule to the hydrogen bond, + Advanced
+on Fajans' rules, bond angles and Bent's rule, back bonding and bridges, with a **Go deeper** map) · **45 solved** (15/15/15) ·
+**45 practice** (15/15/15, hints + solutions) · deep dive (10 sections, including molecules in space) · one-page printable formula
+sheet. All shown as handwritten-style colour cards with a text version under each card, plus printable PDFs in `assets/`. Coaching
+notes are linked from `notes/README.md` (Google Drive), together with a list of **mistakes found in the coaching sheets**. Own
+handwritten pages go in `notes/my-pages/`.
 
 ### 05 — Thermodynamics ✅ (reworked 2026-12-24, new standard)
 Same standard as Chapters 01 and 02. Concepts (13 sections: 8 core, from state functions to Gibbs energy, + Advanced on adiabatic
@@ -86,15 +80,15 @@ coaching sheets**. Own handwritten pages go in `notes/my-pages/`.
 
 ---
 
-### 08 — Organic Chemistry: Basic Principles (GOC) ✅
-Covers **hybridisation & shapes, IUPAC nomenclature, isomerism, bond fission & reaction intermediates,
-electronic effects (inductive/resonance/hyperconjugation), reaction types, and stability/acid–base reasoning**.
-Concepts (10 sections: 7 core + a 3-section Advanced cluster — resonance & aromaticity (Hückel), carbocation
-stability & rearrangements, acidity/basicity from all effects together; LaTeX + 3 SVGs: concept map,
-electronic effects, isomerism) · 35 solved problems (10/15/10, reasoning + counting) · 35 practice problems
-(approach-hints + collapsible solutions) · deep-dive · formula recap · notes entry point (`notes/notes.md`)
-· "JEE Questions by Me" log. Google Drive source material filed in `notes/scans/`: the formula sheet
-(rendered PNG + vector PDF) and the full chapter notes PDF.
+### 08 — Organic Chemistry: Basic Principles (GOC) ✅ (reworked 2026-12-24, new standard)
+Same standard as Chapters 01 to 06. Concepts (14 sections: 10 core, from the degree of unsaturation to purification and analysis,
++ Advanced on aromaticity, strength of acids and bases, rearrangements and stereoisomers, with a **Go deeper** map) · **45 solved**
+(15/15/15) · **45 practice** (15/15/15, hints + solutions) · deep dive (10 sections, including organic molecules in space) · one-page
+printable formula sheet. Names, isomer counts and stereoisomers were checked with chemistry software (OPSIN, RDKit). All shown as
+handwritten-style colour cards with a text version under each card, plus printable PDFs in `assets/`. Coaching notes are linked from
+`notes/README.md` (Google Drive), together with a list of **mistakes found in the coaching sheets**. Own handwritten pages go in
+`notes/my-pages/`.
+
 
 > **Weightage note:** The mole concept is foundational — stoichiometry questions appear in JEE
 > Main & Advanced every year, and this chapter underpins almost all Physical and Inorganic numericals.

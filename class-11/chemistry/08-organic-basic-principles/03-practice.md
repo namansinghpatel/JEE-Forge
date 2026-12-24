@@ -1,521 +1,1112 @@
-# Organic Chemistry (GOC) — Practice Range
+# Organic Chemistry Basics — Practice Range
 
-> **35 problems to solve yourself**, split **Basic (10) · Medium (15) · Advanced (10)**. Mostly reasoning —
-> *name, classify, rank, predict* — with a few counting problems. Each has a **💡 Approach hint** (reveal
-> only if stuck) and a **collapsible answer**. Attempt with pen and paper first.
+> **45 problems to solve yourself**: 🟢 Basic (P1–P15) · 🟡 Medium (P16–P30, JEE Main level) · 🔴 Advanced (P31–P45, JEE Advanced pattern).
+> Use pen and paper. Open the hint only after an honest try.
+> **Print it in colour:** [practice.pdf](./assets/practice.pdf) (questions first, then hints, then solutions)
 
-<!-- RENDERING: inside math use \cdot (not ·), \to, \delta, \text{} for groups. -->
+> **Convention:** IUPAC names in the form butan-2-ol. $\mathrm pK_a$ values in water at $25$ °C (very weak acids: estimates). "Isomers" means structural isomers unless stereoisomers are asked for.
 
-> **Guiding idea:** "what stabilises the key species?" — carbocation, radical, conjugate base, conjugate acid. Electronic effects are the tools.
+Related: [Concepts](./01-concepts.md) · [Solved Numericals](./02-solved-numericals.md) · [Formula Sheet](./05-formula-recap.md)
 
 ---
 
 ## 📑 Index
 
-- [Basic (P1–P10)](#basic)
-- [Medium (P11–P25)](#medium)
-- [Advanced (P26–P35)](#advanced)
-- [How to log your attempts](#log)
+**🟢 Basic** — [P1](#p1) Unsaturation · [P2](#p2) Two names · [P3](#p3) Structure from the name · [P4](#p4) Three carbons · [P5](#p5) Next in line · [P6](#p6) Find the group · [P7](#p7) Pentanes · [P8](#p8) Same formula · [P9](#p9) Four different groups · [P10](#p10) Pick the electrophile · [P11](#p11) Two effects of chlorine · [P12](#p12) Unequal breaking · [P13](#p13) Radicals · [P14](#p14) Choose the distillation · [P15](#p15) A spot on the plate
 
-Related: [Concepts](./01-concepts.md) · [Solved Problems](./02-solved-numericals.md) · [Formula Recap](./05-formula-recap.md)
+**🟡 Medium (JEE Main level)** — [P16](#p16) Alcohol with chlorine · [P17](#p17) Building block of rubber · [P18](#p18) On the ring · [P19](#p19) Three carbons and an oxygen · [P20](#p20) Halogens on benzene · [P21](#p21) A hidden form · [P22](#p22) Hyperconjugation · [P23](#p23) Halogenated acetic acids · [P24](#p24) More and more chlorine · [P25](#p25) Four OH compounds · [P26](#p26) Substituted anilines · [P27](#p27) Nitrobenzene · [P28](#p28) Two double bonds · [P29](#p29) Combustion · [P30](#p30) Chlorine by Carius
+
+**🔴 Advanced (JEE Advanced pattern)** — [P31](#p31) Chiral without a chiral carbon · [P32](#p32) Pentanols · [P33](#p33) Chiral pentanols · [P34](#p34) Who has cis and trans? · [P35](#p35) Matching: methods · [P36](#p36) Lone pair in or out? · [P37](#p37) Two nitrogen rings · [P38](#p38) A shift again · [P39](#p39) An amine · [P40](#p40) Limits of Kjeldahl · [P41](#p41) Conjugated diene · [P42](#p42) Two dicarboxylic acids · [P43](#p43) Picric acid · [P44](#p44) A football in space · [P45](#p45) Sugar chain
+
+[How to log your attempts](#log)
 
 ---
 
 <a id="basic"></a>
-## 🟢 Basic (P1–P10)
+## 🟢 Basic
 
-**P1.** Hybridisation of carbon in methane?
+<a id="p1"></a>
+### P1 · Unsaturation
 
-<details><summary>💡 Approach hint</summary>
+![P1 Unsaturation](./assets/cards/p1.webp)
 
-4 σ bonds, tetrahedral.
+<details><summary>💡 Hint</summary>
+
+Cl counts like H. N adds one H.
 </details>
 
-<details><summary>✅ Answer</summary>
+<details><summary>✅ Solution</summary>
 
-$sp^3$.
+![P1 solution](./assets/cards/p1-solution.webp)
 </details>
 
----
+<details><summary>📝 Text version (question and solution)</summary>
 
-**P2.** Classify $\text{CH}_3^-$.
+**Question.** Find $DU$ for $\mathrm{C_5H_{12}}$, $\mathrm{C_2H_3Cl}$, $\mathrm{C_6H_5NO_2}$.
 
-<details><summary>💡 Approach hint</summary>
-
-Negative carbon with a lone pair.
-</details>
-
-<details><summary>✅ Answer</summary>
-
-**Carbanion.**
+**Solution.** $\mathbf{0,1,5}$
 </details>
 
 ---
 
-**P3.** Is $\text{H}^+$ an electrophile or nucleophile?
+<a id="p2"></a>
+### P2 · Two names
 
-<details><summary>💡 Approach hint</summary>
+![P2 Two names](./assets/cards/p2.webp)
 
-Electron-deficient.
+<details><summary>💡 Hint</summary>
+
+Longest chain; lowest number for C=C.
 </details>
 
-<details><summary>✅ Answer</summary>
+<details><summary>✅ Solution</summary>
 
-**Electrophile.**
+![P2 solution](./assets/cards/p2-solution.webp)
 </details>
 
----
+<details><summary>📝 Text version (question and solution)</summary>
 
-**P4.** IUPAC name of $\text{CH}_3\text{COCH}_3$?
+**Question.** Name $\mathrm{(CH_3)_3CH}$ and $\mathrm{CH_3CH_2CH{=}CH_2}$.
 
-<details><summary>💡 Approach hint</summary>
-
-Ketone, 3 carbons.
-</details>
-
-<details><summary>✅ Answer</summary>
-
-Propan-2-one (acetone).
+**Solution.** **2-Methylpropane, but-1-ene**
 </details>
 
 ---
 
-**P5.** Fission giving ions is called?
+<a id="p3"></a>
+### P3 · Structure from the name
 
-<details><summary>💡 Approach hint</summary>
+![P3 Structure from the name](./assets/cards/p3.webp)
 
-One atom keeps both electrons.
+<details><summary>💡 Hint</summary>
+
+$\mathrm{(CH_3)_3C{-}CH_2{-}CH_3}$.
 </details>
 
-<details><summary>✅ Answer</summary>
+<details><summary>✅ Solution</summary>
 
-**Heterolytic.**
+![P3 solution](./assets/cards/p3-solution.webp)
 </details>
 
----
+<details><summary>📝 Text version (question and solution)</summary>
 
-**P6.** Bond angle in an $sp^2$ carbon?
+**Question.** What is the molecular formula of 2,2-dimethylbutane? How many primary carbons has it?
 
-<details><summary>💡 Approach hint</summary>
-
-Trigonal planar.
-</details>
-
-<details><summary>✅ Answer</summary>
-
-$120°$.
+**Solution.** $\mathbf{C_6H_{14}}$, $\mathbf4$ primary carbons
 </details>
 
 ---
 
-**P7.** Which group is +M (electron-donating by resonance): $\text{–NO}_2$ or $\text{–OH}$?
+<a id="p4"></a>
+### P4 · Three carbons
 
-<details><summary>💡 Approach hint</summary>
+![P4 Three carbons](./assets/cards/p4.webp)
 
-Lone pair to donate?
+<details><summary>💡 Hint</summary>
+
+The C of CHO and COOH counts.
 </details>
 
-<details><summary>✅ Answer</summary>
+<details><summary>✅ Solution</summary>
 
-$\text{–OH}$.
+![P4 solution](./assets/cards/p4-solution.webp)
 </details>
 
----
+<details><summary>📝 Text version (question and solution)</summary>
 
-**P8.** σ and π bonds in ethyne?
+**Question.** Name $\mathrm{CH_3CH_2CHO}$ and $\mathrm{CH_3CH_2COOH}$.
 
-<details><summary>💡 Approach hint</summary>
-
-Triple bond = 1σ + 2π.
-</details>
-
-<details><summary>✅ Answer</summary>
-
-3 σ (2 C–H + 1 C–C) + 2 π.
+**Solution.** **Propanal, propanoic acid**
 </details>
 
 ---
 
-**P9.** Most stable carbocation: 1°, 2°, or 3°?
+<a id="p5"></a>
+### P5 · Next in line
 
-<details><summary>💡 Approach hint</summary>
+![P5 Next in line](./assets/cards/p5.webp)
 
-More alkyl groups.
+<details><summary>💡 Hint</summary>
+
+Add $\mathrm{CH_2}$.
 </details>
 
-<details><summary>✅ Answer</summary>
+<details><summary>✅ Solution</summary>
 
-$3°$.
+![P5 solution](./assets/cards/p5-solution.webp)
+</details>
+
+<details><summary>📝 Text version (question and solution)</summary>
+
+**Question.** What is the next member after $\mathrm{C_4H_9OH}$ in the same homologous series? By how much does the molar mass grow?
+
+**Solution.** $\mathbf{C_5H_{11}OH}$, $\mathbf{14}$ g/mol
 </details>
 
 ---
 
-**P10.** IUPAC name of $\text{CH}_3\text{CH}_2\text{COOH}$?
+<a id="p6"></a>
+### P6 · Find the group
 
-<details><summary>💡 Approach hint</summary>
+![P6 Find the group](./assets/cards/p6.webp)
 
-–COOH, 3 carbons.
+<details><summary>💡 Hint</summary>
+
+Both come from acetic acid.
 </details>
 
-<details><summary>✅ Answer</summary>
+<details><summary>✅ Solution</summary>
 
-Propanoic acid.
+![P6 solution](./assets/cards/p6-solution.webp)
+</details>
+
+<details><summary>📝 Text version (question and solution)</summary>
+
+**Question.** Which functional groups are in $\mathrm{CH_3CONH_2}$ and $\mathrm{CH_3COOC_2H_5}$?
+
+**Solution.** **Amide; ester**
+</details>
+
+---
+
+<a id="p7"></a>
+### P7 · Pentanes
+
+![P7 Pentanes](./assets/cards/p7.webp)
+
+<details><summary>💡 Hint</summary>
+
+No branch, one, two.
+</details>
+
+<details><summary>✅ Solution</summary>
+
+![P7 solution](./assets/cards/p7-solution.webp)
+</details>
+
+<details><summary>📝 Text version (question and solution)</summary>
+
+**Question.** How many isomers has $\mathrm{C_5H_{12}}$? Name them.
+
+**Solution.** $\mathbf3$: pentane, 2-methylbutane, 2,2-dimethylpropane
+</details>
+
+---
+
+<a id="p8"></a>
+### P8 · Same formula
+
+![P8 Same formula](./assets/cards/p8.webp)
+
+<details><summary>💡 Hint</summary>
+
+$\mathrm{C_3H_6O}$ both.
+</details>
+
+<details><summary>✅ Solution</summary>
+
+![P8 solution](./assets/cards/p8-solution.webp)
+</details>
+
+<details><summary>📝 Text version (question and solution)</summary>
+
+**Question.** How are propanal and propanone related?
+
+**Solution.** **Functional** isomers
+</details>
+
+---
+
+<a id="p9"></a>
+### P9 · Four different groups
+
+![P9 Four different groups](./assets/cards/p9.webp)
+
+<details><summary>💡 Hint</summary>
+
+Look at the C–OH carbon.
+</details>
+
+<details><summary>✅ Solution</summary>
+
+![P9 solution](./assets/cards/p9-solution.webp)
+</details>
+
+<details><summary>📝 Text version (question and solution)</summary>
+
+**Question.** Which has a chiral carbon: propan-2-ol or butan-2-ol?
+
+**Solution.** **Butan-2-ol**: H, OH, $\mathrm{CH_3}$, $\mathrm{C_2H_5}$
+</details>
+
+---
+
+<a id="p10"></a>
+### P10 · Pick the electrophile
+
+![P10 Pick the electrophile](./assets/cards/p10.webp)
+
+<details><summary>💡 Hint</summary>
+
+Who has room for a pair?
+</details>
+
+<details><summary>✅ Solution</summary>
+
+![P10 solution](./assets/cards/p10-solution.webp)
+</details>
+
+<details><summary>📝 Text version (question and solution)</summary>
+
+**Question.** Which one is an electrophile: $\mathrm{NH_3}$, $\mathrm{BF_3}$, $\mathrm{H_2O}$, $\mathrm{CN^-}$?
+
+**Solution.** $\mathbf{BF_3}$
+</details>
+
+---
+
+<a id="p11"></a>
+### P11 · Two effects of chlorine
+
+![P11 Two effects of chlorine](./assets/cards/p11.webp)
+
+<details><summary>💡 Hint</summary>
+
+Electronegative, but with lone pairs.
+</details>
+
+<details><summary>✅ Solution</summary>
+
+![P11 solution](./assets/cards/p11-solution.webp)
+</details>
+
+<details><summary>📝 Text version (question and solution)</summary>
+
+**Question.** Which two effects has Cl on a benzene ring?
+
+**Solution.** $\mathbf{-I}$ and $\mathbf{+R}$ ($-I$ is stronger)
+</details>
+
+---
+
+<a id="p12"></a>
+### P12 · Unequal breaking
+
+![P12 Unequal breaking](./assets/cards/p12.webp)
+
+<details><summary>💡 Hint</summary>
+
+Br leaves with both electrons.
+</details>
+
+<details><summary>✅ Solution</summary>
+
+![P12 solution](./assets/cards/p12-solution.webp)
+</details>
+
+<details><summary>📝 Text version (question and solution)</summary>
+
+**Question.** Which intermediate forms by heterolysis of $\mathrm{(CH_3)_2CH{-}Br}$? Its hybridisation and shape?
+
+**Solution.** Carbocation $\mathrm{(CH_3)_2CH^+}$, $\mathbf{sp^2}$, flat
+</details>
+
+---
+
+<a id="p13"></a>
+### P13 · Radicals
+
+![P13 Radicals](./assets/cards/p13.webp)
+
+<details><summary>💡 Hint</summary>
+
+Hyperconjugation, as for cations.
+</details>
+
+<details><summary>✅ Solution</summary>
+
+![P13 solution](./assets/cards/p13-solution.webp)
+</details>
+
+<details><summary>📝 Text version (question and solution)</summary>
+
+**Question.** Arrange primary, secondary, tertiary and methyl radicals by stability.
+
+**Solution.** **Methyl < primary < secondary < tertiary**
+</details>
+
+---
+
+<a id="p14"></a>
+### P14 · Choose the distillation
+
+![P14 Choose the distillation](./assets/cards/p14.webp)
+
+<details><summary>💡 Hint</summary>
+
+Close or far boiling points? Sensitive to heat? Moves with steam?
+</details>
+
+<details><summary>✅ Solution</summary>
+
+![P14 solution](./assets/cards/p14-solution.webp)
+</details>
+
+<details><summary>📝 Text version (question and solution)</summary>
+
+**Question.** Which method: (i) acetone ($56$ °C) and water (ii) glycerol, which breaks up at its boiling point (iii) o- and p-nitrophenol?
+
+**Solution.** (i) **fractional** (ii) **reduced pressure** (iii) **steam** distillation
+</details>
+
+---
+
+<a id="p15"></a>
+### P15 · A spot on the plate
+
+![P15 A spot on the plate](./assets/cards/p15.webp)
+
+<details><summary>💡 Hint</summary>
+
+Distance of the substance ÷ distance of the solvent.
+</details>
+
+<details><summary>✅ Solution</summary>
+
+![P15 solution](./assets/cards/p15-solution.webp)
+</details>
+
+<details><summary>📝 Text version (question and solution)</summary>
+
+**Question.** In thin layer chromatography a spot moves $3.0$ cm and the solvent $7.5$ cm. Find $R_f$.
+
+**Solution.** $\mathbf{0.40}$
 </details>
 
 ---
 
 <a id="medium"></a>
-## 🟡 Medium (P11–P25)
+## 🟡 Medium (JEE Main level)
 
-**P11.** IUPAC name of $(\text{CH}_3)_3\text{CCH}_2\text{OH}$.
+<a id="p16"></a>
+### P16 · Alcohol with chlorine
 
-<details><summary>💡 Approach hint</summary>
+![P16 Alcohol with chlorine](./assets/cards/p16.webp)
 
-Longest chain with –OH; name branches.
+<details><summary>💡 Hint</summary>
+
+OH decides the direction. Halogens are only prefixes.
 </details>
 
-<details><summary>✅ Answer</summary>
+<details><summary>✅ Solution</summary>
 
-2,2-dimethylpropan-1-ol.
+![P16 solution](./assets/cards/p16-solution.webp)
 </details>
 
----
+<details><summary>📝 Text version (question and solution)</summary>
 
-**P12.** Degree of unsaturation of $\text{C}_6\text{H}_{10}$.
+**Question.** Name $\mathrm{CH_3{-}CHCl{-}CH_2{-}CH_2OH}$.
 
-<details><summary>💡 Approach hint</summary>
-
-$(2C+2-H)/2$.
-</details>
-
-<details><summary>✅ Answer</summary>
-
-$(14-10)/2 = \mathbf{2}$.
+**Solution.** **3-Chlorobutan-1-ol**
 </details>
 
 ---
 
-**P13.** How many structural isomers for $\text{C}_5\text{H}_{12}$?
+<a id="p17"></a>
+### P17 · Building block of rubber
 
-<details><summary>💡 Approach hint</summary>
+![P17 Building block of rubber](./assets/cards/p17.webp)
 
-Distinct carbon skeletons.
+<details><summary>💡 Hint</summary>
+
+Two double bonds: buta-diene.
 </details>
 
-<details><summary>✅ Answer</summary>
+<details><summary>✅ Solution</summary>
 
-$\mathbf{3}$ (n-pentane, isopentane, neopentane).
+![P17 solution](./assets/cards/p17-solution.webp)
 </details>
 
----
+<details><summary>📝 Text version (question and solution)</summary>
 
-**P14.** More acidic: acetic acid or formic acid?
+**Question.** Name $\mathrm{CH_2{=}C(CH_3){-}CH{=}CH_2}$.
 
-<details><summary>💡 Approach hint</summary>
-
-CH₃ +I weakens acidity.
-</details>
-
-<details><summary>✅ Answer</summary>
-
-**Formic acid.**
+**Solution.** **2-Methylbuta-1,3-diene** (isoprene)
 </details>
 
 ---
 
-**P15.** Identify isomerism: but-1-ene and but-2-ene.
+<a id="p18"></a>
+### P18 · On the ring
 
-<details><summary>💡 Approach hint</summary>
+![P18 On the ring](./assets/cards/p18.webp)
 
-Same group, different position.
+<details><summary>💡 Hint</summary>
+
+Alphabetical, lowest numbers.
 </details>
 
-<details><summary>✅ Answer</summary>
+<details><summary>✅ Solution</summary>
 
-**Position** isomerism.
+![P18 solution](./assets/cards/p18-solution.webp)
 </details>
 
----
+<details><summary>📝 Text version (question and solution)</summary>
 
-**P16.** α-hydrogens stabilising the isopropyl cation $(\text{CH}_3)_2\text{CH}^+$?
+**Question.** Give the IUPAC names of p-chloronitrobenzene and o-xylene.
 
-<details><summary>💡 Approach hint</summary>
-
-Count C–H on adjacent carbons.
-</details>
-
-<details><summary>✅ Answer</summary>
-
-$2\times3 = \mathbf{6}$.
+**Solution.** **1-Chloro-4-nitrobenzene; 1,2-dimethylbenzene**
 </details>
 
 ---
 
-**P17.** Which shows geometrical isomerism: 2-methylbut-2-ene or but-2-ene?
+<a id="p19"></a>
+### P19 · Three carbons and an oxygen
 
-<details><summary>💡 Approach hint</summary>
+![P19 Three carbons and an oxygen](./assets/cards/p19.webp)
 
-Need two different groups on each sp² carbon.
+<details><summary>💡 Hint</summary>
+
+Alcohols and ethers.
 </details>
 
-<details><summary>✅ Answer</summary>
+<details><summary>✅ Solution</summary>
 
-**But-2-ene** (2-methylbut-2-ene has two identical methyls on one carbon).
+![P19 solution](./assets/cards/p19-solution.webp)
 </details>
 
----
+<details><summary>📝 Text version (question and solution)</summary>
 
-**P18.** Rank carbocation stability: benzyl, methyl, ethyl.
+**Question.** How many structural isomers has $\mathrm{C_3H_8O}$?
 
-<details><summary>💡 Approach hint</summary>
-
-Resonance beats hyperconjugation.
-</details>
-
-<details><summary>✅ Answer</summary>
-
-benzyl > ethyl > methyl.
+**Solution.** $\mathbf3$: propan-1-ol, propan-2-ol, methoxyethane
 </details>
 
 ---
 
-**P19.** IUPAC name of $\text{CH}_2\text{=CHCH}_2\text{CH}_3$.
+<a id="p20"></a>
+### P20 · Halogens on benzene
 
-<details><summary>💡 Approach hint</summary>
+![P20 Halogens on benzene](./assets/cards/p20.webp)
 
-Double bond lowest locant.
+<details><summary>💡 Hint</summary>
+
+Place them round the hexagon.
 </details>
 
-<details><summary>✅ Answer</summary>
+<details><summary>✅ Solution</summary>
 
-But-1-ene.
+![P20 solution](./assets/cards/p20-solution.webp)
 </details>
 
----
+<details><summary>📝 Text version (question and solution)</summary>
 
-**P20.** Which is more basic: aniline or methylamine?
+**Question.** How many isomers have $\mathrm{C_6H_4Br_2}$ and $\mathrm{C_6H_3Cl_3}$ (benzene rings)?
 
-<details><summary>💡 Approach hint</summary>
-
-Aniline's lone pair delocalised into ring.
-</details>
-
-<details><summary>✅ Answer</summary>
-
-**Methylamine.**
+**Solution.** $\mathbf3$ and $\mathbf3$
 </details>
 
 ---
 
-**P21.** Degree of unsaturation of $\text{C}_4\text{H}_6$.
+<a id="p21"></a>
+### P21 · A hidden form
 
-<details><summary>💡 Approach hint</summary>
+![P21 A hidden form](./assets/cards/p21.webp)
 
-$(2\cdot4+2-6)/2$.
+<details><summary>💡 Hint</summary>
+
+An H moves from C to O.
 </details>
 
-<details><summary>✅ Answer</summary>
+<details><summary>✅ Solution</summary>
 
-$\mathbf{2}$ (e.g. one triple bond or two double bonds/ring).
+![P21 solution](./assets/cards/p21-solution.webp)
 </details>
 
----
+<details><summary>📝 Text version (question and solution)</summary>
 
-**P22.** Identify the isomerism: propan-1-ol and propan-2-ol.
+**Question.** Draw the enol form of ethanal. What is this kind of isomerism called?
 
-<details><summary>💡 Approach hint</summary>
-
-Same group, different carbon.
-</details>
-
-<details><summary>✅ Answer</summary>
-
-**Position** isomerism.
+**Solution.** $\mathrm{CH_2{=}CH{-}OH}$, **tautomerism**. The keto form wins by far.
 </details>
 
 ---
 
-**P23.** More acidic: phenol or ethanol?
+<a id="p22"></a>
+### P22 · Hyperconjugation
 
-<details><summary>💡 Approach hint</summary>
+![P22 Hyperconjugation](./assets/cards/p22.webp)
 
-Resonance stabilisation of conjugate base.
+<details><summary>💡 Hint</summary>
+
+$\mathrm{CH_3}$ beside an $sp^2$ carbon.
 </details>
 
-<details><summary>✅ Answer</summary>
+<details><summary>✅ Solution</summary>
 
-**Phenol** (phenoxide is resonance-stabilised).
+![P22 solution](./assets/cards/p22-solution.webp)
 </details>
 
----
+<details><summary>📝 Text version (question and solution)</summary>
 
-**P24.** Name the effect: delocalisation of σ(C–H) electrons into an adjacent empty p-orbital.
+**Question.** How many $\alpha$ hydrogens have toluene and 2-methylpropene?
 
-<details><summary>💡 Approach hint</summary>
-
-"No-bond resonance."
-</details>
-
-<details><summary>✅ Answer</summary>
-
-**Hyperconjugation.**
+**Solution.** $\mathbf3$ and $\mathbf6$
 </details>
 
 ---
 
-**P25.** Number of isomeric ethers of $\text{C}_4\text{H}_{10}\text{O}$ (ethers only).
+<a id="p23"></a>
+### P23 · Halogenated acetic acids
 
-<details><summary>💡 Approach hint</summary>
+![P23 Halogenated acetic acids](./assets/cards/p23.webp)
 
-Split the oxygen between two alkyl groups.
+<details><summary>💡 Hint</summary>
+
+$-I$ effect follows electronegativity.
 </details>
 
-<details><summary>✅ Answer</summary>
+<details><summary>✅ Solution</summary>
 
-$\mathbf{3}$ (methyl propyl ether, methyl isopropyl ether, diethyl ether).
+![P23 solution](./assets/cards/p23-solution.webp)
+</details>
+
+<details><summary>📝 Text version (question and solution)</summary>
+
+**Question.** Arrange $\mathrm{FCH_2COOH}$, $\mathrm{ICH_2COOH}$, $\mathrm{ClCH_2COOH}$, $\mathrm{BrCH_2COOH}$ by acid strength.
+
+**Solution.** $\mathbf{I<Br<Cl<F}$ ($\mathrm pK_a$ $3.17$, $2.90$, $2.86$, $2.59$)
+</details>
+
+---
+
+<a id="p24"></a>
+### P24 · More and more chlorine
+
+![P24 More and more chlorine](./assets/cards/p24.webp)
+
+<details><summary>💡 Hint</summary>
+
+Effects add.
+</details>
+
+<details><summary>✅ Solution</summary>
+
+![P24 solution](./assets/cards/p24-solution.webp)
+</details>
+
+<details><summary>📝 Text version (question and solution)</summary>
+
+**Question.** Arrange $\mathrm{CH_3COOH}$, $\mathrm{Cl_3CCOOH}$, $\mathrm{ClCH_2COOH}$, $\mathrm{Cl_2CHCOOH}$ by acid strength.
+
+**Solution.** $\mathbf{CH_3COOH<ClCH_2COOH<Cl_2CHCOOH<Cl_3CCOOH}$
+</details>
+
+---
+
+<a id="p25"></a>
+### P25 · Four OH compounds
+
+![P25 Four OH compounds](./assets/cards/p25.webp)
+
+<details><summary>💡 Hint</summary>
+
+How well is the negative charge spread in each anion?
+</details>
+
+<details><summary>✅ Solution</summary>
+
+![P25 solution](./assets/cards/p25-solution.webp)
+</details>
+
+<details><summary>📝 Text version (question and solution)</summary>
+
+**Question.** Arrange ethanol, acetic acid, phenol, water by acid strength.
+
+**Solution.** **Ethanol < water < phenol < acetic acid** ($\mathrm pK_a$ $16$, $15.7$, $10$, $4.76$)
+</details>
+
+---
+
+<a id="p26"></a>
+### P26 · Substituted anilines
+
+![P26 Substituted anilines](./assets/cards/p26.webp)
+
+<details><summary>💡 Hint</summary>
+
+Who pulls, who pushes?
+</details>
+
+<details><summary>✅ Solution</summary>
+
+![P26 solution](./assets/cards/p26-solution.webp)
+</details>
+
+<details><summary>📝 Text version (question and solution)</summary>
+
+**Question.** Arrange aniline, p-nitroaniline and p-toluidine (4-methylaniline) by base strength.
+
+**Solution.** **p-Nitroaniline < aniline < p-toluidine**
+</details>
+
+---
+
+<a id="p27"></a>
+### P27 · Nitrobenzene
+
+![P27 Nitrobenzene](./assets/cards/p27.webp)
+
+<details><summary>💡 Hint</summary>
+
+Draw the resonance structures.
+</details>
+
+<details><summary>✅ Solution</summary>
+
+![P27 solution](./assets/cards/p27-solution.webp)
+</details>
+
+<details><summary>📝 Text version (question and solution)</summary>
+
+**Question.** Where does $\mathrm{NO_2}$ place a positive charge on the ring by its $-R$ effect? Where will an electrophile attack?
+
+**Solution.** On **ortho** and **para** carbons; so the attack is at **meta**
+</details>
+
+---
+
+<a id="p28"></a>
+### P28 · Two double bonds
+
+![P28 Two double bonds](./assets/cards/p28.webp)
+
+<details><summary>💡 Hint</summary>
+
+Each C=C can be $E$ or $Z$. The ends are equal.
+</details>
+
+<details><summary>✅ Solution</summary>
+
+![P28 solution](./assets/cards/p28-solution.webp)
+</details>
+
+<details><summary>📝 Text version (question and solution)</summary>
+
+**Question.** How many stereoisomers has hexa-2,4-diene?
+
+**Solution.** $\mathbf3$: $EE$, $ZZ$, $EZ$
+</details>
+
+---
+
+<a id="p29"></a>
+### P29 · Combustion
+
+![P29 Combustion](./assets/cards/p29.webp)
+
+<details><summary>💡 Hint</summary>
+
+$\dfrac{12}{44}$ and $\dfrac2{18}$.
+</details>
+
+<details><summary>✅ Solution</summary>
+
+![P29 solution](./assets/cards/p29-solution.webp)
+</details>
+
+<details><summary>📝 Text version (question and solution)</summary>
+
+**Question.** $0.246$ g of a compound gives $0.198$ g $\mathrm{CO_2}$ and $0.1014$ g $\mathrm{H_2O}$. Find the percentages of C and H.
+
+**Solution.** $\mathbf{21.95\%}$ and $\mathbf{4.58\%}$
+</details>
+
+---
+
+<a id="p30"></a>
+### P30 · Chlorine by Carius
+
+![P30 Chlorine by Carius](./assets/cards/p30.webp)
+
+<details><summary>💡 Hint</summary>
+
+$\dfrac{35.5}{143.5}$.
+</details>
+
+<details><summary>✅ Solution</summary>
+
+![P30 solution](./assets/cards/p30-solution.webp)
+</details>
+
+<details><summary>📝 Text version (question and solution)</summary>
+
+**Question.** $0.3780$ g of a chloride gives $0.5740$ g AgCl. Find the percentage of Cl.
+
+**Solution.** $\mathbf{37.6\%}$
 </details>
 
 ---
 
 <a id="advanced"></a>
-## 🔴 Advanced (P26–P35)
+## 🔴 Advanced (JEE Advanced pattern)
 
-**P26.** Is the cycloheptatrienyl (tropylium) cation $\text{C}_7\text{H}_7^+$ aromatic?
+<a id="p31"></a>
+### P31 · Chiral without a chiral carbon
 
-<details><summary>💡 Approach hint</summary>
+![P31 Chiral without a chiral carbon](./assets/cards/p31.webp)
 
-Count π electrons; $4n+2$?
+<details><summary>💡 Hint</summary>
+
+The middle carbon is $sp$. How do the two ends stand?
 </details>
 
-<details><summary>✅ Answer</summary>
+<details><summary>✅ Solution</summary>
 
-6 π electrons → **aromatic**.
+![P31 solution](./assets/cards/p31-solution.webp)
 </details>
 
----
+<details><summary>📝 Text version (question and solution)</summary>
 
-**P27.** Adding HBr to but-1-ene: give the major product and the governing rule.
+**Question.** *(Numerical)* Penta-2,3-diene $\mathrm{CH_3CH{=}C{=}CHCH_3}$ has no chiral carbon but two mirror-image forms. Why?
 
-<details><summary>💡 Approach hint</summary>
-
-Markovnikov → more stable carbocation.
-</details>
-
-<details><summary>✅ Answer</summary>
-
-2-bromobutane (Markovnikov; 2° cation more stable).
+**Solution.** The two ends stand at $\mathbf{90°}$ to each other, and each carries two different groups. There is **no mirror plane**.
 </details>
 
 ---
 
-**P28.** Rank acidity: p-nitrophenol, phenol, p-cresol (p-methylphenol).
+<a id="p32"></a>
+### P32 · Pentanols
 
-<details><summary>💡 Approach hint</summary>
+![P32 Pentanols](./assets/cards/p32.webp)
 
-–NO₂ (–I/–M) increases, –CH₃ (+I) decreases acidity.
+<details><summary>💡 Hint</summary>
+
+Put OH on each different carbon of the three pentanes.
 </details>
 
-<details><summary>✅ Answer</summary>
+<details><summary>✅ Solution</summary>
 
-p-nitrophenol > phenol > p-cresol.
+![P32 solution](./assets/cards/p32-solution.webp)
 </details>
 
----
+<details><summary>📝 Text version (question and solution)</summary>
 
-**P29.** Is cyclooctatetraene ($\text{C}_8\text{H}_8$) aromatic? (It is non-planar/tub-shaped.)
+**Question.** *(Numerical)* How many structural isomers of $\mathrm{C_5H_{12}O}$ are alcohols?
 
-<details><summary>💡 Approach hint</summary>
-
-Aromaticity needs planarity.
-</details>
-
-<details><summary>✅ Answer</summary>
-
-**Non-aromatic** (non-planar, so not fully conjugated in a planar ring).
+**Solution.** $3+4+1=\mathbf8$
 </details>
 
 ---
 
-**P30.** Which undergoes $S_N1$ faster: 2-bromopropane or 2-bromo-2-methylpropane?
+<a id="p33"></a>
+### P33 · Chiral pentanols
 
-<details><summary>💡 Approach hint</summary>
+![P33 Chiral pentanols](./assets/cards/p33.webp)
 
-Carbocation stability.
+<details><summary>💡 Hint</summary>
+
+Check each C–OH carbon, and the branched one.
 </details>
 
-<details><summary>✅ Answer</summary>
+<details><summary>✅ Solution</summary>
 
-**2-bromo-2-methylpropane** (3° carbocation).
+![P33 solution](./assets/cards/p33-solution.webp)
 </details>
 
----
+<details><summary>📝 Text version (question and solution)</summary>
 
-**P31.** On dehydration of 3,3-dimethylbutan-2-ol, a rearranged alkene forms. Why?
+**Question.** *(Numerical)* How many of the $8$ alcohols of P32 have a chiral carbon?
 
-<details><summary>💡 Approach hint</summary>
-
-2° cation → 1,2-methyl shift → 3° cation.
-</details>
-
-<details><summary>✅ Answer</summary>
-
-The 2° carbocation rearranges by a 1,2-methyl shift to a more stable 3° cation, giving 2,3-dimethylbut-2-ene as the major product.
+**Solution.** $\mathbf3$: pentan-2-ol, 3-methylbutan-2-ol, 2-methylbutan-1-ol
 </details>
 
 ---
 
-**P32.** Rank basicity (gas phase): ammonia, methylamine, dimethylamine, trimethylamine.
+<a id="p34"></a>
+### P34 · Who has cis and trans?
 
-<details><summary>💡 Approach hint</summary>
+![P34 Who has cis and trans?](./assets/cards/p34.webp)
 
-Gas phase → +I only.
+<details><summary>💡 Hint</summary>
+
+A ring also blocks rotation.
 </details>
 
-<details><summary>✅ Answer</summary>
+<details><summary>✅ Solution</summary>
 
-(CH₃)₃N > (CH₃)₂NH > CH₃NH₂ > NH₃.
+![P34 solution](./assets/cards/p34-solution.webp)
 </details>
 
----
+<details><summary>📝 Text version (question and solution)</summary>
 
-**P33.** How many π electrons make furan aromatic, and where does the extra lone pair come from?
+**Question.** *(One or more correct)* (A) 1,2-dimethylcyclopropane (B) 1-phenylprop-1-ene (C) 2-methylpropene (D) but-2-enoic acid
 
-<details><summary>💡 Approach hint</summary>
-
-Oxygen lone pair in the ring p-system.
-</details>
-
-<details><summary>✅ Answer</summary>
-
-6 π electrons (4 from two C=C + 2 from one O lone pair) → aromatic.
+**Solution.** **A, B, D**
 </details>
 
 ---
 
-**P34.** Rank acidity: ethyne, ethene, ethane.
+<a id="p35"></a>
+### P35 · Matching: methods
 
-<details><summary>💡 Approach hint</summary>
+![P35 Matching: methods](./assets/cards/p35.webp)
 
-More s-character → more acidic C–H.
+<details><summary>💡 Hint</summary>
+
+What is measured in each?
 </details>
 
-<details><summary>✅ Answer</summary>
+<details><summary>✅ Solution</summary>
 
-ethyne (sp) > ethene (sp²) > ethane (sp³).
+![P35 solution](./assets/cards/p35-solution.webp)
+</details>
+
+<details><summary>📝 Text version (question and solution)</summary>
+
+**Question.** *(Matching)* Match (P) Dumas (Q) Kjeldahl (R) Carius (S) Liebig — with (1) C and H (2) volume of $\mathrm{N_2}$ (3) halogens and S (4) ammonia.
+
+**Solution.** **P→2, Q→4, R→3, S→1**
 </details>
 
 ---
 
-**P35.** Why does chlorobenzene direct electrophiles ortho/para despite Cl being electron-withdrawing (–I)?
+<a id="p36"></a>
+### P36 · Lone pair in or out?
 
-<details><summary>💡 Approach hint</summary>
+![P36 Lone pair in or out?](./assets/cards/p36.webp)
 
-+M (lone-pair donation) vs –I; position vs rate.
+<details><summary>💡 Hint</summary>
+
+In pyrrole N has an H.
 </details>
 
-<details><summary>✅ Answer</summary>
+<details><summary>✅ Solution</summary>
 
-Cl's +M (lone-pair resonance into the ring) directs **o/p**, while its stronger –I **deactivates** the ring — so it's an o/p-directing deactivator.
+![P36 solution](./assets/cards/p36-solution.webp)
+</details>
+
+<details><summary>📝 Text version (question and solution)</summary>
+
+**Question.** *(Numerical)* Count the $\pi$ electrons of pyrrole, pyridine and naphthalene. Is the lone pair of N included?
+
+**Solution.** $\mathbf6$ (lone pair **in**), $\mathbf6$ (lone pair **out**), $\mathbf{10}$
+</details>
+
+---
+
+<a id="p37"></a>
+### P37 · Two nitrogen rings
+
+![P37 Two nitrogen rings](./assets/cards/p37.webp)
+
+<details><summary>💡 Hint</summary>
+
+Use P36.
+</details>
+
+<details><summary>✅ Solution</summary>
+
+![P37 solution](./assets/cards/p37-solution.webp)
+</details>
+
+<details><summary>📝 Text version (question and solution)</summary>
+
+**Question.** *(Numerical)* Pyridine is a base ($\mathrm pK_b$ $8.8$), pyrrole hardly ($\mathrm pK_b$ about $14$ or more). Why?
+
+**Solution.** Pyrrole needs its lone pair for the **aromatic** six. Giving it away destroys this. In pyridine the pair is free.
+</details>
+
+---
+
+<a id="p38"></a>
+### P38 · A shift again
+
+![P38 A shift again](./assets/cards/p38.webp)
+
+<details><summary>💡 Hint</summary>
+
+Methyl shift.
+</details>
+
+<details><summary>✅ Solution</summary>
+
+![P38 solution](./assets/cards/p38-solution.webp)
+</details>
+
+<details><summary>📝 Text version (question and solution)</summary>
+
+**Question.** *(Numerical)* The cation $\mathrm{(CH_3)_3C{-}CH^+{-}CH_3}$ rearranges. Name the new cation and count its $\alpha$ hydrogens.
+
+**Solution.** $\mathrm{(CH_3)_2C^+{-}CH(CH_3)_2}$, tertiary, $6+1=\mathbf7$
+</details>
+
+---
+
+<a id="p39"></a>
+### P39 · An amine
+
+![P39 An amine](./assets/cards/p39.webp)
+
+<details><summary>💡 Hint</summary>
+
+$DU=0$. Primary, secondary, tertiary amines.
+</details>
+
+<details><summary>✅ Solution</summary>
+
+![P39 solution](./assets/cards/p39-solution.webp)
+</details>
+
+<details><summary>📝 Text version (question and solution)</summary>
+
+**Question.** *(Numerical)* A compound has $61.0\%$ C, $15.3\%$ H, $23.7\%$ N and $M=59$. Find the formula and the number of structural isomers.
+
+**Solution.** $\mathbf{C_3H_9N}$; $\mathbf4$ (two primary, one secondary, one tertiary)
+</details>
+
+---
+
+<a id="p40"></a>
+### P40 · Limits of Kjeldahl
+
+![P40 Limits of Kjeldahl](./assets/cards/p40.webp)
+
+<details><summary>💡 Hint</summary>
+
+N must turn into ammonium sulphate.
+</details>
+
+<details><summary>✅ Solution</summary>
+
+![P40 solution](./assets/cards/p40-solution.webp)
+</details>
+
+<details><summary>📝 Text version (question and solution)</summary>
+
+**Question.** *(Numerical)* For which of these does Kjeldahl's method fail: aniline, nitrobenzene, pyridine, acetamide?
+
+**Solution.** **Nitrobenzene** and **pyridine** (N in $\mathrm{NO_2}$, in azo groups or in the ring)
+</details>
+
+---
+
+<a id="p41"></a>
+### P41 · Conjugated diene
+
+![P41 Conjugated diene](./assets/cards/p41.webp)
+
+<details><summary>💡 Hint</summary>
+
+Compare with two separate double bonds.
+</details>
+
+<details><summary>✅ Solution</summary>
+
+![P41 solution](./assets/cards/p41-solution.webp)
+</details>
+
+<details><summary>📝 Text version (question and solution)</summary>
+
+**Question.** *(Numerical)* Hydrogenation gives off $127$ kJ/mol for but-1-ene and $239$ kJ/mol for buta-1,3-diene. How large is the stabilisation by conjugation?
+
+**Solution.** $254-239=\mathbf{15\ kJ/mol}$
+</details>
+
+---
+
+<a id="p42"></a>
+### P42 · Two dicarboxylic acids
+
+![P42 Two dicarboxylic acids](./assets/cards/p42.webp)
+
+<details><summary>💡 Hint</summary>
+
+What can the remaining COOH do in the cis form?
+</details>
+
+<details><summary>✅ Solution</summary>
+
+![P42 solution](./assets/cards/p42-solution.webp)
+</details>
+
+<details><summary>📝 Text version (question and solution)</summary>
+
+**Question.** *(Numerical)* Maleic acid (cis) has $\mathrm pK_{a1}=1.9$, fumaric acid (trans) $3.0$. Why?
+
+**Solution.** In the cis anion a **hydrogen bond inside** the molecule holds the charge
+</details>
+
+---
+
+<a id="p43"></a>
+### P43 · Picric acid
+
+![P43 Picric acid](./assets/cards/p43.webp)
+
+<details><summary>💡 Hint</summary>
+
+$10^{\Delta \mathrm pK_a}$.
+</details>
+
+<details><summary>✅ Solution</summary>
+
+![P43 solution](./assets/cards/p43-solution.webp)
+</details>
+
+<details><summary>📝 Text version (question and solution)</summary>
+
+**Question.** *(Numerical)* Phenol has $\mathrm pK_a$ $10.0$, 2,4,6-trinitrophenol $0.4$. By which factor is $K_a$ larger?
+
+**Solution.** $10^{9.6}\approx\mathbf{4\times10^9}$; three $-R$ groups in ortho and para
+</details>
+
+---
+
+<a id="p44"></a>
+### P44 · A football in space
+
+![P44 A football in space](./assets/cards/p44.webp)
+
+<details><summary>💡 Hint</summary>
+
+$DU=C+1-\dfrac H2$.
+</details>
+
+<details><summary>✅ Solution</summary>
+
+![P44 solution](./assets/cards/p44-solution.webp)
+</details>
+
+<details><summary>📝 Text version (question and solution)</summary>
+
+**Question.** *(Numerical)* Fullerene $\mathrm{C_{60}}$ has been found around old stars. Find its degree of unsaturation. It has $32$ faces, which means $31$ rings. How many double bonds are there?
+
+**Solution.** $DU=\mathbf{61}$; $61-31=\mathbf{30}$ double bonds
+</details>
+
+---
+
+<a id="p45"></a>
+### P45 · Sugar chain
+
+![P45 Sugar chain](./assets/cards/p45.webp)
+
+<details><summary>💡 Hint</summary>
+
+How many chiral carbons? Are the ends equal?
+</details>
+
+<details><summary>✅ Solution</summary>
+
+![P45 solution](./assets/cards/p45-solution.webp)
+</details>
+
+<details><summary>📝 Text version (question and solution)</summary>
+
+**Question.** *(Numerical)* The open form of glucose is $\mathrm{HOCH_2{-}(CHOH)_4{-}CHO}$. How many stereoisomers have this structure?
+
+**Solution.** $2^4=\mathbf{16}$
 </details>
 
 ---
@@ -533,4 +1124,4 @@ Cl's +M (lone-pair resonance into the ring) directs **o/p**, while its stronger 
 
 ---
 
-**Next:** [Deep Dive →](./04-deep-dive.md) · [Formula Recap →](./05-formula-recap.md)
+**Next:** [Deep Dive →](./04-deep-dive.md) · [Formula Sheet →](./05-formula-recap.md)

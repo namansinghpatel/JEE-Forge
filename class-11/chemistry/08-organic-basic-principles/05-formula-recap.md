@@ -1,118 +1,45 @@
-# Organic Chemistry (GOC) — Quick Recap
+# Organic Chemistry Basics — Formula Sheet
 
-> One-page revision of the rules, trends and orders that run all of organic chemistry. If anything is
-> unfamiliar, jump back to [Concepts](./01-concepts.md) or the [Deep Dive](./04-deep-dive.md).
+> One page for the night before a test. **Print it:** [formula-sheet.pdf](./assets/formula-sheet.pdf)
+> Not sure where a rule comes from? Go to [Concepts](./01-concepts.md).
 
-<!-- RENDERING: inside math use \cdot (not ·), \to, \delta, \text{} for groups. -->
-
----
-
-## 📑 Index
-
-- [Hybridisation & bonds](#hybridisation)
-- [IUPAC essentials](#iupac)
-- [Isomerism](#isomerism)
-- [Intermediates](#intermediates)
-- [Electronic effects](#effects)
-- [Stability & acid–base orders](#orders)
-- [Aromaticity](#aromaticity)
+![Organic chemistry basics formula sheet](./assets/formula-sheet.png)
 
 ---
 
-<a id="hybridisation"></a>
-## Hybridisation & bonds
+# Same rules as text (for copy and search)
 
-| Hybridisation | Shape | Angle | s-character |
-|---|---|---|---|
-| $sp^3$ | tetrahedral | $109.5°$ | 25% |
-| $sp^2$ | trigonal planar | $120°$ | 33% |
-| $sp$ | linear | $180°$ | 50% |
+## Counting
 
-- σ bond: head-on, free rotation. π bond: sideways, no rotation.
-- Degree of unsaturation $= \dfrac{2C + 2 + N - H - X}{2}$.
+$$DU = C+1-\frac{H+X-N}2, \qquad \text{stereoisomers} = 2^n\ \text{(no symmetry)}$$
 
----
+- Alkane isomers $\mathrm{C_1}$ to $\mathrm{C_8}$: $1,1,1,2,3,5,9,18$. Butyl $4$, pentyl $8$.
 
-<a id="iupac"></a>
-## IUPAC essentials
+## Rank of groups
 
-- Name = **prefixes (substituents) + root (longest chain) + suffix (principal group)**.
-- Number for the **lowest locant** to the principal functional group.
-- Priority: –COOH > –SO₃H > ester > amide > –CN > –CHO > >C=O > –OH > –NH₂.
+COOH > $\mathrm{SO_3H}$ > COOR > COCl > $\mathrm{CONH_2}$ > CN > CHO > CO > OH > $\mathrm{NH_2}$ > C=C, C≡C.
 
----
+## Effects
 
-<a id="isomerism"></a>
-## Isomerism
+Aromaticity > resonance > hyperconjugation > inductive.
 
-- **Structural:** chain, position, functional, metamerism, tautomerism.
-- **Stereo:** geometrical (cis–trans, needs rigid C=C + two different groups each end); optical (chirality, 4 different groups on C).
+- $+I$: $\mathrm{(CH_3)_3C>(CH_3)_2CH>C_2H_5>CH_3}$.
+- $-I$: $\mathrm{NO_2>CN>COOH>F>Cl>Br>I}$.
+- $+R$: $\mathrm{NH_2}$, OH, OR, halogens. $-R$: $\mathrm{NO_2}$, CN, CHO, COOH.
 
----
+## Stability
 
-<a id="intermediates"></a>
-## Intermediates
+- Cations: trityl > benzyl ≈ allyl ≈ tertiary > secondary > primary > methyl > vinyl.
+- Carbanions: benzyl > methyl > primary > secondary > tertiary.
+- Aromatic: $4n+2$ $\pi$ electrons.
 
-| Species | Charge | Hybridisation | e⁻ at C |
-|---|---|---|---|
-| Carbocation | + | $sp^2$, planar | 6 |
-| Carbanion | − | $sp^3$, pyramidal | 8 |
-| Free radical | 0 | ≈planar | 7 |
-| Carbene | 0 | $sp^2$, bent | 6 |
+## Acids and bases
 
-- **Electrophile** = electron-pair acceptor; **nucleophile** = electron-pair donor.
-- Homolytic → radicals; heterolytic → ions.
+- Trichloroacetic > formic > benzoic > acetic > phenol > water > ethanol > ethyne.
+- In water: $\mathrm{(CH_3)_2NH>CH_3NH_2>(CH_3)_3N>NH_3>C_6H_5NH_2}$.
 
----
+## Analysis
 
-<a id="effects"></a>
-## Electronic effects
+$$\%\mathrm C = \frac{12}{44}\frac{m_{\mathrm{CO_2}}}m100, \quad \%\mathrm H = \frac2{18}\frac{m_{\mathrm{H_2O}}}m100, \quad \%\mathrm N = \frac{28\,n(\mathrm{N_2})}m100 = \frac{14\,n(\mathrm{NH_3})}m100$$
 
-| Effect | Donate (+) | Withdraw (−) |
-|---|---|---|
-| Inductive (σ, short-range) | alkyl | –NO₂, –CN, –X, –COOH |
-| Resonance (π, long-range) | –OH, –NH₂, –OR, –X | –NO₂, –C=O, –CN |
-| Hyperconjugation | more α-H → more stable | — |
-
-Priority: **resonance > inductive > hyperconjugation > s-character > solvation.**
-
----
-
-<a id="orders"></a>
-## Stability & acid–base orders
-
-- **Carbocation:** benzyl ≈ allyl > 3° > 2° > 1° > methyl > vinyl.
-- **Radical:** 3° > 2° > 1° > methyl.
-- **Acidity:** carboxylic acid > phenol > water > alcohol > alkyne (sp) > alkene > alkane.
-- **–I groups raise acidity:** Cl₃CCOOH > Cl₂CHCOOH > ClCH₂COOH > CH₃COOH.
-- **Amine basicity:** gas phase 3°>2°>1°>NH₃ (+I); water order scrambled by solvation. Aniline < NH₃.
-- **Carbocations rearrange** (1,2-H / 1,2-CH₃ shift) toward greater stability.
-
----
-
-<a id="aromaticity"></a>
-## Aromaticity (Hückel)
-
-Cyclic + planar + fully conjugated + $(4n+2)$ π electrons → **aromatic**; $(4n)$ → antiaromatic; else non-aromatic.
-
-- Count ring lone pairs that enter the p-system (pyrrole, furan → 6 π).
-- Cyclopentadienyl anion, tropylium cation → aromatic (6 π).
-
-> [!TIP]
-> If stuck: translate to **"what stabilises the key species?"** For acids → conjugate-base stability; for
-> bases → lone-pair availability; for reactions → the more stable carbocation/radical.
-
----
-
-## 📸 Formula sheet & notes (from Google Drive)
-
-Reference sheets for this chapter, filed under [`notes/scans/`](./notes/scans/).
-
-![GOC — formula sheet](./notes/scans/Class_11_CH_GOC_Formula.png)
-
-📄 Full chapter notes (from Google Drive): [`class_11_chem_ch08_organic-chemistry-basic-principles.pdf`](./notes/scans/class_11_chem_ch08_organic-chemistry-basic-principles.pdf)
-📄 Formula sheet PDF (vector original): [`class_11_chem_ch08_formula-sheet.pdf`](./notes/scans/class_11_chem_ch08_formula-sheet.pdf)
-
----
-
-**Back to:** [Concepts](./01-concepts.md) · [Solved Problems](./02-solved-numericals.md) · [Practice](./03-practice.md) · [Deep Dive](./04-deep-dive.md)
+$$\%X = \frac{M_X}{M_{AgX}}\frac{m_{AgX}}m100, \qquad \%\mathrm S = \frac{32}{233}\frac{m_{\mathrm{BaSO_4}}}m100$$

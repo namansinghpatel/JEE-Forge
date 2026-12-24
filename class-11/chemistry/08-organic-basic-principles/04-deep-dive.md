@@ -1,143 +1,257 @@
-# Organic Chemistry (GOC) — Deep Dive
+# Organic Chemistry Basics — Deep Dive
 
-> The reasoning engine behind organic chemistry: electronic effects ranked, the one question behind every
-> stability/reactivity call, the aromaticity checklist, carbocation rearrangements, and acid/base logic.
-> Read once you're comfortable with the [Concepts](./01-concepts.md).
+> Organic chemistry is not learning by heart. It is following electrons. Read after the [Concepts](./01-concepts.md).
 
-<!-- RENDERING: inside math use \cdot (not ·), \to, \delta, \text{} for groups. -->
-
----
+> 🖨️ **Print it in colour:** [deep-dive.pdf](./assets/deep-dive.pdf)
 
 ## 📑 Index
 
 1. [The one question behind everything](#1-one-question)
-2. [Electronic effects, ranked](#2-effects)
-3. [Carbocation stability and rearrangements](#3-carbocation)
-4. [The aromaticity checklist](#4-aromaticity)
-5. [Acidity and basicity logic](#5-acid-base)
-6. [Reading reactions: electrophile meets nucleophile](#6-reactions)
-7. [Exam traps checklist](#7-exam-traps)
+2. [Which effect wins?](#2-which-wins)
+3. [Comparing acids in five steps](#3-acids)
+4. [The pKa ladder](#4-ladder)
+5. [Three positions on a benzene ring](#5-positions)
+6. [Counting isomers without missing one](#6-counting)
+7. [Carbocation checklist](#7-cation)
+8. [From percentages to a structure](#8-structure)
+9. [Organic molecules in space](#9-astronomy)
+10. [Exam traps checklist](#10-exam-traps)
 
-Related: [Concepts](./01-concepts.md) · [Formula Recap](./05-formula-recap.md)
+Related: [Concepts](./01-concepts.md) · [Solved Numericals](./02-solved-numericals.md) · [Formula Sheet](./05-formula-recap.md)
 
 ---
 
 <a id="1-one-question"></a>
 ## 1. The one question behind everything
 
-Almost every GOC question — fastest reaction, major product, stronger acid, more stable intermediate —
-reduces to:
+![1. The one question behind everything](./assets/cards/d1.webp)
 
-> **"Which species is more stable, and what stabilises it?"**
+<details><summary>📝 Text version (copy / search, clickable links)</summary>
 
-- A reaction prefers the path through the **more stable intermediate** (carbocation, radical, carbanion).
-- A **stronger acid** has a **more stable conjugate base**.
-- A **stronger base** has a **more available lone pair** (⇔ stable conjugate acid).
+> **Where are electrons, and where are they missing?**
 
-> [!IMPORTANT]
-> Train yourself to translate every prompt into a stability comparison, then reach for the tools that create
-> stability: **resonance, inductive effect, hyperconjugation, s-character, and (in solution) solvation.**
-> This one reflex answers the majority of the chapter.
+- Too many electrons: lone pairs, $\pi$ bonds, negative charge → these places **attack** (nucleophile, base).
+- Too few: positive charge, empty orbital, carbon bonded to O or a halogen → these places **are attacked**.
 
----
-
-<a id="2-effects"></a>
-## 2. Electronic effects, ranked
-
-| Effect | Acts through | Range | Donating (+) | Withdrawing (−) |
-|---|---|---|---|---|
-| **Inductive (I)** | σ bonds | short (dies with distance) | alkyl (+I) | –NO₂, –CN, –X, –COOH (–I) |
-| **Resonance (M)** | π/conjugation | long (whole conjugated system) | –OH, –NH₂, –OR, –X (+M) | –NO₂, –C=O, –CN (–M) |
-| **Hyperconjugation** | σ(C–H) → p/π | adjacent | more α-H → more stable | — |
-
-**Usual priority when effects compete:** **resonance > inductive > hyperconjugation > s-character > solvation.**
-
-> [!WARNING]
-> Halogens are the classic trap: they are **–I** (electron-withdrawing) *and* **+M** (lone-pair donating).
-> On a benzene ring this makes them **o/p-directing (by +M) but deactivating (by –I)** — the only common
-> group that directs and deactivates at the same time.
-
----
-
-<a id="3-carbocation"></a>
-## 3. Carbocation stability and rearrangements
-
-$$\text{benzyl} \approx \text{allyl} > 3° > 2° > 1° > \text{methyl} > \text{vinyl}$$
-
-- **Resonance** (benzyl/allyl) is the strongest stabiliser; then **hyperconjugation + +I** (more alkyl groups / α-H).
-- A carbocation will **rearrange** (1,2-hydride or 1,2-methyl shift) to reach a more stable cation.
-
-> [!IMPORTANT]
-> Any mechanism with a carbocation (HX addition, dehydration/$E1$, $S_N1$) can give a **rearranged product**.
-> When you draw the first cation, always ask: "is a 1,2-shift to a more stable (3° or resonance-stabilised)
-> cation possible?" If yes, the major product comes from the rearranged cation.
-
----
-
-<a id="4-aromaticity"></a>
-## 4. The aromaticity checklist
-
-Run this in order for any ring:
-1. **Cyclic?**
-2. **Planar?** (sp² or lone-pair p-orbitals all around)
-3. **Fully conjugated?** (every ring atom contributes a p-orbital)
-4. **Count π electrons** → $4n+2$ (aromatic), $4n$ (antiaromatic), else non-aromatic (fails 1–3).
-
-- Lone pairs **in the ring p-system** count (pyrrole N, furan O → 6 π electrons, aromatic).
-- Charged rings: cyclopentadienyl **anion** (6 π) aromatic; tropylium **cation** (6 π) aromatic.
+A reaction is an electron pair on its way from the first kind to the second. **Then ask:** how stable is the particle that forms? The path over the most stable particle wins.
 
 > [!TIP]
-> "Planar + fully conjugated + $4n+2$" is the whole test. Cyclooctatetraene has 8 π electrons but is
-> **non-planar** (tub-shaped), so it's non-aromatic, not antiaromatic — planarity is a gatekeeper.
+> Mark every molecule with $\delta+$ and $\delta-$ before you think about the reaction. Half of the answer is then on the paper.
+
+</details>
 
 ---
 
-<a id="5-acid-base"></a>
-## 5. Acidity and basicity logic
+<a id="2-which-wins"></a>
+## 2. Which effect wins?
 
-**Acidity** — how stable is the conjugate base after losing H⁺?
-- **Resonance** stabilises it most: carboxylate (two equivalent O) ≫ phenoxide > alkoxide.
-- **–I groups** stabilise it: Cl₃C–COOH ≫ CH₃COOH.
-- **s-character** matters for C–H: ethyne (sp) > ethene (sp²) > ethane (sp³).
+![2. Which effect wins?](./assets/cards/d2.webp)
 
-**Basicity** — how available is the lone pair?
-- **+I** increases it (alkylamines > NH₃); **resonance into a ring** decreases it (aniline < NH₃).
-- In **water**, solvation scrambles the simple +I order (often $2° > 1° > 3°$); in the **gas phase** the clean +I order holds ($3° > 2° > 1° > $ NH₃).
+<details><summary>📝 Text version (copy / search, clickable links)</summary>
 
-> [!IMPORTANT]
-> For acids ask "conjugate base stability?"; for bases ask "lone-pair availability?". Weigh **resonance
-> first**, then inductive, then s-character, then (in water) solvation. Nearly every ranking falls out of this order.
+$$\boxed{\text{aromaticity}>\text{resonance}>\text{hyperconjugation}>\text{inductive effect}}$$
 
----
+| Group on the ring | $I$ | $R$ | Sum |
+|---|---|---|---|
+| $\mathrm{NH_2}$, OH, $\mathrm{OCH_3}$ | $-$ | $+$ strong | pushes |
+| Cl, Br | $-$ | $+$ weak | pulls a little |
+| $\mathrm{CH_3}$ | $+$ | hyperconjugation | pushes a little |
+| $\mathrm{NO_2}$, CN, CHO | $-$ | $-$ | pulls strongly |
 
-<a id="6-reactions"></a>
-## 6. Reading reactions: electrophile meets nucleophile
-
-Every polar organic step is an **electron-rich site (nucleophile) attacking an electron-poor site
-(electrophile)**; a curly arrow shows the electron **pair** moving from nucleophile to electrophile.
-
-| Mechanism | Driven by |
-|---|---|
-| $S_N1$ / $E1$ | carbocation stability (rate-determining ionisation) |
-| $S_N2$ / $E2$ | steric access + strong nucleophile/base (one concerted step) |
-| Electrophilic addition (alkenes) | Markovnikov — more stable carbocation |
-| Electrophilic aromatic substitution | ring activation + directing effects |
-
-> [!NOTE]
-> Identify the nucleophile and electrophile first, then let stability decide the rest: $S_N1/E1$ favour
-> substrates that make stable carbocations (3°, benzylic); $S_N2$ favours unhindered (methyl/1°) carbons.
-
----
-
-<a id="7-exam-traps"></a>
-## 7. Exam traps checklist
+**Why do halogens break the rule?** The lone pairs of Cl ($3p$) overlap badly with the $2p$ orbital of carbon. So the resonance effect is weak and $-I$ wins.
 
 > [!WARNING]
-> - **Resonance usually beats inductive** when both act (not distance-limited).
-> - **Halogens: –I but +M** → o/p-directing *deactivators*.
-> - **Carbocations rearrange** (1,2-H / 1,2-CH₃ shifts) — watch for rearranged major products.
-> - **Aromaticity needs planarity** — count π electrons only after confirming planar + conjugated.
-> - **Acidity = conjugate-base stability; basicity = lone-pair availability.**
-> - **Amine basicity order flips** between gas phase (+I only) and water (solvation).
-> - **s-character ↑ → C–H acidity ↑** (ethyne most acidic of the three).
-> - **IUPAC:** principal functional group gets the lowest locant and the suffix; lowest-locant rule for ties.
+> Resonance works only if the groups can lie **flat**. Large neighbours can twist a group out of the plane and switch the effect off.
+
+</details>
+
+---
+
+<a id="3-acids"></a>
+## 3. Comparing acids in five steps
+
+![3. Comparing acids in five steps](./assets/cards/d3.webp)
+
+<details><summary>📝 Text version (copy / search, clickable links)</summary>
+
+1. Take the $\mathrm{H^+}$ away. Draw the **anions**.
+2. On which **atom** is the charge? O is better than N, N better than C. Down a group: larger is better.
+3. Is there **resonance**? Over two O atoms (carboxylate) is better than into a ring (phenoxide).
+4. **Inductive** effect: how many pulling groups, how strong, how near?
+5. **Hybridisation:** $sp>sp^2>sp^3$ for a charge on carbon.
+
+**Example.** $\mathrm{CH_3COOH}$ and phenol: both charges on O, both with resonance. The carboxylate shares between two **equal** O atoms. Phenoxide must put the charge on carbon atoms. So acetic acid wins by five steps of $\mathrm pK_a$.
+
+> [!NOTE]
+> $\mathrm pK_a$ is a logarithm. A difference of $5$ means a factor of $100\thinspace 000$.
+
+</details>
+
+---
+
+<a id="4-ladder"></a>
+## 4. The pKa ladder
+
+![4. The pKa ladder](./assets/cards/d4.webp)
+
+<details><summary>📝 Text version (copy / search, clickable links)</summary>
+
+An acid gives its proton to the anion of every acid that stands **above** it on the ladder (larger $\mathrm pK_a$, weaker acid).
+
+| Question | Answer from the ladder |
+|---|---|
+| Does acetic acid ($4.8$) react with $\mathrm{NaHCO_3}$ ($\mathrm{H_2CO_3}$: $6.4$)? | yes, $\mathrm{CO_2}$ bubbles |
+| Does phenol ($10$)? | no |
+| Does phenol react with NaOH (water: $15.7$)? | yes |
+| Does ethanol ($16$) react with NaOH? | hardly |
+| Does ethyne ($25$) react with $\mathrm{NaNH_2}$ ($\mathrm{NH_3}$: $38$)? | yes |
+
+> [!IMPORTANT]
+> This table separates mixtures: shake with $\mathrm{NaHCO_3}$ → the carboxylic acid goes into the water. Then with NaOH → the phenol. The neutral substance stays behind.
+
+</details>
+
+---
+
+<a id="5-positions"></a>
+## 5. Three positions on a benzene ring
+
+![5. Three positions on a benzene ring](./assets/cards/d5.webp)
+
+<details><summary>📝 Text version (copy / search, clickable links)</summary>
+
+| Place | Resonance reaches it? | Inductive effect |
+|---|---|---|
+| ortho | yes | strong (near) |
+| meta | **no** | medium |
+| para | yes | weak (far) |
+
+So a group can act in opposite ways: $\mathrm{OCH_3}$ makes benzoic acid weaker in para ($4.47$) and stronger in meta ($4.09$). Without a group: $4.20$.
+
+> [!TIP]
+> Draw arrows from the group. After each move the charge sits on ortho, para, ortho. It **never** lands on meta.
+
+</details>
+
+---
+
+<a id="6-counting"></a>
+## 6. Counting isomers without missing one
+
+![6. Counting isomers without missing one](./assets/cards/d6.webp)
+
+<details><summary>📝 Text version (copy / search, clickable links)</summary>
+
+1. Calculate $DU$. It tells you: rings, double bonds or none.
+2. Write all **carbon skeletons**, from the longest chain down.
+3. In each skeleton mark the **different** places (use symmetry).
+4. Put the group on each different place.
+5. At the end check for cis/trans and chiral carbons, if stereoisomers count.
+
+| Carbons | 1 | 2 | 3 | 4 | 5 | 6 | 7 | 8 |
+|---|---|---|---|---|---|---|---|---|
+| Alkanes | $1$ | $1$ | $1$ | $2$ | $3$ | $5$ | $9$ | $18$ |
+
+**Alkyl groups:** propyl $2$, butyl $4$, pentyl $8$. So there are $4$ butanols and $8$ pentanols, $4$ and $8$ chlorides, and so on.
+
+> [!TIP]
+> Name each structure. If two have the same name, they are the same molecule.
+
+</details>
+
+---
+
+<a id="7-cation"></a>
+## 7. Carbocation checklist
+
+![7. Carbocation checklist](./assets/cards/d7.webp)
+
+<details><summary>📝 Text version (copy / search, clickable links)</summary>
+
+Each time a carbocation appears:
+
+1. Is it **resonance** stabilised (allyl, benzyl, or a neighbour O or N with a lone pair)?
+2. How many $\alpha$ hydrogens?
+3. Can an H or an alkyl group from the **neighbour** carbon move and make it better? Then it will.
+4. Can a small ring open or grow (4 → 5, 5 → 6)? This also makes it better.
+
+> [!NOTE]
+> $\mathrm{CH_3{-}O{-}CH_2^+}$ is much more stable than a tertiary cation. The lone pair of O fills the empty orbital, and **all** atoms have an octet.
+
+> [!WARNING]
+> Radicals normally do **not** rearrange by shifts of H or $\mathrm{CH_3}$. Carbocations do.
+
+</details>
+
+---
+
+<a id="8-structure"></a>
+## 8. From percentages to a structure
+
+![8. From percentages to a structure](./assets/cards/d8.webp)
+
+<details><summary>📝 Text version (copy / search, clickable links)</summary>
+
+1. Percentages ÷ atomic masses → simplest ratio.
+2. Molar mass → molecular formula.
+3. $DU$ → rings and double bonds.
+4. Chemical tests → functional group.
+
+| Test | Shows |
+|---|---|
+| $\mathrm{NaHCO_3}$: bubbles | COOH |
+| $\mathrm{Br_2}$ water loses its colour | C=C, C≡C (also phenol, aniline) |
+| Silver mirror (Tollens) | aldehyde |
+| 2,4-DNP: orange solid | aldehyde or ketone |
+| Neutral $\mathrm{FeCl_3}$: violet | phenol |
+| Sodium: $\mathrm{H_2}$ bubbles | OH, COOH |
+
+> [!TIP]
+> $DU=1$ with one O is often C=O. $DU=1$ with two O is often COOH or an ester.
+
+</details>
+
+---
+
+<a id="9-astronomy"></a>
+## 9. Organic molecules in space
+
+![9. Organic molecules in space](./assets/cards/d9.webp)
+
+<details><summary>📝 Text version (copy / search, clickable links)</summary>
+
+- **Methanol**, ethanol, formaldehyde, acetic acid and a simple sugar aldehyde have been found in gas clouds between the stars. Radio telescopes read their rotation lines.
+- **Meteorites:** the Murchison stone (Australia, 1969) contained more than $70$ amino acids. Many do not occur in living things on Earth. So they were made in space.
+- In some of them there was slightly more of the left-handed form. Life on Earth uses only **left-handed** amino acids. Whether the two facts are connected is an open question.
+- $\mathrm{C_{60}}$, the football molecule, was found around old stars in 2010.
+- **Titan**, the moon of Saturn, has lakes of methane and ethane.
+
+> [!NOTE]
+> Try [P44](./03-practice.md#p44): the degree of unsaturation of $\mathrm{C_{60}}$.
+
+</details>
+
+---
+
+<a id="10-exam-traps"></a>
+## 10. Exam traps checklist
+
+![10. Exam traps checklist](./assets/cards/d10.webp)
+
+<details><summary>📝 Text version (copy / search, clickable links)</summary>
+
+- [ ] Carbon of CHO, COOH, CN is number $1$.
+- [ ] Only **one** ending for the group with the highest rank.
+- [ ] Halogens count as H in $DU$.
+- [ ] $+I$: tert-butyl > isopropyl > ethyl > methyl.
+- [ ] Cis/trans: two different groups on **each** carbon.
+- [ ] Carbanion order is the reverse of the carbocation order.
+- [ ] Vinyl and phenyl cations are very unstable.
+- [ ] Resonance does not reach the meta place.
+- [ ] Cyclooctatetraene is **non**-aromatic, cyclobutadiene is **anti**aromatic.
+- [ ] Amines in water: the secondary one is strongest.
+- [ ] Dumas: subtract the water vapour pressure.
+- [ ] Kjeldahl: one $\mathrm{H_2SO_4}$ takes two $\mathrm{NH_3}$.
+
+</details>
+
