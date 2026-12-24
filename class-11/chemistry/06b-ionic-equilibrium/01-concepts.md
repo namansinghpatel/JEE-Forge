@@ -4,6 +4,8 @@
 > **Prerequisites:** [Chemical Equilibrium](../06-chemical-equilibrium/01-concepts.md) (this is the second half of Chapter 6) and logarithms
 > **JEE weightage:** Very high: at least one question in almost every JEE Main paper. Buffers and $K_{sp}$ also come in Advanced.
 
+> 🌱 **New to this chapter? Start with [Learn It Step by Step](./00-learn.md).** This page is for revision.
+
 > 🖨️ **Print it in colour:** [concepts.pdf](./assets/concepts.pdf)
 
 ## 📑 Index
