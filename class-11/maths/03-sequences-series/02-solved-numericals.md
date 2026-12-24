@@ -1,472 +1,1059 @@
-# Sequences & Series — Solved Numericals
+# Sequences and Series — Solved Numericals
 
-> **35 worked problems**, split **Basic (10) · Medium (15) · Advanced (10)**, spanning AP, GP, infinite GP,
-> means and the AM–GM inequality, special-power sums, telescoping and AGP. Every problem marks the
-> **❓ Question** and **✅ Answer**; Medium and Advanced carry a **🧭 Strategy** block.
+> **45 worked problems**: 🟢 Basic (15) · 🟡 Medium (15, JEE Main level) · 🔴 Advanced (15, two or three ideas in one problem).
+> Cover the solution, try for 5 minutes (10 for Advanced), then read **Think first** before the steps.
+> **Print it in colour:** [solved-numericals.pdf](./assets/solved-numericals.pdf)
 
-<!-- RENDERING: inside math use \cdot (not ·), \to, \sum, \frac, \geq/\leq. -->
+> **Convention:** $a$ is the first term, $d$ the common difference, $r$ the common ratio, $S_n$ the sum of the first $n$ terms.
 
-> **Key formulas:** AP $a_n=a+(n-1)d$, $S_n=\tfrac n2[2a+(n-1)d]$; GP $a_n=ar^{n-1}$, $S_n=a\tfrac{r^n-1}{r-1}$, $S_\infty=\tfrac{a}{1-r}$ ($|r|<1$); $\sum k=\tfrac{n(n+1)}2$, $\sum k^2=\tfrac{n(n+1)(2n+1)}6$, $\sum k^3=[\tfrac{n(n+1)}2]^2$.
+Related: [Concepts](./01-concepts.md) · [Practice Range](./03-practice.md) · [Deep Dive](./04-deep-dive.md) · [Formula Sheet](./05-formula-recap.md)
 
 ---
 
 ## 📑 Index
 
-- [Basic (B1–B10)](#basic) — AP/GP terms & sums, means, standard sums
-- [Medium (M1–M15)](#medium) — infinite GP, inserting means, AM–GM, S_n↔a_n, HP
-- [Advanced (A1–A10)](#advanced) — AGP, telescoping, Vₙ method, AM–GM optimisation
-- [⭐ JEE Questions by Me](#jee-questions-by-me)
+**🟢 Basic** — [B1](#b1) nth term of an AP · [B2](#b2) Which term? · [B3](#b3) Sum of an AP · [B4](#b4) nth term of a GP · [B5](#b5) Sum of a GP · [B6](#b6) Infinite GP · [B7](#b7) Arithmetic mean · [B8](#b8) Geometric mean · [B9](#b9) From sum to term · [B10](#b10) AP, GP or neither? · [B11](#b11) Three terms · [B12](#b12) Harmonic progression · [B13](#b13) Sum of squares · [B14](#b14) Sum of cubes · [B15](#b15) Means between two numbers
 
-Related: [Concepts](./01-concepts.md) · [Practice Range](./03-practice.md) · [Formula Recap](./05-formula-recap.md)
+**🟡 Medium** — [M1](#m1) Two terms given · [M2](#m2) Largest sum · [M3](#m3) Equal sums · [M4](#m4) Three numbers in GP · [M5](#m5) Ratio of sums · [M6](#m6) Repeating decimal · [M7](#m7) Sum of nines · [M8](#m8) AM and GM · [M9](#m9) Telescoping · [M10](#m10) Sum of products · [M11](#m11) AGP · [M12](#m12) AP between three terms · [M13](#m13) Least value · [M14](#m14) Bouncing ball · [M15](#m15) Common terms
+
+**🔴 Advanced** — [A1](#a1) Sum of the first terms equal · [A2](#a2) Ratio of sums to ratio of terms · [A3](#a3) Infinite AGP · [A4](#a4) Statements about means · [A5](#a5) Four numbers · [A6](#a6) Method of differences · [A7](#a7) Three in the denominator · [A8](#a8) Matching: sums · [A9](#a9) Greatest product · [A10](#a10) Logarithms in AP · [A11](#a11) Rows of odd numbers · [A12](#a12) Sum of odd places · [A13](#a13) Square of the sum · [A14](#a14) Triangles in triangles · [A15](#a15) AP inside a condition
+
+**⭐ My own** — [JEE Questions by Me](#jee-questions-by-me)
 
 ---
 
 <a id="basic"></a>
-## 🟢 Basic (B1–B10)
+## 🟢 Basic
 
 <a id="b1"></a>
-### B1
+### B1 · nth term of an AP
 
-> ❓ **Question.** Find the 10th term of the AP $3, 7, 11, \dots$
+![B1 nth term of an AP](./assets/cards/b1.webp)
 
-**✅ Answer.** $a_{10} = 3 + 9(4) = \boxed{39}$.
+<details><summary>📝 Text version (copy / search)</summary>
+
+> ❓ **Question.** Find the $20^{\text{th}}$ term of $5,8,11,\dots$
+
+**Step 1.** $a=5$, $d=3$.
+
+**Step 2.** $a_{20}=5+19\cdot3$.
+
+**✅ Answer.** $62$
+
+</details>
 
 ---
 
 <a id="b2"></a>
-### B2
+### B2 · Which term?
 
-> ❓ **Question.** Find the sum of the first 20 terms of $3, 7, 11, \dots$
+![B2 Which term?](./assets/cards/b2.webp)
 
-**✅ Answer.** $S_{20} = \tfrac{20}{2}[2(3) + 19(4)] = 10(82) = \boxed{820}$.
+<details><summary>📝 Text version (copy / search)</summary>
+
+> ❓ **Question.** Which term of $4,9,14,\dots$ is $249$?
+
+**Step 1.** $4+(n-1)5=249$.
+
+**Step 2.** $n-1=49$.
+
+**✅ Answer.** The $50^{\text{th}}$
+
+</details>
 
 ---
 
 <a id="b3"></a>
-### B3
+### B3 · Sum of an AP
 
-> ❓ **Question.** Find the 6th term of the GP $2, 6, 18, \dots$
+![B3 Sum of an AP](./assets/cards/b3.webp)
 
-**✅ Answer.** $a_6 = 2\cdot3^5 = 2(243) = \boxed{486}$.
+<details><summary>📝 Text version (copy / search)</summary>
+
+> ❓ **Question.** Find $1+4+7+\dots+58$.
+
+**Step 1.** Number of terms: $1+(n-1)3=58$, $n=20$.
+
+**Step 2.** $S=\dfrac n2(\text{first}+\text{last})=10\cdot59$.
+
+**✅ Answer.** $590$
+
+</details>
 
 ---
 
 <a id="b4"></a>
-### B4
+### B4 · nth term of a GP
 
-> ❓ **Question.** Sum the first 5 terms of the GP $2, 6, 18, \dots$
+![B4 nth term of a GP](./assets/cards/b4.webp)
 
-**✅ Answer.** $S_5 = 2\dfrac{3^5 - 1}{3 - 1} = 2\dfrac{242}{2} = \boxed{242}$.
+<details><summary>📝 Text version (copy / search)</summary>
+
+> ❓ **Question.** Find the $8^{\text{th}}$ term of $3,6,12,\dots$
+
+**Step 1.** $a=3$, $r=2$.
+
+**Step 2.** $a_8=3\cdot2^7$.
+
+**✅ Answer.** $384$
+
+</details>
 
 ---
 
 <a id="b5"></a>
-### B5
+### B5 · Sum of a GP
 
-> ❓ **Question.** Find the sum to infinity of $1 + \tfrac12 + \tfrac14 + \dots$
+![B5 Sum of a GP](./assets/cards/b5.webp)
 
-**✅ Answer.** $S_\infty = \dfrac{1}{1 - \tfrac12} = \boxed{2}$.
+<details><summary>📝 Text version (copy / search)</summary>
+
+> ❓ **Question.** Find $2+6+18+\dots$ ($6$ terms).
+
+**Step 1.** $S_6=\dfrac{2(3^6-1)}{3-1}=3^6-1$.
+
+**✅ Answer.** $728$
+
+</details>
 
 ---
 
 <a id="b6"></a>
-### B6
+### B6 · Infinite GP
 
-> ❓ **Question.** Find the AM of 4 and 16.
+![B6 Infinite GP](./assets/cards/b6.webp)
 
-**✅ Answer.** $\dfrac{4 + 16}{2} = \boxed{10}$.
+<details><summary>📝 Text version (copy / search)</summary>
+
+> ❓ **Question.** Find $1+\dfrac13+\dfrac19+\dots$
+
+**Step 1.** $|r|=\frac13<1$, so the sum exists.
+
+**Step 2.** $S=\dfrac1{1-\frac13}$.
+
+**✅ Answer.** $\dfrac32$
+
+</details>
 
 ---
 
 <a id="b7"></a>
-### B7
+### B7 · Arithmetic mean
 
-> ❓ **Question.** Find the GM of 4 and 16.
+![B7 Arithmetic mean](./assets/cards/b7.webp)
 
-**✅ Answer.** $\sqrt{4\cdot16} = \sqrt{64} = \boxed{8}$.
+<details><summary>📝 Text version (copy / search)</summary>
+
+> ❓ **Question.** $x$ is the arithmetic mean of $7$ and $19$. Find $x$ and check that $7,x,19$ is an AP.
+
+**Step 1.** $x=\dfrac{7+19}2$.
+
+**Step 2.** Differences $6$ and $6$.
+
+**✅ Answer.** $13$
+
+</details>
 
 ---
 
 <a id="b8"></a>
-### B8
+### B8 · Geometric mean
 
-> ❓ **Question.** Find $\sum_{k=1}^{10} k$.
+![B8 Geometric mean](./assets/cards/b8.webp)
 
-**✅ Answer.** $\dfrac{10(11)}{2} = \boxed{55}$.
+<details><summary>📝 Text version (copy / search)</summary>
+
+> ❓ **Question.** Find the (positive) geometric mean of $4$ and $25$.
+
+**Step 1.** $\sqrt{4\cdot25}$.
+
+**✅ Answer.** $10$
+
+</details>
 
 ---
 
 <a id="b9"></a>
-### B9
+### B9 · From sum to term
 
-> ❓ **Question.** Find $\sum_{k=1}^{5} k^2$.
+![B9 From sum to term](./assets/cards/b9.webp)
 
-**✅ Answer.** $\dfrac{5(6)(11)}{6} = \boxed{55}$.
+<details><summary>📝 Text version (copy / search)</summary>
+
+> ❓ **Question.** $S_n=3n^2+2n$. Find $a_1$, $a_2$ and $a_n$.
+
+**Step 1.** $a_1=S_1=5$, $a_2=S_2-S_1=16-5$.
+
+**Step 2.** $a_n=S_n-S_{n-1}=6n-1$.
+
+**✅ Answer.** $5$, $11$, $6n-1$
+
+</details>
 
 ---
 
 <a id="b10"></a>
-### B10
+### B10 · AP, GP or neither?
 
-> ❓ **Question.** Find the HM of 2 and 6.
+![B10 AP, GP or neither?](./assets/cards/b10.webp)
 
-**✅ Answer.** $\dfrac{2\cdot2\cdot6}{2 + 6} = \dfrac{24}{8} = \boxed{3}$.
+<details><summary>📝 Text version (copy / search)</summary>
+
+> ❓ **Question.** (i) $2,5,8,11$ (ii) $16,-8,4,-2$ (iii) $1,4,9,16$
+
+**Step 1.** (i) difference $3$. (ii) ratio $-\frac12$.
+
+**Step 2.** (iii) differences $3,5,7$; ratios $4,\frac94$.
+
+**✅ Answer.** (i) AP (ii) GP (iii) neither
+
+</details>
+
+---
+
+<a id="b11"></a>
+### B11 · Three terms
+
+![B11 Three terms](./assets/cards/b11.webp)
+
+<details><summary>📝 Text version (copy / search)</summary>
+
+> ❓ **Question.** Three numbers in AP have the sum $24$ and the product $440$. Find them.
+
+**Step 1.** Take $a-d,a,a+d$: $3a=24$, $a=8$.
+
+**Step 2.** $8(64-d^2)=440$, $d^2=9$.
+
+**✅ Answer.** $5,8,11$ (or backwards)
+
+</details>
+
+---
+
+<a id="b12"></a>
+### B12 · Harmonic progression
+
+![B12 Harmonic progression](./assets/cards/b12.webp)
+
+<details><summary>📝 Text version (copy / search)</summary>
+
+> ❓ **Question.** Find the $5^{\text{th}}$ term of the HP $\dfrac12,\dfrac15,\dfrac18,\dots$
+
+**Step 1.** The reciprocals $2,5,8,\dots$ form an AP: $2+4\cdot3=14$.
+
+**✅ Answer.** $\dfrac1{14}$
+
+</details>
+
+---
+
+<a id="b13"></a>
+### B13 · Sum of squares
+
+![B13 Sum of squares](./assets/cards/b13.webp)
+
+<details><summary>📝 Text version (copy / search)</summary>
+
+> ❓ **Question.** Find $1^2+2^2+\dots+10^2$.
+
+**Step 1.** $\dfrac{n(n+1)(2n+1)}6=\dfrac{10\cdot11\cdot21}6$.
+
+**✅ Answer.** $385$
+
+</details>
+
+---
+
+<a id="b14"></a>
+### B14 · Sum of cubes
+
+![B14 Sum of cubes](./assets/cards/b14.webp)
+
+<details><summary>📝 Text version (copy / search)</summary>
+
+> ❓ **Question.** Find $1^3+2^3+\dots+10^3$.
+
+**Step 1.** $\left(\dfrac{n(n+1)}2\right)^2=55^2$.
+
+**✅ Answer.** $3025$
+
+</details>
+
+---
+
+<a id="b15"></a>
+### B15 · Means between two numbers
+
+![B15 Means between two numbers](./assets/cards/b15.webp)
+
+<details><summary>📝 Text version (copy / search)</summary>
+
+> ❓ **Question.** Put three arithmetic means between $3$ and $19$.
+
+**Step 1.** Five terms: $3+4d=19$, $d=4$.
+
+**✅ Answer.** $7,11,15$
+
+</details>
 
 ---
 
 <a id="medium"></a>
-## 🟡 Medium (M1–M15)
+## 🟡 Medium (JEE Main level)
 
 <a id="m1"></a>
-### M1
+### M1 · Two terms given
 
-> ❓ **Question.** The 4th term of an AP is 11 and the 7th is 20. Find the first term and common difference.
+![M1 Two terms given](./assets/cards/m1.webp)
+
+<details><summary>📝 Text version (copy / search)</summary>
+
+> ❓ **Question.** In an AP $a_7=25$ and $a_{15}=57$. Find $a$, $d$ and $S_{20}$.
 
 > [!TIP]
-> 🧭 **Strategy.** Set up $a + 3d = 11$, $a + 6d = 20$; subtract.
+> 🧭 **Think first.** The difference of two terms is a multiple of $d$.
 
-**Steps.** $3d = 9 \Rightarrow d = 3$; $a = 11 - 9 = 2$.
+**Step 1.** $8d=32$, $d=4$.
 
-**✅ Answer.** $a = 2$, $d = 3$.
+**Step 2.** $a=25-24=1$.
+
+**Step 3.** $S_{20}=10(2+76)$.
+
+**✅ Answer.** $a=1$, $d=4$, $S_{20}=780$
+
+> [!WARNING]
+> **Trap.** Using $7d$ for the $7^{\text{th}}$ term. It is $6d$.
+
+</details>
 
 ---
 
 <a id="m2"></a>
-### M2
+### M2 · Largest sum
 
-> ❓ **Question.** Find three numbers in AP whose sum is 15 and product is 80.
+![M2 Largest sum](./assets/cards/m2.webp)
+
+<details><summary>📝 Text version (copy / search)</summary>
+
+> ❓ **Question.** The AP $40,37,34,\dots$: how many terms give the largest sum, and how large is it?
 
 > [!TIP]
-> 🧭 **Strategy.** Take them as $a-d, a, a+d$: sum $= 3a = 15 \Rightarrow a = 5$.
+> 🧭 **Think first.** Add as long as the terms are positive.
 
-**Steps.** $a = 5$; product $(5-d)(5)(5+d) = 80 \Rightarrow 25 - d^2 = 16 \Rightarrow d^2 = 9 \Rightarrow d = 3$.
+**Step 1.** $40-3(n-1)\ge0\Rightarrow n\le14.3$.
 
-**✅ Answer.** $2, 5, 8$.
+**Step 2.** $a_{14}=1$, $S_{14}=7(40+1)$.
+
+**✅ Answer.** $14$ terms, $287$
+
+> [!WARNING]
+> **Trap.** Going on with negative terms.
+
+</details>
 
 ---
 
 <a id="m3"></a>
-### M3
+### M3 · Equal sums
 
-> ❓ **Question.** Find the sum to infinity of $\dfrac23 + \dfrac29 + \dfrac{2}{27} + \dots$
+![M3 Equal sums](./assets/cards/m3.webp)
+
+<details><summary>📝 Text version (copy / search)</summary>
+
+> ❓ **Question.** In an AP $S_{10}=S_{20}$. Find $S_{30}$.
 
 > [!TIP]
-> 🧭 **Strategy.** GP with $a = \tfrac23$, $r = \tfrac13$; $S_\infty = \tfrac{a}{1-r}$.
+> 🧭 **Think first.** $S_n=An^2+Bn$ is a quadratic in $n$ without constant term.
 
-**Steps.** $S_\infty = \dfrac{2/3}{1 - 1/3} = \dfrac{2/3}{2/3} = 1$.
+**Step 1.** $100A+10B=400A+20B\Rightarrow B=-30A$.
 
-**✅ Answer.** $1$.
+**Step 2.** $S_{30}=900A-900A$.
+
+**✅ Answer.** $0$
+
+> [!WARNING]
+> **Trap.** Assuming that all terms from $11$ to $20$ are $0$. Only their sum is $0$.
+
+</details>
 
 ---
 
 <a id="m4"></a>
-### M4
+### M4 · Three numbers in GP
 
-> ❓ **Question.** Insert 3 arithmetic means between 2 and 18.
+![M4 Three numbers in GP](./assets/cards/m4.webp)
+
+<details><summary>📝 Text version (copy / search)</summary>
+
+> ❓ **Question.** Three numbers in GP have the product $216$ and the sum $19$. Find them.
 
 > [!TIP]
-> 🧭 **Strategy.** 5 terms total (AP); $d = \frac{18 - 2}{4}$.
+> 🧭 **Think first.** Take $\dfrac ar,a,ar$: the product is $a^3$.
 
-**Steps.** $d = 4$; means are $6, 10, 14$.
+**Step 1.** $a=6$.
 
-**✅ Answer.** $6, 10, 14$.
+**Step 2.** $\dfrac6r+6r=13\Rightarrow6r^2-13r+6=0$.
+
+**Step 3.** $r=\dfrac32$ or $\dfrac23$.
+
+**✅ Answer.** $4,6,9$ (or backwards)
+
+> [!WARNING]
+> **Trap.** Taking $a,ar,ar^2$. It works, but the calculation is longer.
+
+</details>
 
 ---
 
 <a id="m5"></a>
-### M5
+### M5 · Ratio of sums
 
-> ❓ **Question.** The sum of the first $n$ terms of a series is $S_n = 3n^2 + 2n$. Find the $n$-th term.
+![M5 Ratio of sums](./assets/cards/m5.webp)
+
+<details><summary>📝 Text version (copy / search)</summary>
+
+> ❓ **Question.** In a GP $S_6=9S_3$. Find $r$.
 
 > [!TIP]
-> 🧭 **Strategy.** $a_n = S_n - S_{n-1}$.
+> 🧭 **Think first.** $S_6=S_3+r^3S_3$.
 
-**Steps.** $a_n = (3n^2 + 2n) - (3(n-1)^2 + 2(n-1)) = 6n - 1$.
+**Step 1.** $1+r^3=9$.
 
-**✅ Answer.** $a_n = 6n - 1$ (an AP).
+**✅ Answer.** $r=2$
+
+> [!WARNING]
+> **Trap.** Forgetting that the second three terms are $r^3$ times the first three.
+
+</details>
 
 ---
 
 <a id="m6"></a>
-### M6
+### M6 · Repeating decimal
 
-> ❓ **Question.** Find three numbers in GP whose sum is 14 and product is 64.
+![M6 Repeating decimal](./assets/cards/m6.webp)
+
+<details><summary>📝 Text version (copy / search)</summary>
+
+> ❓ **Question.** Write $0.2\overline{36}$ (that is $0.2363636\dots$) as a fraction.
 
 > [!TIP]
-> 🧭 **Strategy.** Take $\frac ar, a, ar$: product $= a^3 = 64 \Rightarrow a = 4$.
+> 🧭 **Think first.** An infinite GP starts after the first digit.
 
-**Steps.** $a = 4$; sum $\frac4r + 4 + 4r = 14 \Rightarrow 4r^2 - 10r + 4 = 0 \Rightarrow 2r^2 - 5r + 2 = 0 \Rightarrow r = 2$ or $\tfrac12$.
+**Step 1.** $\dfrac2{10}+\dfrac{36}{1000}\left(1+\dfrac1{100}+\cdots\right)=\dfrac15+\dfrac{36}{990}$.
 
-**✅ Answer.** $2, 4, 8$.
+**Step 2.** $=\dfrac15+\dfrac2{55}$.
+
+**✅ Answer.** $\dfrac{13}{55}$
+
+> [!WARNING]
+> **Trap.** Treating the $2$ as part of the repeating block.
+
+</details>
 
 ---
 
 <a id="m7"></a>
-### M7
+### M7 · Sum of nines
 
-> ❓ **Question.** Prove $x + \dfrac1x \ge 2$ for $x > 0$, and state when equality holds.
+![M7 Sum of nines](./assets/cards/m7.webp)
+
+<details><summary>📝 Text version (copy / search)</summary>
+
+> ❓ **Question.** Find $9+99+999+\dots$ to $n$ terms.
 
 > [!TIP]
-> 🧭 **Strategy.** AM–GM on $x$ and $\tfrac1x$.
+> 🧭 **Think first.** $9=10-1$, $99=10^2-1$, …
 
-**Steps.** $\dfrac{x + 1/x}{2} \ge \sqrt{x\cdot\tfrac1x} = 1$, so $x + \tfrac1x \ge 2$; equality at $x = \tfrac1x \Rightarrow x = 1$.
+**Step 1.** $(10+10^2+\dots+10^n)-n$.
 
-**✅ Answer.** $x + \tfrac1x \ge 2$, equality at $x = 1$.
+**✅ Answer.** $\dfrac{10(10^n-1)}9-n$
+
+> [!WARNING]
+> **Trap.** Looking for a common ratio. It is not a GP.
+
+</details>
 
 ---
 
 <a id="m8"></a>
-### M8
+### M8 · AM and GM
 
-> ❓ **Question.** Find $\sum_{k=1}^{n} k(k+1)$ in closed form.
+![M8 AM and GM](./assets/cards/m8.webp)
+
+<details><summary>📝 Text version (copy / search)</summary>
+
+> ❓ **Question.** Two positive numbers have AM $10$ and GM $8$. Find the numbers and their HM.
 
 > [!TIP]
-> 🧭 **Strategy.** Expand: $\sum(k^2 + k) = \sum k^2 + \sum k$.
+> 🧭 **Think first.** Sum $20$, product $64$. And $\text{GM}^2=\text{AM}\cdot\text{HM}$.
 
-**Steps.** $\dfrac{n(n+1)(2n+1)}{6} + \dfrac{n(n+1)}{2} = \dfrac{n(n+1)(2n+1) + 3n(n+1)}{6} = \dfrac{n(n+1)(2n+4)}{6}$.
+**Step 1.** $x^2-20x+64=0$: $16$ and $4$.
 
-**✅ Answer.** $\dfrac{n(n+1)(n+2)}{3}$.
+**Step 2.** $\text{HM}=\dfrac{64}{10}$.
+
+**✅ Answer.** $16$, $4$; HM $6.4$
+
+> [!WARNING]
+> **Trap.** Taking the sum as $10$.
+
+</details>
 
 ---
 
 <a id="m9"></a>
-### M9
+### M9 · Telescoping
 
-> ❓ **Question.** How many terms of the AP $9, 17, 25, \dots$ sum to 636?
+![M9 Telescoping](./assets/cards/m9.webp)
+
+<details><summary>📝 Text version (copy / search)</summary>
+
+> ❓ **Question.** Find $\dfrac1{1\cdot2}+\dfrac1{2\cdot3}+\dots+\dfrac1{99\cdot100}$.
 
 > [!TIP]
-> 🧭 **Strategy.** $S_n = \tfrac n2[2a + (n-1)d] = 636$; solve the quadratic in $n$.
+> 🧭 **Think first.** $\dfrac1{k(k+1)}=\dfrac1k-\dfrac1{k+1}$. Neighbours cancel.
 
-**Steps.** $\tfrac n2[18 + 8(n-1)] = 636 \Rightarrow n(8n + 10) = 1272 \Rightarrow 4n^2 + 5n - 636 = 0 \Rightarrow n = 12$.
+**Step 1.** Only the first and the last part remain: $1-\dfrac1{100}$.
 
-**✅ Answer.** $12$ terms.
+**✅ Answer.** $\dfrac{99}{100}$
+
+> [!WARNING]
+> **Trap.** Losing the sign of the last part.
+
+</details>
 
 ---
 
 <a id="m10"></a>
-### M10
+### M10 · Sum of products
 
-> ❓ **Question.** The 2nd term of a GP is 6 and the 5th is 48. Find the GP.
+![M10 Sum of products](./assets/cards/m10.webp)
+
+<details><summary>📝 Text version (copy / search)</summary>
+
+> ❓ **Question.** Find $1\cdot2+2\cdot3+3\cdot4+\dots+n(n+1)$.
 
 > [!TIP]
-> 🧭 **Strategy.** $ar = 6$, $ar^4 = 48$; divide to get $r^3 = 8$.
+> 🧭 **Think first.** $k(k+1)=k^2+k$.
 
-**Steps.** $r^3 = 8 \Rightarrow r = 2$; $a = 3$.
+**Step 1.** $\dfrac{n(n+1)(2n+1)}6+\dfrac{n(n+1)}2$.
 
-**✅ Answer.** $3, 6, 12, 24, \dots$
+**Step 2.** Take out $\dfrac{n(n+1)}6$: $(2n+1)+3$.
+
+**✅ Answer.** $\dfrac{n(n+1)(n+2)}3$
+
+> [!WARNING]
+> **Trap.** Not testing the result with $n=1$: $\dfrac{1\cdot2\cdot3}3=2$.
+
+</details>
 
 ---
 
 <a id="m11"></a>
-### M11
+### M11 · AGP
 
-> ❓ **Question.** If the AM of two numbers is 10 and the GM is 8, find the numbers.
+![M11 AGP](./assets/cards/m11.webp)
+
+<details><summary>📝 Text version (copy / search)</summary>
+
+> ❓ **Question.** Find $S=1+2\cdot2+3\cdot2^2+4\cdot2^3+\dots+10\cdot2^9$.
 
 > [!TIP]
-> 🧭 **Strategy.** They are roots of $x^2 - 2(\text{AM})x + \text{GM}^2 = 0$.
+> 🧭 **Think first.** Multiply by the ratio, write it one place to the right, subtract.
 
-**Steps.** $x^2 - 20x + 64 = 0 \Rightarrow (x - 4)(x - 16) = 0$.
+**Step 1.** $S-2S=1+2+2^2+\dots+2^9-10\cdot2^{10}$.
 
-**✅ Answer.** $4$ and $16$.
+**Step 2.** $-S=1023-10240$.
+
+**✅ Answer.** $9217$
+
+> [!WARNING]
+> **Trap.** Forgetting the last term $-10\cdot2^{10}$.
+
+</details>
 
 ---
 
 <a id="m12"></a>
-### M12
+### M12 · AP between three terms
 
-> ❓ **Question.** Find the sum $\dfrac{1}{1\cdot2} + \dfrac{1}{2\cdot3} + \dots + \dfrac{1}{n(n+1)}$.
+![M12 AP between three terms](./assets/cards/m12.webp)
+
+<details><summary>📝 Text version (copy / search)</summary>
+
+> ❓ **Question.** $a,b,c$ are in AP and $a^2,b^2,c^2$ too. What follows?
 
 > [!TIP]
-> 🧭 **Strategy.** Partial fractions → telescoping: $\frac{1}{k(k+1)} = \frac1k - \frac1{k+1}$.
+> 🧭 **Think first.** Write both conditions with $b=\dfrac{a+c}2$.
 
-**Steps.** Sum $= 1 - \dfrac{1}{n+1}$.
+**Step 1.** $2b^2=a^2+c^2$ and $4b^2=a^2+2ac+c^2$.
 
-**✅ Answer.** $\dfrac{n}{n+1}$.
+**Step 2.** $2(a^2+c^2)=a^2+2ac+c^2\Rightarrow(a-c)^2=0$.
+
+**✅ Answer.** $a=b=c$
+
+> [!WARNING]
+> **Trap.** Trying only one example.
+
+</details>
 
 ---
 
 <a id="m13"></a>
-### M13
+### M13 · Least value
 
-> ❓ **Question.** The terms $a, b, c$ are in HP. Express $b$ in terms of $a$ and $c$.
+![M13 Least value](./assets/cards/m13.webp)
+
+<details><summary>📝 Text version (copy / search)</summary>
+
+> ❓ **Question.** $x,y>0$ and $xy=36$. Find the least value of $x+4y$.
 
 > [!TIP]
-> 🧭 **Strategy.** HP → reciprocals in AP: $\frac1b = \frac12(\frac1a + \frac1c)$.
+> 🧭 **Think first.** AM $\ge$ GM for the two numbers $x$ and $4y$: their product is fixed.
 
-**Steps.** $\frac2b = \frac1a + \frac1c = \frac{a+c}{ac} \Rightarrow b = \frac{2ac}{a+c}$.
+**Step 1.** $x+4y\ge2\sqrt{4xy}=2\cdot12$.
 
-**✅ Answer.** $b = \dfrac{2ac}{a + c}$ (the HM of $a$ and $c$).
+**Step 2.** Equality for $x=4y$: $x=12$, $y=3$.
+
+**✅ Answer.** $24$
+
+> [!WARNING]
+> **Trap.** Using $x+y\ge2\sqrt{xy}$ and forgetting the $4$.
+
+</details>
 
 ---
 
 <a id="m14"></a>
-### M14
+### M14 · Bouncing ball
 
-> ❓ **Question.** Find the sum of the first 15 terms of $1^2 + 2^2 + 3^2 + \dots$
+![M14 Bouncing ball](./assets/cards/m14.webp)
+
+<details><summary>📝 Text version (copy / search)</summary>
+
+> ❓ **Question.** A ball falls from $10$ m and rises each time to $\dfrac35$ of the last height. What total distance does it travel?
 
 > [!TIP]
-> 🧭 **Strategy.** $\sum k^2 = \frac{n(n+1)(2n+1)}{6}$.
+> 🧭 **Think first.** Down once from $10$ m. After that each height counts **twice**.
 
-**Steps.** $\dfrac{15(16)(31)}{6} = \dfrac{7440}{6}$.
+**Step 1.** $10+2(6+3.6+\cdots)=10+2\cdot\dfrac6{1-0.6}$.
 
-**✅ Answer.** $1240$.
+**✅ Answer.** $40$ m
+
+> [!WARNING]
+> **Trap.** Counting every height only once ($25$ m).
+
+</details>
 
 ---
 
 <a id="m15"></a>
-### M15
+### M15 · Common terms
 
-> ❓ **Question.** A GP has first term 5 and sum to infinity 20. Find the common ratio.
+![M15 Common terms](./assets/cards/m15.webp)
+
+<details><summary>📝 Text version (copy / search)</summary>
+
+> ❓ **Question.** How many common terms have $3,7,11,\dots,407$ and $2,9,16,\dots,709$?
 
 > [!TIP]
-> 🧭 **Strategy.** $S_\infty = \frac{a}{1-r} = 20$.
+> 🧭 **Think first.** The common terms form an AP with the difference LCM $(4,7)=28$.
 
-**Steps.** $\frac{5}{1-r} = 20 \Rightarrow 1 - r = \tfrac14 \Rightarrow r = \tfrac34$.
+**Step 1.** First common term: $23$.
 
-**✅ Answer.** $r = \tfrac34$.
+**Step 2.** $23+28(n-1)\le407\Rightarrow n-1\le13.7$.
+
+**✅ Answer.** $14$
+
+> [!WARNING]
+> **Trap.** Taking $709$ as the limit. The smaller last term counts.
+
+</details>
 
 ---
 
 <a id="advanced"></a>
-## 🔴 Advanced (A1–A10)
+## 🔴 Advanced (JEE Advanced pattern)
 
 <a id="a1"></a>
-### A1
+### A1 · Sum of the first terms equal
 
-> ❓ **Question.** Sum the infinite AGP $1 + 2x + 3x^2 + 4x^3 + \dots$ for $|x| < 1$.
+![A1 Sum of the first terms equal](./assets/cards/a1.webp)
+
+<details><summary>📝 Text version (copy / search)</summary>
+
+> ❓ **Question.** *(Numerical)* In an AP $S_p=q$ and $S_q=p$ with $p\ne q$. Find $S_{p+q}$.
 
 > [!TIP]
-> 🧭 **Strategy.** Multiply-by-$x$ and subtract; the middle becomes a GP.
+> 🧭 **Think first.** $S_n=An^2+Bn$. Subtract the two conditions.
 
-**Steps.** $S = 1 + 2x + 3x^2 + \dots$; $xS = x + 2x^2 + \dots$; $S - xS = 1 + x + x^2 + \dots = \frac{1}{1-x}$, so $S(1-x) = \frac{1}{1-x}$.
+**Step 1.** $A(p^2-q^2)+B(p-q)=q-p\Rightarrow A(p+q)+B=-1$.
 
-**✅ Answer.** $S = \dfrac{1}{(1-x)^2}$.
+**Step 2.** $S_{p+q}=(p+q)\bigl(A(p+q)+B\bigr)$.
+
+**✅ Answer.** $-(p+q)$
+
+> [!WARNING]
+> **Trap.** Writing out $a$ and $d$. It works, but takes a page.
+
+</details>
 
 ---
 
 <a id="a2"></a>
-### A2
+### A2 · Ratio of sums to ratio of terms
 
-> ❓ **Question.** Find $\sum_{k=1}^{n} k(k+1)(k+2)$.
+![A2 Ratio of sums to ratio of terms](./assets/cards/a2.webp)
+
+<details><summary>📝 Text version (copy / search)</summary>
+
+> ❓ **Question.** *(Numerical)* The sums of $n$ terms of two APs are in the ratio $(7n+1):(4n+27)$. Find the ratio of their $11^{\text{th}}$ terms.
 
 > [!TIP]
-> 🧭 **Strategy.** Vₙ method: $k(k+1)(k+2) = \frac14[k(k+1)(k+2)(k+3) - (k-1)k(k+1)(k+2)]$, telescopes.
+> 🧭 **Think first.** The $m^{\text{th}}$ term is the middle term of $2m-1$ terms: $S_{2m-1}=(2m-1)a_m$.
 
-**Steps.** Sum $= \dfrac{n(n+1)(n+2)(n+3)}{4}$.
+**Step 1.** Put $n=21$.
 
-**✅ Answer.** $\dfrac{n(n+1)(n+2)(n+3)}{4}$.
+**Step 2.** $\dfrac{148}{111}$.
+
+**✅ Answer.** $4:3$
+
+> [!WARNING]
+> **Trap.** Putting $n=11$.
+
+</details>
 
 ---
 
 <a id="a3"></a>
-### A3
+### A3 · Infinite AGP
 
-> ❓ **Question.** Minimise $S = a + b + c$ given $abc = 27$ ($a, b, c > 0$).
+![A3 Infinite AGP](./assets/cards/a3.webp)
+
+<details><summary>📝 Text version (copy / search)</summary>
+
+> ❓ **Question.** *(Numerical)* Find $1+\dfrac45+\dfrac7{25}+\dfrac{10}{125}+\cdots$
 
 > [!TIP]
-> 🧭 **Strategy.** AM–GM: $\frac{a+b+c}{3} \ge \sqrt[3]{abc}$, equality when $a=b=c$.
+> 🧭 **Think first.** Numerators AP ($d=3$), denominators GP ($r=\frac15$).
 
-**Steps.** $\frac{S}{3} \ge \sqrt[3]{27} = 3 \Rightarrow S \ge 9$, equality at $a = b = c = 3$.
+**Step 1.** $S-\dfrac S5=1+\dfrac35+\dfrac3{25}+\cdots=1+\dfrac{3/5}{4/5}$.
 
-**✅ Answer.** Minimum $S = 9$ (at $a=b=c=3$).
+**Step 2.** $\dfrac45S=\dfrac74$.
+
+**✅ Answer.** $\dfrac{35}{16}$
+
+> [!WARNING]
+> **Trap.** Shifting by the wrong place before subtracting.
+
+</details>
 
 ---
 
 <a id="a4"></a>
-### A4
+### A4 · Statements about means
 
-> ❓ **Question.** Sum $\sum_{k=1}^{n} \dfrac{1}{k(k+2)}$.
+![A4 Statements about means](./assets/cards/a4.webp)
+
+<details><summary>📝 Text version (copy / search)</summary>
+
+> ❓ **Question.** *(One or more correct)* $a,b$ are positive and different, $A,G,H$ their means. Which are true?<br>(A) $A>G>H$<br>(B) $G^2=AH$<br>(C) $A,G,H$ are in GP<br>(D) $A+H=2G$
 
 > [!TIP]
-> 🧭 **Strategy.** Partial fractions: $\frac{1}{k(k+2)} = \frac12(\frac1k - \frac1{k+2})$, telescopes with a 2-step gap.
+> 🧭 **Think first.** $A=\dfrac{a+b}2$, $G=\sqrt{ab}$, $H=\dfrac{2ab}{a+b}$.
 
-**Steps.** $\frac12\left(1 + \frac12 - \frac1{n+1} - \frac1{n+2}\right) = \frac12\left(\frac32 - \frac1{n+1} - \frac1{n+2}\right)$.
+**Step 1.** **(A) true.** $A-G=\dfrac{(\sqrt a-\sqrt b)^2}2>0$, and $H=\dfrac{G^2}A<G$.
 
-**✅ Answer.** $\dfrac34 - \dfrac12\left(\dfrac1{n+1} + \dfrac1{n+2}\right)$.
+**Step 2.** **(B) true.** $AH=ab$.
+
+**Step 3.** **(C) true.** The same as (B).
+
+**Step 4.** **(D) false.** $A+H>2\sqrt{AH}=2G$.
+
+**✅ Answer.** (A), (B), (C)
+
+> [!WARNING]
+> **Trap.** Mixing up 'GP' and 'AP' for $A,G,H$.
+
+</details>
 
 ---
 
 <a id="a5"></a>
-### A5
+### A5 · Four numbers
 
-> ❓ **Question.** If $a, b, c$ are in AP and also $a, b, c$ are in GP, show $a = b = c$.
+![A5 Four numbers](./assets/cards/a5.webp)
+
+<details><summary>📝 Text version (copy / search)</summary>
+
+> ❓ **Question.** *(Numerical)* Four numbers: the first three are in GP, the last three in AP with difference $6$. The first equals the last. Find them.
 
 > [!TIP]
-> 🧭 **Strategy.** AP: $2b = a + c$; GP: $b^2 = ac$; combine.
+> 🧭 **Think first.** Start with the AP part: $x-6$, $x$, $x+6$. The first is $x+6$.
 
-**Steps.** From AP, $c = 2b - a$; sub into $b^2 = a(2b - a) \Rightarrow b^2 - 2ab + a^2 = 0 \Rightarrow (b - a)^2 = 0 \Rightarrow b = a$, hence $c = a$.
+**Step 1.** $(x+6),(x-6),x$ in GP: $(x-6)^2=x(x+6)$.
 
-**✅ Answer.** $a = b = c$ (the only way to be both AP and GP).
+**Step 2.** $-12x+36=6x$, $x=2$.
+
+**✅ Answer.** $8,-4,2,8$
+
+> [!WARNING]
+> **Trap.** Forgetting that a GP may have a negative ratio.
+
+</details>
 
 ---
 
 <a id="a6"></a>
-### A6
+### A6 · Method of differences
 
-> ❓ **Question.** Find the sum of the series $1 + \dfrac{3}{2} + \dfrac{5}{4} + \dfrac{7}{8} + \dots$ to infinity.
+![A6 Method of differences](./assets/cards/a6.webp)
+
+<details><summary>📝 Text version (copy / search)</summary>
+
+> ❓ **Question.** *(Numerical)* Find the $n^{\text{th}}$ term and the sum of $n$ terms of $3,7,13,21,31,\dots$
 
 > [!TIP]
-> 🧭 **Strategy.** AGP with numerator AP $(2k-1)$ and ratio $r = \tfrac12$. Multiply-by-$r$, subtract.
+> 🧭 **Think first.** The differences $4,6,8,10$ form an AP, so $a_n$ is quadratic in $n$.
 
-**Steps.** $S = \sum_{k\ge1}\frac{2k-1}{2^{k-1}}$; $\frac S2 = \sum\frac{2k-1}{2^k}$; $S - \frac S2 = 1 + \sum_{k\ge2}\frac{2}{2^{k-1}} = 1 + 2 = 3$ (after summing the GP), so $\frac S2 = 3$.
+**Step 1.** $a_n=3+(4+6+\dots+2n)=n^2+n+1$.
 
-**✅ Answer.** $S = 6$.
+**Step 2.** $S_n=\sum n^2+\sum n+n=\dfrac{n(n+1)(n+2)}3+n$.
+
+**✅ Answer.** $a_n=n^2+n+1$; $S_n=\dfrac{n(n^2+3n+5)}3$
+
+> [!WARNING]
+> **Trap.** Adding $n$ differences instead of $n-1$.
+
+</details>
 
 ---
 
 <a id="a7"></a>
-### A7
+### A7 · Three in the denominator
 
-> ❓ **Question.** The sum of $n$ terms of an AP is $2n^2 + 3n$. Find the 10th term.
+![A7 Three in the denominator](./assets/cards/a7.webp)
+
+<details><summary>📝 Text version (copy / search)</summary>
+
+> ❓ **Question.** *(Numerical)* Find $\displaystyle\sum_{k=1}^{\infty}\dfrac1{k(k+1)(k+2)}$.
 
 > [!TIP]
-> 🧭 **Strategy.** $a_n = S_n - S_{n-1}$.
+> 🧭 **Think first.** $\dfrac1{k(k+1)}-\dfrac1{(k+1)(k+2)}=\dfrac2{k(k+1)(k+2)}$.
 
-**Steps.** $a_n = (2n^2 + 3n) - (2(n-1)^2 + 3(n-1)) = 4n + 1$; $a_{10} = 41$.
+**Step 1.** Partial sum: $\dfrac12\left(\dfrac12-\dfrac1{(n+1)(n+2)}\right)$.
 
-**✅ Answer.** $a_{10} = 41$.
+**✅ Answer.** $\dfrac14$
+
+> [!WARNING]
+> **Trap.** Forgetting the factor $\frac12$.
+
+</details>
 
 ---
 
 <a id="a8"></a>
-### A8
+### A8 · Matching: sums
 
-> ❓ **Question.** If $S_1, S_2, S_3$ are sums of $n$ terms of three APs with the same first term 1 and common differences 1, 2, 3, find $S_1 + S_3$ in terms of $S_2$.
+![A8 Matching: sums](./assets/cards/a8.webp)
+
+<details><summary>📝 Text version (copy / search)</summary>
+
+> ❓ **Question.** *(Matching)* Match each infinite sum with its value.
+>
+> | Sum | Value |
+> |---|---|
+> | (P) $1-\frac12+\frac14-\cdots$ | (1) $\frac34$ |
+> | (Q) $\frac1{1\cdot3}+\frac1{3\cdot5}+\cdots$ | (2) $\frac23$ |
+> | (R) $\frac1{1\cdot3}+\frac1{2\cdot4}+\cdots$ | (3) $4$ |
+> | (S) $1+\frac22+\frac34+\frac48+\cdots$ | (4) $\frac12$ |
 
 > [!TIP]
-> 🧭 **Strategy.** Write each $S = \frac n2[2 + (n-1)d]$ and combine.
+> 🧭 **Think first.** P: GP. Q, R: telescoping. S: AGP.
 
-**Steps.** $S_1 + S_3 = \frac n2[2 + (n-1)] + \frac n2[2 + 3(n-1)] = \frac n2[4 + 4(n-1)] = n[2 + 2(n-1)] = 2S_2$.
+**Step 1.** P: $\dfrac1{1+1/2}$. Q: $\dfrac12\left(1-\dfrac13+\dfrac13-\cdots\right)$.
 
-**✅ Answer.** $S_1 + S_3 = 2S_2$.
+**Step 2.** R: $\dfrac12\left(1+\dfrac12\right)$, two parts remain. S: $\dfrac1{(1-1/2)^2}$.
+
+**✅ Answer.** P→2, Q→4, R→1, S→3
+
+> [!WARNING]
+> **Trap.** In R keeping only one part at the start.
+
+</details>
 
 ---
 
 <a id="a9"></a>
-### A9
+### A9 · Greatest product
 
-> ❓ **Question.** Find the sum $\sum_{k=1}^{n} \dfrac{k}{2^k}$ (an AGP).
+![A9 Greatest product](./assets/cards/a9.webp)
+
+<details><summary>📝 Text version (copy / search)</summary>
+
+> ❓ **Question.** *(Numerical)* $x,y,z>0$ and $x+y+z=18$. Find the greatest value of $x\thinspace y^2z^3$.
 
 > [!TIP]
-> 🧭 **Strategy.** Multiply-by-$\tfrac12$ and subtract; sum the resulting GP.
+> 🧭 **Think first.** Split the sum into $6$ parts: $x$, $\frac y2,\frac y2$, $\frac z3,\frac z3,\frac z3$.
 
-**Steps.** For the infinite case $\sum_{k\ge1}\frac{k}{2^k} = \frac{1/2}{(1-1/2)^2} = 2$ (AGP formula $\frac{a}{1-r} + \frac{dr}{(1-r)^2}$ with $a=d=\tfrac12$, $r=\tfrac12$, or directly). The finite sum is $2 - \frac{n+2}{2^n}$.
+**Step 1.** AM $=3\ge\left(x\cdot\dfrac{y^2}4\cdot\dfrac{z^3}{27}\right)^{1/6}$.
 
-**✅ Answer.** Finite: $2 - \dfrac{n+2}{2^n}$; infinite ($n\to\infty$): $2$.
+**Step 2.** $xy^2z^3\le3^6\cdot108$. Equality: $x=3$, $y=6$, $z=9$.
+
+**✅ Answer.** $78732$
+
+> [!WARNING]
+> **Trap.** Taking $x=y=z=6$. That gives only $46656$.
+
+</details>
 
 ---
 
 <a id="a10"></a>
-### A10
+### A10 · Logarithms in AP
 
-> ❓ **Question.** If $a, b, c$ are positive and in GP, prove $\log a, \log b, \log c$ are in AP.
+![A10 Logarithms in AP](./assets/cards/a10.webp)
+
+<details><summary>📝 Text version (copy / search)</summary>
+
+> ❓ **Question.** *(Numerical)* $\log_32$, $\log_3(2^x-5)$ and $\log_3\left(2^x-\frac72\right)$ are in AP. Find $x$.
 
 > [!TIP]
-> 🧭 **Strategy.** GP: $b^2 = ac$; take logs.
+> 🧭 **Think first.** Logarithms in AP means the numbers are in GP.
 
-**Steps.** $b^2 = ac \Rightarrow 2\log b = \log a + \log c$, which is the AP condition for $\log a, \log b, \log c$.
+**Step 1.** $(2^x-5)^2=2\left(2^x-\dfrac72\right)$. With $t=2^x$: $t^2-12t+32=0$.
 
-**✅ Answer.** $\log a, \log b, \log c$ are in AP (taking logs turns a GP into an AP).
+**Step 2.** $t=8$ or $4$. $t=4$ gives $\log_3(-1)$: not allowed.
+
+**✅ Answer.** $x=3$
+
+> [!WARNING]
+> **Trap.** Keeping $x=2$ without checking.
+
+</details>
+
+---
+
+<a id="a11"></a>
+### A11 · Rows of odd numbers
+
+![A11 Rows of odd numbers](./assets/cards/a11.webp)
+
+<details><summary>📝 Text version (copy / search)</summary>
+
+> ❓ **Question.** *(Numerical)* Write the odd numbers in groups: $(1),(3,5),(7,9,11),\dots$ Find the sum of the numbers in the $n^{\text{th}}$ group.
+
+> [!TIP]
+> 🧭 **Think first.** How many numbers are in the groups before?
+
+**Step 1.** Before: $\dfrac{n(n-1)}2$ numbers. First number of group $n$: $n(n-1)+1$.
+
+**Step 2.** Group $n$: $n$ terms, last $n(n-1)+2n-1=n^2+n-1$. The mean is $n^2$.
+
+**✅ Answer.** $n^3$
+
+> [!WARNING]
+> **Trap.** Starting group $n$ at the number $2n-1$.
+
+</details>
+
+---
+
+<a id="a12"></a>
+### A12 · Sum of odd places
+
+![A12 Sum of odd places](./assets/cards/a12.webp)
+
+<details><summary>📝 Text version (copy / search)</summary>
+
+> ❓ **Question.** *(Numerical)* A GP with an even number of terms has the total sum $5$ times the sum of the terms in odd places. Find $r$.
+
+> [!TIP]
+> 🧭 **Think first.** The even places are $r$ times the odd places.
+
+**Step 1.** $O+rO=5O$.
+
+**✅ Answer.** $r=4$
+
+> [!WARNING]
+> **Trap.** Taking $r=5$.
+
+</details>
+
+---
+
+<a id="a13"></a>
+### A13 · Square of the sum
+
+![A13 Square of the sum](./assets/cards/a13.webp)
+
+<details><summary>📝 Text version (copy / search)</summary>
+
+> ❓ **Question.** *(Numerical)* An infinite GP has the sum $3$. The squares of its terms have the sum $\dfrac92$. Find $a$ and $r$.
+
+> [!TIP]
+> 🧭 **Think first.** The squares form a GP with $a^2$ and $r^2$.
+
+**Step 1.** $\dfrac a{1-r}=3$, $\dfrac{a^2}{1-r^2}=\dfrac92$.
+
+**Step 2.** $\dfrac{9(1-r)^2}{(1-r)(1+r)}=\dfrac92\Rightarrow2(1-r)=1+r$.
+
+**✅ Answer.** $r=\dfrac13$, $a=2$
+
+> [!WARNING]
+> **Trap.** Squaring the sum: $9\ne\frac92$.
+
+</details>
+
+---
+
+<a id="a14"></a>
+### A14 · Triangles in triangles
+
+![A14 Triangles in triangles](./assets/cards/a14.webp)
+
+<details><summary>📝 Text version (copy / search)</summary>
+
+> ❓ **Question.** *(Numerical)* The midpoints of the sides of an equilateral triangle with side $8$ cm are joined, again and again without end (figure). Find the sum of all perimeters and of all areas. *(See the figure on the card.)*
+
+> [!TIP]
+> 🧭 **Think first.** Each side is half of the one before. What happens to the area?
+
+**Step 1.** Perimeters $24,12,6,\dots$: $\dfrac{24}{1-1/2}$.
+
+**Step 2.** Areas $16\sqrt3,4\sqrt3,\dots$, ratio $\dfrac14$: $\dfrac{16\sqrt3}{3/4}$.
+
+**✅ Answer.** $48$ cm; $\dfrac{64\sqrt3}3\ \mathrm{cm^2}$
+
+> [!WARNING]
+> **Trap.** Using the ratio $\frac12$ for the areas.
+
+</details>
+
+---
+
+<a id="a15"></a>
+### A15 · AP inside a condition
+
+![A15 AP inside a condition](./assets/cards/a15.webp)
+
+<details><summary>📝 Text version (copy / search)</summary>
+
+> ❓ **Question.** *(Numerical)* $a_1,a_2,\dots$ is an AP of positive terms with $a_1=1$ and $\displaystyle\sum_{k=1}^{10}\dfrac1{a_ka_{k+1}}=\dfrac{10}{31}$. Find $d$.
+
+> [!TIP]
+> 🧭 **Think first.** $\dfrac1{a_ka_{k+1}}=\dfrac1d\left(\dfrac1{a_k}-\dfrac1{a_{k+1}}\right)$.
+
+**Step 1.** Sum $=\dfrac1d\left(\dfrac1{a_1}-\dfrac1{a_{11}}\right)=\dfrac{10}{a_1a_{11}}$.
+
+**Step 2.** $a_{11}=31=1+10d$.
+
+**✅ Answer.** $d=3$
+
+> [!WARNING]
+> **Trap.** Forgetting that the sum ends at $a_{11}$, not $a_{10}$.
+
+</details>
 
 ---
 
@@ -478,7 +1065,7 @@ Related: [Concepts](./01-concepts.md) · [Practice Range](./03-practice.md) · [
 > with its difficulty and sub-topic (AP / GP / means / special-sums / AGP / telescoping).
 
 > [!NOTE]
-> _No questions added yet._ Drop a problem in `notes/scans/` (photo) or paste the text, and it will
+> _No questions added yet._ Drop a problem in `notes/my-pages/` (photo) or paste the text, and it will
 > be solved and logged here with the date.
 
 <!--
@@ -498,4 +1085,4 @@ TEMPLATE for each entry — copy below when adding one:
 
 ---
 
-**Next:** [Practice Range →](./03-practice.md) · [Formula Recap →](./05-formula-recap.md)
+**Next:** [Practice Range →](./03-practice.md) · [Formula Sheet →](./05-formula-recap.md)

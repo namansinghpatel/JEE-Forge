@@ -1,219 +1,380 @@
-# Sequences & Series — Concepts
+# Sequences and Series — Concepts
 
-> **Class 11 · Mathematics · Chapter 3** — Sequences and Series (AP, GP, HP, means, special sums)
-> **Prerequisites:** algebra, exponents and logarithms, basic summation notation
-> **JEE weightage:** High — AP/GP $n$-th term and sum, the AM–GM inequality, and special-series summation appear every year in Main and feed into binomial, probability and calculus in Advanced.
+> **Class 11 · Maths · Chapter 3** — AP, GP, HP, means, infinite sums, special sums, AGP, differences, telescoping, AM–GM
+> **Prerequisites:** linear and quadratic equations, powers, logarithms for a few questions
+> **JEE weightage:** High: one or two questions a year in JEE Main, often AP and GP mixed, special sums or telescoping.
 
-<!-- RENDERING: inside math use \cdot (not ·), \to (not →), \sum, \frac, \geq/\leq. Concept map is an SVG. -->
-
----
+> 🖨️ **Print it in colour:** [concepts.pdf](./assets/concepts.pdf)
 
 ## 📑 Index
 
-1. [Sequences, series and the general term](#1-sequences)
-2. [Arithmetic progression (AP)](#2-ap)
-3. [Geometric progression (GP)](#3-gp)
-4. [Arithmetic, geometric and harmonic means](#4-means)
-5. [Harmonic progression (HP)](#5-hp)
-6. [Special series: sums of powers](#6-special-series)
-7. [The AM–GM–HM inequality](#7-inequality)
+1. [Sequence, series, general term](#1-sequence-series-general-term)
+2. [Arithmetic progression (AP)](#2-arithmetic-progression-ap)
+3. [Choosing the unknowns cleverly](#3-choosing-the-unknowns-clever)
+4. [Geometric progression (GP)](#4-geometric-progression-gp)
+5. [The infinite GP](#5-the-infinite-gp)
+6. [Harmonic progression (HP)](#6-harmonic-progression-hp)
+7. [The three means](#7-the-three-means)
+8. [AP or GP? How to test](#8-ap-or-gp-how-to-test)
+9. [Special sums](#9-special-sums)
 
 **Advanced (JEE Main & Advanced depth):**
 
-8. [Arithmetic–geometric progression (AGP)](#8-agp)
-9. [Method of differences and telescoping](#9-telescoping)
-10. [Summation techniques (Vₙ method) and applications](#10-techniques)
+10. [AGP: arithmetic times geometric](#10-agp-arithmetic-times-geometr)
+11. [Method of differences](#11-method-of-differences)
+12. [Telescoping](#12-telescoping)
+13. [Greatest and least values with AM and GM](#13-greatest-and-least-values-wi)
+14. [🔭 Go deeper: which problem trains which idea](#14-go-deeper-which-problem-trai)
 
-Related: [Solved Numericals](./02-solved-numericals.md) · [Practice Range](./03-practice.md) · [Deep Dive](./04-deep-dive.md) · [Formula Recap](./05-formula-recap.md)
+Related: [Solved Numericals](./02-solved-numericals.md) · [Practice Range](./03-practice.md) · [Deep Dive](./04-deep-dive.md) · [Formula Sheet](./05-formula-recap.md)
 
 ---
 
 ## 🗺️ Concept map
 
-![Sequences & Series concept map](./assets/concept-map.svg)
+![Sequences and Series concept map](./assets/cards/c0.webp)
 
 ---
 
-<a id="1-sequences"></a>
-## 1. Sequences, series and the general term
+<a id="1-sequence-series-general-term"></a>
+## 1. Sequence, series, general term
 
-- A **sequence** is an ordered list of numbers $a_1, a_2, a_3, \dots$; the **general (nth) term** $a_n$ is a
-  formula for the $n$-th one.
-- A **series** is the sum of a sequence's terms: $S_n = a_1 + a_2 + \dots + a_n = \sum_{k=1}^n a_k$.
+![1. Sequence, series, general term](./assets/cards/c1.webp)
 
-A key link: the $n$-th term from the sum,
-$$a_n = S_n - S_{n-1} \quad (n \ge 2), \qquad a_1 = S_1.$$
+<details><summary>📝 Text version (copy / search, clickable links)</summary>
+
+A **sequence** is a list in a fixed order: $a_1,a_2,a_3,\dots$. A **series** is its sum. $S_n=a_1+\dots+a_n$.
+$$\boxed{a_n=S_n-S_{n-1}\ (n\ge2),\qquad a_1=S_1}$$
+
+A formula for $a_n$ is a machine: put in $n$, get the term.
+
+**Example:** $S_n=3n^2+2n$ gives $a_n=6n-1$ and $a_1=5$.
 
 > [!TIP]
-> If a problem gives the **sum** $S_n$ as a formula and asks for the $n$-th term, use $a_n = S_n - S_{n-1}$
-> (and check $a_1 = S_1$ separately). This also tells you the type: if $S_n$ is quadratic in $n$, the
-> sequence is an **AP**.
-
----
-
-<a id="2-ap"></a>
-## 2. Arithmetic progression (AP)
-
-An **AP** has a constant **common difference** $d = a_{n} - a_{n-1}$. With first term $a$:
-
-$$a_n = a + (n-1)d, \qquad S_n = \frac{n}{2}\big[2a + (n-1)d\big] = \frac{n}{2}(a + \ell)$$
-
-where $\ell = a_n$ is the last term.
-
-**Properties:**
-- Three numbers in AP: take them as $a - d,\ a,\ a + d$ (sum $= 3a$).
-- The middle term of an odd-length AP is the average; any term is the AM of its neighbours: $a_n = \frac{a_{n-1} + a_{n+1}}{2}$.
-
-> [!IMPORTANT]
-> Choosing symmetric terms ($a-d, a, a+d$ for three; $a-3d, a-d, a+d, a+3d$ for four) makes the algebra
-> collapse — the sum loses $d$. The sum $S_n$ of an AP is always a **quadratic in $n$ with no constant
-> term**; recognising this identifies APs instantly.
-
----
-
-<a id="3-gp"></a>
-## 3. Geometric progression (GP)
-
-A **GP** has a constant **common ratio** $r = \dfrac{a_n}{a_{n-1}}$. With first term $a$:
-
-$$a_n = a\,r^{n-1}, \qquad S_n = a\,\frac{r^n - 1}{r - 1} \ (r \ne 1)$$
-
-**Infinite GP** (sum to infinity) converges only when $|r| < 1$:
-$$\boxed{S_\infty = \frac{a}{1 - r} \quad (|r| < 1)}$$
-
-**Properties:**
-- Three numbers in GP: take $\dfrac{a}{r},\ a,\ ar$ (product $= a^3$).
-- Any term is the GM of its neighbours: $a_n = \sqrt{a_{n-1}\,a_{n+1}}$.
+> Test every formula with $n=1$ and $n=2$. This finds most mistakes.
 
 > [!WARNING]
-> The infinite-sum formula $\frac{a}{1-r}$ holds **only for $|r| < 1$** — otherwise the series diverges.
-> For three GP terms use $\frac{a}{r}, a, ar$ (product collapses to $a^3$); for the sum, watch the $r = 1$
-> case ($S_n = na$).
+> If $S_n$ has a constant part, for example $S_n=n^2+1$, the first term does not follow the rule: $a_1=2$, but $2n-1=1$.
+
+</details>
 
 ---
 
-<a id="4-means"></a>
-## 4. Arithmetic, geometric and harmonic means
+<a id="2-arithmetic-progression-ap"></a>
+## 2. Arithmetic progression (AP)
 
-For two positive numbers $a$ and $b$:
+![2. Arithmetic progression (AP)](./assets/cards/c2.webp)
 
-| Mean | Formula |
+<details><summary>📝 Text version (copy / search, clickable links)</summary>
+
+Each step **adds** the same number $d$.
+$$\boxed{a_n=a+(n-1)d}$$
+$$\boxed{S_n=\frac n2\bigl(2a+(n-1)d\bigr)=\frac n2(\text{first}+\text{last})}$$
+
+- $a_m-a_k=(m-k)d$: two terms give $d$ at once.
+- Terms with equal distance from the ends have the same sum: $a_1+a_n=a_2+a_{n-1}=\dots$
+- $S_n=An^2+Bn$ always. $a_n$ is linear in $n$.
+
+> [!NOTE]
+> Why the sum formula? Write the sum forwards and backwards, one below the other. Every pair has the sum $a+l$. There are $n$ pairs, and you have counted twice.
+
+> [!WARNING]
+> The $7^{\text{th}}$ term has $6$ steps, not $7$.
+
+</details>
+
+---
+
+<a id="3-choosing-the-unknowns-clever"></a>
+## 3. Choosing the unknowns cleverly
+
+![3. Choosing the unknowns cleverly](./assets/cards/c3.webp)
+
+<details><summary>📝 Text version (copy / search, clickable links)</summary>
+
+| Number of terms | AP | GP |
+|---|---|---|
+| $3$ | $a-d,\ a,\ a+d$ | $\dfrac ar,\ a,\ ar$ |
+| $4$ | $a-3d,\ a-d,\ a+d,\ a+3d$ | $\dfrac a{r^3},\ \dfrac ar,\ ar,\ ar^3$ |
+| $5$ | $a-2d,\dots,a+2d$ | $\dfrac a{r^2},\dots,ar^2$ |
+
+If the **sum** (AP) or the **product** (GP) is given, one unknown disappears at once.
+
+> [!WARNING]
+> With four terms the difference is $2d$, and the ratio is $r^2$. So this GP choice covers only positive ratios.
+
+</details>
+
+---
+
+<a id="4-geometric-progression-gp"></a>
+## 4. Geometric progression (GP)
+
+![4. Geometric progression (GP)](./assets/cards/c4.webp)
+
+<details><summary>📝 Text version (copy / search, clickable links)</summary>
+
+Each step **multiplies** by the same number $r$.
+$$\boxed{a_n=ar^{n-1},\qquad S_n=\frac{a(r^n-1)}{r-1}\quad(r\ne1)}$$
+
+- $r<0$: the signs change. No term is $0$.
+- Product of terms with equal distance from the ends is constant.
+- Logarithms of a positive GP form an AP.
+- The sums of blocks of $k$ terms are again in GP, with ratio $r^k$ (if the block sums are not $0$).
+
+> [!NOTE]
+> Why? $rS-S$: everything cancels except the ends, $ar^n-a$.
+
+> [!WARNING]
+> For $r=1$ the formula is not allowed. Then $S_n=na$.
+
+</details>
+
+---
+
+<a id="5-the-infinite-gp"></a>
+## 5. The infinite GP
+
+![5. The infinite GP](./assets/cards/c5.webp)
+
+<details><summary>📝 Text version (copy / search, clickable links)</summary>
+
+If $|r|<1$, the terms get smaller and smaller and the sum has a limit:
+$$\boxed{S_\infty=\frac a{1-r}\qquad(|r|<1)}$$
+
+**Repeating decimals:** $0.\overline{45}=\dfrac{45}{100}+\dfrac{45}{100^2}+\dots=\dfrac{45}{99}$.
+
+**Bouncing ball,** height $h$, factor $e$: total way $h+2(he+he^2+\cdots)=h\thinspace \dfrac{1+e}{1-e}$.
+
+> [!WARNING]
+> For $|r|\ge1$ there is no finite sum (for $a\ne0$). Check $r$ first.
+
+</details>
+
+---
+
+<a id="6-harmonic-progression-hp"></a>
+## 6. Harmonic progression (HP)
+
+![6. Harmonic progression (HP)](./assets/cards/c6.webp)
+
+<details><summary>📝 Text version (copy / search, clickable links)</summary>
+
+Numbers are in HP if their **reciprocals** are in AP: $\dfrac12,\dfrac15,\dfrac18,\dots$
+
+**Method:** turn over, work with the AP, turn back.
+$$a_n=\frac1{A+(n-1)D}$$
+
+> [!WARNING]
+> There is **no** simple formula for the sum of an HP. A question that seems to need it wants something else.
+
+</details>
+
+---
+
+<a id="7-the-three-means"></a>
+## 7. The three means
+
+![7. The three means](./assets/cards/c7.webp)
+
+<details><summary>📝 Text version (copy / search, clickable links)</summary>
+
+For two positive numbers $a,b$:
+
+| Mean | Formula | $2$ and $8$ |
+|---|---|---|
+| arithmetic $A$ | $\dfrac{a+b}2$ | $5$ |
+| geometric $G$ | $\sqrt{ab}$ | $4$ |
+| harmonic $H$ | $\dfrac{2ab}{a+b}$ | $3.2$ |
+
+$$\boxed{A\ge G\ge H,\qquad G^2=AH}$$
+
+Equality only for $a=b$.
+
+**$n$ means between $a$ and $b$:** there are $n+2$ terms, so $n+1$ steps.
+
+- AP: $d=\dfrac{b-a}{n+1}$. The $n$ means together: $n\cdot\dfrac{a+b}2$
+- GP: $r=\left(\dfrac ba\right)^{1/(n+1)}$. Their product: $(\sqrt{ab})^n$
+
+</details>
+
+---
+
+<a id="8-ap-or-gp-how-to-test"></a>
+## 8. AP or GP? How to test
+
+![8. AP or GP? How to test](./assets/cards/c8.webp)
+
+<details><summary>📝 Text version (copy / search, clickable links)</summary>
+
+| Three numbers $a,b,c$ | Condition |
 |---|---|
-| Arithmetic (AM) | $\dfrac{a + b}{2}$ |
-| Geometric (GM) | $\sqrt{ab}$ |
-| Harmonic (HM) | $\dfrac{2ab}{a + b}$ |
+| AP | $2b=a+c$ |
+| GP | $b^2=ac$ (none of them $0$) |
+| HP | $b=\dfrac{2ac}{a+c}$ |
 
-**Key relation:** $\text{GM}^2 = \text{AM} \cdot \text{HM}$, and $\text{AM} \ge \text{GM} \ge \text{HM}$ (equality iff $a = b$).
+**What keeps the type:**
 
-- Inserting $n$ **arithmetic means** between $a$ and $b$ makes an AP of $n+2$ terms; similarly for GM/HM.
-
-> [!IMPORTANT]
-> $\text{GM} = \sqrt{\text{AM}\cdot\text{HM}}$ ties the three means together, and $\text{AM}\ge\text{GM}\ge\text{HM}$
-> is a workhorse inequality (Section 7). These let you solve "find the numbers given two of their means" problems quickly.
-
----
-
-<a id="5-hp"></a>
-## 5. Harmonic progression (HP)
-
-A sequence is in **HP** if the reciprocals of its terms form an **AP**. So to work with an HP, **take
-reciprocals and use AP formulas**, then invert at the end.
-
-- $n$-th term of an HP: if $\frac{1}{a_n} = \frac{1}{a} + (n-1)D$ (the reciprocal AP), then $a_n$ is its reciprocal.
+| Change of every term | AP stays AP? | GP stays GP? |
+|---|---|---|
+| add a number | yes | no |
+| multiply by a number $\ne0$ | yes | yes |
+| square | no | yes |
+| take reciprocals | becomes HP | yes |
 
 > [!TIP]
-> There is **no simple direct sum formula** for an HP — the trick is always "reciprocate → it's an AP →
-> use AP tools → reciprocate back." The HM of two numbers is the HP analogue of the AM/GM.
+> To show that $\frac1{b+c},\frac1{c+a},\frac1{a+b}$ are in AP, multiply all by one number or add the same number to all until you see something known.
+
+</details>
 
 ---
 
-<a id="6-special-series"></a>
-## 6. Special series: sums of powers
+<a id="9-special-sums"></a>
+## 9. Special sums
 
-$$\sum_{k=1}^n k = \frac{n(n+1)}{2}, \qquad \sum_{k=1}^n k^2 = \frac{n(n+1)(2n+1)}{6}, \qquad \sum_{k=1}^n k^3 = \left[\frac{n(n+1)}{2}\right]^2$$
+![9. Special sums](./assets/cards/c9.webp)
 
-Note the neat fact $\sum k^3 = \left(\sum k\right)^2$.
+<details><summary>📝 Text version (copy / search, clickable links)</summary>
+
+$$\boxed{\sum_{k=1}^nk=\frac{n(n+1)}2,\qquad\sum_{k=1}^nk^2=\frac{n(n+1)(2n+1)}6,\qquad\sum_{k=1}^nk^3=\left(\frac{n(n+1)}2\right)^2}$$
+
+- Odd numbers: $1+3+\dots+(2n-1)=n^2$
+- Even numbers: $2+4+\dots+2n=n(n+1)$
+
+If $a_k$ is a polynomial, split the sum: $\sum(k^2+3k)=\sum k^2+3\sum k$.
 
 > [!TIP]
-> To sum a series like $\sum (k^2 + 3k)$, **split by linearity** and use the standard formulas:
-> $\sum k^2 + 3\sum k$. Many "sum the series" questions reduce to finding the $n$-th term as a polynomial in
-> $k$ and applying these three results.
+> The sum of the cubes is the **square** of the sum of the numbers.
+
+> [!WARNING]
+> $\sum_{k=1}^n5=5n$, not $5$.
+
+</details>
 
 ---
 
-<a id="7-inequality"></a>
-## 7. The AM–GM–HM inequality
+<a id="10-agp-arithmetic-times-geometr"></a>
+## 10. AGP: arithmetic times geometric
 
-For positive reals, $\text{AM} \ge \text{GM} \ge \text{HM}$, with **equality iff all the numbers are equal**.
-For $n$ positive numbers:
-$$\frac{a_1 + a_2 + \dots + a_n}{n} \ge \sqrt[n]{a_1 a_2 \cdots a_n}$$
+![10. AGP: arithmetic times geometric](./assets/cards/c10.webp)
 
-> [!IMPORTANT]
-> AM–GM is a powerful optimisation tool: to **minimise a sum** with a fixed product (or **maximise a
-> product** with a fixed sum), equality (all terms equal) gives the extremum. E.g. $x + \frac{1}{x} \ge 2$
-> for $x > 0$ (minimum $2$ at $x = 1$). Spotting a fixed product/sum is the cue to apply it.
+<details><summary>📝 Text version (copy / search, clickable links)</summary>
 
----
+$a,\ (a+d)r,\ (a+2d)r^2,\dots$: an AP multiplied by a GP.
 
-<!-- ===== ADVANCED CLUSTER (required on every chapter) ===== -->
+**Method:** write $S$, write $rS$ shifted by one place, subtract. A GP remains.
+$$\boxed{S_\infty=\frac a{1-r}+\frac{dr}{(1-r)^2}\qquad(|r|<1)}$$
 
-<a id="8-agp"></a>
-## 8. Arithmetic–geometric progression (AGP)
-
-An **AGP** has terms that are (an AP term) × (a GP term): e.g. $1 + 2x + 3x^2 + 4x^3 + \dots$. To sum
-$S_n = \sum (a + (k-1)d)\,r^{k-1}$:
-
-**Method:** write $S$, multiply by $r$ to get $rS$, subtract — the middle becomes a GP:
-$$S_\infty = \frac{a}{1-r} + \frac{dr}{(1-r)^2} \quad (|r| < 1).$$
-
-> [!IMPORTANT]
-> The "**multiply by $r$ and subtract**" trick is the signature method for any AGP (and for series like
-> $\sum k\,x^k$). After subtraction the awkward middle terms form a geometric series you can sum directly.
-> For the infinite case it needs $|r| < 1$.
-
----
-
-<a id="9-telescoping"></a>
-## 9. Method of differences and telescoping
-
-If the $n$-th term can be written as a **difference** $a_k = f(k) - f(k+1)$, the sum **telescopes**:
-$$\sum_{k=1}^n a_k = f(1) - f(n+1).$$
-
-Classic example — partial fractions:
-$$\frac{1}{k(k+1)} = \frac{1}{k} - \frac{1}{k+1} \Rightarrow \sum_{k=1}^n \frac{1}{k(k+1)} = 1 - \frac{1}{n+1}.$$
+**Example:** $1+2x+3x^2+\dots=\dfrac1{(1-x)^2}$ for $|x|<1$.
 
 > [!TIP]
-> When the $n$-th term is a **product of consecutive integers in a denominator** (or a factorial-type
-> expression), try **partial fractions** to split it into a telescoping difference. Most intermediate terms
-> cancel, leaving just the first and last.
+> Do the subtraction by hand in the exam. It is safer than remembering the formula.
+
+> [!WARNING]
+> For a finite sum do not forget the last term, which stands alone after the shift.
+
+</details>
 
 ---
 
-<a id="10-techniques"></a>
-## 10. Summation techniques (Vₙ method) and applications
+<a id="11-method-of-differences"></a>
+## 11. Method of differences
 
-For a series whose $n$-th term is a **product of terms in AP** like $T_k = k(k+1)(k+2)$, the **Vₙ (method of
-differences) technique** finds a $V_k$ with $T_k = V_k - V_{k-1}$:
-$$\sum_{k=1}^n k(k+1)(k+2) = \frac{n(n+1)(n+2)(n+3)}{4}.$$
+![11. Method of differences](./assets/cards/c11.webp)
 
-**General approach to "sum the series":**
-1. Find the $n$-th term $T_k$ (look for AP/GP/AGP/telescoping structure).
-2. If $T_k$ is a polynomial, split into $\sum k, \sum k^2, \sum k^3$.
-3. If it's a product/quotient, try telescoping or the Vₙ method.
+<details><summary>📝 Text version (copy / search, clickable links)</summary>
+
+If the terms form neither AP nor GP, look at the **differences** of neighbours.
+
+- Differences in AP → $a_n$ is quadratic: $a_n=An^2+Bn+C$. Find $A,B,C$ from three terms.
+- Differences in GP with ratio $r$ → $a_n=A\thinspace r^n+B$
+
+$$a_n=a_1+(\text{sum of the first } n-1 \text{ differences})$$
+
+**Example:** $3,7,13,21$: differences $4,6,8$, so $a_n=n^2+n+1$.
+
+> [!WARNING]
+> There are only $n-1$ differences up to $a_n$.
+
+</details>
+
+---
+
+<a id="12-telescoping"></a>
+## 12. Telescoping
+
+![12. Telescoping](./assets/cards/c12.webp)
+
+<details><summary>📝 Text version (copy / search, clickable links)</summary>
+
+Write each term as a **difference** of two neighbours of the same kind. Almost everything cancels.
+
+| Term | Split into |
+|---|---|
+| $\dfrac1{k(k+1)}$ | $\dfrac1k-\dfrac1{k+1}$ |
+| $\dfrac1{k(k+m)}$ | $\dfrac1m\left(\dfrac1k-\dfrac1{k+m}\right)$ |
+| $\dfrac1{k(k+1)(k+2)}$ | $\dfrac12\left(\dfrac1{k(k+1)}-\dfrac1{(k+1)(k+2)}\right)$ |
+| $k(k+1)$ | $\dfrac{k(k+1)(k+2)-(k-1)k(k+1)}3$ |
+| $\dfrac1{\sqrt k+\sqrt{k+1}}$ | $\sqrt{k+1}-\sqrt k$ |
+| $k\cdot k!$ | $(k+1)!-k!$ |
+
+> [!WARNING]
+> With a gap of $m$, **$m$ parts** remain at each end. $\sum\frac1{k(k+2)}$ keeps $\frac11+\frac12$ at the start.
+
+</details>
+
+---
+
+<a id="13-greatest-and-least-values-wi"></a>
+## 13. Greatest and least values with AM and GM
+
+![13. Greatest and least values with AM and GM](./assets/cards/c13.webp)
+
+<details><summary>📝 Text version (copy / search, clickable links)</summary>
+
+For positive numbers:
+$$\boxed{\frac{x_1+x_2+\dots+x_n}n\ge\sqrt[n]{x_1x_2\cdots x_n}}$$
+
+Equality only if all are equal.
+
+- **Product fixed** → the sum is least when all parts are equal.
+- **Sum fixed** → the product is greatest when all parts are equal.
+
+**Different powers:** for $xy^2z^3$ with $x+y+z$ fixed, split into $x,\frac y2,\frac y2,\frac z3,\frac z3,\frac z3$.
 
 > [!IMPORTANT]
-> The reusable idea: **identify the $n$-th term's structure first**, then pick the matching tool —
-> standard-power sums for polynomials, "multiply-by-$r$" for AGP, partial-fraction telescoping for
-> reciprocal products, and the Vₙ method for products of consecutive terms. That classification is the whole game.
+> Three checks: Are all numbers positive? Is the product (or the sum) really constant? Can equality happen?
+
+> [!WARNING]
+> For $x<0$: $x+\dfrac1x\le-2$. AM–GM does not work with negative numbers.
+
+</details>
+
+---
+
+<a id="14-go-deeper-which-problem-trai"></a>
+## 14. 🔭 Go deeper: which problem trains which idea
+
+| Idea | Start here | Then this | Go deeper |
+|---|---|---|---|
+| General term | [B9](./02-solved-numericals.md#b9) | [P12](./03-practice.md#p12) | [A6](./02-solved-numericals.md#a6) |
+| AP | [B1](./02-solved-numericals.md#b1), [B3](./02-solved-numericals.md#b3) | [M1](./02-solved-numericals.md#m1), [M2](./02-solved-numericals.md#m2) | [A1](./02-solved-numericals.md#a1), [A2](./02-solved-numericals.md#a2) |
+| GP | [B4](./02-solved-numericals.md#b4), [B5](./02-solved-numericals.md#b5) | [M4](./02-solved-numericals.md#m4), [M5](./02-solved-numericals.md#m5) | [A12](./02-solved-numericals.md#a12) |
+| Infinite GP | [B6](./02-solved-numericals.md#b6) | [M6](./02-solved-numericals.md#m6), [M14](./02-solved-numericals.md#m14) | [A13](./02-solved-numericals.md#a13), [A14](./02-solved-numericals.md#a14) |
+| HP and means | [B7](./02-solved-numericals.md#b7), [B8](./02-solved-numericals.md#b8), [B12](./02-solved-numericals.md#b12) | [M8](./02-solved-numericals.md#m8) | [A4](./02-solved-numericals.md#a4), [P31](./03-practice.md#p31) |
+| AP and GP mixed | [B10](./02-solved-numericals.md#b10) | [M12](./02-solved-numericals.md#m12) | [A5](./02-solved-numericals.md#a5), [A10](./02-solved-numericals.md#a10), [P41](./03-practice.md#p41) |
+| Special sums | [B13](./02-solved-numericals.md#b13), [B14](./02-solved-numericals.md#b14) | [M10](./02-solved-numericals.md#m10) | [A11](./02-solved-numericals.md#a11), [P43](./03-practice.md#p43) |
+| AGP | [P7](./03-practice.md#p7) | [M11](./02-solved-numericals.md#m11) | [A3](./02-solved-numericals.md#a3), [P32](./03-practice.md#p32) |
+| Differences | [P37](./03-practice.md#p37), [P38](./03-practice.md#p38) | [P37](./03-practice.md#p37) | [A6](./02-solved-numericals.md#a6) |
+| Telescoping | [P23](./03-practice.md#p23) | [M9](./02-solved-numericals.md#m9), [P24](./03-practice.md#p24) | [A7](./02-solved-numericals.md#a7), [A15](./02-solved-numericals.md#a15), [P44](./03-practice.md#p44) |
+| AM–GM | [P26](./03-practice.md#p26) | [M13](./02-solved-numericals.md#m13) | [A9](./02-solved-numericals.md#a9), [P39](./03-practice.md#p39) |
 
 ---
 
 ## ✅ One-line summary
 
-> An **AP** has $a_n = a + (n-1)d$, $S_n = \tfrac n2[2a+(n-1)d]$; a **GP** has $a_n = ar^{n-1}$,
-> $S_n = a\tfrac{r^n-1}{r-1}$, and $S_\infty = \tfrac{a}{1-r}$ for $|r|<1$. The means satisfy
-> $\text{AM}\ge\text{GM}\ge\text{HM}$ with $\text{GM}^2 = \text{AM}\cdot\text{HM}$; **HP** = reciprocals in AP.
-> Standard sums give $\sum k, \sum k^2, \sum k^3$, and harder series yield to **AGP (multiply-by-$r$)**,
-> **telescoping (partial fractions)**, or the **Vₙ method** — chosen by the $n$-th term's structure.
+![The whole chapter in one box](./assets/cards/c15.webp)
+
+> AP adds, GP multiplies, HP is an AP of reciprocals. A sum minus the sum before it gives the term: $a_n=S_n-S_{n-1}$. An infinite GP has the sum $\frac a{1-r}$ only for $|r|<1$. For anything else: split into known sums, shift and subtract, look at differences, or telescope.
 
 **Next:** [Solved Numericals →](./02-solved-numericals.md)

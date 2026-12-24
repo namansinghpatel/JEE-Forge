@@ -1,162 +1,231 @@
-# Sequences & Series — Deep Dive
+# Sequences and Series — Deep Dive
 
-> Beyond the textbook: the **toolkit** that turns any "sum this series" question into a routine. The thread
-> running through everything here is **identify the $n$-th term's structure, then pick the matching method.**
+> The methods behind the questions. Read after the [Concepts](./01-concepts.md).
 
-<!-- RENDERING: inside math use \cdot (not ·), \to, \sum, \frac, \geq/\leq. -->
-
----
+> 🖨️ **Print it in colour:** [deep-dive.pdf](./assets/deep-dive.pdf)
 
 ## 📑 Index
 
-1. [The "find $a_n$ from $S_n$" trick and type-spotting](#1-an-from-sn)
-2. [The AGP engine — multiply-by-$r$ in full](#2-agp)
-3. [Telescoping: partial fractions and the difference trick](#3-telescoping)
-4. [The Vₙ method for products of consecutive terms](#4-vn)
-5. [AM–GM as an optimisation weapon (the "split" idea)](#5-amgm)
-6. [Power-series sums via differentiation](#6-power)
-7. [Ratio-of-sums ↔ ratio-of-terms shortcut](#7-ratio)
+1. [The story of 1 to 100](#1-the-story-of-1-to-100)
+2. [Which method for which sum?](#2-which-method-for-which-sum)
+3. [Ratio of sums, ratio of terms](#3-ratio-of-sums-ratio-of-terms)
+4. [The sum of an AP is a parabola](#4-the-sum-of-an-ap-is-a-parabo)
+5. [Shift and subtract, twice](#5-shift-and-subtract-twice)
+6. [Telescoping with a hidden factor](#6-telescoping-with-a-hidden-fa)
+7. [AM–GM: the three ways to go wrong](#7-am-gm-the-three-ways-to-go-w)
+8. [Money, medicine and growth](#8-money-medicine-and-growth)
+9. [How astronomers use series](#9-how-astronomers-use-series)
+10. [Exam traps checklist](#10-exam-traps-checklist)
 
-Related: [Concepts](./01-concepts.md) · [Solved Numericals](./02-solved-numericals.md) · [Practice](./03-practice.md) · [Formula Recap](./05-formula-recap.md)
-
----
-
-<a id="1-an-from-sn"></a>
-## 1. The "find $a_n$ from $S_n$" trick and type-spotting
-
-Given $S_n$ as a formula, the $n$-th term is
-$$a_n = S_n - S_{n-1}\ (n \ge 2), \qquad a_1 = S_1.$$
-
-**Type-spotting from $S_n$:**
-
-| $S_n$ looks like | sequence is |
-|---|---|
-| linear in $n$ (e.g. $5n$) | constant sequence |
-| quadratic, no constant term ($An^2 + Bn$) | **AP** (since $a_n = 2An + (B - A)$ is linear) |
-| $A\cdot r^n - A$ (e.g. $3^n - 1$) | **GP** with ratio $r$ |
-
-> [!IMPORTANT]
-> A **quadratic $S_n$ ⟺ AP**, and a **$(r^n - 1)$-shaped $S_n$ ⟺ GP**. Memorising these two shapes lets you
-> name the sequence before computing a single term. Always verify $a_1 = S_1$ separately — the formula
-> $a_n = S_n - S_{n-1}$ is only valid for $n \ge 2$.
+Related: [Concepts](./01-concepts.md) · [Solved Numericals](./02-solved-numericals.md) · [Formula Sheet](./05-formula-recap.md)
 
 ---
 
-<a id="2-agp"></a>
-## 2. The AGP engine — multiply-by-$r$ in full
+<a id="1-the-story-of-1-to-100"></a>
+## 1. The story of 1 to 100
 
-An **arithmetic–geometric progression** has $T_k = [a + (k-1)d]\,r^{k-1}$ — an AP factor times a GP factor.
+![1. The story of 1 to 100](./assets/cards/d1.webp)
 
-**The method, step by step** (finite sum $S_n$):
-1. Write $S = a + (a+d)r + (a+2d)r^2 + \dots + [a+(n-1)d]r^{n-1}$.
-2. Multiply by $r$: $rS = ar + (a+d)r^2 + \dots + [a+(n-1)d]r^n$.
-3. Subtract: $S(1-r) = a + d(r + r^2 + \dots + r^{n-1}) - [a+(n-1)d]r^n$.
-4. The middle is a GP — sum it, then divide by $(1-r)$.
+<details><summary>📝 Text version (copy / search, clickable links)</summary>
 
-**Infinite case** ($|r| < 1$, so $r^n \to 0$):
-$$\boxed{S_\infty = \frac{a}{1-r} + \frac{dr}{(1-r)^2}}$$
+A teacher asked the class to add all numbers from $1$ to $100$. The young Gauss, so the story goes, gave the answer almost at once.
 
-> [!TIP]
-> Recognise an AGP by a **term that is (linear in $k$) × (geometric in $k$)** — e.g. $\sum k x^k$,
-> $\sum (2k-1)/2^k$. The "multiply-by-$r$, subtract" move is the *only* technique you need; after the
-> subtraction the stubborn middle terms always collapse into a geometric series.
+His idea: $1+100=101$, $2+99=101$, $3+98=101$, … There are $50$ such pairs: $50\cdot101=5050$.
 
----
-
-<a id="3-telescoping"></a>
-## 3. Telescoping: partial fractions and the difference trick
-
-If $T_k = f(k) - f(k+1)$, then $\sum_{k=1}^n T_k = f(1) - f(n+1)$ — everything in between cancels.
-
-**Standard partial-fraction splits to memorise:**
-$$\frac{1}{k(k+1)} = \frac1k - \frac1{k+1}, \qquad \frac{1}{k(k+2)} = \frac12\left(\frac1k - \frac1{k+2}\right),$$
-$$\frac{1}{(2k-1)(2k+1)} = \frac12\left(\frac1{2k-1} - \frac1{2k+1}\right).$$
-
-**Non-fraction telescoping** also appears: $\sqrt{k+1} - \sqrt{k}$ (rationalise $\tfrac1{\sqrt{k+1}+\sqrt k}$),
-and factorial forms $\tfrac{k}{(k+1)!} = \tfrac1{k!} - \tfrac1{(k+1)!}$.
-
-> [!IMPORTANT]
-> The cue for telescoping is a **reciprocal of a product** (or a factorial, or a surd denominator). Split
-> into a difference, write out the first two and last two terms to see the cancellation pattern, and only
-> the **surviving boundary terms** remain. A 2-apart split ($\tfrac1{k(k+2)}$) leaves *two* terms at each end.
-
----
-
-<a id="4-vn"></a>
-## 4. The Vₙ method for products of consecutive terms
-
-For $T_k = k(k+1)(k+2)\cdots(k+m-1)$ (a product of $m$ consecutive integers), define
-$$V_k = \frac{k(k+1)\cdots(k+m)}{m+1}.$$
-Then $T_k = V_k - V_{k-1}$, so the sum telescopes:
-$$\sum_{k=1}^n k(k+1)\cdots(k+m-1) = \frac{n(n+1)(n+2)\cdots(n+m)}{m+1}.$$
-
-**Examples:**
-$$\sum k(k+1) = \frac{n(n+1)(n+2)}{3}, \qquad \sum k(k+1)(k+2) = \frac{n(n+1)(n+2)(n+3)}{4}.$$
-
-> [!TIP]
-> This is the **product-of-consecutive-integers generalisation** of the standard sums. It's faster than
-> expanding into $\sum k, \sum k^2, \sum k^3$ when the term is already factored. For a term like
-> $\tfrac1{k(k+1)(k+2)}$, the reciprocal version telescopes the same way with a $\tfrac12$ factor.
-
----
-
-<a id="5-amgm"></a>
-## 5. AM–GM as an optimisation weapon (the "split" idea)
-
-For positive reals, $\dfrac{a_1 + \dots + a_n}{n} \ge \sqrt[n]{a_1 \cdots a_n}$, equality iff all equal.
-
-**The power move — split to make the product constant.** To minimise $x^2 + \tfrac{16}{x}$, you want terms
-whose **product has no $x$**. Split $\tfrac{16}{x} = \tfrac8x + \tfrac8x$: then $x^2 \cdot \tfrac8x \cdot \tfrac8x = 64$
-(constant!), so
-$$\frac{x^2 + \tfrac8x + \tfrac8x}{3} \ge \sqrt[3]{64} = 4 \Rightarrow x^2 + \tfrac{16}{x} \ge 12.$$
-
-> [!IMPORTANT]
-> The trick for AM–GM optimisation: **break the expression into pieces whose product is a constant** (free of
-> the variable). Equality — all pieces equal — then pins down the optimising value. Choosing how to split
-> (into how many equal parts) is the whole art; match the powers so the variable cancels in the product.
-
----
-
-<a id="6-power"></a>
-## 6. Power-series sums via differentiation
-
-Starting from the GP $\sum_{k=0}^\infty x^k = \tfrac1{1-x}$ ($|x| < 1$), differentiate and multiply by $x$:
-$$\sum_{k=1}^\infty k x^k = \frac{x}{(1-x)^2}, \qquad \sum_{k=1}^\infty k^2 x^k = \frac{x(1+x)}{(1-x)^3}.$$
-
-These are the closed forms behind many "sum $\sum k/2^k$" or "$\sum k^2/3^k$" problems — just substitute the
-value of $x$.
+**The same idea** gives the sum of every AP, and the product of a GP: pair the ends. For $n$ terms: $P=(\text{first}\cdot\text{last})^{n/2}$ for positive terms.
 
 > [!NOTE]
-> These are exactly the AGP / "$\sum k x^k$" results re-derived by calculus. In Class 11 you obtain them by
-> the multiply-by-$r$ method; recognising them as derivatives of the GP is the Class-12 / Advanced view and a
-> fast check. Convergence needs $|x| < 1$.
+> We do not know if the story happened exactly like this. The idea is correct in any case.
+
+</details>
 
 ---
 
-<a id="7-ratio"></a>
-## 7. Ratio-of-sums ↔ ratio-of-terms shortcut
+<a id="2-which-method-for-which-sum"></a>
+## 2. Which method for which sum?
 
-If two APs have sums-of-$n$-terms in ratio $\dfrac{S_n}{S'_n} = \dfrac{f(n)}{g(n)}$, then the ratio of their
-**$m$-th terms** is
-$$\frac{a_m}{a'_m} = \frac{f(2m-1)}{g(2m-1)}.$$
+![2. Which method for which sum?](./assets/cards/d2.webp)
 
-**Why:** $a_m = \tfrac{S_{2m-1}}{2m-1}$ for an AP (the $m$-th term is the average, $=$ middle term of the first
-$2m-1$ terms), so the $(2m-1)$ cancels in the ratio.
+<details><summary>📝 Text version (copy / search, clickable links)</summary>
+
+| The terms look like | Method |
+|---|---|
+| equal differences | AP formula |
+| equal ratios | GP formula |
+| polynomial in $k$ | $\sum k,\sum k^2,\sum k^3$ |
+| (linear in $k$) $\cdot r^k$ | AGP: shift and subtract |
+| fraction with factors | telescoping |
+| unknown pattern | differences of neighbours |
+| $9+99+999$ | $10^k-1$ |
+
+> [!TIP]
+> First write down the $k^{\text{th}}$ term. Then decide.
+
+</details>
+
+---
+
+<a id="3-ratio-of-sums-ratio-of-terms"></a>
+## 3. Ratio of sums, ratio of terms
+
+![3. Ratio of sums, ratio of terms](./assets/cards/d3.webp)
+
+<details><summary>📝 Text version (copy / search, clickable links)</summary>
+
+If the sums of two APs are in the ratio $f(n):g(n)$ (both linear), the ratio of the $m^{\text{th}}$ terms is $f(2m-1):g(2m-1)$.
+
+**Why?** The $m^{\text{th}}$ term is the middle one of the first $2m-1$ terms, so $S_{2m-1}=(2m-1)a_m$. The factor cancels.
+
+**Back again:** if the ratio of the $m^{\text{th}}$ terms is known, replace $m$ by $\dfrac{n+1}2$ to get the ratio of the sums.
+
+> [!TIP]
+> "Middle term times number of terms = sum" is the quickest formula for an AP with an odd number of terms.
+
+</details>
+
+---
+
+<a id="4-the-sum-of-an-ap-is-a-parabo"></a>
+## 4. The sum of an AP is a parabola
+
+![4. The sum of an AP is a parabola](./assets/cards/d4.webp)
+
+<details><summary>📝 Text version (copy / search, clickable links)</summary>
+
+$S_n=\dfrac d2n^2+\left(a-\dfrac d2\right)n$. As a graph: points on a parabola through the origin.
+
+- $S_p=S_q$ with $p\ne q$ → axis at $\dfrac{p+q}2$, and $S_{p+q}=0$
+- $a>0$, $d<0$: the largest sum is reached at the integer nearest to the axis
+- $S_n=An^2+Bn$ → $d=2A$, $a=A+B$
 
 > [!IMPORTANT]
-> When a problem gives a **ratio of $n$-term sums** and asks for a **ratio of particular terms**, substitute
-> $n = 2m - 1$. This avoids ever solving for the individual $a, d$ of either AP — a classic time-saver on
-> JEE Main.
+> If the axis lies exactly between two integers, two different $n$ give the largest sum. Then one term is exactly $0$.
+
+</details>
 
 ---
 
-## ✅ Deep-dive takeaways
+<a id="5-shift-and-subtract-twice"></a>
+## 5. Shift and subtract, twice
 
-> - **$S_n \to a_n$:** $a_n = S_n - S_{n-1}$; quadratic $S_n$ means AP, $(r^n-1)$-shape means GP.
-> - **AGP:** multiply-by-$r$ and subtract; $S_\infty = \tfrac a{1-r} + \tfrac{dr}{(1-r)^2}$.
-> - **Telescoping:** split reciprocals/factorials/surds into $f(k) - f(k+1)$; only boundary terms survive.
-> - **Vₙ method:** products of consecutive integers sum to $\tfrac{n(n+1)\cdots(n+m)}{m+1}$.
-> - **AM–GM:** split so the product is constant; equality (all equal) gives the extremum.
-> - **Ratio shortcut:** ratio of $n$-sums at $n = 2m-1$ gives ratio of $m$-th terms.
+![5. Shift and subtract, twice](./assets/cards/d5.webp)
 
-**Next:** [Formula Recap →](./05-formula-recap.md)
+<details><summary>📝 Text version (copy / search, clickable links)</summary>
+
+The numerators are squares: $S=1+\dfrac42+\dfrac94+\dfrac{16}8+\cdots$, that is $\sum\dfrac{k^2}{2^{k-1}}$.
+
+First: $S-\dfrac S2=1+\dfrac32+\dfrac54+\dfrac78+\cdots$: now an AGP.
+
+Second time: $\dfrac S4=1+\dfrac22+\dfrac24+\dfrac28+\cdots=1+2$. So $S=12$.
+
+> [!TIP]
+> Each shift lowers the power of $k$ by one.
+
+</details>
+
+---
+
+<a id="6-telescoping-with-a-hidden-fa"></a>
+## 6. Telescoping with a hidden factor
+
+![6. Telescoping with a hidden factor](./assets/cards/d6.webp)
+
+<details><summary>📝 Text version (copy / search, clickable links)</summary>
+
+Sometimes the split must be found by factorising:
+$$k^4+k^2+1=(k^2+1)^2-k^2=(k^2-k+1)(k^2+k+1)$$
+
+The second factor for $k$ is the first factor for $k+1$. So
+$$\frac k{k^4+k^2+1}=\frac12\left(\frac1{k^2-k+1}-\frac1{k^2+k+1}\right)$$
+
+and the sum up to $n$ is $\dfrac12\left(1-\dfrac1{n^2+n+1}\right)$.
+
+> [!IMPORTANT]
+> The sign that telescoping works: one part is the other part with $k+1$ instead of $k$.
+
+</details>
+
+---
+
+<a id="7-am-gm-the-three-ways-to-go-w"></a>
+## 7. AM–GM: the three ways to go wrong
+
+![7. AM–GM: the three ways to go wrong](./assets/cards/d7.webp)
+
+<details><summary>📝 Text version (copy / search, clickable links)</summary>
+
+**1. The product is not constant.** For $x+\dfrac4{x^2}$ ($x>0$) take $\dfrac x2+\dfrac x2+\dfrac4{x^2}$: product $1$. Least value $3$, at $x=2$.
+
+**2. Equality is impossible.** $\sin^2x+2+\dfrac1{\sin^2x+2}\ge2$ is true, but equality would need $\sin^2x+2=1$. The real least value is $2+\frac12=2.5$ (at $\sin x=0$), because $t+\dfrac1t$ grows for $t\ge1$.
+
+**3. Negative numbers.** Then turn the sign first.
+
+> [!TIP]
+> Always write down where equality happens. If you cannot find such an $x$, the bound is not the answer.
+
+</details>
+
+---
+
+<a id="8-money-medicine-and-growth"></a>
+## 8. Money, medicine and growth
+
+![8. Money, medicine and growth](./assets/cards/d8.webp)
+
+<details><summary>📝 Text version (copy / search, clickable links)</summary>
+
+| Situation | Sequence |
+|---|---|
+| the same amount every month without interest | AP |
+| compound interest: $P\left(1+\frac{r}{100}\right)^n$ | GP |
+| a tablet every day; a fixed part stays in the body | sum of a GP |
+| radioactive decay in equal times | GP |
+
+**Tablet:** each dose $D$, the part $q$ is left after a day. Right after many doses: $\dfrac D{1-q}$. It does not grow without limit.
+
+</details>
+
+---
+
+<a id="9-how-astronomers-use-series"></a>
+## 9. How astronomers use series
+
+![9. How astronomers use series](./assets/cards/d9.webp)
+
+<details><summary>📝 Text version (copy / search, clickable links)</summary>
+
+**Magnitudes.** The brightness steps form a GP: $5$ magnitudes are a factor of $100$, so one magnitude is $100^{1/5}\approx2.512$. Equal steps in magnitude (AP) are equal **factors** in brightness (GP).
+
+**Titius–Bode rule.** $0.4+0.3\cdot2^n$ gives roughly the distances of many planets from the Sun, in units of the Earth's distance: Venus $0.7$, Earth $1.0$, Mars $1.6$, Jupiter $5.2$, Saturn $10.0$, Uranus $19.6$. At $2.8$ the dwarf planet Ceres was found in 1801.
+
+> [!NOTE]
+> It is only a rule of thumb, not a law. For Neptune it gives $38.8$, but the real value is about $30$.
+
+**Moons in step.** The periods of Jupiter's moons Io, Europa and Ganymede are very nearly in the ratio $1:2:4$: a GP in the sky.
+
+</details>
+
+---
+
+<a id="10-exam-traps-checklist"></a>
+## 10. Exam traps checklist
+
+![10. Exam traps checklist](./assets/cards/d10.webp)
+
+<details><summary>📝 Text version (copy / search, clickable links)</summary>
+
+- [ ] $a_n$ has $n-1$ steps.
+- [ ] $a_n=S_n-S_{n-1}$ only for $n\ge2$.
+- [ ] $|r|<1$ before using $\frac a{1-r}$.
+- [ ] A GP may have a negative ratio.
+- [ ] $n$ means: $n+1$ steps.
+- [ ] HP: turn over first.
+- [ ] $\sum c=nc$.
+- [ ] Bouncing ball: every height twice except the first.
+- [ ] Gap $m$: $m$ parts remain at each end.
+- [ ] AM–GM: positive numbers, constant product, equality possible.
+
+</details>
+
+---
+

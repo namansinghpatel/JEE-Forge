@@ -1,557 +1,1127 @@
-# Sequences & Series — Practice Range
+# Sequences and Series — Practice Range
 
-> **35 practice problems**, graded **Basic (10) · Medium (15) · Advanced (10)**. Each has an
-> **approach hint** (open it only after a real attempt) and a **collapsible full solution**. Topics: AP, GP,
-> infinite GP, AM/GM/HM, special-power sums, telescoping, AGP, Vₙ method.
+> **45 problems to solve yourself**: 🟢 Basic (P1–P15) · 🟡 Medium (P16–P30, JEE Main level) · 🔴 Advanced (P31–P45, JEE Advanced pattern).
+> Use pen and paper. Open the hint only after an honest try.
+> **Print it in colour:** [practice.pdf](./assets/practice.pdf) (questions first, then hints, then solutions)
 
-<!-- RENDERING: inside math use \cdot (not ·), \to, \sum, \frac, \geq/\leq. -->
+> **Convention:** $a$ is the first term, $d$ the common difference, $r$ the common ratio, $S_n$ the sum of the first $n$ terms.
 
-> **Key formulas:** AP $a_n=a+(n-1)d$, $S_n=\tfrac n2[2a+(n-1)d]$; GP $a_n=ar^{n-1}$, $S_n=a\tfrac{r^n-1}{r-1}$, $S_\infty=\tfrac{a}{1-r}$ ($|r|<1$); $\sum k,\ \sum k^2,\ \sum k^3$ standard.
+Related: [Concepts](./01-concepts.md) · [Solved Numericals](./02-solved-numericals.md) · [Formula Sheet](./05-formula-recap.md)
 
 ---
 
 ## 📑 Index
 
-- [Basic (P1–P10)](#basic)
-- [Medium (P11–P25)](#medium)
-- [Advanced (P26–P35)](#advanced)
+**🟢 Basic** — [P1](#p1) Term · [P2](#p2) Falling AP · [P3](#p3) First numbers · [P4](#p4) Odd numbers · [P5](#p5) Ratio · [P6](#p6) Small sum · [P7](#p7) Infinite · [P8](#p8) Does it have a sum? · [P9](#p9) Means · [P10](#p10) Middle term · [P11](#p11) GP middle · [P12](#p12) Sum to term · [P13](#p13) Squares · [P14](#p14) Harmonic · [P15](#p15) Geometric means
 
-Related: [Concepts](./01-concepts.md) · [Solved Numericals](./02-solved-numericals.md) · [Formula Recap](./05-formula-recap.md)
+**🟡 Medium (JEE Main level)** — [P16](#p16) Three-digit numbers · [P17](#p17) Two sums · [P18](#p18) Sevens · [P19](#p19) How many terms? · [P20](#p20) Decimal · [P21](#p21) Sum of the means · [P22](#p22) Odd squares · [P23](#p23) Telescope with gap three · [P24](#p24) Roots telescope · [P25](#p25) Product of terms · [P26](#p26) Least sum · [P27](#p27) Savings · [P28](#p28) Bacteria · [P29](#p29) Products in pairs · [P30](#p30) Alternating squares
+
+**🔴 Advanced (JEE Advanced pattern)** — [P31](#p31) AP from HP · [P32](#p32) AGP without end · [P33](#p33) Product of three · [P34](#p34) Three variables · [P35](#p35) Which are true? · [P36](#p36) Matching: sums · [P37](#p37) Differences again · [P38](#p38) Differences in GP · [P39](#p39) Constrained minimum · [P40](#p40) Middle term of AP · [P41](#p41) AP and GP together · [P42](#p42) Factorials · [P43](#p43) Integers left out · [P44](#p44) Long telescope · [P45](#p45) Brightness of stars
+
+[How to log your attempts](#log)
 
 ---
 
 <a id="basic"></a>
-## 🟢 Basic (P1–P10)
+## 🟢 Basic
 
-### P1
-> Find the 15th term of the AP $5, 8, 11, \dots$
+<a id="p1"></a>
+### P1 · Term
 
-<details><summary>🧭 Approach</summary>
+![P1 Term](./assets/cards/p1.webp)
 
-$a_n = a + (n-1)d$ with $a=5$, $d=3$.
+<details><summary>💡 Hint</summary>
+
+$a+14d$.
 </details>
 
 <details><summary>✅ Solution</summary>
 
-$a_{15} = 5 + 14(3) = \boxed{47}$.
+![P1 solution](./assets/cards/p1-solution.webp)
+</details>
+
+<details><summary>📝 Text version (question and solution)</summary>
+
+**Question.** Find the $15^{\text{th}}$ term of $7,11,15,\dots$
+
+**Solution.** $\mathbf{63}$
 </details>
 
 ---
 
-### P2
-> Find the sum of the first 25 terms of $5, 8, 11, \dots$
+<a id="p2"></a>
+### P2 · Falling AP
 
-<details><summary>🧭 Approach</summary>
+![P2 Falling AP](./assets/cards/p2.webp)
 
-$S_n = \tfrac n2[2a + (n-1)d]$.
+<details><summary>💡 Hint</summary>
+
+$20-3(n-1)<0$.
 </details>
 
 <details><summary>✅ Solution</summary>
 
-$S_{25} = \tfrac{25}{2}[10 + 24(3)] = \tfrac{25}{2}(82) = \boxed{1025}$.
+![P2 solution](./assets/cards/p2-solution.webp)
+</details>
+
+<details><summary>📝 Text version (question and solution)</summary>
+
+**Question.** Which is the first negative term of $20,17,14,\dots$?
+
+**Solution.** $n=8$: the **8th term, $-1$**
 </details>
 
 ---
 
-### P3
-> Find the 7th term of the GP $3, 6, 12, \dots$
+<a id="p3"></a>
+### P3 · First numbers
 
-<details><summary>🧭 Approach</summary>
+![P3 First numbers](./assets/cards/p3.webp)
 
-$a_n = ar^{n-1}$, $r = 2$.
+<details><summary>💡 Hint</summary>
+
+$\dfrac{n(n+1)}2$.
 </details>
 
 <details><summary>✅ Solution</summary>
 
-$a_7 = 3\cdot2^6 = 3(64) = \boxed{192}$.
+![P3 solution](./assets/cards/p3-solution.webp)
+</details>
+
+<details><summary>📝 Text version (question and solution)</summary>
+
+**Question.** Find $1+2+3+\dots+100$.
+
+**Solution.** $\mathbf{5050}$
 </details>
 
 ---
 
-### P4
-> Sum the first 6 terms of $3, 6, 12, \dots$
+<a id="p4"></a>
+### P4 · Odd numbers
 
-<details><summary>🧭 Approach</summary>
+![P4 Odd numbers](./assets/cards/p4.webp)
 
-$S_n = a\tfrac{r^n - 1}{r - 1}$.
+<details><summary>💡 Hint</summary>
+
+It is $n^2$.
 </details>
 
 <details><summary>✅ Solution</summary>
 
-$S_6 = 3\tfrac{2^6 - 1}{1} = 3(63) = \boxed{189}$.
+![P4 solution](./assets/cards/p4-solution.webp)
+</details>
+
+<details><summary>📝 Text version (question and solution)</summary>
+
+**Question.** Find the sum of the first $30$ odd numbers.
+
+**Solution.** $\mathbf{900}$
 </details>
 
 ---
 
-### P5
-> Find the sum to infinity of $9 + 3 + 1 + \tfrac13 + \dots$
+<a id="p5"></a>
+### P5 · Ratio
 
-<details><summary>🧭 Approach</summary>
+![P5 Ratio](./assets/cards/p5.webp)
 
-GP, $a=9$, $r = \tfrac13$; $S_\infty = \tfrac{a}{1-r}$.
+<details><summary>💡 Hint</summary>
+
+$5r^3=40$.
 </details>
 
 <details><summary>✅ Solution</summary>
 
-$S_\infty = \tfrac{9}{1 - 1/3} = \tfrac{9}{2/3} = \boxed{13.5}$.
+![P5 solution](./assets/cards/p5-solution.webp)
+</details>
+
+<details><summary>📝 Text version (question and solution)</summary>
+
+**Question.** A GP starts with $5$ and has the $4^{\text{th}}$ term $40$. Find $r$.
+
+**Solution.** $\mathbf2$
 </details>
 
 ---
 
-### P6
-> Find the AM of 7 and 13.
+<a id="p6"></a>
+### P6 · Small sum
 
-<details><summary>🧭 Approach</summary>
+![P6 Small sum](./assets/cards/p6.webp)
 
-$\tfrac{a+b}{2}$.
+<details><summary>💡 Hint</summary>
+
+$r=-3$, $5$ terms.
 </details>
 
 <details><summary>✅ Solution</summary>
 
-$\tfrac{20}{2} = \boxed{10}$.
+![P6 solution](./assets/cards/p6-solution.webp)
+</details>
+
+<details><summary>📝 Text version (question and solution)</summary>
+
+**Question.** Find $1-3+9-27+81$.
+
+**Solution.** $\mathbf{61}$
 </details>
 
 ---
 
-### P7
-> Find the GM of 3 and 27.
+<a id="p7"></a>
+### P7 · Infinite
 
-<details><summary>🧭 Approach</summary>
+![P7 Infinite](./assets/cards/p7.webp)
 
-$\sqrt{ab}$.
+<details><summary>💡 Hint</summary>
+
+$\dfrac a{1-r}$.
 </details>
 
 <details><summary>✅ Solution</summary>
 
-$\sqrt{81} = \boxed{9}$.
+![P7 solution](./assets/cards/p7-solution.webp)
+</details>
+
+<details><summary>📝 Text version (question and solution)</summary>
+
+**Question.** Find $8+4+2+1+\cdots$
+
+**Solution.** $\mathbf{16}$
 </details>
 
 ---
 
-### P8
-> Find $\sum_{k=1}^{20} k$.
+<a id="p8"></a>
+### P8 · Does it have a sum?
 
-<details><summary>🧭 Approach</summary>
+![P8 Does it have a sum?](./assets/cards/p8.webp)
 
-$\tfrac{n(n+1)}{2}$.
+<details><summary>💡 Hint</summary>
+
+Look at $r$.
 </details>
 
 <details><summary>✅ Solution</summary>
 
-$\tfrac{20(21)}{2} = \boxed{210}$.
+![P8 solution](./assets/cards/p8-solution.webp)
+</details>
+
+<details><summary>📝 Text version (question and solution)</summary>
+
+**Question.** Has $1+\frac32+\frac94+\cdots$ a finite sum?
+
+**Solution.** $r=\frac32$: **no**
 </details>
 
 ---
 
-### P9
-> Find $\sum_{k=1}^{4} k^3$.
+<a id="p9"></a>
+### P9 · Means
 
-<details><summary>🧭 Approach</summary>
+![P9 Means](./assets/cards/p9.webp)
 
-$\left[\tfrac{n(n+1)}{2}\right]^2$.
+<details><summary>💡 Hint</summary>
+
+$\frac{a+b}2$, $\sqrt{ab}$, $\frac{2ab}{a+b}$.
 </details>
 
 <details><summary>✅ Solution</summary>
 
-$\left[\tfrac{4(5)}{2}\right]^2 = 10^2 = \boxed{100}$.
+![P9 solution](./assets/cards/p9-solution.webp)
+</details>
+
+<details><summary>📝 Text version (question and solution)</summary>
+
+**Question.** Find AM, GM and HM of $2$ and $8$.
+
+**Solution.** $\mathbf{5,\ 4,\ 3.2}$
 </details>
 
 ---
 
-### P10
-> The 3rd term of an AP is 12 and the common difference is 4. Find the first term.
+<a id="p10"></a>
+### P10 · Middle term
 
-<details><summary>🧭 Approach</summary>
+![P10 Middle term](./assets/cards/p10.webp)
 
-$a_3 = a + 2d$.
+<details><summary>💡 Hint</summary>
+
+Twice the middle = sum of the outer ones.
 </details>
 
 <details><summary>✅ Solution</summary>
 
-$12 = a + 8 \Rightarrow a = \boxed{4}$.
+![P10 solution](./assets/cards/p10-solution.webp)
+</details>
+
+<details><summary>📝 Text version (question and solution)</summary>
+
+**Question.** $x-1,\ x+3,\ 3x-1$ are in AP. Find $x$.
+
+**Solution.** $2x+6=4x-2$: $\mathbf4$
+</details>
+
+---
+
+<a id="p11"></a>
+### P11 · GP middle
+
+![P11 GP middle](./assets/cards/p11.webp)
+
+<details><summary>💡 Hint</summary>
+
+$(x+4)^2=x(x+12)$.
+</details>
+
+<details><summary>✅ Solution</summary>
+
+![P11 solution](./assets/cards/p11-solution.webp)
+</details>
+
+<details><summary>📝 Text version (question and solution)</summary>
+
+**Question.** $x,\ x+4,\ x+12$ are in GP. Find $x$.
+
+**Solution.** $\mathbf4$
+</details>
+
+---
+
+<a id="p12"></a>
+### P12 · Sum to term
+
+![P12 Sum to term](./assets/cards/p12.webp)
+
+<details><summary>💡 Hint</summary>
+
+$S_{10}-S_9$.
+</details>
+
+<details><summary>✅ Solution</summary>
+
+![P12 solution](./assets/cards/p12-solution.webp)
+</details>
+
+<details><summary>📝 Text version (question and solution)</summary>
+
+**Question.** $S_n=n^2+4n$. Find $a_{10}$.
+
+**Solution.** $140-117=\mathbf{23}$
+</details>
+
+---
+
+<a id="p13"></a>
+### P13 · Squares
+
+![P13 Squares](./assets/cards/p13.webp)
+
+<details><summary>💡 Hint</summary>
+
+$\sum_1^{20}-\sum_1^{10}$.
+</details>
+
+<details><summary>✅ Solution</summary>
+
+![P13 solution](./assets/cards/p13-solution.webp)
+</details>
+
+<details><summary>📝 Text version (question and solution)</summary>
+
+**Question.** Find $11^2+12^2+\dots+20^2$.
+
+**Solution.** $2870-385=\mathbf{2485}$
+</details>
+
+---
+
+<a id="p14"></a>
+### P14 · Harmonic
+
+![P14 Harmonic](./assets/cards/p14.webp)
+
+<details><summary>💡 Hint</summary>
+
+HM of $3$ and $6$.
+</details>
+
+<details><summary>✅ Solution</summary>
+
+![P14 solution](./assets/cards/p14-solution.webp)
+</details>
+
+<details><summary>📝 Text version (question and solution)</summary>
+
+**Question.** $3,x,6$ are in HP. Find $x$.
+
+**Solution.** $\mathbf4$
+</details>
+
+---
+
+<a id="p15"></a>
+### P15 · Geometric means
+
+![P15 Geometric means](./assets/cards/p15.webp)
+
+<details><summary>💡 Hint</summary>
+
+$2r^3=54$.
+</details>
+
+<details><summary>✅ Solution</summary>
+
+![P15 solution](./assets/cards/p15-solution.webp)
+</details>
+
+<details><summary>📝 Text version (question and solution)</summary>
+
+**Question.** Put two geometric means between $2$ and $54$.
+
+**Solution.** $\mathbf{6,\ 18}$
 </details>
 
 ---
 
 <a id="medium"></a>
-## 🟡 Medium (P11–P25)
+## 🟡 Medium (JEE Main level)
 
-### P11
-> The 5th term of an AP is 16 and the 9th is 28. Find the sum of the first 12 terms.
+<a id="p16"></a>
+### P16 · Three-digit numbers
 
-<details><summary>🧭 Approach</summary>
+![P16 Three-digit numbers](./assets/cards/p16.webp)
 
-Two equations → $a, d$; then $S_{12}$.
+<details><summary>💡 Hint</summary>
+
+$105,\dots,994$: $128$ terms.
 </details>
 
 <details><summary>✅ Solution</summary>
 
-$a + 4d = 16$, $a + 8d = 28 \Rightarrow 4d = 12 \Rightarrow d = 3$, $a = 4$. $S_{12} = \tfrac{12}{2}[8 + 11(3)] = 6(41) = \boxed{246}$.
+![P16 solution](./assets/cards/p16-solution.webp)
+</details>
+
+<details><summary>📝 Text version (question and solution)</summary>
+
+**Question.** Find the sum of all three-digit multiples of $7$.
+
+**Solution.** $64\cdot1099=\mathbf{70336}$
 </details>
 
 ---
 
-### P12
-> Find three numbers in GP with sum 21 and product 216.
+<a id="p17"></a>
+### P17 · Two sums
 
-<details><summary>🧭 Approach</summary>
+![P17 Two sums](./assets/cards/p17.webp)
 
-Take $\tfrac ar, a, ar$: product $= a^3$.
+<details><summary>💡 Hint</summary>
+
+$a+2d=7$, $2a+9d=24$.
 </details>
 
 <details><summary>✅ Solution</summary>
 
-$a^3 = 216 \Rightarrow a = 6$. $\tfrac6r + 6 + 6r = 21 \Rightarrow 6r^2 - 15r + 6 = 0 \Rightarrow 2r^2 - 5r + 2 = 0 \Rightarrow r = 2$ or $\tfrac12$. Numbers: $\boxed{3, 6, 12}$.
+![P17 solution](./assets/cards/p17-solution.webp)
+</details>
+
+<details><summary>📝 Text version (question and solution)</summary>
+
+**Question.** In an AP $S_5=35$ and $S_{10}=120$. Find $a$ and $d$.
+
+**Solution.** $\mathbf{a=3,\ d=2}$
 </details>
 
 ---
 
-### P13
-> Insert 4 geometric means between 5 and 160.
+<a id="p18"></a>
+### P18 · Sevens
 
-<details><summary>🧭 Approach</summary>
+![P18 Sevens](./assets/cards/p18.webp)
 
-6 terms (GP); $r^5 = \tfrac{160}{5}$.
+<details><summary>💡 Hint</summary>
+
+$\frac79(9+99+\cdots)$.
 </details>
 
 <details><summary>✅ Solution</summary>
 
-$r^5 = 32 \Rightarrow r = 2$. Means: $\boxed{10, 20, 40, 80}$.
+![P18 solution](./assets/cards/p18-solution.webp)
+</details>
+
+<details><summary>📝 Text version (question and solution)</summary>
+
+**Question.** Find $7+77+777+\dots$ to $n$ terms.
+
+**Solution.** $\mathbf{\dfrac79\left(\dfrac{10(10^n-1)}9-n\right)}$
 </details>
 
 ---
 
-### P14
-> $S_n = n^2 + 2n$ for a series. Find its 8th term.
+<a id="p19"></a>
+### P19 · How many terms?
 
-<details><summary>🧭 Approach</summary>
+![P19 How many terms?](./assets/cards/p19.webp)
 
-$a_n = S_n - S_{n-1}$.
+<details><summary>💡 Hint</summary>
+
+$3(2^n-1)=3069$.
 </details>
 
 <details><summary>✅ Solution</summary>
 
-$a_n = (n^2 + 2n) - ((n-1)^2 + 2(n-1)) = 2n + 1$; $a_8 = \boxed{17}$.
+![P19 solution](./assets/cards/p19-solution.webp)
+</details>
+
+<details><summary>📝 Text version (question and solution)</summary>
+
+**Question.** How many terms of $3,6,12,\dots$ give the sum $3069$?
+
+**Solution.** $2^n=1024$: $\mathbf{10}$
 </details>
 
 ---
 
-### P15
-> Prove $a + b + c \ge 3\sqrt[3]{abc}$ for positive $a, b, c$, and state equality.
+<a id="p20"></a>
+### P20 · Decimal
 
-<details><summary>🧭 Approach</summary>
+![P20 Decimal](./assets/cards/p20.webp)
 
-AM–GM on three numbers.
+<details><summary>💡 Hint</summary>
+
+$\dfrac{45}{99}$.
 </details>
 
 <details><summary>✅ Solution</summary>
 
-$\tfrac{a+b+c}{3} \ge \sqrt[3]{abc}$, so $a+b+c \ge 3\sqrt[3]{abc}$; equality iff $a = b = c$.
+![P20 solution](./assets/cards/p20-solution.webp)
+</details>
+
+<details><summary>📝 Text version (question and solution)</summary>
+
+**Question.** Write $0.\overline{45}$ as a fraction.
+
+**Solution.** $\mathbf{\dfrac5{11}}$
 </details>
 
 ---
 
-### P16
-> Find $\sum_{k=1}^{n} (2k - 1)$ (sum of first $n$ odd numbers).
+<a id="p21"></a>
+### P21 · Sum of the means
 
-<details><summary>🧭 Approach</summary>
+![P21 Sum of the means](./assets/cards/p21.webp)
 
-Split: $2\sum k - \sum 1$.
+<details><summary>💡 Hint</summary>
+
+Sum $=n\cdot\frac{5+35}2$.
 </details>
 
 <details><summary>✅ Solution</summary>
 
-$2\cdot\tfrac{n(n+1)}{2} - n = n^2 + n - n = \boxed{n^2}$.
+![P21 solution](./assets/cards/p21-solution.webp)
+</details>
+
+<details><summary>📝 Text version (question and solution)</summary>
+
+**Question.** $n$ arithmetic means are put between $5$ and $35$, their sum is $180$. Find $n$.
+
+**Solution.** $\mathbf9$
 </details>
 
 ---
 
-### P17
-> The 2nd and 5th terms of a GP are 24 and 3. Find the first term.
+<a id="p22"></a>
+### P22 · Odd squares
 
-<details><summary>🧭 Approach</summary>
+![P22 Odd squares](./assets/cards/p22.webp)
 
-$ar = 24$, $ar^4 = 3$; divide.
+<details><summary>💡 Hint</summary>
+
+$\frac{n(4n^2-1)}3$ or all minus even.
 </details>
 
 <details><summary>✅ Solution</summary>
 
-$r^3 = \tfrac{3}{24} = \tfrac18 \Rightarrow r = \tfrac12$; $a = 48$. First term $= \boxed{48}$.
+![P22 solution](./assets/cards/p22-solution.webp)
+</details>
+
+<details><summary>📝 Text version (question and solution)</summary>
+
+**Question.** Find $1^2+3^2+5^2+\dots+19^2$.
+
+**Solution.** $\mathbf{1330}$
 </details>
 
 ---
 
-### P18
-> Find $\sum_{k=1}^{n} \dfrac{1}{(2k-1)(2k+1)}$.
+<a id="p23"></a>
+### P23 · Telescope with gap three
 
-<details><summary>🧭 Approach</summary>
+![P23 Telescope with gap three](./assets/cards/p23.webp)
 
-Partial fractions: $\tfrac12\left(\tfrac1{2k-1} - \tfrac1{2k+1}\right)$, telescopes.
+<details><summary>💡 Hint</summary>
+
+$\frac13\left(\frac1k-\frac1{k+3}\right)$.
 </details>
 
 <details><summary>✅ Solution</summary>
 
-$\tfrac12\left(1 - \tfrac1{2n+1}\right) = \boxed{\dfrac{n}{2n+1}}$.
+![P23 solution](./assets/cards/p23-solution.webp)
+</details>
+
+<details><summary>📝 Text version (question and solution)</summary>
+
+**Question.** Find $\dfrac1{1\cdot4}+\dfrac1{4\cdot7}+\dots+\dfrac1{28\cdot31}$.
+
+**Solution.** $\frac13\cdot\frac{30}{31}=\mathbf{\dfrac{10}{31}}$
 </details>
 
 ---
 
-### P19
-> If $a, b, c$ are in AP, show $b = \tfrac{a+c}{2}$, and find $b$ when $a = 7, c = 19$.
+<a id="p24"></a>
+### P24 · Roots telescope
 
-<details><summary>🧭 Approach</summary>
+![P24 Roots telescope](./assets/cards/p24.webp)
 
-AP middle term = average.
+<details><summary>💡 Hint</summary>
+
+Make the denominator rational.
 </details>
 
 <details><summary>✅ Solution</summary>
 
-$2b = a + c \Rightarrow b = \tfrac{a+c}{2}$; $b = \tfrac{26}{2} = \boxed{13}$.
+![P24 solution](./assets/cards/p24-solution.webp)
+</details>
+
+<details><summary>📝 Text version (question and solution)</summary>
+
+**Question.** Find $\displaystyle\sum_{k=1}^{99}\dfrac1{\sqrt k+\sqrt{k+1}}$.
+
+**Solution.** $\sqrt{100}-1=\mathbf9$
 </details>
 
 ---
 
-### P20
-> A GP has $r = \tfrac23$ and $S_\infty = 27$. Find the first term.
+<a id="p25"></a>
+### P25 · Product of terms
 
-<details><summary>🧭 Approach</summary>
+![P25 Product of terms](./assets/cards/p25.webp)
 
-$S_\infty = \tfrac{a}{1-r}$.
+<details><summary>💡 Hint</summary>
+
+Pairs around the middle.
 </details>
 
 <details><summary>✅ Solution</summary>
 
-$27 = \tfrac{a}{1 - 2/3} = 3a \Rightarrow a = \boxed{9}$.
+![P25 solution](./assets/cards/p25-solution.webp)
+</details>
+
+<details><summary>📝 Text version (question and solution)</summary>
+
+**Question.** The $5^{\text{th}}$ term of a GP is $2$. Find the product of the first $9$ terms.
+
+**Solution.** $2^9=\mathbf{512}$
 </details>
 
 ---
 
-### P21
-> How many terms of $2 + 4 + 6 + \dots$ add up to 210?
+<a id="p26"></a>
+### P26 · Least sum
 
-<details><summary>🧭 Approach</summary>
+![P26 Least sum](./assets/cards/p26.webp)
 
-$S_n = n(n+1)$ for this series (sum of first $n$ evens).
+<details><summary>💡 Hint</summary>
+
+AM $\ge$ GM.
 </details>
 
 <details><summary>✅ Solution</summary>
 
-$n(n+1) = 210 \Rightarrow n^2 + n - 210 = 0 \Rightarrow n = 14$. $\boxed{14}$ terms.
+![P26 solution](./assets/cards/p26-solution.webp)
+</details>
+
+<details><summary>📝 Text version (question and solution)</summary>
+
+**Question.** $x>0$. Find the least value of $x+\dfrac{25}x$.
+
+**Solution.** $\mathbf{10}$ at $x=5$
 </details>
 
 ---
 
-### P22
-> The AM of two numbers is 25 and their GM is 20. Find them.
+<a id="p27"></a>
+### P27 · Savings
 
-<details><summary>🧭 Approach</summary>
+![P27 Savings](./assets/cards/p27.webp)
 
-Roots of $x^2 - 2(25)x + 20^2 = 0$.
+<details><summary>💡 Hint</summary>
+
+$S_{12}$ of an AP.
 </details>
 
 <details><summary>✅ Solution</summary>
 
-$x^2 - 50x + 400 = 0 \Rightarrow (x - 10)(x - 40) = 0$. Numbers: $\boxed{10, 40}$.
+![P27 solution](./assets/cards/p27-solution.webp)
+</details>
+
+<details><summary>📝 Text version (question and solution)</summary>
+
+**Question.** You save ₹$100$ in the first month and ₹$20$ more every month than the month before. How much after $12$ months?
+
+**Solution.** $6(200+220)=$ ₹$\mathbf{2520}$
 </details>
 
 ---
 
-### P23
-> Find $\sum_{k=1}^{n} k(k+1)$ and evaluate at $n = 10$.
+<a id="p28"></a>
+### P28 · Bacteria
 
-<details><summary>🧭 Approach</summary>
+![P28 Bacteria](./assets/cards/p28.webp)
 
-$\sum(k^2 + k)$; closed form $\tfrac{n(n+1)(n+2)}{3}$.
+<details><summary>💡 Hint</summary>
+
+$2^n>200$.
 </details>
 
 <details><summary>✅ Solution</summary>
 
-At $n = 10$: $\tfrac{10(11)(12)}{3} = \boxed{440}$.
+![P28 solution](./assets/cards/p28-solution.webp)
+</details>
+
+<details><summary>📝 Text version (question and solution)</summary>
+
+**Question.** A colony doubles every hour and starts with $50$. After how many full hours does it first exceed $10000$?
+
+**Solution.** $\mathbf8$ hours ($12800$)
 </details>
 
 ---
 
-### P24
-> The sum of three numbers in AP is 24 and the sum of their squares is 200. Find the numbers.
+<a id="p29"></a>
+### P29 · Products in pairs
 
-<details><summary>🧭 Approach</summary>
+![P29 Products in pairs](./assets/cards/p29.webp)
 
-$a - d, a, a + d$: sum $= 3a = 24$.
+<details><summary>💡 Hint</summary>
+
+$k(k+2)=k^2+2k$.
 </details>
 
 <details><summary>✅ Solution</summary>
 
-$a = 8$; $(8-d)^2 + 64 + (8+d)^2 = 200 \Rightarrow 128 + 2d^2 + 64 = 200 \Rightarrow 2d^2 = 8 \Rightarrow d = 2$. Numbers: $\boxed{6, 8, 10}$.
+![P29 solution](./assets/cards/p29-solution.webp)
+</details>
+
+<details><summary>📝 Text version (question and solution)</summary>
+
+**Question.** Find $1\cdot3+2\cdot4+3\cdot5+\dots+10\cdot12$.
+
+**Solution.** $385+110=\mathbf{495}$
 </details>
 
 ---
 
-### P25
-> If $a, b, c$ are in HP, show $\tfrac{a-b}{b-c} = \tfrac ac$.
+<a id="p30"></a>
+### P30 · Alternating squares
 
-<details><summary>🧭 Approach</summary>
+![P30 Alternating squares](./assets/cards/p30.webp)
 
-HP → $\tfrac1a, \tfrac1b, \tfrac1c$ in AP, so $\tfrac1b - \tfrac1a = \tfrac1c - \tfrac1b$.
+<details><summary>💡 Hint</summary>
+
+$(a-b)(a+b)$ for each pair.
 </details>
 
 <details><summary>✅ Solution</summary>
 
-$\tfrac1b - \tfrac1a = \tfrac{a-b}{ab}$ and $\tfrac1c - \tfrac1b = \tfrac{b-c}{bc}$; equating gives $\tfrac{a-b}{ab} = \tfrac{b-c}{bc} \Rightarrow \tfrac{a-b}{b-c} = \tfrac{ab}{bc} = \tfrac ac$. ∎
+![P30 solution](./assets/cards/p30-solution.webp)
+</details>
+
+<details><summary>📝 Text version (question and solution)</summary>
+
+**Question.** Find $1^2-2^2+3^2-4^2+\dots+19^2-20^2$.
+
+**Solution.** $-(1+2+\dots+20)=\mathbf{-210}$
 </details>
 
 ---
 
 <a id="advanced"></a>
-## 🔴 Advanced (P26–P35)
+## 🔴 Advanced (JEE Advanced pattern)
 
-### P26
-> Sum the infinite AGP $1 + 3x + 5x^2 + 7x^3 + \dots$ for $|x| < 1$.
+<a id="p31"></a>
+### P31 · AP from HP
 
-<details><summary>🧭 Approach</summary>
+![P31 AP from HP](./assets/cards/p31.webp)
 
-Multiply-by-$x$ and subtract; AP coefficients $(2k-1)$.
+<details><summary>💡 Hint</summary>
+
+Reciprocals: $a+2d=7$, $a+6d=15$.
 </details>
 
 <details><summary>✅ Solution</summary>
 
-$S - xS = 1 + 2x + 2x^2 + \dots = 1 + \tfrac{2x}{1-x} = \tfrac{1+x}{1-x}$, so $S = \boxed{\dfrac{1+x}{(1-x)^2}}$.
+![P31 solution](./assets/cards/p31-solution.webp)
+</details>
+
+<details><summary>📝 Text version (question and solution)</summary>
+
+**Question.** *(Numerical)* In an HP the $3^{\text{rd}}$ term is $\frac17$ and the $7^{\text{th}}$ term is $\frac1{15}$. Find the $10^{\text{th}}$ term.
+
+**Solution.** $a=3$, $d=2$: $\mathbf{\dfrac1{21}}$
 </details>
 
 ---
 
-### P27
-> Find $\sum_{k=1}^{n} k(k+1)(k+2)$.
+<a id="p32"></a>
+### P32 · AGP without end
 
-<details><summary>🧭 Approach</summary>
+![P32 AGP without end](./assets/cards/p32.webp)
 
-Vₙ method (product of 3 consecutive).
+<details><summary>💡 Hint</summary>
+
+$\dfrac{1+x}{(1-x)^2}$.
 </details>
 
 <details><summary>✅ Solution</summary>
 
-$\boxed{\dfrac{n(n+1)(n+2)(n+3)}{4}}$.
+![P32 solution](./assets/cards/p32-solution.webp)
+</details>
+
+<details><summary>📝 Text version (question and solution)</summary>
+
+**Question.** *(Numerical)* Find $1+3x+5x^2+7x^3+\cdots$ for $x=\frac13$.
+
+**Solution.** $\dfrac{4/3}{4/9}=\mathbf3$
 </details>
 
 ---
 
-### P28
-> Minimise $4x + \dfrac{9}{x}$ for $x > 0$.
+<a id="p33"></a>
+### P33 · Product of three
 
-<details><summary>🧭 Approach</summary>
+![P33 Product of three](./assets/cards/p33.webp)
 
-AM–GM on $4x$ and $\tfrac9x$.
+<details><summary>💡 Hint</summary>
+
+$\dfrac{n(n+1)(n+2)(n+3)}4$.
 </details>
 
 <details><summary>✅ Solution</summary>
 
-$\tfrac{4x + 9/x}{2} \ge \sqrt{4x\cdot\tfrac9x} = 6$, so $4x + \tfrac9x \ge 12$, equality at $4x = \tfrac9x \Rightarrow x = \tfrac32$. Minimum $\boxed{12}$.
+![P33 solution](./assets/cards/p33-solution.webp)
+</details>
+
+<details><summary>📝 Text version (question and solution)</summary>
+
+**Question.** *(Numerical)* Find $1\cdot2\cdot3+2\cdot3\cdot4+\dots+8\cdot9\cdot10$.
+
+**Solution.** $\dfrac{8\cdot9\cdot10\cdot11}4=\mathbf{1980}$
 </details>
 
 ---
 
-### P29
-> Find $\sum_{k=1}^{n} \dfrac{k}{(k+1)!}$.
+<a id="p34"></a>
+### P34 · Three variables
 
-<details><summary>🧭 Approach</summary>
+![P34 Three variables](./assets/cards/p34.webp)
 
-Write $\tfrac{k}{(k+1)!} = \tfrac1{k!} - \tfrac1{(k+1)!}$; telescopes.
+<details><summary>💡 Hint</summary>
+
+The product of the three is $1$.
 </details>
 
 <details><summary>✅ Solution</summary>
 
-$\sum = 1 - \tfrac{1}{(n+1)!} = \boxed{1 - \dfrac{1}{(n+1)!}}$.
+![P34 solution](./assets/cards/p34-solution.webp)
+</details>
+
+<details><summary>📝 Text version (question and solution)</summary>
+
+**Question.** *(Numerical)* $a,b,c>0$. Find the least value of $\dfrac ab+\dfrac bc+\dfrac ca$.
+
+**Solution.** $\mathbf3$
 </details>
 
 ---
 
-### P30
-> If $S_n = 3^n - 1$ is the sum of $n$ terms of a GP, find the common ratio.
+<a id="p35"></a>
+### P35 · Which are true?
 
-<details><summary>🧭 Approach</summary>
+![P35 Which are true?](./assets/cards/p35.webp)
 
-$a_1 = S_1$; $a_2 = S_2 - S_1$; $r = a_2/a_1$.
+<details><summary>💡 Hint</summary>
+
+Test with $1,2,4$.
 </details>
 
 <details><summary>✅ Solution</summary>
 
-$a_1 = 2$; $a_2 = 8 - 2 = 6$; $r = \boxed{3}$.
+![P35 solution](./assets/cards/p35-solution.webp)
+</details>
+
+<details><summary>📝 Text version (question and solution)</summary>
+
+**Question.** *(One or more correct)* $a,b,c$ are in GP, all positive. Then (A) $\log a,\log b,\log c$ are in AP (B) $a^2,b^2,c^2$ are in GP (C) $\frac1a,\frac1b,\frac1c$ are in GP (D) $a+1,b+1,c+1$ are in GP
+
+**Solution.** **A, B, C**. (D): $2,3,5$ is no GP.
 </details>
 
 ---
 
-### P31
-> Prove that if $a, b, c, d$ are in GP, then $(a^2 + b^2 + c^2)(b^2 + c^2 + d^2) = (ab + bc + cd)^2$.
+<a id="p36"></a>
+### P36 · Matching: sums
 
-<details><summary>🧭 Approach</summary>
+![P36 Matching: sums](./assets/cards/p36.webp)
 
-Equality case of Cauchy–Schwarz holds when ratios are equal — exactly the GP condition.
+<details><summary>💡 Hint</summary>
+
+Test with $n=2$.
 </details>
 
 <details><summary>✅ Solution</summary>
 
-In a GP, $\tfrac ab = \tfrac bc = \tfrac cd = \tfrac1r$. Cauchy–Schwarz gives $(ab+bc+cd)^2 \le (a^2+b^2+c^2)(b^2+c^2+d^2)$ with equality iff $\tfrac ab = \tfrac bc = \tfrac cd$, which holds. ∎
+![P36 solution](./assets/cards/p36-solution.webp)
+</details>
+
+<details><summary>📝 Text version (question and solution)</summary>
+
+**Question.** *(Matching)* Match (P) $\sum_{k=1}^{n}k$ (Q) $\sum_{k=1}^{n}(2k-1)$ (R) $\sum_{k=1}^{n}k^3$ (S) $\sum_{k=1}^{n}2^{k-1}$ — with (1) $2^n-1$ (2) $n^2$ (3) $\frac{n(n+1)}2$ (4) $\frac{n^2(n+1)^2}4$.
+
+**Solution.** **P→3, Q→2, R→4, S→1**
 </details>
 
 ---
 
-### P32
-> Find the sum $\sum_{k=1}^{\infty} \dfrac{k^2}{2^k}$.
+<a id="p37"></a>
+### P37 · Differences again
 
-<details><summary>🧭 Approach</summary>
+![P37 Differences again](./assets/cards/p37.webp)
 
-Use $\sum k^2 x^k = \tfrac{x(1+x)}{(1-x)^3}$ (from differentiating the GP twice), $x = \tfrac12$.
+<details><summary>💡 Hint</summary>
+
+Differences $3,5,7,9$.
 </details>
 
 <details><summary>✅ Solution</summary>
 
-$\tfrac{(1/2)(3/2)}{(1/2)^3} = \tfrac{3/4}{1/8} = \boxed{6}$.
+![P37 solution](./assets/cards/p37-solution.webp)
+</details>
+
+<details><summary>📝 Text version (question and solution)</summary>
+
+**Question.** *(Numerical)* Find the $20^{\text{th}}$ term of $2,5,10,17,26,\dots$
+
+**Solution.** $n^2+1$: $\mathbf{401}$
 </details>
 
 ---
 
-### P33
-> The sum of $n$ terms of two APs are in ratio $(3n + 8):(7n + 15)$. Find the ratio of their 12th terms.
+<a id="p38"></a>
+### P38 · Differences in GP
 
-<details><summary>🧭 Approach</summary>
+![P38 Differences in GP](./assets/cards/p38.webp)
 
-Ratio of $n$-th terms = ratio of $S_{2n-1}$ sums; put $n = 2(12) - 1 = 23$.
+<details><summary>💡 Hint</summary>
+
+Differences $2,4,8,\dots$
 </details>
 
 <details><summary>✅ Solution</summary>
 
-$\tfrac{a_{12}}{a'_{12}} = \tfrac{3(23) + 8}{7(23) + 15} = \tfrac{77}{176} = \boxed{\tfrac{7}{16}}$.
+![P38 solution](./assets/cards/p38-solution.webp)
+</details>
+
+<details><summary>📝 Text version (question and solution)</summary>
+
+**Question.** *(Numerical)* Find the $10^{\text{th}}$ term of $1,3,7,15,31,\dots$
+
+**Solution.** $2^{10}-1=\mathbf{1023}$
 </details>
 
 ---
 
-### P34
-> Find $\sum_{k=1}^{n} \dfrac{2k+1}{k^2(k+1)^2}$.
+<a id="p39"></a>
+### P39 · Constrained minimum
 
-<details><summary>🧭 Approach</summary>
+![P39 Constrained minimum](./assets/cards/p39.webp)
 
-Notice $\tfrac{2k+1}{k^2(k+1)^2} = \tfrac1{k^2} - \tfrac1{(k+1)^2}$; telescopes.
+<details><summary>💡 Hint</summary>
+
+Multiply by $x+y$.
 </details>
 
 <details><summary>✅ Solution</summary>
 
-$\sum = 1 - \tfrac1{(n+1)^2} = \boxed{\dfrac{n(n+2)}{(n+1)^2}}$.
+![P39 solution](./assets/cards/p39-solution.webp)
+</details>
+
+<details><summary>📝 Text version (question and solution)</summary>
+
+**Question.** *(Numerical)* $x,y>0$ and $x+y=1$. Find the least value of $\dfrac1x+\dfrac4y$.
+
+**Solution.** $5+\dfrac yx+\dfrac{4x}y\ge5+4=\mathbf9$
 </details>
 
 ---
 
-### P35
-> If $x > 0$, find the minimum of $x^2 + \dfrac{16}{x}$ using AM–GM (hint: split into equal parts).
+<a id="p40"></a>
+### P40 · Middle term of AP
 
-<details><summary>🧭 Approach</summary>
+![P40 Middle term of AP](./assets/cards/p40.webp)
 
-Split $\tfrac{16}{x} = \tfrac8x + \tfrac8x$ so three terms have a constant product; apply AM–GM to $x^2, \tfrac8x, \tfrac8x$.
+<details><summary>💡 Hint</summary>
+
+$S=n\cdot$ middle term.
 </details>
 
 <details><summary>✅ Solution</summary>
 
-$\tfrac{x^2 + 8/x + 8/x}{3} \ge \sqrt[3]{x^2\cdot\tfrac8x\cdot\tfrac8x} = \sqrt[3]{64} = 4$, so $x^2 + \tfrac{16}{x} \ge 12$, equality when $x^2 = \tfrac8x \Rightarrow x = 2$. Minimum $\boxed{12}$.
+![P40 solution](./assets/cards/p40-solution.webp)
+</details>
+
+<details><summary>📝 Text version (question and solution)</summary>
+
+**Question.** *(Numerical)* An AP has $11$ terms and the middle term is $30$. Find the sum.
+
+**Solution.** $\mathbf{330}$
 </details>
 
 ---
 
-**Next:** [Deep Dive →](./04-deep-dive.md) · [Formula Recap →](./05-formula-recap.md)
+<a id="p41"></a>
+### P41 · AP and GP together
+
+![P41 AP and GP together](./assets/cards/p41.webp)
+
+<details><summary>💡 Hint</summary>
+
+$b=5$. $(6-d)(24+d)=81$.
+</details>
+
+<details><summary>✅ Solution</summary>
+
+![P41 solution](./assets/cards/p41-solution.webp)
+</details>
+
+<details><summary>📝 Text version (question and solution)</summary>
+
+**Question.** *(Numerical)* The positive numbers $a,b,c$ are in AP with sum $15$. $a+1$, $b+4$, $c+19$ are in GP. Find $a,b,c$.
+
+**Solution.** $d=3$ (or $-21$: then $c<0$): $\mathbf{2,5,8}$
+</details>
+
+---
+
+<a id="p42"></a>
+### P42 · Factorials
+
+![P42 Factorials](./assets/cards/p42.webp)
+
+<details><summary>💡 Hint</summary>
+
+$k\cdot k!=(k+1)!-k!$
+</details>
+
+<details><summary>✅ Solution</summary>
+
+![P42 solution](./assets/cards/p42-solution.webp)
+</details>
+
+<details><summary>📝 Text version (question and solution)</summary>
+
+**Question.** *(Numerical)* Find $1\cdot1!+2\cdot2!+\dots+6\cdot6!$
+
+**Solution.** $7!-1=\mathbf{5039}$
+</details>
+
+---
+
+<a id="p43"></a>
+### P43 · Integers left out
+
+![P43 Integers left out](./assets/cards/p43.webp)
+
+<details><summary>💡 Hint</summary>
+
+All $-$ multiples of $2$ $-$ of $5$ $+$ of $10$.
+</details>
+
+<details><summary>✅ Solution</summary>
+
+![P43 solution](./assets/cards/p43-solution.webp)
+</details>
+
+<details><summary>📝 Text version (question and solution)</summary>
+
+**Question.** *(Numerical)* Find the sum of all integers from $1$ to $100$ that are divisible by neither $2$ nor $5$.
+
+**Solution.** $5050-2550-1050+550=\mathbf{2000}$
+</details>
+
+---
+
+<a id="p44"></a>
+### P44 · Long telescope
+
+![P44 Long telescope](./assets/cards/p44.webp)
+
+<details><summary>💡 Hint</summary>
+
+$k^4+k^2+1=(k^2-k+1)(k^2+k+1)$.
+</details>
+
+<details><summary>✅ Solution</summary>
+
+![P44 solution](./assets/cards/p44-solution.webp)
+</details>
+
+<details><summary>📝 Text version (question and solution)</summary>
+
+**Question.** *(Numerical)* Find $\displaystyle\sum_{k=1}^{10}\dfrac k{k^4+k^2+1}$.
+
+**Solution.** $\dfrac12\left(1-\dfrac1{111}\right)=\mathbf{\dfrac{55}{111}}$
+</details>
+
+---
+
+<a id="p45"></a>
+### P45 · Brightness of stars
+
+![P45 Brightness of stars](./assets/cards/p45.webp)
+
+<details><summary>💡 Hint</summary>
+
+$r^5=100$, $r=10^{0.4}$.
+</details>
+
+<details><summary>✅ Solution</summary>
+
+![P45 solution](./assets/cards/p45-solution.webp)
+</details>
+
+<details><summary>📝 Text version (question and solution)</summary>
+
+**Question.** *(Numerical)* A star of magnitude $1$ is $100$ times as bright as one of magnitude $6$; the steps form a GP. How many times as bright is magnitude $2$ compared with magnitude $4$? (Use $10^{0.4}=2.512$.)
+
+**Solution.** $r^2=10^{0.8}\approx\mathbf{6.31}$
+</details>
+
+---
+
+<a id="log"></a>
+## 🗒️ How to log your attempts
+
+| Date | Problems attempted | First-try correct | Needed hint | Revisit |
+|---|---|---|---|---|
+| | | | | |
+
+> [!TIP]
+> Any problem you got wrong, copy into **[⭐ JEE Questions by Me](./02-solved-numericals.md#jee-questions-by-me)**
+> and I'll write out the full strategy + solution so you master that exact type.
+
+---
+
+**Next:** [Deep Dive →](./04-deep-dive.md) · [Formula Sheet →](./05-formula-recap.md)
