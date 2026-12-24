@@ -23,8 +23,10 @@
 8. [Variable force, and force from a potential](#8-variable-force)
 9. [Energy method for springs and vertical circles](#9-energy-method)
 10. [Collisions in two dimensions and the CM frame](#10-collisions-advanced)
+11. [Frames, pseudo force and internal work](#11-frames)
+12. [🔭 Go deeper: which problem trains which idea](#12-go-deeper)
 
-Related: [Solved Numericals](./02-solved-numericals.md) · [Practice Range](./03-practice.md) · [Deep Dive](./04-deep-dive.md) · [Formula Recap](./05-formula-recap.md)
+Related: [Solved Numericals](./02-solved-numericals.md) · [Practice Range](./03-practice.md) · [Deep Dive](./04-deep-dive.md) · [Formula Sheet](./05-formula-recap.md)
 
 ---
 
@@ -137,6 +139,19 @@ $$P_{\text{avg}} = \frac{W}{t}, \qquad P_{\text{inst}} = \frac{dW}{dt} = \vec F 
 > power and drag: at top speed the driving force (= power/speed) just balances resistance. The
 > commercial "unit" of energy is $1\ \mathrm{kWh} = 3.6\times10^6\ \mathrm{J}$.
 
+**Constant power from rest** (a JEE favourite). Since $K = Pt$:
+$$v = \sqrt{\frac{2Pt}{m}}, \qquad x = \sqrt{\frac{8P}{9m}}\;t^{3/2}, \qquad v = \left(\frac{3Px}{m}\right)^{1/3}$$
+
+**Efficiency:** $\eta = \dfrac{\text{useful output}}{\text{total input}}$, for energy or for power. If a motor is $75\%$ efficient, input $=$ useful power $/ 0.75$.
+
+**Three graphs, three areas:**
+
+| Graph | Area gives |
+|---|---|
+| $F$ against $x$ | work (J) |
+| $F$ against $t$ | impulse, i.e. change in momentum (N s) |
+| $P$ against $t$ | work (J) |
+
 ---
 
 <a id="7-collisions"></a>
@@ -158,6 +173,11 @@ may not be.
 **1D elastic collision** (masses $m_1, m_2$, initial $u_1, u_2$):
 $$v_1 = \frac{(m_1-m_2)u_1 + 2m_2 u_2}{m_1+m_2}, \qquad v_2 = \frac{(m_2-m_1)u_2 + 2m_1 u_1}{m_1+m_2}$$
 
+**Any head-on collision** with restitution $e$:
+$$v_1 = \frac{(m_1-em_2)u_1+(1+e)m_2u_2}{m_1+m_2}, \qquad \text{KE lost} = \tfrac12\,\frac{m_1m_2}{m_1+m_2}\,(1-e^2)\,(u_1-u_2)^2$$
+
+For equal masses with one at rest: $v_1 = \dfrac{(1-e)u}{2}$ and $v_2 = \dfrac{(1+e)u}{2}$.
+
 > [!IMPORTANT]
 > Equal masses in an elastic collision **exchange velocities** (why Newton's cradle works). A light body
 > hitting a very heavy one bounces back with nearly its own speed; a heavy body hitting a light one
@@ -176,6 +196,9 @@ $$W = \int_{x_1}^{x_2} F(x)\,dx$$
 
 This is how spring PE comes out: $W = \int_0^x (-kx')\,dx' = -\tfrac12 kx^2$ (work by the spring), so the
 PE **stored** is $+\tfrac12 kx^2$.
+
+For an **inverse-square** force $F = k/x^2$ (gravity, electrostatics) the same integral gives
+$W = k\left(\dfrac1{x_1}-\dfrac1{x_2}\right)$. You will meet this again in Gravitation.
 
 The inverse relation — **force is the negative gradient of potential energy**:
 $$\boxed{F_x = -\frac{dU}{dx}}$$
@@ -202,6 +225,26 @@ with the radial equation:
 - Energy conservation bottom → top: $\tfrac12 m v_{\text{bot}}^2 = \tfrac12 m v_{\text{top}}^2 + mg(2r) \Rightarrow v_{\text{bot}} = \sqrt{5gr}$.
 - Minimum height to complete a loop from rest (smooth track): $h_{\min} = \tfrac{5r}{2}$.
 
+**What happens for other speeds?** Let the bob on a string of length $\ell$ have speed $u$ at the lowest point:
+
+| Speed at the bottom | What happens |
+|---|---|
+| $u^2 \le 2g\ell$ | swings to and fro; rises to $u^2/2g$ |
+| $2g\ell < u^2 < 5g\ell$ | string goes **slack** at angle $\theta$ above the horizontal, then a projectile |
+| $u^2 \ge 5g\ell$ | full circle (a light **rod** needs only $u^2 \ge 4g\ell$, because it can push) |
+
+At the slack point $T=0$, so $v^2 = g\ell\sin\theta$. With energy conservation:
+$$\boxed{\sin\theta = \frac{u^2-2g\ell}{3g\ell}}$$
+
+**Two blocks joined by a spring** (smooth floor, relative speed $v_{rel}$ when the spring is at natural length). Only the energy
+of *relative* motion goes into the spring:
+$$\tfrac12\mu v_{rel}^2 = \tfrac12kx_{max}^2 \;\Rightarrow\; x_{max} = v_{rel}\sqrt{\frac{\mu}{k}}, \qquad \mu = \frac{m_1m_2}{m_1+m_2}$$
+
+At that moment both blocks have the **same velocity**, not zero velocity.
+
+**Spring on a rough floor:** in each half-swing the amplitude falls by $\dfrac{2\mu_k mg}{k}$, as long as the block crosses the
+natural length. It stops for good where $kx \le \mu_s mg$.
+
 > [!TIP]
 > Whenever speed changes around a curve or on a spring, reach for **energy conservation first** (it gives
 > the speed), then apply the force equation ($mv^2/r$ for circles, Hooke's law for springs) only where you
@@ -224,6 +267,47 @@ $\vec v_{\text{cm}} = \dfrac{m_1\vec u_1 + m_2\vec u_2}{m_1+m_2}$ throughout (no
 > one more scalar equation. The CM frame is the elegant route: there, total momentum is zero, the collision
 > is symmetric, and you transform back by adding $\vec v_{\text{cm}}$. Recognising when to switch to the CM
 > frame turns messy oblique collisions into clean ones.
+
+**Largest deflection.** When a heavier ball $m_1$ hits a lighter ball $m_2$ at rest elastically, it can turn by at most
+$\sin\theta_{max} = \dfrac{m_2}{m_1}$ (see solved problem [A11](./02-solved-numericals.md#a11)).
+
+---
+
+<a id="11-frames"></a>
+## 11. Frames, pseudo force and internal work
+
+**Work and kinetic energy depend on the observer.** A box standing on an accelerating truck gains kinetic energy for someone on
+the ground (static friction does positive work), but for someone on the truck it never moves, so friction does no work.
+
+In an **accelerating frame** the work–energy theorem still holds if you add the work of the **pseudo force** $-m\vec a_0$.
+
+**Internal forces** can never change the total momentum of a system, but they **can** change its kinetic energy. Examples: an
+explosion, a spring between two blocks, friction between a block and a plank.
+
+For a pair of surfaces rubbing on each other:
+$$\text{Heat} = f_k \times (\text{distance slid relative to each other})$$
+
+> [!WARNING]
+> "Normal force does no work" is true only if the surface is at rest. If a wedge is free to move, the normal force does
+> **negative** work on the block and an equal **positive** work on the wedge. Only the total is zero.
+
+---
+
+<a id="12-go-deeper"></a>
+## 12. 🔭 Go deeper: which problem trains which idea
+
+Finished the theory? Do these in order. If the last column feels easy, you are ready for full JEE papers.
+
+| Idea | Start here | Then this | Go deeper |
+|---|---|---|---|
+| Variable force and power | [B7](./02-solved-numericals.md#b7) | [M1](./02-solved-numericals.md#m1), [M3](./02-solved-numericals.md#m3) | [P45](./03-practice.md#p45) |
+| Potential energy curves | [B8](./02-solved-numericals.md#b8) | [M2](./02-solved-numericals.md#m2) | [A10](./02-solved-numericals.md#a10), [P40](./03-practice.md#p40) |
+| Springs with friction | [B5](./02-solved-numericals.md#b5) | [M6](./02-solved-numericals.md#m6) | [A1](./02-solved-numericals.md#a1), [P31](./03-practice.md#p31) |
+| Two bodies and a spring | [P14](./03-practice.md#p14) | [M12](./02-solved-numericals.md#m12) | [A2](./02-solved-numericals.md#a2), [P42](./03-practice.md#p42) |
+| Vertical circle | [B11](./02-solved-numericals.md#b11) | [M13](./02-solved-numericals.md#m13) | [A3](./02-solved-numericals.md#a3), [A6](./02-solved-numericals.md#a6), [P33](./03-practice.md#p33) |
+| Collisions | [B14](./02-solved-numericals.md#b14) | [M9](./02-solved-numericals.md#m9), [M11](./02-solved-numericals.md#m11) | [A7](./02-solved-numericals.md#a7), [A11](./02-solved-numericals.md#a11), [P43](./03-practice.md#p43) |
+| Movable wedge and plank | [B15](./02-solved-numericals.md#b15) | [M14](./02-solved-numericals.md#m14) | [A4](./02-solved-numericals.md#a4), [A12](./02-solved-numericals.md#a12), [P35](./03-practice.md#p35) |
+| Is the force conservative? | [B1](./02-solved-numericals.md#b1) | [M15](./02-solved-numericals.md#m15) | [A15](./02-solved-numericals.md#a15), [P44](./03-practice.md#p44) |
 
 ---
 

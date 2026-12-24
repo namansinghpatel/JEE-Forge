@@ -1,11 +1,13 @@
-# Work, Energy & Power — Quick Formula Recap
+# Work, Energy & Power — Formula Sheet
 
-> One-page revision for work, energy, power and collisions. If anything is unfamiliar, jump back to
-> [Concepts](./01-concepts.md) or the [Deep Dive](./04-deep-dive.md).
+> One page for the night before a test. **Print it:** [formula-sheet.pdf](./assets/formula-sheet.pdf)
+> Not sure where a formula comes from? Go to [Concepts](./01-concepts.md).
 
-<!-- RENDERING: inside math use \cdot (not ·), \perp as plain words, \to for arrows. g = 10 m/s². -->
+![Work, Energy and Power formula sheet](./assets/formula-sheet.png)
 
 ---
+
+# Same formulas as text (for copy and search)
 
 ## 📑 Index
 
@@ -16,6 +18,7 @@
 - [Power](#power)
 - [Collisions](#collisions)
 - [Force from potential](#force-potential)
+- [Units](#units)
 
 ---
 
@@ -102,15 +105,16 @@ $$F_x = -\frac{dU}{dx}$$
 
 ---
 
-## 📸 Handwritten Notes (originals)
+<a id="units"></a>
+## Units
 
-Scanned reference sheets for this chapter, filed under [`notes/scans/`](./notes/scans/), plus the full chapter notes PDF.
-
-![Work, energy and power](./notes/scans/Class_11_PH_Work_Energy_And_Power.jpg)
-![Collisions](./notes/scans/Class_11_PH_Collision.jpg)
-
-📄 Full chapter notes (from Google Drive): [`class_11_phy_ch04_work-energy-and-power.pdf`](./notes/scans/class_11_phy_ch04_work-energy-and-power.pdf)
+| Quantity | SI unit | Dimensions | Conversions |
+|---|---|---|---|
+| Work, energy | joule (J) | $[ML^2T^{-2}]$ | $1$ kWh $=3.6\times10^6$ J, $1$ eV $=1.6\times10^{-19}$ J, $1$ erg $=10^{-7}$ J, $1$ cal $\approx4.2$ J |
+| Power | watt (W) | $[ML^2T^{-3}]$ | $1$ hp $=746$ W |
 
 ---
+
+📎 Original coaching notes and formula sheets: see [notes/README.md](./notes/README.md).
 
 **Back to:** [Concepts](./01-concepts.md) · [Solved Numericals](./02-solved-numericals.md) · [Practice](./03-practice.md) · [Deep Dive](./04-deep-dive.md)
