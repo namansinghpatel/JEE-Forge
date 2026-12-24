@@ -1,250 +1,440 @@
-# Sets, Relations & Functions — Concepts
+# Sets, Relations and Functions — Concepts
 
-> **Class 11 · Mathematics · Chapter 1** — Sets, Relations and Functions
-> **Prerequisites:** basic algebra, number systems, interval notation
-> **JEE weightage:** High — the language of sets, relations and functions underpins **every** later topic (domains in calculus, equivalence in modular arithmetic, mappings everywhere). Domain/range and function-type questions appear in Main every year.
+> **Class 11 · Maths · Chapter 1** — sets, Venn diagrams, relations, equivalence, functions, domain, range, inverse
+> **Prerequisites:** inequalities and factorising from Class 10
+> **JEE weightage:** Medium by itself: domain, range, counting of functions and relations come nearly every year. All of calculus speaks this language.
 
-<!-- RENDERING: inside math use \cdot (not ·), \to (not →), \geq/\leq, \in, \subseteq, \cup, \cap. Concept map is an SVG. -->
-
----
+> 🖨️ **Print it in colour:** [concepts.pdf](./assets/concepts.pdf)
 
 ## 📑 Index
 
-1. [Sets: definition, representation and types](#1-sets)
-2. [Operations on sets and Venn diagrams](#2-operations)
-3. [Cardinality and inclusion–exclusion](#3-cardinality)
-4. [Ordered pairs, Cartesian product and relations](#4-relations)
-5. [Types of relations and equivalence](#5-types-relations)
-6. [Functions: domain, codomain and range](#6-functions)
-7. [Types of functions](#7-types-functions)
+1. [Sets](#1-sets)
+2. [Subsets and intervals](#2-subsets)
+3. [Operations and Venn diagrams](#3-operations)
+4. [Counting with sets](#4-counting)
+5. [Pairs and relations](#5-relations)
+6. [Equivalence relations](#6-equivalence)
+7. [Functions](#7-functions)
+8. [Graphs to know by heart](#8-graphs)
+9. [Finding the domain](#9-domain)
+10. [Finding the range](#10-range)
 
 **Advanced (JEE Main & Advanced depth):**
 
-8. [Composition and inverse of functions](#8-composition)
-9. [Finding domain and range; even, odd and periodic functions](#9-domain-range)
-10. [Equivalence relations, partitions and counting](#10-counting)
+11. [One-one, onto and counting functions](#11-types)
+12. [Composition and inverse](#12-inverse)
+13. [Even, odd, periodic, and equations with f](#13-symmetry)
+14. [🔭 Go deeper: which problem trains which idea](#14-go-deeper)
 
-Related: [Solved Numericals](./02-solved-numericals.md) · [Practice Range](./03-practice.md) · [Deep Dive](./04-deep-dive.md) · [Formula Recap](./05-formula-recap.md)
+Related: [Solved Numericals](./02-solved-numericals.md) · [Practice Range](./03-practice.md) · [Deep Dive](./04-deep-dive.md) · [Formula Sheet](./05-formula-recap.md)
 
 ---
 
 ## 🗺️ Concept map
 
-![Sets, Relations & Functions concept map](./assets/concept-map.svg)
+![Sets, relations and functions concept map](./assets/cards/c0.webp)
 
 ---
 
 <a id="1-sets"></a>
-## 1. Sets: definition, representation and types
+## 1. Sets
 
-A **set** is a well-defined collection of distinct objects (its **elements**). Membership: $x \in A$ or $x \notin A$.
+![1. Sets](./assets/cards/c1.webp)
 
-**Representation:**
-- **Roster (tabular):** $A = \{1, 2, 3, 4\}$.
-- **Set-builder:** $A = \{x : x \in \mathbb{N},\ x \le 4\}$.
+<details><summary>📝 Text version (copy / search, clickable links)</summary>
 
-**Types of sets:**
+A **set** is a collection for which it is always clear whether something belongs to it. "All tall boys" is not a set, "all boys above $170$ cm" is.
 
-| Type | Meaning |
+| Way to write | Example |
 |---|---|
-| Empty (null) $\varnothing$ | no elements |
-| Finite / infinite | countably many / unlimited elements |
-| Singleton | exactly one element |
-| Equal | same elements ($A = B$) |
-| Subset $A \subseteq B$ | every element of $A$ is in $B$ |
-| Proper subset $A \subset B$ | $A \subseteq B$ but $A \ne B$ |
-| Universal $U$ | the reference set containing all elements |
-| Power set $P(A)$ | the set of all subsets of $A$ |
+| list (roster) | $\lbrace2,3,5,7\rbrace$ |
+| rule (set-builder) | $\lbrace x: x\text{ is a prime below }10\rbrace$ |
+
+- Order and repetition do not matter: $\lbrace1,2,2\rbrace = \lbrace2,1\rbrace$.
+- $\varnothing$ or $\lbrace\thinspace \rbrace$: the **empty** set. $n(A)$: the number of elements.
+- **Equal:** the same elements. **Equivalent:** the same number of elements.
+
+$$\mathbb N\subset\mathbb Z\subset\mathbb Q\subset\mathbb R$$
+
+> [!WARNING]
+> $\varnothing$, $\lbrace0\rbrace$ and $\lbrace\varnothing\rbrace$ are three different sets. They have $0$, $1$ and $1$ elements.
+
+</details>
+
+---
+
+<a id="2-subsets"></a>
+## 2. Subsets and intervals
+
+![2. Subsets and intervals](./assets/cards/c2.webp)
+
+<details><summary>📝 Text version (copy / search, clickable links)</summary>
+
+$A\subseteq B$: every element of $A$ is in $B$. The empty set is a subset of every set.
+$$\boxed{n\text{ elements}\Rightarrow 2^n\text{ subsets}}$$
+
+Why? Each element is either in or out: two choices for each. **Proper** subsets (all except the set itself): $2^n-1$.
+
+The set of all subsets is the **power set** $P(A)$.
+
+| Interval | Meaning |
+|---|---|
+| $(a,b)$ | $a<x<b$, ends not included |
+| $[a,b]$ | $a\le x\le b$, ends included |
+| $[a,b)$ | $a\le x<b$ |
+| $(a,\infty)$ | $x>a$; infinity never gets a square bracket |
 
 > [!IMPORTANT]
-> A set with $n$ elements has $2^n$ **subsets** (its power set has $2^n$ elements), of which $2^n - 1$ are
-> **proper** subsets and $2^n - 1$ are non-empty. The empty set $\varnothing$ is a subset of **every** set.
-> These counting facts are tested directly.
+> $\in$ connects an **element** with a set, $\subset$ connects a **set** with a set. For $A=\lbrace1,\lbrace2\rbrace\rbrace$: $\lbrace2\rbrace\in A$, but $\lbrace2\rbrace\not\subset A$.
+
+</details>
 
 ---
 
-<a id="2-operations"></a>
-## 2. Operations on sets and Venn diagrams
+<a id="3-operations"></a>
+## 3. Operations and Venn diagrams
 
-![Venn diagrams: union, intersection, difference, complement](./assets/venn.svg)
+![3. Operations and Venn diagrams](./assets/cards/c3.webp)
 
-| Operation | Definition |
+<details><summary>📝 Text version (copy / search, clickable links)</summary>
+
+| Symbol | Name | In words |
+|---|---|---|
+| $A\cup B$ | union | in $A$ **or** $B$ (or both) |
+| $A\cap B$ | intersection | in $A$ **and** $B$ |
+| $A-B$ | difference | in $A$, **not** in $B$ |
+| $A'$ | complement | not in $A$ (inside $U$) |
+| $A\triangle B$ | symmetric difference | in **exactly one** |
+
+**Laws:**
+
+- $A\cap(B\cup C) = (A\cap B)\cup(A\cap C)$ and the same with $\cap$ and $\cup$ exchanged
+- $A-B = A\cap B'$
+- **De Morgan:** the bar turns the sign round:
+
+$$\boxed{(A\cup B)' = A'\cap B' \qquad (A\cap B)' = A'\cup B'}$$
+
+> [!TIP]
+> De Morgan in words: "not (tea or coffee)" is the same as "no tea **and** no coffee".
+
+</details>
+
+---
+
+<a id="4-counting"></a>
+## 4. Counting with sets
+
+![4. Counting with sets](./assets/cards/c4.webp)
+
+<details><summary>📝 Text version (copy / search, clickable links)</summary>
+
+If you add $n(A)$ and $n(B)$, the common part is counted twice. Take it away once:
+$$\boxed{n(A\cup B) = n(A)+n(B)-n(A\cap B)}$$
+$$n(A\cup B\cup C) = \sum n(A)-\sum n(A\cap B)+n(A\cap B\cap C)$$
+
+| Words | Formula |
 |---|---|
-| Union $A \cup B$ | elements in $A$ **or** $B$ |
-| Intersection $A \cap B$ | elements in $A$ **and** $B$ |
-| Difference $A - B$ | in $A$ but not $B$ |
-| Complement $A'$ | $U - A$ |
-| Symmetric difference $A \triangle B$ | $(A-B) \cup (B-A)$ |
+| at least one | $n(A\cup B)$ |
+| neither | $n(U)-n(A\cup B)$ |
+| only $A$ | $n(A)-n(A\cap B)$ |
+| exactly one of two | $n(A)+n(B)-2n(A\cap B)$ |
+| exactly two of three | $\sum n(A\cap B)-3n(A\cap B\cap C)$ |
 
-**Key laws:**
-- Commutative, associative, distributive ($A \cap (B \cup C) = (A\cap B)\cup(A\cap C)$).
-- **De Morgan's laws:** $(A \cup B)' = A' \cap B'$ and $(A \cap B)' = A' \cup B'$.
+**Limits:** $n(A\cap B)$ is at most the smaller of $n(A)$, $n(B)$, and at least $n(A)+n(B)-n(U)$ (if this is positive).
 
 > [!TIP]
-> Draw a **Venn diagram** for any set-identity or word problem — it converts abstract algebra of sets into
-> regions you can shade and count. De Morgan's laws ("complement turns ∪ into ∩ and vice versa") are the
-> most-used identities.
+> Fill the Venn diagram from the **middle** to the outside. First all three, then exactly two, then only one.
+
+> [!WARNING]
+> "$30$ like M and P" includes those who like all three. "Only M and P" does not.
+
+</details>
 
 ---
 
-<a id="3-cardinality"></a>
-## 3. Cardinality and inclusion–exclusion
+<a id="5-relations"></a>
+## 5. Pairs and relations
 
-$n(A)$ is the number of elements in a finite set $A$. The **inclusion–exclusion principle**:
-$$n(A \cup B) = n(A) + n(B) - n(A \cap B)$$
-$$n(A \cup B \cup C) = n(A)+n(B)+n(C) - n(A\cap B) - n(B\cap C) - n(C\cap A) + n(A\cap B\cap C)$$
+![5. Pairs and relations](./assets/cards/c5.webp)
 
-> [!TIP]
-> Almost every "survey" word problem (how many study both/neither/exactly one) is inclusion–exclusion.
-> "**Neither**" means outside the union: $n(\text{neither}) = n(U) - n(A\cup B)$. Draw the Venn diagram and
-> fill from the innermost overlap outward.
+<details><summary>📝 Text version (copy / search, clickable links)</summary>
 
----
+In an **ordered pair** the order counts: $(1,2)\ne(2,1)$.
+$$A\times B = \lbrace(a,b): a\in A,\ b\in B\rbrace, \qquad n(A\times B) = n(A)\cdot n(B)$$
 
-<a id="4-relations"></a>
-## 4. Ordered pairs, Cartesian product and relations
+A **relation** from $A$ to $B$ is any subset of $A\times B$. We write $(a,b)\in R$ or $a\thinspace R\thinspace b$.
 
-- An **ordered pair** $(a, b)$ cares about order: $(a,b) \ne (b,a)$ unless $a = b$.
-- The **Cartesian product** $A \times B = \{(a,b) : a \in A,\ b \in B\}$; $n(A \times B) = n(A)\cdot n(B)$.
-- A **relation** $R$ from $A$ to $B$ is any **subset** of $A \times B$. We write $aRb$ if $(a,b) \in R$.
-  - **Domain** of $R$ = set of first elements; **range** = set of second elements.
+- **Domain:** all first elements. **Range:** all second elements.
+- **Inverse** $R^{-1}$: turn every pair round.
+
+For $n(A)=m$ and $n(B)=n$:
+$$\boxed{\text{number of relations} = 2^{mn}}$$
 
 > [!NOTE]
-> Since a relation is any subset of $A \times B$ (which has $n(A)\,n(B)$ elements), the number of possible
-> relations from $A$ to $B$ is $2^{\,n(A)\,n(B)}$. A relation **on** a set $A$ is a subset of $A \times A$.
+> A relation needs no formula. $\lbrace(1,5),(2,5)\rbrace$ is a relation, simply because these pairs were chosen.
+
+</details>
 
 ---
 
-<a id="5-types-relations"></a>
-## 5. Types of relations and equivalence
+<a id="6-equivalence"></a>
+## 6. Equivalence relations
 
-A relation $R$ on a set $A$ can be:
+![6. Equivalence relations](./assets/cards/c6.webp)
+
+<details><summary>📝 Text version (copy / search, clickable links)</summary>
+
+A relation **on** $A$ (from $A$ to $A$) can be:
 
 | Property | Condition |
 |---|---|
-| **Reflexive** | $aRa$ for all $a \in A$ |
-| **Symmetric** | $aRb \Rightarrow bRa$ |
-| **Transitive** | $aRb$ and $bRc \Rightarrow aRc$ |
+| reflexive | $(a,a)\in R$ for **every** $a\in A$ |
+| symmetric | $(a,b)\in R\Rightarrow(b,a)\in R$ |
+| transitive | $(a,b),(b,c)\in R\Rightarrow(a,c)\in R$ |
 
-- An **equivalence relation** is reflexive, symmetric **and** transitive (e.g. "congruent modulo $n$", "parallel to", "equal to").
-- Other types: identity, universal, empty.
+All three together: **equivalence relation**. It cuts the set into separate groups, the **classes**. Everything in one class is related, nothing between two classes.
 
-> [!IMPORTANT]
-> To test a relation, check all three properties explicitly with the definition. An equivalence relation
-> **partitions** the set into disjoint **equivalence classes** (Section 10) — a deep idea used in number
-> theory and geometry. "Is perpendicular to" is symmetric but **not** reflexive or transitive — a classic trap.
+**Example:** "same remainder on division by $5$" cuts $\mathbb Z$ into $5$ classes.
 
----
-
-<a id="6-functions"></a>
-## 6. Functions: domain, codomain and range
-
-A **function** $f: A \to B$ is a special relation that assigns to **each** element of $A$ **exactly one**
-element of $B$.
-
-- **Domain** $= A$ (every input is used, each once).
-- **Codomain** $= B$ (the target set).
-- **Range** $= \{f(x) : x \in A\} \subseteq B$ (the actual outputs).
-
-![Function as a mapping; one-one vs onto](./assets/function-mapping.svg)
+| Relation | R | S | T |
+|---|---|---|---|
+| $a\le b$ | yes | no | yes |
+| $a\perp b$ (lines in a plane) | no | yes | no |
+| same birthday | yes | yes | yes |
+| $a\ne b$ | no | yes | no |
 
 > [!WARNING]
-> The defining rule: **every input has exactly one output.** A relation that maps some $x$ to two different
-> values is **not** a function (the "vertical line test" on a graph: a vertical line meets the graph at most
-> once). Range is a subset of the codomain — they're equal only for an **onto** function.
-
----
-
-<a id="7-types-functions"></a>
-## 7. Types of functions
-
-| Type | Condition |
-|---|---|
-| **One-one (injective)** | different inputs → different outputs ($f(x_1)=f(x_2) \Rightarrow x_1 = x_2$) |
-| **Onto (surjective)** | range = codomain (every $b \in B$ is hit) |
-| **Bijective** | both one-one and onto (invertible) |
-| **Many-one** | some outputs come from several inputs |
-| **Into** | range is a proper subset of the codomain |
-
-**Standard functions:** identity, constant, modulus $|x|$, greatest integer $\lfloor x\rfloor$, signum, polynomial, rational, exponential, logarithmic.
-
-> [!TIP]
-> Test **one-one** by $f(x_1)=f(x_2)\Rightarrow x_1=x_2$ (or: a strictly increasing/decreasing function is
-> one-one; use the derivative later). Test **onto** by solving $y = f(x)$ for $x$ and checking every
-> codomain value is reachable. **Bijective ⇔ invertible.**
-
----
-
-<!-- ===== ADVANCED CLUSTER (required on every chapter) ===== -->
-
-<a id="8-composition"></a>
-## 8. Composition and inverse of functions
-
-**Composition:** $(g \circ f)(x) = g(f(x))$ — apply $f$ first, then $g$. It is **associative** but **not
-commutative** in general ($g\circ f \ne f \circ g$).
-
-**Inverse:** a function $f: A \to B$ has an inverse $f^{-1}: B \to A$ **iff it is bijective**, and then
-$f^{-1}(f(x)) = x$, $f(f^{-1}(y)) = y$. To find $f^{-1}$: set $y = f(x)$, solve for $x$ in terms of $y$, swap.
-
-$$(g \circ f)^{-1} = f^{-1} \circ g^{-1} \qquad (\text{reverse order})$$
+> Transitive is also true if there is **nothing to check**. $\lbrace(1,2)\rbrace$ is transitive, because no pair starts with $2$.
 
 > [!IMPORTANT]
-> Only a **bijection** is invertible. The graph of $f^{-1}$ is the reflection of $f$ in the line $y = x$.
-> The "reverse-order" law $(g\circ f)^{-1} = f^{-1}\circ g^{-1}$ (socks-and-shoes: last on, first off) is a
-> favourite exam identity.
+> One counterexample disproves a property. To prove it you need general letters.
+
+</details>
 
 ---
 
-<a id="9-domain-range"></a>
-## 9. Finding domain and range; even, odd and periodic functions
+<a id="7-functions"></a>
+## 7. Functions
 
-**Domain** = all real $x$ for which $f(x)$ is defined. Watch the usual restrictions:
-- Denominators $\ne 0$; even roots need a non-negative radicand ($\sqrt{\ }$ requires $\ge 0$); $\log$ needs a positive argument; $\lfloor\ \rfloor$ and modulus are defined everywhere.
+![7. Functions](./assets/cards/c7.webp)
 
-**Range:** express $x$ in terms of $y$ and find the $y$-values that give real $x$ in the domain (or use the graph / calculus later).
+<details><summary>📝 Text version (copy / search, clickable links)</summary>
 
-**Symmetry & periodicity:**
-- **Even:** $f(-x) = f(x)$ (symmetric about the $y$-axis, e.g. $x^2$, $\cos x$).
-- **Odd:** $f(-x) = -f(x)$ (symmetric about the origin, e.g. $x^3$, $\sin x$).
-- **Periodic:** $f(x + T) = f(x)$ for the smallest $T > 0$ (e.g. $\sin x$ has period $2\pi$).
+A **function** $f:A\to B$ is a relation in which **every** element of $A$ has **exactly one** partner in $B$.
+
+- **Domain** $A$: all inputs. **Codomain** $B$: where the outputs may be. **Range:** the outputs that really occur.
+- Range $\subseteq$ codomain.
+
+**Vertical line test:** a graph belongs to a function if every vertical line meets it at most once.
 
 > [!TIP]
-> Domain is a **checklist**: no zero denominators, non-negative even-roots, positive logs. For range, the
-> "solve for $x$" method works for rational functions ($y = \frac{ax+b}{cx+d}$), and even/odd/periodic
-> symmetry often shortcuts both domain and range.
+> A drinks machine: each button gives exactly one drink. Two buttons may give the same drink (allowed). One button with two different drinks: not a function.
+
+> [!IMPORTANT]
+> A function is given by its rule **and** its domain **and** its codomain. $x^2$ on $\mathbb R$ and $x^2$ on $[0,\infty)$ are two different functions: only the second one is one-one.
+
+</details>
 
 ---
 
-<a id="10-counting"></a>
-## 10. Equivalence relations, partitions and counting
+<a id="8-graphs"></a>
+## 8. Graphs to know by heart
 
-An **equivalence relation** on $A$ splits $A$ into disjoint **equivalence classes** whose union is $A$ (a
-**partition**). Every partition corresponds to exactly one equivalence relation, and vice versa.
+![8. Graphs to know by heart](./assets/cards/c8.webp)
 
-**Counting results** (for $n(A) = m$, $n(B) = n$):
+<details><summary>📝 Text version (copy / search, clickable links)</summary>
 
-| Quantity | Count |
+| Function | Domain | Range |
+|---|---|---|
+| $\lvert x\rvert$ | $\mathbb R$ | $[0,\infty)$ |
+| $[x]$, greatest integer $\le x$ | $\mathbb R$ | $\mathbb Z$ |
+| $\lbrace x\rbrace = x-[x]$ | $\mathbb R$ | $[0,1)$ |
+| $\operatorname{sgn}x$ | $\mathbb R$ | $\lbrace-1,0,1\rbrace$ |
+| $\frac1x$ | $x\ne0$ | $y\ne0$ |
+| $\sqrt x$ | $[0,\infty)$ | $[0,\infty)$ |
+| $a^x$ ($a>0$, $a\ne1$) | $\mathbb R$ | $(0,\infty)$ |
+| $\log_ax$ | $(0,\infty)$ | $\mathbb R$ |
+
+**Useful facts:** $x-1<[x]\le x$. For an integer $n$: $[x+n]=[x]+n$. $[x]+[-x]=0$ for integers, otherwise $-1$.
+
+$a>1$: $a^x$ and $\log_ax$ grow. $0<a<1$: they fall, so inequalities **turn round**.
+
+> [!WARNING]
+> $[-1.3] = -2$, not $-1$. And $\sqrt{x^2} = \lvert x\rvert$, not $x$.
+
+</details>
+
+---
+
+<a id="9-domain"></a>
+## 9. Finding the domain
+
+![9. Finding the domain](./assets/cards/c9.webp)
+
+<details><summary>📝 Text version (copy / search, clickable links)</summary>
+
+Go through the formula with this checklist. **All** conditions must hold: take the intersection.
+
+| You see | Condition |
 |---|---|
-| Subsets of $A$ | $2^m$ |
-| Relations from $A$ to $B$ | $2^{mn}$ |
-| Functions $A \to B$ | $n^m$ |
-| One-one functions $A \to B$ ($n \ge m$) | $n(n-1)\cdots(n-m+1) = {}^nP_m$ |
-| Onto functions (general) | by inclusion–exclusion |
+| $\frac1{g}$ | $g\ne0$ |
+| $\sqrt g$ | $g\ge0$ |
+| $\frac1{\sqrt g}$ | $g>0$ |
+| $\log_a g$ | $g>0$; base $a>0$, $a\ne1$ |
+
+**Inequalities with a quotient:** bring everything to one side, factorise, mark the zeros on a number line, and find the sign in each part (wavy curve method).
+
+> [!TIP]
+> $\sqrt{\log_{0.3}g}$: base below $1$, so $\log\ge0$ means $0<g\le1$. The lower limit $0<g$ is easily forgotten.
+
+> [!WARNING]
+> Never multiply an inequality by an expression with $x$. You do not know its sign.
+
+</details>
+
+---
+
+<a id="10-range"></a>
+## 10. Finding the range
+
+![10. Finding the range](./assets/cards/c10.webp)
+
+<details><summary>📝 Text version (copy / search, clickable links)</summary>
+
+| Kind of function | Method |
+|---|---|
+| $\dfrac{\text{linear}}{\text{linear}}$ | solve for $x$; one value is missing: $\frac ac$ |
+| $\dfrac{\text{quadratic}}{\text{quadratic}}$ | set $=y$, discriminant $\ge0$ |
+| quadratic | complete the square |
+| $\frac1{g}$, $\sqrt g$, $a^g$ | find the range of $g$ first, then go outward |
+| $x+\frac1x$ | at least $2$ for $x>0$, at most $-2$ for $x<0$ |
+| $a\sin x+b\cos x$ | $\left[-\sqrt{a^2+b^2},\ \sqrt{a^2+b^2}\right]$ |
+
+$$\boxed{y=f(x):\ \text{for which } y \text{ is there a real } x \text{ in the domain?}}$$
 
 > [!IMPORTANT]
-> The function counts are high-yield: **$n^m$ total functions** (each of $m$ inputs has $n$ choices), and
-> **${}^nP_m$ injective functions** (choose distinct images in order). Equivalence classes **partition** the
-> set — this links relations to counting and to modular arithmetic.
+> In the discriminant method check two things at the end: the value of $y$ that makes the equation **linear**, and common factors of numerator and denominator.
+
+</details>
+
+---
+
+<a id="11-types"></a>
+## 11. One-one, onto and counting functions
+
+![11. One-one, onto and counting functions](./assets/cards/c11.webp)
+
+<details><summary>📝 Text version (copy / search, clickable links)</summary>
+
+- **One-one (injective):** different inputs → different outputs. Test: $f(p)=f(q)\Rightarrow p=q$. Graph: each **horizontal** line meets it at most once.
+- **Onto (surjective):** range = codomain.
+- **Bijective:** both. Then every element has exactly one partner.
+
+**Counting** for $n(A)=m$, $n(B)=n$:
+
+| What | Number |
+|---|---|
+| all functions | $n^m$ |
+| one-one ($m\le n$) | $n(n-1)\cdots(n-m+1)$ |
+| onto ($m\ge n$) | $n^m-\binom n1(n-1)^m+\binom n2(n-2)^m-\cdots$ |
+| bijective ($m=n$) | $n!$ |
+| reflexive relations on $m$ elements | $2^{m^2-m}$ |
+| symmetric relations | $2^{m(m+1)/2}$ |
+| equivalence relations for $m=1,2,3,4,5$ | $1,2,5,15,52$ |
+
+> [!TIP]
+> $n^m$: the **inputs** choose, so their number is the exponent. "Output to the power of input."
+
+</details>
+
+---
+
+<a id="12-inverse"></a>
+## 12. Composition and inverse
+
+![12. Composition and inverse](./assets/cards/c12.webp)
+
+<details><summary>📝 Text version (copy / search, clickable links)</summary>
+
+$(g\circ f)(x) = g(f(x))$: first $f$, then $g$. In general $g\circ f\ne f\circ g$.
+
+**Inverse** $f^{-1}$ exists only if $f$ is **bijective**.
+
+1. Write $y=f(x)$.
+2. Solve for $x$.
+3. Exchange the letters.
+4. Domain of $f^{-1}$ = range of $f$.
+
+$$\boxed{(g\circ f)^{-1} = f^{-1}\circ g^{-1}}$$
+
+First socks, then shoes. Undo: first the shoes, then the socks.
+
+- The graphs of $f$ and $f^{-1}$ are mirror images in the line $y=x$.
+- If $g\circ f$ is one-one, then $f$ is one-one. If $g\circ f$ is onto, then $g$ is onto.
+
+> [!WARNING]
+> $f^{-1}(x)$ is not $\dfrac1{f(x)}$.
+
+> [!NOTE]
+> Points where $f$ and $f^{-1}$ meet need not lie on $y=x$. For $f(x)=1-x$ the two graphs are the same line. If $f$ is **growing**, all of them lie on $y=x$.
+
+</details>
+
+---
+
+<a id="13-symmetry"></a>
+## 13. Even, odd, periodic, and equations with f
+
+![13. Even, odd, periodic, and equations with f](./assets/cards/c13.webp)
+
+<details><summary>📝 Text version (copy / search, clickable links)</summary>
+
+| | Test | Graph | Examples |
+|---|---|---|---|
+| even | $f(-x)=f(x)$ | mirror in the $y$-axis | $x^2$, $\cos x$ |
+| odd | $f(-x)=-f(x)$ | half turn about the origin | $x^3$, $\sin x$ |
+
+Every function on a symmetric domain is the sum of an even and an odd one: $f(x)=\dfrac{f(x)+f(-x)}2+\dfrac{f(x)-f(-x)}2$.
+
+**Period:** the smallest $T>0$ with $f(x+T)=f(x)$. If $f(x)$ has period $T$, then $f(kx)$ has period $\dfrac T{\lvert k\rvert}$. For a sum: the LCM is **a** period; check for a smaller one.
+
+**Equations with an unknown** $f$: put in clever values: $x=0$, $x=1$, $\frac1x$, $1-x$, $-x$.
+
+| Equation (for "nice" functions) | Solution |
+|---|---|
+| $f(x+y)=f(x)+f(y)$ | $f(x)=kx$ |
+| $f(x+y)=f(x)f(y)$ | $f(x)=a^x$ (or $0$) |
+| $f(xy)=f(x)+f(y)$, $x,y>0$ | $f(x)=k\log x$ |
+
+> [!TIP]
+> $f(x)=\dfrac{a^x}{a^x+\sqrt a}$ always gives $f(x)+f(1-x)=1$. Long sums become pairs.
+
+</details>
+
+---
+
+<a id="14-go-deeper"></a>
+## 14. 🔭 Go deeper: which problem trains which idea
+
+| Idea | Start here | Then this | Go deeper |
+|---|---|---|---|
+| Sets and subsets | [B1](./02-solved-numericals.md#b1), [B2](./02-solved-numericals.md#b2) | [M3](./02-solved-numericals.md#m3) | [A12](./02-solved-numericals.md#a12), [P37](./03-practice.md#p37) |
+| Venn and counting | [B4](./02-solved-numericals.md#b4) | [M1](./02-solved-numericals.md#m1), [M2](./02-solved-numericals.md#m2) | [A1](./02-solved-numericals.md#a1), [P44](./03-practice.md#p44) |
+| Relations | [B8](./02-solved-numericals.md#b8) | [M9](./02-solved-numericals.md#m9), [M10](./02-solved-numericals.md#m10) | [A2](./02-solved-numericals.md#a2), [A13](./02-solved-numericals.md#a13) |
+| Domain | [B11](./02-solved-numericals.md#b11) | [M4](./02-solved-numericals.md#m4), [M5](./02-solved-numericals.md#m5) | [A4](./02-solved-numericals.md#a4), [P33](./03-practice.md#p33) |
+| Range | [B12](./02-solved-numericals.md#b12) | [M6](./02-solved-numericals.md#m6), [M7](./02-solved-numericals.md#m7) | [A14](./02-solved-numericals.md#a14), [P45](./03-practice.md#p45) |
+| One-one and onto | [B9](./02-solved-numericals.md#b9) | [M11](./02-solved-numericals.md#m11), [M13](./02-solved-numericals.md#m13) | [A3](./02-solved-numericals.md#a3), [A7](./02-solved-numericals.md#a7) |
+| Composition and inverse | [B14](./02-solved-numericals.md#b14) | [M12](./02-solved-numericals.md#m12), [P27](./03-practice.md#p27) | [A9](./02-solved-numericals.md#a9), [A15](./02-solved-numericals.md#a15) |
+| $[x]$ and $\lbrace x\rbrace$ | [B13](./02-solved-numericals.md#b13) | [M14](./02-solved-numericals.md#m14) | [A10](./02-solved-numericals.md#a10), [P41](./03-practice.md#p41) |
+| Period, even, odd | [B15](./02-solved-numericals.md#b15) | [M15](./02-solved-numericals.md#m15) | [P39](./03-practice.md#p39) |
+| Equations with $f$ | [P28](./03-practice.md#p28) | [P36](./03-practice.md#p36) | [A6](./02-solved-numericals.md#a6), [A11](./02-solved-numericals.md#a11) |
 
 ---
 
 ## ✅ One-line summary
 
-> A **set** is a collection; operations ($\cup, \cap, -, '$) obey De Morgan's laws, and counting uses
-> inclusion–exclusion. A **relation** is a subset of $A\times B$; the reflexive + symmetric + transitive
-> ones are **equivalence relations** (they partition the set). A **function** maps each input to exactly one
-> output; it is **one-one / onto / bijective**, invertible iff bijective, and its **domain** is a checklist
-> (no zero denominators, non-negative even roots, positive logs). Key counts: $2^m$ subsets, $n^m$ functions,
-> ${}^nP_m$ injections.
+![The whole chapter in one box](./assets/cards/c15.webp)
+
+> A set is a clear collection, a relation is a set of pairs, and a function is a relation with exactly one output for every input. Count with inclusion–exclusion. Equivalence relations cut a set into classes. For the domain ask what is allowed, for the range ask which values are reached. Only a one-one and onto function can be undone.
 
 **Next:** [Solved Numericals →](./02-solved-numericals.md)

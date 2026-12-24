@@ -6,7 +6,7 @@ by copying [`/templates/TOPIC_TEMPLATE/`](../../templates/TOPIC_TEMPLATE/).
 
 | # | Chapter | Status |
 |---|---|---|
-| 01 | [Sets, Relations & Functions](./01-sets-relations-functions/) | ✅ built |
+| 01 | [Sets, Relations & Functions](./01-sets-relations-functions/) | ✅ built · ⭐ new standard |
 | 02 | Complex Numbers & Quadratic Equations — [*Complex Numbers*](./02-complex-numbers/) + [*Quadratic Equations*](./02-quadratic-equations/) | ✅ built (both halves) |
 | 03 | [Sequences & Series](./03-sequences-series/) | ✅ built |
 | 04 | Permutations & Combinations | ⬜ planned |
@@ -26,14 +26,13 @@ by copying [`/templates/TOPIC_TEMPLATE/`](../../templates/TOPIC_TEMPLATE/).
 
 ## Built-chapter detail
 
-### 01 — Sets, Relations & Functions ✅
-Covers **sets & operations, inclusion–exclusion, relations & equivalence, functions, domain/range, and
-composition/inverse**. Concepts (10 sections: 7 core + a 3-section Advanced cluster — composition & inverse,
-domain/range & even/odd/periodic, equivalence relations & counting; LaTeX + 3 SVGs: concept map, Venn
-diagrams, function mapping) · 35 solved numericals (10/15/10, with strategy steps) · 35 practice problems
-(approach-hints + collapsible solutions) · deep-dive · formula recap · notes entry point (`notes/notes.md`)
-· "JEE Questions by Me" log. Google Drive source material filed in `notes/scans/`: the formula sheet
-(rendered PNG + vector PDF).
+### 01 — Sets, Relations & Functions ✅ (reworked 2026-12-24, new standard)
+Same standard as the reworked Physics and Chemistry chapters. Concepts (14 sections: 10 core, from sets to domain and range, +
+Advanced on one-one, onto and counting functions, composition and inverse, even, odd, periodic functions and equations with f, with a
+**Go deeper** map) · **45 solved** (15/15/15) · **45 practice** (15/15/15, hints + solutions) · deep dive (10 sections, including how
+astronomers use sets and functions) · one-page printable formula sheet. Answers were checked with a program. All shown as
+handwritten-style colour cards with a text version under each card, plus printable PDFs in `assets/`. The graph poster and the old
+formula sheet are linked from `notes/README.md` (Google Drive). Own handwritten pages go in `notes/my-pages/`.
 
 ### 02 — Complex Numbers ✅
 Covers **the imaginary unit & algebra, conjugate/modulus, Argand plane & polar form, De Moivre's theorem,

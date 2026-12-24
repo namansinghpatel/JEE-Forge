@@ -1,37 +1,37 @@
-# Notes — Sets, Relations & Functions
+# Notes — Sets, Relations and Functions
 
-Your personal notes for this topic. Three kinds live here:
+## ✍️ My notes
 
-- **[notes.md](./notes.md)** — the **entry point**: a plain-English quick summary of the
-  whole topic plus your running "what I learned" and "doubts" lists. Start here.
-- **Typed notes** — dated markdown files you (or Claude) write, e.g. `2026-11-21-functions-doubts.md`.
-- **Scanned notes** — drop a photo/scan of a handwritten note into [`scans/`](./scans/), then ask Claude to rewrite it into a clean, formatted, dated markdown note here. The original scan stays in `scans/` and is linked from the rewritten note.
+- **[notes.md](./notes.md)** — my summary, takeaways and doubts. **Start here.**
+- **My handwritten pages** — scroll down, they open right here.
 
-## Index
+<!-- MY-PAGES: one line per photo, newest last. Example:
+### 2026-12-24 · Domain and range
+![Domain and range](./my-pages/2026-12-24-domain-range-01.jpg)
+-->
 
-| Date | Note | Type |
+_No pages yet._ To add one: put the photo in `my-pages/`, named like `2026-12-24-domain-range-01.jpg`, and ask Claude to add it here.
+
+---
+
+## ⚠️ Small corrections for the graph poster
+
+The poster "Functions – 20 important types" is good. Please correct these points on your copy:
+
+| Number | It shows | Correct |
 |---|---|---|
-| 2026-11-20 | [notes.md](./notes.md) — topic quick summary + takeaways | entry point |
-| — | *(add dated notes as you study…)* | — |
+| 7, signum | filled dots at the ends of the two lines | at $x=0$ both lines end in **open** circles; only the point $(0,0)$ is filled |
+| 8, greatest integer | the lowest and the highest step have two filled dots | every step: **filled** on the left, **open** on the right |
+| 9, fractional part | upright lines from $1$ down to $0$ | there are no upright lines. The graph **jumps** |
+| 13 and 14 | one growing curve | true for $a>1$. For $0<a<1$ both curves **fall** |
 
 ---
 
-### How to add a note
+## 📎 Material (Google Drive)
 
-**Typed:** create a file `YYYY-MM-DD-short-title.md`, write your note, add a row to the table above.
+Sign in with the Google account these files are shared with.
 
-**From a scan:**
-1. Save the image/PDF into `scans/` (any name).
-2. Tell Claude: *"revise my scanned note in notes/scans/<file> for Sets, Relations & Functions."*
-3. Claude produces `YYYY-MM-DD-<title>.md` here — cleaned up, with callouts, boxed formulas, and a link back to the scan — and adds it to the index.
-
----
-
-### Source files in `scans/`
-
-| File | What it is |
+| What | Open |
 |---|---|
-| `Class_11_MT_Sets_Relations_Functions_Formula.png` | Formula sheet (rendered image of the vector sheet) |
-| `class_11_math_ch01_formula-sheet.pdf` | Formula sheet — vector PDF original |
-
-> A full chapter notes PDF is not in Google Drive yet (the Class 11 Maths Notes folders are currently empty except Statistics). Drop one into `scans/` whenever you have it.
+| Poster: graphs of 20 functions | [Open in Drive](https://drive.google.com/file/d/1ReP5hUypINGMBLHs2MfY3pSDz1uPK-my/view) |
+| Old one-page formula sheet | [Open in Drive](https://drive.google.com/file/d/1mgHPARXpkMp2fx5Deewq_j95uakFmJDZ/view) |

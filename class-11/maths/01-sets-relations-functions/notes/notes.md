@@ -3,33 +3,20 @@
 > **Entry point for this topic.** A short, plain-English summary of the big ideas, plus space for
 > your own takeaways. Edit freely; ask Claude to extend it as your son learns more.
 
-_Last updated: 2026-11-20_
+_Last updated: 2026-12-24_
 
 ---
 
 ## 🎯 Quick summary (the whole topic in a nutshell)
 
-This chapter is the **language of mathematics** — sets, relations and functions are the vocabulary every
-later topic is written in (domains in calculus, mappings in algebra, equivalence in number theory).
+1. **Sets:** $2^n$ subsets. Count with $n(A\cup B)=n(A)+n(B)-n(A\cap B)$. Fill Venn diagrams from the middle.
+2. **Relation:** any set of pairs. Reflexive + symmetric + transitive = **equivalence**: it cuts the set into classes.
+3. **Function:** every input has exactly one output.
+4. **Domain:** denominator $\ne0$, root $\ge0$, logarithm $>0$. Take the intersection.
+5. **Range:** solve $y=f(x)$ for $x$; for quadratics $D\ge0$. Look for common factors first.
+6. **Inverse:** only for one-one and onto functions. $(g\circ f)^{-1}=f^{-1}\circ g^{-1}$.
 
-**The seven things to really understand:**
-
-1. **Sets & operations:** union, intersection, difference, complement; **De Morgan's laws**. A set of $n$
-   elements has $2^n$ subsets.
-2. **Inclusion–exclusion:** $n(A\cup B) = n(A)+n(B)-n(A\cap B)$ — the tool for every "both/neither/exactly
-   one" survey problem (draw a Venn diagram).
-3. **Relations:** a relation is a subset of $A\times B$. On a set, check **reflexive, symmetric,
-   transitive**; all three = **equivalence relation** (it partitions the set).
-4. **Functions:** each input maps to exactly one output. Know **domain, codomain, range** (range ⊆
-   codomain).
-5. **Types:** one-one (injective), onto (surjective), bijective (both → invertible), many-one, into.
-6. **Composition & inverse:** $(g\circ f)(x) = g(f(x))$ (not commutative); inverse exists **iff bijective**,
-   with $(g\circ f)^{-1} = f^{-1}\circ g^{-1}$.
-7. **Domain is a checklist:** no zero denominators, non-negative even roots, positive logs — then intersect.
-
-**The master trick (advanced):** the **counting formulas** — $2^m$ subsets, $2^{mn}$ relations, $n^m$
-functions, ${}^nP_m$ injective functions — and the **discriminant method** for finding a rational
-function's range. Equivalence relations **partition** a set into classes (the bridge to modular arithmetic).
+Full theory: [Concepts](../01-concepts.md) · one page: [Formula Sheet](../05-formula-recap.md) · coaching notes and their mistakes: [README](./README.md)
 
 ---
 
