@@ -4,6 +4,8 @@
 > **Prerequisites:** gas law and internal energy (Chapter 11, sections 2 and 7), heat (Chapter 9), areas under curves
 > **JEE weightage:** Very high: one or two questions in every JEE Main paper, and a regular in Advanced (cycles and efficiency).
 
+> 🌱 **New to this chapter? Start with [Learn It Step by Step](./00-learn.md).** This page is for revision.
+
 > 🖨️ **Print it in colour:** [concepts.pdf](./assets/concepts.pdf)
 
 ## 📑 Index
