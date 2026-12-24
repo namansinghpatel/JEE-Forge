@@ -1,152 +1,241 @@
 # Kinematics — Deep Dive
 
-> The methods that make kinematics fast: reading graphs as calculus, the three "which relation do I
-> use" cases for non-uniform acceleration, projectiles as vectors, and the frame-switching trick for
-> relative motion. Read once you're comfortable with the [Concepts](./01-concepts.md).
+> The habits that make kinematics fast and safe. Read after the [Concepts](./01-concepts.md).
 
-<!-- RENDERING: inside math use \cdot (not ·), \perp as plain words, \to for arrows. g = 10 m/s². -->
-
----
+> 🖨️ **Print it in colour:** [deep-dive.pdf](./assets/deep-dive.pdf)
 
 ## 📑 Index
 
 1. [Graphs are calculus in disguise](#1-graphs-are-calculus)
-2. [Non-uniform acceleration: the decision table](#2-non-uniform-acceleration)
-3. [Projectiles as vectors](#3-projectiles-as-vectors)
-4. [Radius of curvature anywhere on a path](#4-radius-of-curvature)
-5. [Relative motion: switch frames and win](#5-relative-motion)
-6. [River and rain, systematically](#6-river-and-rain)
-7. [Exam traps checklist](#7-exam-traps)
+2. [Which equation should I use?](#2-which-equation)
+3. [Drag: finite distance, endless time](#3-drag)
+4. [Projectiles as vectors](#4-projectiles-as-vectors)
+5. [Two times, two angles: hidden symmetry](#5-symmetry)
+6. [Sit on one body](#6-frames)
+7. [River: what exactly is being asked?](#7-river)
+8. [Check your answer in ten seconds](#8-checks)
+9. [Exam traps checklist](#9-exam-traps)
 
-Related: [Concepts](./01-concepts.md) · [Formula Recap](./05-formula-recap.md)
+Related: [Concepts](./01-concepts.md) · [Solved Numericals](./02-solved-numericals.md) · [Formula Sheet](./05-formula-recap.md)
 
 ---
 
 <a id="1-graphs-are-calculus"></a>
 ## 1. Graphs are calculus in disguise
 
-Every graph relationship in kinematics is a derivative (slope) or an integral (area):
+![1. Graphs are calculus in disguise](./assets/cards/d1.webp)
 
-$$v = \frac{dx}{dt}\ (\text{slope of } x\text{–}t), \qquad a = \frac{dv}{dt}\ (\text{slope of } v\text{–}t)$$
-$$\Delta x = \int v\,dt\ (\text{area under } v\text{–}t), \qquad \Delta v = \int a\,dt\ (\text{area under } a\text{–}t)$$
+<details><summary>📝 Text version (copy / search, clickable links)</summary>
+
+Going **down** the list $x \to v \to a$, take the slope. Going **up**, take the area.
+$$v = \frac{dx}{dt},\quad a = \frac{dv}{dt} \qquad\qquad \Delta x = \int v\ dt,\quad \Delta v = \int a\ dt$$
+
+- The area of $a$–$t$ gives only the **change** in velocity. You still need the starting velocity.
+- A $v$–$t$ graph with a sharp corner has a sudden change in $a$. The $x$–$t$ graph stays smooth there.
+- For "start from rest, stop at rest" problems, draw the $v$–$t$ triangle or trapezium. The area is the distance.
 
 > [!TIP]
-> Fast reads that win marks:
-> - A **straight** $x$–$t$ line = constant velocity; a **curved** one = acceleration (concave up → speeding up in $+x$).
-> - On a $v$–$t$ graph, **area below the time axis is negative displacement** — so "distance" needs the areas added as positive, while "displacement" keeps the signs.
-> - The point where a $v$–$t$ curve **crosses zero** is where the body reverses — split distance calculations there.
+> Start and stop with acceleration $\alpha$ and retardation $\beta$ in total time $T$, never at constant speed: $\thickspace v_{max} = \dfrac{\alpha\beta T}{\alpha+\beta}$, distance $= \tfrac12v_{max}T$. The triangle gives this in two lines.
+
+</details>
 
 ---
 
-<a id="2-non-uniform-acceleration"></a>
-## 2. Non-uniform acceleration: the decision table
+<a id="2-which-equation"></a>
+## 2. Which equation should I use?
 
-When $a$ isn't constant, pick the relation by **what the acceleration depends on**:
+![2. Which equation should I use?](./assets/cards/d2.webp)
 
-| $a$ given as… | Start from | Separate as | Integrate to get |
-|---|---|---|---|
-| $a = f(t)$ | $a = \dfrac{dv}{dt}$ | $dv = f(t)\,dt$ | $v(t)$, then $x(t)$ |
-| $a = f(x)$ | $a = v\dfrac{dv}{dx}$ | $v\,dv = f(x)\,dx$ | $v(x)$ |
-| $a = f(v)$ | $a = \dfrac{dv}{dt}$ or $v\dfrac{dv}{dx}$ | $\dfrac{dv}{f(v)} = dt$ or $\dfrac{v\,dv}{f(v)} = dx$ | $v(t)$ or $v(x)$ |
+<details><summary>📝 Text version (copy / search, clickable links)</summary>
+
+**Constant acceleration.** List $u, v, a, s, t$. You know three of them, you want a fourth. Use the equation that leaves out the fifth.
+
+| Missing | Equation |
+|---|---|
+| $s$ | $v = u+at$ |
+| $v$ | $s = ut+\tfrac12at^2$ |
+| $t$ | $v^2 = u^2+2as$ |
+| $a$ | $s = \tfrac12(u+v)t$ |
+| $u$ | $s = vt-\tfrac12at^2$ |
+
+**Varying acceleration.** Look at what $a$ depends on and what is asked:
+
+- time asked → $a = \dfrac{dv}{dt}$
+- distance asked → $a = v\dfrac{dv}{dx}$
 
 > [!IMPORTANT]
-> The relation $a = v\dfrac{dv}{dx}$ (from $\dfrac{dv}{dt} = \dfrac{dv}{dx}\dfrac{dx}{dt}$) is the one
-> students forget — it's the *only* clean route when acceleration depends on position. Carry definite
-> limits (initial → final) instead of chasing an integration constant.
+> If you are given $x$ as a function of $t$, **differentiate**. If you are given $a$, **integrate** and use the starting values. If $v$ is given as a function of $x$, then $a = v\dfrac{dv}{dx}$ at once.
 
-**Worked idea — drag $a = -kv$:** $\dfrac{dv}{v} = -k\,dt \Rightarrow v = v_0 e^{-kt}$ (exponential
-decay, never quite zero in time). For stopping *distance*, use $v\,dv/dx = -kv \Rightarrow dv = -k\,dx$,
-giving a **finite** distance $x = v_0/k$ — a classic "it stops in finite distance but infinite time."
+</details>
 
 ---
 
-<a id="3-projectiles-as-vectors"></a>
-## 3. Projectiles as vectors
+<a id="3-drag"></a>
+## 3. Drag: finite distance, endless time
 
-Write the whole motion as two independent 1D motions, then recombine:
-$$\vec{r}(t) = (u\cos\theta)\,t\,\hat{i} + \left(u\sin\theta\,t - \tfrac12 g t^2\right)\hat{j}$$
-$$\vec{v}(t) = u\cos\theta\,\hat{i} + (u\sin\theta - gt)\,\hat{j}$$
+![3. Drag: finite distance, endless time](./assets/cards/d3.webp)
 
-- **Speed at time $t$:** $|\vec v| = \sqrt{(u\cos\theta)^2 + (u\sin\theta - gt)^2}$.
-- **Direction:** $\tan\phi = \dfrac{u\sin\theta - gt}{u\cos\theta}$ (angle of velocity with horizontal; negative while descending).
-- **Trajectory (eliminate $t$):** $y = x\tan\theta - \dfrac{g x^2}{2u^2\cos^2\theta}$ — a downward parabola. The $x^2$ coefficient fixes how "tight" it is.
+<details><summary>📝 Text version (copy / search, clickable links)</summary>
+
+A boat with its engine off has $a = -kv$.
+$$\frac{dv}{dt} = -kv \ \Rightarrow\ v = ue^{-kt} \qquad\qquad v\frac{dv}{dx} = -kv \ \Rightarrow\ v = u-kx$$
+
+It never quite stops, but it never goes beyond $\dfrac uk$ either.
+
+With $a = -kv^2$ it is the other way round: $v = ue^{-kx}$, so without other forces it has **no** limit on distance.
+
+**Falling with drag.** The body speeds up until drag balances gravity. Then $a = 0$ and it falls at its **terminal speed**. A ball thrown up and falling back with drag:
+
+- goes less high than $\dfrac{u^2}{2g}$,
+- returns **slower** than it was thrown,
+- takes **longer to come down** than to go up.
+
+> [!TIP]
+> The last point needs no calculation. At each height it is slower coming down than going up, because drag keeps taking energy away.
+
+</details>
+
+---
+
+<a id="4-projectiles-as-vectors"></a>
+## 4. Projectiles as vectors
+
+![4. Projectiles as vectors](./assets/cards/d4.webp)
+
+<details><summary>📝 Text version (copy / search, clickable links)</summary>
+
+$$\vec v = \vec u+\vec gt \qquad \vec r = \vec ut+\tfrac12\vec gt^2$$
+
+Without gravity the ball would be at $\vec ut$ on the straight line of throw. Gravity just drops it by $\tfrac12gt^2$ below that point.
+
+- **Change in velocity** in any time $t$ is $gt$, straight down. It does not depend on the angle.
+- **Velocity perpendicular to the launch velocity:** $\vec u\cdot\vec v = 0$ gives $t = \dfrac{u}{g\sin\theta}$. This happens before landing only if $\theta > 45°$.
+- **Aim at a target that is dropped at the same moment:** both fall $\tfrac12gt^2$ below their gravity-free positions, so you hit it whatever the speed, if it has not reached the ground.
+- **All points you can hit** with speed $u$ lie under the curve $y = \dfrac{u^2}{2g}-\dfrac{gx^2}{2u^2}$.
 
 > [!NOTE]
-> Because horizontal velocity is constant, two projectiles launched with the **same horizontal
-> component** stay vertically above/below each other for all time. And the velocity vector is tangent
-> to the path — its perpendicular component of $g$ is what curves the trajectory (Section 4).
+> The least-speed formula $u^2 = g\left(y+\sqrt{x^2+y^2}\right)$ says exactly that the target lies on this curve.
+
+</details>
 
 ---
 
-<a id="4-radius-of-curvature"></a>
-## 4. Radius of curvature anywhere on a path
+<a id="5-symmetry"></a>
+## 5. Two times, two angles: hidden symmetry
 
-At any instant a curved path has an instantaneous circle of radius $r$. The component of acceleration
-**perpendicular to the velocity** is the centripetal acceleration of that circle:
-$$a_\perp = \frac{v^2}{r} \quad\Rightarrow\quad \boxed{r = \frac{v^2}{a_\perp}}$$
+![5. Two times, two angles: hidden symmetry](./assets/cards/d5.webp)
 
-For a projectile, the only acceleration is $g$ (down), so $a_\perp = g\cos\phi$ where $\phi$ is the
-velocity's angle with the horizontal.
-- **At the top** of a ground-to-ground projectile: $\phi = 0$, $v = u\cos\theta$, so $r = \dfrac{u^2\cos^2\theta}{g}$.
-- **At launch:** $\phi = \theta$, $v = u$, so $r = \dfrac{u^2}{g\cos\theta}$.
+<details><summary>📝 Text version (copy / search, clickable links)</summary>
+
+**Same height at $t_1$ and $t_2$** (same launch). The top is midway in time:
+$$u\sin\theta = \tfrac12g(t_1+t_2) \qquad h = \tfrac12gt_1t_2$$
+
+**Same range at $\theta$ and $90°-\theta$** (same speed):
+$$T_1T_2 = \frac{2R}{g} \qquad H_1H_2 = \frac{R^2}{16} \qquad H_1+H_2 = \frac{u^2}{2g}$$
+
+**Tower.** Thrown up with $u$ it lands after $t_1$. Thrown down with $u$ it lands after $t_2$. Dropped, it takes $\sqrt{t_1t_2}$.
 
 > [!TIP]
-> Decompose acceleration into **tangential** ($a_\parallel$, changes speed) and **normal**
-> ($a_\perp$, changes direction). Only $a_\perp$ enters the radius of curvature. This split is the
-> bridge from kinematics to circular motion.
+> When a problem gives **two times** or **two angles**, look for the quadratic behind them. Its sum and product of roots give the answer without solving it.
+
+</details>
 
 ---
 
-<a id="5-relative-motion"></a>
-## 5. Relative motion: switch frames and win
+<a id="6-frames"></a>
+## 6. Sit on one body
 
-The one idea: to analyse A relative to B, **sit on B**. In B's frame, B is at rest and A moves with
-$$\vec v_{AB} = \vec v_A - \vec v_B.$$
+![6. Sit on one body](./assets/cards/d6.webp)
 
-This turns "two bodies both moving" into "one fixed point and one body moving in a straight line,"
-so **minimum-distance, collision, and interception problems become geometry:**
-- **Closest approach** = perpendicular distance from the fixed body to the relative-velocity line:
-  $d_{\min} = \dfrac{|\vec r_0 \times \vec v_{AB}|}{|\vec v_{AB}|}$, reached at
-  $t = -\dfrac{\vec r_0 \cdot \vec v_{AB}}{|\vec v_{AB}|^2}$ (with $\vec r_0$ the initial separation).
-- **They collide** iff $\vec r_0$ is antiparallel to $\vec v_{AB}$ (relative velocity points straight at the body).
+<details><summary>📝 Text version (copy / search, clickable links)</summary>
+
+Two moving bodies are hard. One body and one fixed point are easy.
+
+1. Choose the body to sit on, say B.
+2. Subtract B's velocity **and** acceleration from the other body.
+3. Solve the simple problem that is left.
+
+| Problem | What you see from B |
+|---|---|
+| Two projectiles in the air | a straight line at constant velocity |
+| Bolt falling in a rising lift ($a$ up) | free fall with $g+a$, starting from rest |
+| Runner chasing a bus that starts from rest | starts at $u$, retardation $a$. Catches it if $u^2 \ge 2ad$ |
+| Two ships | a straight line. Drop a perpendicular on it |
+
+> [!WARNING]
+> Lengths, times and "do they meet" are the same in both frames. Speeds and distances travelled are **not**. Go back to the ground for those.
+
+</details>
+
+---
+
+<a id="7-river"></a>
+## 7. River: what exactly is being asked?
+
+![7. River: what exactly is being asked?](./assets/cards/d7.webp)
+
+<details><summary>📝 Text version (copy / search, clickable links)</summary>
+
+Only the part of the boat's velocity **across** the stream decides the time. The stream never helps or delays the crossing.
+
+Let the heading be $\theta$ upstream of straight across:
+$$t = \frac{d}{v_b\cos\theta} \qquad \text{drift} = (v_r-v_b\sin\theta)\ t$$
+
+- **Least time:** $\cos\theta = 1$. Accept the drift.
+- **Zero drift:** $v_b\sin\theta = v_r$. Possible only if $v_b > v_r$.
+- **Least drift when $v_b < v_r$:** the ground velocity must be **perpendicular to the heading**, so $\sin\theta = \dfrac{v_b}{v_r}$.
 
 > [!IMPORTANT]
-> If the frame-switch gives a $t < 0$ for closest approach, the bodies are already separating — the
-> minimum distance is the *current* separation. Always check the sign of $t$.
+> "Reach the opposite bank fastest" and "reach the point exactly opposite" are different questions with different headings.
+
+> [!NOTE]
+> An aeroplane in a wind is the same problem. Replace the stream by the wind.
+
+</details>
 
 ---
 
-<a id="6-river-and-rain"></a>
-## 6. River and rain, systematically
+<a id="8-checks"></a>
+## 8. Check your answer in ten seconds
 
-**River crossing — know which question is being asked:**
+![8. Check your answer in ten seconds](./assets/cards/d8.webp)
 
-| Goal | Heading | Crossing time | Drift |
-|---|---|---|---|
-| Minimum **time** | straight across (perpendicular) | $d/v_b$ | $v_r \cdot d/v_b$ |
-| Minimum **path** (zero drift) | upstream, $\sin\theta = v_r/v_b$ | $d/\sqrt{v_b^2 - v_r^2}$ | $0$ |
+<details><summary>📝 Text version (copy / search, clickable links)</summary>
 
-(Zero-drift crossing is only possible if $v_b > v_r$.)
+- **Units.** A range must come out in metres: $\dfrac{u^2}{g}$ ✓, $\dfrac ug$ ✗.
+- **Special angle.** A slope formula must become the level-ground formula at $\alpha = 0$.
+- **Extreme values.** No stream ($v_r = 0$) must give no drift. No drag ($k \to 0$) must give $\dfrac{u^2}{2g}$.
+- **Sign.** A negative time means "before you started the clock". A negative velocity means "the other way".
+- **Size.** A thrown ball at $20$ m/s cannot go farther than $40$ m on level ground.
 
-**Rain:** the apparent rain velocity is $\vec v_{\text{rain, man}} = \vec v_{\text{rain}} - \vec v_{\text{man}}$;
-tilt the umbrella along it. If rain is vertical ($v_r$) and you move horizontally ($v_m$), the tilt
-from vertical is $\tan^{-1}(v_m/v_r)$ and the apparent speed is $\sqrt{v_r^2 + v_m^2}$.
+> [!TIP]
+> Do the special-angle check on every formula you are not sure of. It catches most wrong memories, including wrong formulas printed in books and on posters.
 
-> [!WARNING]
-> "Shortest time" and "shortest path" are **different** crossings with different headings — mixing
-> them up is the single most common river-boat error. Decide which the question wants *before* drawing.
+</details>
 
 ---
 
-<a id="7-exam-traps"></a>
-## 7. Exam traps checklist
+<a id="9-exam-traps"></a>
+## 9. Exam traps checklist
+
+![9. Exam traps checklist](./assets/cards/d9.webp)
+
+<details><summary>📝 Text version (copy / search, clickable links)</summary>
 
 > [!WARNING]
-> - **Distance vs displacement** (and speed vs velocity): watch for direction reversals.
-> - **Constant-$a$ equations misused** when $a$ varies — switch to calculus.
-> - **$s$ in $v^2 = u^2 + 2as$ is displacement**, not path length; split at the turning point if the body reverses.
-> - **Sign convention:** choose $+$ direction once; give $u, v, a, s$ their signs consistently.
-> - **Projectile:** range is max at $45°$; complementary angles share a range; horizontal velocity is constant.
-> - **"$n$th second" distance** uses $s_n = u + \tfrac a2(2n-1)$, not the full $s=ut+\tfrac12at^2$.
-> - **Relative motion:** subtract vectors; check the sign of the closest-approach time.
-> - **$g$ value:** confirm whether the problem wants $9.8$ or $10\ \mathrm{m/s^2}$.
+> - **Distance or displacement?** Look for a point where $v = 0$.
+> - **Negative acceleration** is not always slowing down. Compare the signs of $v$ and $a$.
+> - **Average velocity $= \dfrac{u+v}{2}$** only for constant acceleration.
+> - **Is the acceleration constant?** If it depends on $t$, $x$ or $v$, use calculus.
+> - **At the top** of a projectile's path the speed is $u\cos\theta$, not zero, and $a = g$.
+> - **$T$, $H$, $R$ formulas** only for landing at the launch level.
+> - **Slope angle:** is $\theta$ measured from the horizontal or from the slope?
+> - **Released from a moving body:** it keeps the velocity of that body.
+> - **Rope pulling a boat:** $\dfrac{u}{\cos\theta}$, not $u\cos\theta$.
+> - **Read the value of $g$** given in the question.
+
+</details>
+
+---
+
+**Back to:** [Concepts](./01-concepts.md) · [Practice](./03-practice.md)

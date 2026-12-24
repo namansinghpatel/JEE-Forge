@@ -7,7 +7,7 @@ by copying [`/templates/TOPIC_TEMPLATE/`](../../templates/TOPIC_TEMPLATE/).
 | # | Chapter | Status |
 |---|---|---|
 | 01 | [Units & Measurements](./01-units-measurements/) | ✅ built |
-| 02 | [Kinematics](./02-kinematics/) | ✅ built |
+| 02 | [Kinematics](./02-kinematics/) | ✅ built · ⭐ new standard |
 | 03 | [Laws of Motion](./03-laws-of-motion/) | ✅ built · ⭐ new standard |
 | 04 | [Work, Energy & Power](./04-work-energy-power/) | ✅ built · ⭐ new standard |
 | 05 | [System of Particles & Rotational Motion](./05-rotational-motion/) | ✅ built |
@@ -38,13 +38,13 @@ discipline, limitations, a memorise-these dimensional-formula table) · formula 
 formula/revision sheets (fundamental & derived quantities poster, unit-&-dimension master-formula sheet, 50-point
 rapid-revision sheet) and the full chapter notes PDF.
 
-### 02 — Kinematics ✅
-Covers all parts: **rectilinear motion, projectile motion, relative velocity**. Concepts (10 sections:
-7 core + a 3-section Advanced cluster — calculus of non-uniform acceleration, projectile on an incline /
-radius of curvature, relative-motion closest approach & river/rain; LaTeX + 4 SVGs: concept map,
-motion graphs, projectile, relative velocity) · 35 solved numericals (10/15/10, with strategy steps) ·
-35 practice problems (approach-hints + collapsible solutions) · deep-dive · formula recap ·
-notes entry point (`notes/notes.md`) · "JEE Questions by Me" log.
+### 02 — Kinematics ✅ (reworked 2026-12-24, new standard)
+Same standard as Chapters 03 and 04. Concepts (13 sections: 7 core, including vectors and the angle between velocity and acceleration,
++ Advanced on calculus of motion, projectiles on slopes and targets, closest approach, linked motions and curved paths, with a
+**Go deeper** map) · **45 solved** (15/15/15) · **45 practice** (15/15/15, hints + solutions) · deep dive (9 sections) · one-page
+printable formula sheet. All shown as handwritten-style colour cards with a text version under each card, plus printable PDFs in
+`assets/`. Coaching notes are linked from `notes/README.md` (Google Drive), together with a list of **mistakes found in the
+coaching sheets**. Own handwritten pages go in `notes/my-pages/`.
 
 ### 03 — Laws of Motion ✅ (reworked 2026-12-24, new standard)
 Same standard as Chapter 04. Concepts (13 sections: 7 core + Advanced on pseudo force, friction, circular motion, constraints and

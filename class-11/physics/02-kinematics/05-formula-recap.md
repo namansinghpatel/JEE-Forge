@@ -1,125 +1,65 @@
-# Kinematics — Quick Formula Recap
+# Kinematics — Formula Sheet
 
-> One-page revision for rectilinear motion, projectiles and relative velocity. If anything is
-> unfamiliar, jump back to [Concepts](./01-concepts.md) or the [Deep Dive](./04-deep-dive.md).
+> One page for the night before a test. **Print it:** [formula-sheet.pdf](./assets/formula-sheet.pdf)
+> Not sure where a formula comes from? Go to [Concepts](./01-concepts.md).
 
-<!-- RENDERING: inside math use \cdot (not ·), \perp as plain words, \to for arrows. g = 10 m/s². -->
-
----
-
-## 📑 Index
-
-- [Definitions](#definitions)
-- [Equations of motion (constant a)](#equations)
-- [Motion under gravity](#gravity)
-- [Projectile motion](#projectile)
-- [Non-uniform acceleration](#non-uniform)
-- [Relative velocity](#relative)
-- [Graphs](#graphs)
+![Kinematics formula sheet](./assets/formula-sheet.png)
 
 ---
 
-<a id="definitions"></a>
-## Definitions
+# Same formulas as text (for copy and search)
 
-$$v = \frac{dx}{dt}, \qquad a = \frac{dv}{dt} = \frac{d^2x}{dt^2}$$
+## Definitions and constant acceleration
 
-- Average speed $= \dfrac{\text{distance}}{\text{time}}$; average velocity $= \dfrac{\text{displacement}}{\text{time}}$.
-- Distance $\ge |\text{displacement}|$; speed $\ge |\text{velocity}|$ (averages).
+$$v = \frac{dx}{dt}, \qquad a = \frac{dv}{dt} = v\frac{dv}{dx}, \qquad \frac{d|\vec v|}{dt} = \frac{\vec v\cdot\vec a}{|\vec v|}$$
 
----
+$$v = u+at, \qquad s = ut+\tfrac12at^2, \qquad v^2 = u^2+2as, \qquad s_n = u+\tfrac a2(2n-1)$$
 
-<a id="equations"></a>
-## Equations of motion (constant $a$)
+- $s$ and $s_n$ are displacements. Average velocity $= \dfrac{u+v}{2}$ only for constant $a$.
+- Average speed: equal distances $\dfrac{2v_1v_2}{v_1+v_2}$, equal times $\dfrac{v_1+v_2}{2}$.
+- Graphs: slope of $x$–$t$ is $v$, slope of $v$–$t$ is $a$, area of $v$–$t$ is displacement, area of $a$–$t$ is $\Delta v$.
 
-$$v = u + at \qquad s = ut + \tfrac12 at^2 \qquad v^2 = u^2 + 2as$$
-$$s_n = u + \tfrac{a}{2}(2n-1) \quad(\text{distance in the } n\text{th second})$$
+## Gravity
 
----
+- Thrown up: time to top $u/g$, height $u^2/2g$. Dropped: $t = \sqrt{2h/g}$, $v = \sqrt{2gh}$.
+- From a tower: $-h = ut-\tfrac12gt^2$ with up positive.
 
-<a id="gravity"></a>
-## Motion under gravity (thrown up with speed $u$)
-
-| Quantity | Value |
-|---|---|
-| Time to top | $u/g$ |
-| Total flight time | $2u/g$ |
-| Max height | $u^2/2g$ |
-| Speed back at start | $u$ |
-
-Dropped from rest: $v = gt$, $h = \tfrac12 gt^2$, $v = \sqrt{2gh}$.
-
----
-
-<a id="projectile"></a>
-## Projectile motion (speed $u$, angle $\theta$, level ground)
+## Projectile
 
 | Quantity | Formula |
 |---|---|
-| Horizontal velocity | $u\cos\theta$ (constant) |
-| Vertical velocity | $u\sin\theta - gt$ |
-| Time of flight | $\dfrac{2u\sin\theta}{g}$ |
-| Max height | $\dfrac{u^2\sin^2\theta}{2g}$ |
-| Range | $\dfrac{u^2\sin2\theta}{g}$ |
-| Max range | $\dfrac{u^2}{g}$ at $\theta = 45°$ |
-| Trajectory | $y = x\tan\theta - \dfrac{gx^2}{2u^2\cos^2\theta}$ |
+| Time, height, range (same level) | $\dfrac{2u\sin\theta}{g}$, $\dfrac{u^2\sin^2\theta}{2g}$, $\dfrac{u^2\sin2\theta}{g}$ |
+| Path | $y = x\tan\theta-\dfrac{gx^2}{2u^2\cos^2\theta} = x\tan\theta\left(1-\dfrac xR\right)$ |
+| Angles $\theta$ and $90°-\theta$ | same $R$, $T_1T_2 = 2R/g$ |
+| Height at times $t_1$, $t_2$ | $h = \tfrac12gt_1t_2$ |
+| From height $h$ | $T = \dfrac{u\sin\theta+\sqrt{u^2\sin^2\theta+2gh}}{g}$ |
+| Up a slope $\alpha$, $\theta$ from the horizontal | $R = \dfrac{2u^2\cos\theta\sin(\theta-\alpha)}{g\cos^2\alpha}$ |
+| Greatest range on a slope | up $\dfrac{u^2}{g(1+\sin\alpha)}$, down $\dfrac{u^2}{g(1-\sin\alpha)}$ |
+| Least speed to reach $(x, y)$ | $u^2 = g\left(y+\sqrt{x^2+y^2}\right)$ |
+| Radius of curvature | $r = \dfrac{v^2}{g\cos\phi}$ |
 
-- Complementary angles ($\theta$, $90°-\theta$) → same range.
-- From height $h$, horizontal $u$: $t = \sqrt{2h/g}$, $x = u\sqrt{2h/g}$.
-- Incline (angle $\alpha$, launch $\theta$ to incline): $R = \dfrac{2u^2\sin\theta\cos(\theta+\alpha)}{g\cos^2\alpha}$.
-- Radius of curvature: $r = \dfrac{v^2}{a_\perp}$, $a_\perp = g\cos\phi$ ($\phi$ = velocity angle to horizontal).
+## Relative motion
 
----
+$$\vec v_{AB} = \vec v_A-\vec v_B$$
 
-<a id="non-uniform"></a>
-## Non-uniform acceleration
-
-$$a = \frac{dv}{dt}, \qquad a = v\frac{dv}{dx}$$
-
-| Given | Use |
+| Situation | Result |
 |---|---|
-| $a = f(t)$ | $dv = a\,dt$ |
-| $a = f(x)$ | $v\,dv = a\,dx$ |
-| $a = f(v)$ | $\dfrac{dv}{f(v)} = dt$ or $\dfrac{v\,dv}{f(v)} = dx$ |
+| River, least time | head across, $t = d/v_b$, drift $v_rd/v_b$ |
+| River, no drift ($v_b > v_r$) | $\sin\theta = v_r/v_b$, $t = d/\sqrt{v_b^2-v_r^2}$ |
+| River, least drift ($v_b < v_r$) | $\sin\theta = v_b/v_r$, drift $d\sqrt{v_r^2-v_b^2}/v_b$ |
+| Vertical rain, man walking | $\tan\alpha = v_m/v_{rain}$ from the vertical, tilt forward |
+| Closest approach | $d_{min} = \lvert\vec r_0\times\vec v_{AB}\rvert/\lvert\vec v_{AB}\rvert$ |
+| Catch a bus that starts $d$ ahead | $u^2 \ge 2ad$ |
+| Polygon chase, side $s$ | triangle $2s/3v$, square $s/v$, hexagon $2s/v$ |
+| Boat pulled by a rope | $v = u/\cos\theta$ |
+
+## Varying acceleration and curves
+
+- $a = -kv$: $v = ue^{-kt} = u-kx$. $a = -kv^2$: $v = ue^{-kx}$, $\dfrac1v = \dfrac1u+kt$.
+- $a_t = dv/dt$, $a_n = v^2/r$, $a = \sqrt{a_t^2+a_n^2}$.
 
 ---
 
-<a id="relative"></a>
-## Relative velocity
-
-$$\vec v_{AB} = \vec v_A - \vec v_B$$
-
-- 1D: same direction → subtract; opposite → add.
-- River, min **time**: head across, $t = d/v_b$, drift $= v_r d/v_b$.
-- River, min **path** (zero drift): aim upstream $\sin\theta = v_r/v_b$, $t = d/\sqrt{v_b^2 - v_r^2}$.
-- Rain: umbrella along $\vec v_{\text{rain}} - \vec v_{\text{man}}$; vertical rain + horizontal walk → tilt $\tan^{-1}(v_m/v_r)$.
-- Closest approach: $d_{\min} = \dfrac{|\vec r_0 \times \vec v_{AB}|}{|\vec v_{AB}|}$ at $t = -\dfrac{\vec r_0\cdot\vec v_{AB}}{|\vec v_{AB}|^2}$.
-
----
-
-<a id="graphs"></a>
-## Graphs
-
-| Graph | Slope = | Area = |
-|---|---|---|
-| $x$–$t$ | velocity | — |
-| $v$–$t$ | acceleration | displacement |
-| $a$–$t$ | — | change in velocity |
-
-> [!TIP]
-> If stuck: identify constant-$a$ vs varying-$a$; for projectiles split into horizontal & vertical;
-> for relative motion subtract the vectors (or switch frames). Three habits, most problems solved.
-
----
-
-## 📸 Handwritten Notes (originals)
-
-Scanned reference notes for this chapter, filed under [`notes/scans/`](./notes/scans/). These are the original handwritten sheets that back up the formulas above.
-
-![Rectilinear motion](./notes/scans/Class_11_PH_Rectilinear_Motion_01.jpg)
-![Projectile motion](./notes/scans/Class_11_PH_Projectile_Motion_01.jpg)
-![Relative velocity — river &amp; boat](./notes/scans/Class_11_PH_River_Boat.jpg)
-
----
+📎 Original coaching notes, and a list of mistakes found in them: see [notes/README.md](./notes/README.md).
 
 **Back to:** [Concepts](./01-concepts.md) · [Solved Numericals](./02-solved-numericals.md) · [Practice](./03-practice.md) · [Deep Dive](./04-deep-dive.md)
