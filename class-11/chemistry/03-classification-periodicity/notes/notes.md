@@ -3,35 +3,20 @@
 > **Entry point for this topic.** A short, plain-English summary of the big ideas, plus space for
 > your own takeaways. Edit freely; ask Claude to extend it as your son learns more.
 
-_Last updated: 2026-11-20_
+_Last updated: 2026-12-24_
 
 ---
 
 ## 🎯 Quick summary (the whole topic in a nutshell)
 
-This chapter is about the **periodic table as a prediction machine**: once you know an element's position,
-you can predict its properties — no memorising needed.
+1. **Periodic law:** properties repeat with the atomic **number**, because the outer configuration repeats.
+2. **Place:** period = largest $n$, block = last subshell, group = outer electrons ($p$ block: $+10$).
+3. **Across a period** the pull ($Z_{eff}$) grows: smaller atoms, higher ionisation enthalpy, higher electronegativity.
+4. **Down a group** a shell is added: larger atoms, everything about holding electrons gets weaker.
+5. **Exceptions:** Be > B, N > O (ionisation); Cl > F, S > O (electron gain); Ga like Al, Hf like Zr (poor screening).
+6. **Isoelectronic ions:** more protons → smaller.
 
-**The seven things to really understand:**
-
-1. **Modern periodic law:** properties repeat periodically with **atomic number** (not mass — Moseley's fix
-   of Mendeleev).
-2. **Periods & groups:** period = valence shell $n$; group = valence configuration. The table splits into
-   **s, p, d, f blocks** by the last electron's subshell.
-3. **Atomic/ionic radius:** decreases across a period, increases down a group. Cations < atom < anions; for
-   isoelectronic species, more protons → smaller.
-4. **Ionisation enthalpy:** increases across, decreases down — with dips at B<Be, Al<Mg (filled $s^2$) and
-   O<N, S<P (half-filled $p^3$).
-5. **Electron gain enthalpy:** more negative across, less negative down; halogens most negative — but **Cl >
-   F** because F is so small.
-6. **Electronegativity:** increases across, decreases down; **F is the maximum**. Metallic character and
-   oxide basicity run the opposite way.
-7. **The master variable is $Z_{\text{eff}}$** (effective nuclear charge = $Z - \sigma$): smaller atom +
-   higher $Z_{\text{eff}}$ → holds and attracts electrons more strongly.
-
-**The master trick (advanced):** a **large jump in successive ionisation enthalpies** reveals the group —
-count the electrons removed before the jump. And "read position → predict chemistry" (block, oxidation
-state, oxide nature) is the core inorganic skill.
+Full theory: [Concepts](../01-concepts.md) · one page: [Formula Sheet](../05-formula-recap.md) · coaching notes and their mistakes: [README](./README.md)
 
 ---
 

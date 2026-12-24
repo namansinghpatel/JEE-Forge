@@ -1,108 +1,36 @@
-# Classification & Periodicity — Quick Recap
+# Periodicity — Formula Sheet
 
-> One-page revision of the table's structure and every periodic trend. If anything is unfamiliar, jump back
-> to [Concepts](./01-concepts.md) or the [Deep Dive](./04-deep-dive.md).
+> One page for the night before a test. **Print it:** [formula-sheet.pdf](./assets/formula-sheet.pdf)
+> Not sure where a rule comes from? Go to [Concepts](./01-concepts.md).
 
-<!-- RENDERING: inside math use \cdot (not ·), \to for arrows, Z_eff, superscripts for configs. -->
-
----
-
-## 📑 Index
-
-- [The table at a glance](#table)
-- [Blocks & position](#blocks)
-- [Trends across & down](#trends)
-- [Key anomalies](#anomalies)
-- [Effective nuclear charge](#zeff)
-- [Oxidation states & oxides](#oxides)
+![Periodicity formula sheet](./assets/formula-sheet.png)
 
 ---
 
-<a id="table"></a>
-## The table at a glance
+# Same rules as text (for copy and search)
 
-- **Modern periodic law:** properties are a periodic function of **atomic number $Z$**.
-- **Period** = highest valence $n$ (7 periods). **Group** = valence configuration (18 groups).
-- Elements per period: 2, 8, 8, 18, 18, 32, 32.
+## Place in the table
 
----
+- Noble gases: $2, 10, 18, 36, 54, 86, 118$.
+- Group: $s$ block $ns$ electrons; $p$ block $10+$ outer electrons; $d$ block $(n-1)d+ns$ electrons.
 
-<a id="blocks"></a>
-## Blocks & position
+## Trends
 
-| Block | Valence config | Groups |
-|---|---|---|
-| s | $ns^{1-2}$ | 1–2 |
-| p | $ns^2 np^{1-6}$ | 13–18 |
-| d | $(n-1)d^{1-10}ns^{0-2}$ | 3–12 |
-| f | $(n-2)f^{1-14}$ | lanthanoids/actinoids |
+| | Across → | Down ↓ | Exceptions |
+|---|---|---|---|
+| $Z_{eff}$ | grows | nearly constant | after $d$, $f$ rows larger |
+| Size | falls | grows | Ga like Al, Hf like Zr |
+| Ionisation enthalpy | grows | falls | Be > B, N > O, Ga > Al, Tl > In |
+| Energy given out on electron gain | grows | falls | Cl > F, S > O; N, Be, noble gases |
+| Electronegativity | grows | falls | |
+| Oxides | basic → acidic | more basic | |
 
-- Group (s-block) $=$ valence $s$ electrons; (p-block) $= 10 + (ns+np)$; (d-block) $= (n-1)d + ns$.
+$$\mathrm{N^{3-}>O^{2-}>F^->Na^+>Mg^{2+}>Al^{3+}}, \qquad IE_1:\ \mathrm{Li<B<Be<C<O<N<F<Ne}$$
 
----
+## Formulas
 
-<a id="trends"></a>
-## Trends across (→) & down (↓)
+$$Z_{eff} = Z-\sigma, \qquad \sqrt\nu = a(Z-b)$$
 
-| Property | Across → | Down ↓ |
-|---|---|---|
-| Atomic radius | decreases | increases |
-| Ionisation enthalpy | increases | decreases |
-| Electron gain enthalpy | more negative | less negative |
-| Electronegativity | increases | decreases |
-| Metallic character | decreases | increases |
-| Oxide character | basic → acidic | more basic |
+- Slater, $ns/np$: same group $0.35$, shell $n-1$ $0.85$, deeper $1.00$. For $d/f$: all to the left $1.00$.
 
-- Cation < atom < anion. Isoelectronic: more protons → smaller.
-- Most electronegative: **F**; least: **Cs/Fr**.
-
----
-
-<a id="anomalies"></a>
-## Key anomalies
-
-- **IE:** B < Be, Al < Mg (filled $s^2$); O < N, S < P (half-filled $p^3$).
-- **Electron gain enthalpy:** Cl **more** negative than F (F's small size → repulsion); noble gases positive.
-- **Successive IE:** a large jump marks the noble-gas core → electrons before the jump = group valency.
-
----
-
-<a id="zeff"></a>
-## Effective nuclear charge (Slater)
-
-$$Z_{\text{eff}} = Z - \sigma$$
-
-| Contributing electrons | $\sigma$ each |
-|---|---|
-| Same group ($ns, np$) | $0.35$ ($0.30$ for $1s$) |
-| $(n-1)$ shell (for an $s/p$ electron) | $0.85$ |
-| $(n-2)$ and deeper | $1.00$ |
-| Any inner electron (for a $d/f$ electron) | $1.00$ |
-
----
-
-<a id="oxides"></a>
-## Oxidation states & oxides
-
-- Max oxidation state of a main-group element $\approx$ group number (group − 10 for groups 13–18).
-- Oxide trend across a period: **basic → amphoteric (Al₂O₃, BeO, ZnO) → acidic**.
-- Diagonal relationships: Li~Mg, Be~Al, B~Si.
-
-> [!TIP]
-> If stuck: everything follows from **size / $Z_{\text{eff}}$**. Smaller + higher $Z_{\text{eff}}$ → higher
-> IE, more negative $\Delta_{eg}H$, higher electronegativity, more non-metallic/acidic.
-
----
-
-## 📸 Formula sheet & notes (from Google Drive)
-
-Reference sheets for this chapter, filed under [`notes/scans/`](./notes/scans/).
-
-![Classification & Periodicity — formula sheet](./notes/scans/Class_11_CH_Periodicity_Formula.png)
-
-📄 Full chapter notes (from Google Drive): [`class_11_chem_ch03_classification-and-periodicity.pdf`](./notes/scans/class_11_chem_ch03_classification-and-periodicity.pdf)
-📄 Formula sheet PDF (vector original): [`class_11_chem_ch03_formula-sheet.pdf`](./notes/scans/class_11_chem_ch03_formula-sheet.pdf)
-
----
-
-**Back to:** [Concepts](./01-concepts.md) · [Solved Problems](./02-solved-numericals.md) · [Practice](./03-practice.md) · [Deep Dive](./04-deep-dive.md)
+$$\Delta\chi = 0.102\sqrt{E_{AB}-\sqrt{E_{AA}E_{BB}}}, \qquad \chi\approx\frac{IE+EA}{540}, \qquad \chi = 0.744+\frac{0.359\,Z_{eff}}{r^2}$$

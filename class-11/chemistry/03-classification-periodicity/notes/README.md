@@ -1,36 +1,55 @@
-# Notes — Classification & Periodicity
+# Notes — Periodicity
 
-Your personal notes for this topic. Three kinds live here:
+## ✍️ My notes
 
-- **[notes.md](./notes.md)** — the **entry point**: a plain-English quick summary of the
-  whole topic plus your running "what I learned" and "doubts" lists. Start here.
-- **Typed notes** — dated markdown files you (or Claude) write, e.g. `2026-11-21-trends-doubts.md`.
-- **Scanned notes** — drop a photo/scan of a handwritten note into [`scans/`](./scans/), then ask Claude to rewrite it into a clean, formatted, dated markdown note here. The original scan stays in `scans/` and is linked from the rewritten note.
+- **[notes.md](./notes.md)** — my summary, takeaways and doubts. **Start here.**
+- **My handwritten pages** — scroll down, they open right here.
 
-## Index
+<!-- MY-PAGES: one line per photo, newest last. Example:
+### 2026-12-24 · Ionisation enthalpy
+![Ionisation enthalpy](./my-pages/2026-12-24-ionisation-01.jpg)
+-->
 
-| Date | Note | Type |
+_No pages yet._ To add one: put the photo in `my-pages/`, named like `2026-12-24-ionisation-01.jpg`, and ask Claude to add it here.
+
+---
+
+## ⚠️ Mistakes found in the coaching sheets
+
+These sheets are useful, but please correct these points on your copy. **This PDF has more mistakes than the others, also in its answer key.**
+
+| Page | It says | Correct |
 |---|---|---|
-| 2026-11-20 | [notes.md](./notes.md) — topic quick summary + takeaways | entry point |
-| — | *(add dated notes as you study…)* | — |
+| 8 and 18 | first ionisation enthalpy: $\mathrm{Li<Be<B<C<N<O<F<Ne}$ | $\mathrm{Li<B<Be<C<O<N<F<Ne}$, as the graph on page 8 shows |
+| 16 | the same order with $\mathrm{Be<B}$ | $\mathrm{B<Be}$ |
+| 19, question 5 | diagonal pair: answer (B) Be–Mg | (C) **B–Si**. Be and Mg are in the same group |
+| 19, question 7 | highest oxidation state: answer (B) P | (C) **S**, $+6$. N and P reach $+5$ |
+| 19, question 10 | $\mathrm{B_2O_3}$ is amphoteric | it is **acidic**. No option of this question is right |
+| 8, yellow box | $IE$ grows from $s$ to $p$ to $d$ to $f$ | it **falls**. The table on the same page has it right |
+| 4 and 5 | $p$ block: group = number of outer electrons | group $=10+$ outer electrons |
+| 3, example | similar elements are $16$, $32$, $48$ places apart (Li and Na) | $8$, $8$, $18$, $18$, $32$. Li and Na: $8$ |
+| 18 | O has a less negative electron gain enthalpy than N | **more** negative: O $-141$, N about $0$ |
+| 18 | F has the lowest value among the halogens | Cl gives out the most energy, iodine less than F, Cl and Br |
+| 16 | electron gain, period 2: $\mathrm{Be<N<O<C<F}$ | $\mathrm{Be<N<C<O<F}$ (energy given out) |
+| 9 | O and S have less negative values than expected | O and **F**. S and Cl are the normal ones |
+| 9 | electron gain enthalpy is also called electron affinity | electron affinity has the opposite sign |
+| 17 | the first electron is removed from the $ns$ orbital | from $np$ in the $p$ block |
+| 14 | nitrogen has many oxidation states because of empty $2p$ orbitals | $2p$ is half filled, not empty. The reason is that it can share or gain electrons in many ways |
+| 14 | $\mathrm{HN_3}$: nitrogen $+1$; superoxide ion $\mathrm{O^{2-}}$ | average $-\frac13$; superoxide is $\mathrm{O_2^-}$ |
+| 12 | BeO is listed as basic **and** as amphoteric | amphoteric |
+| 15 | $\mathrm{AlF_3}$ is covalent | $\mathrm{AlF_3}$ is ionic, $\mathrm{AlCl_3}$ is covalent |
+| 18 | highest oxidation state = group number, lowest = group − 8 | in groups $13$ to $17$: group $-10$ and group $-18$ |
+| 6 | K is $4s^2$; Th is $5f^16d^17s^2$ | K is $4s^1$; Th is $6d^27s^2$ (page 5 has it right) |
 
 ---
 
-### How to add a note
+## 📎 Coaching notes (Google Drive)
 
-**Typed:** create a file `YYYY-MM-DD-short-title.md`, write your note, add a row to the table above.
+Sign in with the Google account these files are shared with.
 
-**From a scan:**
-1. Save the image/PDF into `scans/` (any name).
-2. Tell Claude: *"revise my scanned note in notes/scans/<file> for Classification & Periodicity."*
-3. Claude produces `YYYY-MM-DD-<title>.md` here — cleaned up, with callouts, boxed formulas, and a link back to the scan — and adds it to the index.
-
----
-
-### Source files in `scans/`
-
-| File | What it is |
+| What | Open |
 |---|---|
-| `Class_11_CH_Periodicity_Formula.png` | Formula sheet (rendered image of the vector sheet) |
-| `class_11_chem_ch03_formula-sheet.pdf` | Formula sheet — vector PDF original |
-| `class_11_chem_ch03_classification-and-periodicity.pdf` | Full chapter notes PDF (from Google Drive) |
+| Chapter notes (PDF) | [Open in Drive](https://drive.google.com/file/d/1TrGwGgw1Lot82MxDTOVcW_XrYjtbY6tj/view) |
+| Same notes as pictures (with page 20) | [Open folder](https://drive.google.com/drive/folders/1HUwxdndgFqvlKtxjVTaWj-3BNce1NNSi) |
+| 100 pages, atomic structure and periodic table (pages 61 to 100 belong here; good and simple) | [Open folder](https://drive.google.com/drive/folders/1cbY9yj8vDqJwyNFBZ_rJgi1E7m4iCj31) |
+| Old one-page formula sheet | [Open in Drive](https://drive.google.com/file/d/1SjPVl7J7I0SgryQEgg5nxQtxzsEMLRlM/view) |

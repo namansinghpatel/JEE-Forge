@@ -1,250 +1,436 @@
-# Classification of Elements & Periodicity — Concepts
+# Periodicity — Concepts
 
-> **Class 11 · Chemistry · Chapter 3** — Classification of Elements and Periodicity in Properties
-> **Branch:** Inorganic / Physical
-> **Prerequisites:** [Structure of Atom](../02-structure-of-atom/01-concepts.md) (electronic configuration, quantum numbers, effective nuclear charge)
-> **JEE weightage:** High — periodic trends (atomic radius, ionisation enthalpy, electronegativity) and their anomalies are asked every year, and this chapter is the backbone of inorganic chemistry (bonding, s/p-block, coordination).
+> **Class 11 · Chemistry · Chapter 3** — periodic table, blocks, size, ionisation, electron gain, electronegativity
+> **Prerequisites:** [Structure of Atom](../02-structure-of-atom/01-concepts.md) (configurations and shells)
+> **JEE weightage:** Medium by itself, but all of inorganic chemistry uses it. "Arrange in order" questions come every year.
 
-<!-- RENDERING: inside math use \cdot (not ·), \to for arrows, Z_eff for effective nuclear charge, superscripts for configs. Concept map is an SVG. -->
-
----
+> 🖨️ **Print it in colour:** [concepts.pdf](./assets/concepts.pdf)
 
 ## 📑 Index
 
-1. [Why classify, and the genesis of the table](#1-genesis)
-2. [Modern periodic law and the long form](#2-modern-law)
-3. [Electronic configuration and the s, p, d, f blocks](#3-blocks)
-4. [Atomic and ionic radii](#4-radii)
-5. [Ionisation enthalpy](#5-ionisation)
-6. [Electron gain enthalpy](#6-electron-gain)
-7. [Electronegativity and property trends](#7-electronegativity)
+1. [From triads to atomic number](#1-history)
+2. [Periods, groups and blocks](#2-blocks)
+3. [Finding the place of an element](#3-place)
+4. [Effective nuclear charge](#4-zeff)
+5. [Atomic and ionic size](#5-size)
+6. [Ionisation enthalpy](#6-ionisation)
+7. [Electron gain enthalpy](#7-electron-gain)
+8. [Electronegativity](#8-electronegativity)
+9. [Metals, oxides and oxidation states](#9-oxides)
 
 **Advanced (JEE Main & Advanced depth):**
 
-8. [Effective nuclear charge, screening and Slater's rules](#8-zeff)
-9. [Anomalies: half/fully-filled stability and successive ionisation](#9-anomalies)
-10. [Diagonal relationship and predicting properties from position](#10-diagonal)
+10. [Slater's rules](#10-slater)
+11. [When d and f electrons screen badly](#11-contraction)
+12. [Second period and diagonal pairs](#12-diagonal)
+13. [Three scales of electronegativity](#13-scales)
+14. [🔭 Go deeper: which problem trains which idea](#14-go-deeper)
 
-Related: [Solved Problems](./02-solved-numericals.md) · [Practice Range](./03-practice.md) · [Deep Dive](./04-deep-dive.md) · [Formula Recap](./05-formula-recap.md)
+Related: [Solved Numericals](./02-solved-numericals.md) · [Practice Range](./03-practice.md) · [Deep Dive](./04-deep-dive.md) · [Formula Sheet](./05-formula-recap.md)
 
 ---
 
 ## 🗺️ Concept map
 
-![Periodicity concept map](./assets/concept-map.svg)
+![Periodicity concept map](./assets/cards/c0.webp)
 
 ---
 
-<a id="1-genesis"></a>
-## 1. Why classify, and the genesis of the table
+<a id="1-history"></a>
+## 1. From triads to atomic number
 
-With 118 known elements, a systematic arrangement lets us **predict** properties rather than memorise them.
+![1. From triads to atomic number](./assets/cards/c1.webp)
 
-| Attempt | Idea | Limitation |
+<details><summary>📝 Text version (copy / search, clickable links)</summary>
+
+| Who | Idea | Problem |
 |---|---|---|
-| Döbereiner's triads | middle element ≈ average of the other two | only a few triads worked |
-| Newlands' octaves | every 8th element similar | failed after calcium |
-| **Mendeleev** | arranged by **atomic mass**; grouped by similar properties | left gaps (predicted Ga, Ge, Sc), but had mass-order anomalies (Ar/K, Co/Ni) |
-| **Moseley** | properties depend on **atomic number $Z$**, not mass | — (resolved Mendeleev's anomalies) |
+| Döbereiner (1829) | groups of three: the middle mass is near the average | only a few triads |
+| Newlands (1865) | every eighth element is similar | fails after calcium |
+| Mendeleev (1869) | order of atomic **mass**, similar elements in columns, **gaps** for unknown ones | Ar/K, Co/Ni and Te/I stand in the wrong order of mass; isotopes |
+| Moseley (1913) | X-ray lines: $\sqrt\nu = a(Z-b)$ | none: the atomic **number** is the true order |
 
-> [!IMPORTANT]
-> Mendeleev's great success was **leaving gaps and predicting** eka-aluminium (gallium), eka-silicon
-> (germanium) with remarkable accuracy. His key error — ordering by atomic mass — was fixed by Moseley:
-> the true periodic property is the **atomic number**.
+**Modern periodic law:** the properties of the elements are a periodic function of their **atomic number**.
 
----
+**Why do properties repeat?** Because the outer electron configuration repeats.
 
-<a id="2-modern-law"></a>
-## 2. Modern periodic law and the long form
+> [!TIP]
+> Mendeleev predicted eka-aluminium (gallium) and eka-silicon (germanium), with their masses and densities, years before they were found.
 
-> **Modern periodic law:** the physical and chemical properties of elements are a **periodic function of their atomic number.**
-
-The **long form** (18 columns) arranges elements by increasing $Z$:
-- **Periods** (horizontal rows, 1–7): the period number = the highest principal quantum number $n$ of the valence shell.
-- **Groups** (vertical columns, 1–18): elements with the same valence-shell configuration, hence similar chemistry.
-
-| Period | Elements | Fills |
-|---|---|---|
-| 1 | 2 | $1s$ |
-| 2, 3 | 8 each | $2s2p$, $3s3p$ |
-| 4, 5 | 18 each | add $3d$, $4d$ |
-| 6 | 32 | add $4f$ (lanthanoids) |
-| 7 | 32 | add $5f$ (actinoids) |
-
-> [!NOTE]
-> The number of elements in a period equals the number of orbitals filled in that period × 2. The $f$-block
-> (lanthanoids/actinoids) is placed separately below to keep the table compact, but it belongs in periods 6 and 7.
+</details>
 
 ---
 
-<a id="3-blocks"></a>
-## 3. Electronic configuration and the s, p, d, f blocks
+<a id="2-blocks"></a>
+## 2. Periods, groups and blocks
 
-Elements are divided into **blocks** by the subshell their last electron enters:
+![2. Periods, groups and blocks](./assets/cards/c2.webp)
 
-| Block | Groups | Valence config | Character |
+<details><summary>📝 Text version (copy / search, clickable links)</summary>
+
+**Period** = row. Its number is the largest $n$. **Group** = column, with the same outer configuration.
+
+| Period | Subshells filled | Elements | Ends at |
 |---|---|---|---|
-| **s** | 1–2 (+ He) | $ns^{1-2}$ | reactive metals (alkali, alkaline earth) |
-| **p** | 13–18 | $ns^2 np^{1-6}$ | metals, metalloids, non-metals |
-| **d** | 3–12 | $(n-1)d^{1-10}ns^{0-2}$ | transition metals |
-| **f** | lanthanoids/actinoids | $(n-2)f^{1-14}$ | inner-transition metals |
+| 1 | $1s$ | $2$ | He $2$ |
+| 2, 3 | $ns, np$ | $8$, $8$ | Ne $10$, Ar $18$ |
+| 4, 5 | $ns, (n-1)d, np$ | $18$, $18$ | Kr $36$, Xe $54$ |
+| 6, 7 | $ns, (n-2)f, (n-1)d, np$ | $32$, $32$ | Rn $86$, Og $118$ |
 
-- **Representative (main-group)** elements = s + p blocks.
-- **Transition** = d block; **inner transition** = f block.
+| Block | Outer configuration | Groups | Name |
+|---|---|---|---|
+| $s$ | $ns^{1-2}$ | $1$, $2$ | alkali, alkaline earth metals |
+| $p$ | $ns^2np^{1-6}$ | $13$ to $18$ | with $s$: main-group elements |
+| $d$ | $(n-1)d^{1-10}ns^{0-2}$ | $3$ to $12$ | transition metals |
+| $f$ | $(n-2)f^{0-14}(n-1)d^{0-2}ns^2$ | | lanthanoids, actinoids |
 
-> [!TIP]
-> To find an element's position from its configuration: the **period** = largest $n$; the **block** = subshell
-> of the last electron; the **group** follows from the valence electrons (s-block: group = $ns$ electrons;
-> p-block: group = $10 + (ns + np)$ electrons; d-block: group = $(n-1)d + ns$ electrons).
-
----
-
-<a id="4-radii"></a>
-## 4. Atomic and ionic radii
-
-**Atomic radius** is the effective size of an atom (covalent/metallic/van der Waals radius).
-
-![Periodic trends: radius, ionisation energy, electronegativity](./assets/trends.svg)
-
-| Trend | Across a period (→) | Down a group (↓) |
-|---|---|---|
-| Atomic radius | **decreases** ($Z_{\text{eff}}$ rises, same shell) | **increases** (new shells added) |
-
-**Ionic radii:**
-- **Cations** are **smaller** than their parent atom (lost a shell / more pull per electron).
-- **Anions** are **larger** than their parent atom (added electrons, more repulsion).
-- Across an **isoelectronic series**, radius **decreases** as nuclear charge increases: $\text{N}^{3-} > \text{O}^{2-} > \text{F}^- > \text{Na}^+ > \text{Mg}^{2+} > \text{Al}^{3+}$.
-
-> [!IMPORTANT]
-> Across a period the radius shrinks because the **nuclear charge rises while electrons enter the same shell**
-> (poor mutual screening). Down a group it grows because **a whole new shell** is added each time, outweighing
-> the larger nuclear charge. For isoelectronic species, "more protons → smaller."
-
----
-
-<a id="5-ionisation"></a>
-## 5. Ionisation enthalpy
-
-**Ionisation enthalpy (IE)** is the energy to remove the most loosely bound electron from a gaseous atom:
-$$\text{M}(g) \to \text{M}^+(g) + e^-, \qquad \Delta_i H_1$$
-
-| Trend | Across a period (→) | Down a group (↓) |
-|---|---|---|
-| Ionisation enthalpy | **increases** (smaller, higher $Z_{\text{eff}}$) | **decreases** (electron farther, more screened) |
-
-**Factors:** IE rises with nuclear charge and falls with atomic size and screening; **half-filled/fully-filled**
-configurations give extra stability (higher IE than expected).
-
-> [!WARNING]
-> Two famous anomalies across period 2: IE of **boron < beryllium** (B removes an easily-lost $2p$ electron,
-> while Be has a stable $2s^2$), and IE of **oxygen < nitrogen** (N has a stable half-filled $2p^3$; O must
-> remove a paired $2p$ electron). Expect these dips in every "arrange by IE" question.
-
----
-
-<a id="6-electron-gain"></a>
-## 6. Electron gain enthalpy
-
-**Electron gain enthalpy ($\Delta_{eg}H$)** is the energy change when a gaseous atom gains an electron:
-$$\text{X}(g) + e^- \to \text{X}^-(g)$$
-
-- Usually **negative** (energy released); more negative = greater tendency to gain an electron.
-- **Across a period:** becomes more negative (atom smaller, higher $Z_{\text{eff}}$).
-- **Down a group:** becomes less negative (electron added farther out).
+Similar elements follow each other after $8$, $8$, $18$, $18$, $32$ places.
 
 > [!NOTE]
-> **Halogens** have the most negative electron gain enthalpies (one electron short of a noble-gas octet).
-> A key exception: **chlorine's $\Delta_{eg}H$ is more negative than fluorine's** — fluorine's very small size
-> causes strong electron–electron repulsion in the compact $2p$ subshell. Noble gases have **positive**
-> $\Delta_{eg}H$ (stable octet, no tendency to gain).
+> **Helium** is $1s^2$, but it stands in group $18$ because its shell is full. Zn, Cd and Hg are in the $d$ block, but have full $d$ subshells and are usually not counted as transition metals.
+
+</details>
 
 ---
 
-<a id="7-electronegativity"></a>
-## 7. Electronegativity and property trends
+<a id="3-place"></a>
+## 3. Finding the place of an element
 
-**Electronegativity** is the tendency of an atom to attract the shared pair in a bond (a relative scale,
-e.g. Pauling). Unlike IE/electron gain enthalpy, it is a **property in a molecule**, not of an isolated atom.
+![3. Finding the place of an element](./assets/cards/c3.webp)
 
-| Property | Across a period (→) | Down a group (↓) |
-|---|---|---|
-| Electronegativity | increases | decreases |
-| Metallic character | decreases | increases |
-| Non-metallic character | increases | decreases |
-| Nature of oxides | basic → amphoteric → acidic | more basic down a group |
+<details><summary>📝 Text version (copy / search, clickable links)</summary>
 
-- **Fluorine** is the most electronegative element; **caesium/francium** the least.
+**From the configuration:**
 
-> [!TIP]
-> One mental model threads the whole chapter: **smaller atom + higher effective nuclear charge → holds and
-> attracts electrons more strongly** → higher IE, more negative electron gain enthalpy, higher
-> electronegativity, more non-metallic/acidic. Size is the master variable.
+1. Period = largest $n$.
+2. Block = subshell that gets the last electron.
+3. Group:
 
----
+| Block | Group number |
+|---|---|
+| $s$ | number of $ns$ electrons |
+| $p$ | $10$ + ($ns$ + $np$ electrons) |
+| $d$ | $(n-1)d$ + $ns$ electrons |
 
-<!-- ===== ADVANCED CLUSTER (required on every chapter) ===== -->
+**From** $Z$ **alone:** compare with the noble gases $2, 10, 18, 36, 54, 86, 118$. Count forward or backward from the nearest one. $Z = 114$: four before $118$, so group $14$, period $7$.
 
-<a id="8-zeff"></a>
-## 8. Effective nuclear charge, screening and Slater's rules
-
-Inner electrons **screen** (shield) the valence electrons from the full nuclear charge. The net charge felt
-is the **effective nuclear charge**:
-$$Z_{\text{eff}} = Z - \sigma$$
-where $\sigma$ is the screening constant. **Slater's rules** estimate $\sigma$:
-- Electrons in the same group as the one considered contribute $0.35$ each ($0.30$ for $1s$).
-- Electrons in $(n-1)$ shell contribute $0.85$ each (for an $s/p$ electron); deeper shells $1.00$ each.
-- For a $d/f$ electron, all electrons to its left contribute $1.00$ (inner $s,p$ of same $n$ included).
-
-> [!IMPORTANT]
-> $Z_{\text{eff}}$ is the quantitative engine behind every trend: across a period $Z$ rises but screening
-> barely changes, so $Z_{\text{eff}}$ climbs (radius ↓, IE ↑); down a group the added shell increases
-> screening, so $Z_{\text{eff}}$ per valence electron grows only slowly while distance jumps (radius ↑, IE ↓).
-
----
-
-<a id="9-anomalies"></a>
-## 9. Anomalies: half/fully-filled stability and successive ionisation
-
-**Successive ionisation enthalpies** always increase ($\Delta_i H_1 < \Delta_i H_2 < \dots$) because each
-electron is pulled from an increasingly positive ion. A **large jump** signals that a noble-gas core is
-being broken into — this reveals the group (valency):
-- Na: huge jump after the 1st IE → group 1.
-- Mg: huge jump after the 2nd → group 2.
-
-**Half/fully-filled stability** explains the B<Be and O<N dips (Section 5) and similar dips (e.g. IE of
-$\text{Al} < \text{Mg}$, $\text{S} < \text{P}$ in period 3).
+**Names for new elements:** nil, un, bi, tri, quad, pent, hex, sept, oct, enn for $0$ to $9$, and the ending -ium. $119$ = ununennium (Uue).
 
 > [!WARNING]
-> Use the **"jump in successive IE"** to assign group number in exam problems: the electron whose removal
-> causes a sudden spike is the first core electron, so the number of electrons removed *before* the jump =
-> the group's common valency. This is a favourite data-interpretation question.
+> In the $p$ block the group number is **not** the number of outer electrons. Chlorine has $7$ outer electrons, but its group is $17$, not seven.
+
+</details>
 
 ---
 
-<a id="10-diagonal"></a>
-## 10. Diagonal relationship and predicting properties from position
+<a id="4-zeff"></a>
+## 4. Effective nuclear charge
 
-Certain period-2 elements resemble the period-3 element one group to their **lower right** (a **diagonal
-relationship**), because moving right (↑ charge density) roughly cancels moving down (↓ charge density):
-$$\text{Li} \sim \text{Mg}, \quad \text{Be} \sim \text{Al}, \quad \text{B} \sim \text{Si}.$$
+![4. Effective nuclear charge](./assets/cards/c4.webp)
 
-**Periodicity of valence and oxidation states:** group number predicts the common valence — groups 1,2 show
-+1,+2; group 13–17 show variable states; the maximum oxidation state of a main-group element often equals
-its group number (for high groups, group − 10).
+<details><summary>📝 Text version (copy / search, clickable links)</summary>
+
+An outer electron does not feel the whole nucleus. The other electrons **screen** it:
+$$\boxed{Z_{eff} = Z-\sigma}$$
+
+- Inner electrons screen well. Electrons of the **same** shell screen badly.
+- Screening power: $s>p>d>f$.
+
+| | Across a period → | Down a group ↓ |
+|---|---|---|
+| $Z_{eff}$ | grows clearly | grows a little, then stays |
+| Shells | the same | one more each time |
+| So the hold on the outer electron | becomes **stronger** | becomes **weaker** |
+
+> [!IMPORTANT]
+> All trends of this chapter come from two questions: **how strong is the pull** ($Z_{eff}$) and **how far away is the electron** ($n$)?
+
+</details>
+
+---
+
+<a id="5-size"></a>
+## 5. Atomic and ionic size
+
+![5. Atomic and ionic size](./assets/cards/c5.webp)
+
+<details><summary>📝 Text version (copy / search, clickable links)</summary>
+
+An atom has no sharp edge. So the kind of radius matters:
+
+| Radius | Half the distance between | Size |
+|---|---|---|
+| covalent | two bonded atoms | smallest |
+| metallic | two neighbours in a metal | larger |
+| van der Waals | two atoms that only touch | largest |
+
+**Trend:** smaller across a period, larger down a group.
+
+**Ions:**
+
+- A cation is **smaller** than its atom, an anion is **larger**.
+- Same element: $\mathrm{Fe>Fe^{2+}>Fe^{3+}}$.
+- **Isoelectronic** (same number of electrons): more protons → smaller.
+
+$$\boxed{\mathrm{N^{3-}>O^{2-}>F^->Na^+>Mg^{2+}>Al^{3+}}}$$
+
+> [!WARNING]
+> For a noble gas the tables give the van der Waals radius. That is why neon seems larger than fluorine. Do not compare the two.
+
+</details>
+
+---
+
+<a id="6-ionisation"></a>
+## 6. Ionisation enthalpy
+
+![6. Ionisation enthalpy](./assets/cards/c6.webp)
+
+<details><summary>📝 Text version (copy / search, clickable links)</summary>
+
+Energy to take the most loosely held electron from a **gaseous** atom: $\mathrm{X(g)\to X^+(g)+e^-}$. Always positive.
+
+**Trend:** grows across a period, falls down a group.
+
+**Two dips in periods 2 and 3:**
+
+| Dip | Why |
+|---|---|
+| group $2$ → $13$ (Be > B, Mg > Al) | the electron leaves a $p$ orbital, not an $s$ orbital |
+| group $15$ → $16$ (N > O, P > S) | in $p^4$ two electrons share one orbital and repel each other |
+
+$$\boxed{\mathrm{Li<B<Be<C<O<N<F<Ne}}$$
+
+**Successive values** always grow: $IE_1<IE_2<IE_3$. The **big jump** comes when an inner shell is opened. The number of electrons before the jump is the number of outer electrons.
 
 > [!TIP]
-> Given only an element's **position** (period + group), you can predict: block & configuration, metallic
-> character, common oxidation state, nature of its oxide, and rough trends in radius/IE/electronegativity.
-> This "read the position, predict the chemistry" skill is exactly what JEE inorganic rewards.
+> For the **second** ionisation enthalpy write the configuration of the $+1$ ion first. $\mathrm{Na^+}$ is like neon, so sodium has a huge $IE_2$.
+
+</details>
+
+---
+
+<a id="7-electron-gain"></a>
+## 7. Electron gain enthalpy
+
+![7. Electron gain enthalpy](./assets/cards/c7.webp)
+
+<details><summary>📝 Text version (copy / search, clickable links)</summary>
+
+Enthalpy change when a gaseous atom takes up an electron: $\mathrm{X(g)+e^-\to X^-(g)}$.
+
+- Negative: energy is given out. Most negative for the halogens.
+- **Electron affinity** is the same number with the **opposite** sign.
+
+Values in kJ/mol:
+
+| F $-328$ | Cl $-349$ | Br $-325$ | I $-295$ |
+|---|---|---|---|
+| O $-141$ | S $-200$ | Se $-195$ | Te $-190$ |
+
+$$\boxed{\mathrm{Cl>F>Br>I} \qquad \mathrm{S>Se>Te>O}\ \text{(energy given out)}}$$
+
+**Positive** (the electron does not want to go there):
+
+- Noble gases: it must start a new shell.
+- Be, Mg: it must go into the $p$ subshell.
+- N: about zero, because $2p^3$ is half filled.
+
+The **second** electron always costs energy: $\mathrm{O^-+e^-\to O^{2-}}$ needs $+780$ kJ/mol.
+
+> [!WARNING]
+> F and O are **not** the champions of their groups here. Their $2p$ subshell is so small that the electrons repel the newcomer strongly.
+
+</details>
+
+---
+
+<a id="8-electronegativity"></a>
+## 8. Electronegativity
+
+![8. Electronegativity](./assets/cards/c8.webp)
+
+<details><summary>📝 Text version (copy / search, clickable links)</summary>
+
+How strongly an atom pulls the **shared** electrons in a bond. It is a comparison number without unit, not an energy.
+
+| Li $1.0$ | Be $1.5$ | B $2.0$ | C $2.5$ | N $3.0$ | O $3.5$ | F $4.0$ |
+|---|---|---|---|---|---|---|
+| Na $0.9$ | Mg $1.2$ | Al $1.5$ | Si $1.8$ | P $2.1$ | S $2.5$ | Cl $3.0$ |
+
+H has $2.1$. **Trend:** grows across, falls down. Highest F, lowest Cs and Fr.
+
+It grows also with
+
+- a higher oxidation state of the atom,
+- more $s$ character of its hybrid orbital: $sp>sp^2>sp^3$.
+
+> [!TIP]
+> Order to know by heart: $\mathrm{F>O>N\approx Cl>Br>C\approx S\approx I>P\approx H}$.
+
+</details>
+
+---
+
+<a id="9-oxides"></a>
+## 9. Metals, oxides and oxidation states
+
+![9. Metals, oxides and oxidation states](./assets/cards/c9.webp)
+
+<details><summary>📝 Text version (copy / search, clickable links)</summary>
+
+**Metallic character** (easy loss of electrons): falls across a period, grows down a group.
+
+| Period 3 oxide | $\mathrm{Na_2O}$ | MgO | $\mathrm{Al_2O_3}$ | $\mathrm{SiO_2}$ | $\mathrm{P_4O_{10}}$ | $\mathrm{SO_3}$ | $\mathrm{Cl_2O_7}$ |
+|---|---|---|---|---|---|---|---|
+| Character | basic | basic | amphoteric | acidic | acidic | acidic | acidic |
+
+- **Amphoteric:** BeO, $\mathrm{Al_2O_3}$, ZnO, PbO, SnO, $\mathrm{Ga_2O_3}$.
+- **Neutral:** CO, NO, $\mathrm{N_2O}$.
+- Same element: the higher the oxidation state, the more acidic the oxide.
+
+**Highest oxidation state** in the main groups = number of outer electrons (group $15$: $+5$). Exceptions: O and F.
+
+**Reactivity:** metals react more easily down the group, non-metals more easily up the group.
+
+> [!IMPORTANT]
+> The most reactive elements are at the **lower left** (Cs) and at the **upper right** (F), without the noble gases.
+
+</details>
+
+---
+
+<a id="10-slater"></a>
+## 10. Slater's rules
+
+![10. Slater's rules](./assets/cards/c10.webp)
+
+<details><summary>📝 Text version (copy / search, clickable links)</summary>
+
+A simple way to estimate $\sigma$. Write the groups in this order: $(1s)(2s2p)(3s3p)(3d)(4s4p)(4d)(4f)(5s5p)\dots$
+
+| Electron looked at | same group | shell $n-1$ | deeper |
+|---|---|---|---|
+| $ns$ or $np$ | $0.35$ each | $0.85$ each | $1.00$ each |
+| $nd$ or $nf$ | $0.35$ each | all groups to the left: $1.00$ each | |
+
+Inside $1s$ use $0.30$. Electrons to the right do not count.
+
+| Atom | Li | Be | B | C | N | O | F | Na | K |
+|---|---|---|---|---|---|---|---|---|---|
+| $Z_{eff}$ | $1.30$ | $1.95$ | $2.60$ | $3.25$ | $3.90$ | $4.55$ | $5.20$ | $2.20$ | $2.20$ |
+
+Each step to the right adds $1-0.35 = 0.65$.
+
+**What it explains:** $4s$ is filled before $3d$ in potassium, but $4s$ electrons are **lost** before $3d$ in iron and zinc.
+
+> [!NOTE]
+> The rules are rough. They do not show the dips at B and O, because $s$ and $p$ are treated alike.
+
+</details>
+
+---
+
+<a id="11-contraction"></a>
+## 11. When d and f electrons screen badly
+
+![11. When d and f electrons screen badly](./assets/cards/c11.webp)
+
+<details><summary>📝 Text version (copy / search, clickable links)</summary>
+
+$d$ and $f$ electrons are spread out and screen badly. After a filled $d$ or $f$ subshell $Z_{eff}$ is larger than expected.
+
+| Effect | Example |
+|---|---|
+| after $3d^{10}$ | Ga is not larger than Al; its $IE_1$ is $579$ against $577$ |
+| after $4f^{14}$: **lanthanoid contraction** | Zr $160$ pm, Hf $159$ pm; Nb and Ta equal |
+| heavy $6s^2$ pair held tightly: **inert pair** | $\mathrm{Tl^+}$, $\mathrm{Pb^{2+}}$, $\mathrm{Bi^{3+}}$ are the stable ions |
+
+$$\text{Group 13:}\quad \mathrm{B>Tl>Ga>Al>In}\ \text{(first ionisation enthalpy)}$$
+
+> [!IMPORTANT]
+> Before you use "larger down the group", ask: does a $d$ or $f$ row lie in between?
+
+</details>
+
+---
+
+<a id="12-diagonal"></a>
+## 12. Second period and diagonal pairs
+
+![12. Second period and diagonal pairs](./assets/cards/c12.webp)
+
+<details><summary>📝 Text version (copy / search, clickable links)</summary>
+
+The first element of each group is unusual, because
+
+1. it is very small and has a high electronegativity,
+2. it has only four outer orbitals ($2s$, $2p$), so at most **four** bonds,
+3. it forms strong $p\pi$–$p\pi$ bonds: C=C, C=O, N≡N, O=O.
+
+**Diagonal relationship:** going right makes the atom smaller, going down makes it larger. On the diagonal both cancel.
+
+| Pair | What they share |
+|---|---|
+| Li and Mg | nitrides, normal oxides, carbonates that break up on heating |
+| Be and Al | amphoteric oxide and hydroxide, covalent chlorides with bridges |
+| B and Si | acidic oxides, volatile hydrides, metalloids |
+
+> [!WARNING]
+> Only four orbitals: $\mathrm{BF_4^-}$ and $\mathrm{BeF_4^{2-}}$ exist, but $\mathrm{BF_6^{3-}}$ does not. Aluminium can form $\mathrm{AlF_6^{3-}}$.
+
+</details>
+
+---
+
+<a id="13-scales"></a>
+## 13. Three scales of electronegativity
+
+![13. Three scales of electronegativity](./assets/cards/c13.webp)
+
+<details><summary>📝 Text version (copy / search, clickable links)</summary>
+
+| Scale | Idea | Formula |
+|---|---|---|
+| Pauling | an unequal bond is stronger than the average | $\Delta\chi = 0.102\sqrt{E_{AB}-\sqrt{E_{AA}E_{BB}}}$ (kJ/mol) |
+| Mulliken | average of holding and attracting | $\chi_M = \dfrac{IE+EA}2$ in eV; divide by $2.8$ for Pauling's scale |
+| Allred–Rochow | force on an electron at the edge | $\chi = 0.744+\dfrac{0.359\thinspace Z_{eff}}{r^2}$ ($r$ in Å) |
+
+With kJ/mol, Mulliken becomes $\chi\approx\dfrac{IE+EA}{540}$. Here $EA = -\Delta_{eg}H$.
+
+> [!NOTE]
+> For Allred–Rochow $Z_{eff}$ is that for an **additional** electron: all outer electrons count with $0.35$.
+
+> [!TIP]
+> X–O–H: if X is not electronegative, the X–O bond breaks: a **base** (NaOH). If X is electronegative, the O–H bond breaks: an **acid** (HOCl).
+
+</details>
+
+---
+
+<a id="14-go-deeper"></a>
+## 14. 🔭 Go deeper: which problem trains which idea
+
+| Idea | Start here | Then this | Go deeper |
+|---|---|---|---|
+| Place in the table | [B1](./02-solved-numericals.md#b1), [B2](./02-solved-numericals.md#b2) | [M10](./02-solved-numericals.md#m10) | [A4](./02-solved-numericals.md#a4), [P42](./03-practice.md#p42) |
+| Moseley | [P3](./03-practice.md#p3) | [P31](./03-practice.md#p31) | [A1](./02-solved-numericals.md#a1) |
+| Size of atoms | [B6](./02-solved-numericals.md#b6) | [M9](./02-solved-numericals.md#m9) | [A5](./02-solved-numericals.md#a5) |
+| Size of ions | [B7](./02-solved-numericals.md#b7) | [M3](./02-solved-numericals.md#m3) | [A14](./02-solved-numericals.md#a14), [P40](./03-practice.md#p40) |
+| Ionisation order | [B9](./02-solved-numericals.md#b9) | [M4](./02-solved-numericals.md#m4), [M7](./02-solved-numericals.md#m7) | [A8](./02-solved-numericals.md#a8) |
+| Successive values | [B10](./02-solved-numericals.md#b10) | [P19](./03-practice.md#p19), [P20](./03-practice.md#p20) | [A3](./02-solved-numericals.md#a3) |
+| Energy sums | [P21](./03-practice.md#p21) | [M5](./02-solved-numericals.md#m5), [M6](./02-solved-numericals.md#m6) | [A2](./02-solved-numericals.md#a2), [A10](./02-solved-numericals.md#a10) |
+| Electron gain | [B11](./02-solved-numericals.md#b11) | [M8](./02-solved-numericals.md#m8) | [A7](./02-solved-numericals.md#a7) |
+| Slater's rules | [P16](./03-practice.md#p16) | [M1](./02-solved-numericals.md#m1), [M2](./02-solved-numericals.md#m2) | [A12](./02-solved-numericals.md#a12), [P35](./03-practice.md#p35) |
+| Electronegativity scales | [P8](./03-practice.md#p8) | [M12](./02-solved-numericals.md#m12), [M13](./02-solved-numericals.md#m13) | [A9](./02-solved-numericals.md#a9), [A11](./02-solved-numericals.md#a11) |
+| Oxides, diagonal, inert pair | [B12](./02-solved-numericals.md#b12) | [M11](./02-solved-numericals.md#m11), [M14](./02-solved-numericals.md#m14) | [A15](./02-solved-numericals.md#a15) |
 
 ---
 
 ## ✅ One-line summary
 
-> Elements are arranged by **atomic number** (modern periodic law) into periods (valence shell $n$) and
-> groups (valence configuration), split into s/p/d/f blocks. The master variable is **size / effective
-> nuclear charge**: across a period radius ↓, IE ↑, electronegativity ↑, metallic character ↓; down a group
-> the reverse. Watch the half/fully-filled anomalies (B<Be, O<N; Cl more negative than F), use the
-> successive-IE jump to find valency, and read chemistry straight off an element's position.
+![The whole chapter in one box](./assets/cards/c15.webp)
 
-**Next:** [Solved Problems →](./02-solved-numericals.md)
+> Properties repeat because outer configurations repeat. Across a period the pull grows, so atoms get smaller and hold electrons more tightly. Down a group a new shell is added, so they get larger and hold them less. Learn the exceptions with their reasons: Be over B, N over O, Cl over F, and everything that follows a $d$ or $f$ row.
+
+**Next:** [Solved Numericals →](./02-solved-numericals.md)
