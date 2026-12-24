@@ -4,6 +4,8 @@
 > **Prerequisites:** right triangles, Pythagoras, quadratic equations
 > **JEE weightage:** High: two questions a year in JEE Main are common. Without these formulas neither calculus nor vectors nor waves work.
 
+> 🌱 **New to this chapter? Start with [Learn It Step by Step](./00-learn.md).** This page is for revision.
+
 > 🖨️ **Print it in colour:** [concepts.pdf](./assets/concepts.pdf)
 
 ## 📑 Index
