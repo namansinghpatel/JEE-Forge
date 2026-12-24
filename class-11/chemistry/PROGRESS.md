@@ -14,9 +14,10 @@ Chapters are tagged **Physical / Organic / Inorganic**, since that is how JEE ch
 | 04 | [Chemical Bonding & Molecular Structure](./04-chemical-bonding/) | Inorganic | ✅ built · ⭐ new standard |
 | 05 | [Thermodynamics (chemical)](./05-thermodynamics/) | Physical | ✅ built · ⭐ new standard |
 | 06 | [Equilibrium (Chemical Equilibrium)](./06-chemical-equilibrium/) | Physical | ✅ built · ⭐ new standard (chemical) |
-| 07 | Redox Reactions | Physical | ⬜ planned |
+| 06b | [Ionic Equilibrium (second half of Chapter 6)](./06b-ionic-equilibrium/) | Physical | ✅ built · ⭐ new standard |
+| 07 | [Redox Reactions](./07-redox-reactions/) | Physical | ✅ built · ⭐ new standard |
 | 08 | [Organic Chemistry — Basic Principles (GOC)](./08-organic-basic-principles/) | Organic | ✅ built · ⭐ new standard |
-| 09 | Hydrocarbons | Organic | ⬜ planned |
+| 09 | [Hydrocarbons](./09-hydrocarbons/) | Organic | ✅ built · ⭐ new standard |
 
 **Legend:** ✅ built · 🟨 in progress · ⬜ planned
 
@@ -72,13 +73,19 @@ one-page printable formula sheet. All shown as handwritten-style colour cards wi
 PDFs in `assets/`. Coaching notes are linked from `notes/README.md` (Google Drive), together with a list of **mistakes found in the
 coaching sheets**. Own handwritten pages go in `notes/my-pages/`.
 
-> **Note:** The JEE "Equilibrium" chapter also covers *ionic equilibrium* (acids/bases, pH, buffers,
-> solubility product). That half is a separate planned topic and can live as `06-ionic-equilibrium/`.
+### 06b — Ionic Equilibrium ✅ (built 2026-12-24, new standard)
+Same standard as the other chapters. Concepts (15 sections: 10 core + 4 Advanced + a **Go deeper** map:
+from acids, bases and pH over weak acids, salts and buffers to titration curves and the solubility product, then acids with several steps, mixtures, harder precipitation and complexes; **5 moving pictures**) · **45 solved** (15/15/15) · **45 practice** (15/15/15, hints + solutions) ·
+deep dive (10 sections, including this chemistry in space) · one-page printable formula sheet. Answers were checked with
+a program. All shown as handwritten-style colour cards with a text version under each card, plus printable PDFs in `assets/`. Source
+notes are linked from `notes/README.md` (Google Drive). Own handwritten pages go in `notes/my-pages/`.
 
----
-
-
----
+### 07 — Redox Reactions ✅ (built 2026-12-24, new standard)
+Same standard as the other chapters. Concepts (15 sections: 10 core + 4 Advanced + a **Go deeper** map:
+from losing and gaining electrons over oxidation numbers and the types of reactions to balancing and the Daniell cell, then structures with special oxygen or sulphur, n-factors, titrations and predicting reactions; **4 moving pictures**) · **45 solved** (15/15/15) · **45 practice** (15/15/15, hints + solutions) ·
+deep dive (10 sections, including this chemistry in space) · one-page printable formula sheet. Answers were checked with
+a program. All shown as handwritten-style colour cards with a text version under each card, plus printable PDFs in `assets/`. Source
+notes are linked from `notes/README.md` (Google Drive). Own handwritten pages go in `notes/my-pages/`.
 
 ### 08 — Organic Chemistry: Basic Principles (GOC) ✅ (reworked 2026-12-24, new standard)
 Same standard as Chapters 01 to 06. Concepts (14 sections: 10 core, from the degree of unsaturation to purification and analysis,
@@ -88,6 +95,14 @@ printable formula sheet. Names, isomer counts and stereoisomers were checked wit
 handwritten-style colour cards with a text version under each card, plus printable PDFs in `assets/`. Coaching notes are linked from
 `notes/README.md` (Google Drive), together with a list of **mistakes found in the coaching sheets**. Own handwritten pages go in
 `notes/my-pages/`.
+
+
+### 09 — Hydrocarbons ✅ (built 2026-12-24, new standard)
+Same standard as the other chapters. Concepts (16 sections: 11 core + 4 Advanced + a **Go deeper** map:
+from the four families over alkanes, alkenes and alkynes to benzene and its substitution, then rearrangements and stereochemistry, directing groups, side chains, dienes and finding a structure from its pieces; **5 moving pictures**) · **45 solved** (15/15/15) · **45 practice** (15/15/15, hints + solutions) ·
+deep dive (10 sections, including this chemistry in space) · one-page printable formula sheet. Answers were checked with
+a program. All shown as handwritten-style colour cards with a text version under each card, plus printable PDFs in `assets/`. Source
+notes are linked from `notes/README.md` (Google Drive). Own handwritten pages go in `notes/my-pages/`.
 
 
 > **Weightage note:** The mole concept is foundational — stoichiometry questions appear in JEE

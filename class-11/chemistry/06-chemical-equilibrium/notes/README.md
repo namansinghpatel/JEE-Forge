@@ -28,7 +28,7 @@ These sheets are useful, but please correct these points on your copy.
 | Chapter PDF, page 9, graph (c) | at $Q = K$ the lines still change | at equilibrium both lines are flat from the start |
 | Formula poster 2, no. 4 | $K_c = [\text{products}]^a/([a]^a[1-\alpha]^n)$ | this formula has no meaning. Use the ICE table |
 
-**Ionic equilibrium (second half, comes later)**
+**Ionic equilibrium** (second half: now its own chapter, [06b Ionic Equilibrium](../../06b-ionic-equilibrium/01-concepts.md), with the full list in its [notes](../../06b-ionic-equilibrium/notes/README.md))
 
 | Sheet | It says | Correct |
 |---|---|---|
