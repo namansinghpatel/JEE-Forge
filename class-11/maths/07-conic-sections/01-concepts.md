@@ -4,6 +4,8 @@
 > **Prerequisites:** straight lines (distance of a point from a line), completing the square, quadratic equations
 > **JEE weightage:** Very high: two or three questions a year in JEE Main, and regularly several marks in JEE Advanced.
 
+> 🌱 **New to this chapter? Start with [Learn It Step by Step](./00-learn.md).** This page is for revision.
+
 > 🖨️ **Print it in colour:** [concepts.pdf](./assets/concepts.pdf)
 
 ## 📑 Index
