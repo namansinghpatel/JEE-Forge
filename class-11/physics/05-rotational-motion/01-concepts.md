@@ -1,298 +1,448 @@
 # Rotational Motion — Concepts
 
-> **Class 11 · Physics · Chapter 5** — System of Particles & Rotational Motion
-> **Prerequisites:** Vectors, Kinematics, Newton's Laws, Work–Energy theorem
-> **JEE weightage:** High — a core mechanics chapter, heavily tested in both Main & Advanced.
+> **Class 11 · Physics · Chapter 5** — centre of mass, torque, moment of inertia, angular momentum, rolling
+> **Prerequisites:** [Laws of Motion](../03-laws-of-motion/01-concepts.md), [Work, Energy & Power](../04-work-energy-power/01-concepts.md), vectors
+> **JEE weightage:** Very high. One of the most important mechanics chapters in Main and Advanced.
 
----
+> 🖨️ **Print it in colour:** [concepts.pdf](./assets/concepts.pdf)
 
 ## 📑 Index
 
-1. [The rigid body idea](#1-the-rigid-body-idea)
-2. [Centre of mass (COM)](#2-centre-of-mass-com)
-3. [Angular kinematics](#3-angular-kinematics)
-4. [Torque — the cause of rotation](#4-torque--the-cause-of-rotation)
-5. [Moment of inertia — rotational mass](#5-moment-of-inertia--rotational-mass)
-6. [Rotational Newton's second law](#6-rotational-newtons-second-law)
+1. [Centre of mass](#1-centre-of-mass)
+2. [Motion of the centre of mass](#2-motion-of-com)
+3. [Angular motion](#3-angular-kinematics)
+4. [Torque and equilibrium](#4-torque)
+5. [Moment of inertia](#5-moment-of-inertia)
+6. [Torque, energy and power](#6-second-law)
 7. [Angular momentum](#7-angular-momentum)
-8. [Rolling motion](#8-rolling-motion)
-9. [The full linear ↔ rotational dictionary](#9-the-full-linear--rotational-dictionary)
+8. [Rolling](#8-rolling)
 
-Related: [Solved Numericals](./02-solved-numericals.md) · [Practice Range](./03-practice.md) · [Deep Dive](./04-deep-dive.md) · [Formula Recap](./05-formula-recap.md)
+**Advanced (JEE Main & Advanced depth):**
+
+9. [Rolling with a push, a pull or a spin](#9-rolling-advanced)
+10. [Hinged rods and the hinge force](#10-hinged)
+11. [Hits and jerks: collisions with rods](#11-collisions)
+12. [Toppling and ladders](#12-toppling)
+13. [🔭 Go deeper: which problem trains which idea](#13-go-deeper)
+
+Related: [Solved Numericals](./02-solved-numericals.md) · [Practice Range](./03-practice.md) · [Deep Dive](./04-deep-dive.md) · [Formula Sheet](./05-formula-recap.md)
 
 ---
 
 ## 🗺️ Concept map
 
-![Rotational Motion concept map](./assets/concept-map.svg)
+![Rotational Motion concept map](./assets/cards/c0.webp)
 
-<details><summary>Mermaid source (for editing in VS Code / Obsidian — GitHub renders the SVG above)</summary>
+---
 
-```text
-flowchart TD
-    A["Rigid Body"] --> B["Centre of Mass"]
-    A --> C["Rotational Kinematics"]
-    C --> C1["θ, ω, α"]
-    C --> C2["Equations of motion<br/>analogous to linear"]
-    A --> D["Torque: τ = r × F"]
-    D --> E["Moment of Inertia I"]
-    E --> E1["Parallel & Perpendicular axis theorems"]
-    D --> F["Newton's 2nd law: τ = I α"]
-    F --> G["Angular Momentum L = I ω"]
-    G --> H["Conservation of L (τ_ext = 0)"]
-    F --> J["Rotational KE = ½ I ω²"]
-    A --> K["Rolling Motion"]
-    K --> K1["Rolling without slipping: v = Rω"]
-    K --> J
-```
-> To use it as a live diagram, change the ` ```text ` fence to ` ```mermaid ` in an editor that supports Mermaid.
+<a id="1-centre-of-mass"></a>
+## 1. Centre of mass
+
+![1. Centre of mass](./assets/cards/c1.webp)
+
+<details><summary>📝 Text version (copy / search, clickable links)</summary>
+
+The centre of mass (COM) is the average position of the mass, each part weighted by its mass:
+$$\boxed{\vec r_{cm} = \frac{m_1\vec r_1+m_2\vec r_2+\cdots}{m_1+m_2+\cdots} = \frac1M\int\vec r\ dm}$$
+
+- Two masses: it lies on the line joining them, **closer to the heavier one**. $m_1d_1 = m_2d_2$.
+- A uniform symmetric body: it lies on every axis of symmetry.
+- It may lie **outside** the material, as in a ring.
+
+| Uniform body | Position of COM |
+|---|---|
+| Triangle (plate) | $\tfrac h3$ above the base |
+| Half ring | $\tfrac{2R}{\pi}$ from the centre |
+| Half disc | $\tfrac{4R}{3\pi}$ from the centre |
+| Hollow hemisphere | $\tfrac R2$ from the centre |
+| Solid hemisphere | $\tfrac{3R}{8}$ from the centre |
+| Solid cone | $\tfrac h4$ above the base |
+| Hollow cone (no base) | $\tfrac h3$ above the base |
+
+**Body with a hole:** treat the hole as a **negative mass** at its own centre:
+$$x_{cm} = \frac{M_{whole}x_1-m_{hole}x_2}{M_{whole}-m_{hole}}$$
+
+> [!TIP]
+> Break any shape into simple parts. Replace each part by a point mass at its own COM.
 
 </details>
 
 ---
 
-## 1. The rigid body idea
+<a id="2-motion-of-com"></a>
+## 2. Motion of the centre of mass
 
-A **rigid body** is an idealised object in which the distance between any two
-particles stays fixed, no matter what forces act. Real bodies deform a little;
-we ignore that.
+![2. Motion of the centre of mass](./assets/cards/c2.webp)
 
-A rigid body can have two kinds of motion:
+<details><summary>📝 Text version (copy / search, clickable links)</summary>
 
-- **Translation** — every particle moves with the same velocity (the whole body shifts).
-- **Rotation** — every particle moves in a circle about a common fixed line called the **axis of rotation**. Particles farther from the axis move faster.
+$$\vec v_{cm} = \frac{m_1\vec v_1+m_2\vec v_2+\cdots}{M} \qquad \vec P = M\vec v_{cm}$$
 
-General motion = translation of the centre of mass **+** rotation about the centre of mass. This decomposition is the single most useful idea in the chapter.
+Internal forces cancel in pairs, so only **outside** forces matter:
+$$\boxed{\vec F_{ext} = M\vec a_{cm}}$$
 
-> [!NOTE]
-> In **pure rotation** about a fixed axis, each particle traces a circle whose plane is perpendicular to the axis and whose centre lies on the axis. All particles share the **same** angular displacement, angular velocity and angular acceleration — only their *linear* quantities differ.
-
----
-
-## 2. Centre of mass (COM)
-
-The centre of mass is the mass-weighted average position of a system — the point that moves as if all mass and all external force were concentrated there.
-
-**Discrete system:**
-$$\vec{r}_{cm} = \frac{\sum_i m_i \vec{r}_i}{\sum_i m_i} = \frac{m_1\vec{r}_1 + m_2\vec{r}_2 + \cdots}{m_1 + m_2 + \cdots}$$
-
-**Continuous body:**
-$$\vec{r}_{cm} = \frac{1}{M}\int \vec{r}\,dm$$
-
-**Key results (COM of standard bodies):**
-
-| Body | Location of COM |
-|---|---|
-| Uniform rod (length $L$) | midpoint, $L/2$ |
-| Uniform ring / disc / sphere | geometric centre |
-| Triangular lamina | centroid (intersection of medians) |
-| Semicircular ring (radius $R$) | $\dfrac{2R}{\pi}$ from centre |
-| Semicircular disc (radius $R$) | $\dfrac{4R}{3\pi}$ from centre |
-| Solid hemisphere (radius $R$) | $\dfrac{3R}{8}$ from centre |
-
-**Motion of the COM:**
-$$M\vec{a}_{cm} = \vec{F}_{ext}$$
-
-Internal forces cancel in pairs (Newton's third law), so only **external** forces move the COM. If $\vec{F}_{ext}=0$, the COM velocity is constant — this is why an exploding shell's COM keeps following the original parabola.
-
-![Centre of mass of a two-particle system and a rod](./assets/centre-of-mass.svg)
-
----
-
-## 3. Angular kinematics
-
-For rotation about a fixed axis we use **angular** quantities, each the rotational twin of a linear quantity.
-
-| Linear | Angular | Relation |
-|---|---|---|
-| displacement $s$ | angular displacement $\theta$ (rad) | $s = R\theta$ |
-| velocity $v$ | angular velocity $\omega = \dfrac{d\theta}{dt}$ | $v = R\omega$ |
-| acceleration $a$ | angular acceleration $\alpha = \dfrac{d\omega}{dt}$ | $a_t = R\alpha$ |
-
-- $\omega$ and $\alpha$ are **vectors** along the axis; direction by the **right-hand rule** (curl fingers along rotation, thumb gives $\vec\omega$).
-- A point at distance $R$ from the axis has **tangential** acceleration $a_t = R\alpha$ and **centripetal** (radial) acceleration $a_c = \omega^2 R = v^2/R$. Total linear acceleration $a = \sqrt{a_t^2 + a_c^2}$.
-
-**Equations of rotational motion** (constant $\alpha$) — identical in form to the linear SUVAT equations:
-
-$$\omega = \omega_0 + \alpha t$$
-$$\theta = \omega_0 t + \tfrac{1}{2}\alpha t^2$$
-$$\omega^2 = \omega_0^2 + 2\alpha\theta$$
-$$\theta_{n^{th}} = \omega_0 + \tfrac{\alpha}{2}(2n-1)$$
-
-![Angular displacement, velocity and tangential vs centripetal acceleration](./assets/angular-kinematics.svg)
-
-> [!TIP]
-> Whenever you can write a linear equation, there is a rotational one with the swap
-> $s\to\theta,\ v\to\omega,\ a\to\alpha,\ m\to I,\ F\to\tau,\ p\to L$. Learn the
-> dictionary once and half this chapter is free.
-
----
-
-## 4. Torque — the cause of rotation
-
-A force makes a body rotate only through its **turning effect**, the **torque** (moment of force):
-
-$$\boxed{\vec{\tau} = \vec{r}\times\vec{F}}\qquad |\vec\tau| = rF\sin\theta = F\cdot r_\perp$$
-
-- $\vec r$ = position vector from the axis/pivot to the point where $\vec F$ acts.
-- $r_\perp = r\sin\theta$ is the **moment arm** (perpendicular distance from axis to the line of force).
-- SI unit: $\mathrm{N\cdot m}$. Direction: perpendicular to the plane of $\vec r$ and $\vec F$ (right-hand rule).
-
-Only the component of force **perpendicular** to $\vec r$ produces torque. A force whose line passes through the axis ($\theta = 0$) gives zero torque — that is why pushing a door at the hinge does nothing.
-
-![Torque: moment arm and r cross F](./assets/torque.svg)
-
-> [!IMPORTANT]
-> Torque is **always** defined about a point or axis. "The torque of this force"
-> is meaningless until you say *about which point*. The same force has different
-> torques about different axes.
-
----
-
-## 5. Moment of inertia — rotational mass
-
-**Moment of inertia** $I$ measures how hard it is to change a body's rotation — the rotational analogue of mass.
-
-$$I = \sum_i m_i r_i^2 \qquad\text{or}\qquad I = \int r^2\,dm$$
-
-where $r$ is each mass element's **perpendicular distance from the axis**. Unit: $\mathrm{kg\cdot m^2}$.
-
-Unlike mass, $I$ depends on the **axis chosen** and on **how mass is distributed** — mass far from the axis counts much more ($r^2$).
-
-**Radius of gyration** $k$: the single distance at which the whole mass could sit to give the same $I$:
-$$I = Mk^2 \quad\Rightarrow\quad k = \sqrt{I/M}$$
-
-### Standard moments of inertia (memorise these)
-
-| Body (mass $M$) | Axis | $I$ |
-|---|---|---|
-| Thin rod, length $L$ | through centre, ⟂ to rod | $\dfrac{1}{12}ML^2$ |
-| Thin rod, length $L$ | through one end, ⟂ to rod | $\dfrac{1}{3}ML^2$ |
-| Ring, radius $R$ | through centre, ⟂ to plane | $MR^2$ |
-| Ring, radius $R$ | any diameter | $\dfrac{1}{2}MR^2$ |
-| Disc, radius $R$ | through centre, ⟂ to plane | $\dfrac{1}{2}MR^2$ |
-| Disc, radius $R$ | any diameter | $\dfrac{1}{4}MR^2$ |
-| Solid sphere, radius $R$ | through centre (diameter) | $\dfrac{2}{5}MR^2$ |
-| Hollow sphere, radius $R$ | through centre (diameter) | $\dfrac{2}{3}MR^2$ |
-| Solid cylinder, radius $R$ | central (long) axis | $\dfrac{1}{2}MR^2$ |
-| Hollow cylinder / shell | central axis | $MR^2$ |
-
-![Moment of inertia of common rigid bodies](./assets/moment-of-inertia.svg)
-
-### The two axis theorems
-
-**Parallel axis theorem** — for an axis parallel to one through the COM, a distance $d$ away:
-$$\boxed{I = I_{cm} + Md^2}$$
-
-**Perpendicular axis theorem** — for a **planar (2-D) lamina** only, with $z$ perpendicular to the plane and $x,y$ in the plane through the same point:
-$$\boxed{I_z = I_x + I_y}$$
+- No outside force: $\vec v_{cm}$ is constant. If it was at rest, the COM **stays at the same point**.
+- This works separately along each direction. A man walking on a boat: no outside **horizontal** force, so the COM does not move sideways.
+- A shell that bursts in the air: the COM goes on along the old parabola, until a piece hits the ground.
 
 > [!WARNING]
-> The perpendicular-axis theorem works **only for flat laminae** (ring, disc, square plate) — never for 3-D bodies like a sphere or solid cylinder. The parallel-axis theorem works for **any** body but $I_{cm}$ must be the moment of inertia about the parallel axis **through the centre of mass**.
+> "No outside force" does not mean "COM at rest". It means "COM keeps its velocity".
 
-**Example — disc diameter from perpendicular axis theorem:** For a disc, $I_z=\tfrac12 MR^2$. By symmetry $I_x=I_y$, so $I_z=2I_x \Rightarrow I_x=\tfrac14 MR^2$. ✔ matches the table.
+> [!NOTE]
+> The kinetic energy of a system splits into two parts: $K = \tfrac12Mv_{cm}^2+K_{\text{relative to COM}}$. Internal forces can change only the second part.
 
----
-
-## 6. Rotational Newton's second law
-
-Torque produces angular acceleration exactly as force produces linear acceleration:
-
-$$\boxed{\vec\tau_{net} = I\vec\alpha}$$
-
-This is derived from $\vec\tau = \vec r \times \vec F$ summed over all particles; internal torques cancel in pairs, leaving only external torque.
-
-**Rotational work and power:**
-$$W = \int \tau\,d\theta, \qquad P = \tau\omega$$
-
-**Rotational kinetic energy:**
-$$\boxed{K_{rot} = \tfrac{1}{2}I\omega^2}$$
-
-**Work–energy theorem (rotational):** $W_{net} = \Delta K_{rot} = \tfrac12 I\omega_f^2 - \tfrac12 I\omega_i^2$.
+</details>
 
 ---
 
+<a id="3-angular-kinematics"></a>
+## 3. Angular motion
+
+![3. Angular motion](./assets/cards/c3.webp)
+
+<details><summary>📝 Text version (copy / search, clickable links)</summary>
+
+In a **rigid body** the distances between particles never change. When it turns about a fixed axis, every particle moves in a circle. All have the **same** $\theta$, $\omega$ and $\alpha$.
+
+| Linear | Angular | Link at distance $r$ |
+|---|---|---|
+| $s$ | $\theta$ (radian) | $s = r\theta$ |
+| $v$ | $\omega = \dfrac{d\theta}{dt}$ | $v = r\omega$ |
+| $a_t$ | $\alpha = \dfrac{d\omega}{dt}$ | $a_t = r\alpha$ |
+
+A particle also has the inward acceleration $a_c = \omega^2r$. The total is $\sqrt{a_t^2+a_c^2}$.
+
+**For constant $\alpha$:**
+$$\omega = \omega_0+\alpha t \qquad \theta = \omega_0t+\tfrac12\alpha t^2 \qquad \omega^2 = \omega_0^2+2\alpha\theta$$
+
+Direction of $\vec\omega$: curl the fingers of the right hand along the rotation. The thumb gives $\vec\omega$, **along the axis**.
+
+> [!TIP]
+> $1$ turn $= 2\pi$ rad. $N$ rpm $= \dfrac{2\pi N}{60}$ rad/s. Always use radians in these formulas.
+
+> [!WARNING]
+> $\alpha<0$ means slowing down only if $\omega>0$. If both are negative, the body is speeding up in the other sense.
+
+</details>
+
+---
+
+<a id="4-torque"></a>
+## 4. Torque and equilibrium
+
+![4. Torque and equilibrium](./assets/cards/c4.webp)
+
+<details><summary>📝 Text version (copy / search, clickable links)</summary>
+
+Torque is the turning effect of a force about a point:
+$$\boxed{\vec\tau = \vec r\times\vec F \qquad \tau = rF\sin\theta = F\times(\text{perpendicular distance})}$$
+
+The perpendicular distance from the point to the line of the force is the **lever arm**. If the line passes through the point, the torque is zero.
+
+> [!IMPORTANT]
+> Always say **about which point**. The same force has different torques about different points.
+
+**Equilibrium of a rigid body** needs both:
+$$\sum\vec F = 0 \qquad \sum\vec\tau = 0$$
+
+- If the forces add to zero, the total torque is the same about every point. So choose any point you like.
+- Choose the point where the **most unknown forces** act. They disappear from the equation.
+- Weight acts at the centre of gravity. In uniform gravity this is the COM.
+- A **couple** is a pair of equal and opposite forces a distance $d$ apart. It gives a torque $Fd$ and no net force.
+
+> [!NOTE]
+> Torque and work both have the unit N m, but only work is written in joules.
+
+</details>
+
+---
+
+<a id="5-moment-of-inertia"></a>
+## 5. Moment of inertia
+
+![5. Moment of inertia](./assets/cards/c5.webp)
+
+<details><summary>📝 Text version (copy / search, clickable links)</summary>
+
+Moment of inertia $I$ plays the part of mass in rotation:
+$$\boxed{I = \sum mr^2 = \int r^2\ dm = Mk^2}$$
+
+$r$ is the distance **from the axis**. $k$ is the **radius of gyration**. $I$ depends on the axis and on how far out the mass lies.
+
+| Body | Axis | $I$ |
+|---|---|---|
+| Rod, length $L$ | centre, perpendicular | $\tfrac1{12}ML^2$ |
+| Rod, length $L$ | end, perpendicular | $\tfrac13ML^2$ |
+| Ring, hollow cylinder | own axis | $MR^2$ |
+| Disc, solid cylinder | own axis | $\tfrac12MR^2$ |
+| Solid sphere | diameter | $\tfrac25MR^2$ |
+| Hollow sphere | diameter | $\tfrac23MR^2$ |
+| Ring | diameter | $\tfrac12MR^2$ |
+| Disc | diameter | $\tfrac14MR^2$ |
+| Rectangle $a\times b$ | centre, perpendicular | $\tfrac1{12}M(a^2+b^2)$ |
+
+**Parallel axes** (any body), distance $d$ from the axis through the COM:
+$$\boxed{I = I_{cm}+Md^2}$$
+
+**Perpendicular axes** (**flat bodies only**), $z$ perpendicular to the plane:
+$$\boxed{I_z = I_x+I_y}$$
+
+> [!WARNING]
+> - The parallel axis theorem must **start from the COM axis**. To go from one end axis to another, go through the COM.
+> - The perpendicular axis theorem fails for spheres and cylinders.
+
+> [!TIP]
+> Moments of inertia about the **same axis** add and subtract. That handles holes and joined bodies.
+
+</details>
+
+---
+
+<a id="6-second-law"></a>
+## 6. Torque, energy and power
+
+![6. Torque, energy and power](./assets/cards/c6.webp)
+
+<details><summary>📝 Text version (copy / search, clickable links)</summary>
+
+For a fixed axis, or about the COM:
+$$\boxed{\tau_{net} = I\alpha}$$
+
+$$K = \tfrac12I\omega^2 \qquad W = \int\tau\ d\theta \qquad P = \tau\omega$$
+
+**A real pulley** has mass, so the tensions on its two sides are **different**:
+
+- each block: $F = ma$,
+- pulley: $(T_2-T_1)R = I\alpha$,
+- string does not slip: $a = R\alpha$.
+
+For masses $m_1<m_2$ over a disc of mass $M$: $\thickspace a = \dfrac{(m_2-m_1)g}{m_1+m_2+\frac M2}$.
+
+> [!TIP]
+> In the denominator, a pulley or drum counts as an extra mass $\dfrac{I}{R^2}$: $\tfrac M2$ for a disc, $M$ for a ring.
+
+> [!WARNING]
+> A block hanging from a drum does **not** pull it with $mg$. It pulls with $T$, and $T<mg$ while the block speeds up downward.
+
+</details>
+
+---
+
+<a id="7-angular-momentum"></a>
 ## 7. Angular momentum
 
-The rotational analogue of linear momentum:
+![7. Angular momentum](./assets/cards/c7.webp)
 
-$$\vec L = \vec r \times \vec p \qquad\text{(particle)}, \qquad \vec L = I\vec\omega \qquad\text{(rigid body, fixed axis)}$$
+<details><summary>📝 Text version (copy / search, clickable links)</summary>
 
-Unit: $\mathrm{kg\cdot m^2/s}$. The rotational Newton's law in its most general form is:
+- Particle: $\vec L = \vec r\times\vec p$, size $mv\times$ (perpendicular distance of its line from the point).
+- Rigid body about a fixed symmetry axis: $L = I\omega$.
+- Body that moves **and** spins: $L = Mv_{cm}d+I_{cm}\omega$, with signs. $d$ is the perpendicular distance of the COM's path from the point.
 
 $$\boxed{\vec\tau_{ext} = \frac{d\vec L}{dt}}$$
 
-### Conservation of angular momentum
+**No outside torque about a point or axis: $L$ about it is conserved.**
+$$I_1\omega_1 = I_2\omega_2$$
 
-If the **net external torque is zero**, angular momentum is conserved:
+- A skater pulls her arms in: $I$ falls, $\omega$ rises.
+- Planets: the Sun's pull has no torque about the Sun, so $mvr_\perp$ is constant. They move fastest when nearest.
 
-$$\tau_{ext}=0 \;\Rightarrow\; \vec L = \text{constant} \;\Rightarrow\; I_1\omega_1 = I_2\omega_2$$
+> [!IMPORTANT]
+> $L$ conserved does **not** mean energy conserved. $K = \dfrac{L^2}{2I}$. When $I$ decreases, $K$ increases: the skater's muscles do work. When a ring is dropped on a spinning disc, $K$ decreases: friction makes heat.
 
-This is why a spinning skater speeds up on pulling the arms in ($I$ drops, $\omega$ rises so $I\omega$ stays fixed), and why a diver tucks to spin faster.
+> [!WARNING]
+> A particle moving in a **straight line** has angular momentum about any point not on that line.
 
-![Conservation of angular momentum: skater pulling arms in](./assets/angular-momentum.svg)
+</details>
+
+---
+
+<a id="8-rolling"></a>
+## 8. Rolling
+
+![8. Rolling](./assets/cards/c8.webp)
+
+<details><summary>📝 Text version (copy / search, clickable links)</summary>
+
+Rolling = the COM moves with $v$ **and** the body spins with $\omega$ about it. **Pure rolling** means that the contact point does not slip:
+$$\boxed{v = R\omega \qquad a = R\alpha}$$
+
+On fixed ground the contact point is at rest for an instant, and the top moves at $2v$.
+
+**Energy:**
+$$K = \tfrac12Mv^2+\tfrac12I\omega^2 = \tfrac12Mv^2\left(1+\frac{k^2}{R^2}\right)$$
+
+**Down a slope** of angle $\theta$, from rest, height $h$:
+$$\boxed{a = \frac{g\sin\theta}{1+\frac{k^2}{R^2}} \qquad v = \sqrt{\frac{2gh}{1+\frac{k^2}{R^2}}}}$$
+
+| Body | $\dfrac{k^2}{R^2}$ | $\dfrac{a}{g\sin\theta}$ | Energy | Place in a race |
+|---|---|---|---|---|
+| Solid sphere | $\tfrac25$ | $\tfrac57$ | $\tfrac7{10}Mv^2$ | 1 |
+| Disc, solid cylinder | $\tfrac12$ | $\tfrac23$ | $\tfrac34Mv^2$ | 2 |
+| Hollow sphere | $\tfrac23$ | $\tfrac35$ | $\tfrac56Mv^2$ | 3 |
+| Ring, hollow cylinder | $1$ | $\tfrac12$ | $Mv^2$ | 4 |
+
+**Friction needed:** $\thickspace f = \dfrac{Mg\sin\theta}{1+R^2/k^2}$ up the slope, so $\thickspace \mu\ge\dfrac{\tan\theta}{1+R^2/k^2}$.
+
+> [!IMPORTANT]
+> In pure rolling on fixed ground friction is **static** and does **no work**. Energy is conserved.
+
+> [!WARNING]
+> On a perfectly smooth slope a body released from rest does not roll. It slides with $a = g\sin\theta$.
+
+</details>
+
+---
+
+<a id="9-rolling-advanced"></a>
+## 9. Rolling with a push, a pull or a spin
+
+![9. Rolling with a push, a pull or a spin](./assets/cards/c9.webp)
+
+<details><summary>📝 Text version (copy / search, clickable links)</summary>
+
+**Force $F$ at height $h$ above the centre** (below the centre: $h$ negative). Take torque about the contact point:
+$$\boxed{a = \frac{F}{M}\cdot\frac{1+\frac hR}{1+\frac{k^2}{R^2}}}$$
+
+Then find friction from $F\pm f = Ma$. It can point **either way**:
+
+- pulled at the centre ($h = 0$): friction **backward**,
+- pulled at the top ($h = R$): friction **forward** (for a ring, zero),
+- $h = \dfrac{k^2}{R}$: no friction needed. For a solid sphere this is $\tfrac25R$ above the centre.
+
+**Spool.** Extend the line of the thread. If it passes above the contact point, the spool rolls towards the pull. If it passes below, away. If it passes **through** the contact point ($\cos\phi = \tfrac rR$), it cannot roll: it stays, or slides if you pull hard.
+
+**Sliding first, rolling later.** Kinetic friction acts at the floor. About a point on the floor line it has no torque, so
+$$Mv_0R+I\omega_0 = Mv_fR+I\frac{v_f}{R}$$
+
+Thrown without spin: $v_f = \dfrac{v_0}{1+k^2/R^2}$. A solid sphere keeps $\tfrac57$ of its speed. Backspin counts as negative $\omega_0$.
 
 > [!NOTE]
-> $K_{rot}=\tfrac12 I\omega^2 = \dfrac{L^2}{2I}$. When $I$ decreases at constant $L$, kinetic energy **increases** — the extra energy comes from the work the skater does pulling the arms in. Momentum is conserved; energy is not "automatically" conserved.
+> $v_f$ does not depend on $\mu$. A rougher floor only makes rolling start sooner.
+
+> [!WARNING]
+> On a **moving** plank, pure rolling means that the contact point has the velocity of the plank, not zero.
+
+</details>
 
 ---
 
-## 8. Rolling motion
+<a id="10-hinged"></a>
+## 10. Hinged rods and the hinge force
 
-Rolling = translation of the COM **+** rotation about the COM.
+![10. Hinged rods and the hinge force](./assets/cards/c10.webp)
 
-**Rolling without slipping** (the contact point is instantaneously at rest):
-$$\boxed{v_{cm} = R\omega}, \qquad a_{cm} = R\alpha$$
+<details><summary>📝 Text version (copy / search, clickable links)</summary>
 
-**Velocity of points on a rolling wheel:** topmost point moves at $2v_{cm}$, centre at $v_{cm}$, contact point at $0$.
+Rod of length $L$ hinged at one end, released from the horizontal. After it has turned through $\theta$:
 
-**Total kinetic energy of a rolling body:**
-$$K = \underbrace{\tfrac12 Mv_{cm}^2}_{\text{translation}} + \underbrace{\tfrac12 I_{cm}\omega^2}_{\text{rotation}} = \tfrac12 Mv_{cm}^2\left(1 + \frac{I_{cm}}{MR^2}\right) = \tfrac12 Mv_{cm}^2\left(1+\frac{k^2}{R^2}\right)$$
+$$\text{Torque: }\ Mg\frac L2\cos\theta = \frac{ML^2}{3}\alpha \qquad \text{Energy: }\ Mg\frac L2\sin\theta = \frac12\cdot\frac{ML^2}{3}\omega^2$$
 
-**Rolling down an incline** (angle $\theta$, no slipping):
-$$a_{cm} = \frac{g\sin\theta}{1 + \dfrac{k^2}{R^2}}, \qquad v = \sqrt{\frac{2gh}{1+\dfrac{k^2}{R^2}}}$$
+$$\alpha = \frac{3g\cos\theta}{2L} \qquad \omega^2 = \frac{3g\sin\theta}{L}$$
 
-The factor $k^2/R^2$ (the **shape factor**) decides the race down the incline — it is independent of mass and radius:
+**Hinge force:** apply $\vec F = M\vec a_{cm}$. The COM is at $\tfrac L2$ and has two accelerations: $\alpha\tfrac L2$ along its path and $\omega^2\tfrac L2$ towards the hinge.
 
-| Body | $k^2/R^2$ | $a_{cm}$ (as fraction of $g\sin\theta$) | Finishing order |
-|---|---|---|---|
-| Solid sphere | $2/5$ | $0.714$ | 🥇 fastest |
-| Solid cylinder/disc | $1/2$ | $0.667$ | 🥈 |
-| Hollow sphere | $2/3$ | $0.600$ | 🥉 |
-| Ring/hollow cylinder | $1$ | $0.500$ | slowest |
+| | At release | When vertical |
+|---|---|---|
+| $\alpha$ | $\dfrac{3g}{2L}$ | $0$ |
+| $\omega$ | $0$ | $\sqrt{\dfrac{3g}{L}}$ |
+| Hinge force | $\tfrac14Mg$ up | $\tfrac52Mg$ up |
 
-Minimum friction coefficient needed to roll without slipping:
-$$\mu_{min} = \frac{\tan\theta}{1+\dfrac{R^2}{k^2}} = \frac{(k^2/R^2)\tan\theta}{1+k^2/R^2}$$
-
-![Rolling without slipping: velocity of contact, centre and top points, and rolling down an incline](./assets/rolling.svg)
+At release the free end accelerates at $\tfrac32g$, **more than $g$**.
 
 > [!TIP]
-> The **solid sphere always wins** the roll-down race because it has the smallest
-> $k^2/R^2$ — the most mass concentrated near the axis. Mass and radius cancel
-> out entirely, so a marble and a bowling ball (both solid spheres) tie.
+> Order of work: energy for $\omega$, torque about the hinge for $\alpha$, then $F = Ma$ of the COM for the hinge force.
+
+> [!WARNING]
+> The torque equation about the hinge does not contain the hinge force. That is why it is easy. But it can never give you the hinge force either.
+
+</details>
 
 ---
 
-## 9. The full linear ↔ rotational dictionary
+<a id="11-collisions"></a>
+## 11. Hits and jerks: collisions with rods
 
-| Quantity | Linear | Rotational |
+![11. Hits and jerks: collisions with rods](./assets/cards/c11.webp)
+
+<details><summary>📝 Text version (copy / search, clickable links)</summary>
+
+| | Rod **hinged** | Rod **free** on a smooth table |
 |---|---|---|
-| Inertia | mass $m$ | moment of inertia $I$ |
-| Cause of change | force $F$ | torque $\tau$ |
-| Newton's 2nd law | $F = ma$ | $\tau = I\alpha$ |
-| Momentum | $p = mv$ | $L = I\omega$ |
-| Law of motion | $F = dp/dt$ | $\tau = dL/dt$ |
-| Kinetic energy | $\tfrac12 mv^2$ | $\tfrac12 I\omega^2$ |
-| Work | $Fs$ | $\tau\theta$ |
-| Power | $Fv$ | $\tau\omega$ |
-| Equilibrium | $\sum F = 0$ | $\sum \tau = 0$ |
+| Linear momentum | not conserved (hinge pushes) | conserved |
+| Angular momentum | conserved about the hinge | conserved about any fixed point |
+| Kinetic energy | only if elastic | only if elastic |
+
+**Impulse $J$ at distance $x$ from the COM of a free body:**
+$$J = Mv_{cm} \qquad Jx = I_{cm}\omega$$
+
+**Elastic hit:** speed of separation = speed of approach, for the two **points** that touch.
+
+**Sweet spot.** A rod hinged at its top and hit at $\tfrac23L$ below the hinge: the hinge feels no jerk. For any body: $x = \dfrac{I_{hinge}}{Md}$, where $d$ is the distance from the hinge to the COM.
+
+> [!IMPORTANT]
+> Split every problem into **event** and **process**. The hit is an event: use momentum. The swing after it is a process: use energy.
+
+> [!WARNING]
+> If a particle sticks to a **free** rod, the COM shifts. Take $L$ and $I$ about the **new** COM.
+
+</details>
+
+---
+
+<a id="12-toppling"></a>
+## 12. Toppling and ladders
+
+![12. Toppling and ladders](./assets/cards/c12.webp)
+
+<details><summary>📝 Text version (copy / search, clickable links)</summary>
+
+As you push harder, the normal force moves towards the front edge. At the edge it can move no further, and the body **topples**.
+
+**Block** (base $b$, height $H$) on a slope:
+
+- topples when $\tan\theta>\dfrac bH$ (the line of the weight leaves the base),
+- slides when $\tan\theta>\mu$.
+
+Whichever angle is **smaller** happens first.
+
+**Pushed horizontally at height $h$ on a level floor:** toppling needs $Fh>Mg\tfrac b2$, sliding needs $F>\mu Mg$. It slides first if $h<\dfrac{b}{2\mu}$.
+
+**Ladder, smooth wall, rough floor, angle $\theta$ with the floor:** torque about the foot gives
+$$N_{wall} = \frac{Mg}{2\tan\theta} \qquad \boxed{\mu\ge\frac{1}{2\tan\theta}}$$
+
+A person climbing higher makes $N_{wall}$ grow, so the ladder is most likely to slip when the person is near the top.
+
+> [!TIP]
+> A lower centre of mass and a wider base make a body harder to topple. That is why racing cars are low and wide.
+
+</details>
+
+---
+
+<a id="13-go-deeper"></a>
+## 13. 🔭 Go deeper: which problem trains which idea
+
+| Idea | Start here | Then this | Go deeper |
+|---|---|---|---|
+| Finding the centre of mass | [B1](./02-solved-numericals.md#b1), [B2](./02-solved-numericals.md#b2) | [M1](./02-solved-numericals.md#m1) | [P18](./03-practice.md#p18) |
+| Motion of the centre of mass | [B3](./02-solved-numericals.md#b3) | [M2](./02-solved-numericals.md#m2), [M3](./02-solved-numericals.md#m3) | [P37](./03-practice.md#p37) |
+| Moment of inertia | [B8](./02-solved-numericals.md#b8), [B10](./02-solved-numericals.md#b10) | [P39](./03-practice.md#p39) | [A13](./02-solved-numericals.md#a13) |
+| Pulleys with mass | [B11](./02-solved-numericals.md#b11) | [M4](./02-solved-numericals.md#m4), [M5](./02-solved-numericals.md#m5) | [A8](./02-solved-numericals.md#a8) |
+| Equilibrium, toppling | [P11](./03-practice.md#p11) | [M13](./02-solved-numericals.md#m13), [M15](./02-solved-numericals.md#m15) | [A9](./02-solved-numericals.md#a9), [A14](./02-solved-numericals.md#a14) |
+| Conserving $L$ | [B13](./02-solved-numericals.md#b13) | [M9](./02-solved-numericals.md#m9), [M10](./02-solved-numericals.md#m10) | [A15](./02-solved-numericals.md#a15), [P43](./03-practice.md#p43) |
+| Rolling on a slope | [B15](./02-solved-numericals.md#b15) | [M6](./02-solved-numericals.md#m6), [M8](./02-solved-numericals.md#m8) | [A7](./02-solved-numericals.md#a7), [P44](./03-practice.md#p44) |
+| Rolling with forces | [P34](./03-practice.md#p34) | [A3](./02-solved-numericals.md#a3) | [P33](./03-practice.md#p33), [P45](./03-practice.md#p45) |
+| Sliding to rolling | [M12](./02-solved-numericals.md#m12) | [P36](./03-practice.md#p36) | [A4](./02-solved-numericals.md#a4), [P35](./03-practice.md#p35) |
+| Hinged rods | [M7](./02-solved-numericals.md#m7) | [A1](./02-solved-numericals.md#a1) | [P38](./03-practice.md#p38) |
+| Collisions with rods | [P31](./03-practice.md#p31) | [A5](./02-solved-numericals.md#a5) | [A2](./02-solved-numericals.md#a2), [A6](./02-solved-numericals.md#a6) |
 
 ---
 
 ## ✅ One-line summary
 
-> Replace mass with $I$, force with $\tau$, and momentum with $L$ — Newtonian
-> mechanics carries over whole. Add $v=R\omega$ for rolling, the two axis theorems
-> for $I$, and conservation of $L$ when $\tau_{ext}=0$, and you have the entire chapter.
+![The whole chapter in one box](./assets/cards/c14.webp)
+
+> Outside forces move the **centre of mass**: $\vec F = M\vec a_{cm}$. Outside torques change the **spin**: $\tau = I\alpha$. No outside torque: $L = I\omega$ is conserved. Pure rolling: $v = R\omega$, and energy is $\tfrac12Mv^2\left(1+\dfrac{k^2}{R^2}\right)$. Choose the point for torque so that the unknown forces drop out.
 
 **Next:** [Solved Numericals →](./02-solved-numericals.md)

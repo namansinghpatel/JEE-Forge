@@ -10,7 +10,7 @@ by copying [`/templates/TOPIC_TEMPLATE/`](../../templates/TOPIC_TEMPLATE/).
 | 02 | [Kinematics](./02-kinematics/) | ✅ built · ⭐ new standard |
 | 03 | [Laws of Motion](./03-laws-of-motion/) | ✅ built · ⭐ new standard |
 | 04 | [Work, Energy & Power](./04-work-energy-power/) | ✅ built · ⭐ new standard |
-| 05 | [System of Particles & Rotational Motion](./05-rotational-motion/) | ✅ built |
+| 05 | [System of Particles & Rotational Motion](./05-rotational-motion/) | ✅ built · ⭐ new standard |
 | 06 | Gravitation | ⬜ planned |
 | 07 | Mechanical Properties of Solids | ⬜ planned |
 | 08 | Mechanical Properties of Fluids | ⬜ planned |
@@ -56,10 +56,13 @@ with Think first, steps and Trap, shown as handwritten-style colour cards) · **
 sheet (`assets/formula-sheet.png` / `.pdf`) · flash cards · "JEE Questions by Me" log. Coaching notes are linked from
 `notes/README.md` (Google Drive), and own handwritten pages go in `notes/my-pages/`.
 
-### 05 — Rotational Motion ✅
-Concepts (9 sections, LaTeX + Mermaid + 6 SVGs) · 35 solved numericals (10/15/10, with strategy steps) ·
-35 practice problems (approach-hints + collapsible solutions) · deep-dive · formula recap ·
-notes entry point (`notes/notes.md`) · "JEE Questions by Me" log.
+### 05 — Rotational Motion ✅ (reworked 2026-12-24, new standard)
+Same standard as Chapters 01 to 04. Concepts (13 sections: 8 core, from centre of mass to rolling, + Advanced on pushes and spools,
+hinge force, collisions with rods, toppling and ladders, with a **Go deeper** map) · **45 solved** (15/15/15) · **45 practice**
+(15/15/15, hints + solutions) · deep dive (10 sections, including the astronomy connection) · one-page printable formula sheet. All
+shown as handwritten-style colour cards with a text version under each card, plus printable PDFs in `assets/`. Coaching notes are
+linked from `notes/README.md` (Google Drive), together with a list of **mistakes found in the coaching sheets**. Own handwritten
+pages go in `notes/my-pages/`.
 
 ### 11 — Kinetic Theory of Gases ✅
 Covers **the molecular model & ideal gas, the ideal-gas equation and gas laws, kinetic pressure

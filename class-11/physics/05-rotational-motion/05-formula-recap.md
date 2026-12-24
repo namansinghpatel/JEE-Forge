@@ -1,103 +1,67 @@
-# Rotational Motion — Formula Recap
+# Rotational Motion — Formula Sheet
 
-> One-page revision sheet. Everything you need the night before a test.
-> Full explanations in [01-concepts.md](./01-concepts.md).
+> One page for the night before a test. **Print it:** [formula-sheet.pdf](./assets/formula-sheet.pdf)
+> Not sure where a formula comes from? Go to [Concepts](./01-concepts.md).
 
----
-
-## 📑 Index
-
-[Angular kinematics](#angular-kinematics-constant-alpha) · [Centre of mass](#centre-of-mass) · [Torque, I, Newton's 2nd law](#torque-moment-of-inertia-newtons-2nd-law) · [Moment of inertia table](#moment-of-inertia-table-memorise) · [Energy, momentum, power](#energy-momentum-power) · [Rolling](#rolling-without-slipping) · [Standard results](#standard-results-worth-memorising) · [Linear→rotational dictionary](#the-dictionary-linear--rotational)
+![Rotational Motion formula sheet](./assets/formula-sheet.png)
 
 ---
 
-## Angular kinematics (constant $\alpha$)
-
-$$\omega = \omega_0 + \alpha t \qquad \theta = \omega_0 t + \tfrac12\alpha t^2 \qquad \omega^2 = \omega_0^2 + 2\alpha\theta$$
-
-**Linear ↔ angular links:** $\quad s = R\theta,\quad v = R\omega,\quad a_t = R\alpha,\quad a_c = \omega^2 R = \dfrac{v^2}{R}$
-
----
+# Same formulas as text (for copy and search)
 
 ## Centre of mass
 
-$$\vec r_{cm} = \frac{\sum m_i \vec r_i}{\sum m_i}, \qquad M\vec a_{cm} = \vec F_{ext}$$
+$$\vec r_{cm} = \frac{\sum m_i\vec r_i}{M}, \qquad \vec F_{ext} = M\vec a_{cm}, \qquad \vec P = M\vec v_{cm}$$
 
 | Body | COM |
 |---|---|
-| Semicircular ring | $2R/\pi$ from centre |
-| Semicircular disc | $4R/3\pi$ |
-| Solid hemisphere | $3R/8$ |
+| Half ring, half disc | $\dfrac{2R}{\pi}$, $\dfrac{4R}{3\pi}$ from the centre |
+| Hemisphere: hollow, solid | $\dfrac R2$, $\dfrac{3R}8$ from the centre |
+| Cone: hollow, solid | $\dfrac h3$, $\dfrac h4$ above the base |
 
----
+## Moment of inertia
 
-## Torque, moment of inertia, Newton's 2nd law
+| Body and axis | $I$ |
+|---|---|
+| Rod: centre, end | $\tfrac1{12}ML^2$, $\tfrac13ML^2$ |
+| Ring: own axis, diameter | $MR^2$, $\tfrac12MR^2$ |
+| Disc: own axis, diameter | $\tfrac12MR^2$, $\tfrac14MR^2$ |
+| Sphere: solid, hollow | $\tfrac25MR^2$, $\tfrac23MR^2$ |
+| Rectangle, perpendicular axis | $\tfrac1{12}M(a^2+b^2)$ |
+| Thick ring $R_1$, $R_2$ | $\tfrac12M(R_1^2+R_2^2)$ |
 
-$$\vec\tau = \vec r\times\vec F,\quad |\tau| = rF\sin\theta = F r_\perp$$
-$$I = \sum m_i r_i^2 = \int r^2\,dm, \qquad I = Mk^2,\qquad \boxed{\tau_{net} = I\alpha}$$
+$$I = I_{cm}+Md^2, \qquad I_z = I_x+I_y \ (\text{flat bodies}), \qquad I = Mk^2$$
 
-**Axis theorems**
-$$I = I_{cm} + Md^2 \quad \text{(parallel axis)}, \qquad I_z = I_x + I_y \quad \text{(perpendicular axis; planar laminae only)}$$
+## Rotation
 
----
+$$\vec\tau = \vec r\times\vec F, \qquad \tau = I\alpha = \frac{dL}{dt}, \qquad L = I\omega, \qquad K = \tfrac12I\omega^2 = \frac{L^2}{2I}, \qquad P = \tau\omega$$
 
-## Moment of inertia table (memorise)
+- Body that moves and spins: $L = Mv_{cm}d+I_{cm}\omega$.
+- Atwood machine with a disc pulley: $a = \dfrac{(m_2-m_1)g}{m_1+m_2+M/2}$.
 
-| Body | Axis | $I$ | $k^2/R^2$ |
-|---|---|---|---|
-| Rod | centre, ⟂ | $\tfrac{1}{12}ML^2$ | — |
-| Rod | end, ⟂ | $\tfrac13 ML^2$ | — |
-| Ring | centre, ⟂ | $MR^2$ | $1$ |
-| Ring | diameter | $\tfrac12 MR^2$ | — |
-| Disc | centre, ⟂ | $\tfrac12 MR^2$ | $1/2$ |
-| Disc | diameter | $\tfrac14 MR^2$ | — |
-| Solid sphere | diameter | $\tfrac25 MR^2$ | $2/5$ |
-| Hollow sphere | diameter | $\tfrac23 MR^2$ | $2/3$ |
-| Solid cylinder | central axis | $\tfrac12 MR^2$ | $1/2$ |
-| Hollow cylinder | central axis | $MR^2$ | $1$ |
+## Rolling
 
----
-
-## Energy, momentum, power
-
-$$K_{rot} = \tfrac12 I\omega^2 = \frac{L^2}{2I}, \qquad L = I\omega, \qquad \boxed{\tau_{ext} = \frac{dL}{dt}}$$
-$$W = \tau\theta, \qquad P = \tau\omega$$
-
-**Conservation of $L$:** $\quad \tau_{ext} = 0 \Rightarrow I_1\omega_1 = I_2\omega_2$
-
----
-
-## Rolling without slipping
-
-> Constraint: $v = R\omega$
-
-$$K = \tfrac12 Mv^2\left(1 + \frac{k^2}{R^2}\right)$$
-$$a_{incline} = \frac{g\sin\theta}{1 + k^2/R^2}, \qquad v_{bottom} = \sqrt{\frac{2gh}{1 + k^2/R^2}}$$
-$$\mu_{min} = \frac{(k^2/R^2)\tan\theta}{1 + k^2/R^2}$$
-
-**Points on a rolling wheel:** top $= 2v_{cm}$, centre $= v_{cm}$, contact $= 0$.
-
-**Roll-down order (fastest → slowest):** solid sphere ($0.714\,g\sin\theta$) → disc/solid cylinder ($0.667$) → hollow sphere ($0.600$) → ring/hollow cylinder ($0.500$).
-
----
-
-## Standard results worth memorising
+$$v = R\omega, \qquad K = \tfrac12Mv^2\left(1+\frac{k^2}{R^2}\right), \qquad a = \frac{g\sin\theta}{1+k^2/R^2}, \qquad \mu\ge\frac{\tan\theta}{1+R^2/k^2}$$
 
 | Situation | Result |
 |---|---|
-| Hinged rod released from horizontal | $\alpha = \dfrac{3g}{2L}$, end accel $= \dfrac{3g}{2}$, hinge force $= \dfrac{Mg}{4}$ |
-| Rod falling, $\omega$ at vertical (pivot at end) | $\omega = \sqrt{3g/L}$ |
-| Solid cylinder unwinding from string | $a = \dfrac{2g}{3}$, $T = \dfrac{Mg}{3}$ |
-| Mass on string over disc pulley | $a = \dfrac{mg}{m + M/2}$ |
-| Massive-pulley Atwood | $a = \dfrac{(m_2-m_1)g}{m_1+m_2+M/2}$ |
-| Sliding sphere → rolling | $v_f = \dfrac{v_0}{1+k^2/R^2}$ |
-| Rolling body completing a loop (radius $R$) | $h = \left(2 + \tfrac12\!\left(1+\tfrac{k^2}{R^2}\right)\right)R$ → sphere $2.7R$, cylinder $2.75R$ |
-| Ladder, smooth wall + rough floor | $\mu_{min} = \tfrac12\cot\theta$ |
+| Force at height $h$ above the centre | $a = \dfrac FM\cdot\dfrac{1+h/R}{1+k^2/R^2}$ |
+| Unwinding from a string | $a = \dfrac{g}{1+k^2/R^2}$ |
+| Slides at $v_0$, then rolls | $v = \dfrac{v_0}{1+k^2/R^2}$ |
+| Full loop of radius $R$ | $h = 2R+\tfrac12R\left(1+\dfrac{k^2}{R^2}\right)$, solid sphere $2.7R$ |
+
+## Standard results
+
+| Situation | Result |
+|---|---|
+| Hinged rod released from horizontal | $\alpha = \dfrac{3g}{2L}$, end $\tfrac32g$, hinge force $\tfrac14Mg$ |
+| Same rod when vertical | $\omega = \sqrt{3g/L}$, hinge force $\tfrac52Mg$ |
+| Sweet spot of a hinged rod | $\tfrac23L$ from the hinge |
+| Ladder, smooth wall | $\mu\ge\dfrac1{2\tan\theta}$ |
+| Block on a slope topples | $\tan\theta>\dfrac{\text{base}}{\text{height}}$ |
 
 ---
 
-## The dictionary (linear → rotational)
+📎 Original coaching notes, and a list of mistakes found in them: see [notes/README.md](./notes/README.md).
 
-$$m\to I,\quad F\to\tau,\quad a\to\alpha,\quad v\to\omega,\quad s\to\theta,\quad p\to L$$
-
-Every linear law has a rotational twin. Learn the swap and the chapter collapses to a handful of ideas.
+**Back to:** [Concepts](./01-concepts.md) · [Solved Numericals](./02-solved-numericals.md) · [Practice](./03-practice.md) · [Deep Dive](./04-deep-dive.md)

@@ -1,128 +1,265 @@
 # Rotational Motion — Deep Dive
 
-> JEE **Advanced**-level depth: subtle points, traps that cost marks, and the
-> recurring patterns of previous-year questions (PYQs). Read this once the
-> [concepts](./01-concepts.md) and [solved numericals](./02-solved-numericals.md) feel solid.
+> The habits that make rotation problems fast and safe. Read after the [Concepts](./01-concepts.md).
 
----
+> 🖨️ **Print it in colour:** [deep-dive.pdf](./assets/deep-dive.pdf)
 
 ## 📑 Index
 
-1. [Choosing the axis is half the battle](#1-choosing-the-axis-is-half-the-battle)
-2. [The falling-rod paradox (end accelerates faster than g)](#2-the-falling-rod-paradox-end-accelerates-faster-than-g)
-3. [Friction in rolling — the most-misunderstood force](#3-friction-in-rolling--the-most-misunderstood-force)
-4. [Energy vs momentum — know which is conserved](#4-energy-vs-momentum--know-which-is-conserved)
-5. [Instantaneous axis of rotation (IAOR)](#5-instantaneous-axis-of-rotation-iaor)
-6. [Common traps checklist](#6-common-traps-checklist)
-7. [Previous-year question (PYQ) patterns](#7-previous-year-question-pyq-patterns)
-8. [Astronomy connection](#8-astronomy-connection-optional-enrichment)
+1. [Choosing the point is half the battle](#1-choose-point)
+2. [Where is τ = Iα allowed?](#2-where-allowed)
+3. [Friction in rolling: which way?](#3-friction)
+4. [What is conserved?](#4-conserved)
+5. [The instant axis: rolling as pure rotation](#5-instant-axis)
+6. [The falling rod that beats gravity](#6-falling-rod)
+7. [Three unknowns, three equations](#7-method)
+8. [Moments of inertia without integration](#8-inertia-tricks)
+9. [From a skater to a pulsar](#9-astronomy)
+10. [Exam traps checklist](#10-exam-traps)
+
+Related: [Concepts](./01-concepts.md) · [Solved Numericals](./02-solved-numericals.md) · [Formula Sheet](./05-formula-recap.md)
 
 ---
 
-## 1. Choosing the axis is half the battle
+<a id="1-choose-point"></a>
+## 1. Choosing the point is half the battle
 
-Almost every "hard" rotational problem becomes easy if you pick the right point to take torque / angular momentum about. Guidelines:
+![1. Choosing the point is half the battle](./assets/cards/d1.webp)
 
-- **Take torques about the point where unknown forces act** — they then contribute zero torque and vanish from the equation. (In the ladder and rod-on-pivot problems, taking torque about the hinge kills the hinge reaction.)
-- For **rolling**, three axis choices all work; pick deliberately:
-  - about the **COM** → use $\tau = I_{cm}\alpha$ with friction as the only torque.
-  - about the **contact point** → friction and normal give zero torque; often one-line answers (use $I_{contact} = I_{cm} + mR^2$).
-- **Angular momentum about a point on the ground** is the trick for *sliding-to-rolling* problems, because friction acts at ground level and exerts no torque about that line.
+<details><summary>📝 Text version (copy / search, clickable links)</summary>
+
+A force has no torque about any point on its own line. So choose the point where the forces you do **not** want act.
+
+| Problem | Take torque or $L$ about | What drops out |
+|---|---|---|
+| Hinged rod, door | the hinge | hinge force |
+| Ladder | its foot | normal force and friction of the floor |
+| Beam on two supports | one support | that support's force |
+| Rolling body | the contact point | friction and normal force |
+| Sliding that becomes rolling | a point on the floor | kinetic friction (weight and normal cancel) |
 
 > [!TIP]
-> If a problem has an unknown force you don't care about (a hinge reaction, the normal, friction during a collision), take torque about the point it acts through. This single habit removes most of the algebra.
+> Before writing any equation, mark all unknown forces. The best point is where most of their lines cross.
+
+</details>
 
 ---
 
-## 2. The falling-rod paradox (end accelerates faster than g)
+<a id="2-where-allowed"></a>
+## 2. Where is τ = Iα allowed?
 
-In solved problem A1, the free end of a released horizontal rod accelerates at $\tfrac{3g}{2} > g$. A coin placed near the end **separates from the rod and lags behind** (the rod drops away faster than free fall). The crossover point is where $a = g$, i.e. at distance $r = \tfrac{2L}{3}$ from the pivot. Beyond that, the rod outruns gravity.
+![2. Where is τ = Iα allowed?](./assets/cards/d2.webp)
 
-This is a classic Advanced conceptual MCQ — "a chalk/coin on a falling hinged rod": the part beyond $2L/3$ leaves the rod.
+<details><summary>📝 Text version (copy / search, clickable links)</summary>
 
----
+$\tau = I\alpha$ is safe about:
 
-## 3. Friction in rolling — the most-misunderstood force
+- a **fixed axis**,
+- the **centre of mass**, even when it accelerates,
+- the **contact point** of a uniform round body in pure rolling on fixed ground.
 
-- **Rolling without slipping is a *constraint*, not a given.** Friction is whatever it needs to be (up to $\mu N$) to maintain $v = R\omega$. It is **static** friction and does **no work** — that is why energy conservation is valid for a body rolling without slipping.
-- **Direction is not obvious.** On an incline, friction on a rolling body acts **up** the slope (it provides the torque that spins the body up). For a body being *driven* (a car wheel under engine torque), friction acts **forward**. Always solve for it with signs; never assume.
-- If the required static friction exceeds $\mu_s N$, the body **slips**, and you must switch to **kinetic** friction $\mu_k N$ with $v \ne R\omega$ (two independent equations now).
+About any other accelerating point extra terms appear. Do not use it there.
 
 > [!WARNING]
-> On a **frictionless** incline a body **cannot roll** — it only slides, because there is no torque to produce angular acceleration. "Rolls down a smooth incline" is a trap; the answer is pure translation with $a = g\sin\theta$ and $\omega$ unchanged.
-
----
-
-## 4. Energy vs momentum — know which is conserved
-
-| Situation | Conserved | NOT conserved | Why |
-|---|---|---|---|
-| Rolling w/o slipping | mechanical energy **and** $L$ (about contact) | — | static friction does no work |
-| Skater pulling arms in | $L$ | KE (increases) | muscles do internal work |
-| Ring dropped on spinning disc | $L$ | KE (decreases) | slipping/friction dissipates heat |
-| Discs coupled by clutch | $L$ | KE (decreases) | kinetic friction at interface |
-| Bullet embeds in rod | $L$ (about pivot) | KE and **linear** $p$ | pivot delivers impulse; inelastic |
-
-> [!IMPORTANT]
-> In any "sudden coupling / dropping / embedding" problem, **angular momentum is conserved but kinetic energy is not.** Never equate KE across such an event. Conversely, in smooth rolling, energy conservation is your friend. Mixing these up is the single most common Advanced error in this chapter.
-
-**A subtle one on linear momentum:** when a bullet hits a rod pivoted at its centre, linear momentum is **not** conserved (the pivot delivers an external impulse), but angular momentum about the pivot **is**. If the rod is instead **free** (no pivot), both linear and angular momentum are conserved, and you track the COM motion separately from the spin.
-
----
-
-## 5. Instantaneous axis of rotation (IAOR)
-
-A rolling wheel can be analysed as **pure rotation about the contact point** at each instant. This gives speeds instantly:
-- top point: distance $2R$ from contact → $v = \omega(2R) = 2v_{cm}$
-- centre: distance $R$ → $v_{cm}$
-- contact point: distance $0$ → $0$
-
-Using $I_{contact} = \tfrac12 mR^2 + mR^2 = \tfrac32 mR^2$ for a disc, $K = \tfrac12 I_{contact}\omega^2 = \tfrac34 mR^2\omega^2 = \tfrac34 mv^2$, which matches $\tfrac12 mv^2 + \tfrac14 mv^2$. Same answer, fewer steps.
-
----
-
-## 6. Common traps checklist
-
-- [ ] **Perpendicular-axis theorem on a 3-D body** — illegal. Laminae only.
-- [ ] **Parallel-axis from a non-COM axis** — $I_{cm}$ must be about the axis through the COM, not any convenient axis.
-- [ ] **Forgetting rotational KE in rolling energy balance** — gives wrong $v$ at the bottom of an incline (you'd get $\sqrt{2gh}$, too large).
-- [ ] **Assuming $v = R\omega$ when the body slips** — only valid for rolling *without* slipping.
-- [ ] **Using $\tau = I\alpha$ about an accelerating point that isn't the COM** — only valid about the COM or a fixed axis. For a general accelerating axis, extra (pseudo) terms appear.
-- [ ] **Sign of friction on an incline assumed downward** — it's up the incline for free rolling.
-- [ ] **Mass/radius dependence in roll-down races** — there is none; only $k^2/R^2$ matters.
-- [ ] **Angular momentum of a particle in straight-line motion assumed zero** — it's $mvr_\perp \ne 0$ unless the line passes through the axis.
-
----
-
-## 7. Previous-year question (PYQ) patterns
-
-These recur almost every year in some form:
-
-1. **Roll-down / race problems** — order of arrival, time, or acceleration ratio of sphere/disc/ring. (Pure plug-in of $k^2/R^2$.)
-2. **Combined translation + rotation on an incline** — find $a$, friction, or minimum $\mu$ to avoid slipping.
-3. **Angular-momentum-conservation "collapse" problems** — skater, turntable with walking person, ring-on-disc, mud/insect landing on a rotating body.
-4. **Hinged rod dynamics** — $\alpha$ at release, $\omega$ at an angle, reaction at the hinge, the $a > g$ coin trick.
-5. **Massive-pulley Atwood / block-pulley systems** — two tensions differ because the pulley has inertia.
-6. **Ballistic-pendulum-style angular collisions** — bullet/particle striking a rod or disc; conserve $L$, then energy *after* if asked for rise/compression.
-7. **Rolling through a loop or over a step** — energy with the $\tfrac{k^2}{R^2}$ factor; minimum height $h = (2 + \tfrac{k^2}{R^2}\cdot\tfrac12\cdot\ldots)R$ type.
-8. **Toppling vs sliding** of a block/cylinder on an incline — compare the torque-balance angle with $\tan^{-1}\mu$.
+> The $I$ must belong to the **same point** as the torque. About the contact point use $I_{cm}+MR^2$, not $I_{cm}$.
 
 > [!NOTE]
-> In Advanced, these are rarely single-concept. A typical problem chains two ideas:
-> *conserve $L$ during a collision → then use energy to find how high the system rises.*
-> Identify the **event** (momentum) and the **process** (energy) separately.
+> For a rod that slides along a wall and a floor, no point is fixed. Use energy, or $\vec F = M\vec a_{cm}$ together with torque about the COM.
+
+</details>
 
 ---
 
-## 8. Astronomy connection (optional enrichment)
+<a id="3-friction"></a>
+## 3. Friction in rolling: which way?
 
-Conservation of angular momentum runs the sky:
-- **Kepler's second law** (equal areas in equal times) is just $L = $ constant for a planet — it speeds up at perihelion exactly as the skater does when pulling in.
-- A **collapsing gas cloud** spins faster as it shrinks (same $I\omega$ law), which is why stars and accretion discs rotate rapidly; a **neutron star / pulsar** spins many times per second because a huge star's $I$ collapsed to a tiny value.
-- **Tidal locking** and the slow lengthening of Earth's day are angular-momentum transfer between Earth's spin and the Moon's orbit.
+![3. Friction in rolling: which way?](./assets/cards/d3.webp)
 
-Same single equation, $I_1\omega_1 = I_2\omega_2$, from a skater to a pulsar.
+<details><summary>📝 Text version (copy / search, clickable links)</summary>
+
+**Ask: which way would the contact point slip if there were no friction?** Friction opposes that.
+
+| Situation | Without friction the contact point slips | Friction |
+|---|---|---|
+| Rolling down a slope | down | up the slope |
+| Rolling up a slope | down (the centre slows, the spin does not) | up the slope |
+| Pulled at the centre | forward | backward |
+| Driven wheel of a car (engine turns it) | backward | **forward** |
+| Free (undriven) wheel of a car speeding up | forward | backward |
+| Rolling at constant speed on level ground | nowhere | **zero** |
+
+If you are not sure, choose a direction, solve, and look at the sign.
+
+> [!IMPORTANT]
+> Friction in pure rolling is **whatever is needed**, up to $\mu_sN$. If more is needed, the body slips. Then use $f = \mu_kN$, and $v\ne R\omega$: two separate equations.
+
+</details>
 
 ---
 
-**Next:** [Formula Recap →](./05-formula-recap.md)
+<a id="4-conserved"></a>
+## 4. What is conserved?
+
+![4. What is conserved?](./assets/cards/d4.webp)
+
+<details><summary>📝 Text version (copy / search, clickable links)</summary>
+
+| Event or process | Linear momentum | Angular momentum | Mechanical energy |
+|---|---|---|---|
+| Skater pulls arms in | — | yes, about the axis | no, it **increases** |
+| Ring dropped on a spinning disc | — | yes, about the axle | no, heat |
+| Two discs on **one** axle joined | — | yes, about the axle | no, heat |
+| Two discs on **different** axles rub | no | **no** (the axles push) | no, heat |
+| Particle sticks to a hinged rod | no | yes, about the hinge | no |
+| Particle sticks to a free rod | yes | yes | no |
+| Pure rolling on a slope | no | no (gravity has a torque) | **yes** |
+| Sliding that becomes rolling | no | yes, about a floor point | no, heat |
+
+> [!IMPORTANT]
+> Sudden joining, dropping or sticking always costs energy. Never equate kinetic energies across it.
+
+</details>
+
+---
+
+<a id="5-instant-axis"></a>
+## 5. The instant axis: rolling as pure rotation
+
+![5. The instant axis: rolling as pure rotation](./assets/cards/d5.webp)
+
+<details><summary>📝 Text version (copy / search, clickable links)</summary>
+
+At each instant a body in pure rolling turns about its **contact point** with angular velocity $\omega$. So the speed of any point is $\omega\times$ (its distance from the contact point), at right angles to that distance.
+
+- top: distance $2R$, speed $2v$,
+- level with the centre: distance $\sqrt2R$, speed $\sqrt2v$,
+- contact point: $0$.
+
+**Energy in one step:** $K = \tfrac12I_{contact}\omega^2$. For a disc $I_{contact} = \tfrac32MR^2$, so $K = \tfrac34Mv^2$.
+
+**Any body.** If you know the directions of the velocities of two points, draw the perpendiculars. They meet at the instant axis. For a ladder sliding between wall and floor it is the fourth corner of the rectangle.
+
+> [!WARNING]
+> The instant axis is at rest only **for that instant**. Its acceleration is not zero, and it is a different point a moment later.
+
+</details>
+
+---
+
+<a id="6-falling-rod"></a>
+## 6. The falling rod that beats gravity
+
+![6. The falling rod that beats gravity](./assets/cards/d6.webp)
+
+<details><summary>📝 Text version (copy / search, clickable links)</summary>
+
+A horizontal rod hinged at one end is released. At that instant a point at distance $r$ from the hinge has the acceleration
+$$a = r\alpha = \frac{3g}{2}\cdot\frac rL$$
+
+It is greater than $g$ for $r>\tfrac23L$. **A coin lying beyond that point is left behind**, because gravity alone can give it only $g$.
+
+- The free end has $\tfrac32g$.
+- At $r = \tfrac23L$ the acceleration is exactly $g$.
+- Nearer the hinge the coin is pressed on the rod with a force less than its weight.
+
+> [!NOTE]
+> The same distance $\tfrac23L$ is the sweet spot of a hinged rod. A point mass on a light rod of length $\tfrac23L$ would swing exactly like the uniform rod.
+
+</details>
+
+---
+
+<a id="7-method"></a>
+## 7. Three unknowns, three equations
+
+![7. Three unknowns, three equations](./assets/cards/d7.webp)
+
+<details><summary>📝 Text version (copy / search, clickable links)</summary>
+
+Most dynamics problems have $a$, $\alpha$ and one force $f$ or $T$. Write:
+
+1. $\vec F = M\vec a_{cm}$
+2. $\tau = I\alpha$ about the COM (or the best point)
+3. The **link**: $a = R\alpha$ for rolling, or $a_{block} = R\alpha$ for a string on a drum
+
+**The link needs care:**
+
+| Situation | Link |
+|---|---|
+| Rolls on fixed ground | $a = R\alpha$ |
+| Thread leaves from the top of a rolling body | $a_{thread} = a+R\alpha = 2a$ |
+| Rolls on a plank with acceleration $A$ | $a+R\alpha = A$ (contact point moves with the plank) |
+| Slips | no link. Use $f = \mu_kN$ instead |
+
+> [!TIP]
+> Check the answer with special cases: put $I = 0$ and you must get the result without rotation.
+
+</details>
+
+---
+
+<a id="8-inertia-tricks"></a>
+## 8. Moments of inertia without integration
+
+![8. Moments of inertia without integration](./assets/cards/d8.webp)
+
+<details><summary>📝 Text version (copy / search, clickable links)</summary>
+
+- **Slide the mass along the axis:** $I$ does not change. So a disc and a long solid cylinder both have $\tfrac12MR^2$, and a door about its hinge is a rod: $\tfrac13Mb^2$.
+- **Symmetry:** all diameters of a disc are alike, so $I_x = I_y = \tfrac12I_z$. The same is true for a square plate, for **any** axis in its plane through the centre: $\tfrac1{12}Ma^2$.
+- **Cut away a symmetric part:** a half disc about the full disc's axis is $\tfrac12MR^2$ with **its own** mass $M$, because the mass is at the same distances.
+- **Holes:** whole minus hole, about the **same axis**.
+- **Scale:** a similar body of the same material twice as large has $2^3$ times the mass and $2^2$ times $k^2$: $32$ times $I$. A flat plate of the same thickness: $16$ times.
+
+> [!WARNING]
+> $\tfrac12MR^2$ for the half disc is about the centre of the straight edge, not about its COM. To get $I_{cm}$, **subtract** $Md^2$ with $d = \tfrac{4R}{3\pi}$.
+
+</details>
+
+---
+
+<a id="9-astronomy"></a>
+## 9. From a skater to a pulsar
+
+![9. From a skater to a pulsar](./assets/cards/d9.webp)
+
+<details><summary>📝 Text version (copy / search, clickable links)</summary>
+
+The same law, $I_1\omega_1 = I_2\omega_2$, works in the sky.
+
+- **Kepler's second law.** The Sun's pull has no torque about the Sun, so $L$ of a planet is constant. The area swept per second is $\dfrac{L}{2m}$. Equal areas in equal times is conservation of angular momentum.
+- **Birth of stars.** A slowly turning gas cloud shrinks, and turns faster and faster. The part that turns too fast to fall in forms a disc. Planets grow there.
+- **Pulsars.** The core of a dying star shrinks from thousands of kilometres to about $10$ km. $I\propto R^2$, so if the radius becomes $1000$ times smaller, it spins about a million times faster.
+- **The Moon** raises tides on the Earth. They slow the Earth's spin a little: the day grows by about $2$ milliseconds in a century. The angular momentum goes to the Moon's orbit, and the Moon moves away by about $3.8$ cm a year.
+
+> [!TIP]
+> Quick estimate: a core turning once in $20$ minutes, shrinking to $\tfrac1{1000}$ of its radius, would turn about $800$ times a second.
+
+</details>
+
+---
+
+<a id="10-exam-traps"></a>
+## 10. Exam traps checklist
+
+![10. Exam traps checklist](./assets/cards/d10.webp)
+
+<details><summary>📝 Text version (copy / search, clickable links)</summary>
+
+> [!WARNING]
+> - **Torque about which point?** And is $I$ about the same point?
+> - **Perpendicular axes:** flat bodies only. **Parallel axes:** start from the COM.
+> - **$v = R\omega$** only when there is no slipping.
+> - **Rolling energy** has two parts. Do not write $v = \sqrt{2gh}$.
+> - **Friction in rolling** is not $\mu N$ unless it is about to slip.
+> - **Race down a slope:** mass and radius do not matter, only the shape.
+> - **Two tensions** on a pulley with mass.
+> - **Hinge:** linear momentum is not conserved in a hit.
+> - **Straight-line motion** can have angular momentum.
+> - **COM fixed** only if it was at rest and there is no outside force.
+
+</details>
+
+---
+
+**Back to:** [Concepts](./01-concepts.md) · [Practice](./03-practice.md)

@@ -1,565 +1,1117 @@
 # Rotational Motion — Solved Numericals
 
-> **35 fully worked problems** · Basic (10) · Medium (15) · Advanced (10)
-> Take $g = 10\ \mathrm{m/s^2}$ unless stated otherwise. Redo each on paper before reading the solution.
->
-> **How to read a solution:** every problem has a **❓ Question**, then the worked **Solution**, then a boxed **✅ Answer**. Medium and advanced problems also start with a **🧭 Strategy** line (how to recognise the method) and are broken into numbered **Steps**, so you learn *how to attack it in the exam*, not just the final number.
+> **45 worked problems**: 🟢 Basic (15) · 🟡 Medium (15, JEE Main level) · 🔴 Advanced (15, two or three ideas in one problem).
+> Cover the solution, try for 5 minutes (10 for Advanced), then read **Think first** before the steps.
+> **Print it in colour:** [solved-numericals.pdf](./assets/solved-numericals.pdf)
 
-Related: [Concepts](./01-concepts.md) · [Practice Range](./03-practice.md) · [Formula Recap](./05-formula-recap.md)
+> **Convention:** $g = 10\ \mathrm{m/s^2}$. Strings are light and do not slip. Bodies are uniform unless stated.
+
+Related: [Concepts](./01-concepts.md) · [Practice Range](./03-practice.md) · [Deep Dive](./04-deep-dive.md) · [Formula Sheet](./05-formula-recap.md)
 
 ---
 
 ## 📑 Index
 
-**🟢 Basic** —
-[B1](#b1) rpm→rad/s ·
-[B2](#b2) const. α ·
-[B3](#b3) I of sphere ·
-[B4](#b4) torque ·
-[B5](#b5) α from τ ·
-[B6](#b6) rotational KE ·
-[B7](#b7) centre of mass ·
-[B8](#b8) rolling ring KE ·
-[B9](#b9) radius of gyration ·
-[B10](#b10) L of particle
+**🟢 Basic** — [B1](#b1) Two masses on a line · [B2](#b2) Three masses on a triangle · [B3](#b3) Velocity of the centre of mass · [B4](#b4) Stopping a wheel · [B5](#b5) Point on the rim · [B6](#b6) Pushing a door · [B7](#b7) Torque as a cross product · [B8](#b8) Four masses on a square · [B9](#b9) Parallel axis for a rod · [B10](#b10) Two tangents to a disc · [B11](#b11) Torque on a flywheel · [B12](#b12) Power of a motor · [B13](#b13) Skater · [B14](#b14) Moving in a straight line · [B15](#b15) Rolling sphere
 
-**🟡 Medium** —
-[M1](#m1) parallel axis ·
-[M2](#m2) rod about end ·
-[M3](#m3) cylinder on incline ·
-[M4](#m4) skater ·
-[M5](#m5) decelerating flywheel ·
-[M6](#m6) ring diameter ·
-[M7](#m7) point masses ·
-[M8](#m8) pulley + block ·
-[M9](#m9) ring on disc ·
-[M10](#m10) braking torque ·
-[M11](#m11) sphere race ·
-[M12](#m12) falling rod ·
-[M13](#m13) disc with hole ·
-[M14](#m14) straight-line L ·
-[M15](#m15) rotational KE fraction
+**🟡 Medium** — [M1](#m1) Disc with a hole · [M2](#m2) Walking on a boat · [M3](#m3) Shell bursts at the top · [M4](#m4) Block on a heavy pulley · [M5](#m5) Atwood machine, real pulley · [M6](#m6) Rolling down a slope · [M7](#m7) A rod swings down · [M8](#m8) The race down the slope · [M9](#m9) Ring dropped on a disc · [M10](#m10) Walking to the centre · [M11](#m11) Unwinding cylinder · [M12](#m12) From sliding to rolling · [M13](#m13) Ladder on a smooth wall · [M14](#m14) Rolling up a slope · [M15](#m15) Beam on two supports
 
-**🔴 Advanced** —
-[A1](#a1) hinged rod ·
-[A2](#a2) walk to centre ·
-[A3](#a3) unwinding cylinder ·
-[A4](#a4) bullet + rod ·
-[A5](#a5) slide→roll ·
-[A6](#a6) roll up incline ·
-[A7](#a7) clutch ·
-[A8](#a8) ladder ·
-[A9](#a9) massive-pulley Atwood ·
-[A10](#a10) loop-the-loop
+**🔴 Advanced** — [A1](#a1) Hinged rod: force at the hinge · [A2](#a2) Particle sticks to a free rod · [A3](#a3) Pulling a spool · [A4](#a4) Ball with backspin · [A5](#a5) Clay on a hanging rod · [A6](#a6) The sweet spot · [A7](#a7) Sphere on a loop · [A8](#a8) Cylinder pulled by a falling block · [A9](#a9) Slide or topple? · [A10](#a10) Points on a rolling disc · [A11](#a11) What is conserved? · [A12](#a12) Matching: the race · [A13](#a13) Moment of inertia with a hole · [A14](#a14) Ladder that loses the wall · [A15](#a15) Two discs rub at their rims
 
-**⭐ My own:** [JEE Questions by Me](#jee-questions-by-me)
+**⭐ My own** — [JEE Questions by Me](#jee-questions-by-me)
 
 ---
 
-## 🟢 Basic (foundation / board level)
+<a id="basic"></a>
+## 🟢 Basic
 
 <a id="b1"></a>
-### B1 — rpm to rad/s
-**❓ Question.** A wheel rotates at **300 rpm**. Find its angular velocity in rad/s.
+### B1 · Two masses on a line
 
-**Solution.** $1\ \text{revolution} = 2\pi\ \text{rad}$ and $1\ \text{min} = 60\ \text{s}$:
-$$\omega = 300\times\frac{2\pi}{60} = 10\pi$$
+![B1 Two masses on a line](./assets/cards/b1.webp)
 
-**✅ Answer:** $\boxed{\omega \approx 31.4\ \mathrm{rad/s}}$
+<details><summary>📝 Text version (copy / search)</summary>
+
+> ❓ **Question.** Masses of $2$ kg and $3$ kg are $5$ m apart. How far is their centre of mass from the $2$ kg mass?
+
+**Step 1.** $x_{cm}=\dfrac{2(0)+3(5)}{2+3}$.
+
+**✅ Answer.** $3$ m (closer to the heavier mass)
+
+</details>
 
 ---
 
 <a id="b2"></a>
-### B2 — constant angular acceleration
-**❓ Question.** A flywheel starts from rest and reaches $120\ \mathrm{rad/s}$ in $8\ \mathrm{s}$ at constant $\alpha$. Find $\alpha$ and the angle turned.
+### B2 · Three masses on a triangle
 
-**Solution.**
-$$\alpha = \frac{\omega-\omega_0}{t} = \frac{120-0}{8} = 15\ \mathrm{rad/s^2}$$
-$$\theta = \omega_0 t + \tfrac12\alpha t^2 = 0 + \tfrac12(15)(8)^2 = 480\ \text{rad}$$
+![B2 Three masses on a triangle](./assets/cards/b2.webp)
 
-**✅ Answer:** $\boxed{\alpha = 15\ \mathrm{rad/s^2},\quad \theta = 480\ \text{rad}}$
+<details><summary>📝 Text version (copy / search)</summary>
+
+> ❓ **Question.** Masses $1$, $2$ and $3$ kg are at the corners $(0,0)$, $(1,0)$ and $\left(\tfrac12,\tfrac{\sqrt3}{2}\right)$ of a triangle (metres). Find the centre of mass.
+
+**Step 1.** $x=\dfrac{0+2(1)+3(0.5)}{6}$.
+
+**Step 2.** $y=\dfrac{0+0+3(0.866)}{6}$.
+
+**✅ Answer.** $(0.583,\ 0.433)$ m
+
+</details>
 
 ---
 
 <a id="b3"></a>
-### B3 — moment of inertia of a sphere
-**❓ Question.** A solid sphere has mass $2\ \text{kg}$ and radius $0.1\ \text{m}$. Find $I$ about a diameter.
+### B3 · Velocity of the centre of mass
 
-**Solution.**
-$$I = \tfrac25 MR^2 = \tfrac25(2)(0.1)^2 = \tfrac25(2)(0.01)$$
+![B3 Velocity of the centre of mass](./assets/cards/b3.webp)
 
-**✅ Answer:** $\boxed{I = 8\times10^{-3}\ \mathrm{kg\cdot m^2}}$
+<details><summary>📝 Text version (copy / search)</summary>
+
+> ❓ **Question.** A $2$ kg body moves east at $8$ m/s and a $3$ kg body moves north at $3$ m/s. Find the velocity of their centre of mass.
+
+**Step 1.** $\vec v_{cm}=\dfrac{2(8\hat i)+3(3\hat j)}{5}=3.2\hat i+1.8\hat j$.
+
+**Step 2.** $\sqrt{3.2^2+1.8^2}$.
+
+**✅ Answer.** $3.67$ m/s, $29.4°$ north of east
+
+</details>
 
 ---
 
 <a id="b4"></a>
-### B4 — torque from a tangential force
-**❓ Question.** A force of $10\ \text{N}$ is applied tangentially at the rim of a disc of radius $0.5\ \text{m}$. Find the torque about the centre.
+### B4 · Stopping a wheel
 
-**Solution.** Tangential force ⟹ moment arm $=R$:
-$$\tau = F\,r_\perp = 10\times0.5$$
+![B4 Stopping a wheel](./assets/cards/b4.webp)
 
-**✅ Answer:** $\boxed{\tau = 5\ \mathrm{N\cdot m}}$
+<details><summary>📝 Text version (copy / search)</summary>
+
+> ❓ **Question.** A wheel turning at $300$ rpm is stopped uniformly in $10$ s. Find its angular acceleration and the number of turns it makes.
+
+**Step 1.** $\omega_0=300\times\dfrac{2\pi}{60}=10\pi$ rad/s. $\alpha=-\dfrac{10\pi}{10}$.
+
+**Step 2.** $\theta=\dfrac{10\pi+0}{2}(10)=50\pi$ rad.
+
+**✅ Answer.** $-\pi\ \mathrm{rad/s^2}$; $25$ turns
+
+</details>
 
 ---
 
 <a id="b5"></a>
-### B5 — angular acceleration from torque
-**❓ Question.** A torque of $20\ \mathrm{N\cdot m}$ acts on a body of $I = 4\ \mathrm{kg\cdot m^2}$. Find $\alpha$.
+### B5 · Point on the rim
 
-**Solution.** $\tau = I\alpha \Rightarrow \alpha = \tau/I = 20/4$.
+![B5 Point on the rim](./assets/cards/b5.webp)
 
-**✅ Answer:** $\boxed{\alpha = 5\ \mathrm{rad/s^2}}$
+<details><summary>📝 Text version (copy / search)</summary>
+
+> ❓ **Question.** A disc of radius $0.5$ m has $\omega=2$ rad/s and $\alpha=4\ \mathrm{rad/s^2}$ at some instant. Find the acceleration of a point on its rim.
+
+**Step 1.** $a_t=R\alpha=2$, $\thickspace a_c=\omega^2R=2\ \mathrm{m/s^2}$.
+
+**Step 2.** $a=\sqrt{a_t^2+a_c^2}$.
+
+**✅ Answer.** $2.83\ \mathrm{m/s^2}$, at $45°$ to the radius
+
+</details>
 
 ---
 
 <a id="b6"></a>
-### B6 — rotational kinetic energy
-**❓ Question.** A disc ($M=4\ \text{kg}$, $R=0.2\ \text{m}$) spins at $\omega = 10\ \mathrm{rad/s}$. Find its rotational KE.
+### B6 · Pushing a door
 
-**Solution.**
-$$I = \tfrac12 MR^2 = \tfrac12(4)(0.2)^2 = 0.08\ \mathrm{kg\cdot m^2}$$
-$$K = \tfrac12 I\omega^2 = \tfrac12(0.08)(10)^2$$
+![B6 Pushing a door](./assets/cards/b6.webp)
 
-**✅ Answer:** $\boxed{K = 4\ \text{J}}$
+<details><summary>📝 Text version (copy / search)</summary>
+
+> ❓ **Question.** A door is $0.8$ m wide. You push at its edge with $20$ N, at $30°$ to the plane of the door. Find the torque about the hinges.
+
+**Step 1.** $\tau=rF\sin\theta=0.8(20)(0.5)$.
+
+**✅ Answer.** $8$ N m
+
+</details>
 
 ---
 
 <a id="b7"></a>
-### B7 — centre of mass of two particles
-**❓ Question.** Masses $2\ \text{kg}$ at $x=0$ and $3\ \text{kg}$ at $x=5\ \text{m}$. Find the COM.
+### B7 · Torque as a cross product
 
-**Solution.**
-$$x_{cm} = \frac{m_1x_1+m_2x_2}{m_1+m_2} = \frac{2(0)+3(5)}{2+3} = \frac{15}{5}$$
+![B7 Torque as a cross product](./assets/cards/b7.webp)
 
-**✅ Answer:** $\boxed{x_{cm} = 3\ \text{m}}$ (closer to the heavier mass, as expected)
+<details><summary>📝 Text version (copy / search)</summary>
+
+> ❓ **Question.** A force $\vec F=(4\hat i-\hat j)$ N acts at $\vec r=(2\hat i+3\hat j)$ m. Find its torque about the origin.
+
+**Step 1.** $\vec\tau=\vec r\times\vec F=(xF_y-yF_x)\hat k$.
+
+**Step 2.** $=[2(-1)-3(4)]\hat k$.
+
+**✅ Answer.** $-14\hat k$ N m (clockwise)
+
+</details>
 
 ---
 
 <a id="b8"></a>
-### B8 — KE of a rolling ring
-**❓ Question.** A ring ($M=1\ \text{kg}$, $R=0.5\ \text{m}$) rolls without slipping at $v = 2\ \mathrm{m/s}$. Find total KE.
+### B8 · Four masses on a square
 
-**Solution.** For a ring $k^2/R^2 = 1$:
-$$K = \tfrac12 Mv^2\left(1+\tfrac{k^2}{R^2}\right) = \tfrac12(1)(2)^2(1+1)$$
+![B8 Four masses on a square](./assets/cards/b8.webp)
 
-**✅ Answer:** $\boxed{K = 4\ \text{J}}$ (half translational, half rotational)
+<details><summary>📝 Text version (copy / search)</summary>
+
+> ❓ **Question.** Four $1$ kg masses are at the corners of a light square frame of side $2$ m. Find the moment of inertia about (i) the axis through the centre perpendicular to the frame, (ii) a diagonal.
+
+**Step 1.** (i) Each is $\sqrt2$ m away: $4(1)(2)$.
+
+**Step 2.** (ii) Two masses lie on the diagonal. The other two are $\sqrt2$ m away: $2(1)(2)$.
+
+**✅ Answer.** $8\ \mathrm{kg\thinspace m^2}$; $4\ \mathrm{kg\thinspace m^2}$
+
+</details>
 
 ---
 
 <a id="b9"></a>
-### B9 — radius of gyration
-**❓ Question.** Find the radius of gyration of a disc of radius $0.4\ \text{m}$ about its central axis.
+### B9 · Parallel axis for a rod
 
-**Solution.** $I = \tfrac12 MR^2 = Mk^2 \Rightarrow k = R/\sqrt2$:
-$$k = \frac{0.4}{1.414}$$
+![B9 Parallel axis for a rod](./assets/cards/b9.webp)
 
-**✅ Answer:** $\boxed{k \approx 0.283\ \text{m}}$
+<details><summary>📝 Text version (copy / search)</summary>
+
+> ❓ **Question.** Find the moment of inertia of a uniform rod ($3$ kg, $1$ m) about an axis through one end, perpendicular to the rod, starting from $\tfrac1{12}ML^2$.
+
+**Step 1.** $I=\dfrac{3(1)^2}{12}+3(0.5)^2=0.25+0.75$.
+
+**✅ Answer.** $1\ \mathrm{kg\thinspace m^2}$, the same as $\tfrac13ML^2$
+
+</details>
 
 ---
 
 <a id="b10"></a>
-### B10 — angular momentum of a particle
-**❓ Question.** A $0.5\ \text{kg}$ particle moves at $4\ \mathrm{m/s}$, its line of motion passing $2\ \text{m}$ from the axis. Find $L$.
+### B10 · Two tangents to a disc
 
-**Solution.** $L = mvr_\perp = 0.5\times4\times2$.
+![B10 Two tangents to a disc](./assets/cards/b10.webp)
 
-**✅ Answer:** $\boxed{L = 4\ \mathrm{kg\cdot m^2/s}}$
+<details><summary>📝 Text version (copy / search)</summary>
+
+> ❓ **Question.** A disc has mass $2$ kg and radius $0.4$ m. Find its moment of inertia about a tangent (i) in its plane, (ii) perpendicular to its plane.
+
+**Step 1.** $MR^2=0.32$. (i) $\tfrac14MR^2+MR^2=\tfrac54MR^2$.
+
+**Step 2.** (ii) $\tfrac12MR^2+MR^2=\tfrac32MR^2$.
+
+**✅ Answer.** $0.40$ and $0.48\ \mathrm{kg\thinspace m^2}$
+
+</details>
 
 ---
 
+<a id="b11"></a>
+### B11 · Torque on a flywheel
+
+![B11 Torque on a flywheel](./assets/cards/b11.webp)
+
+<details><summary>📝 Text version (copy / search)</summary>
+
+> ❓ **Question.** A torque of $20$ N m acts on a flywheel of $I=4\ \mathrm{kg\thinspace m^2}$, starting from rest. Find its angular velocity and kinetic energy after $6$ s.
+
+**Step 1.** $\alpha=\dfrac{20}{4}=5$, $\thickspace \omega=5(6)$.
+
+**Step 2.** $K=\tfrac12(4)(30)^2$.
+
+**✅ Answer.** $30$ rad/s; $1800$ J
+
+</details>
+
+---
+
+<a id="b12"></a>
+### B12 · Power of a motor
+
+![B12 Power of a motor](./assets/cards/b12.webp)
+
+<details><summary>📝 Text version (copy / search)</summary>
+
+> ❓ **Question.** A motor delivers a torque of $50$ N m at $120$ rad/s. Find its power.
+
+**Step 1.** $P=\tau\omega=50(120)$.
+
+**✅ Answer.** $6000$ W $=6$ kW
+
+</details>
+
+---
+
+<a id="b13"></a>
+### B13 · Skater
+
+![B13 Skater](./assets/cards/b13.webp)
+
+<details><summary>📝 Text version (copy / search)</summary>
+
+> ❓ **Question.** A skater spins at $2$ rad/s with $I=6\ \mathrm{kg\thinspace m^2}$. She pulls her arms in and $I$ becomes $2\ \mathrm{kg\thinspace m^2}$. Find the new angular velocity and both kinetic energies.
+
+**Step 1.** No outside torque: $6(2)=2\omega$.
+
+**Step 2.** $K_1=\tfrac12(6)(4)$, $\thickspace K_2=\tfrac12(2)(36)$.
+
+**✅ Answer.** $6$ rad/s; $12$ J becomes $36$ J (her muscles do the work)
+
+</details>
+
+---
+
+<a id="b14"></a>
+### B14 · Moving in a straight line
+
+![B14 Moving in a straight line](./assets/cards/b14.webp)
+
+<details><summary>📝 Text version (copy / search)</summary>
+
+> ❓ **Question.** A $0.5$ kg particle moves at $4$ m/s along a straight line that passes $2$ m from a point O. Find its angular momentum about O. Does it change?
+
+**Step 1.** $L=mv\times$ (perpendicular distance) $=0.5(4)(2)$.
+
+**Step 2.** The perpendicular distance to the line stays the same.
+
+**✅ Answer.** $4\ \mathrm{kg\thinspace m^2/s}$; it stays constant
+
+</details>
+
+---
+
+<a id="b15"></a>
+### B15 · Rolling sphere
+
+![B15 Rolling sphere](./assets/cards/b15.webp)
+
+<details><summary>📝 Text version (copy / search)</summary>
+
+> ❓ **Question.** A solid sphere of mass $2$ kg rolls without slipping at $5$ m/s. Find its total kinetic energy and the fraction that is rotational.
+
+**Step 1.** $K=\tfrac12Mv^2\left(1+\tfrac25\right)=25(1.4)$.
+
+**Step 2.** Fraction $=\dfrac{2/5}{1+2/5}$.
+
+**✅ Answer.** $35$ J; $\tfrac27$
+
+</details>
+
+---
+
+<a id="medium"></a>
 ## 🟡 Medium (JEE Main level)
 
 <a id="m1"></a>
-### M1 — parallel axis theorem
-**❓ Question.** A disc ($M=2\ \text{kg}$, $R=0.3\ \text{m}$). Find $I$ about an axis **tangent to the rim and perpendicular to the plane**.
+### M1 · Disc with a hole
 
-**🧭 Strategy.** The axis is parallel to the central ⟂ axis (through COM) but shifted by $d=R$. That is exactly the parallel-axis theorem $I = I_{cm}+Md^2$.
+![M1 Disc with a hole](./assets/cards/m1.webp)
 
-**Step 1 — $I$ about the COM axis.**
-$$I_{cm} = \tfrac12 MR^2 = \tfrac12(2)(0.3)^2 = 0.09\ \mathrm{kg\cdot m^2}$$
-**Step 2 — shift the axis by $d=R=0.3$ m.**
-$$I = I_{cm} + Md^2 = 0.09 + 2(0.3)^2 = 0.09 + 0.18$$
+<details><summary>📝 Text version (copy / search)</summary>
 
-**✅ Answer:** $\boxed{I = 0.27\ \mathrm{kg\cdot m^2}}$ (i.e. $\tfrac32 MR^2$)
+> ❓ **Question.** A disc of radius $\tfrac R2$ is cut from a uniform disc of radius $R$, so that the hole touches the edge. Where is the centre of mass of what is left?
 
-> **Exam tip:** "tangent + perpendicular to plane" = parallel axis with $d=R$. "Tangent in the plane" would instead start from the *diameter* value $\tfrac14 MR^2$.
+> [!TIP]
+> 🧭 **Think first.** Treat the hole as a **negative mass**. Masses are proportional to areas.
+
+**Step 1.** Areas: whole $1$ unit at $0$, hole $-\tfrac14$ unit at $+\tfrac R2$.
+
+**Step 2.** $x=\dfrac{1(0)-\frac14\cdot\frac R2}{1-\frac14}=\dfrac{-R/8}{3/4}$.
+
+**✅ Answer.** $\tfrac R6$ from the centre, on the side away from the hole
+
+> [!WARNING]
+> **Trap.** Dividing by the full mass. Divide by the mass that is left.
+
+</details>
 
 ---
 
 <a id="m2"></a>
-### M2 — rod about its end
-**❓ Question.** A rod of length $1\ \text{m}$, mass $3\ \text{kg}$, axis through one end ⟂ to rod. Find $I$.
+### M2 · Walking on a boat
 
-**🧭 Strategy.** Use the standard end-axis result directly — or derive it from the centre value with parallel axis ($I_{end}=\tfrac1{12}ML^2 + M(L/2)^2 = \tfrac13 ML^2$).
+![M2 Walking on a boat](./assets/cards/m2.webp)
 
-**Step 1.** $I = \tfrac13 ML^2 = \tfrac13(3)(1)^2$.
+<details><summary>📝 Text version (copy / search)</summary>
 
-**✅ Answer:** $\boxed{I = 1\ \mathrm{kg\cdot m^2}}$
+> ❓ **Question.** A $60$ kg man walks $4$ m along a $140$ kg boat that floats at rest. How far does the boat move, and how far does he move relative to the shore? (No water resistance)
+
+> [!TIP]
+> 🧭 **Think first.** No outside horizontal force, and all at rest at first. So the centre of mass does not move.
+
+**Step 1.** Let the boat move $x$ back. The man moves $4-x$ forward.
+
+**Step 2.** $60(4-x)=140x\Rightarrow x=\dfrac{240}{200}$.
+
+**✅ Answer.** $1.2$ m; $2.8$ m
+
+> [!WARNING]
+> **Trap.** Writing $60(4)=140x$. The $4$ m is measured on the boat, not from the shore.
+
+</details>
 
 ---
 
 <a id="m3"></a>
-### M3 — cylinder rolling down an incline
-**❓ Question.** A solid cylinder rolls without slipping down a $30°$ incline. Find $a_{cm}$.
+### M3 · Shell bursts at the top
 
-**🧭 Strategy.** For any body rolling without slipping down an incline, $a_{cm} = \dfrac{g\sin\theta}{1+k^2/R^2}$. Identify the shape factor and plug in.
+![M3 Shell bursts at the top](./assets/cards/m3.webp)
 
-**Step 1 — shape factor.** Solid cylinder: $k^2/R^2 = 1/2$.
-**Step 2 — substitute** ($\sin30° = 0.5$):
-$$a_{cm} = \frac{g\sin\theta}{1+k^2/R^2} = \frac{10(0.5)}{1+0.5} = \frac{5}{1.5}$$
+<details><summary>📝 Text version (copy / search)</summary>
 
-**✅ Answer:** $\boxed{a_{cm} \approx 3.33\ \mathrm{m/s^2}}$
+> ❓ **Question.** A shell would have a range of $80$ m. At its highest point it bursts into two equal parts. One part falls straight down. Where does the other one land?
 
-> **Exam tip:** The acceleration is independent of mass and radius — only the shape factor matters.
+> [!TIP]
+> 🧭 **Think first.** The burst is an internal force. Both parts land together here, so follow the centre of mass.
+
+**Step 1.** The centre of mass still lands at $80$ m.
+
+**Step 2.** The first part lands at $40$ m.
+
+**Step 3.** $\dfrac{40+x}{2}=80$.
+
+**✅ Answer.** $120$ m from the gun
+
+> [!WARNING]
+> **Trap.** Forgetting that the centre of mass follows the old path only while no part has hit the ground.
+
+</details>
 
 ---
 
 <a id="m4"></a>
-### M4 — skater pulls arms in
-**❓ Question.** A skater with $I_1 = 6\ \mathrm{kg\cdot m^2}$ spins at $\omega_1 = 2\ \mathrm{rad/s}$, then pulls arms in to $I_2 = 2\ \mathrm{kg\cdot m^2}$. Find $\omega_2$ and the change in KE.
+### M4 · Block on a heavy pulley
 
-**🧭 Strategy.** No external torque about the spin axis ⟹ **angular momentum is conserved**. KE is *not* — compute it before and after separately.
+![M4 Block on a heavy pulley](./assets/cards/m4.webp)
 
-**Step 1 — conserve $L$.**
-$$I_1\omega_1 = I_2\omega_2 \Rightarrow \omega_2 = \frac{6\times2}{2} = 6\ \mathrm{rad/s}$$
-**Step 2 — compare KE.**
-$$K_1 = \tfrac12 I_1\omega_1^2 = \tfrac12(6)(2)^2 = 12\ \text{J}, \qquad K_2 = \tfrac12 I_2\omega_2^2 = \tfrac12(2)(6)^2 = 36\ \text{J}$$
+<details><summary>📝 Text version (copy / search)</summary>
 
-**✅ Answer:** $\boxed{\omega_2 = 6\ \mathrm{rad/s},\quad \Delta K = +24\ \text{J}}$ — the extra energy is the muscular work done pulling the arms in.
+> ❓ **Question.** A $2$ kg block hangs from a string wound on a disc of mass $4$ kg that can turn freely about its axle. Find the acceleration, the tension, and the speed after falling $2$ m.
 
-> **Exam tip:** Whenever something is "pulled in / dropped on / walks in", first write $L_i = L_f$. Never equate kinetic energies across such an event.
+> [!TIP]
+> 🧭 **Think first.** The tension is less than the weight, and it is the tension that turns the disc.
+
+**Step 1.** Block: $20-T=2a$.
+
+**Step 2.** Disc: $TR=\tfrac12(4)R^2\cdot\dfrac aR\Rightarrow T=2a$.
+
+**Step 3.** $a=5$. $\thickspace v=\sqrt{2(5)(2)}$.
+
+**✅ Answer.** $5\ \mathrm{m/s^2}$; $10$ N; $4.47$ m/s
+
+> [!WARNING]
+> **Trap.** Using $mg$ as the force that turns the disc.
+
+</details>
 
 ---
 
 <a id="m5"></a>
-### M5 — decelerating flywheel
-**❓ Question.** A flywheel ($I = 0.5\ \mathrm{kg\cdot m^2}$) slows from $60\ \mathrm{rad/s}$ to rest in $30\ \mathrm{s}$. Find the retarding torque and the number of revolutions.
+### M5 · Atwood machine, real pulley
 
-**🧭 Strategy.** Constant deceleration: find $\alpha$ from $\omega$–$t$, then $\tau=I\alpha$, then the angle from $\omega^2 = \omega_0^2 - 2\alpha\theta$, and convert radians to revolutions.
+![M5 Atwood machine, real pulley](./assets/cards/m5.webp)
 
-**Step 1 — angular deceleration.** $\alpha = \dfrac{0-60}{30} = -2\ \mathrm{rad/s^2}$.
-**Step 2 — torque.** $|\tau| = I|\alpha| = 0.5\times2 = 1\ \mathrm{N\cdot m}$.
-**Step 3 — angle, then revolutions.**
-$$\theta = \frac{\omega_0^2}{2|\alpha|} = \frac{60^2}{2(2)} = 900\ \text{rad}, \qquad n = \frac{\theta}{2\pi} = \frac{900}{6.283} \approx 143$$
+<details><summary>📝 Text version (copy / search)</summary>
 
-**✅ Answer:** $\boxed{|\tau| = 1\ \mathrm{N\cdot m},\quad n \approx 143\ \text{revolutions}}$
+> ❓ **Question.** Masses of $3$ kg and $5$ kg hang over a disc pulley of mass $4$ kg. The string does not slip. Find the acceleration and the two tensions.
+
+> [!TIP]
+> 🧭 **Think first.** The tensions must differ, or the pulley could not speed up.
+
+**Step 1.** $T_1-30=3a$ and $50-T_2=5a$.
+
+**Step 2.** $(T_2-T_1)R=\tfrac12(4)R^2\dfrac aR\Rightarrow T_2-T_1=2a$.
+
+**Step 3.** Add: $20=10a$.
+
+**✅ Answer.** $2\ \mathrm{m/s^2}$; $36$ N and $40$ N
+
+> [!WARNING]
+> **Trap.** Taking the same tension on both sides. That needs a light or frictionless pulley.
+
+</details>
 
 ---
 
 <a id="m6"></a>
-### M6 — ring about a diameter (perpendicular axis theorem)
-**❓ Question.** Ring $M = 0.5\ \text{kg}$, $R = 0.2\ \text{m}$. Find $I$ about a diameter.
+### M6 · Rolling down a slope
 
-**🧭 Strategy.** A ring is a flat lamina, so the perpendicular-axis theorem applies: $I_z = I_x + I_y$, and the two in-plane diameters are equal by symmetry.
+![M6 Rolling down a slope](./assets/cards/m6.webp)
 
-**Step 1.** $I_z$ (⟂ to plane) $= MR^2$.
-**Step 2.** $I_x = I_y$ and $I_z = I_x + I_y = 2I_x \Rightarrow I_{diameter} = \tfrac12 MR^2 = \tfrac12(0.5)(0.2)^2$.
+<details><summary>📝 Text version (copy / search)</summary>
 
-**✅ Answer:** $\boxed{I = 0.01\ \mathrm{kg\cdot m^2}}$
+> ❓ **Question.** A solid cylinder rolls without slipping down a $30°$ slope. Find its acceleration and the least coefficient of friction needed.
 
-> **Exam tip:** Perpendicular-axis theorem works **only for laminae** (ring, disc, plate), never for a sphere or solid cylinder.
+> [!TIP]
+> 🧭 **Think first.** $a=\dfrac{g\sin\theta}{1+k^2/R^2}$ with $\dfrac{k^2}{R^2}=\tfrac12$. Friction makes up the difference.
+
+**Step 1.** $a=\dfrac{10(0.5)}{1.5}=3.33\ \mathrm{m/s^2}$.
+
+**Step 2.** $Mg\sin\theta-f=Ma\Rightarrow f=\tfrac13Mg\sin\theta$.
+
+**Step 3.** $f\le\mu Mg\cos\theta\Rightarrow\mu\ge\tfrac13\tan30°$.
+
+**✅ Answer.** $3.33\ \mathrm{m/s^2}$; $0.19$
+
+> [!WARNING]
+> **Trap.** Writing $f=\mu N$ at once. Static friction is only as large as needed.
+
+</details>
 
 ---
 
 <a id="m7"></a>
-### M7 — two point masses on a rod
-**❓ Question.** Point masses $2\ \text{kg}$ at $0.5\ \text{m}$ and $3\ \text{kg}$ at $1\ \text{m}$ from an axis (massless rod). Find $I$.
+### M7 · A rod swings down
 
-**🧭 Strategy.** For point masses, $I = \sum m_i r_i^2$ — just add $mr^2$ for each.
+![M7 A rod swings down](./assets/cards/m7.webp)
 
-**Step 1.** $I = 2(0.5)^2 + 3(1)^2 = 0.5 + 3$.
+<details><summary>📝 Text version (copy / search)</summary>
 
-**✅ Answer:** $\boxed{I = 3.5\ \mathrm{kg\cdot m^2}}$
+> ❓ **Question.** A uniform rod $1.2$ m long is hinged at one end. It is held horizontal and released. Find its angular velocity and the speed of its free end when it is vertical.
+
+> [!TIP]
+> 🧭 **Think first.** Energy: the centre of mass falls by $\tfrac L2$.
+
+**Step 1.** $Mg\dfrac L2=\dfrac12\cdot\dfrac{ML^2}{3}\omega^2\Rightarrow\omega=\sqrt{\dfrac{3g}{L}}$.
+
+**Step 2.** $\omega=\sqrt{25}$, $\thickspace v=\omega L$.
+
+**✅ Answer.** $5$ rad/s; $6$ m/s
+
+> [!WARNING]
+> **Trap.** Using a fall of $L$. Gravity acts at the centre of mass.
+
+</details>
 
 ---
 
 <a id="m8"></a>
-### M8 — mass on a string over a disc pulley
-**❓ Question.** A block of $1\ \text{kg}$ hangs from a string wound over a disc pulley ($M = 2\ \text{kg}$, $R = 0.1\ \text{m}$). Find the acceleration and string tension.
+### M8 · The race down the slope
 
-**🧭 Strategy.** Two free-body diagrams — block (translation) and pulley (rotation) — linked by the rolling constraint $a = R\alpha$ and the same tension $T$.
+![M8 The race down the slope](./assets/cards/m8.webp)
 
-**Step 1 — block:** $mg - T = ma$.
-**Step 2 — pulley:** $TR = I\alpha = \left(\tfrac12 MR^2\right)\dfrac{a}{R} \Rightarrow T = \tfrac12 Ma$.
-**Step 3 — combine:**
-$$mg = ma + \tfrac12 Ma \Rightarrow a = \frac{mg}{m + M/2} = \frac{1(10)}{1+1} = 5\ \mathrm{m/s^2}$$
-**Step 4 — tension:** $T = \tfrac12 Ma = \tfrac12(2)(5) = 5\ \text{N}$.
+<details><summary>📝 Text version (copy / search)</summary>
 
-**✅ Answer:** $\boxed{a = 5\ \mathrm{m/s^2},\quad T = 5\ \text{N}}$
+> ❓ **Question.** A solid sphere and a ring start together from rest and roll down the same slope. Find the ratio of their times. Does the size matter?
 
-> **Exam tip:** A massive pulley makes $T \ne mg$. The term $M/2$ (for a disc) is the pulley's "effective mass" added to the system.
+> [!TIP]
+> 🧭 **Think first.** Same distance from rest: $t\propto\dfrac1{\sqrt a}$.
+
+**Step 1.** $a\propto\dfrac{1}{1+k^2/R^2}$: sphere $\dfrac1{1.4}$, ring $\dfrac12$.
+
+**Step 2.** $\dfrac{t_s}{t_r}=\sqrt{\dfrac{1.4}{2}}$.
+
+**✅ Answer.** $0.84:1$; mass and radius do not matter
+
+> [!WARNING]
+> **Trap.** Thinking that a heavier body wins.
+
+</details>
 
 ---
 
 <a id="m9"></a>
-### M9 — ring dropped on a spinning disc
-**❓ Question.** A disc ($I = 0.2\ \mathrm{kg\cdot m^2}$) spins at $50\ \mathrm{rad/s}$. A ring ($I = 0.3\ \mathrm{kg\cdot m^2}$) is gently dropped coaxially onto it. Find the common angular velocity.
+### M9 · Ring dropped on a disc
 
-**🧭 Strategy.** Internal friction brings them to a common $\omega$; there is no *external* torque, so conserve $L$ (energy is lost to friction).
+![M9 Ring dropped on a disc](./assets/cards/m9.webp)
 
-**Step 1.**
-$$I_1\omega_1 = (I_1+I_2)\omega \Rightarrow \omega = \frac{0.2\times50}{0.2+0.3} = \frac{10}{0.5}$$
+<details><summary>📝 Text version (copy / search)</summary>
 
-**✅ Answer:** $\boxed{\omega = 20\ \mathrm{rad/s}}$
+> ❓ **Question.** A disc ($I=0.2\ \mathrm{kg\thinspace m^2}$) spins at $50$ rad/s. A ring ($I=0.3\ \mathrm{kg\thinspace m^2}$) at rest is dropped gently on it, on the same axis. Find the common angular velocity and the heat produced.
+
+> [!TIP]
+> 🧭 **Think first.** Friction between them is internal. $L$ is conserved, energy is not.
+
+**Step 1.** $0.2(50)=0.5\omega\Rightarrow\omega=20$ rad/s.
+
+**Step 2.** $\tfrac12(0.2)(2500)-\tfrac12(0.5)(400)=250-100$.
+
+**✅ Answer.** $20$ rad/s; $150$ J
+
+> [!WARNING]
+> **Trap.** Equating kinetic energies before and after.
+
+</details>
 
 ---
 
 <a id="m10"></a>
-### M10 — torque to stop a wheel in a given number of turns
-**❓ Question.** A wheel ($I = 4\ \mathrm{kg\cdot m^2}$) rotating at $20\ \mathrm{rad/s}$ is stopped in $10\ \text{revolutions}$. Find the braking torque.
+### M10 · Walking to the centre
 
-**🧭 Strategy.** Convert revolutions to radians, find $\alpha$ from $\omega^2 = \omega_0^2 - 2\alpha\theta$, then $\tau = I\alpha$.
+![M10 Walking to the centre](./assets/cards/m10.webp)
 
-**Step 1 — angle.** $\theta = 10\times2\pi = 62.83\ \text{rad}$.
-**Step 2 — deceleration.** $|\alpha| = \dfrac{\omega_0^2}{2\theta} = \dfrac{20^2}{2(62.83)} = 3.18\ \mathrm{rad/s^2}$.
-**Step 3 — torque.** $|\tau| = I|\alpha| = 4\times3.18$.
+<details><summary>📝 Text version (copy / search)</summary>
 
-**✅ Answer:** $\boxed{|\tau| \approx 12.7\ \mathrm{N\cdot m}}$
+> ❓ **Question.** A platform ($I=100\ \mathrm{kg\thinspace m^2}$, radius $2$ m) turns freely at $2$ rad/s with a $50$ kg man at its rim. He walks to the centre. Find the new angular velocity and the work he does.
+
+> [!TIP]
+> 🧭 **Think first.** Treat the man as a point mass. At the centre his $I$ is zero.
+
+**Step 1.** $I_1=100+50(4)=300$, $\thickspace I_2=100$.
+
+**Step 2.** $300(2)=100\omega\Rightarrow\omega=6$ rad/s.
+
+**Step 3.** Work $=\tfrac12(100)(36)-\tfrac12(300)(4)=1800-600$.
+
+**✅ Answer.** $6$ rad/s; $1200$ J
+
+> [!WARNING]
+> **Trap.** Leaving the man out of the first moment of inertia.
+
+</details>
 
 ---
 
 <a id="m11"></a>
-### M11 — solid vs hollow sphere race
-**❓ Question.** Find the ratio of accelerations of a solid sphere and a hollow sphere rolling down the same incline.
+### M11 · Unwinding cylinder
 
-**🧭 Strategy.** $a \propto \dfrac{1}{1+k^2/R^2}$; take the ratio so $g\sin\theta$ cancels.
+![M11 Unwinding cylinder](./assets/cards/m11.webp)
 
-**Step 1.** Solid $k^2/R^2 = 2/5$; hollow $k^2/R^2 = 2/3$.
-**Step 2.**
-$$\frac{a_{solid}}{a_{hollow}} = \frac{1+2/3}{1+2/5} = \frac{5/3}{7/5} = \frac{25}{21}$$
+<details><summary>📝 Text version (copy / search)</summary>
 
-**✅ Answer:** $\boxed{\dfrac{a_{solid}}{a_{hollow}} = \dfrac{25}{21} \approx 1.19}$ — the solid sphere is faster.
+> ❓ **Question.** A string is wound on a $3$ kg solid cylinder and its free end is fixed to the ceiling. The cylinder falls as the string unwinds. Find its acceleration and the tension.
+
+> [!TIP]
+> 🧭 **Think first.** It is like rolling down a vertical wall: $a=R\alpha$.
+
+**Step 1.** $Mg-T=Ma$.
+
+**Step 2.** $TR=\tfrac12MR^2\dfrac aR\Rightarrow T=\tfrac12Ma$.
+
+**Step 3.** $a=\tfrac23g$, $\thickspace T=\tfrac13Mg$.
+
+**✅ Answer.** $6.67\ \mathrm{m/s^2}$; $10$ N
+
+> [!WARNING]
+> **Trap.** Taking $T=Mg$. It is accelerating downward.
+
+</details>
 
 ---
 
 <a id="m12"></a>
-### M12 — falling rod, angular velocity at the bottom
-**❓ Question.** A rod ($L = 1.2\ \text{m}$) is pivoted at one end, held horizontal, and released. Find $\omega$ when it is vertical.
+### M12 · From sliding to rolling
 
-**🧭 Strategy.** Energy conservation about the pivot: the loss in gravitational PE of the COM equals the rotational KE. (The pivot does no work.)
+![M12 From sliding to rolling](./assets/cards/m12.webp)
 
-**Step 1 — PE lost.** COM drops by $L/2$: $\Delta U = Mg\dfrac{L}{2}$.
-**Step 2 — equate to rotational KE**, with $I = \tfrac13 ML^2$:
-$$Mg\frac{L}{2} = \tfrac12\left(\tfrac13 ML^2\right)\omega^2 \Rightarrow \omega = \sqrt{\frac{3g}{L}} = \sqrt{\frac{3(10)}{1.2}} = \sqrt{25}$$
+<details><summary>📝 Text version (copy / search)</summary>
 
-**✅ Answer:** $\boxed{\omega = 5\ \mathrm{rad/s}}$
+> ❓ **Question.** A solid sphere is thrown along a rough floor at $7$ m/s without spin. $\mu=0.2$. Find its speed when it starts pure rolling, the time this takes, and the distance slid.
 
-> **Exam tip:** Use rotational KE $\tfrac12 I\omega^2$ about the pivot — do **not** use $\tfrac12 mv^2$ of the COM alone; that misses the spin.
+> [!TIP]
+> 🧭 **Think first.** Friction acts at the floor. So $L$ about a point **on the floor line** is conserved.
+
+**Step 1.** $Mv_0R=MvR+\tfrac25MR^2\cdot\dfrac vR\Rightarrow v=\tfrac57v_0=5$ m/s.
+
+**Step 2.** $a=-\mu g=-2$: $t=\dfrac{7-5}{2}=1$ s.
+
+**Step 3.** $s=\dfrac{7+5}{2}(1)$.
+
+**✅ Answer.** $5$ m/s; $1$ s; $6$ m
+
+> [!WARNING]
+> **Trap.** Conserving kinetic energy. Kinetic friction produces heat until rolling starts.
+
+</details>
 
 ---
 
 <a id="m13"></a>
-### M13 — COM of a disc with a hole
-**❓ Question.** From a disc of radius $R$, a disc of radius $R/2$ is removed, its edge touching the big disc's edge (centre of hole at $R/2$ from centre). Find the new COM.
+### M13 · Ladder on a smooth wall
 
-**🧭 Strategy.** Treat the hole as **negative mass**. Mass $\propto$ area, so a radius-$R/2$ hole has $1/4$ the mass of the full disc.
+![M13 Ladder on a smooth wall](./assets/cards/m13.webp)
 
-**Step 1 — masses & positions.** Full disc mass $M$ at $x=0$; removed mass $m = M/4$ at $x = R/2$.
-**Step 2 — COM with negative mass.**
-$$x_{cm} = \frac{M(0) - \tfrac{M}{4}\cdot\tfrac{R}{2}}{M - \tfrac{M}{4}} = \frac{-MR/8}{3M/4} = -\frac{R}{6}$$
+<details><summary>📝 Text version (copy / search)</summary>
 
-**✅ Answer:** $\boxed{x_{cm} = -\dfrac{R}{6}}$ — the COM shifts $R/6$ from the centre, **away** from the hole.
+> ❓ **Question.** A uniform ladder leans on a smooth wall at $53°$ to a rough floor. Find the least coefficient of friction for which it stays. $(\tan53°=\tfrac43)$
+
+> [!TIP]
+> 🧭 **Think first.** Take torques about the foot. Two unknown forces drop out.
+
+**Step 1.** Vertical: $N=Mg$. Horizontal: $f=N_w$.
+
+**Step 2.** Foot: $N_wL\sin\theta=Mg\dfrac L2\cos\theta\Rightarrow N_w=\dfrac{Mg}{2\tan\theta}$.
+
+**Step 3.** $\mu\ge\dfrac{f}{N}=\dfrac{1}{2\tan\theta}$.
+
+**✅ Answer.** $0.375$
+
+> [!WARNING]
+> **Trap.** Giving the smooth wall a friction force.
+
+</details>
 
 ---
 
 <a id="m14"></a>
-### M14 — angular momentum of a particle in straight-line motion
-**❓ Question.** A particle ($m = 2\ \text{kg}$) moves in a straight line at $3\ \mathrm{m/s}$; the line is $4\ \text{m}$ from point O. Find its angular momentum about O and state whether it changes.
+### M14 · Rolling up a slope
 
-**🧭 Strategy.** $L = mvr_\perp$ where $r_\perp$ is the (constant) perpendicular distance from O to the line of motion. Check for any torque.
+![M14 Rolling up a slope](./assets/cards/m14.webp)
 
-**Step 1.** $L = mvr_\perp = 2\times3\times4 = 24$.
-**Step 2.** No force acts ⟹ no torque about O ⟹ $L$ is constant even though the particle moves in a straight line.
+<details><summary>📝 Text version (copy / search)</summary>
 
-**✅ Answer:** $\boxed{L = 24\ \mathrm{kg\cdot m^2/s},\ \text{constant}}$
+> ❓ **Question.** A solid cylinder rolls without slipping up a $30°$ slope with initial speed $6$ m/s. How far along the slope does it go?
+
+> [!TIP]
+> 🧭 **Think first.** No slipping, so no energy is lost. Include the rotational energy.
+
+**Step 1.** $\tfrac34Mv^2=Mgh\Rightarrow h=\dfrac{0.75(36)}{10}=2.7$ m.
+
+**Step 2.** $s=\dfrac{h}{\sin30°}$.
+
+**✅ Answer.** $5.4$ m
+
+> [!WARNING]
+> **Trap.** Using $\tfrac12Mv^2=Mgh$, which gives $3.6$ m.
+
+</details>
 
 ---
 
 <a id="m15"></a>
-### M15 — rotational fraction of rolling KE
-**❓ Question.** What fraction of a rolling solid cylinder's total KE is rotational?
+### M15 · Beam on two supports
 
-**🧭 Strategy.** Write both KE parts in terms of $v$ using $\omega = v/R$; the fraction depends only on $I/MR^2$.
+![M15 Beam on two supports](./assets/cards/m15.webp)
 
-**Step 1.**
-$$\frac{K_{rot}}{K_{total}} = \frac{\tfrac12 I\omega^2}{\tfrac12 Mv^2 + \tfrac12 I\omega^2} = \frac{I/MR^2}{1+I/MR^2}$$
-**Step 2.** Solid cylinder $I/MR^2 = 1/2$:
-$$= \frac{1/2}{1+1/2} = \frac13$$
+<details><summary>📝 Text version (copy / search)</summary>
 
-**✅ Answer:** $\boxed{\tfrac13 \approx 33.3\%}$
+> ❓ **Question.** A uniform $20$ kg beam, $6$ m long, rests on supports A and B at its ends. A $40$ kg boy stands $1.5$ m from A. Find the force from each support.
+
+> [!TIP]
+> 🧭 **Think first.** Take torques about A, then balance the vertical forces.
+
+**Step 1.** About A: $6F_B=200(3)+400(1.5)=1200$.
+
+**Step 2.** $F_A=600-200$.
+
+**✅ Answer.** $F_A=400$ N, $F_B=200$ N
+
+> [!WARNING]
+> **Trap.** Sharing the boy's weight equally between the supports.
+
+</details>
 
 ---
 
-## 🔴 Advanced (JEE Advanced level)
+<a id="advanced"></a>
+## 🔴 Advanced (JEE Advanced pattern)
 
 <a id="a1"></a>
-### A1 — rod released from horizontal (pivot force)
-**❓ Question.** A uniform rod ($M$, length $L$) is pivoted at one end and released from horizontal. Find, at the instant of release: (a) $\alpha$, (b) linear acceleration of the free end, (c) the vertical force exerted by the pivot.
+### A1 · Hinged rod: force at the hinge
 
-**🧭 Strategy.** Take torque about the pivot (kills the unknown pivot force) to get $\alpha$. Then the COM acceleration gives the pivot force via Newton's 2nd law on the whole rod.
+![A1 Hinged rod: force at the hinge](./assets/cards/a1.webp)
 
-**Step 1 — angular acceleration.** Weight acts at the COM, distance $L/2$ from pivot:
-$$\tau = Mg\frac{L}{2} = I\alpha = \frac{ML^2}{3}\alpha \Rightarrow \alpha = \frac{3g}{2L}$$
-**Step 2 — free-end acceleration.** $a_{end} = L\alpha = \dfrac{3g}{2}$.
-**Step 3 — COM acceleration.** $a_{cm} = \dfrac{L}{2}\alpha = \dfrac{3g}{4}$ (downward).
-**Step 4 — pivot force.** Newton's 2nd law vertically on the rod: $Mg - N = Ma_{cm}$:
-$$N = Mg - M\frac{3g}{4} = \frac{Mg}{4}$$
+<details><summary>📝 Text version (copy / search)</summary>
 
-**✅ Answer:** $\boxed{\alpha = \dfrac{3g}{2L},\quad a_{end} = \dfrac{3g}{2},\quad N = \dfrac{Mg}{4}}$
+> ❓ **Question.** *(Numerical)* A uniform rod ($2$ kg, $1.5$ m) hinged at one end is released from the horizontal. Find (i) the acceleration of its free end just after release, (ii) the hinge force at that instant, (iii) the hinge force when it is vertical.
 
-> **Exam tip:** $a_{end} = \tfrac{3g}{2} > g$ — the far end falls *faster* than free fall. A coin resting beyond $2L/3$ from the pivot separates from the rod. This is a favourite conceptual MCQ.
+> [!TIP]
+> 🧭 **Think first.** Torque about the hinge gives $\alpha$. Then apply $F=Ma$ to the **centre of mass** to get the hinge force.
+
+**Step 1.** $Mg\dfrac L2=\dfrac{ML^2}{3}\alpha\Rightarrow\alpha=\dfrac{3g}{2L}=10\ \mathrm{rad/s^2}$. End: $\alpha L=15\ \mathrm{m/s^2}$.
+
+**Step 2.** Centre: $a=\alpha\dfrac L2=7.5$. $\thickspace Mg-H=Ma\Rightarrow H=2(10-7.5)=5$ N, up.
+
+**Step 3.** Vertical: $\omega^2=\dfrac{3g}{L}=20$. $\thickspace H-Mg=M\omega^2\dfrac L2=30\Rightarrow H=50$ N.
+
+**✅ Answer.** $15\ \mathrm{m/s^2}$; $5$ N; $50$ N
+
+> [!WARNING]
+> **Trap.** Saying the end cannot fall faster than $g$. The rod is rigid, so the rest of the rod pushes its end down.
+
+</details>
 
 ---
 
 <a id="a2"></a>
-### A2 — person walks to the centre of a turntable
-**❓ Question.** A platform (disc, $I = 100\ \mathrm{kg\cdot m^2}$, $R = 2\ \text{m}$) rotates at $\omega_1 = 2\ \mathrm{rad/s}$. A $50\ \text{kg}$ person stands at the rim and walks to the centre. Find the final $\omega$ and the work done.
+### A2 · Particle sticks to a free rod
 
-**🧭 Strategy.** Treat the person as a point mass $mR^2$ that changes with position. No external torque ⟹ conserve $L$. Work done = change in KE.
+![A2 Particle sticks to a free rod](./assets/cards/a2.webp)
 
-**Step 1 — initial and final moments of inertia.**
-$$I_1 = 100 + mR^2 = 100 + 50(2)^2 = 300\ \mathrm{kg\cdot m^2}, \qquad I_2 = 100\ \mathrm{kg\cdot m^2}$$
-**Step 2 — conserve $L$.** $\omega_2 = \dfrac{I_1\omega_1}{I_2} = \dfrac{300(2)}{100} = 6\ \mathrm{rad/s}$.
-**Step 3 — work = ΔKE.**
-$$W = \tfrac12 I_2\omega_2^2 - \tfrac12 I_1\omega_1^2 = \tfrac12(100)(36) - \tfrac12(300)(4) = 1800 - 600$$
+<details><summary>📝 Text version (copy / search)</summary>
 
-**✅ Answer:** $\boxed{\omega_2 = 6\ \mathrm{rad/s},\quad W = 1200\ \text{J}}$
+> ❓ **Question.** *(Numerical)* A uniform rod ($3$ kg, $1$ m) lies at rest on a smooth table. A $1$ kg particle moving at $10$ m/s at right angles to the rod hits one end and sticks. Find the velocity of the centre of mass, the angular velocity and the energy lost.
+
+> [!TIP]
+> 🧭 **Think first.** There is no hinge. Conserve linear momentum **and** angular momentum about the **new** centre of mass.
+
+**Step 1.** $v_{cm}=\dfrac{1(10)}{4}=2.5$ m/s. New centre of mass: $\dfrac{1(0.5)}{4}=0.125$ m from the middle, so $0.375$ m from the particle.
+
+**Step 2.** $I=\dfrac{3}{12}+3(0.125)^2+1(0.375)^2=0.4375\ \mathrm{kg\thinspace m^2}$.
+
+**Step 3.** $1(10)(0.375)=0.4375\thinspace \omega\Rightarrow\omega=8.57$ rad/s.
+
+**Step 4.** Loss $=50-\tfrac12(4)(2.5)^2-\tfrac12(0.4375)(8.57)^2=50-12.5-16.1$.
+
+**✅ Answer.** $2.5$ m/s; $8.57$ rad/s; $21.4$ J
+
+> [!WARNING]
+> **Trap.** Taking $I$ about the middle of the rod. After sticking, the body turns about its new centre of mass.
+
+</details>
 
 ---
 
 <a id="a3"></a>
-### A3 — cylinder unwinding from a string (vertical)
-**❓ Question.** A solid cylinder ($M$, $R$) falls as a light string, fixed at the top, unwinds from it. Find the acceleration of its centre and the string tension.
+### A3 · Pulling a spool
 
-**🧭 Strategy.** Same two-equation method as a pulley, but now the cylinder *is* the falling body. The constraint is still $a = R\alpha$.
+![A3 Pulling a spool](./assets/cards/a3.webp)
 
-**Step 1 — translation:** $Mg - T = Ma$.
-**Step 2 — rotation about COM:** $TR = I\alpha = \left(\tfrac12 MR^2\right)\dfrac{a}{R} \Rightarrow T = \tfrac12 Ma$.
-**Step 3 — combine:**
-$$Mg = Ma + \tfrac12 Ma \Rightarrow a = \frac{g}{1+1/2} = \frac{2g}{3} \approx 6.67\ \mathrm{m/s^2}$$
-**Step 4 — tension:** $T = \tfrac12 Ma = \tfrac12 M\cdot\tfrac{2g}{3} = \dfrac{Mg}{3}$.
+<details><summary>📝 Text version (copy / search)</summary>
 
-**✅ Answer:** $\boxed{a = \dfrac{2g}{3} \approx 6.67\ \mathrm{m/s^2},\quad T = \dfrac{Mg}{3}}$
+> ❓ **Question.** *(Numerical)* A spool of mass $2$ kg has outer radius $0.10$ m, inner radius $0.05$ m and $I_{cm}=0.02\ \mathrm{kg\thinspace m^2}$. A thread comes off the **bottom** of the inner part and is pulled horizontally with $6$ N. It rolls without slipping. Find its acceleration and the friction. *(See the figure on the card.)*
+
+> [!TIP]
+> 🧭 **Think first.** Take torque about the contact point. Friction drops out, and you see at once which way it turns.
+
+**Step 1.** Contact point: $F(R-r)=(I_{cm}+MR^2)\alpha$.
+
+**Step 2.** $6(0.05)=(0.02+0.02)\alpha\Rightarrow\alpha=7.5$, $\thickspace a=R\alpha=0.75\ \mathrm{m/s^2}$, **towards the pull**.
+
+**Step 3.** $F-f=Ma\Rightarrow f=6-1.5=4.5$ N, backward.
+
+**✅ Answer.** $0.75\ \mathrm{m/s^2}$ towards the pull; $4.5$ N backward
+
+> [!WARNING]
+> **Trap.** Thinking that the thread unwinds and the spool runs away. It rolls towards you and **winds up** the thread.
+
+</details>
 
 ---
 
 <a id="a4"></a>
-### A4 — bullet embeds in a pivoted rod
-**❓ Question.** A rod ($M = 1\ \text{kg}$, $L = 1\ \text{m}$) lies on a frictionless table, pivoted at its **centre**. A bullet ($m = 0.01\ \text{kg}$, $v = 200\ \mathrm{m/s}$) strikes one end perpendicularly and embeds. Find the angular velocity afterward.
+### A4 · Ball with backspin
 
-**🧭 Strategy.** The pivot delivers an unknown impulsive force, so **linear** momentum is *not* conserved — but **angular momentum about the pivot is** (the pivot force has zero moment arm). Set $L$(before) $= L$(after).
+![A4 Ball with backspin](./assets/cards/a4.webp)
 
-**Step 1 — angular momentum before** (bullet only), about the pivot:
-$$L_i = m v \frac{L}{2} = 0.01(200)(0.5) = 1\ \mathrm{kg\cdot m^2/s}$$
-**Step 2 — moment of inertia after** (rod + embedded bullet at the end):
-$$I = \tfrac{1}{12}ML^2 + m\left(\tfrac{L}{2}\right)^2 = 0.0833 + 0.01(0.25) = 0.0858\ \mathrm{kg\cdot m^2}$$
-**Step 3 — solve.** $L_i = I\omega \Rightarrow \omega = \dfrac{1}{0.0858}$.
+<details><summary>📝 Text version (copy / search)</summary>
 
-**✅ Answer:** $\boxed{\omega \approx 11.66\ \mathrm{rad/s}}$
+> ❓ **Question.** *(Numerical)* A solid ball is thrown forward at $7$ m/s with a backspin such that $R\omega_0=14$ m/s. Find its final velocity when it rolls. How large must $R\omega_0$ be for the ball to come back?
 
-> **Exam tip:** Pivoted ⟹ conserve angular momentum, not linear. If the rod were **free** (no pivot), both linear and angular momentum would be conserved and you'd track the COM separately.
+> [!TIP]
+> 🧭 **Think first.** Angular momentum about a point on the floor is conserved. Backspin counts with the opposite sign.
+
+**Step 1.** $Mv_0R-\tfrac25MR^2\omega_0=\tfrac75MvR$.
+
+**Step 2.** $v=\dfrac{7-0.4(14)}{1.4}=1$ m/s, still forward.
+
+**Step 3.** It comes back if $v<0$: $0.4R\omega_0>7$.
+
+**✅ Answer.** $1$ m/s forward; more than $17.5$ m/s
+
+> [!WARNING]
+> **Trap.** Adding the spin part instead of subtracting it.
+
+</details>
 
 ---
 
 <a id="a5"></a>
-### A5 — sliding ball transitions to rolling
-**❓ Question.** A solid sphere is projected along rough ground at $v_0 = 7\ \mathrm{m/s}$ with **no spin**. Find its speed when pure rolling begins.
+### A5 · Clay on a hanging rod
 
-**🧭 Strategy.** Friction acts backward (slowing $v$) and forward-of-contact (spinning it up). Angular momentum about a point **on the ground** is conserved, because friction acts at that level and has zero moment arm there.
+![A5 Clay on a hanging rod](./assets/cards/a5.webp)
 
-**Step 1 — conserve $L$ about the ground line.**
-$$m v_0 R = \left(I_{cm}+mR^2\right)\omega_f = \left(\tfrac25 mR^2 + mR^2\right)\frac{v_f}{R}$$
-**Step 2 — simplify.** $v_0 = \tfrac75 v_f \Rightarrow v_f = \tfrac57 v_0 = \tfrac57(7)$.
+<details><summary>📝 Text version (copy / search)</summary>
 
-**✅ Answer:** $\boxed{v_f = 5\ \mathrm{m/s}}$
+> ❓ **Question.** *(Numerical)* A uniform rod ($0.9$ kg, $1$ m) hangs from a hinge at its top. A $0.1$ kg lump of clay hits its lower end horizontally and sticks. The rod swings up to $60°$. Find the speed of the clay.
 
-> **Exam tip:** The clean trick is "angular momentum about a point on the surface." Solving it with forces and time also works but is longer.
+> [!TIP]
+> 🧭 **Think first.** Two steps. The hit: conserve $L$ about the hinge. The swing: conserve energy.
+
+**Step 1.** $I=\tfrac13(0.9)(1)^2+0.1(1)^2=0.4\ \mathrm{kg\thinspace m^2}$.
+
+**Step 2.** Swing: $\tfrac12(0.4)\omega^2=\left[0.9(0.5)+0.1(1)\right](10)(1-\cos60°)=2.75\Rightarrow\omega=3.71$ rad/s.
+
+**Step 3.** Hit: $0.1(v)(1)=0.4(3.71)$.
+
+**✅ Answer.** $14.8$ m/s
+
+> [!WARNING]
+> **Trap.** Conserving linear momentum in the hit. The hinge also pushes on the rod.
+
+</details>
 
 ---
 
 <a id="a6"></a>
-### A6 — cylinder rolls up an incline
-**❓ Question.** A solid cylinder rolls without slipping up a $30°$ incline with initial speed $v = 6\ \mathrm{m/s}$. Find the distance travelled up the incline before it stops.
+### A6 · The sweet spot
 
-**🧭 Strategy.** Energy conservation: total KE (translation + rotation) converts entirely into gravitational PE. Then convert height to distance along the incline.
+![A6 The sweet spot](./assets/cards/a6.webp)
 
-**Step 1 — total KE** ($k^2/R^2 = 1/2$):
-$$K = \tfrac12 Mv^2\left(1+\tfrac12\right) = \tfrac34 Mv^2$$
-**Step 2 — set $K = Mgh$:**
-$$h = \frac{v^2(1+1/2)}{2g} = \frac{36(1.5)}{20} = 2.7\ \text{m}$$
-**Step 3 — distance up the slope:** $s = \dfrac{h}{\sin30°} = \dfrac{2.7}{0.5}$.
+<details><summary>📝 Text version (copy / search)</summary>
 
-**✅ Answer:** $\boxed{s = 5.4\ \text{m}}$
+> ❓ **Question.** *(Numerical)* A uniform rod is $1.2$ m long. (i) It hangs from a hinge at its top. Where must it be hit so that the hinge feels no jerk? (ii) It lies free on smooth ice and is hit at one end. Which point is at rest just after the hit?
+
+> [!TIP]
+> 🧭 **Think first.** (i) No hinge impulse means that the hit alone gives both $v_{cm}$ and $\omega$. (ii) Find where $v_{cm}=\omega x$.
+
+**Step 1.** (i) Hit $J$ at distance $x$ from the hinge: $Jx=\dfrac{ML^2}{3}\omega$ and $J=M\omega\dfrac L2$. So $x=\tfrac23L$.
+
+**Step 2.** (ii) $J=Mv_{cm}$ and $J\dfrac L2=\dfrac{ML^2}{12}\omega\Rightarrow\omega=\dfrac{6v_{cm}}{L}$.
+
+**Step 3.** At rest: $\dfrac{v_{cm}}{\omega}=\dfrac L6$ from the centre, on the far side.
+
+**✅ Answer.** $0.8$ m below the hinge; $0.2$ m beyond the centre, that is $0.8$ m from the end that was hit
+
+> [!WARNING]
+> **Trap.** Thinking that a free rod hit at one end turns about its other end.
+
+</details>
 
 ---
 
 <a id="a7"></a>
-### A7 — two spinning discs coupled (clutch)
-**❓ Question.** Disc 1 ($I_1 = 2\ \mathrm{kg\cdot m^2}$, $\omega_1 = 50\ \mathrm{rad/s}$) and disc 2 ($I_2 = 4\ \mathrm{kg\cdot m^2}$, $\omega_2 = 20\ \mathrm{rad/s}$), spinning the same way on a common axle, are pushed into contact. Find the common $\omega$ and the energy lost.
+### A7 · Sphere on a loop
 
-**🧭 Strategy.** "Rotational perfectly inelastic collision": conserve $L$ to get the common $\omega$; the lost KE is dissipated as heat at the coupling.
+![A7 Sphere on a loop](./assets/cards/a7.webp)
 
-**Step 1 — conserve $L$.**
-$$\omega = \frac{I_1\omega_1 + I_2\omega_2}{I_1+I_2} = \frac{2(50)+4(20)}{6} = \frac{180}{6} = 30\ \mathrm{rad/s}$$
-**Step 2 — energy lost.**
-$$\Delta K = \left[\tfrac12(2)(50)^2 + \tfrac12(4)(20)^2\right] - \tfrac12(6)(30)^2 = (2500+800) - 2700$$
+<details><summary>📝 Text version (copy / search)</summary>
 
-**✅ Answer:** $\boxed{\omega = 30\ \mathrm{rad/s},\quad \Delta K = 600\ \text{J lost}}$
+> ❓ **Question.** *(Numerical)* A small solid sphere rolls without slipping down a track and round a vertical loop of radius $R$. Find the least starting height. From that height, find the force of the track on it when it is level with the centre of the loop.
+
+> [!TIP]
+> 🧭 **Think first.** At the top $\dfrac{v^2}{R}=g$. The energy is $\tfrac7{10}mv^2$, not $\tfrac12mv^2$.
+
+**Step 1.** $mgh=mg(2R)+\tfrac7{10}m(gR)\Rightarrow h=2.7R$.
+
+**Step 2.** Level with the centre: $\tfrac7{10}v^2=g(2.7R-R)\Rightarrow v^2=\tfrac{17}{7}gR$.
+
+**Step 3.** $N=\dfrac{mv^2}{R}$.
+
+**✅ Answer.** $2.7R$; $\tfrac{17}{7}mg=2.43mg$
+
+> [!WARNING]
+> **Trap.** Using $2.5R$, which is for a body sliding without friction.
+
+</details>
 
 ---
 
 <a id="a8"></a>
-### A8 — ladder equilibrium (minimum friction)
-**❓ Question.** A uniform ladder rests against a **smooth** wall, making angle $\theta$ with the rough floor (coefficient $\mu$). Find the minimum $\mu$ and evaluate for $\theta = 45°$.
+### A8 · Cylinder pulled by a falling block
 
-**🧭 Strategy.** Static equilibrium: $\sum F_x = 0$, $\sum F_y = 0$, and $\sum\tau = 0$ about the foot (which removes the floor's unknowns). Then apply $f \le \mu N_f$.
+![A8 Cylinder pulled by a falling block](./assets/cards/a8.webp)
 
-**Step 1 — forces.** Wall (smooth) gives horizontal $N_w$. Floor gives vertical $N_f$ and friction $f$.
-$$\sum F_y = 0:\ N_f = W \qquad \sum F_x = 0:\ f = N_w$$
-**Step 2 — torque about the foot** (weight at midpoint):
-$$N_w(L\sin\theta) = W\left(\tfrac{L}{2}\cos\theta\right) \Rightarrow N_w = \tfrac{W}{2}\cot\theta$$
-**Step 3 — no-slip condition.** $f \le \mu N_f \Rightarrow \tfrac{W}{2}\cot\theta \le \mu W$:
-$$\mu_{min} = \tfrac12\cot\theta$$
-**Step 4 — evaluate** at $\theta = 45°$: $\mu_{min} = \tfrac12(1)$.
+<details><summary>📝 Text version (copy / search)</summary>
 
-**✅ Answer:** $\boxed{\mu_{min} = \tfrac12\cot\theta;\quad \mu_{min} = 0.5\ \text{at }45°}$
+> ❓ **Question.** *(Numerical)* A $2$ kg solid cylinder on a rough table has a thread wound on it. The thread leaves from the **top**, runs horizontally over a light pulley and holds a $1$ kg block. The cylinder rolls without slipping. Find the acceleration of the block, the tension and the friction. *(See the figure on the card.)*
+
+> [!TIP]
+> 🧭 **Think first.** The top of a rolling body moves twice as fast as its centre. So the block has twice the cylinder's acceleration.
+
+**Step 1.** Cylinder, about the contact point: $T(2R)=\tfrac32MR^2\alpha\Rightarrow T=\tfrac34Ma=1.5a$.
+
+**Step 2.** Block: $10-T=1(2a)\Rightarrow10=3.5a$, $\thickspace a=2.86\ \mathrm{m/s^2}$.
+
+**Step 3.** $T=4.29$ N. $\thickspace T+f=Ma=5.71\Rightarrow f=1.43$ N, **forward**.
+
+**✅ Answer.** Block $5.71\ \mathrm{m/s^2}$; $4.29$ N; $1.43$ N forward
+
+> [!WARNING]
+> **Trap.** Assuming that friction always acts backward. Here it helps.
+
+</details>
 
 ---
 
 <a id="a9"></a>
-### A9 — Atwood machine with a massive pulley
-**❓ Question.** Masses $m_1 = 3\ \text{kg}$ and $m_2 = 5\ \text{kg}$ hang over a disc pulley ($M = 4\ \text{kg}$). Find the acceleration and the two tensions. (String does not slip.)
+### A9 · Slide or topple?
 
-**🧭 Strategy.** Three equations: one per block, one for the pulley rotation. The pulley's inertia makes the two tensions **different**.
+![A9 Slide or topple?](./assets/cards/a9.webp)
 
-**Step 1 — write the equations** ($T_2$ side descends):
-$$m_2 g - T_2 = m_2 a, \quad T_1 - m_1 g = m_1 a, \quad (T_2 - T_1)R = \tfrac12 MR^2\frac{a}{R}$$
-**Step 2 — add them** (the last gives $T_2 - T_1 = \tfrac12 Ma$):
-$$a = \frac{(m_2 - m_1)g}{m_1 + m_2 + M/2} = \frac{2(10)}{3+5+2} = \frac{20}{10} = 2\ \mathrm{m/s^2}$$
-**Step 3 — tensions.**
-$$T_1 = m_1(g+a) = 3(12) = 36\ \text{N}, \qquad T_2 = m_2(g-a) = 5(8) = 40\ \text{N}$$
-**Check:** $T_2 - T_1 = 4 = \tfrac12 Ma = \tfrac12(4)(2)$ ✔.
+<details><summary>📝 Text version (copy / search)</summary>
 
-**✅ Answer:** $\boxed{a = 2\ \mathrm{m/s^2},\quad T_1 = 36\ \text{N},\quad T_2 = 40\ \text{N}}$
+> ❓ **Question.** *(Numerical)* A uniform block is $0.2$ m wide, $0.4$ m high and has mass $10$ kg. $\mu=0.6$. (i) The board under it is slowly tilted. What happens first, and at what angle? (ii) On a level floor it is pushed horizontally at height $h$. For which $h$ does it slide instead of toppling?
+
+> [!TIP]
+> 🧭 **Think first.** Just before toppling, the normal force acts at the lower edge.
+
+**Step 1.** (i) Topples at $\tan\theta=\dfrac{\text{width}}{\text{height}}=0.5$. Slides at $\tan\theta=0.6$. Toppling comes first.
+
+**Step 2.** (ii) To slide: $F=\mu Mg=60$ N. Torque about the front edge: $Fh<Mg(0.1)=10$ N m.
+
+**Step 3.** $h<\dfrac{10}{60}$.
+
+**✅ Answer.** Topples at $26.6°$; $h<0.167$ m
+
+> [!WARNING]
+> **Trap.** Taking the normal force through the middle of the base at all times.
+
+</details>
 
 ---
 
 <a id="a10"></a>
-### A10 — rolling sphere completing a vertical loop
-**❓ Question.** A solid sphere (radius $\ll$ loop radius $R$) rolls without slipping. Find the minimum height $h$ above the bottom of the loop from which it must start to complete a vertical loop of radius $R$.
+### A10 · Points on a rolling disc
 
-**🧭 Strategy.** Two ingredients: (1) the *minimum-speed condition* at the top, where gravity alone supplies the centripetal force; (2) energy conservation from start to top, **including rotational KE**.
+![A10 Points on a rolling disc](./assets/cards/a10.webp)
 
-**Step 1 — top condition.** $mg = \dfrac{mv_{top}^2}{R} \Rightarrow v_{top}^2 = gR$.
-**Step 2 — energy conservation** (rolling KE $= \tfrac12 mv^2\cdot\tfrac75$), top is height $2R$:
-$$mgh = mg(2R) + \tfrac12 mv_{top}^2\cdot\tfrac75$$
-**Step 3 — solve.**
-$$h = 2R + \frac{7}{10}\frac{v_{top}^2}{g} = 2R + \frac{7}{10}R = 2.7R$$
+<details><summary>📝 Text version (copy / search)</summary>
 
-**✅ Answer:** $\boxed{h = 2.7\,R}$
+> ❓ **Question.** *(One or more correct)* A disc of mass $M$ rolls without slipping at constant speed $v$.<br>(A) The top point moves at $2v$.<br>(B) A rim point level with the centre moves at $\sqrt2\thinspace v$.<br>(C) The lowest point has zero acceleration.<br>(D) The kinetic energy is $\tfrac34Mv^2$.
 
-> **Exam tip:** A sliding point mass needs $2.5R$; the extra $0.2R$ is the rotational KE the sphere must also carry. Forgetting rotation is the classic mistake here.
+> [!TIP]
+> 🧭 **Think first.** Add the velocity of the centre to the velocity due to spin. Do the same for accelerations.
+
+**Step 1.** Top: $v+R\omega=2v$. **(A) true.**
+
+**Step 2.** Level: $v$ forward and $v$ vertical, at right angles. **(B) true.**
+
+**Step 3.** Lowest point: velocity zero, but acceleration $\dfrac{v^2}{R}$ towards the centre. **(C) false.**
+
+**Step 4.** $\tfrac12Mv^2+\tfrac12\cdot\tfrac12Mv^2$. **(D) true.**
+
+**✅ Answer.** A, B, D
+
+> [!WARNING]
+> **Trap.** Concluding that zero velocity means zero acceleration.
+
+</details>
+
+---
+
+<a id="a11"></a>
+### A11 · What is conserved?
+
+![A11 What is conserved?](./assets/cards/a11.webp)
+
+<details><summary>📝 Text version (copy / search)</summary>
+
+> ❓ **Question.** *(One or more correct)* A bullet hits a rod at right angles, away from its centre, and stays in it.<br>(A) If the rod is hinged, angular momentum about the hinge is conserved.<br>(B) If the rod is hinged, linear momentum is always conserved.<br>(C) Kinetic energy is conserved if the rod is free on a smooth table.<br>(D) If the rod is free on a smooth table, linear and angular momentum are both conserved.
+
+> [!TIP]
+> 🧭 **Think first.** Ask each time: is there an outside force, or an outside torque, during the hit?
+
+**Step 1.** The hinge force passes through the hinge: no torque about it. **(A) true.**
+
+**Step 2.** The hinge usually gives an impulse. **(B) false.**
+
+**Step 3.** Sticking always loses kinetic energy. **(C) false.**
+
+**Step 4.** No outside horizontal force or torque. **(D) true.**
+
+**✅ Answer.** A, D
+
+> [!WARNING]
+> **Trap.** Conserving linear momentum for a hinged body.
+
+</details>
+
+---
+
+<a id="a12"></a>
+### A12 · Matching: the race
+
+![A12 Matching: the race](./assets/cards/a12.webp)
+
+<details><summary>📝 Text version (copy / search)</summary>
+
+> ❓ **Question.** *(Matching)* Each body rolls from rest down the same slope without slipping. Match it with its acceleration divided by $g\sin\theta$.
+>
+> | Body | $a/(g\sin\theta)$ |
+> |---|---|
+> | (P) Solid sphere | (1) $\dfrac12$ |
+> | (Q) Solid cylinder | (2) $\dfrac35$ |
+> | (R) Hollow sphere | (3) $\dfrac57$ |
+> | (S) Ring | (4) $\dfrac23$ |
+
+> [!TIP]
+> 🧭 **Think first.** $\dfrac{1}{1+k^2/R^2}$.
+
+**Step 1.** P: $\dfrac1{1+2/5}=\dfrac57$ → 3. Q: $\dfrac1{1+1/2}=\dfrac23$ → 4.
+
+**Step 2.** R: $\dfrac1{1+2/3}=\dfrac35$ → 2. S: $\dfrac1{1+1}=\dfrac12$ → 1.
+
+**✅ Answer.** P→3, Q→4, R→2, S→1
+
+> [!WARNING]
+> **Trap.** Mixing up the solid sphere ($\tfrac25$) and the hollow sphere ($\tfrac23$).
+
+</details>
+
+---
+
+<a id="a13"></a>
+### A13 · Moment of inertia with a hole
+
+![A13 Moment of inertia with a hole](./assets/cards/a13.webp)
+
+<details><summary>📝 Text version (copy / search)</summary>
+
+> ❓ **Question.** *(Numerical)* A uniform disc had mass $M$ and radius $R$. A disc of radius $\tfrac R2$ is cut out so that the hole touches the edge. Find the moment of inertia of what is left about the axis through the centre of the big disc, perpendicular to it.
+
+> [!TIP]
+> 🧭 **Think first.** Moments of inertia about the **same axis** can be subtracted. Shift the small disc with the parallel axis theorem.
+
+**Step 1.** Mass removed: $\tfrac M4$.
+
+**Step 2.** Its $I$ about the big centre: $\tfrac12\cdot\tfrac M4\cdot\tfrac{R^2}4+\tfrac M4\cdot\tfrac{R^2}4=\tfrac{1}{32}MR^2+\tfrac{2}{32}MR^2$.
+
+**Step 3.** $\tfrac{16}{32}MR^2-\tfrac{3}{32}MR^2$.
+
+**✅ Answer.** $\tfrac{13}{32}MR^2$
+
+> [!WARNING]
+> **Trap.** Subtracting $\tfrac12\cdot\tfrac M4\cdot\tfrac{R^2}{4}$ only. That is about the centre of the hole.
+
+</details>
+
+---
+
+<a id="a14"></a>
+### A14 · Ladder that loses the wall
+
+![A14 Ladder that loses the wall](./assets/cards/a14.webp)
+
+<details><summary>📝 Text version (copy / search)</summary>
+
+> ❓ **Question.** *(Paragraph)* A uniform ladder of length $3$ m stands almost vertical against a smooth wall on a smooth floor. It slips from rest. The top slides down the wall until it loses contact. Find the height of the top at that moment, and the angular velocity then. *(See the figure on the card.)*
+
+> [!TIP]
+> 🧭 **Think first.** While both ends touch, the centre moves on a circle of radius $\tfrac L2$ about the corner. The wall force becomes zero when the **horizontal** speed of the centre stops growing.
+
+**Step 1.** Angle $\theta$ with the floor. Energy: $Mg\dfrac L2(1-\sin\theta)=\dfrac12\cdot\dfrac{ML^2}{3}\omega^2\Rightarrow\omega^2=\dfrac{3g}{L}(1-\sin\theta)$.
+
+**Step 2.** Horizontal speed of the centre: $\dfrac L2\omega\sin\theta$. Its square is proportional to $(1-\sin\theta)\sin^2\theta$.
+
+**Step 3.** Greatest when $\sin\theta=\tfrac23$. Height $=3\cdot\tfrac23$. $\thickspace \omega^2=\dfrac{30}{3}\cdot\dfrac13$.
+
+**✅ Answer.** $2$ m; $1.83$ rad/s
+
+> [!WARNING]
+> **Trap.** Assuming that the ladder touches the wall all the way down.
+
+</details>
+
+---
+
+<a id="a15"></a>
+### A15 · Two discs rub at their rims
+
+![A15 Two discs rub at their rims](./assets/cards/a15.webp)
+
+<details><summary>📝 Text version (copy / search)</summary>
+
+> ❓ **Question.** *(Numerical)* Disc 1 ($R_1=0.2$ m, $I_1=0.08\ \mathrm{kg\thinspace m^2}$) spins at $30$ rad/s. Disc 2 ($R_2=0.1$ m, $I_2=0.01\ \mathrm{kg\thinspace m^2}$) is at rest. Their axles are parallel and fixed. The rims are pressed together until slipping stops. Find the final angular velocities.
+
+> [!TIP]
+> 🧭 **Think first.** The axles push on the discs. So $I_1\omega_1+I_2\omega_2$ is **not** conserved. Use the friction impulse on each disc.
+
+**Step 1.** No slipping: $0.2\omega_1=0.1\omega_2\Rightarrow\omega_2=2\omega_1$.
+
+**Step 2.** Impulse $J$ at the rims: $0.08(30-\omega_1)=0.2J$ and $0.01\omega_2=0.1J$.
+
+**Step 3.** $J=0.2\omega_1\Rightarrow2.4-0.08\omega_1=0.04\omega_1$.
+
+**✅ Answer.** $20$ rad/s and $40$ rad/s, in opposite senses
+
+> [!WARNING]
+> **Trap.** Using $I_1\omega_1+I_2\omega_2=$ constant. That is for discs on the **same** axle.
+
+</details>
 
 ---
 
