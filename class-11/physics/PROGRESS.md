@@ -17,8 +17,8 @@ by copying [`/templates/TOPIC_TEMPLATE/`](../../templates/TOPIC_TEMPLATE/).
 | 09 | [Thermal Properties of Matter](./09-thermal-properties-of-matter/) | ✅ built · ⭐ new standard |
 | 10 | [Thermodynamics](./10-thermodynamics/) | ✅ built · ⭐ new standard |
 | 11 | [Kinetic Theory of Gases](./11-Kinetic-Theory-of-Gases/) | ✅ built · ⭐ new standard |
-| 12 | Oscillations | ⬜ planned |
-| 13 | Waves | ⬜ planned |
+| 12 | [Oscillations](./12-oscillations/) | ✅ built · ⭐ new standard |
+| 13 | [Waves](./13-waves/) | ✅ built · ⭐ new standard |
 
 **Legend:** ✅ built · 🟨 in progress · ⬜ planned
 
@@ -106,6 +106,21 @@ distribution, mean free path, pistons and joined vessels, leaks and real gases, 
 one-page printable formula sheet. All shown as handwritten-style colour cards with a text version under each card, plus printable
 PDFs in `assets/`. Coaching notes are linked from `notes/README.md` (Google Drive), together with a list of **mistakes found in the
 coaching sheets**. Own handwritten pages go in `notes/my-pages/`.
+
+### 12 — Oscillations ✅ (built 2026-12-24, new standard)
+Same standard as the other chapters. Concepts (15 sections: 10 core + 4 Advanced + a **Go deeper** map:
+from the law $a=-\omega^2x$ over phase, energy, springs and pendulums to damping and resonance, then rolling bodies, adding oscillations, collisions and friction; **4 moving pictures**) · **45 solved** (15/15/15) · **45 practice** (15/15/15, hints + solutions) ·
+deep dive (10 sections, including how astronomers use this chapter) · one-page printable formula sheet. Answers were checked with
+a program. All shown as handwritten-style colour cards with a text version under each card, plus printable PDFs in `assets/`. Source
+notes are linked from `notes/README.md` (Google Drive). Own handwritten pages go in `notes/my-pages/`.
+
+### 13 — Waves ✅ (built 2026-12-24, new standard)
+Same standard as the other chapters. Concepts (17 sections: 12 core + 4 Advanced + a **Go deeper** map:
+from the running wave and its speed over superposition, standing waves, strings and pipes to beats and the Doppler effect, then ropes that change, energy, moving media and shock waves; **6 moving pictures**) · **45 solved** (15/15/15) · **45 practice** (15/15/15, hints + solutions) ·
+deep dive (10 sections, including how astronomers use this chapter) · one-page printable formula sheet. Answers were checked with
+a program. All shown as handwritten-style colour cards with a text version under each card, plus printable PDFs in `assets/`. Source
+notes are linked from `notes/README.md` (Google Drive). Own handwritten pages go in `notes/my-pages/`.
+
 
 ---
 
