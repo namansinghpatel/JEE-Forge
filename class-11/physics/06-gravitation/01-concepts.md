@@ -4,6 +4,8 @@
 > **Prerequisites:** circular motion (Chapter 3), work and energy (Chapter 4), angular momentum (Chapter 5)
 > **JEE weightage:** High: one or two questions in nearly every JEE Main paper, often mixed with energy and angular momentum in Advanced.
 
+> 🌱 **New to this chapter? Start with [Learn It Step by Step](./00-learn.md).** This page is for revision.
+
 > 🖨️ **Print it in colour:** [concepts.pdf](./assets/concepts.pdf)
 
 ## 📑 Index
