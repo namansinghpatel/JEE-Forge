@@ -1,557 +1,1127 @@
-# Trigonometric Functions — Practice Range
+# Trigonometry — Practice Range
 
-> **35 practice problems**, graded **Basic (10) · Medium (15) · Advanced (10)**. Each has an **approach hint**
-> (open after a real attempt) and a **collapsible full solution**. Topics: radians & ratios, identities, allied
-> angles, compound/multiple angles, sum↔product, general solutions, $R$-form.
+> **45 problems to solve yourself**: 🟢 Basic (P1–P15) · 🟡 Medium (P16–P30, JEE Main level) · 🔴 Advanced (P31–P45, JEE Advanced pattern).
+> Use pen and paper. Open the hint only after an honest try.
+> **Print it in colour:** [practice.pdf](./assets/practice.pdf) (questions first, then hints, then solutions)
 
-<!-- RENDERING: inside math use \cdot (not ·), \to, \sum, \frac, \geq/\leq. -->
+> **Convention:** angles without a degree sign are in radians. $n\in\mathbb Z$. In a triangle $a,b,c$ are the sides opposite to $A,B,C$, $s=\frac{a+b+c}2$, $\Delta$ the area, $R$ the circumradius, $r$ the inradius.
 
-> **Key formulas:** $\sin^2+\cos^2=1$; $\sin(A\pm B)$, $\cos(A\pm B)$; $\cos2A=1-2\sin^2A$; $\sin\theta=\sin\alpha\Rightarrow n\pi+(-1)^n\alpha$; $\cos\theta=\cos\alpha\Rightarrow 2n\pi\pm\alpha$; $\tan\theta=\tan\alpha\Rightarrow n\pi+\alpha$.
+Related: [Concepts](./01-concepts.md) · [Solved Numericals](./02-solved-numericals.md) · [Formula Sheet](./05-formula-recap.md)
 
 ---
 
 ## 📑 Index
 
-- [Basic (P1–P10)](#basic)
-- [Medium (P11–P25)](#medium)
-- [Advanced (P26–P35)](#advanced)
+**🟢 Basic** — [P1](#p1) Radians · [P2](#p2) Wheel · [P3](#p3) Third quadrant · [P4](#p4) Exact value · [P5](#p5) Negative angle · [P6](#p6) Simplify · [P7](#p7) Difference · [P8](#p8) One expression · [P9](#p9) Double sine · [P10](#p10) Double tangent · [P11](#p11) Product to sum · [P12](#p12) Largest value · [P13](#p13) All solutions · [P14](#p14) Two solutions · [P15](#p15) Shadow
 
-Related: [Concepts](./01-concepts.md) · [Solved Numericals](./02-solved-numericals.md) · [Formula Recap](./05-formula-recap.md)
+**🟡 Medium (JEE Main level)** — [P16](#p16) Tangent of a difference · [P17](#p17) Product with one · [P18](#p18) Triple angle · [P19](#p19) Difference of cosines · [P20](#p20) Sixth powers · [P21](#p21) Quadratic · [P22](#p22) Sum equation · [P23](#p23) Equal sines · [P24](#p24) Range of a square · [P25](#p25) Cosine rule · [P26](#p26) Sine rule · [P27](#p27) Ratio of angles · [P28](#p28) River · [P29](#p29) Bearing · [P30](#p30) Cotangent
+
+**🔴 Advanced (JEE Advanced pattern)** — [P31](#p31) Four cosines · [P32](#p32) Product of sines · [P33](#p33) Cosec and sec · [P34](#p34) Which are true? · [P35](#p35) Matching: ranges · [P36](#p36) Number of solutions · [P37](#p37) Three angles · [P38](#p38) Sum of sines · [P39](#p39) Expression in a triangle · [P40](#p40) Inradius · [P41](#p41) Least of a sum · [P42](#p42) Two buildings · [P43](#p43) Parameter · [P44](#p44) Clock · [P45](#p45) Distance to a star
+
+[How to log your attempts](#log)
 
 ---
 
 <a id="basic"></a>
-## 🟢 Basic (P1–P10)
+## 🟢 Basic
 
-### P1
-> Convert $120°$ to radians.
+<a id="p1"></a>
+### P1 · Radians
 
-<details><summary>🧭 Approach</summary>
+![P1 Radians](./assets/cards/p1.webp)
 
-$\times \frac{\pi}{180}$.
+<details><summary>💡 Hint</summary>
+
+$\frac\pi{180}$.
 </details>
 
 <details><summary>✅ Solution</summary>
 
-$120\cdot\frac{\pi}{180} = \boxed{\tfrac{2\pi}3}$.
+![P1 solution](./assets/cards/p1-solution.webp)
+</details>
+
+<details><summary>📝 Text version (question and solution)</summary>
+
+**Question.** Write $225^\circ$ in radians.
+
+**Solution.** $\mathbf{\dfrac{5\pi}4}$
 </details>
 
 ---
 
-### P2
-> Find $\cos 30° - \sin 60°$.
+<a id="p2"></a>
+### P2 · Wheel
 
-<details><summary>🧭 Approach</summary>
+![P2 Wheel](./assets/cards/p2.webp)
 
-Standard values.
+<details><summary>💡 Hint</summary>
+
+$6$ turns.
 </details>
 
 <details><summary>✅ Solution</summary>
 
-$\tfrac{\sqrt3}2 - \tfrac{\sqrt3}2 = \boxed{0}$.
+![P2 solution](./assets/cards/p2-solution.webp)
+</details>
+
+<details><summary>📝 Text version (question and solution)</summary>
+
+**Question.** A wheel turns $360$ times in a minute. Through how many radians does it turn in one second?
+
+**Solution.** $\mathbf{12\pi}$
 </details>
 
 ---
 
-### P3
-> If $\cos\theta = \tfrac{12}{13}$ (acute), find $\sin\theta$.
+<a id="p3"></a>
+### P3 · Third quadrant
 
-<details><summary>🧭 Approach</summary>
+![P3 Third quadrant](./assets/cards/p3.webp)
 
-$\sin\theta = \sqrt{1 - \cos^2\theta}$.
+<details><summary>💡 Hint</summary>
+
+Triangle $5,12,13$.
 </details>
 
 <details><summary>✅ Solution</summary>
 
-$\sqrt{1 - \tfrac{144}{169}} = \tfrac5{13}$.
+![P3 solution](./assets/cards/p3-solution.webp)
+</details>
+
+<details><summary>📝 Text version (question and solution)</summary>
+
+**Question.** $\tan\theta=\dfrac5{12}$, $\theta$ in quadrant III. Find $\sin\theta$ and $\cos\theta$.
+
+**Solution.** $\mathbf{-\dfrac5{13},\ -\dfrac{12}{13}}$
 </details>
 
 ---
 
-### P4
-> Find the value of $\csc^2\theta - \cot^2\theta$.
+<a id="p4"></a>
+### P4 · Exact value
 
-<details><summary>🧭 Approach</summary>
+![P4 Exact value](./assets/cards/p4.webp)
 
-Pythagorean identity.
+<details><summary>💡 Hint</summary>
+
+Both reference angles.
 </details>
 
 <details><summary>✅ Solution</summary>
 
-$\boxed{1}$.
+![P4 solution](./assets/cards/p4-solution.webp)
+</details>
+
+<details><summary>📝 Text version (question and solution)</summary>
+
+**Question.** Find $\cos120^\circ+\sin330^\circ$.
+
+**Solution.** $\mathbf{-1}$
 </details>
 
 ---
 
-### P5
-> What is the sign of $\tan\theta$ in Quadrant III?
+<a id="p5"></a>
+### P5 · Negative angle
 
-<details><summary>🧭 Approach</summary>
+![P5 Negative angle](./assets/cards/p5.webp)
 
-ASTC.
+<details><summary>💡 Hint</summary>
+
+Sine is odd, cosine even.
 </details>
 
 <details><summary>✅ Solution</summary>
 
-Positive (Q3 is "tan +").
+![P5 solution](./assets/cards/p5-solution.webp)
+</details>
+
+<details><summary>📝 Text version (question and solution)</summary>
+
+**Question.** Find $\sin(-\frac\pi3)$ and $\cos(-\frac\pi3)$.
+
+**Solution.** $\mathbf{-\dfrac{\sqrt3}2,\ \dfrac12}$
 </details>
 
 ---
 
-### P6
-> Find the period of $\cos\theta$.
+<a id="p6"></a>
+### P6 · Simplify
 
-<details><summary>🧭 Approach</summary>
+![P6 Simplify](./assets/cards/p6.webp)
 
-Standard.
+<details><summary>💡 Hint</summary>
+
+$\sec^2\theta$.
 </details>
 
 <details><summary>✅ Solution</summary>
 
-$2\pi$.
+![P6 solution](./assets/cards/p6-solution.webp)
+</details>
+
+<details><summary>📝 Text version (question and solution)</summary>
+
+**Question.** Simplify $(1+\tan^2\theta)\cos^2\theta$.
+
+**Solution.** $\mathbf1$
 </details>
 
 ---
 
-### P7
-> Simplify $\cos(-\theta)\cdot\sec\theta$.
+<a id="p7"></a>
+### P7 · Difference
 
-<details><summary>🧭 Approach</summary>
+![P7 Difference](./assets/cards/p7.webp)
 
-$\cos$ even; $\sec = 1/\cos$.
+<details><summary>💡 Hint</summary>
+
+$45^\circ-30^\circ$.
 </details>
 
 <details><summary>✅ Solution</summary>
 
-$\cos\theta\cdot\tfrac1{\cos\theta} = \boxed{1}$.
+![P7 solution](./assets/cards/p7-solution.webp)
+</details>
+
+<details><summary>📝 Text version (question and solution)</summary>
+
+**Question.** Find $\cos15^\circ$.
+
+**Solution.** $\mathbf{\dfrac{\sqrt6+\sqrt2}4}$
 </details>
 
 ---
 
-### P8
-> Find the area of a sector with $r = 10$, $\theta = \tfrac\pi5$.
+<a id="p8"></a>
+### P8 · One expression
 
-<details><summary>🧭 Approach</summary>
+![P8 One expression](./assets/cards/p8.webp)
 
-$\tfrac12 r^2\theta$.
+<details><summary>💡 Hint</summary>
+
+$\sin(A+B)$.
 </details>
 
 <details><summary>✅ Solution</summary>
 
-$\tfrac12(100)\tfrac\pi5 = 10\pi$.
+![P8 solution](./assets/cards/p8-solution.webp)
+</details>
+
+<details><summary>📝 Text version (question and solution)</summary>
+
+**Question.** Find $\sin50^\circ\cos10^\circ+\cos50^\circ\sin10^\circ$.
+
+**Solution.** $\sin60^\circ=\mathbf{\dfrac{\sqrt3}2}$
 </details>
 
 ---
 
-### P9
-> Evaluate $\tan 60°$.
+<a id="p9"></a>
+### P9 · Double sine
 
-<details><summary>🧭 Approach</summary>
+![P9 Double sine](./assets/cards/p9.webp)
 
-Standard value.
+<details><summary>💡 Hint</summary>
+
+$2\sin\theta\cos\theta$.
 </details>
 
 <details><summary>✅ Solution</summary>
 
-$\sqrt3$.
+![P9 solution](./assets/cards/p9-solution.webp)
+</details>
+
+<details><summary>📝 Text version (question and solution)</summary>
+
+**Question.** $\sin\theta=\frac45$, $\theta$ acute. Find $\sin2\theta$.
+
+**Solution.** $\mathbf{\dfrac{24}{25}}$
 </details>
 
 ---
 
-### P10
-> Write $\sin(90° - \theta)$ in terms of $\theta$.
+<a id="p10"></a>
+### P10 · Double tangent
 
-<details><summary>🧭 Approach</summary>
+![P10 Double tangent](./assets/cards/p10.webp)
 
-Co-ratio.
+<details><summary>💡 Hint</summary>
+
+$\dfrac{2t}{1-t^2}$.
 </details>
 
 <details><summary>✅ Solution</summary>
 
-$\cos\theta$.
+![P10 solution](./assets/cards/p10-solution.webp)
+</details>
+
+<details><summary>📝 Text version (question and solution)</summary>
+
+**Question.** $\tan\theta=\frac12$. Find $\tan2\theta$.
+
+**Solution.** $\mathbf{\dfrac43}$
+</details>
+
+---
+
+<a id="p11"></a>
+### P11 · Product to sum
+
+![P11 Product to sum](./assets/cards/p11.webp)
+
+<details><summary>💡 Hint</summary>
+
+$\sin(A+B)+\sin(A-B)$.
+</details>
+
+<details><summary>✅ Solution</summary>
+
+![P11 solution](./assets/cards/p11-solution.webp)
+</details>
+
+<details><summary>📝 Text version (question and solution)</summary>
+
+**Question.** Write $2\sin5x\cos2x$ as a sum.
+
+**Solution.** $\mathbf{\sin7x+\sin3x}$
+</details>
+
+---
+
+<a id="p12"></a>
+### P12 · Largest value
+
+![P12 Largest value](./assets/cards/p12.webp)
+
+<details><summary>💡 Hint</summary>
+
+$13+7$.
+</details>
+
+<details><summary>✅ Solution</summary>
+
+![P12 solution](./assets/cards/p12-solution.webp)
+</details>
+
+<details><summary>📝 Text version (question and solution)</summary>
+
+**Question.** Find the greatest value of $5\sin x-12\cos x+7$.
+
+**Solution.** $\mathbf{20}$
+</details>
+
+---
+
+<a id="p13"></a>
+### P13 · All solutions
+
+![P13 All solutions](./assets/cards/p13.webp)
+
+<details><summary>💡 Hint</summary>
+
+Period $\pi$.
+</details>
+
+<details><summary>✅ Solution</summary>
+
+![P13 solution](./assets/cards/p13-solution.webp)
+</details>
+
+<details><summary>📝 Text version (question and solution)</summary>
+
+**Question.** Find the general solution of $\tan x=\sqrt3$.
+
+**Solution.** $\mathbf{n\pi+\dfrac\pi3}$
+</details>
+
+---
+
+<a id="p14"></a>
+### P14 · Two solutions
+
+![P14 Two solutions](./assets/cards/p14.webp)
+
+<details><summary>💡 Hint</summary>
+
+Quadrants II and III.
+</details>
+
+<details><summary>✅ Solution</summary>
+
+![P14 solution](./assets/cards/p14-solution.webp)
+</details>
+
+<details><summary>📝 Text version (question and solution)</summary>
+
+**Question.** Solve $\cos x=-\frac12$ for $0\le x<2\pi$.
+
+**Solution.** $\mathbf{\dfrac{2\pi}3,\ \dfrac{4\pi}3}$
+</details>
+
+---
+
+<a id="p15"></a>
+### P15 · Shadow
+
+![P15 Shadow](./assets/cards/p15.webp)
+
+<details><summary>💡 Hint</summary>
+
+$\tan\theta=\sqrt3$.
+</details>
+
+<details><summary>✅ Solution</summary>
+
+![P15 solution](./assets/cards/p15-solution.webp)
+</details>
+
+<details><summary>📝 Text version (question and solution)</summary>
+
+**Question.** A pole of $6$ m has a shadow of $2\sqrt3$ m. How high is the Sun?
+
+**Solution.** $\mathbf{60^\circ}$
 </details>
 
 ---
 
 <a id="medium"></a>
-## 🟡 Medium (P11–P25)
+## 🟡 Medium (JEE Main level)
 
-### P11
-> Find $\tan 15°$.
+<a id="p16"></a>
+### P16 · Tangent of a difference
 
-<details><summary>🧭 Approach</summary>
+![P16 Tangent of a difference](./assets/cards/p16.webp)
 
-$15° = 45° - 30°$; $\tan(A - B)$.
+<details><summary>💡 Hint</summary>
+
+$\tan135^\circ$.
 </details>
 
 <details><summary>✅ Solution</summary>
 
-$\dfrac{1 - \tfrac1{\sqrt3}}{1 + \tfrac1{\sqrt3}} = \dfrac{\sqrt3 - 1}{\sqrt3 + 1} = 2 - \sqrt3$.
+![P16 solution](./assets/cards/p16-solution.webp)
+</details>
+
+<details><summary>📝 Text version (question and solution)</summary>
+
+**Question.** Find $\dfrac{\tan69^\circ+\tan66^\circ}{1-\tan69^\circ\tan66^\circ}$.
+
+**Solution.** $\mathbf{-1}$
 </details>
 
 ---
 
-### P12
-> If $\sin A = \tfrac45$ (acute), find $\cos 2A$.
+<a id="p17"></a>
+### P17 · Product with one
 
-<details><summary>🧭 Approach</summary>
+![P17 Product with one](./assets/cards/p17.webp)
 
-$\cos 2A = 1 - 2\sin^2 A$.
+<details><summary>💡 Hint</summary>
+
+Write $\tan(A+B)=1$ and multiply out.
 </details>
 
 <details><summary>✅ Solution</summary>
 
-$1 - 2\cdot\tfrac{16}{25} = 1 - \tfrac{32}{25} = -\tfrac7{25}$.
+![P17 solution](./assets/cards/p17-solution.webp)
+</details>
+
+<details><summary>📝 Text version (question and solution)</summary>
+
+**Question.** $A+B=45^\circ$. Find $(1+\tan A)(1+\tan B)$.
+
+**Solution.** $\mathbf2$
 </details>
 
 ---
 
-### P13
-> Simplify $\dfrac{1 + \cos 2\theta}{\sin 2\theta}$.
+<a id="p18"></a>
+### P18 · Triple angle
 
-<details><summary>🧭 Approach</summary>
+![P18 Triple angle](./assets/cards/p18.webp)
 
-$1 + \cos 2\theta = 2\cos^2\theta$; $\sin 2\theta = 2\sin\theta\cos\theta$.
+<details><summary>💡 Hint</summary>
+
+$3s-4s^3$.
 </details>
 
 <details><summary>✅ Solution</summary>
 
-$\dfrac{2\cos^2\theta}{2\sin\theta\cos\theta} = \cot\theta$.
+![P18 solution](./assets/cards/p18-solution.webp)
+</details>
+
+<details><summary>📝 Text version (question and solution)</summary>
+
+**Question.** $\sin\theta=\frac13$. Find $\sin3\theta$.
+
+**Solution.** $\mathbf{\dfrac{23}{27}}$
 </details>
 
 ---
 
-### P14
-> Express $\cos 7x + \cos 3x$ as a product.
+<a id="p19"></a>
+### P19 · Difference of cosines
 
-<details><summary>🧭 Approach</summary>
+![P19 Difference of cosines](./assets/cards/p19.webp)
 
-$\cos C + \cos D = 2\cos\frac{C+D}2\cos\frac{C-D}2$.
+<details><summary>💡 Hint</summary>
+
+Sum to product.
 </details>
 
 <details><summary>✅ Solution</summary>
 
-$2\cos 5x\cos 2x$.
+![P19 solution](./assets/cards/p19-solution.webp)
+</details>
+
+<details><summary>📝 Text version (question and solution)</summary>
+
+**Question.** Simplify $\dfrac{\cos3x-\cos5x}{\sin5x-\sin3x}$.
+
+**Solution.** $\dfrac{2\sin4x\sin x}{2\cos4x\sin x}=\mathbf{\tan4x}$
 </details>
 
 ---
 
-### P15
-> Evaluate $\sin 105°$.
+<a id="p20"></a>
+### P20 · Sixth powers
 
-<details><summary>🧭 Approach</summary>
+![P20 Sixth powers](./assets/cards/p20.webp)
 
-$105° = 60° + 45°$.
+<details><summary>💡 Hint</summary>
+
+$1-3\sin^2\theta\cos^2\theta$.
 </details>
 
 <details><summary>✅ Solution</summary>
 
-$\sin 60°\cos 45° + \cos 60°\sin 45° = \tfrac{\sqrt3 + 1}{2\sqrt2} = \tfrac{\sqrt6 + \sqrt2}{4}$.
+![P20 solution](./assets/cards/p20-solution.webp)
+</details>
+
+<details><summary>📝 Text version (question and solution)</summary>
+
+**Question.** $\sin^2\theta\cos^2\theta=\frac15$. Find $\sin^6\theta+\cos^6\theta$.
+
+**Solution.** $\mathbf{\dfrac25}$
 </details>
 
 ---
 
-### P16
-> Simplify $\cos(180° + \theta) + \sin(270° - \theta)$.
+<a id="p21"></a>
+### P21 · Quadratic
 
-<details><summary>🧭 Approach</summary>
+![P21 Quadratic](./assets/cards/p21.webp)
 
-Allied angles: $\cos(180°+\theta) = -\cos\theta$, $\sin(270°-\theta) = -\cos\theta$.
+<details><summary>💡 Hint</summary>
+
+$(2s-1)(s-1)$.
 </details>
 
 <details><summary>✅ Solution</summary>
 
-$-\cos\theta - \cos\theta = -2\cos\theta$.
+![P21 solution](./assets/cards/p21-solution.webp)
+</details>
+
+<details><summary>📝 Text version (question and solution)</summary>
+
+**Question.** Solve $2\sin^2x-3\sin x+1=0$ for $0\le x\le2\pi$.
+
+**Solution.** $\mathbf{\dfrac\pi6,\ \dfrac\pi2,\ \dfrac{5\pi}6}$
 </details>
 
 ---
 
-### P17
-> Prove $\dfrac{\sin\theta}{1 + \cos\theta} = \tan\dfrac\theta2$.
+<a id="p22"></a>
+### P22 · Sum equation
 
-<details><summary>🧭 Approach</summary>
+![P22 Sum equation](./assets/cards/p22.webp)
 
-Half-angle: $\sin\theta = 2\sin\frac\theta2\cos\frac\theta2$, $1 + \cos\theta = 2\cos^2\frac\theta2$.
+<details><summary>💡 Hint</summary>
+
+$2\cos2x\cos x$.
 </details>
 
 <details><summary>✅ Solution</summary>
 
-$\dfrac{2\sin\frac\theta2\cos\frac\theta2}{2\cos^2\frac\theta2} = \tan\tfrac\theta2$. ∎
+![P22 solution](./assets/cards/p22-solution.webp)
+</details>
+
+<details><summary>📝 Text version (question and solution)</summary>
+
+**Question.** Solve $\cos x+\cos3x=0$ for $0\le x\le\pi$.
+
+**Solution.** $\mathbf{\dfrac\pi4,\ \dfrac\pi2,\ \dfrac{3\pi}4}$
 </details>
 
 ---
 
-### P18
-> Find the maximum of $\sin\theta + \cos\theta$.
+<a id="p23"></a>
+### P23 · Equal sines
 
-<details><summary>🧭 Approach</summary>
+![P23 Equal sines](./assets/cards/p23.webp)
 
-$R = \sqrt{1 + 1}$.
+<details><summary>💡 Hint</summary>
+
+$2\cos2x\sin x=0$.
 </details>
 
 <details><summary>✅ Solution</summary>
 
-$\sqrt2$.
+![P23 solution](./assets/cards/p23-solution.webp)
+</details>
+
+<details><summary>📝 Text version (question and solution)</summary>
+
+**Question.** Find the general solution of $\sin3x=\sin x$.
+
+**Solution.** $\mathbf{n\pi}$ or $\mathbf{(2n+1)\dfrac\pi4}$
 </details>
 
 ---
 
-### P19
-> Express $2\cos 4x\sin 2x$ as a difference of sines.
+<a id="p24"></a>
+### P24 · Range of a square
 
-<details><summary>🧭 Approach</summary>
+![P24 Range of a square](./assets/cards/p24.webp)
 
-$2\cos A\sin B = \sin(A+B) - \sin(A-B)$.
+<details><summary>💡 Hint</summary>
+
+$0\le\cos^2x\le1$.
 </details>
 
 <details><summary>✅ Solution</summary>
 
-$\sin 6x - \sin 2x$.
+![P24 solution](./assets/cards/p24-solution.webp)
+</details>
+
+<details><summary>📝 Text version (question and solution)</summary>
+
+**Question.** Find the range of $4\cos^2x+3$.
+
+**Solution.** $\mathbf{[3,7]}$
 </details>
 
 ---
 
-### P20
-> If $\tan\theta = \tfrac5{12}$, find $\cos 2\theta$ via the $t$-formula.
+<a id="p25"></a>
+### P25 · Cosine rule
 
-<details><summary>🧭 Approach</summary>
+![P25 Cosine rule](./assets/cards/p25.webp)
 
-$\cos 2\theta = \frac{1 - t^2}{1 + t^2}$.
+<details><summary>💡 Hint</summary>
+
+$\cos120^\circ=-\frac12$.
 </details>
 
 <details><summary>✅ Solution</summary>
 
-$\dfrac{1 - \tfrac{25}{144}}{1 + \tfrac{25}{144}} = \dfrac{119}{169}$.
+![P25 solution](./assets/cards/p25-solution.webp)
+</details>
+
+<details><summary>📝 Text version (question and solution)</summary>
+
+**Question.** $b=3$, $c=5$, $A=120^\circ$. Find $a$.
+
+**Solution.** $a^2=49$: $\mathbf7$
 </details>
 
 ---
 
-### P21
-> Solve $\sin\theta = -\tfrac12$ for the principal value in $[-\tfrac\pi2, \tfrac\pi2]$.
+<a id="p26"></a>
+### P26 · Sine rule
 
-<details><summary>🧭 Approach</summary>
+![P26 Sine rule](./assets/cards/p26.webp)
 
-Principal value of arcsin.
+<details><summary>💡 Hint</summary>
+
+$\dfrac a{\sin A}$.
 </details>
 
 <details><summary>✅ Solution</summary>
 
-$\theta = -\tfrac\pi6$.
+![P26 solution](./assets/cards/p26-solution.webp)
+</details>
+
+<details><summary>📝 Text version (question and solution)</summary>
+
+**Question.** $A=45^\circ$, $B=60^\circ$, $a=4$. Find $b$.
+
+**Solution.** $\mathbf{2\sqrt6}$
 </details>
 
 ---
 
-### P22
-> Prove $\cos^4\theta - \sin^4\theta = \cos 2\theta$.
+<a id="p27"></a>
+### P27 · Ratio of angles
 
-<details><summary>🧭 Approach</summary>
+![P27 Ratio of angles](./assets/cards/p27.webp)
 
-Factor as difference of squares.
+<details><summary>💡 Hint</summary>
+
+$30^\circ,60^\circ,90^\circ$.
 </details>
 
 <details><summary>✅ Solution</summary>
 
-$(\cos^2 - \sin^2)(\cos^2 + \sin^2) = \cos 2\theta\cdot 1 = \cos 2\theta$. ∎
+![P27 solution](./assets/cards/p27-solution.webp)
+</details>
+
+<details><summary>📝 Text version (question and solution)</summary>
+
+**Question.** The angles of a triangle are in the ratio $1:2:3$. Find the ratio of the sides.
+
+**Solution.** $\mathbf{1:\sqrt3:2}$
 </details>
 
 ---
 
-### P23
-> Find $\sin 2\theta$ if $\sin\theta + \cos\theta = \tfrac75$.
+<a id="p28"></a>
+### P28 · River
 
-<details><summary>🧭 Approach</summary>
+![P28 River](./assets/cards/p28.webp)
 
-Square both sides; $(\sin + \cos)^2 = 1 + \sin 2\theta$.
+<details><summary>💡 Hint</summary>
+
+$h=\sqrt3w=\frac{w+40}{\sqrt3}$.
 </details>
 
 <details><summary>✅ Solution</summary>
 
-$\tfrac{49}{25} = 1 + \sin 2\theta \Rightarrow \sin 2\theta = \tfrac{24}{25}$.
+![P28 solution](./assets/cards/p28-solution.webp)
+</details>
+
+<details><summary>📝 Text version (question and solution)</summary>
+
+**Question.** From the bank a tree on the other bank is seen under $60^\circ$; $40$ m further back under $30^\circ$. How wide is the river?
+
+**Solution.** $\mathbf{20\ m}$
 </details>
 
 ---
 
-### P24
-> Simplify $\tan\theta\cdot\sin 2\theta$.
+<a id="p29"></a>
+### P29 · Bearing
 
-<details><summary>🧭 Approach</summary>
+![P29 Bearing](./assets/cards/p29.webp)
 
-$\sin 2\theta = 2\sin\theta\cos\theta$, $\tan = \sin/\cos$.
+<details><summary>💡 Hint</summary>
+
+$\tan\theta=\frac86$.
 </details>
 
 <details><summary>✅ Solution</summary>
 
-$\dfrac{\sin\theta}{\cos\theta}\cdot 2\sin\theta\cos\theta = 2\sin^2\theta$.
+![P29 solution](./assets/cards/p29-solution.webp)
+</details>
+
+<details><summary>📝 Text version (question and solution)</summary>
+
+**Question.** A ship sails $8$ km east and then $6$ km north. Find its distance and its bearing from the start (clockwise from north).
+
+**Solution.** $\mathbf{10\ km}$, $\mathbf{053^\circ}$
 </details>
 
 ---
 
-### P25
-> Find the minimum of $4\cos\theta - 3\sin\theta$.
+<a id="p30"></a>
+### P30 · Cotangent
 
-<details><summary>🧭 Approach</summary>
+![P30 Cotangent](./assets/cards/p30.webp)
 
-Min $= -\sqrt{a^2 + b^2}$.
+<details><summary>💡 Hint</summary>
+
+$\tan15^\circ=2-\sqrt3$.
 </details>
 
 <details><summary>✅ Solution</summary>
 
-$-\sqrt{16 + 9} = -5$.
+![P30 solution](./assets/cards/p30-solution.webp)
+</details>
+
+<details><summary>📝 Text version (question and solution)</summary>
+
+**Question.** Find $\cot^215^\circ+\tan^215^\circ$.
+
+**Solution.** $\mathbf{14}$
 </details>
 
 ---
 
 <a id="advanced"></a>
-## 🔴 Advanced (P26–P35)
+## 🔴 Advanced (JEE Advanced pattern)
 
-### P26
-> Find the general solution of $\cos\theta = -\tfrac12$.
+<a id="p31"></a>
+### P31 · Four cosines
 
-<details><summary>🧭 Approach</summary>
+![P31 Four cosines](./assets/cards/p31.webp)
 
-$\cos\theta = \cos\frac{2\pi}3$; $\theta = 2n\pi \pm \alpha$.
+<details><summary>💡 Hint</summary>
+
+$15+75=90$.
 </details>
 
 <details><summary>✅ Solution</summary>
 
-$\theta = 2n\pi \pm \tfrac{2\pi}3$.
+![P31 solution](./assets/cards/p31-solution.webp)
+</details>
+
+<details><summary>📝 Text version (question and solution)</summary>
+
+**Question.** *(Numerical)* Find $\cos^215^\circ+\cos^235^\circ+\cos^255^\circ+\cos^275^\circ$.
+
+**Solution.** $\mathbf2$
 </details>
 
 ---
 
-### P27
-> Solve $\cos 3x + \cos x = 0$.
+<a id="p32"></a>
+### P32 · Product of sines
 
-<details><summary>🧭 Approach</summary>
+![P32 Product of sines](./assets/cards/p32.webp)
 
-Sum-to-product.
+<details><summary>💡 Hint</summary>
+
+$\frac14\sin60^\circ\cdot\sin60^\circ$.
 </details>
 
 <details><summary>✅ Solution</summary>
 
-$2\cos 2x\cos x = 0 \Rightarrow \cos 2x = 0$ or $\cos x = 0$. $x = \tfrac{(2n+1)\pi}4$ or $x = \tfrac{(2m+1)\pi}2$.
+![P32 solution](./assets/cards/p32-solution.webp)
+</details>
+
+<details><summary>📝 Text version (question and solution)</summary>
+
+**Question.** *(Numerical)* Find $\sin20^\circ\sin40^\circ\sin60^\circ\sin80^\circ$.
+
+**Solution.** $\mathbf{\dfrac3{16}}$
 </details>
 
 ---
 
-### P28
-> Find the range of $\sin\theta\cos\theta$.
+<a id="p33"></a>
+### P33 · Cosec and sec
 
-<details><summary>🧭 Approach</summary>
+![P33 Cosec and sec](./assets/cards/p33.webp)
 
-$\sin\theta\cos\theta = \tfrac12\sin 2\theta$.
+<details><summary>💡 Hint</summary>
+
+$2\sin(30^\circ-10^\circ)$ above.
 </details>
 
 <details><summary>✅ Solution</summary>
 
-$\tfrac12\sin 2\theta \in [-\tfrac12, \tfrac12]$.
+![P33 solution](./assets/cards/p33-solution.webp)
+</details>
+
+<details><summary>📝 Text version (question and solution)</summary>
+
+**Question.** *(Numerical)* Find $\dfrac1{\sin10^\circ}-\dfrac{\sqrt3}{\cos10^\circ}$.
+
+**Solution.** $\dfrac{2\sin20^\circ}{\frac12\sin20^\circ}=\mathbf4$
 </details>
 
 ---
 
-### P29
-> Solve $2\cos^2\theta + \sin\theta - 1 = 0$ (general solution).
+<a id="p34"></a>
+### P34 · Which are true?
 
-<details><summary>🧭 Approach</summary>
+![P34 Which are true?](./assets/cards/p34.webp)
 
-Replace $\cos^2 = 1 - \sin^2$; quadratic in $\sin\theta$.
+<details><summary>💡 Hint</summary>
+
+$1\approx57^\circ$, $2\approx115^\circ$.
 </details>
 
 <details><summary>✅ Solution</summary>
 
-$2(1 - \sin^2\theta) + \sin\theta - 1 = 0 \Rightarrow 2\sin^2\theta - \sin\theta - 1 = 0 \Rightarrow (2\sin\theta + 1)(\sin\theta - 1) = 0$. $\sin\theta = -\tfrac12 \Rightarrow \theta = n\pi + (-1)^n(-\tfrac\pi6)$; $\sin\theta = 1 \Rightarrow \theta = 2m\pi + \tfrac\pi2$.
+![P34 solution](./assets/cards/p34-solution.webp)
+</details>
+
+<details><summary>📝 Text version (question and solution)</summary>
+
+**Question.** *(One or more correct)* (A) $\sin1>\sin1^\circ$ (B) $\cos1<\cos1^\circ$ (C) $\tan2>0$ (D) $\sin3>0$ (numbers without a degree sign are radians)
+
+**Solution.** **A, B, D**
 </details>
 
 ---
 
-### P30
-> If $A + B + C = \pi$, prove $\cos 2A + \cos 2B + \cos 2C = -1 - 4\cos A\cos B\cos C$.
+<a id="p35"></a>
+### P35 · Matching: ranges
 
-<details><summary>🧭 Approach</summary>
+![P35 Matching: ranges](./assets/cards/p35.webp)
 
-Pair two cosines via sum-to-product, use $C = \pi - (A+B)$.
+<details><summary>💡 Hint</summary>
+
+$\frac12\sin2x$.
 </details>
 
 <details><summary>✅ Solution</summary>
 
-$\cos 2A + \cos 2B = 2\cos(A+B)\cos(A-B) = -2\cos C\cos(A-B)$. Then $\cos 2C = 2\cos^2 C - 1$. Sum $= -1 - 2\cos C[\cos(A-B) - \cos C] = -1 - 2\cos C[\cos(A-B) + \cos(A+B)] = -1 - 4\cos A\cos B\cos C$. ∎
+![P35 solution](./assets/cards/p35-solution.webp)
+</details>
+
+<details><summary>📝 Text version (question and solution)</summary>
+
+**Question.** *(Matching)* Match (P) $\sin x\cos x$ (Q) $\sin x+\cos x$ (R) $\sin^2x$ (S) $\sec^2x$ — with the range (1) $[1,\infty)$ (2) $[-\frac12,\frac12]$ (3) $[0,1]$ (4) $[-\sqrt2,\sqrt2]$.
+
+**Solution.** **P→2, Q→4, R→3, S→1**
 </details>
 
 ---
 
-### P31
-> Solve $\tan 2x = \cot x$ (general solution).
+<a id="p36"></a>
+### P36 · Number of solutions
 
-<details><summary>🧭 Approach</summary>
+![P36 Number of solutions](./assets/cards/p36.webp)
 
-$\cot x = \tan(\tfrac\pi2 - x)$; equate tangents.
+<details><summary>💡 Hint</summary>
+
+$\cos x\ne0$: $1+\sin x=2\cos^2x$.
 </details>
 
 <details><summary>✅ Solution</summary>
 
-$2x = n\pi + \tfrac\pi2 - x \Rightarrow 3x = n\pi + \tfrac\pi2 \Rightarrow x = \tfrac{n\pi}3 + \tfrac\pi6$.
+![P36 solution](./assets/cards/p36-solution.webp)
+</details>
+
+<details><summary>📝 Text version (question and solution)</summary>
+
+**Question.** *(Numerical)* How many solutions has $\tan x+\sec x=2\cos x$ in $[0,2\pi]$?
+
+**Solution.** $\sin x=\frac12$ ($\sin x=-1$ not allowed): $\mathbf2$
 </details>
 
 ---
 
-### P32
-> Find the maximum value of $\sin^4\theta + \cos^4\theta$.
+<a id="p37"></a>
+### P37 · Three angles
 
-<details><summary>🧭 Approach</summary>
+![P37 Three angles](./assets/cards/p37.webp)
 
-$\sin^4 + \cos^4 = 1 - 2\sin^2\theta\cos^2\theta = 1 - \tfrac12\sin^2 2\theta$.
+<details><summary>💡 Hint</summary>
+
+Sum $=$ product: $6k=6k^3$.
 </details>
 
 <details><summary>✅ Solution</summary>
 
-Max when $\sin^2 2\theta = 0$: value $= 1$ (min $= \tfrac12$).
+![P37 solution](./assets/cards/p37-solution.webp)
+</details>
+
+<details><summary>📝 Text version (question and solution)</summary>
+
+**Question.** *(Numerical)* In a triangle $\tan A:\tan B:\tan C=1:2:3$. Find $\tan A$.
+
+**Solution.** $\mathbf1$
 </details>
 
 ---
 
-### P33
-> Prove $\sin 3\theta = 3\sin\theta - 4\sin^3\theta$.
+<a id="p38"></a>
+### P38 · Sum of sines
 
-<details><summary>🧭 Approach</summary>
+![P38 Sum of sines](./assets/cards/p38.webp)
 
-$\sin 3\theta = \sin(2\theta + \theta)$; expand.
+<details><summary>💡 Hint</summary>
+
+$\cos36^\circ=\frac{\sqrt5+1}4$.
 </details>
 
 <details><summary>✅ Solution</summary>
 
-$\sin 2\theta\cos\theta + \cos 2\theta\sin\theta = 2\sin\theta\cos^2\theta + (1 - 2\sin^2\theta)\sin\theta = 2\sin\theta(1 - \sin^2\theta) + \sin\theta - 2\sin^3\theta = 3\sin\theta - 4\sin^3\theta$. ∎
+![P38 solution](./assets/cards/p38-solution.webp)
+</details>
+
+<details><summary>📝 Text version (question and solution)</summary>
+
+**Question.** *(Numerical)* Find $\cos\dfrac\pi5-\cos\dfrac{2\pi}5$.
+
+**Solution.** $\mathbf{\dfrac12}$
 </details>
 
 ---
 
-### P34
-> Solve $\sin\theta + \sin 2\theta + \sin 3\theta = 0$ (general solution).
+<a id="p39"></a>
+### P39 · Expression in a triangle
 
-<details><summary>🧭 Approach</summary>
+![P39 Expression in a triangle](./assets/cards/p39.webp)
 
-Pair $\sin\theta + \sin 3\theta = 2\sin 2\theta\cos\theta$, factor out $\sin 2\theta$.
+<details><summary>💡 Hint</summary>
+
+Cosine rule three times.
 </details>
 
 <details><summary>✅ Solution</summary>
 
-$2\sin 2\theta\cos\theta + \sin 2\theta = \sin 2\theta(2\cos\theta + 1) = 0$. $\sin 2\theta = 0 \Rightarrow \theta = \tfrac{n\pi}2$; $\cos\theta = -\tfrac12 \Rightarrow \theta = 2m\pi \pm \tfrac{2\pi}3$.
+![P39 solution](./assets/cards/p39-solution.webp)
+</details>
+
+<details><summary>📝 Text version (question and solution)</summary>
+
+**Question.** *(Numerical)* In a triangle $a=5,b=6,c=7$. Find $\cos A+\cos B+\cos C$.
+
+**Solution.** $\dfrac57+\dfrac{19}{35}+\dfrac15=\mathbf{\dfrac{51}{35}}$
 </details>
 
 ---
 
-### P35
-> Find the number of solutions of $\cos\theta = \theta$ for $\theta \in [0, \tfrac\pi2]$ (reasoning, not formula).
+<a id="p40"></a>
+### P40 · Inradius
 
-<details><summary>🧭 Approach</summary>
+![P40 Inradius](./assets/cards/p40.webp)
 
-Compare the curves $y = \cos\theta$ (falling from 1 to 0) and $y = \theta$ (rising from 0); they cross once.
+<details><summary>💡 Hint</summary>
+
+Hypotenuse $15$.
 </details>
 
 <details><summary>✅ Solution</summary>
 
-At $\theta = 0$: $\cos 0 = 1 > 0$. At $\theta = \tfrac\pi2$: $\cos\tfrac\pi2 = 0 < \tfrac\pi2$. One curve falls, the other rises, so exactly **one** intersection (the Dottie-number region).
+![P40 solution](./assets/cards/p40-solution.webp)
+</details>
+
+<details><summary>📝 Text version (question and solution)</summary>
+
+**Question.** *(Numerical)* A right triangle has the legs $9$ and $12$. Find $r$ and $R$.
+
+**Solution.** $\mathbf{r=3,\ R=7.5}$
 </details>
 
 ---
 
-**Next:** [Deep Dive →](./04-deep-dive.md) · [Formula Recap →](./05-formula-recap.md)
+<a id="p41"></a>
+### P41 · Least of a sum
+
+![P41 Least of a sum](./assets/cards/p41.webp)
+
+<details><summary>💡 Hint</summary>
+
+AM $\ge$ GM.
+</details>
+
+<details><summary>✅ Solution</summary>
+
+![P41 solution](./assets/cards/p41-solution.webp)
+</details>
+
+<details><summary>📝 Text version (question and solution)</summary>
+
+**Question.** *(Numerical)* Find the least value of $9\tan^2\theta+4\cot^2\theta$.
+
+**Solution.** $2\sqrt{36}=\mathbf{12}$
+</details>
+
+---
+
+<a id="p42"></a>
+### P42 · Two buildings
+
+![P42 Two buildings](./assets/cards/p42.webp)
+
+<details><summary>💡 Hint</summary>
+
+Distance $20$ m.
+</details>
+
+<details><summary>✅ Solution</summary>
+
+![P42 solution](./assets/cards/p42-solution.webp)
+</details>
+
+<details><summary>📝 Text version (question and solution)</summary>
+
+**Question.** *(Numerical)* From the roof of a $20$ m high house the top of a tower is seen $30^\circ$ above, its foot $45^\circ$ below the horizontal. Find the height of the tower.
+
+**Solution.** $20+\dfrac{20}{\sqrt3}\approx\mathbf{31.5\ m}$
+</details>
+
+---
+
+<a id="p43"></a>
+### P43 · Parameter
+
+![P43 Parameter](./assets/cards/p43.webp)
+
+<details><summary>💡 Hint</summary>
+
+$|k|\le5$.
+</details>
+
+<details><summary>✅ Solution</summary>
+
+![P43 solution](./assets/cards/p43-solution.webp)
+</details>
+
+<details><summary>📝 Text version (question and solution)</summary>
+
+**Question.** *(Numerical)* For how many integers $k$ has $3\sin x+4\cos x=k$ a solution?
+
+**Solution.** $\mathbf{11}$
+</details>
+
+---
+
+<a id="p44"></a>
+### P44 · Clock
+
+![P44 Clock](./assets/cards/p44.webp)
+
+<details><summary>💡 Hint</summary>
+
+Minute hand $180^\circ$, hour hand $105^\circ$.
+</details>
+
+<details><summary>✅ Solution</summary>
+
+![P44 solution](./assets/cards/p44-solution.webp)
+</details>
+
+<details><summary>📝 Text version (question and solution)</summary>
+
+**Question.** *(Numerical)* What angle (in radians) do the hands of a clock make at half past three?
+
+**Solution.** $75^\circ=\mathbf{\dfrac{5\pi}{12}}$
+</details>
+
+---
+
+<a id="p45"></a>
+### P45 · Distance to a star
+
+![P45 Distance to a star](./assets/cards/p45.webp)
+
+<details><summary>💡 Hint</summary>
+
+Small angle: $d=\dfrac{1\ \text{AU}}p$.
+</details>
+
+<details><summary>✅ Solution</summary>
+
+![P45 solution](./assets/cards/p45-solution.webp)
+</details>
+
+<details><summary>📝 Text version (question and solution)</summary>
+
+**Question.** *(Numerical)* A star has the parallax $p=0.5''$ (half an arcsecond). How far is it? The Earth–Sun distance is $1$ AU, $1''=4.85\cdot10^{-6}$ rad.
+
+**Solution.** $\approx\mathbf{4.1\cdot10^5}$ AU ($2$ parsec, about $6.5$ light years)
+</details>
+
+---
+
+<a id="log"></a>
+## 🗒️ How to log your attempts
+
+| Date | Problems attempted | First-try correct | Needed hint | Revisit |
+|---|---|---|---|---|
+| | | | | |
+
+> [!TIP]
+> Any problem you got wrong, copy into **[⭐ JEE Questions by Me](./02-solved-numericals.md#jee-questions-by-me)**
+> and I'll write out the full strategy + solution so you master that exact type.
+
+---
+
+**Next:** [Deep Dive →](./04-deep-dive.md) · [Formula Sheet →](./05-formula-recap.md)

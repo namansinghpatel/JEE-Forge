@@ -1,156 +1,220 @@
-# Trigonometric Functions — Deep Dive
+# Trigonometry — Deep Dive
 
-> Beyond the textbook: the **strategies** that turn any trig question into a routine. The thread throughout —
-> **reduce everything to a standard form (one ratio, one angle, or a known family), then apply the matching
-> tool.**
+> The methods behind the questions. Read after the [Concepts](./01-concepts.md).
 
-<!-- RENDERING: inside math use \cdot (not ·), \to, \sum, \frac, \geq/\leq. -->
-
----
+> 🖨️ **Print it in colour:** [deep-dive.pdf](./assets/deep-dive.pdf)
 
 ## 📑 Index
 
-1. [Proving identities — the convert-to-sin/cos discipline](#1-identities)
-2. [The $R$-form: $a\cos\theta + b\sin\theta = R\cos(\theta - \phi)$](#2-rform)
-3. [Solving trig equations systematically](#3-equations)
-4. [The $t = \tan(\theta/2)$ substitution](#4-tsub)
-5. [Conditional identities for $A + B + C = \pi$](#5-conditional)
-6. [Telescoping and series of trig terms](#6-series)
-7. [Transforming products and powers for integration](#7-powers)
+1. [All formulas from one](#1-all-formulas-from-one)
+2. [Proving an identity: a plan](#2-proving-an-identity-a-plan)
+3. [Choosing the way for an equation](#3-choosing-the-way-for-an-equa)
+4. [Counting solutions with a graph](#4-counting-solutions-with-a-gr)
+5. [The unclear case, step by step](#5-the-unclear-case-step-by-ste)
+6. [Extreme values: four tools](#6-extreme-values-four-tools)
+7. [Trigonometry in physics](#7-trigonometry-in-physics)
+8. [How astronomers use trigonometry](#8-how-astronomers-use-trigonom)
+9. [Exam traps checklist](#9-exam-traps-checklist)
 
-Related: [Concepts](./01-concepts.md) · [Solved Numericals](./02-solved-numericals.md) · [Practice](./03-practice.md) · [Formula Recap](./05-formula-recap.md)
-
----
-
-<a id="1-identities"></a>
-## 1. Proving identities — the convert-to-sin/cos discipline
-
-The single most reliable method for "prove LHS = RHS":
-
-1. **Convert everything to $\sin$ and $\cos$** (replace $\tan, \sec, \cot, \csc$).
-2. Work on the **more complicated side** only.
-3. Use $\sin^2 + \cos^2 = 1$ to trade one for the other.
-4. Factor, combine fractions, cancel.
-
-**Alternative cues:** a $1 \pm \cos$ or $1 \pm \sin$ screams **half-angle**; a sum of two ratios screams
-**sum-to-product**; a squared ratio screams **Pythagorean**.
-
-> [!IMPORTANT]
-> Never work both sides at once in an exam proof — transform **one** side until it equals the other. The
-> convert-to-sin/cos move almost never fails; the "clever" identity-specific tricks just make it shorter.
+Related: [Concepts](./01-concepts.md) · [Solved Numericals](./02-solved-numericals.md) · [Formula Sheet](./05-formula-recap.md)
 
 ---
 
-<a id="2-rform"></a>
-## 2. The $R$-form: $a\cos\theta + b\sin\theta = R\cos(\theta - \phi)$
+<a id="1-all-formulas-from-one"></a>
+## 1. All formulas from one
 
-Write
-$$a\cos\theta + b\sin\theta = R\cos(\theta - \phi), \qquad R = \sqrt{a^2 + b^2}, \quad \tan\phi = \frac ba.$$
+![1. All formulas from one](./assets/cards/d1.webp)
 
-Because $\cos(\theta - \phi) \in [-1, 1]$:
-$$\boxed{-\sqrt{a^2 + b^2} \le a\cos\theta + b\sin\theta \le \sqrt{a^2 + b^2}.}$$
+<details><summary>📝 Text version (copy / search, clickable links)</summary>
 
-This solves three problem types at once: **range/max/min**, **solving $a\cos\theta + b\sin\theta = c$** (possible
-iff $|c| \le R$), and **rewriting** a two-term expression as a single sinusoid.
+Only $\cos(A-B)=\cos A\cos B+\sin A\sin B$ has to be proved (distance of two points on the unit circle, measured in two ways). The rest follows:
 
-> [!IMPORTANT]
-> $R = \sqrt{a^2+b^2}$ is the amplitude — commit it to memory. An equation $a\cos\theta + b\sin\theta = c$ has
-> **no solution when $|c| > \sqrt{a^2+b^2}$**; checking that first saves wasted algebra. You can use either
-> $R\cos(\theta - \phi)$ or $R\sin(\theta + \psi)$ — pick whichever matches the leading term.
+| From | You get |
+|---|---|
+| $B\to-B$ | $\cos(A+B)$ |
+| $A\to90^\circ-A$ | $\sin(A\pm B)$ |
+| divide | $\tan(A\pm B)$ |
+| $B=A$ | double angle |
+| $B=2A$ | triple angle |
+| $\theta\to\frac\theta2$ | half angle |
+| add and subtract | product to sum, sum to product |
+
+> [!TIP]
+> If you forget a formula in the exam, go back to $A\pm B$. It takes twenty seconds.
+
+</details>
 
 ---
 
-<a id="3-equations"></a>
-## 3. Solving trig equations systematically
+<a id="2-proving-an-identity-a-plan"></a>
+## 2. Proving an identity: a plan
 
-A reliable pipeline:
+![2. Proving an identity: a plan](./assets/cards/d2.webp)
 
-1. **Reduce to one ratio** (use identities, or substitute $\cos^2 = 1 - \sin^2$) → get a polynomial in a single
-   ratio, or a product $= 0$.
-2. **Factor** (sum-to-product is the usual tool for $\sin\pm\sin$, $\cos\pm\cos$).
-3. Solve each factor with the **general-solution forms**:
-   $$\sin\theta = \sin\alpha \Rightarrow \theta = n\pi + (-1)^n\alpha, \quad \cos\theta = \cos\alpha \Rightarrow \theta = 2n\pi \pm \alpha, \quad \tan\theta = \tan\alpha \Rightarrow \theta = n\pi + \alpha.$$
-4. **Discard extraneous roots** introduced by squaring, and check the domain if one is specified.
+<details><summary>📝 Text version (copy / search, clickable links)</summary>
+
+1. Look for squares: $\sin^2+\cos^2$, $\sec^2-\tan^2$.
+2. Different angles? Bring them to the same angle.
+3. Sums of sines or cosines? Make products.
+4. A lonely $1$ next to a cosine? Half angle.
+5. Tangents and cotangents? Go to $\sin$ and $\cos$.
 
 > [!WARNING]
-> **Squaring or cross-multiplying can introduce false solutions** — always substitute back. And when you
-> divide by a trig factor (e.g. by $\cos\theta$), you may **lose** the solutions where that factor is zero;
-> prefer factoring to dividing.
+> Never move terms across the equals sign as if the identity were already true. Change one side until it is the other.
+
+</details>
 
 ---
 
-<a id="4-tsub"></a>
-## 4. The $t = \tan(\theta/2)$ substitution
+<a id="3-choosing-the-way-for-an-equa"></a>
+## 3. Choosing the way for an equation
 
-Setting $t = \tan\dfrac\theta2$ turns everything rational:
-$$\sin\theta = \frac{2t}{1 + t^2}, \qquad \cos\theta = \frac{1 - t^2}{1 + t^2}, \qquad \tan\theta = \frac{2t}{1 - t^2}.$$
+![3. Choosing the way for an equation](./assets/cards/d3.webp)
 
-This converts a trig equation into an **algebraic (polynomial) equation in $t$** — invaluable when $\sin$ and
-$\cos$ appear linearly, and the standard move for certain integrals in Class 12.
+<details><summary>📝 Text version (copy / search, clickable links)</summary>
+
+| You see | Do |
+|---|---|
+| $\sin^2$ and $\cos$, or $\cos^2$ and $\sin$ | one function, quadratic |
+| $a\cos x+b\sin x=c$ | divide by $\sqrt{a^2+b^2}$ |
+| $\sin5x+\sin3x+\dots=0$ | sum to product |
+| only degree $2$ in $\sin$ and $\cos$ | divide by $\cos^2x$ (after testing $\cos x=0$) |
+| $\sin x+\cos x$ and $\sin x\cos x$ | $t=\sin x+\cos x$, $\sin x\cos x=\dfrac{t^2-1}2$ |
+| a sum equal to its greatest possible value | every part must be at its maximum |
+
+**Example of the last row:** $\sin x+\cos4x=2$ needs $\sin x=1$ **and** $\cos4x=1$. $x=\dfrac\pi2$: $\cos2\pi=1$. Solution $2n\pi+\dfrac\pi2$.
+
+</details>
+
+---
+
+<a id="4-counting-solutions-with-a-gr"></a>
+## 4. Counting solutions with a graph
+
+![4. Counting solutions with a graph](./assets/cards/d4.webp)
+
+<details><summary>📝 Text version (copy / search, clickable links)</summary>
+
+For equations like $\sin x=\dfrac x{10}$ there is no exact solution. Draw both sides.
+
+1. Where can a solution be? $|\sin x|\le1$ gives $|x|\le10$.
+2. Count the arches in this interval.
+3. Look carefully at the last arch: does the line still reach it?
+4. Use symmetry. Do not forget $x=0$.
 
 > [!TIP]
-> The **Weierstrass substitution** $t = \tan(\theta/2)$ is the universal "make it algebraic" tool. Watch the
-> special case $\theta = \pi$ (where $t \to \infty$) separately. For $\sin 2\theta$, $\cos 2\theta$, the same
-> formulas with $t = \tan\theta$ give the double-angle rationalisation.
+> In $[0,2\pi]$ an equation in $\sin(kx)$ usually has $2k$ solutions for a value between $-1$ and $1$ (not $0$).
+
+</details>
 
 ---
 
-<a id="5-conditional"></a>
-## 5. Conditional identities for $A + B + C = \pi$
+<a id="5-the-unclear-case-step-by-ste"></a>
+## 5. The unclear case, step by step
 
-When the angles are those of a triangle, $A + B + C = \pi$ unlocks a family of identities. The method is always:
-**replace one angle**, e.g. $C = \pi - (A + B)$, then expand.
+![5. The unclear case, step by step](./assets/cards/d5.webp)
 
-Classic results:
-$$\tan A + \tan B + \tan C = \tan A\tan B\tan C$$
-$$\sin 2A + \sin 2B + \sin 2C = 4\sin A\sin B\sin C$$
-$$\cos A + \cos B + \cos C = 1 + 4\sin\tfrac A2\sin\tfrac B2\sin\tfrac C2$$
+<details><summary>📝 Text version (copy / search, clickable links)</summary>
 
-> [!IMPORTANT]
-> The trigger is the phrase "$A, B, C$ are angles of a triangle" (or $A + B + C = \pi/180°$). Convert the
-> **third angle** using the constraint, apply compound/sum-to-product, and the symmetric product form drops
-> out. These are high-frequency in JEE Advanced.
+Given $a$, $b$ and the acute angle $A$. The height from $C$ is $h=b\sin A$.
 
----
-
-<a id="6-series"></a>
-## 6. Telescoping and series of trig terms
-
-Some trig sums telescope after the right product-to-sum step. Example:
-$$\sum_{k=1}^n \cos(k\theta) = \frac{\sin(n\theta/2)}{\sin(\theta/2)}\cos\frac{(n+1)\theta}{2},$$
-obtained by multiplying by $2\sin(\theta/2)$ and converting each product to a difference (telescoping).
+| Condition | Triangles |
+|---|---|
+| $a<h$ | $0$ |
+| $a=h$ | $1$ (right angle) |
+| $h<a<b$ | $2$ |
+| $a\ge b$ | $1$ |
 
 > [!TIP]
-> To sum $\sum\sin k\theta$ or $\sum\cos k\theta$, **multiply and divide by $2\sin(\theta/2)$** and use
-> product-to-sum — consecutive terms cancel. This mirrors the algebraic telescoping you saw in Sequences &
-> Series, here powered by the sum↔product identities.
+> Quadratic way: $a^2=b^2+c^2-2bc\cos A$ is a quadratic in $c$. Count its positive roots.
+
+</details>
 
 ---
 
-<a id="7-powers"></a>
-## 7. Transforming products and powers for integration
+<a id="6-extreme-values-four-tools"></a>
+## 6. Extreme values: four tools
 
-A preview of why this chapter matters for calculus:
-- **Power reduction:** $\sin^2\theta = \dfrac{1 - \cos 2\theta}{2}$, $\cos^2\theta = \dfrac{1 + \cos 2\theta}{2}$.
-- **Products to sums:** $2\sin A\cos B = \sin(A+B) + \sin(A-B)$, etc. — turns a product (hard to integrate) into
-  a sum (easy).
-- **Odd powers:** peel off one factor and convert the rest with $\sin^2 + \cos^2 = 1$.
+![6. Extreme values: four tools](./assets/cards/d6.webp)
+
+<details><summary>📝 Text version (copy / search, clickable links)</summary>
+
+1. $a\cos x+b\sin x$: $\pm\sqrt{a^2+b^2}$
+2. Quadratic in $\sin x$ or $\cos x$: complete the square, and remember $-1\le t\le1$
+3. $a^2\tan^2x+b^2\cot^2x\ge2ab$: AM and GM
+4. $a^2\sec^2x+b^2\operatorname{cosec}^2x\ge(a+b)^2$: write $\sec^2=1+\tan^2$, then tool 3
+
+> [!WARNING]
+> $\sin^2x+\operatorname{cosec}^2x\ge2$, but $\sin x+\operatorname{cosec}x$ can be negative: AM–GM needs positive numbers.
+
+</details>
+
+---
+
+<a id="7-trigonometry-in-physics"></a>
+## 7. Trigonometry in physics
+
+![7. Trigonometry in physics](./assets/cards/d7.webp)
+
+<details><summary>📝 Text version (copy / search, clickable links)</summary>
+
+| Topic | Formula used |
+|---|---|
+| projectile range $\dfrac{u^2\sin2\theta}g$ | $2\sin\theta\cos\theta$; equal for $\theta$ and $90^\circ-\theta$ |
+| adding two waves | $\sin C+\sin D$ |
+| beats | the slow factor $\cos\dfrac{C-D}2$ |
+| resultant of two forces | cosine rule with the angle between them |
+| small angles | $\sin\theta\approx\tan\theta\approx\theta$ (radians) |
 
 > [!NOTE]
-> You can't integrate $\sin^2\theta$ or $\sin 3\theta\cos\theta$ directly, but **power-reduction** and
-> **product-to-sum** turn them into sums of single sinusoids that integrate termwise. Mastering these
-> transformations now pays off directly in the integration chapter.
+> Resultant: $R^2=P^2+Q^2+2PQ\cos\theta$. The plus sign: here $\theta$ is the angle between the arrows at **one** starting point. In the force triangle the angle is $180^\circ-\theta$.
+
+</details>
 
 ---
 
-## ✅ Deep-dive takeaways
+<a id="8-how-astronomers-use-trigonom"></a>
+## 8. How astronomers use trigonometry
 
-> - **Prove identities** by converting to sin/cos and transforming one side.
-> - **$R$-form:** $a\cos\theta + b\sin\theta = \sqrt{a^2+b^2}\cos(\theta - \phi)$ → range, max/min, solvability.
-> - **Equations:** reduce to one ratio → factor → general-solution forms → discard extraneous roots.
-> - **$t = \tan(\theta/2)$** makes everything rational/algebraic.
-> - **$A+B+C = \pi$:** replace the third angle, then expand for conditional identities.
-> - **Trig series** telescope after multiplying by $2\sin(\theta/2)$.
-> - **Power-reduction & product-to-sum** linearise expressions for integration.
+![8. How astronomers use trigonometry](./assets/cards/d8.webp)
 
-**Next:** [Formula Recap →](./05-formula-recap.md)
+<details><summary>📝 Text version (copy / search, clickable links)</summary>
+
+**Aristarchus** (about 270 BC) measured the angle between Sun and Moon at half moon, when the triangle Earth–Moon–Sun has a right angle at the Moon. The idea was right. The angle is $89.85^\circ$, but he took $87^\circ$, and his Sun came out about twenty times too near.
+
+**Parallax.** In half a year the Earth moves from one side of its orbit to the other. A near star shifts against the far ones. With half of the shift $p$:
+$$d=\frac{1\text{ AU}}{\tan p}\approx\frac{1\text{ AU}}p$$
+
+For $p=1$ arcsecond $d$ is one **parsec** $=3.26$ light years $\approx206265$ AU. The satellite Gaia measured such angles for more than a billion stars.
+
+**Aryabhata** (born 476) gave a table of half chords, *ardha-jya*. The word travelled through Arabic into Latin, and there *jya* became *sinus*: our sine is an Indian idea.
+
+> [!TIP]
+> Height of the Pole Star above the horizon $\approx$ your latitude. In Gurugram about $28^\circ$.
+
+</details>
+
+---
+
+<a id="9-exam-traps-checklist"></a>
+## 9. Exam traps checklist
+
+![9. Exam traps checklist](./assets/cards/d9.webp)
+
+<details><summary>📝 Text version (copy / search, clickable links)</summary>
+
+- [ ] Radians in $l=r\theta$.
+- [ ] Quadrant decides the sign.
+- [ ] $\sin(A+B)\ne\sin A+\sin B$.
+- [ ] $\cos C-\cos D$: minus sign.
+- [ ] Do not divide by $\sin x$ or $\cos x$.
+- [ ] $|\sin x|\le1$: throw away impossible values.
+- [ ] Check after squaring.
+- [ ] $\sin x=\sin\alpha$ has two families in one turn.
+- [ ] Two sides and a not enclosed angle: up to two triangles.
+- [ ] $\sin^{-1}x$ is an angle, not $\dfrac1{\sin x}$.
+
+</details>
+
+---
+

@@ -1,206 +1,412 @@
-# Trigonometric Functions — Concepts
+# Trigonometry — Concepts
 
-> **Class 11 · Mathematics · Chapter 8** — Trigonometric Functions (angles, identities, compound & multiple angles, equations)
-> **Prerequisites:** right-triangle ratios, the number line/radians, basic algebra and the unit circle
-> **JEE weightage:** Very High — identities, compound/multiple-angle formulae and general solutions appear every year in Main and are a core tool in calculus, complex numbers, vectors and coordinate geometry.
+> **Class 11 · Maths · Chapter 8** — angles, unit circle, identities, compound and multiple angles, equations, triangles, heights and distances
+> **Prerequisites:** right triangles, Pythagoras, quadratic equations
+> **JEE weightage:** High: two questions a year in JEE Main are common. Without these formulas neither calculus nor vectors nor waves work.
 
-<!-- RENDERING: inside math use \cdot (not ·), \to (not →), \sum, \frac, \geq/\leq. Concept map is an SVG. -->
-
----
+> 🖨️ **Print it in colour:** [concepts.pdf](./assets/concepts.pdf)
 
 ## 📑 Index
 
-1. [Angles, radians and the unit circle](#1-angles)
-2. [The six ratios, signs by quadrant, and ranges](#2-ratios)
-3. [Fundamental (Pythagorean) identities](#3-identities)
-4. [Allied angles and periodicity](#4-allied)
-5. [Compound-angle formulae](#5-compound)
-6. [Multiple- and sub-multiple-angle formulae](#6-multiple)
-7. [Sum ↔ product transformations](#7-sumproduct)
+1. [Angles: degrees and radians](#1-angles-degrees-and-radians)
+2. [The unit circle](#2-the-unit-circle)
+3. [Values and graphs](#3-values-and-graphs)
+4. [Basic identities](#4-basic-identities)
+5. [Allied angles](#5-allied-angles)
+6. [Compound angles](#6-compound-angles)
+7. [Double, triple and half angles](#7-double-triple-and-half-angle)
+8. [Sums into products and back](#8-sums-into-products-and-back)
+9. [Equations](#9-equations)
+10. [The form a cos x + b sin x](#10-the-form-a-cos-x-b-sin-x)
 
 **Advanced (JEE Main & Advanced depth):**
 
-8. [General solutions of trigonometric equations](#8-general)
-9. [Maxima/minima of $a\cos\theta + b\sin\theta$ and conditional identities](#9-maxmin)
-10. [Inverse-ratio awareness and the law of sines/cosines link](#10-laws)
+11. [Triangles without a right angle](#11-triangles-without-a-right-an)
+12. [Heights and distances](#12-heights-and-distances)
+13. [When the angles add up to 180°](#13-when-the-angles-add-up-to-18)
+14. [Long products and sums](#14-long-products-and-sums)
+15. [🔭 Go deeper: which problem trains which idea](#15-go-deeper-which-problem-trai)
 
-Related: [Solved Numericals](./02-solved-numericals.md) · [Practice Range](./03-practice.md) · [Deep Dive](./04-deep-dive.md) · [Formula Recap](./05-formula-recap.md)
+Related: [Solved Numericals](./02-solved-numericals.md) · [Practice Range](./03-practice.md) · [Deep Dive](./04-deep-dive.md) · [Formula Sheet](./05-formula-recap.md)
 
 ---
 
 ## 🗺️ Concept map
 
-![Trigonometry concept map](./assets/concept-map.svg)
+![Trigonometry concept map](./assets/cards/c0.webp)
 
 ---
 
-<a id="1-angles"></a>
-## 1. Angles, radians and the unit circle
+<a id="1-angles-degrees-and-radians"></a>
+## 1. Angles: degrees and radians
 
-An angle in **standard position** has its vertex at the origin and initial side along the positive $x$-axis.
-Positive angles turn anticlockwise.
+![1. Angles: degrees and radians](./assets/cards/c1.webp)
 
-- **Radian–degree:** $\pi \text{ rad} = 180°$, so $1 \text{ rad} = \tfrac{180°}{\pi} \approx 57.3°$ and
-  $\theta_{\text{rad}} = \tfrac{\pi}{180}\theta_{\text{deg}}$.
-- **Arc length** $\ell = r\theta$ and **area of a sector** $= \tfrac12 r^2\theta$ (with $\theta$ in radians).
-- On the **unit circle**, a point at angle $\theta$ is $(\cos\theta, \sin\theta)$.
+<details><summary>📝 Text version (copy / search, clickable links)</summary>
+
+A **radian** is the angle whose arc is as long as the radius.
+$$\boxed{180^\circ=\pi\text{ rad}}$$
+
+| Degrees | $30^\circ$ | $45^\circ$ | $60^\circ$ | $90^\circ$ | $120^\circ$ | $180^\circ$ | $270^\circ$ | $360^\circ$ |
+|---|---|---|---|---|---|---|---|---|
+| Radians | $\frac\pi6$ | $\frac\pi4$ | $\frac\pi3$ | $\frac\pi2$ | $\frac{2\pi}3$ | $\pi$ | $\frac{3\pi}2$ | $2\pi$ |
+
+**Arc** $l=r\theta$, **sector** $A=\dfrac12r^2\theta$: only with $\theta$ in radians.
+
+Anticlockwise is positive, clockwise negative. Angles that differ by $360^\circ$ end on the same ray.
+
+> [!WARNING]
+> $\sin2$ is not $\sin2^\circ$. $1$ rad is about $57.3^\circ$.
+
+</details>
+
+---
+
+<a id="2-the-unit-circle"></a>
+## 2. The unit circle
+
+![2. The unit circle](./assets/cards/c2.webp)
+
+<details><summary>📝 Text version (copy / search, clickable links)</summary>
+
+The point at the angle $\theta$ is $(\cos\theta,\sin\theta)$. So for **every** angle:
+
+- $\cos\theta$ = $x$, $\sin\theta$ = $y$, $\tan\theta=\dfrac{\sin\theta}{\cos\theta}$ = slope
+- $-1\le\sin\theta,\cos\theta\le1$; $\tan\theta$ takes all real values
+- $|\sec\theta|\ge1$, $|\operatorname{cosec}\theta|\ge1$
+
+**Signs:** I all, II sine, III tangent, IV cosine are positive. ("**A**ll **S**chool **T**eachers **C**ome")
 
 > [!TIP]
-> Always work in **radians** for calculus and general solutions; convert at the end if a degree answer is
-> wanted. The unit-circle picture $(\cos\theta, \sin\theta)$ is the single most useful mental model — signs,
-> ranges and periodicity all read off it directly.
+> Any angle: find the acute angle to the $x$-axis, take its value, add the sign of the quadrant.
+
+> [!WARNING]
+> $\tan90^\circ$ does not exist. It is not "infinity".
+
+</details>
 
 ---
 
-<a id="2-ratios"></a>
-## 2. The six ratios, signs by quadrant, and ranges
+<a id="3-values-and-graphs"></a>
+## 3. Values and graphs
 
-$$\sin\theta, \cos\theta, \tan\theta = \frac{\sin\theta}{\cos\theta}, \quad \csc\theta = \frac1{\sin\theta}, \ \sec\theta = \frac1{\cos\theta}, \ \cot\theta = \frac{\cos\theta}{\sin\theta}.$$
+![3. Values and graphs](./assets/cards/c3.webp)
 
-**Signs by quadrant** — "**A**ll **S**ilver **T**ea **C**ups" (Q1 all +, Q2 sin +, Q3 tan +, Q4 cos +).
+<details><summary>📝 Text version (copy / search, clickable links)</summary>
 
-**Ranges:** $-1 \le \sin\theta, \cos\theta \le 1$; $\tan\theta, \cot\theta \in \mathbb{R}$; $|\csc\theta|, |\sec\theta| \ge 1$.
+| $\theta$ | $0^\circ$ | $30^\circ$ | $45^\circ$ | $60^\circ$ | $90^\circ$ |
+|---|---|---|---|---|---|
+| $\sin\theta$ | $0$ | $\frac12$ | $\frac1{\sqrt2}$ | $\frac{\sqrt3}2$ | $1$ |
+| $\cos\theta$ | $1$ | $\frac{\sqrt3}2$ | $\frac1{\sqrt2}$ | $\frac12$ | $0$ |
+| $\tan\theta$ | $0$ | $\frac1{\sqrt3}$ | $1$ | $\sqrt3$ | – |
 
-> [!IMPORTANT]
-> The **ASTC** rule fixes the sign of every ratio in each quadrant — essential for allied angles and general
-> solutions. Remember $\sin$ and $\cos$ are **bounded** in $[-1, 1]$ (so an equation like $\cos\theta = 2$ has
-> no solution), while $\tan$ is unbounded.
+**Periods:** $\sin$ and $\cos$: $2\pi$. $\tan$: $\pi$. For $\sin(kx)$: $\dfrac{2\pi}{|k|}$.
 
----
+**Also useful:** $\sin15^\circ=\dfrac{\sqrt6-\sqrt2}4$, $\tan15^\circ=2-\sqrt3$, $\tan22.5^\circ=\sqrt2-1$, $\sin18^\circ=\dfrac{\sqrt5-1}4$, $\cos36^\circ=\dfrac{\sqrt5+1}4$.
 
-<a id="3-identities"></a>
-## 3. Fundamental (Pythagorean) identities
-
-$$\boxed{\sin^2\theta + \cos^2\theta = 1}, \qquad 1 + \tan^2\theta = \sec^2\theta, \qquad 1 + \cot^2\theta = \csc^2\theta.$$
-
-These three come from the unit circle and are the backbone of every simplification.
-
-> [!IMPORTANT]
-> The second and third identities are just the first **divided by $\cos^2\theta$ and $\sin^2\theta$**. When you
-> see a mix of $\tan$ and $\sec$ (or $\cot$ and $\csc$), reach for these. Most "prove the identity" problems
-> are solved by converting everything to $\sin$ and $\cos$ first.
+</details>
 
 ---
 
-<a id="4-allied"></a>
-## 4. Allied angles and periodicity
+<a id="4-basic-identities"></a>
+## 4. Basic identities
 
-Ratios of $-\theta$, $90°\pm\theta$, $180°\pm\theta$, $270°\pm\theta$, $360°\pm\theta$ reduce to ratios of
-$\theta$:
-- **Even/odd:** $\cos(-\theta) = \cos\theta$ (even); $\sin(-\theta) = -\sin\theta$, $\tan(-\theta) = -\tan\theta$ (odd).
-- **Co-ratios at $90°\pm\theta$:** $\sin(90° - \theta) = \cos\theta$, $\tan(90° - \theta) = \cot\theta$, etc.
-- **Periods:** $\sin, \cos, \sec, \csc$ have period $2\pi$; $\tan, \cot$ have period $\pi$.
+![4. Basic identities](./assets/cards/c4.webp)
+
+<details><summary>📝 Text version (copy / search, clickable links)</summary>
+
+$$\boxed{\sin^2\theta+\cos^2\theta=1,\quad1+\tan^2\theta=\sec^2\theta,\quad1+\cot^2\theta=\operatorname{cosec}^2\theta}$$
+
+- $(\sec\theta+\tan\theta)(\sec\theta-\tan\theta)=1$: if you know one bracket, the other is its reciprocal.
+- $\sin^4\theta+\cos^4\theta=1-2\sin^2\theta\cos^2\theta$
+- $\sin^6\theta+\cos^6\theta=1-3\sin^2\theta\cos^2\theta$
+
+**Proving an identity:** start with the longer side, write everything with $\sin$ and $\cos$, take a common denominator, use $\sin^2+\cos^2=1$.
+
+> [!WARNING]
+> From $\sin\theta=\frac35$ follows $\cos\theta=\pm\frac45$. The quadrant decides.
+
+</details>
+
+---
+
+<a id="5-allied-angles"></a>
+## 5. Allied angles
+
+![5. Allied angles](./assets/cards/c5.webp)
+
+<details><summary>📝 Text version (copy / search, clickable links)</summary>
+
+1. Write the angle as $n\cdot90^\circ\pm\theta$.
+2. $n$ **even**: the function stays. $n$ **odd**: $\sin\leftrightarrow\cos$, $\tan\leftrightarrow\cot$.
+3. Sign: that of the **old** function in the quadrant of the angle (think of $\theta$ as acute).
+
+| | $\sin$ | $\cos$ | $\tan$ |
+|---|---|---|---|
+| $-\theta$ | $-\sin\theta$ | $\cos\theta$ | $-\tan\theta$ |
+| $90^\circ-\theta$ | $\cos\theta$ | $\sin\theta$ | $\cot\theta$ |
+| $90^\circ+\theta$ | $\cos\theta$ | $-\sin\theta$ | $-\cot\theta$ |
+| $180^\circ-\theta$ | $\sin\theta$ | $-\cos\theta$ | $-\tan\theta$ |
+| $180^\circ+\theta$ | $-\sin\theta$ | $-\cos\theta$ | $\tan\theta$ |
 
 > [!TIP]
-> The rule for any allied angle: **for $90°$ or $270°$ shifts the ratio changes** (sin↔cos, tan↔cot); **for
-> $180°$ or $360°$ it stays the same**. The sign is then fixed by ASTC for the quadrant the angle lands in.
-> This "function-changes-or-not + sign" recipe handles every reduction.
+> First remove full turns: $\cos(-1710^\circ)=\cos1710^\circ=\cos270^\circ=0$.
+
+</details>
 
 ---
 
-<a id="5-compound"></a>
-## 5. Compound-angle formulae
+<a id="6-compound-angles"></a>
+## 6. Compound angles
 
-$$\sin(A \pm B) = \sin A\cos B \pm \cos A\sin B$$
-$$\cos(A \pm B) = \cos A\cos B \mp \sin A\sin B$$
-$$\tan(A \pm B) = \frac{\tan A \pm \tan B}{1 \mp \tan A\tan B}$$
+![6. Compound angles](./assets/cards/c6.webp)
 
-> [!IMPORTANT]
-> Watch the **flipped sign** in $\cos(A\pm B)$ (the $\mp$) and in the denominator of $\tan(A\pm B)$. These
-> formulae let you evaluate non-standard angles (e.g. $\sin 75° = \sin(45° + 30°)$) and are the parents of all
-> the multiple-angle and sum-product results below.
+<details><summary>📝 Text version (copy / search, clickable links)</summary>
+
+$$\boxed{\sin(A\pm B)=\sin A\cos B\pm\cos A\sin B}$$
+$$\boxed{\cos(A\pm B)=\cos A\cos B\mp\sin A\sin B}$$
+$$\tan(A\pm B)=\frac{\tan A\pm\tan B}{1\mp\tan A\tan B}$$
+
+- $\sin(A+B)\sin(A-B)=\sin^2A-\sin^2B$
+- $\cos(A+B)\cos(A-B)=\cos^2A-\sin^2B$
+- $A+B=45^\circ$: $(1+\tan A)(1+\tan B)=2$
+
+> [!WARNING]
+> $\sin(A+B)$ is not $\sin A+\sin B$. In the cosine formula the sign turns round.
+
+</details>
 
 ---
 
-<a id="6-multiple"></a>
-## 6. Multiple- and sub-multiple-angle formulae
+<a id="7-double-triple-and-half-angle"></a>
+## 7. Double, triple and half angles
 
-**Double angle** (set $B = A$):
-$$\sin 2A = 2\sin A\cos A, \qquad \cos 2A = \cos^2 A - \sin^2 A = 1 - 2\sin^2 A = 2\cos^2 A - 1, \qquad \tan 2A = \frac{2\tan A}{1 - \tan^2 A}.$$
+![7. Double, triple and half angles](./assets/cards/c7.webp)
 
-**In terms of $t = \tan A$:** $\sin 2A = \dfrac{2t}{1 + t^2}$, $\cos 2A = \dfrac{1 - t^2}{1 + t^2}$.
+<details><summary>📝 Text version (copy / search, clickable links)</summary>
 
-**Triple angle:** $\sin 3A = 3\sin A - 4\sin^3 A$, $\cos 3A = 4\cos^3 A - 3\cos A$, $\tan 3A = \dfrac{3\tan A - \tan^3 A}{1 - 3\tan^2 A}$.
+$$\boxed{\sin2\theta=2\sin\theta\cos\theta,\qquad\cos2\theta=\cos^2\theta-\sin^2\theta=2\cos^2\theta-1=1-2\sin^2\theta}$$
+
+| | With $t=\tan\theta$ |
+|---|---|
+| $\sin2\theta$ | $\dfrac{2t}{1+t^2}$ |
+| $\cos2\theta$ | $\dfrac{1-t^2}{1+t^2}$ |
+| $\tan2\theta$ | $\dfrac{2t}{1-t^2}$ |
+
+- $\sin3\theta=3\sin\theta-4\sin^3\theta$, $\cos3\theta=4\cos^3\theta-3\cos\theta$
+- $\sin^2\theta=\dfrac{1-\cos2\theta}2$, $\cos^2\theta=\dfrac{1+\cos2\theta}2$
+- $\tan\dfrac\theta2=\dfrac{1-\cos\theta}{\sin\theta}=\dfrac{\sin\theta}{1+\cos\theta}$
 
 > [!TIP]
-> The three forms of $\cos 2A$ are chosen by what you want to eliminate: use $1 - 2\sin^2 A$ to kill cosines,
-> $2\cos^2 A - 1$ to kill sines. The **half-angle / power-reduction** forms $\sin^2 A = \tfrac{1 - \cos 2A}{2}$
-> and $\cos^2 A = \tfrac{1 + \cos 2A}{2}$ are indispensable in integration later.
+> $1+\cos\theta=2\cos^2\dfrac\theta2$ and $1-\cos\theta=2\sin^2\dfrac\theta2$ remove the $1$ in many questions.
+
+</details>
 
 ---
 
-<a id="7-sumproduct"></a>
-## 7. Sum ↔ product transformations
+<a id="8-sums-into-products-and-back"></a>
+## 8. Sums into products and back
 
-**Sum to product:**
-$$\sin C + \sin D = 2\sin\frac{C+D}{2}\cos\frac{C-D}{2}, \qquad \cos C + \cos D = 2\cos\frac{C+D}{2}\cos\frac{C-D}{2}$$
-$$\sin C - \sin D = 2\cos\frac{C+D}{2}\sin\frac{C-D}{2}, \qquad \cos C - \cos D = -2\sin\frac{C+D}{2}\sin\frac{C-D}{2}$$
+![8. Sums into products and back](./assets/cards/c8.webp)
 
-**Product to sum:** $2\sin A\cos B = \sin(A+B) + \sin(A-B)$, and similar for the others.
+<details><summary>📝 Text version (copy / search, clickable links)</summary>
 
-> [!IMPORTANT]
-> Sum↔product is the key to **factorising** trig expressions and solving equations like $\sin 3x + \sin x = 0$
-> (becomes $2\sin 2x\cos x = 0$). Going the other way, product→sum linearises products for integration. Both
-> families come straight from the compound-angle formulae.
+$$\sin C+\sin D=2\sin\frac{C+D}2\cos\frac{C-D}2,\qquad\sin C-\sin D=2\cos\frac{C+D}2\sin\frac{C-D}2$$
+$$\cos C+\cos D=2\cos\frac{C+D}2\cos\frac{C-D}2,\qquad\cos C-\cos D=-2\sin\frac{C+D}2\sin\frac{C-D}2$$
 
----
+Back again:
+$$2\sin A\cos B=\sin(A+B)+\sin(A-B)$$
+$$2\cos A\cos B=\cos(A+B)+\cos(A-B),\qquad2\sin A\sin B=\cos(A-B)-\cos(A+B)$$
 
-<!-- ===== ADVANCED CLUSTER (required on every chapter) ===== -->
+> [!TIP]
+> Three terms with equal steps ($x,3x,5x$): pair the **outer** ones.
 
-<a id="8-general"></a>
-## 8. General solutions of trigonometric equations
+> [!WARNING]
+> $\cos C-\cos D$ has a minus sign.
 
-Because the ratios are periodic, an equation has **infinitely many** solutions, captured by a general formula
-($n \in \mathbb{Z}$):
-
-$$\sin\theta = \sin\alpha \Rightarrow \theta = n\pi + (-1)^n\alpha$$
-$$\cos\theta = \cos\alpha \Rightarrow \theta = 2n\pi \pm \alpha$$
-$$\tan\theta = \tan\alpha \Rightarrow \theta = n\pi + \alpha$$
-
-> [!IMPORTANT]
-> Memorise the three general-solution forms — the $(-1)^n$ for sine, the $\pm$ for cosine, and the clean
-> $n\pi + \alpha$ for tangent. First reduce the equation to one of these shapes (using identities / sum-product),
-> then write the family. Always state the particular-value $\alpha$ in the principal range.
+</details>
 
 ---
 
-<a id="9-maxmin"></a>
-## 9. Maxima/minima of $a\cos\theta + b\sin\theta$ and conditional identities
+<a id="9-equations"></a>
+## 9. Equations
 
-Any expression $a\cos\theta + b\sin\theta$ can be written as $R\cos(\theta - \phi)$ with $R = \sqrt{a^2 + b^2}$,
-so its **range is $[-\sqrt{a^2+b^2},\ \sqrt{a^2+b^2}]$**.
+![9. Equations](./assets/cards/c9.webp)
 
-**Conditional identities:** when $A + B + C = \pi$ (angles of a triangle), special relations hold, e.g.
-$\tan A + \tan B + \tan C = \tan A\tan B\tan C$ and $\sin 2A + \sin 2B + \sin 2C = 4\sin A\sin B\sin C$.
+<details><summary>📝 Text version (copy / search, clickable links)</summary>
 
-> [!IMPORTANT]
-> The $R$-form trick ($a\cos\theta + b\sin\theta = \sqrt{a^2+b^2}\cos(\theta - \phi)$) instantly gives the
-> **max $\sqrt{a^2+b^2}$ and min $-\sqrt{a^2+b^2}$** — a very common JEE Main question. For conditional
-> identities, use $C = \pi - (A+B)$ to convert one angle and then apply compound-angle formulae.
+| Equation | General solution |
+|---|---|
+| $\sin x=\sin\alpha$ | $x=n\pi+(-1)^n\alpha$ |
+| $\cos x=\cos\alpha$ | $x=2n\pi\pm\alpha$ |
+| $\tan x=\tan\alpha$ | $x=n\pi+\alpha$ |
+| $\sin^2x=\sin^2\alpha$ (same for $\cos^2$, $\tan^2$) | $x=n\pi\pm\alpha$ |
+| $\sin x=0$ | $x=n\pi$ |
+| $\cos x=0$ | $x=(2n+1)\frac\pi2$ |
+
+**Way:** one function, one angle → factorise → solve each factor → check forbidden values.
+
+> [!WARNING]
+> Do not divide by $\sin x$ or $\cos x$: solutions with value $0$ get lost. After squaring, check.
+
+</details>
 
 ---
 
-<a id="10-laws"></a>
-## 10. Inverse-ratio awareness and the law of sines/cosines link
+<a id="10-the-form-a-cos-x-b-sin-x"></a>
+## 10. The form a cos x + b sin x
 
-A quick bridge to triangle trigonometry (expanded in Class 11 "Trigonometry II" / later chapters):
-- **Law of sines:** $\dfrac{a}{\sin A} = \dfrac{b}{\sin B} = \dfrac{c}{\sin C} = 2R$.
-- **Law of cosines:** $c^2 = a^2 + b^2 - 2ab\cos C$.
-- Principal values of inverse ratios: $\sin^{-1}x \in [-\tfrac\pi2, \tfrac\pi2]$, $\cos^{-1}x \in [0, \pi]$.
+![10. The form a cos x + b sin x](./assets/cards/c10.webp)
 
-> [!NOTE]
-> These laws connect the **function** trigonometry of this chapter to **triangle** problems and appear in
-> heights-and-distances and vector questions. Keep the principal ranges of the inverse ratios in mind — they
-> become a full chapter in Class 12 but already show up when you "take $\sin^{-1}$" of both sides.
+<details><summary>📝 Text version (copy / search, clickable links)</summary>
+
+$$\boxed{-\sqrt{a^2+b^2}\le a\cos x+b\sin x\le\sqrt{a^2+b^2}}$$
+
+**Why?** Divide by $R=\sqrt{a^2+b^2}$: $a\cos x+b\sin x=R\cos(x-\phi)$ with $\cos\phi=\dfrac aR$, $\sin\phi=\dfrac bR$.
+
+- Equation $a\cos x+b\sin x=c$: solutions only for $|c|\le R$.
+- Products like $\sin x\cos x$ and squares: first go to $2x$.
+
+**Example:** $\sin^2x+3\sin x\cos x+5\cos^2x=3+2\cos2x+\dfrac32\sin2x$, so between $\dfrac12$ and $\dfrac{11}2$.
+
+</details>
+
+---
+
+<a id="11-triangles-without-a-right-an"></a>
+## 11. Triangles without a right angle
+
+![11. Triangles without a right angle](./assets/cards/c11.webp)
+
+<details><summary>📝 Text version (copy / search, clickable links)</summary>
+
+$$\boxed{\frac a{\sin A}=\frac b{\sin B}=\frac c{\sin C}=2R}$$
+$$\boxed{a^2=b^2+c^2-2bc\cos A}$$
+
+| Given | Use |
+|---|---|
+| three sides, or two sides and the angle between | cosine rule |
+| two angles and a side | sine rule |
+| two sides and an angle opposite to one | sine rule, **$0$, $1$ or $2$** triangles |
+
+- Area $\Delta=\dfrac12bc\sin A=\sqrt{s(s-a)(s-b)(s-c)}=\dfrac{abc}{4R}=rs$
+- $a=b\cos C+c\cos B$
+- $\tan\dfrac A2=\sqrt{\dfrac{(s-b)(s-c)}{s(s-a)}}=\dfrac r{s-a}$
+
+> [!TIP]
+> To change between sides and angles: $a=2R\sin A$, and so on.
+
+</details>
+
+---
+
+<a id="12-heights-and-distances"></a>
+## 12. Heights and distances
+
+![12. Heights and distances](./assets/cards/c12.webp)
+
+<details><summary>📝 Text version (copy / search, clickable links)</summary>
+
+**Elevation:** up from the horizontal. **Depression:** down from the horizontal. Both are equal for two points looking at each other.
+
+1. Draw. Mark right angles and all angles from the **horizontal**.
+2. Write each horizontal distance as $h\cot\theta$.
+3. Add or subtract.
+
+Two points in line with the foot, distance $d$, angles $\alpha>\beta$:
+$$h=\frac d{\cot\beta-\cot\alpha}$$
+
+**Bearing:** clockwise from north, three digits: east $=090^\circ$. East part $d\sin\theta$, north part $d\cos\theta$.
+
+> [!WARNING]
+> Eye height: add it at the end. Points on **opposite** sides of the tower: add the distances.
+
+</details>
+
+---
+
+<a id="13-when-the-angles-add-up-to-18"></a>
+## 13. When the angles add up to 180°
+
+![13. When the angles add up to 180°](./assets/cards/c13.webp)
+
+<details><summary>📝 Text version (copy / search, clickable links)</summary>
+
+For $A+B+C=\pi$:
+
+- $\sin(A+B)=\sin C$, $\cos(A+B)=-\cos C$, $\tan\dfrac{A+B}2=\cot\dfrac C2$
+
+$$\boxed{\tan A+\tan B+\tan C=\tan A\tan B\tan C}$$
+
+(no right angle)
+
+| Sum | Product |
+|---|---|
+| $\sin2A+\sin2B+\sin2C$ | $4\sin A\sin B\sin C$ |
+| $\sin A+\sin B+\sin C$ | $4\cos\frac A2\cos\frac B2\cos\frac C2$ |
+| $\cos A+\cos B+\cos C$ | $1+4\sin\frac A2\sin\frac B2\sin\frac C2$ |
+| $\cos2A+\cos2B+\cos2C$ | $-1-4\cos A\cos B\cos C$ |
+| $\cot A\cot B+\cot B\cot C+\cot C\cot A$ | $1$ |
+
+> [!TIP]
+> Test a formula with the equilateral triangle $A=B=C=60^\circ$. This finds wrong signs in ten seconds.
+
+</details>
+
+---
+
+<a id="14-long-products-and-sums"></a>
+## 14. Long products and sums
+
+![14. Long products and sums](./assets/cards/c14.webp)
+
+<details><summary>📝 Text version (copy / search, clickable links)</summary>
+
+**Doubling angles:**
+$$\cos\theta\cos2\theta\cos4\theta\cdots\cos2^{n-1}\theta=\frac{\sin2^n\theta}{2^n\sin\theta}$$
+
+**Sixty-degree family:**
+
+- $\sin\theta\sin(60^\circ-\theta)\sin(60^\circ+\theta)=\dfrac14\sin3\theta$
+- $\cos\theta\cos(60^\circ-\theta)\cos(60^\circ+\theta)=\dfrac14\cos3\theta$
+- $\tan\theta\tan(60^\circ-\theta)\tan(60^\circ+\theta)=\tan3\theta$
+
+**Angles in AP** ($n$ terms, step $\beta$):
+$$\sin\alpha+\sin(\alpha+\beta)+\dots=\frac{\sin\frac{n\beta}2}{\sin\frac\beta2}\thinspace \sin\left(\alpha+\frac{(n-1)\beta}2\right)$$
+
+(for cosine put $\cos$ in the last factor)
+
+> [!TIP]
+> $\cot\theta-\tan\theta=2\cot2\theta$ makes chains of tangents collapse.
+
+</details>
+
+---
+
+<a id="15-go-deeper-which-problem-trai"></a>
+## 15. 🔭 Go deeper: which problem trains which idea
+
+| Idea | Start here | Then this | Go deeper |
+|---|---|---|---|
+| Angles, unit circle | [B1](./02-solved-numericals.md#b1), [B3](./02-solved-numericals.md#b3), [B4](./02-solved-numericals.md#b4) | [M3](./02-solved-numericals.md#m3), [P34](./03-practice.md#p34) | [P45](./03-practice.md#p45) |
+| Identities | [B7](./02-solved-numericals.md#b7) | [M2](./02-solved-numericals.md#m2), [P20](./03-practice.md#p20) | [A14](./02-solved-numericals.md#a14) |
+| Allied angles | [B5](./02-solved-numericals.md#b5), [B6](./02-solved-numericals.md#b6) | [P4](./03-practice.md#p4) | [P31](./03-practice.md#p31) |
+| Compound angles | [B8](./02-solved-numericals.md#b8), [B10](./02-solved-numericals.md#b10) | [M1](./02-solved-numericals.md#m1), [P17](./03-practice.md#p17) | [A15](./02-solved-numericals.md#a15) |
+| Double and half | [B9](./02-solved-numericals.md#b9) | [M6](./02-solved-numericals.md#m6), [P18](./03-practice.md#p18) | [A2](./02-solved-numericals.md#a2), [A13](./02-solved-numericals.md#a13) |
+| Sum and product | [B11](./02-solved-numericals.md#b11) | [M5](./02-solved-numericals.md#m5), [P19](./03-practice.md#p19) | [A8](./02-solved-numericals.md#a8), [P33](./03-practice.md#p33) |
+| Equations | [B13](./02-solved-numericals.md#b13), [P13](./03-practice.md#p13) | [M7](./02-solved-numericals.md#m7), [M8](./02-solved-numericals.md#m8), [M9](./02-solved-numericals.md#m9) | [A3](./02-solved-numericals.md#a3), [A9](./02-solved-numericals.md#a9), [P36](./03-practice.md#p36) |
+| Range | [B12](./02-solved-numericals.md#b12) | [M10](./02-solved-numericals.md#m10), [M15](./02-solved-numericals.md#m15) | [A5](./02-solved-numericals.md#a5), [P41](./03-practice.md#p41) |
+| Triangles | [P25](./03-practice.md#p25), [P26](./03-practice.md#p26) | [M11](./02-solved-numericals.md#m11), [M12](./02-solved-numericals.md#m12) | [A10](./02-solved-numericals.md#a10), [A11](./02-solved-numericals.md#a11) |
+| Heights | [B15](./02-solved-numericals.md#b15), [P28](./03-practice.md#p28) | [M13](./02-solved-numericals.md#m13) | [A12](./02-solved-numericals.md#a12), [P42](./03-practice.md#p42) |
+| Angle sum 180° | [P37](./03-practice.md#p37) | [M14](./02-solved-numericals.md#m14) | [A4](./02-solved-numericals.md#a4) |
+| Long products | [M4](./02-solved-numericals.md#m4) | [P32](./03-practice.md#p32) | [A1](./02-solved-numericals.md#a1), [A6](./02-solved-numericals.md#a6), [A13](./02-solved-numericals.md#a13) |
 
 ---
 
 ## ✅ One-line summary
 
-> Trig ratios live on the **unit circle** $(\cos\theta, \sin\theta)$ with signs by **ASTC**; the Pythagorean
-> identity $\sin^2+\cos^2=1$ (and its two cousins) drives every simplification. **Compound-angle** formulae
-> generate the **double/triple-angle** and **sum↔product** families. Advanced: **general solutions**
-> ($\sin\theta=\sin\alpha \Rightarrow n\pi+(-1)^n\alpha$, etc.), the **$R$-form** range
-> $[-\sqrt{a^2+b^2},\sqrt{a^2+b^2}]$ for $a\cos\theta+b\sin\theta$, and the sine/cosine laws linking to triangles.
+![The whole chapter in one box](./assets/cards/c16.webp)
+
+> The point at angle $\theta$ on the unit circle is $(\cos\theta,\sin\theta)$: this gives signs, periods and allied angles. The formulas for $A\pm B$ contain all others. An equation: one function, one angle, factorise. $a\cos x+b\sin x$ lies between $\pm\sqrt{a^2+b^2}$. In a triangle use the cosine rule or the sine rule.
 
 **Next:** [Solved Numericals →](./02-solved-numericals.md)
