@@ -1,177 +1,391 @@
 # Quadratic Equations — Concepts
 
-> **Class 11 · Mathematics · Chapter: Complex Numbers & Quadratic Equations**
-> **Prerequisites:** algebra of polynomials, factorisation, basic coordinate geometry, surds
-> **JEE weightage:** High — quadratics appear directly and as a *tool* inside almost every other chapter (calculus, conics, trigonometry). The idea of the discriminant and sum/product of roots is used everywhere.
+> **Class 11 · Maths · Chapter 2** — roots, discriminant, sum and product, parabola, sign, inequalities, position of the roots
+> **Prerequisites:** factorising and simple equations from Class 10
+> **JEE weightage:** High: one or two direct questions a year in JEE Main. The discriminant and the sign of a quadratic return in nearly every other chapter.
 
-<!-- RENDERING: inside math use \cdot (not ·), \to (not →), \geq/\leq. Concept map is an SVG. -->
-
----
+> 🖨️ **Print it in colour:** [concepts.pdf](./assets/concepts.pdf)
 
 ## 📑 Index
 
-1. [What is a quadratic equation](#1-what-is-a-quadratic-equation)
+1. [What is a quadratic equation?](#1-what-is-a-quadratic-equation)
 2. [Three ways to solve](#2-three-ways-to-solve)
-3. [The discriminant and the nature of roots](#3-the-discriminant-and-the-nature-of-roots)
-4. [Sum and product of roots (Vieta's relations)](#4-sum-and-product-of-roots-vietas-relations)
-5. [Forming a quadratic and transforming its roots](#5-forming-a-quadratic-and-transforming-its-roots)
-6. [The graph: the parabola](#6-the-graph-the-parabola)
-7. [Maximum and minimum value](#7-maximum-and-minimum-value)
-8. [Common roots and special techniques](#8-common-roots-and-special-techniques)
+3. [The discriminant](#3-the-discriminant)
+4. [Sum and product of the roots](#4-sum-and-product-of-the-roots)
+5. [Building an equation, changing the roots](#5-building-an-equation-changin)
+6. [The parabola](#6-the-parabola)
+7. [Greatest and least value](#7-greatest-and-least-value)
+8. [The sign of a quadratic](#8-the-sign-of-a-quadratic)
+9. [Quadratic and rational inequalities](#9-quadratic-and-rational-inequ)
+10. [Equations that hide a quadratic](#10-equations-that-hide-a-quadra)
 
-Related: [Solved Numericals](./02-solved-numericals.md) · [Practice Range](./03-practice.md) · [Deep Dive](./04-deep-dive.md) · [Formula Recap](./05-formula-recap.md)
+**Advanced (JEE Main & Advanced depth):**
+
+11. [Where do the roots lie?](#11-where-do-the-roots-lie)
+12. [Common roots](#12-common-roots)
+13. [Range of a quotient](#13-range-of-a-quotient)
+14. [Cubic equations](#14-cubic-equations)
+15. [🔭 Go deeper: which problem trains which idea](#15-go-deeper-which-problem-trai)
+
+Related: [Solved Numericals](./02-solved-numericals.md) · [Practice Range](./03-practice.md) · [Deep Dive](./04-deep-dive.md) · [Formula Sheet](./05-formula-recap.md)
 
 ---
 
 ## 🗺️ Concept map
 
-![Quadratic Equations concept map](./assets/concept-map.svg)
+![Quadratic Equations concept map](./assets/cards/c0.webp)
 
 ---
 
-## 1. What is a quadratic equation
+<a id="1-what-is-a-quadratic-equation"></a>
+## 1. What is a quadratic equation?
 
-A **quadratic equation** is a polynomial equation of degree 2 — the highest power of the variable is 2. Its standard form is:
-$$ax^2 + bx + c = 0, \qquad a \neq 0$$
+![1. What is a quadratic equation?](./assets/cards/c1.webp)
 
-- $a$, $b$, $c$ are real (or complex) constants; $a \neq 0$ is what makes it *quadratic* (if $a = 0$ it collapses to a linear equation).
-- The values of $x$ that satisfy it are the **roots** (or **zeros**). A quadratic always has **exactly two roots** (counting a repeated root twice, and allowing complex roots).
+<details><summary>📝 Text version (copy / search, clickable links)</summary>
 
-> [!NOTE]
-> "Two roots" is guaranteed only when you allow repeated and complex roots. Over the **real numbers** a quadratic may have two, one (repeated), or zero roots — and which case you are in is decided entirely by the **discriminant** (Section 3).
+$$\boxed{ax^2+bx+c=0,\qquad a\ne0}$$
+
+A **root** is a value of $x$ that makes the equation true. There are at most two real roots.
+
+| Form | Shows at once |
+|---|---|
+| $ax^2+bx+c$ | the height $c$ at $x=0$ |
+| $a(x-\alpha)(x-\beta)$ | the roots |
+| $a(x-h)^2+k$ | the vertex $(h,k)$ |
+
+> [!WARNING]
+> If a letter stands in front of $x^2$, for example $(k-1)x^2+\dots$, ask first: can it be $0$? Then the equation is linear.
+
+</details>
 
 ---
 
+<a id="2-three-ways-to-solve"></a>
 ## 2. Three ways to solve
 
-**(a) Factorisation** — split the middle term so the equation becomes a product of two linear factors. Fast when the numbers are friendly.
-$$x^2 - 5x + 6 = 0 \;\Rightarrow\; (x-2)(x-3) = 0 \;\Rightarrow\; x = 2,\,3$$
+![2. Three ways to solve](./assets/cards/c2.webp)
 
-**(b) Completing the square** — turn the left side into a perfect square plus a constant. This is *how* the quadratic formula is derived.
-$$x^2 + bx = \left(x + \tfrac{b}{2}\right)^2 - \tfrac{b^2}{4}$$
+<details><summary>📝 Text version (copy / search, clickable links)</summary>
 
-**(c) The quadratic formula** — always works, for any $a, b, c$:
-$$\boxed{x = \frac{-b \pm \sqrt{b^2 - 4ac}}{2a}}$$
+**1. Factorise.** Find two numbers with product $ac$ and sum $b$. $6x^2+x-2$: $4$ and $-3$.
 
-The quantity under the root, $b^2 - 4ac$, is the **discriminant** — it alone decides what kind of roots you get.
+**2. Complete the square.** $x^2-6x+7=(x-3)^2-2$. Half of the middle number goes into the bracket.
+
+**3. The formula** always works:
+$$\boxed{x=\frac{-b\pm\sqrt{b^2-4ac}}{2a}}$$
 
 > [!TIP]
-> Try **factorisation first** (it's quickest), fall back to the **formula** when factors aren't obvious. Completing the square is mainly worth knowing because it produces the vertex form used for max/min (Section 7).
+> Try to factorise for ten seconds. If it does not work, use the formula.
+
+> [!WARNING]
+> $x^2=4x$: do not divide by $x$. You would lose the root $0$.
+
+</details>
 
 ---
 
-## 3. The discriminant and the nature of roots
+<a id="3-the-discriminant"></a>
+## 3. The discriminant
 
-$$\boxed{D = b^2 - 4ac}$$
+![3. The discriminant](./assets/cards/c3.webp)
 
-The sign of $D$ tells you the nature of the roots **without solving** — a hugely useful shortcut.
+<details><summary>📝 Text version (copy / search, clickable links)</summary>
 
-![Discriminant: the three cases of a parabola crossing, touching, or missing the x-axis](./assets/discriminant.svg)
+$$\boxed{D=b^2-4ac}$$
 
-| Discriminant | Nature of roots (real $a,b,c$) | Graph vs x-axis |
-|---|---|---|
-| $D > 0$ | two **distinct real** roots | cuts the x-axis at 2 points |
-| $D = 0$ | one **repeated real** root ($x = -\tfrac{b}{2a}$) | *touches* the x-axis at 1 point |
-| $D < 0$ | two **complex conjugate** roots (no real root) | never meets the x-axis |
+| $D$ | Roots ($a,b,c$ real) |
+|---|---|
+| $D>0$ | two different real roots |
+| $D=0$ | two equal real roots, $x=-\dfrac b{2a}$ |
+| $D<0$ | no real roots; two conjugate complex ones |
 
-**Further refinements (when $D \geq 0$ and $a,b,c$ are rational):**
-- If $D$ is a **perfect square** → the roots are **rational**.
-- If $D > 0$ but not a perfect square → the roots are **irrational**, and they come as **conjugate surds** $p \pm \sqrt{q}$.
-- Complex roots of a *real* quadratic always come as **conjugate pairs** $p \pm iq$.
+For **rational** $a,b,c$: the roots are rational exactly when $D$ is the square of a rational number. Otherwise irrational roots come in pairs $p\pm\sqrt q$.
+
+> [!TIP]
+> $a$ and $c$ with opposite signs: $D>0$ without calculation.
+
+</details>
+
+---
+
+<a id="4-sum-and-product-of-the-roots"></a>
+## 4. Sum and product of the roots
+
+![4. Sum and product of the roots](./assets/cards/c4.webp)
+
+<details><summary>📝 Text version (copy / search, clickable links)</summary>
+
+$$\boxed{\alpha+\beta=-\frac ba,\qquad\alpha\beta=\frac ca}$$
+
+**Why?** $a(x-\alpha)(x-\beta)=ax^2-a(\alpha+\beta)x+a\alpha\beta$. Compare the coefficients.
+
+With $s=\alpha+\beta$ and $p=\alpha\beta$:
+
+| Wanted | Formula |
+|---|---|
+| $\alpha^2+\beta^2$ | $s^2-2p$ |
+| $\alpha^3+\beta^3$ | $s^3-3ps$ |
+| $(\alpha-\beta)^2$ | $s^2-4p$ |
+| $\dfrac1\alpha+\dfrac1\beta$ | $\dfrac sp$ |
+| $\dfrac\alpha\beta+\dfrac\beta\alpha$ | $\dfrac{s^2-2p}p$ |
 
 > [!IMPORTANT]
-> Irrational and complex roots of a quadratic with rational/real coefficients **always come in conjugate pairs**. So if $2 + \sqrt3$ is a root, $2 - \sqrt3$ must be the other; if $3 - 2i$ is a root, $3 + 2i$ is the other. This instantly gives you the second root.
+> "Without solving" means: write the expression with $s$ and $p$.
+
+</details>
 
 ---
 
-## 4. Sum and product of roots (Vieta's relations)
+<a id="5-building-an-equation-changin"></a>
+## 5. Building an equation, changing the roots
 
-If $\alpha$ and $\beta$ are the roots of $ax^2 + bx + c = 0$, then:
-$$\boxed{\alpha + \beta = -\frac{b}{a}, \qquad \alpha\beta = \frac{c}{a}}$$
+![5. Building an equation, changing the roots](./assets/cards/c5.webp)
 
-These let you work with the roots **without finding them** — which is the whole game in JEE. From them you can build any symmetric expression:
+<details><summary>📝 Text version (copy / search, clickable links)</summary>
 
-$$\alpha^2 + \beta^2 = (\alpha+\beta)^2 - 2\alpha\beta$$
-$$\alpha^2\beta^2 = (\alpha\beta)^2$$
-$$\frac{1}{\alpha} + \frac{1}{\beta} = \frac{\alpha+\beta}{\alpha\beta}$$
-$$(\alpha - \beta)^2 = (\alpha+\beta)^2 - 4\alpha\beta = \frac{D}{a^2} \quad\Rightarrow\quad |\alpha - \beta| = \frac{\sqrt{D}}{|a|}$$
+From the roots: $x^2-sx+p=0$.
+
+New roots from old ones: call the new root $y$, solve for the old $x$, and put it in.
+
+| New roots | Replace $x$ by |
+|---|---|
+| $\alpha+k,\ \beta+k$ | $x-k$ |
+| $k\alpha,\ k\beta$ | $\dfrac xk$ |
+| $\dfrac1\alpha,\ \dfrac1\beta$ | $\dfrac1x$ (coefficients backwards) |
+| $-\alpha,\ -\beta$ | $-x$ |
+
+> [!WARNING]
+> Use the **inverse**. Roots $2$ larger: replace $x$ by $x-2$, not $x+2$.
+
+</details>
+
+---
+
+<a id="6-the-parabola"></a>
+## 6. The parabola
+
+![6. The parabola](./assets/cards/c6.webp)
+
+<details><summary>📝 Text version (copy / search, clickable links)</summary>
+
+$y=ax^2+bx+c$ is a parabola. $a>0$: open upward. $a<0$: open downward. A large $|a|$ makes it narrow.
+$$\boxed{\text{vertex}\ \left(-\frac b{2a},\ -\frac D{4a}\right)}$$
+
+- Axis: $x=-\dfrac b{2a}$, exactly in the middle between the roots.
+- $c$ is the height at $x=0$, and $a+b+c$ is the height at $x=1$.
 
 > [!TIP]
-> Any symmetric function of the roots (one unchanged when you swap $\alpha \leftrightarrow \beta$) can be written using just $\alpha+\beta$ and $\alpha\beta$. Recognising this saves you from ever solving the equation.
+> Sign of $b$: vertex right of the $y$-axis means $a$ and $b$ have **opposite** signs. Vertex left: the same sign.
+
+</details>
 
 ---
 
-## 5. Forming a quadratic and transforming its roots
+<a id="7-greatest-and-least-value"></a>
+## 7. Greatest and least value
 
-**To build a quadratic with roots $\alpha$ and $\beta$:**
-$$\boxed{x^2 - (\alpha+\beta)x + \alpha\beta = 0} \qquad\text{i.e. } x^2 - (\text{sum})x + (\text{product}) = 0$$
+![7. Greatest and least value](./assets/cards/c7.webp)
 
-**Transforming roots** — if the original has roots $\alpha,\beta$ (sum $S$, product $P$), the new equation whose roots are a function of them is built from the new sum and product:
+<details><summary>📝 Text version (copy / search, clickable links)</summary>
 
-| New roots | New sum | New product |
-|---|---|---|
-| $k\alpha,\ k\beta$ | $kS$ | $k^2P$ |
-| $\alpha+k,\ \beta+k$ | $S + 2k$ | $P + kS + k^2$ |
-| $\dfrac{1}{\alpha},\ \dfrac{1}{\beta}$ | $\dfrac{S}{P}$ | $\dfrac{1}{P}$ |
-| $\alpha^2,\ \beta^2$ | $S^2 - 2P$ | $P^2$ |
+For all real $x$ the extreme value is at the vertex:
 
-Then write $x^2 - (\text{new sum})x + (\text{new product}) = 0$.
+| | Value at $x=-\dfrac b{2a}$ |
+|---|---|
+| $a>0$ | **least** value $-\dfrac D{4a}$, no greatest |
+| $a<0$ | **greatest** value $-\dfrac D{4a}$, no least |
 
----
+**On an interval** $[p,q]$: compare the two ends, and the vertex if it lies inside.
 
-## 6. The graph: the parabola
-
-The curve $y = ax^2 + bx + c$ is a **parabola**. Reading its shape answers most "nature/sign" questions at a glance.
-
-![Parabola: vertex, axis of symmetry, and how the sign of a decides the opening](./assets/parabola.svg)
-
-- **Opening:** $a > 0$ → opens **upward** (U-shape, has a minimum); $a < 0$ → opens **downward** (∩-shape, has a maximum).
-- **Axis of symmetry:** the vertical line $x = -\dfrac{b}{2a}$.
-- **Vertex** (turning point): at $x = -\dfrac{b}{2a}$, $\;y = -\dfrac{D}{4a}$.
-- **x-intercepts** are the real roots; the number of them matches the $D$ cases above.
-
-**Sign of a quadratic** (very common in inequalities): with $a>0$ and real roots $\alpha<\beta$,
-$$ax^2+bx+c \; \begin{cases} > 0 & x < \alpha \text{ or } x > \beta \quad(\text{outside the roots})\\ < 0 & \alpha < x < \beta \quad(\text{between the roots})\\ = 0 & x = \alpha,\ \beta \end{cases}$$
-
-> [!NOTE]
-> "Same sign as $a$ outside the roots, opposite sign between the roots." If $D < 0$, the quadratic **never changes sign** — it keeps the sign of $a$ for all real $x$. This one fact solves a large class of inequality and "always positive" problems.
-
----
-
-## 7. Maximum and minimum value
-
-Since a parabola has one turning point, $y = ax^2+bx+c$ has a single extreme value, reached at the vertex $x = -\dfrac{b}{2a}$:
-$$\boxed{y_{\text{extreme}} = -\frac{D}{4a} = c - \frac{b^2}{4a}}$$
-
-- If $a > 0$: this is the **minimum** value (parabola opens up).
-- If $a < 0$: this is the **maximum** value (parabola opens down).
+**Example:** $x^2-4x+7$ on $[0,3]$: least $3$ at $x=2$, greatest $7$ at $x=0$.
 
 > [!TIP]
-> For "find the greatest/least value of a quadratic expression" problems, don't use calculus — just complete the square or quote $-\dfrac{D}{4a}$ at $x=-\dfrac{b}{2a}$. It's faster and is what examiners expect at this level.
+> Sum fixed → product greatest for equal parts. With sum $s$: at most $\dfrac{s^2}4$.
+
+</details>
 
 ---
 
-## 8. Common roots and special techniques
+<a id="8-the-sign-of-a-quadratic"></a>
+## 8. The sign of a quadratic
 
-**One common root** between $a_1x^2+b_1x+c_1=0$ and $a_2x^2+b_2x+c_2=0$: the condition is
-$$(a_1c_2 - a_2c_1)^2 = (b_1c_2 - b_2c_1)(a_1b_2 - a_2b_1)$$
+![8. The sign of a quadratic](./assets/cards/c8.webp)
 
-**Both roots common:** the equations are proportional —
-$$\frac{a_1}{a_2} = \frac{b_1}{b_2} = \frac{c_1}{c_2}$$
+<details><summary>📝 Text version (copy / search, clickable links)</summary>
 
-**Quadratic in disguise** — many equations become quadratic after a substitution:
-- $x^4 - 5x^2 + 4 = 0$ → let $t = x^2$ → $t^2 - 5t + 4 = 0$.
-- Equations in $\sqrt{x}$, $2^x$, $\sin x$, etc. often hide a quadratic; substitute the repeating block.
+**Outside** the roots $ax^2+bx+c$ has the sign of $a$. **Between** the roots it has the opposite sign.
 
-**If a quadratic has more than two roots, it is an identity** — i.e. $a=b=c=0$. (A degree-2 equation can't have 3 distinct roots unless every coefficient is zero.)
+| Always, for every real $x$ | Condition |
+|---|---|
+| $ax^2+bx+c>0$ | $a>0$ and $D<0$ |
+| $ax^2+bx+c\ge0$ | $a>0$ and $D\le0$ |
+| $ax^2+bx+c<0$ | $a<0$ and $D<0$ |
+
+$$\boxed{D<0:\ \text{the sign of } a \text{ everywhere}}$$
+
+> [!WARNING]
+> "Always positive" needs $D<0$, not $D>0$. The parabola must not touch the axis.
+
+</details>
+
+---
+
+<a id="9-quadratic-and-rational-inequ"></a>
+## 9. Quadratic and rational inequalities
+
+![9. Quadratic and rational inequalities](./assets/cards/c9.webp)
+
+<details><summary>📝 Text version (copy / search, clickable links)</summary>
+
+1. Bring everything to one side.
+2. Factorise. Mark the zeros of numerator and denominator on a number line.
+3. Find the signs from right to left. At an even power the sign stays.
+4. $\ge$ or $\le$: zeros of the numerator belong to it, zeros of the denominator never.
+
+**Example:** $\dfrac{x+1}{x-2}\ge2\Rightarrow\dfrac{5-x}{x-2}\ge0\Rightarrow2<x\le5$.
+
+> [!WARNING]
+> Do not multiply by $x-2$: its sign is unknown. You may multiply by an expression that is always positive, such as $x^2-x+1$.
+
+</details>
+
+---
+
+<a id="10-equations-that-hide-a-quadra"></a>
+## 10. Equations that hide a quadratic
+
+![10. Equations that hide a quadratic](./assets/cards/c10.webp)
+
+<details><summary>📝 Text version (copy / search, clickable links)</summary>
+
+| Equation | Put |
+|---|---|
+| $x^4-5x^2+4=0$ | $t=x^2\ge0$ |
+| $9^x-4\cdot3^x+3=0$ | $t=3^x>0$ |
+| $x^2-5\lvert x\rvert+6=0$ | $t=\lvert x\rvert\ge0$ |
+| with $x^2+\frac1{x^2}$ and $x+\frac1x$ | $t=x+\frac1x$; $x^2+\frac1{x^2}=t^2-2$ |
+| $(x+1)(x+2)(x+3)(x+4)=24$ | $t=x^2+5x$ (outer pair, inner pair) |
+| $\sqrt{2x+3}=x$ | square, then **check** |
+
+> [!WARNING]
+> Go back from $t$ to $x$. And throw away values of $t$ that are not allowed.
+
+</details>
+
+---
+
+<a id="11-where-do-the-roots-lie"></a>
+## 11. Where do the roots lie?
+
+![11. Where do the roots lie?](./assets/cards/c11.webp)
+
+<details><summary>📝 Text version (copy / search, clickable links)</summary>
+
+$f(x)=ax^2+bx+c$ with $a>0$. Draw the parabola and read off the conditions:
+
+| Both roots (real) | Conditions |
+|---|---|
+| greater than $k$ | $D\ge0$, $-\dfrac b{2a}>k$, $f(k)>0$ |
+| less than $k$ | $D\ge0$, $-\dfrac b{2a}<k$, $f(k)>0$ |
+| between $k_1$ and $k_2$ | $D\ge0$, $k_1<-\dfrac b{2a}<k_2$, $f(k_1)>0$, $f(k_2)>0$ |
+| $k$ lies **between** the roots | only $f(k)<0$ |
+| exactly one root in $(k_1,k_2)$ | $f(k_1)\cdot f(k_2)<0$, and check the ends |
+
+> [!IMPORTANT]
+> For $a<0$ first divide by $a$. If $k$ lies between the roots, $D>0$ is automatic.
+
+</details>
+
+---
+
+<a id="12-common-roots"></a>
+## 12. Common roots
+
+![12. Common roots](./assets/cards/c12.webp)
+
+<details><summary>📝 Text version (copy / search, clickable links)</summary>
+
+$a_1x^2+b_1x+c_1=0$ and $a_2x^2+b_2x+c_2=0$
+
+- **Both roots common:** $\dfrac{a_1}{a_2}=\dfrac{b_1}{b_2}=\dfrac{c_1}{c_2}$
+- **One common root:** $(c_1a_2-c_2a_1)^2=(b_1c_2-b_2c_1)(a_1b_2-a_2b_1)$
+
+**In practice:** solve the easier equation, or subtract so that $x^2$ disappears.
+
+> [!TIP]
+> Rational coefficients and no rational roots ($D$ not a square): one common root means both are common. The same for real coefficients and $D<0$.
+
+</details>
+
+---
+
+<a id="13-range-of-a-quotient"></a>
+## 13. Range of a quotient
+
+![13. Range of a quotient](./assets/cards/c13.webp)
+
+<details><summary>📝 Text version (copy / search, clickable links)</summary>
+
+$y=\dfrac{\text{quadratic}}{\text{quadratic}}$: which $y$ belong to a real $x$?
+
+1. Look for common factors first.
+2. Multiply out: a quadratic in $x$ with $y$ in its coefficients.
+3. $D\ge0$ gives an inequality for $y$.
+4. Check the $y$ that makes the $x^2$ term vanish.
+
+**Example:** $y=\dfrac{x^2-3x+4}{x^2+3x+4}$: $(7y-1)(7-y)\ge0$, so $\dfrac17\le y\le7$.
+
+</details>
+
+---
+
+<a id="14-cubic-equations"></a>
+## 14. Cubic equations
+
+![14. Cubic equations](./assets/cards/c14.webp)
+
+<details><summary>📝 Text version (copy / search, clickable links)</summary>
+
+For $ax^3+bx^2+cx+d=0$ with roots $\alpha,\beta,\gamma$:
+$$\boxed{\sum\alpha=-\frac ba,\qquad\sum\alpha\beta=\frac ca,\qquad\alpha\beta\gamma=-\frac da}$$
+
+The signs change: $-,+,-$.
+
+- $\alpha^2+\beta^2+\gamma^2=\left(\sum\alpha\right)^2-2\sum\alpha\beta$
+- If $\alpha+\beta+\gamma=0$: $\alpha^3+\beta^3+\gamma^3=3\alpha\beta\gamma$
+- A cubic with real coefficients has at least one real root.
+
+> [!TIP]
+> Rational roots of $x^3+\dots$ with integer coefficients are divisors of the constant term. Try $\pm1$ first.
+
+</details>
+
+---
+
+<a id="15-go-deeper-which-problem-trai"></a>
+## 15. 🔭 Go deeper: which problem trains which idea
+
+| Idea | Start here | Then this | Go deeper |
+|---|---|---|---|
+| Solving | [B1](./02-solved-numericals.md#b1), [B3](./02-solved-numericals.md#b3), [B4](./02-solved-numericals.md#b4) | [M10](./02-solved-numericals.md#m10), [M11](./02-solved-numericals.md#m11) | [A6](./02-solved-numericals.md#a6), [A13](./02-solved-numericals.md#a13) |
+| Discriminant | [B5](./02-solved-numericals.md#b5), [B9](./02-solved-numericals.md#b9) | [M6](./02-solved-numericals.md#m6), [P20](./03-practice.md#p20) | [A10](./02-solved-numericals.md#a10) |
+| Sum and product | [B6](./02-solved-numericals.md#b6), [B8](./02-solved-numericals.md#b8) | [M1](./02-solved-numericals.md#m1), [M3](./02-solved-numericals.md#m3), [M4](./02-solved-numericals.md#m4) | [A5](./02-solved-numericals.md#a5), [A15](./02-solved-numericals.md#a15) |
+| New roots | [B7](./02-solved-numericals.md#b7) | [M2](./02-solved-numericals.md#m2), [P17](./03-practice.md#p17) | [P41](./03-practice.md#p41) |
+| Parabola and vertex | [B10](./02-solved-numericals.md#b10), [B11](./02-solved-numericals.md#b11) | [M13](./02-solved-numericals.md#m13) | [A3](./02-solved-numericals.md#a3), [P44](./03-practice.md#p44) |
+| Sign and inequalities | [B12](./02-solved-numericals.md#b12), [B14](./02-solved-numericals.md#b14) | [M9](./02-solved-numericals.md#m9), [P22](./03-practice.md#p22) | [A10](./02-solved-numericals.md#a10), [P43](./03-practice.md#p43) |
+| Position of the roots | [P31](./03-practice.md#p31) | [M7](./02-solved-numericals.md#m7), [M8](./02-solved-numericals.md#m8) | [A1](./02-solved-numericals.md#a1), [A2](./02-solved-numericals.md#a2), [A11](./02-solved-numericals.md#a11) |
+| Common roots | [B1](./02-solved-numericals.md#b1) | [M5](./02-solved-numericals.md#m5) | [A12](./02-solved-numericals.md#a12) |
+| Range | [P33](./03-practice.md#p33) | [A4](./02-solved-numericals.md#a4) | [A8](./02-solved-numericals.md#a8) |
+| Cubic | [B6](./02-solved-numericals.md#b6) | [P27](./03-practice.md#p27) | [M15](./02-solved-numericals.md#m15) |
+| Hidden quadratics | [B15](./02-solved-numericals.md#b15) | [M12](./02-solved-numericals.md#m12) | [A8](./02-solved-numericals.md#a8), [A14](./02-solved-numericals.md#a14), [P40](./03-practice.md#p40) |
 
 ---
 
 ## ✅ One-line summary
 
-> A quadratic $ax^2+bx+c=0$ is solved by the formula $x=\dfrac{-b\pm\sqrt{D}}{2a}$; the discriminant
-> $D=b^2-4ac$ fixes the nature of the roots; Vieta's relations $\alpha+\beta=-b/a$, $\alpha\beta=c/a$
-> let you work with the roots without finding them; and the parabola $y=ax^2+bx+c$ turns all of this
-> into a picture — opening set by $a$, vertex at $-b/2a$, extreme value $-D/4a$.
+![The whole chapter in one box](./assets/cards/c16.webp)
+
+> $D$ tells the kind of roots, $-\frac ba$ and $\frac ca$ give sum and product without solving. The graph is a parabola with the vertex at $-\frac b{2a}$. Outside the roots the expression has the sign of $a$. For the position of roots draw the parabola and read off $D$, vertex and the values at the borders.
 
 **Next:** [Solved Numericals →](./02-solved-numericals.md)

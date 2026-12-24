@@ -1,587 +1,1127 @@
 # Quadratic Equations — Practice Range
 
-> **35 problems to attempt cold** · Basic (10) · Medium (15) · Advanced (10)
-> Notation: for $ax^2+bx+c=0$, $D=b^2-4ac$, $\alpha+\beta=-b/a$, $\alpha\beta=c/a$.
-> **Try first → open 💡 only if stuck → open ✅ only after a real attempt.** The 💡 hint gives the **approach**.
+> **45 problems to solve yourself**: 🟢 Basic (P1–P15) · 🟡 Medium (P16–P30, JEE Main level) · 🔴 Advanced (P31–P45, JEE Advanced pattern).
+> Use pen and paper. Open the hint only after an honest try.
+> **Print it in colour:** [practice.pdf](./assets/practice.pdf) (questions first, then hints, then solutions)
 
-Related: [Concepts](./01-concepts.md) · [Solved Numericals](./02-solved-numericals.md) · [Formula Recap](./05-formula-recap.md)
+> **Convention:** all coefficients are real unless the question says otherwise. $D=b^2-4ac$. $\alpha,\beta$ are the roots.
+
+Related: [Concepts](./01-concepts.md) · [Solved Numericals](./02-solved-numericals.md) · [Formula Sheet](./05-formula-recap.md)
 
 ---
 
 ## 📑 Index
 
-**🟢 Basic:** [Q1](#q1) · [Q2](#q2) · [Q3](#q3) · [Q4](#q4) · [Q5](#q5) · [Q6](#q6) · [Q7](#q7) · [Q8](#q8) · [Q9](#q9) · [Q10](#q10)
+**🟢 Basic** — [P1](#p1) Easy factors · [P2](#p2) No middle term · [P3](#p3) No constant · [P4](#p4) Discriminant · [P5](#p5) Sum and product · [P6](#p6) From roots · [P7](#p7) Equal roots again · [P8](#p8) Greatest value · [P9](#p9) Vertex form · [P10](#p10) Outside · [P11](#p11) Between · [P12](#p12) Always negative? · [P13](#p13) Reciprocals · [P14](#p14) Square of the difference · [P15](#p15) Two numbers
 
-**🟡 Medium:** [Q11](#q11) · [Q12](#q12) · [Q13](#q13) · [Q14](#q14) · [Q15](#q15) · [Q16](#q16) · [Q17](#q17) · [Q18](#q18) · [Q19](#q19) · [Q20](#q20) · [Q21](#q21) · [Q22](#q22) · [Q23](#q23) · [Q24](#q24) · [Q25](#q25)
+**🟡 Medium (JEE Main level)** — [P16](#p16) Shifted roots · [P17](#p17) Reciprocal roots · [P18](#p18) One root doubled · [P19](#p19) Fourth powers · [P20](#p20) Real roots · [P21](#p21) Always above · [P22](#p22) Double inequality · [P23](#p23) Fraction · [P24](#p24) With a square factor · [P25](#p25) Square root · [P26](#p26) Ninths · [P27](#p27) Cubic relations · [P28](#p28) Line and parabola · [P29](#p29) Tangent line · [P30](#p30) Profit
 
-**🔴 Advanced:** [Q26](#q26) · [Q27](#q27) · [Q28](#q28) · [Q29](#q29) · [Q30](#q30) · [Q31](#q31) · [Q32](#q32) · [Q33](#q33) · [Q34](#q34) · [Q35](#q35)
+**🔴 Advanced (JEE Advanced pattern)** — [P31](#p31) Between the roots · [P32](#p32) Both less than two · [P33](#p33) Range · [P34](#p34) Recursion · [P35](#p35) Which are true? · [P36](#p36) Matching: graphs · [P37](#p37) Modulus · [P38](#p38) Infinite fraction · [P39](#p39) Sum of reciprocals · [P40](#p40) Product of four · [P41](#p41) Integer roots · [P42](#p42) Two parameters · [P43](#p43) Both conditions · [P44](#p44) Least value in an interval · [P45](#p45) A ball on the Moon
+
+[How to log your attempts](#log)
 
 ---
 
+<a id="basic"></a>
 ## 🟢 Basic
 
-<a id="q1"></a>
-### Q1
-Solve $x^2 - 7x + 12 = 0$.
+<a id="p1"></a>
+### P1 · Easy factors
 
-<details><summary>💡 Hint (approach)</summary>
+![P1 Easy factors](./assets/cards/p1.webp)
 
-Factorise: find two numbers that multiply to $12$ and add to $7$.
+<details><summary>💡 Hint</summary>
+
+Product $-15$, sum $2$.
 </details>
 
-<details><summary>✅ Answer & Solution</summary>
+<details><summary>✅ Solution</summary>
 
-$(x-3)(x-4)=0 \Rightarrow x = \mathbf{3,\ 4}$.
+![P1 solution](./assets/cards/p1-solution.webp)
 </details>
 
----
+<details><summary>📝 Text version (question and solution)</summary>
 
-<a id="q2"></a>
-### Q2
-Find the discriminant of $3x^2 - 2x + 5 = 0$ and the nature of its roots.
+**Question.** Solve $x^2+2x-15=0$.
 
-<details><summary>💡 Hint (approach)</summary>
-
-$D = b^2 - 4ac$; its sign decides the nature.
-</details>
-
-<details><summary>✅ Answer & Solution</summary>
-
-$D = 4 - 60 = -56 < 0 \Rightarrow$ **two complex conjugate roots**.
+**Solution.** $\mathbf{3,\ -5}$
 </details>
 
 ---
 
-<a id="q3"></a>
-### Q3
-Find the sum and product of the roots of $5x^2 + 7x - 3 = 0$.
+<a id="p2"></a>
+### P2 · No middle term
 
-<details><summary>💡 Hint (approach)</summary>
+![P2 No middle term](./assets/cards/p2.webp)
 
-$\alpha+\beta = -b/a$, $\alpha\beta = c/a$.
+<details><summary>💡 Hint</summary>
+
+Difference of squares.
 </details>
 
-<details><summary>✅ Answer & Solution</summary>
+<details><summary>✅ Solution</summary>
 
-$\alpha+\beta = -\tfrac75$, $\alpha\beta = -\tfrac35$.
+![P2 solution](./assets/cards/p2-solution.webp)
 </details>
 
----
+<details><summary>📝 Text version (question and solution)</summary>
 
-<a id="q4"></a>
-### Q4
-Solve $4x^2 - 25 = 0$.
+**Question.** Solve $4x^2-25=0$.
 
-<details><summary>💡 Hint (approach)</summary>
-
-No middle term — isolate $x^2$ and take square roots (or use $A^2-B^2$).
-</details>
-
-<details><summary>✅ Answer & Solution</summary>
-
-$x^2 = \tfrac{25}{4} \Rightarrow x = \pm\tfrac52$.
+**Solution.** $\mathbf{\pm\dfrac52}$
 </details>
 
 ---
 
-<a id="q5"></a>
-### Q5
-State the nature of the roots of $x^2 - 6x + 9 = 0$.
+<a id="p3"></a>
+### P3 · No constant
 
-<details><summary>💡 Hint (approach)</summary>
+![P3 No constant](./assets/cards/p3.webp)
 
-Check $D$. A perfect-square trinomial is a giveaway.
+<details><summary>💡 Hint</summary>
+
+Do not divide by $x$.
 </details>
 
-<details><summary>✅ Answer & Solution</summary>
+<details><summary>✅ Solution</summary>
 
-$D = 36 - 36 = 0 \Rightarrow$ **one repeated real root** ($x=3$).
+![P3 solution](./assets/cards/p3-solution.webp)
 </details>
 
----
+<details><summary>📝 Text version (question and solution)</summary>
 
-<a id="q6"></a>
-### Q6
-Form the quadratic equation whose roots are $-2$ and $7$.
+**Question.** Solve $3x^2=12x$.
 
-<details><summary>💡 Hint (approach)</summary>
-
-$x^2 - (\text{sum})x + (\text{product}) = 0$.
-</details>
-
-<details><summary>✅ Answer & Solution</summary>
-
-sum $=5$, product $=-14$: $x^2 - 5x - 14 = 0$.
+**Solution.** $\mathbf{0,\ 4}$
 </details>
 
 ---
 
-<a id="q7"></a>
-### Q7
-Solve $x^2 + 2x - 1 = 0$.
+<a id="p4"></a>
+### P4 · Discriminant
 
-<details><summary>💡 Hint (approach)</summary>
+![P4 Discriminant](./assets/cards/p4.webp)
 
-Not nicely factorable — use the quadratic formula.
+<details><summary>💡 Hint</summary>
+
+$b^2-4ac$.
 </details>
 
-<details><summary>✅ Answer & Solution</summary>
+<details><summary>✅ Solution</summary>
 
-$x = \dfrac{-2 \pm \sqrt{8}}{2} = -1 \pm \sqrt2$.
+![P4 solution](./assets/cards/p4-solution.webp)
 </details>
 
----
+<details><summary>📝 Text version (question and solution)</summary>
 
-<a id="q8"></a>
-### Q8
-If $4$ is a root of $x^2 - 9x + k = 0$, find $k$ and the other root.
+**Question.** Find $D$ for $2x^2-3x+5=0$. Are the roots real?
 
-<details><summary>💡 Hint (approach)</summary>
-
-Substitute $x=4$ for $k$; then use product of roots $= k$.
-</details>
-
-<details><summary>✅ Answer & Solution</summary>
-
-$16 - 36 + k = 0 \Rightarrow k = 20$; other root $= 20/4 = \mathbf{5}$.
+**Solution.** $9-40=\mathbf{-31}$, **not real**
 </details>
 
 ---
 
-<a id="q9"></a>
-### Q9
-Find the minimum value of $x^2 - 6x + 5$.
+<a id="p5"></a>
+### P5 · Sum and product
 
-<details><summary>💡 Hint (approach)</summary>
+![P5 Sum and product](./assets/cards/p5.webp)
 
-Vertex at $x = -b/2a$; value there is the min (since $a>0$).
+<details><summary>💡 Hint</summary>
+
+$-\dfrac ba$, $\dfrac ca$.
 </details>
 
-<details><summary>✅ Answer & Solution</summary>
+<details><summary>✅ Solution</summary>
 
-$x = 3$, $y = 9 - 18 + 5 = \mathbf{-4}$.
+![P5 solution](./assets/cards/p5-solution.webp)
 </details>
 
----
+<details><summary>📝 Text version (question and solution)</summary>
 
-<a id="q10"></a>
-### Q10
-Find the sum and product of roots of $x^2 + 4x + 4 = 0$.
+**Question.** Find sum and product of the roots of $5x^2+10x-7=0$.
 
-<details><summary>💡 Hint (approach)</summary>
-
-$-b/a$ and $c/a$ — even for a repeated root.
-</details>
-
-<details><summary>✅ Answer & Solution</summary>
-
-sum $= -4$, product $= 4$ (root $-2$, repeated).
+**Solution.** $\mathbf{-2,\ -\dfrac75}$
 </details>
 
 ---
 
-## 🟡 Medium
+<a id="p6"></a>
+### P6 · From roots
 
-<a id="q11"></a>
-### Q11
-For what $k$ does $4x^2 - 12x + k = 0$ have equal roots?
+![P6 From roots](./assets/cards/p6.webp)
 
-<details><summary>💡 Hint (approach)</summary>
+<details><summary>💡 Hint</summary>
 
-Equal roots ⟺ $D = 0$.
+Sum $\frac72$, product $\frac32$.
 </details>
 
-<details><summary>✅ Answer & Solution</summary>
+<details><summary>✅ Solution</summary>
 
-$144 - 16k = 0 \Rightarrow k = \mathbf{9}$.
+![P6 solution](./assets/cards/p6-solution.webp)
 </details>
 
----
+<details><summary>📝 Text version (question and solution)</summary>
 
-<a id="q12"></a>
-### Q12
-If $\alpha,\beta$ are roots of $3x^2 - 4x + 1 = 0$, find $\alpha^2 + \beta^2$.
+**Question.** Write an equation with integer coefficients and the roots $\frac12$ and $3$.
 
-<details><summary>💡 Hint (approach)</summary>
-
-$\alpha^2+\beta^2 = S^2 - 2P$ with $S = -b/a$, $P = c/a$.
-</details>
-
-<details><summary>✅ Answer & Solution</summary>
-
-$S = \tfrac43$, $P = \tfrac13$; $\left(\tfrac43\right)^2 - \tfrac23 = \tfrac{16}{9} - \tfrac69 = \mathbf{\tfrac{10}{9}}$.
+**Solution.** $\mathbf{2x^2-7x+3=0}$
 </details>
 
 ---
 
-<a id="q13"></a>
-### Q13
-Form the quadratic whose roots are the reciprocals of the roots of $5x^2 - 2x + 7 = 0$.
+<a id="p7"></a>
+### P7 · Equal roots again
 
-<details><summary>💡 Hint (approach)</summary>
+![P7 Equal roots again](./assets/cards/p7.webp)
 
-Reciprocal roots ⟺ reverse the coefficients.
+<details><summary>💡 Hint</summary>
+
+$16-4k=0$.
 </details>
 
-<details><summary>✅ Answer & Solution</summary>
+<details><summary>✅ Solution</summary>
 
-$7x^2 - 2x + 5 = 0$.
+![P7 solution](./assets/cards/p7-solution.webp)
 </details>
 
----
+<details><summary>📝 Text version (question and solution)</summary>
 
-<a id="q14"></a>
-### Q14
-For $x^2 - 7x + k = 0$, the roots differ by $3$. Find $k$.
+**Question.** For which $k$ has $kx^2-4x+1=0$ equal roots?
 
-<details><summary>💡 Hint (approach)</summary>
-
-$|\alpha-\beta| = \sqrt D/|a|$, so the difference fixes $D$.
-</details>
-
-<details><summary>✅ Answer & Solution</summary>
-
-$\sqrt D = 3 \Rightarrow D = 9 \Rightarrow 49 - 4k = 9 \Rightarrow k = \mathbf{10}$.
+**Solution.** $\mathbf{k=4}$
 </details>
 
 ---
 
-<a id="q15"></a>
-### Q15
-Find the values of $k$ for which $x^2 - 4x + k = 0$ has real roots.
+<a id="p8"></a>
+### P8 · Greatest value
 
-<details><summary>💡 Hint (approach)</summary>
+![P8 Greatest value](./assets/cards/p8.webp)
 
-$D \geq 0$.
+<details><summary>💡 Hint</summary>
+
+$16-(x-3)^2$.
 </details>
 
-<details><summary>✅ Answer & Solution</summary>
+<details><summary>✅ Solution</summary>
 
-$16 - 4k \geq 0 \Rightarrow k \leq \mathbf{4}$.
+![P8 solution](./assets/cards/p8-solution.webp)
 </details>
 
----
+<details><summary>📝 Text version (question and solution)</summary>
 
-<a id="q16"></a>
-### Q16
-If $\alpha,\beta$ are roots of $2x^2 - 3x + 5 = 0$, find $\dfrac1\alpha + \dfrac1\beta$.
+**Question.** Find the greatest value of $7+6x-x^2$.
 
-<details><summary>💡 Hint (approach)</summary>
-
-$\dfrac1\alpha+\dfrac1\beta = S/P$.
-</details>
-
-<details><summary>✅ Answer & Solution</summary>
-
-$S = \tfrac32$, $P = \tfrac52$; $\dfrac{S}{P} = \mathbf{\tfrac35}$.
+**Solution.** $\mathbf{16}$
 </details>
 
 ---
 
-<a id="q17"></a>
-### Q17
-One root of a rational quadratic is $3 - \sqrt5$. Form the equation.
+<a id="p9"></a>
+### P9 · Vertex form
 
-<details><summary>💡 Hint (approach)</summary>
+![P9 Vertex form](./assets/cards/p9.webp)
 
-Surd roots come in conjugate pairs → other root $3+\sqrt5$; use sum & product.
+<details><summary>💡 Hint</summary>
+
+Half of $10$.
 </details>
 
-<details><summary>✅ Answer & Solution</summary>
+<details><summary>✅ Solution</summary>
 
-sum $=6$, product $=9-5=4$: $x^2 - 6x + 4 = 0$.
+![P9 solution](./assets/cards/p9-solution.webp)
 </details>
 
----
+<details><summary>📝 Text version (question and solution)</summary>
 
-<a id="q18"></a>
-### Q18
-For what non-zero $k$ does $x^2 + kx + k = 0$ have equal roots?
+**Question.** Write $x^2-10x+21$ as $(x-h)^2+k$.
 
-<details><summary>💡 Hint (approach)</summary>
-
-$D = 0$; factor out $k$ and discard $k=0$.
-</details>
-
-<details><summary>✅ Answer & Solution</summary>
-
-$k^2 - 4k = 0 \Rightarrow k(k-4)=0 \Rightarrow k = \mathbf{4}$ (since $k\neq0$).
+**Solution.** $\mathbf{(x-5)^2-4}$
 </details>
 
 ---
 
-<a id="q19"></a>
-### Q19
-If $\alpha,\beta$ are roots of $x^2 - 5x + 6 = 0$, form the quadratic with roots $\alpha^2,\beta^2$.
+<a id="p10"></a>
+### P10 · Outside
 
-<details><summary>💡 Hint (approach)</summary>
+![P10 Outside](./assets/cards/p10.webp)
 
-New sum $= S^2 - 2P$, new product $= P^2$. (Roots here are $2,3$.)
+<details><summary>💡 Hint</summary>
+
+Roots $4$, $-3$.
 </details>
 
-<details><summary>✅ Answer & Solution</summary>
+<details><summary>✅ Solution</summary>
 
-sum $= 25 - 12 = 13$, product $= 36$: $x^2 - 13x + 36 = 0$.
+![P10 solution](./assets/cards/p10-solution.webp)
 </details>
 
----
+<details><summary>📝 Text version (question and solution)</summary>
 
-<a id="q20"></a>
-### Q20
-Solve $x^4 - 5x^2 + 4 = 0$.
+**Question.** Solve $x^2-x-12>0$.
 
-<details><summary>💡 Hint (approach)</summary>
-
-Substitute $t = x^2$ → quadratic in $t$.
-</details>
-
-<details><summary>✅ Answer & Solution</summary>
-
-$t^2 - 5t + 4 = 0 \Rightarrow t = 1, 4 \Rightarrow x = \pm1,\ \pm2$.
+**Solution.** $\mathbf{x<-3\text{ or }x>4}$
 </details>
 
 ---
 
-<a id="q21"></a>
-### Q21
-Find the maximum value of $3 - 2x - x^2$.
+<a id="p11"></a>
+### P11 · Between
 
-<details><summary>💡 Hint (approach)</summary>
+![P11 Between](./assets/cards/p11.webp)
 
-$a = -1 < 0$ ⟹ maximum $= -D/4a$ at $x = -b/2a$.
+<details><summary>💡 Hint</summary>
+
+$x(x-2)\le0$.
 </details>
 
-<details><summary>✅ Answer & Solution</summary>
+<details><summary>✅ Solution</summary>
 
-$D = 4 + 12 = 16$; max $= -\tfrac{16}{-4} = \mathbf{4}$ at $x = -1$.
+![P11 solution](./assets/cards/p11-solution.webp)
 </details>
 
----
+<details><summary>📝 Text version (question and solution)</summary>
 
-<a id="q22"></a>
-### Q22
-If one root of $x^2 - 8x + k = 0$ is three times the other, find $k$.
+**Question.** Solve $x^2\le2x$.
 
-<details><summary>💡 Hint (approach)</summary>
-
-Let roots be $\alpha, 3\alpha$; sum gives $\alpha$, product gives $k$.
-</details>
-
-<details><summary>✅ Answer & Solution</summary>
-
-$4\alpha = 8 \Rightarrow \alpha = 2$; $k = 3\alpha^2 = \mathbf{12}$ (roots $2,6$).
+**Solution.** $\mathbf{0\le x\le2}$
 </details>
 
 ---
 
-<a id="q23"></a>
-### Q23
-If $\alpha,\beta$ are roots of $x^2 - 2x - 1 = 0$, find $\alpha^3 + \beta^3$.
+<a id="p12"></a>
+### P12 · Always negative?
 
-<details><summary>💡 Hint (approach)</summary>
+![P12 Always negative?](./assets/cards/p12.webp)
 
-$\alpha^3+\beta^3 = S^3 - 3SP$.
+<details><summary>💡 Hint</summary>
+
+$a<0$ and $D=4-12<0$.
 </details>
 
-<details><summary>✅ Answer & Solution</summary>
+<details><summary>✅ Solution</summary>
 
-$S = 2$, $P = -1$; $8 - 3(2)(-1) = 8 + 6 = \mathbf{14}$.
+![P12 solution](./assets/cards/p12-solution.webp)
 </details>
 
----
+<details><summary>📝 Text version (question and solution)</summary>
 
-<a id="q24"></a>
-### Q24
-Find $k$ if $x^2 - 7x + 10 = 0$ and $x^2 - 10x + k = 0$ have a common root.
+**Question.** For which real $x$ is $-x^2+2x-3<0$?
 
-<details><summary>💡 Hint (approach)</summary>
-
-Roots of the first are $2,5$. Substitute each into the second.
-</details>
-
-<details><summary>✅ Answer & Solution</summary>
-
-$x=2$: $k = 16$; $x=5$: $k = 25$. So $k = \mathbf{16}$ or $\mathbf{25}$.
+**Solution.** **For all real $x$**
 </details>
 
 ---
 
-<a id="q25"></a>
-### Q25
-Find the values of $k$ for which $x^2 + 2(k-1)x + (k+5) = 0$ has real roots.
+<a id="p13"></a>
+### P13 · Reciprocals
 
-<details><summary>💡 Hint (approach)</summary>
+![P13 Reciprocals](./assets/cards/p13.webp)
 
-$D \geq 0$, expand, solve the quadratic inequality in $k$.
+<details><summary>💡 Hint</summary>
+
+$\dfrac sp$.
 </details>
 
-<details><summary>✅ Answer & Solution</summary>
+<details><summary>✅ Solution</summary>
 
-$(k-1)^2 - (k+5) \geq 0 \Rightarrow k^2 - 3k - 4 \geq 0 \Rightarrow (k-4)(k+1)\geq0 \Rightarrow k \leq -1 \text{ or } k \geq 4$.
+![P13 solution](./assets/cards/p13-solution.webp)
 </details>
 
----
+<details><summary>📝 Text version (question and solution)</summary>
 
-## 🔴 Advanced
+**Question.** $\alpha,\beta$ are the roots of $x^2-6x+4=0$. Find $\dfrac1\alpha+\dfrac1\beta$.
 
-<a id="q26"></a>
-### Q26
-Find all $a$ for which both roots of $x^2 - (a-3)x + a = 0$ are positive.
-
-<details><summary>💡 Hint (approach)</summary>
-
-Three conditions: $D \geq 0$, sum $>0$, product $>0$. Intersect them.
-</details>
-
-<details><summary>✅ Answer & Solution</summary>
-
-product $a>0$; sum $(a-3)>0 \Rightarrow a>3$; $D=(a-3)^2-4a\geq0 \Rightarrow (a-1)(a-9)\geq0 \Rightarrow a\leq1$ or $a\geq9$. Intersect with $a>3$: $\mathbf{a \geq 9}$.
+**Solution.** $\mathbf{\dfrac32}$
 </details>
 
 ---
 
-<a id="q27"></a>
-### Q27
-If $\alpha,\beta$ are roots of $x^2 - x - 1 = 0$, find $\alpha^5 + \beta^5$.
+<a id="p14"></a>
+### P14 · Square of the difference
 
-<details><summary>💡 Hint (approach)</summary>
+![P14 Square of the difference](./assets/cards/p14.webp)
 
-Use the recurrence $p_n = S\,p_{n-1} - P\,p_{n-2}$ with $p_0=2$, $p_1=S$.
+<details><summary>💡 Hint</summary>
+
+$s^2-4p$.
 </details>
 
-<details><summary>✅ Answer & Solution</summary>
+<details><summary>✅ Solution</summary>
 
-$S=1,P=-1$: $p_2=3,\ p_3=4,\ p_4=7,\ p_5=\mathbf{11}$. (These are Lucas numbers.)
+![P14 solution](./assets/cards/p14-solution.webp)
 </details>
 
----
+<details><summary>📝 Text version (question and solution)</summary>
 
-<a id="q28"></a>
-### Q28
-Find the range of $y = \dfrac{x^2 - 3x + 4}{x^2 + 3x + 4}$ for real $x$.
+**Question.** $\alpha,\beta$ are the roots of $x^2-7x+10=0$. Find $(\alpha-\beta)^2$.
 
-<details><summary>💡 Hint (approach)</summary>
-
-Cross-multiply, collect as a quadratic in $x$, impose $D \geq 0$ in $y$.
-</details>
-
-<details><summary>✅ Answer & Solution</summary>
-
-$(y-1)x^2 + 3(y+1)x + 4(y-1)=0$; $D\geq0 \Rightarrow 9(y+1)^2 - 16(y-1)^2 \geq 0 \Rightarrow (7-y)(7y-1)\geq0 \Rightarrow \mathbf{y \in [\tfrac17, 7]}$.
+**Solution.** $49-40=\mathbf9$
 </details>
 
 ---
 
-<a id="q29"></a>
-### Q29
-Find the values of $k$ for which $3$ lies between the roots of $x^2 - 2kx + k = 0$.
+<a id="p15"></a>
+### P15 · Two numbers
 
-<details><summary>💡 Hint (approach)</summary>
+![P15 Two numbers](./assets/cards/p15.webp)
 
-Point $t$ lies between the roots ⟺ $a\cdot f(t) < 0$.
+<details><summary>💡 Hint</summary>
+
+$x^2-15x+56=0$.
 </details>
 
-<details><summary>✅ Answer & Solution</summary>
+<details><summary>✅ Solution</summary>
 
-$f(3) = 9 - 6k + k = 9 - 5k$; $a=1>0 \Rightarrow 9 - 5k < 0 \Rightarrow k > \tfrac95$.
+![P15 solution](./assets/cards/p15-solution.webp)
 </details>
 
----
+<details><summary>📝 Text version (question and solution)</summary>
 
-<a id="q30"></a>
-### Q30
-If $x^2 + px + q = 0$ and $x^2 + qx + p = 0$ ($p \neq q$) have a common root, find the relation between $p$ and $q$.
+**Question.** Two numbers have the sum $15$ and the product $56$. Find them.
 
-<details><summary>💡 Hint (approach)</summary>
-
-Subtract the equations to eliminate $x^2$ and find the common root.
-</details>
-
-<details><summary>✅ Answer & Solution</summary>
-
-$(p-q)(x-1)=0 \Rightarrow x=1$; substitute: $1+p+q=0 \Rightarrow p+q = -1$.
+**Solution.** $\mathbf{7,\ 8}$
 </details>
 
 ---
 
-<a id="q31"></a>
-### Q31
-If $\alpha,\beta$ are roots of $x^2 - 3x + 1 = 0$, form the quadratic with roots $\alpha^4,\beta^4$.
+<a id="medium"></a>
+## 🟡 Medium (JEE Main level)
 
-<details><summary>💡 Hint (approach)</summary>
+<a id="p16"></a>
+### P16 · Shifted roots
 
-Climb powers: $\alpha^2+\beta^2 = S^2-2P$, then $\alpha^4+\beta^4 = (\alpha^2+\beta^2)^2 - 2(\alpha\beta)^2$. Product $=(\alpha\beta)^4$.
+![P16 Shifted roots](./assets/cards/p16.webp)
+
+<details><summary>💡 Hint</summary>
+
+Replace $x$ by $x-2$.
 </details>
 
-<details><summary>✅ Answer & Solution</summary>
+<details><summary>✅ Solution</summary>
 
-$S=3,P=1$: $\alpha^2+\beta^2=7$; $\alpha^4+\beta^4 = 49-2 = 47$; product $=1$. $\Rightarrow x^2 - 47x + 1 = 0$.
+![P16 solution](./assets/cards/p16-solution.webp)
 </details>
 
----
+<details><summary>📝 Text version (question and solution)</summary>
 
-<a id="q32"></a>
-### Q32
-If $\alpha,\beta$ are roots of $x^2 - 5x + 4 = 0$, form the quadratic with roots $\dfrac\alpha\beta, \dfrac\beta\alpha$.
+**Question.** Find the equation whose roots are $2$ more than the roots of $x^2-3x+1=0$.
 
-<details><summary>💡 Hint (approach)</summary>
-
-New sum $= \dfrac{\alpha^2+\beta^2}{\alpha\beta}$, new product $=1$. (Roots are $1,4$.)
-</details>
-
-<details><summary>✅ Answer & Solution</summary>
-
-$\alpha^2+\beta^2 = 25-8 = 17$; new sum $= \tfrac{17}{4}$, product $=1$. $\Rightarrow 4x^2 - 17x + 4 = 0$.
+**Solution.** $\mathbf{x^2-7x+11=0}$
 </details>
 
 ---
 
-<a id="q33"></a>
-### Q33
-Find all $a$ for which both roots of $x^2 + 2(a-1)x + (a+5) = 0$ are negative.
+<a id="p17"></a>
+### P17 · Reciprocal roots
 
-<details><summary>💡 Hint (approach)</summary>
+![P17 Reciprocal roots](./assets/cards/p17.webp)
 
-Three conditions: $D\geq0$, sum $<0$, product $>0$.
+<details><summary>💡 Hint</summary>
+
+Read the coefficients backwards.
 </details>
 
-<details><summary>✅ Answer & Solution</summary>
+<details><summary>✅ Solution</summary>
 
-product $a+5>0 \Rightarrow a>-5$; sum $-2(a-1)<0 \Rightarrow a>1$; $D\geq0 \Rightarrow (a-4)(a+1)\geq0 \Rightarrow a\leq-1$ or $a\geq4$. Intersect: $\mathbf{a \geq 4}$.
+![P17 solution](./assets/cards/p17-solution.webp)
 </details>
 
----
+<details><summary>📝 Text version (question and solution)</summary>
 
-<a id="q34"></a>
-### Q34
-Solve $x^2 - 7x + 10 \geq 0$.
+**Question.** Find the equation whose roots are the reciprocals of the roots of $3x^2-5x+7=0$.
 
-<details><summary>💡 Hint (approach)</summary>
-
-Find the roots; with $a>0$ the expression is $\geq 0$ **outside** the roots (and at them).
-</details>
-
-<details><summary>✅ Answer & Solution</summary>
-
-Roots $2,5$; $a>0 \Rightarrow x \leq 2 \text{ or } x \geq 5$.
+**Solution.** $\mathbf{7x^2-5x+3=0}$
 </details>
 
 ---
 
-<a id="q35"></a>
-### Q35
-The roots of $x^2 - bx + c = 0$ are two consecutive **even** integers. Show that $b^2 - 4c = 4$.
+<a id="p18"></a>
+### P18 · One root doubled
 
-<details><summary>💡 Hint (approach)</summary>
+![P18 One root doubled](./assets/cards/p18.webp)
 
-Let the roots be $n$ and $n+2$; express $b,c$ via sum and product, then compute $b^2 - 4c$.
+<details><summary>💡 Hint</summary>
+
+$3r=9$.
 </details>
 
-<details><summary>✅ Answer & Solution</summary>
+<details><summary>✅ Solution</summary>
 
-$b = 2n+2$, $c = n(n+2)$; $b^2 - 4c = (2n+2)^2 - 4n(n+2) = 4n^2+8n+4 - 4n^2-8n = \mathbf{4}$.
+![P18 solution](./assets/cards/p18-solution.webp)
+</details>
+
+<details><summary>📝 Text version (question and solution)</summary>
+
+**Question.** One root of $x^2-9x+k=0$ is twice the other. Find $k$.
+
+**Solution.** $2r^2=\mathbf{18}$
 </details>
 
 ---
 
-**Next:** [Deep Dive →](./04-deep-dive.md)
+<a id="p19"></a>
+### P19 · Fourth powers
+
+![P19 Fourth powers](./assets/cards/p19.webp)
+
+<details><summary>💡 Hint</summary>
+
+First $\alpha^2+\beta^2=7$.
+</details>
+
+<details><summary>✅ Solution</summary>
+
+![P19 solution](./assets/cards/p19-solution.webp)
+</details>
+
+<details><summary>📝 Text version (question and solution)</summary>
+
+**Question.** $\alpha+\beta=3$, $\alpha\beta=1$. Find $\alpha^4+\beta^4$.
+
+**Solution.** $49-2=\mathbf{47}$
+</details>
+
+---
+
+<a id="p20"></a>
+### P20 · Real roots
+
+![P20 Real roots](./assets/cards/p20.webp)
+
+<details><summary>💡 Hint</summary>
+
+$(k-1)^2-(k^2-7)\ge0$.
+</details>
+
+<details><summary>✅ Solution</summary>
+
+![P20 solution](./assets/cards/p20-solution.webp)
+</details>
+
+<details><summary>📝 Text version (question and solution)</summary>
+
+**Question.** For which $k$ has $x^2-2(k-1)x+(k^2-7)=0$ real roots?
+
+**Solution.** $8-2k\ge0$: $\mathbf{k\le4}$
+</details>
+
+---
+
+<a id="p21"></a>
+### P21 · Always above
+
+![P21 Always above](./assets/cards/p21.webp)
+
+<details><summary>💡 Hint</summary>
+
+$a>0$ and $16-4a^2<0$.
+</details>
+
+<details><summary>✅ Solution</summary>
+
+![P21 solution](./assets/cards/p21-solution.webp)
+</details>
+
+<details><summary>📝 Text version (question and solution)</summary>
+
+**Question.** For which $a$ is $ax^2+4x+a>0$ for all real $x$?
+
+**Solution.** $\mathbf{a>2}$
+</details>
+
+---
+
+<a id="p22"></a>
+### P22 · Double inequality
+
+![P22 Double inequality](./assets/cards/p22.webp)
+
+<details><summary>💡 Hint</summary>
+
+$4\le x^2\le9$.
+</details>
+
+<details><summary>✅ Solution</summary>
+
+![P22 solution](./assets/cards/p22-solution.webp)
+</details>
+
+<details><summary>📝 Text version (question and solution)</summary>
+
+**Question.** Solve $1\le x^2-3\le6$.
+
+**Solution.** $\mathbf{[-3,-2]\cup[2,3]}$
+</details>
+
+---
+
+<a id="p23"></a>
+### P23 · Fraction
+
+![P23 Fraction](./assets/cards/p23.webp)
+
+<details><summary>💡 Hint</summary>
+
+Signs different.
+</details>
+
+<details><summary>✅ Solution</summary>
+
+![P23 solution](./assets/cards/p23-solution.webp)
+</details>
+
+<details><summary>📝 Text version (question and solution)</summary>
+
+**Question.** Solve $\dfrac{x-1}{x+3}<0$.
+
+**Solution.** $\mathbf{-3<x<1}$
+</details>
+
+---
+
+<a id="p24"></a>
+### P24 · With a square factor
+
+![P24 With a square factor](./assets/cards/p24.webp)
+
+<details><summary>💡 Hint</summary>
+
+$(x-1)^2\ge0$; do not forget $x=1$.
+</details>
+
+<details><summary>✅ Solution</summary>
+
+![P24 solution](./assets/cards/p24-solution.webp)
+</details>
+
+<details><summary>📝 Text version (question and solution)</summary>
+
+**Question.** Solve $(x-1)^2(x-4)\le0$.
+
+**Solution.** $\mathbf{x\le4}$
+</details>
+
+---
+
+<a id="p25"></a>
+### P25 · Square root
+
+![P25 Square root](./assets/cards/p25.webp)
+
+<details><summary>💡 Hint</summary>
+
+Square, then check.
+</details>
+
+<details><summary>✅ Solution</summary>
+
+![P25 solution](./assets/cards/p25-solution.webp)
+</details>
+
+<details><summary>📝 Text version (question and solution)</summary>
+
+**Question.** Solve $\sqrt{x+7}=x-5$.
+
+**Solution.** $x^2-11x+18=0$: $9$ or $2$. Only $\mathbf9$
+</details>
+
+---
+
+<a id="p26"></a>
+### P26 · Ninths
+
+![P26 Ninths](./assets/cards/p26.webp)
+
+<details><summary>💡 Hint</summary>
+
+$t=3^x$.
+</details>
+
+<details><summary>✅ Solution</summary>
+
+![P26 solution](./assets/cards/p26-solution.webp)
+</details>
+
+<details><summary>📝 Text version (question and solution)</summary>
+
+**Question.** Solve $9^x-4\cdot3^x+3=0$.
+
+**Solution.** $t=1,3$: $\mathbf{x=0,\ 1}$
+</details>
+
+---
+
+<a id="p27"></a>
+### P27 · Cubic relations
+
+![P27 Cubic relations](./assets/cards/p27.webp)
+
+<details><summary>💡 Hint</summary>
+
+Second: $\dfrac{\sum\alpha\beta}{\alpha\beta\gamma}$.
+</details>
+
+<details><summary>✅ Solution</summary>
+
+![P27 solution](./assets/cards/p27-solution.webp)
+</details>
+
+<details><summary>📝 Text version (question and solution)</summary>
+
+**Question.** $\alpha,\beta,\gamma$ are the roots of $2x^3-4x^2+5x-6=0$. Find $\alpha\beta\gamma$ and $\dfrac1\alpha+\dfrac1\beta+\dfrac1\gamma$.
+
+**Solution.** $\mathbf3$ and $\dfrac{5/2}3=\mathbf{\dfrac56}$
+</details>
+
+---
+
+<a id="p28"></a>
+### P28 · Line and parabola
+
+![P28 Line and parabola](./assets/cards/p28.webp)
+
+<details><summary>💡 Hint</summary>
+
+$x^2-2x-3=0$.
+</details>
+
+<details><summary>✅ Solution</summary>
+
+![P28 solution](./assets/cards/p28-solution.webp)
+</details>
+
+<details><summary>📝 Text version (question and solution)</summary>
+
+**Question.** Where does $y=2x+3$ meet $y=x^2$?
+
+**Solution.** $\mathbf{(3,9),\ (-1,1)}$
+</details>
+
+---
+
+<a id="p29"></a>
+### P29 · Tangent line
+
+![P29 Tangent line](./assets/cards/p29.webp)
+
+<details><summary>💡 Hint</summary>
+
+$D=0$ in $x^2-4x-c=0$.
+</details>
+
+<details><summary>✅ Solution</summary>
+
+![P29 solution](./assets/cards/p29-solution.webp)
+</details>
+
+<details><summary>📝 Text version (question and solution)</summary>
+
+**Question.** For which $c$ does $y=4x+c$ touch $y=x^2$?
+
+**Solution.** $\mathbf{c=-4}$
+</details>
+
+---
+
+<a id="p30"></a>
+### P30 · Profit
+
+![P30 Profit](./assets/cards/p30.webp)
+
+<details><summary>💡 Hint</summary>
+
+$p(100-2p)$.
+</details>
+
+<details><summary>✅ Solution</summary>
+
+![P30 solution](./assets/cards/p30-solution.webp)
+</details>
+
+<details><summary>📝 Text version (question and solution)</summary>
+
+**Question.** A shop sells $100-2p$ items at price $p$. Which price gives the largest income?
+
+**Solution.** $\mathbf{p=25}$ (income $1250$)
+</details>
+
+---
+
+<a id="advanced"></a>
+## 🔴 Advanced (JEE Advanced pattern)
+
+<a id="p31"></a>
+### P31 · Between the roots
+
+![P31 Between the roots](./assets/cards/p31.webp)
+
+<details><summary>💡 Hint</summary>
+
+$f(1)<0$.
+</details>
+
+<details><summary>✅ Solution</summary>
+
+![P31 solution](./assets/cards/p31-solution.webp)
+</details>
+
+<details><summary>📝 Text version (question and solution)</summary>
+
+**Question.** *(Numerical)* For which $k$ does $1$ lie strictly between the roots of $x^2-kx+k-3=0$?
+
+**Solution.** $f(1)=-2$ always: **every real $k$**
+</details>
+
+---
+
+<a id="p32"></a>
+### P32 · Both less than two
+
+![P32 Both less than two](./assets/cards/p32.webp)
+
+<details><summary>💡 Hint</summary>
+
+$D\ge0$, vertex $1<2$, $f(2)>0$.
+</details>
+
+<details><summary>✅ Solution</summary>
+
+![P32 solution](./assets/cards/p32-solution.webp)
+</details>
+
+<details><summary>📝 Text version (question and solution)</summary>
+
+**Question.** *(Numerical)* For which $k$ are both roots of $x^2-2x+k=0$ real and less than $2$?
+
+**Solution.** $\mathbf{0<k\le1}$
+</details>
+
+---
+
+<a id="p33"></a>
+### P33 · Range
+
+![P33 Range](./assets/cards/p33.webp)
+
+<details><summary>💡 Hint</summary>
+
+$1+\dfrac x{x^2+1}$.
+</details>
+
+<details><summary>✅ Solution</summary>
+
+![P33 solution](./assets/cards/p33-solution.webp)
+</details>
+
+<details><summary>📝 Text version (question and solution)</summary>
+
+**Question.** *(Numerical)* Find the range of $\dfrac{x^2+x+1}{x^2+1}$.
+
+**Solution.** $\mathbf{\left[\dfrac12,\dfrac32\right]}$
+</details>
+
+---
+
+<a id="p34"></a>
+### P34 · Recursion
+
+![P34 Recursion](./assets/cards/p34.webp)
+
+<details><summary>💡 Hint</summary>
+
+$S_n=S_{n-1}+S_{n-2}$, $S_0=2$, $S_1=1$.
+</details>
+
+<details><summary>✅ Solution</summary>
+
+![P34 solution](./assets/cards/p34-solution.webp)
+</details>
+
+<details><summary>📝 Text version (question and solution)</summary>
+
+**Question.** *(Numerical)* $\alpha,\beta$ are the roots of $x^2-x-1=0$, $S_n=\alpha^n+\beta^n$. Find $S_6$.
+
+**Solution.** $2,1,3,4,7,11,\mathbf{18}$
+</details>
+
+---
+
+<a id="p35"></a>
+### P35 · Which are true?
+
+![P35 Which are true?](./assets/cards/p35.webp)
+
+<details><summary>💡 Hint</summary>
+
+Put in $x=1$.
+</details>
+
+<details><summary>✅ Solution</summary>
+
+![P35 solution](./assets/cards/p35-solution.webp)
+</details>
+
+<details><summary>📝 Text version (question and solution)</summary>
+
+**Question.** *(One or more correct)* $a,b,c$ real, $a\ne0$, $a+b+c=0$. Then for $ax^2+bx+c=0$: (A) $1$ is a root (B) the other root is $\dfrac ca$ (C) the roots are real (D) $D=0$
+
+**Solution.** **A, B, C**. $D=(a-c)^2$ is $0$ only for $a=c$.
+</details>
+
+---
+
+<a id="p36"></a>
+### P36 · Matching: graphs
+
+![P36 Matching: graphs](./assets/cards/p36.webp)
+
+<details><summary>💡 Hint</summary>
+
+Sign of $a$ and of $D$.
+</details>
+
+<details><summary>✅ Solution</summary>
+
+![P36 solution](./assets/cards/p36-solution.webp)
+</details>
+
+<details><summary>📝 Text version (question and solution)</summary>
+
+**Question.** *(Matching)* Match (P) $x^2-4x+4$ (Q) $x^2+1$ (R) $-x^2+x+2$ (S) $-x^2-1$ — with (1) never above or on the axis (2) touches the axis (3) crosses twice (4) always above the axis.
+
+**Solution.** **P→2, Q→4, R→3, S→1**
+</details>
+
+---
+
+<a id="p37"></a>
+### P37 · Modulus
+
+![P37 Modulus](./assets/cards/p37.webp)
+
+<details><summary>💡 Hint</summary>
+
+$x\ge0$. Two cases.
+</details>
+
+<details><summary>✅ Solution</summary>
+
+![P37 solution](./assets/cards/p37-solution.webp)
+</details>
+
+<details><summary>📝 Text version (question and solution)</summary>
+
+**Question.** *(Numerical)* Solve $|x^2-4|=3x$.
+
+**Solution.** $x^2-3x-4=0$: $4$. $x^2+3x-4=0$: $1$. $\mathbf{x=1,\ 4}$
+</details>
+
+---
+
+<a id="p38"></a>
+### P38 · Infinite fraction
+
+![P38 Infinite fraction](./assets/cards/p38.webp)
+
+<details><summary>💡 Hint</summary>
+
+$x=2+\dfrac1x$.
+</details>
+
+<details><summary>✅ Solution</summary>
+
+![P38 solution](./assets/cards/p38-solution.webp)
+</details>
+
+<details><summary>📝 Text version (question and solution)</summary>
+
+**Question.** *(Numerical)* Find $x=2+\dfrac1{2+\dfrac1{2+\cdots}}$.
+
+**Solution.** $\mathbf{1+\sqrt2}$
+</details>
+
+---
+
+<a id="p39"></a>
+### P39 · Sum of reciprocals
+
+![P39 Sum of reciprocals](./assets/cards/p39.webp)
+
+<details><summary>💡 Hint</summary>
+
+$(\sqrt x-\frac4{\sqrt x})^2\ge0$.
+</details>
+
+<details><summary>✅ Solution</summary>
+
+![P39 solution](./assets/cards/p39-solution.webp)
+</details>
+
+<details><summary>📝 Text version (question and solution)</summary>
+
+**Question.** *(Numerical)* $x>0$. Find the least value of $x+\dfrac{16}x$.
+
+**Solution.** $\mathbf8$ at $x=4$
+</details>
+
+---
+
+<a id="p40"></a>
+### P40 · Product of four
+
+![P40 Product of four](./assets/cards/p40.webp)
+
+<details><summary>💡 Hint</summary>
+
+$t=x^2+5x$: $(t+4)(t+6)=24$.
+</details>
+
+<details><summary>✅ Solution</summary>
+
+![P40 solution](./assets/cards/p40-solution.webp)
+</details>
+
+<details><summary>📝 Text version (question and solution)</summary>
+
+**Question.** *(Numerical)* Solve $(x+1)(x+2)(x+3)(x+4)=24$ for real $x$.
+
+**Solution.** $t=0$ or $-10$ (not real $x$): $\mathbf{0,\ -5}$
+</details>
+
+---
+
+<a id="p41"></a>
+### P41 · Integer roots
+
+![P41 Integer roots](./assets/cards/p41.webp)
+
+<details><summary>💡 Hint</summary>
+
+$(\alpha+1)(\beta+1)=8$.
+</details>
+
+<details><summary>✅ Solution</summary>
+
+![P41 solution](./assets/cards/p41-solution.webp)
+</details>
+
+<details><summary>📝 Text version (question and solution)</summary>
+
+**Question.** *(Numerical)* $x^2+px+p+7=0$ has integer roots. Find the largest integer $p$.
+
+**Solution.** $\alpha+\beta=-p$; $(-9,-2)$: $\mathbf{p=11}$
+</details>
+
+---
+
+<a id="p42"></a>
+### P42 · Two parameters
+
+![P42 Two parameters](./assets/cards/p42.webp)
+
+<details><summary>💡 Hint</summary>
+
+Difference $1$.
+</details>
+
+<details><summary>✅ Solution</summary>
+
+![P42 solution](./assets/cards/p42-solution.webp)
+</details>
+
+<details><summary>📝 Text version (question and solution)</summary>
+
+**Question.** *(Numerical)* $x^2-ax+b=0$ has roots that are consecutive integers. Find $a^2-4b$.
+
+**Solution.** $(\alpha-\beta)^2=\mathbf1$
+</details>
+
+---
+
+<a id="p43"></a>
+### P43 · Both conditions
+
+![P43 Both conditions](./assets/cards/p43.webp)
+
+<details><summary>💡 Hint</summary>
+
+$3<x<7$; $x\le4$ or $x\ge5$.
+</details>
+
+<details><summary>✅ Solution</summary>
+
+![P43 solution](./assets/cards/p43-solution.webp)
+</details>
+
+<details><summary>📝 Text version (question and solution)</summary>
+
+**Question.** *(Numerical)* For how many integers $x$ is $x^2-10x+21<0$ and $x^2-9x+20\ge0$?
+
+**Solution.** $4,5,6$: $\mathbf3$
+</details>
+
+---
+
+<a id="p44"></a>
+### P44 · Least value in an interval
+
+![P44 Least value in an interval](./assets/cards/p44.webp)
+
+<details><summary>💡 Hint</summary>
+
+Vertex at $2$; compare the ends.
+</details>
+
+<details><summary>✅ Solution</summary>
+
+![P44 solution](./assets/cards/p44-solution.webp)
+</details>
+
+<details><summary>📝 Text version (question and solution)</summary>
+
+**Question.** *(Numerical)* Find the least and the greatest value of $x^2-4x+7$ for $0\le x\le3$.
+
+**Solution.** $\mathbf3$ at $x=2$; $\mathbf7$ at $x=0$
+</details>
+
+---
+
+<a id="p45"></a>
+### P45 · A ball on the Moon
+
+![P45 A ball on the Moon](./assets/cards/p45.webp)
+
+<details><summary>💡 Hint</summary>
+
+Vertex and roots.
+</details>
+
+<details><summary>✅ Solution</summary>
+
+![P45 solution](./assets/cards/p45-solution.webp)
+</details>
+
+<details><summary>📝 Text version (question and solution)</summary>
+
+**Question.** *(Numerical)* On the Moon a ball has the height $h=8t-0.8t^2$ metres after $t$ seconds. How high does it go and when does it land?
+
+**Solution.** $\mathbf{20\ m}$ at $5$ s; lands after $\mathbf{10\ s}$
+</details>
+
+---
+
+<a id="log"></a>
+## 🗒️ How to log your attempts
+
+| Date | Problems attempted | First-try correct | Needed hint | Revisit |
+|---|---|---|---|---|
+| | | | | |
+
+> [!TIP]
+> Any problem you got wrong, copy into **[⭐ JEE Questions by Me](./02-solved-numericals.md#jee-questions-by-me)**
+> and I'll write out the full strategy + solution so you master that exact type.
+
+---
+
+**Next:** [Deep Dive →](./04-deep-dive.md) · [Formula Sheet →](./05-formula-recap.md)
