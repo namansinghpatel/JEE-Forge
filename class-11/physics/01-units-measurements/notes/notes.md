@@ -2,25 +2,15 @@
 
 Your personal workspace for this chapter. Drop class notes, doubts, and solved coaching problems here.
 
-## 📂 What's in this chapter
+## 🎯 Quick summary
 
-| File | Purpose |
-|---|---|
-| [`../01-concepts.md`](../01-concepts.md) | Full theory — quantities & SI units, dimensions, homogeneity, significant figures, errors + Advanced cluster (dimensional method, order of magnitude, precision/accuracy) |
-| [`../02-solved-numericals.md`](../02-solved-numericals.md) | 35 worked examples (10 Basic / 15 Medium / 10 Advanced) |
-| [`../03-practice.md`](../03-practice.md) | 35 practice problems with hints + collapsible solutions |
-| [`../04-deep-dive.md`](../04-deep-dive.md) | Power-law method, conversion, why error rules work, sig-fig discipline, dimensional-analysis limits |
-| [`../05-formula-recap.md`](../05-formula-recap.md) | One-page revision sheet |
-| [`../flash.html`](../flash.html) | Printable flash cards (open in a browser) |
+1. A measurement is a **number × a unit**. Bigger unit, smaller number.
+2. Every term of an equation has the **same dimensions**. This checks an equation, but does not prove it.
+3. For × and ÷ count **significant figures**. For + and − count **decimal places**.
+4. **Absolute** errors add for sums. **Relative** errors (× power) add for products.
+5. Vernier: main scale + n × least count. Then subtract the zero error **with its sign**.
 
-## 📄 Google Drive source material
-
-Filed in [`scans/`](./scans/):
-
-- **`Units_And_Measurements.jpg`** — "Fundamental & Derived Quantities" revision poster (16 panels)
-- **`Units_And_Dimensions_Formula.jpg`** — "Unit & Dimension" master-formula sheet (10 mechanics quantities with dimensions)
-- **`Units_And_Dimensions_50Points.jpg`** — 50-point rapid revision sheet
-- **`class_11_phy_ch01_units-and-measurements.pdf`** — the full chapter notes PDF
+Full theory: [Concepts](../01-concepts.md) · one page: [Formula Sheet](../05-formula-recap.md) · coaching notes and their mistakes: [README](./README.md)
 
 ## ✍️ My notes
 

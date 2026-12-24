@@ -1,245 +1,441 @@
 # Units & Measurements — Concepts
 
-> **Class 11 · Physics · Chapter 1** — Units and Measurements (physical quantities, SI units, dimensions, errors, significant figures)
-> **Prerequisites:** basic arithmetic, powers of ten, elementary algebra
-> **JEE weightage:** Moderate but foundational — 1–2 direct questions in Main (dimensional formulae, error propagation, significant figures) and the bedrock skill set — dimensional analysis — that every later chapter relies on.
+> **Class 11 · Physics · Chapter 1** — units, dimensions, significant figures, errors, measuring instruments
+> **Prerequisites:** powers of ten, simple algebra. A little differentiation for Section 12
+> **JEE weightage:** Moderate, but the marks are easy. Dimensions, errors and vernier or screw gauge readings are asked often.
 
-<!-- RENDERING: inside math use \cdot (not ·), \to (not →), \sum, \frac, \geq/\leq, \pm, \times. Concept map is an SVG. -->
-
----
+> 🖨️ **Print it in colour:** [concepts.pdf](./assets/concepts.pdf)
 
 ## 📑 Index
 
-1. [Physical quantities, units and the SI system](#1-quantities)
-2. [Fundamental and derived quantities](#2-fundamental)
-3. [Dimensions and dimensional formulae](#3-dimensions)
-4. [The principle of homogeneity and dimensional analysis](#4-homogeneity)
+1. [Physical quantities and units](#1-quantities)
+2. [Base and derived quantities](#2-fundamental)
+3. [Dimensions](#3-dimensions)
+4. [Homogeneity: checking an equation](#4-homogeneity)
 5. [Significant figures and rounding](#5-sigfig)
 6. [Errors in measurement](#6-errors)
-7. [Propagation (combination) of errors](#7-propagation)
+7. [Combining errors](#7-propagation)
 
 **Advanced (JEE Main & Advanced depth):**
 
-8. [Finding relations by the dimensional method (and its limits)](#8-method)
-9. [Order of magnitude, scientific notation and estimation](#9-order)
-10. [Precision vs accuracy, least count and instrument errors](#10-precision)
+8. [Deriving a formula from dimensions](#8-method)
+9. [Order of magnitude and estimation](#9-order)
+10. [Accuracy, precision and least count](#10-precision)
+11. [Vernier callipers and screw gauge](#11-instruments)
+12. [Combining errors, advanced](#12-errors-advanced)
+13. [🔭 Go deeper: which problem trains which idea](#13-go-deeper)
 
-Related: [Solved Numericals](./02-solved-numericals.md) · [Practice Range](./03-practice.md) · [Deep Dive](./04-deep-dive.md) · [Formula Recap](./05-formula-recap.md)
+Related: [Solved Numericals](./02-solved-numericals.md) · [Practice Range](./03-practice.md) · [Deep Dive](./04-deep-dive.md) · [Formula Sheet](./05-formula-recap.md)
 
 ---
 
 ## 🗺️ Concept map
 
-![Units & Measurements concept map](./assets/concept-map.svg)
+![Units and Measurements concept map](./assets/cards/c0.webp)
 
 ---
 
 <a id="1-quantities"></a>
-## 1. Physical quantities, units and the SI system
+## 1. Physical quantities and units
 
-A **physical quantity** is anything that can be measured. Every measurement is
+![1. Physical quantities and units](./assets/cards/c1.webp)
 
-$$\text{Physical quantity} = \text{(numerical value)} \times \text{(unit)}.$$
+<details><summary>📝 Text version (copy / search, clickable links)</summary>
 
-The same quantity in a smaller unit has a proportionally larger number: $n_1 u_1 = n_2 u_2$ (so $n \propto 1/u$).
+A **physical quantity** is anything that can be measured. The result is a number **times** a unit:
+$$\boxed{Q = n \times u}$$
 
-The **SI system** (Système International) uses **seven base units**, listed in §2. Units are written in lower case
-(metre, kilogram) but their symbols after a person's name are capitalised (N, Pa, J).
+The quantity itself does not change when you change the unit, so
+$$n_1u_1 = n_2u_2$$
+
+**Bigger unit, smaller number.** A $2$ m table is $200$ cm long.
+
+**Writing units correctly**
+
+- Unit names start with a small letter: newton, joule, kelvin.
+- Symbols of units named after a person are capital: N, J, K, Pa. Others are small: m, kg, s.
+- Symbols have no plural and no full stop: $5$ kg, not $5$ kgs.
 
 > [!TIP]
-> The relation $n_1 u_1 = n_2 u_2$ is the engine of **unit conversion**: a bigger unit ⟹ a smaller number.
-> Always carry units through a calculation — they are your first check that an answer makes sense.
+> Carry the units through every calculation and cancel them like numbers. If the final unit is wrong, the answer is wrong.
+
+</details>
 
 ---
 
 <a id="2-fundamental"></a>
-## 2. Fundamental and derived quantities
+## 2. Base and derived quantities
 
-**Fundamental (base) quantities** are independent — they don't depend on others. There are **seven**:
+![2. Base and derived quantities](./assets/cards/c2.webp)
+
+<details><summary>📝 Text version (copy / search, clickable links)</summary>
+
+The SI system has **seven base quantities**. All the others are built from them.
 
 | Quantity | SI unit | Symbol | Dimension |
 |---|---|---|---|
-| Length | metre | m | $[\text{L}]$ |
-| Mass | kilogram | kg | $[\text{M}]$ |
-| Time | second | s | $[\text{T}]$ |
-| Electric current | ampere | A | $[\text{I}]$ (or $[\text{A}]$) |
-| Temperature | kelvin | K | $[\Theta\,/\,\text{K}]$ |
-| Amount of substance | mole | mol | $[\text{N}]$ |
-| Luminous intensity | candela | cd | $[\text{J}]$ (or $[\text{cd}]$) |
+| Length | metre | m | L |
+| Mass | kilogram | kg | M |
+| Time | second | s | T |
+| Electric current | ampere | A | A (or I) |
+| Temperature | kelvin | K | K (or Θ) |
+| Amount of substance | mole | mol | mol (or N) |
+| Luminous intensity | candela | cd | cd (or J) |
 
-**Derived quantities** are built from these by multiplication/division (area $= \text{L}^2$, speed $= \text{L/T}$, force $= \text{MLT}^{-2}$).
+**Derived** quantities use products and ratios: $1\ \mathrm N = 1\ \mathrm{kg\ m/s^2}$, $1\ \mathrm J = 1\ \mathrm{N\ m}$, $1\ \mathrm W = 1\ \mathrm{J/s}$, $1\ \mathrm{Pa} = 1\ \mathrm{N/m^2}$.
 
-> [!IMPORTANT]
-> Memorise the **seven base quantities** — mnemonic "**L**il **M**e **T**ime **I** **T**ook **S**ome **C**offee"
-> (Length, Mass, Time, Current, Temperature, Substance-amount, Candela/luminous intensity). Everything else in
-> physics is a **derived** quantity expressed in terms of these.
+**Prefixes**
+
+| tera | giga | mega | kilo | centi | milli | micro | nano | pico | femto |
+|---|---|---|---|---|---|---|---|---|---|
+| $10^{12}$ | $10^9$ | $10^6$ | $10^3$ | $10^{-2}$ | $10^{-3}$ | $10^{-6}$ | $10^{-9}$ | $10^{-12}$ | $10^{-15}$ |
+
+**Special lengths:** 1 fermi $= 10^{-15}$ m, 1 Å $= 10^{-10}$ m, 1 astronomical unit $= 1.496\times10^{11}$ m, 1 light year $= 9.46\times10^{15}$ m, 1 parsec $= 3.09\times10^{16}$ m.
+
+> [!WARNING]
+> A light year is a **distance**. And a power applies to the prefix too: $1\ \mathrm{cm^3} = (10^{-2}\ \mathrm m)^3 = 10^{-6}\ \mathrm{m^3}$.
+
+> [!NOTE]
+> Plane angle (radian) and solid angle (steradian) have units but **no dimensions**.
+
+</details>
 
 ---
 
 <a id="3-dimensions"></a>
-## 3. Dimensions and dimensional formulae
+## 3. Dimensions
 
-The **dimensions** of a quantity are the powers to which the base quantities are raised to represent it. The
-**dimensional formula** writes this explicitly:
+![3. Dimensions](./assets/cards/c3.webp)
 
-$$[\text{Force}] = [\text{M}^1\text{L}^1\text{T}^{-2}], \qquad [\text{Energy}] = [\text{M}^1\text{L}^2\text{T}^{-2}], \qquad [\text{Pressure}] = [\text{M}^1\text{L}^{-1}\text{T}^{-2}].$$
+<details><summary>📝 Text version (copy / search, clickable links)</summary>
 
-Dimensions can be positive, negative or zero — but **never fractional for base combinations of whole-number
-powers** (a dimensionless quantity like strain has all powers zero).
+The **dimensions** of a quantity are the powers of the base quantities in it. Find them from a **defining formula**, not from memory:
+$$[\text{Force}] = [\text{mass}]\times[\text{acceleration}] = [\mathrm{MLT^{-2}}]$$
 
-> [!TIP]
-> Build any dimensional formula from a **defining equation**: e.g. from $F = ma$, $[F] = [\text{M}][\text{LT}^{-2}] = [\text{MLT}^{-2}]$;
-> from $P = F/A$, $[P] = [\text{MLT}^{-2}]/[\text{L}^2] = [\text{ML}^{-1}\text{T}^{-2}]$. Learn to *derive* rather than
-> memorise all of them.
+| Quantity | Formula used | Dimensions |
+|---|---|---|
+| Work, energy, torque | $Fs$ | $[\mathrm{ML^2T^{-2}}]$ |
+| Power | $W/t$ | $[\mathrm{ML^2T^{-3}}]$ |
+| Pressure, stress, energy density | $F/A$ | $[\mathrm{ML^{-1}T^{-2}}]$ |
+| Momentum, impulse | $mv$ | $[\mathrm{MLT^{-1}}]$ |
+| Surface tension, spring constant | $F/\ell$ | $[\mathrm{MT^{-2}}]$ |
+| Viscosity | $F/(6\pi rv)$ | $[\mathrm{ML^{-1}T^{-1}}]$ |
+| Gravitational constant | $Fr^2/m^2$ | $[\mathrm{M^{-1}L^3T^{-2}}]$ |
+| Planck's constant, angular momentum | $E/\nu$ | $[\mathrm{ML^2T^{-1}}]$ |
+| Charge | $It$ | $[\mathrm{AT}]$ |
+
+**Dimensionless:** angle, strain, refractive index, coefficient of friction, relative density, every pure number.
+
+> [!IMPORTANT]
+> Same dimensions do **not** mean the same quantity. Torque and energy match, but they are different things.
+
+> [!NOTE]
+> A power can be positive, negative, zero or even a fraction. In $F = a\sqrt x$ the constant $a$ has dimensions $[\mathrm{ML^{1/2}T^{-2}}]$.
+
+</details>
 
 ---
 
 <a id="4-homogeneity"></a>
-## 4. The principle of homogeneity and dimensional analysis
+## 4. Homogeneity: checking an equation
 
-**Principle of homogeneity:** every term in a valid physical equation must have the **same dimensions** — you can
-only add or equate quantities of like dimensions.
+![4. Homogeneity: checking an equation](./assets/cards/c4.webp)
 
-Uses of dimensional analysis:
-1. **Check correctness** of an equation (both sides same dimensions).
-2. **Convert units** between systems.
-3. **Derive relations** between quantities (§8).
+<details><summary>📝 Text version (copy / search, clickable links)</summary>
 
-> [!IMPORTANT]
-> Homogeneity is the single most useful idea in this chapter: if the dimensions of the two sides of an equation
-> don't match, the equation is **wrong**. Note the converse fails — a dimensionally consistent equation can still
-> be wrong (a missing dimensionless constant, or a wrong numerical factor).
+Only like quantities can be added, subtracted or equated. So:
+
+- **Every term** in an equation has the same dimensions.
+- The inside of $\sin$, $\cos$, $e^x$ and $\ln$ is a **pure number**, and so is their value.
+
+**Example.** In $y = a\sin(\omega t-kx)$: $\thickspace [a] = [y] = [\mathrm L]$, $\thickspace [\omega] = [\mathrm{T^{-1}}]$, $\thickspace [k] = [\mathrm{L^{-1}}]$.
+
+**What it can and cannot do**
+
+| Dimensions do not match | Dimensions match |
+|---|---|
+| the equation is **certainly wrong** | the equation **may be** right |
+
+> [!WARNING]
+> "Dimensionally correct" is not "correct". $s = ut+5at^2$ passes the test but is wrong. Numbers and signs are invisible to dimensions.
+
+> [!TIP]
+> Constants in a strange formula: start with the term that is **added** to something you know. In $\left(P+\dfrac{a}{V^2}\right)(V-b)$, first $b$ is a volume, then $\dfrac{a}{V^2}$ is a pressure.
+
+</details>
 
 ---
 
 <a id="5-sigfig"></a>
 ## 5. Significant figures and rounding
 
-**Significant figures** are the reliably known digits in a measurement plus one estimated digit.
+![5. Significant figures and rounding](./assets/cards/c5.webp)
 
-**Rules:**
-- All non-zero digits are significant.
-- Zeros **between** non-zero digits are significant (205 → 3 s.f.).
-- **Leading** zeros are **not** significant (0.0034 → 2 s.f.).
-- **Trailing** zeros after a decimal point **are** significant (2.300 → 4 s.f.).
+<details><summary>📝 Text version (copy / search, clickable links)</summary>
 
-**Rounding:** if the digit dropped is $\ge 5$, round up; if $< 5$, keep the same.
+Significant figures are all the digits known for certain **plus the first uncertain one**.
 
-**In calculations:**
-- **Multiplication/division:** the result keeps the **fewest significant figures** of any factor.
-- **Addition/subtraction:** the result keeps the **fewest decimal places**.
+- All non-zero digits count.
+- Zeros **between** them count: $1008$ has four.
+- Zeros **in front** never count: $0.0034$ has two.
+- Zeros **at the end** count if there is a decimal point: $2.300$ has four.
+- Zeros at the end **without** a decimal point ($1200$) are doubtful. Write $1.20\times10^3$ to show three.
+- Exact numbers (the $2$ in $2\pi r$, a count of $20$ swings) have no limit.
 
-> [!IMPORTANT]
-> Significant-figure rules differ for (×, ÷) vs (+, −): **count s.f.** for products/quotients, but **count decimal
-> places** for sums/differences. Round only at the **final** step to avoid accumulating rounding error.
+**In calculations**
+
+| Operation | Keep |
+|---|---|
+| $\times$ or $\div$ | the fewest **significant figures** |
+| $+$ or $-$ | the fewest **decimal places** |
+
+**Rounding.** Next digit below $5$: leave it. Above $5$: raise. **Exactly $5$** (nothing after it): make the last kept digit **even**. So $1.745 \to 1.74$ and $1.735 \to 1.74$.
+
+> [!WARNING]
+> Changing the unit never changes the significant figures: $4.75$ m $= 475$ cm $= 0.00475$ km, always three.
+
+> [!TIP]
+> Keep one extra digit in the middle steps. Round only **once**, at the end.
+
+</details>
 
 ---
 
 <a id="6-errors"></a>
 ## 6. Errors in measurement
 
-No measurement is exact. For a measured value $x_m$ with true value $x_t$ (or mean value $\bar{x}$):
+![6. Errors in measurement](./assets/cards/c6.webp)
 
-| Error | Definition |
-|---|---|
-| **Absolute error** | $\Delta x = \lvert x_m - \bar{x}\rvert$ |
-| **Mean absolute error** | $\overline{\Delta x} = \dfrac{1}{n}\sum \lvert\Delta x_i\rvert$ |
-| **Relative (fractional) error** | $\dfrac{\overline{\Delta x}}{\bar{x}}$ |
-| **Percentage error** | $\dfrac{\overline{\Delta x}}{\bar{x}} \times 100\%$ |
+<details><summary>📝 Text version (copy / search, clickable links)</summary>
 
-Errors are of two broad kinds: **systematic** (consistent bias — instrument zero error, etc.) and **random**
-(scatter, reduced by averaging many readings).
+| Kind | Behaviour | Cure |
+|---|---|---|
+| **Systematic** | always in one direction: zero error, wrong calibration, a habit of the observer | find the cause and correct it |
+| **Random** | up or down by chance | take many readings and average |
+| **Least-count** | limited by the smallest division | use a finer instrument |
 
-> [!TIP]
-> **Relative error is dimensionless** and is what you combine in formulas (§7). Taking the **mean of many
-> readings** reduces random error; it does **not** remove systematic error — for that you must correct the
-> instrument (e.g. subtract a zero error).
+**From $n$ readings:**
+
+- Mean: $\bar a = \dfrac{a_1+a_2+\cdots+a_n}{n}$, taken as the best value.
+- Absolute error of each reading: $|\Delta a_i| = |a_i-\bar a|$.
+- Mean absolute error: $\Delta a = \dfrac{|\Delta a_1|+\cdots+|\Delta a_n|}{n}$.
+- Relative error: $\dfrac{\Delta a}{\bar a}$. Percentage error: $\dfrac{\Delta a}{\bar a}\times100$.
+
+Write the result as $\bar a\pm\Delta a$.
+
+> [!IMPORTANT]
+> Averaging does **not** remove a systematic error. A hundred readings on a scale with a zero error are all wrong by the same amount.
+
+> [!NOTE]
+> The error usually has one significant figure. Round the value to the **same decimal place**: $(1.99\pm0.01)$ s, not $(1.9875\pm0.01)$ s.
+
+</details>
 
 ---
 
 <a id="7-propagation"></a>
-## 7. Propagation (combination) of errors
+## 7. Combining errors
 
-When measured quantities are combined, their errors combine too. For $Z$ formed from $A, B$:
+![7. Combining errors](./assets/cards/c7.webp)
 
-| Operation | Rule for the error |
+<details><summary>📝 Text version (copy / search, clickable links)</summary>
+
+| Result | Rule |
 |---|---|
-| $Z = A + B$ or $Z = A - B$ | **absolute** errors add: $\Delta Z = \Delta A + \Delta B$ |
-| $Z = AB$ or $Z = A/B$ | **relative** errors add: $\dfrac{\Delta Z}{Z} = \dfrac{\Delta A}{A} + \dfrac{\Delta B}{B}$ |
+| $Z = A+B$ or $A-B$ | **absolute** errors add: $\Delta Z = \Delta A+\Delta B$ |
+| $Z = AB$ or $\dfrac AB$ | **relative** errors add: $\dfrac{\Delta Z}{Z} = \dfrac{\Delta A}{A}+\dfrac{\Delta B}{B}$ |
 | $Z = A^n$ | $\dfrac{\Delta Z}{Z} = \lvert n\rvert\dfrac{\Delta A}{A}$ |
-| $Z = \dfrac{A^p B^q}{C^r}$ | $\dfrac{\Delta Z}{Z} = p\dfrac{\Delta A}{A} + q\dfrac{\Delta B}{B} + r\dfrac{\Delta C}{C}$ |
 
-> [!IMPORTANT]
-> The master rule: for **sums/differences add absolute errors**, for **products/quotients/powers add relative
-> errors (weighted by the power)**. Always take the **magnitude** of the exponents — errors never cancel, they
-> accumulate (worst-case). This is the most heavily tested idea in the chapter.
+All together:
+$$\boxed{Z = \frac{A^pB^q}{C^r} \ \Rightarrow\ \frac{\Delta Z}{Z} = p\frac{\Delta A}{A}+q\frac{\Delta B}{B}+r\frac{\Delta C}{C}}$$
+
+- Errors **always add**, also for $-$ and $\div$. We want the worst case.
+- Pure numbers such as $4\pi$ or $\tfrac12$ add no error.
+
+> [!WARNING]
+> A difference of two nearly equal quantities is dangerous. $(5.0\pm0.1)-(4.8\pm0.1) = 0.2\pm0.2$, an error of $100\%$.
+
+> [!TIP]
+> The quantity with the **highest power** needs the best measurement. In $g = \dfrac{4\pi^2\ell}{T^2}$, that is the time.
+
+</details>
 
 ---
 
-<!-- ===== ADVANCED CLUSTER (required on every chapter) ===== -->
-
 <a id="8-method"></a>
-## 8. Finding relations by the dimensional method (and its limits)
+## 8. Deriving a formula from dimensions
 
-To find how a quantity $Q$ depends on others, assume a **power-law** $Q = k\,a^x b^y c^z$ (with $k$ a
-dimensionless constant), write both sides dimensionally, and **equate the powers** of M, L, T to solve for
-$x, y, z$.
+![8. Deriving a formula from dimensions](./assets/cards/c8.webp)
 
-**Example — period of a simple pendulum:** assume $T = k\,\ell^a g^b m^c$. Matching dimensions gives
-$a = \tfrac12$, $b = -\tfrac12$, $c = 0$, so $T \propto \sqrt{\ell/g}$ (the constant $k = 2\pi$ is *not* found by
-this method).
+<details><summary>📝 Text version (copy / search, clickable links)</summary>
 
-**Limitations:**
-1. The dimensionless constant $k$ cannot be found.
-2. It can't handle relations with $+$ (sums of terms) or with trig/exponential/log functions.
-3. It fails if a quantity depends on more variables than there are base dimensions to equate.
+1. Decide what $Q$ depends on: $a$, $b$, $c$.
+2. Write $Q = k\ a^xb^yc^z$, where $k$ is a pure number.
+3. Put in the dimensions. Match the powers of M, L and T.
+4. Solve for $x$, $y$, $z$.
 
-> [!IMPORTANT]
-> The dimensional method **gives the form** of a law (the exponents) but never the **numerical constant** or any
-> dimensionless function. Set up one equation per base dimension (M, L, T) and solve the linear system for the
-> exponents — a classic JEE Main question type.
+**Example: speed of a wave on a string**, tension $F$, mass per length $\mu$:
+$$[\mathrm{LT^{-1}}] = [\mathrm{MLT^{-2}}]^x[\mathrm{ML^{-1}}]^y$$
+
+T: $-2x = -1$. M: $x+y = 0$. So $v = k\sqrt{\dfrac F\mu}$.
+
+**Limits of the method**
+
+- It cannot find the number $k$.
+- It cannot give a **sum** such as $ut+\tfrac12at^2$, or a $\sin$, $e^x$ or $\ln$.
+- With M, L, T there are only **three equations**. More than three unknown powers cannot be fixed, unless you know that some quantities come together, like pressure drop per length.
+- It cannot tell whether you chose the right quantities.
+
+> [!TIP]
+> Even without $k$ you can find **ratios**. If $T\propto r^{3/2}$, an orbit $4$ times as large takes $8$ times as long.
+
+</details>
 
 ---
 
 <a id="9-order"></a>
-## 9. Order of magnitude, scientific notation and estimation
+## 9. Order of magnitude and estimation
 
-**Scientific notation:** write a number as $N \times 10^n$ with $1 \le N < 10$. The **order of magnitude** is the
-power $10^n$ after rounding $N$ (round $N$ to the nearest power of ten: if $N \ge \sqrt{10} \approx 3.16$ round
-the exponent up).
+![9. Order of magnitude and estimation](./assets/cards/c9.webp)
 
-This supports **Fermi estimation** — getting an answer to the nearest power of ten with minimal data.
+<details><summary>📝 Text version (copy / search, clickable links)</summary>
+
+Write the number as $a\times10^b$ with $1\le a<10$. This is **scientific notation**.
+
+**Order of magnitude (NCERT rule):** if $a\le5$, it is $b$. If $a>5$, it is $b+1$.
+
+- Diameter of the Earth $1.28\times10^7$ m: order $7$.
+- $8.2\times10^3$: order $4$.
+
+> [!NOTE]
+> Some books switch at $\sqrt{10} = 3.16$ instead of $5$. Then $4\times10^8$ would have order $9$. Follow NCERT unless the question says otherwise.
+
+**Estimating.** Break the question into things you can guess, and round each to one digit.
+
+*How many times does a heart beat in a life?* About $70$ per minute $\times\ 5\times10^5$ minutes in a year $\times\ 70$ years $\approx 2.5\times10^9$.
 
 > [!TIP]
-> Order of magnitude strips a quantity to its power of ten — the fast way to compare very large/small numbers
-> ($10^{-10}$ m atom vs $10^{21}$ m galaxy). Keeping numbers in scientific notation also makes significant-figure
-> tracking trivial (the digits in $N$ are exactly the significant ones).
+> Use this as a check. If a car's kinetic energy comes out as $10^{12}$ J, look for the mistake.
+
+</details>
 
 ---
 
 <a id="10-precision"></a>
-## 10. Precision vs accuracy, least count and instrument errors
+## 10. Accuracy, precision and least count
 
-- **Accuracy** = closeness to the *true* value; **precision** = closeness of repeated readings to *each other*. A
-  measurement can be precise but inaccurate (consistent but biased).
-- **Least count (LC)** = the smallest value an instrument can read (e.g. vernier calliper LC $= 0.01$ cm). The
-  **least-count error** is of the order of one least count and sets the limit of precision.
-- **Zero error** (a systematic instrument error) must be **subtracted** from every reading.
+![10. Accuracy, precision and least count](./assets/cards/c10.webp)
+
+<details><summary>📝 Text version (copy / search, clickable links)</summary>
+
+- **Accuracy:** how close the result is to the **true value**. Spoiled by systematic errors.
+- **Precision:** how close repeated readings are to **each other**, and how fine the instrument is. Spoiled by random errors and a large least count.
+
+A result can be precise but not accurate. If the true length is $3.68$ cm, a reading of $3.5$ cm is more accurate than $3.38$ cm, although $3.38$ is more precise.
+
+**Least count** is the smallest value an instrument can read. The uncertainty of one reading is of that size.
+
+> [!IMPORTANT]
+> More decimal places mean more precision. They say nothing about accuracy.
+
+> [!TIP]
+> Measure many together. The thickness of $100$ sheets, or the time of $20$ swings, divides the least-count error by $100$ or $20$.
+
+</details>
+
+---
+
+<a id="11-instruments"></a>
+## 11. Vernier callipers and screw gauge
+
+![11. Vernier callipers and screw gauge](./assets/cards/c11.webp)
+
+<details><summary>📝 Text version (copy / search, clickable links)</summary>
+
+**Vernier callipers.** Usually $N$ vernier divisions equal $N-1$ main divisions. In every case where the vernier division is shorter:
+$$\boxed{\text{Least count} = 1\ \text{main division}-1\ \text{vernier division}}$$
+
+which is $\dfrac{1\ \text{main division}}{N}$ in the usual case.
+
+$$\text{Reading} = \text{main scale before the vernier zero}+n\times\text{least count}$$
+
+where the nth vernier line coincides with a main-scale line.
+
+**Screw gauge**
+$$\text{Pitch} = \frac{\text{distance moved}}{\text{turns}} \qquad \text{Least count} = \frac{\text{pitch}}{\text{circular divisions}}$$
+
+$$\text{Reading} = \text{main scale}+\text{circular reading}\times\text{least count}$$
+
+**Zero error** is the reading when the jaws are closed.
+$$\boxed{\text{True reading} = \text{observed reading}-\text{zero error (with its sign)}}$$
+
+- Vernier zero to the **right** of the main zero: positive, $+n\times$ least count.
+- Vernier zero to the **left**: negative, $-(N-n)\times$ least count.
+
+> [!WARNING]
+> If a vernier is unusual, forget the formula. Use the picture: reading $+\ n\times$ (one vernier division) $=$ a line of the main scale.
 
 > [!NOTE]
-> More significant figures ⟹ more **precise**, not necessarily more **accurate**. The least count caps how
-> precisely you can report a reading; the error in a single reading is usually taken as half the least count (or
-> one LC, by convention in your syllabus). Always report a measurement as $\bar{x} \pm \Delta x$ with consistent
-> units and significant figures.
+> **Backlash error:** a worn screw does not move at once when you reverse it. Always turn it in one direction while measuring.
+
+</details>
+
+---
+
+<a id="12-errors-advanced"></a>
+## 12. Combining errors, advanced
+
+![12. Combining errors, advanced](./assets/cards/c12.webp)
+
+<details><summary>📝 Text version (copy / search, clickable links)</summary>
+
+**The general method:** differentiate, then make every term positive.
+$$\boxed{\Delta Z = \left|\frac{\partial Z}{\partial A}\right|\Delta A+\left|\frac{\partial Z}{\partial B}\right|\Delta B}$$
+
+All the rules of Section 7 come from this. They need $A$ and $B$ to be **independent**.
+
+**If a quantity appears twice, the simple rules overcount.** First rewrite the formula so that it appears once, or differentiate.
+
+- Parallel resistors, mirrors, lenses: $\dfrac1R = \dfrac1{R_1}+\dfrac1{R_2}$ gives $\thickspace \Delta R = R^2\left(\dfrac{\Delta R_1}{R_1^2}+\dfrac{\Delta R_2}{R_2^2}\right)$.
+- $\dfrac{a}{1+a}$ gives $\thickspace \dfrac{\Delta a}{(1+a)^2}$.
+- $\dfrac{a-b}{a} = 1-\dfrac ba$: now each appears once.
+
+**Exponentials and logarithms**
+
+- $Z = e^{kx}$: $\thickspace \dfrac{\Delta Z}{Z} = |k|\Delta x$. The **absolute** error of $x$ enters.
+- $Z = \ln x$: $\thickspace \Delta Z = \dfrac{\Delta x}{x}$.
+
+> [!WARNING]
+> $x\cdot x$ is $x^2$ with error $2\dfrac{\Delta x}{x}$, but $\dfrac xx = 1$ has **no** error. The division rule would give $2\dfrac{\Delta x}{x}$ here too. This shows why independence matters.
+
+> [!NOTE]
+> These formulas are for **small** errors. For $r = 2.1\pm0.1$ the volume error is $14.3\%$ by the rule, and $15.0\%$ if you calculate with $2.2$ directly.
+
+</details>
+
+---
+
+<a id="13-go-deeper"></a>
+## 13. 🔭 Go deeper: which problem trains which idea
+
+| Idea | Start here | Then this | Go deeper |
+|---|---|---|---|
+| Units and conversion | [B3](./02-solved-numericals.md#b3), [B13](./02-solved-numericals.md#b13) | [M11](./02-solved-numericals.md#m11) | [P21](./03-practice.md#p21) |
+| Dimensions of a quantity | [B5](./02-solved-numericals.md#b5) | [M1](./02-solved-numericals.md#m1) | [A12](./02-solved-numericals.md#a12), [A13](./02-solved-numericals.md#a13) |
+| Constants inside equations | [P14](./03-practice.md#p14) | [M2](./02-solved-numericals.md#m2), [M3](./02-solved-numericals.md#m3) | [P45](./03-practice.md#p45) |
+| Deriving a law | [M9](./02-solved-numericals.md#m9) | [M10](./02-solved-numericals.md#m10) | [A9](./02-solved-numericals.md#a9), [A10](./02-solved-numericals.md#a10) |
+| New base quantities | [P36](./03-practice.md#p36) | [P37](./03-practice.md#p37) | [A3](./02-solved-numericals.md#a3) |
+| Significant figures | [B8](./02-solved-numericals.md#b8), [B9](./02-solved-numericals.md#b9) | [P30](./03-practice.md#p30) | [A5](./02-solved-numericals.md#a5) |
+| Combining errors | [B12](./02-solved-numericals.md#b12) | [M4](./02-solved-numericals.md#m4), [M8](./02-solved-numericals.md#m8) | [A14](./02-solved-numericals.md#a14), [A15](./02-solved-numericals.md#a15) |
+| Errors by differentiation | [A1](./02-solved-numericals.md#a1) | [A2](./02-solved-numericals.md#a2), [P32](./03-practice.md#p32) | [A6](./02-solved-numericals.md#a6), [A7](./02-solved-numericals.md#a7) |
+| Vernier and screw gauge | [B14](./02-solved-numericals.md#b14), [B15](./02-solved-numericals.md#b15) | [M12](./02-solved-numericals.md#m12), [M13](./02-solved-numericals.md#m13) | [A4](./02-solved-numericals.md#a4), [P34](./03-practice.md#p34) |
 
 ---
 
 ## ✅ One-line summary
 
-> Every measurement is **(number) × (unit)**; the SI system rests on **seven base quantities**, and every other
-> quantity's **dimensional formula** is built from M, L, T, … The **principle of homogeneity** checks equations
-> and (via the **power-law method**) derives their form — but never the dimensionless constant. **Significant
-> figures** track precision (count s.f. for ×/÷, decimal places for +/−), and **errors propagate** by adding
-> absolute errors for sums and relative errors (× the power) for products — the chapter's most-tested skill.
+![The whole chapter in one box](./assets/cards/c14.webp)
+
+> A measurement is a **number × a unit**. Every term of an equation has the same **dimensions**, which lets you check, convert and guess formulas, but never find a pure number. For $\times$ and $\div$ count significant figures, for $+$ and $-$ count decimal places. Absolute errors add for sums, relative errors (× power) add for products. True reading = observed − zero error.
 
 **Next:** [Solved Numericals →](./02-solved-numericals.md)

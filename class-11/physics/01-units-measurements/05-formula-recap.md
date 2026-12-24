@@ -1,106 +1,63 @@
-# Units & Measurements — Formula Recap
+# Units & Measurements — Formula Sheet
 
-> One-page revision sheet. Everything from [Concepts](./01-concepts.md) condensed to formulas and the cue for
-> each. Pair with the flash sheet ([`flash.html`](./flash.html)) the night before a test.
+> One page for the night before a test. **Print it:** [formula-sheet.pdf](./assets/formula-sheet.pdf)
+> Not sure where a formula comes from? Go to [Concepts](./01-concepts.md).
 
-<!-- RENDERING: inside math use \cdot (not ·), \to, \sum, \frac, \geq/\leq, \pm, \times. -->
-
----
-
-## 🔵 SI base quantities (seven)
-
-| Quantity | Unit (symbol) | Dimension |
-|---|---|---|
-| Length | metre (m) | $[\text{L}]$ |
-| Mass | kilogram (kg) | $[\text{M}]$ |
-| Time | second (s) | $[\text{T}]$ |
-| Electric current | ampere (A) | $[\text{A}]$ |
-| Temperature | kelvin (K) | $[\text{K}]$ |
-| Amount of substance | mole (mol) | $[\text{N}]$ |
-| Luminous intensity | candela (cd) | $[\text{J}]$ |
-
-> **Mnemonic:** "Lil Me Time I Took Some Coffee."
+![Units and Measurements formula sheet](./assets/formula-sheet.png)
 
 ---
 
-## 🟢 Key dimensional formulae
+# Same formulas as text (for copy and search)
 
-| Quantity | Formula |
+## Units
+
+$$Q = nu, \qquad n_1u_1 = n_2u_2, \qquad n_2 = n_1\left(\frac{M_1}{M_2}\right)^a\left(\frac{L_1}{L_2}\right)^b\left(\frac{T_1}{T_2}\right)^c$$
+
+- $1$ N $= 10^5$ dyne, $1$ J $= 10^7$ erg, $1$ poise $= 0.1$ Pa s, $1$ eV $= 1.6\times10^{-19}$ J, $1$ kWh $= 3.6\times10^6$ J.
+- 1 Å $= 10^{-10}$ m, 1 fermi $= 10^{-15}$ m, 1 light year $= 9.46\times10^{15}$ m, 1 parsec $= 3.09\times10^{16}$ m.
+
+## Dimensions
+
+| Quantity | Dimensions |
 |---|---|
-| Velocity / Acceleration | $[\text{LT}^{-1}]$ / $[\text{LT}^{-2}]$ |
-| Force | $[\text{MLT}^{-2}]$ |
-| Work / Energy | $[\text{ML}^2\text{T}^{-2}]$ |
-| Power | $[\text{ML}^2\text{T}^{-3}]$ |
-| Pressure / Stress | $[\text{ML}^{-1}\text{T}^{-2}]$ |
-| Momentum / Impulse | $[\text{MLT}^{-1}]$ |
-| $G$ | $[\text{M}^{-1}\text{L}^3\text{T}^{-2}]$ |
-| $h$ (Planck) | $[\text{ML}^2\text{T}^{-1}]$ |
-| Viscosity | $[\text{ML}^{-1}\text{T}^{-1}]$ |
-| Surface tension | $[\text{MT}^{-2}]$ |
+| Force | $[\mathrm{MLT^{-2}}]$ |
+| Work, energy, torque | $[\mathrm{ML^2T^{-2}}]$ |
+| Power | $[\mathrm{ML^2T^{-3}}]$ |
+| Pressure, stress, modulus, energy density | $[\mathrm{ML^{-1}T^{-2}}]$ |
+| Momentum, impulse | $[\mathrm{MLT^{-1}}]$ |
+| Surface tension, spring constant | $[\mathrm{MT^{-2}}]$ |
+| Viscosity | $[\mathrm{ML^{-1}T^{-1}}]$ |
+| $G$ | $[\mathrm{M^{-1}L^3T^{-2}}]$ |
+| $h$, angular momentum | $[\mathrm{ML^2T^{-1}}]$ |
+| Boltzmann constant | $[\mathrm{ML^2T^{-2}K^{-1}}]$ |
+| Thermal conductivity | $[\mathrm{MLT^{-3}K^{-1}}]$ |
+| Specific heat | $[\mathrm{L^2T^{-2}K^{-1}}]$ |
+| $\varepsilon_0$ | $[\mathrm{M^{-1}L^{-3}T^4A^2}]$ |
+| $\mu_0$ | $[\mathrm{MLT^{-2}A^{-2}}]$ |
 
----
+## Significant figures
 
-## 🟡 Conversion & dimensional method
+- $\times$, $\div$: fewest significant figures. $+$, $-$: fewest decimal places.
+- Dropping exactly $5$: make the last kept digit even.
 
-$$n_1 u_1 = n_2 u_2, \qquad n_2 = n_1\left(\frac{\text{M}_1}{\text{M}_2}\right)^a\left(\frac{\text{L}_1}{\text{L}_2}\right)^b\left(\frac{\text{T}_1}{\text{T}_2}\right)^c$$
+## Errors
 
-**Power-law method:** $Q = k\,a^x b^y c^z$ → equate powers of M, L, T → solve for $x, y, z$.
-
----
-
-## 🟣 Significant figures
-
-- Non-zero digits: significant. Zeros between them: significant.
-- Leading zeros: **not** significant. Trailing zeros after decimal: significant.
-- **×, ÷:** result keeps **fewest significant figures**.
-- **+, −:** result keeps **fewest decimal places**.
-- Round once, at the end; $\ge 5$ rounds up.
-
----
-
-## 🔴 Errors
-
-| Error | Formula |
+| Result | Error |
 |---|---|
-| Absolute | $\Delta x = \lvert x_m - \bar x\rvert$ |
-| Mean absolute | $\overline{\Delta x} = \tfrac1n\sum\lvert\Delta x_i\rvert$ |
-| Relative | $\overline{\Delta x}/\bar x$ |
-| Percentage | $(\overline{\Delta x}/\bar x)\times100\%$ |
+| $A\pm B$ | $\Delta A+\Delta B$ |
+| $A^pB^q/C^r$ | $\dfrac{\Delta Z}{Z} = p\dfrac{\Delta A}{A}+q\dfrac{\Delta B}{B}+r\dfrac{\Delta C}{C}$ |
+| $\dfrac1Z = \dfrac1A+\dfrac1B$ | $\Delta Z = Z^2\left(\dfrac{\Delta A}{A^2}+\dfrac{\Delta B}{B^2}\right)$ |
+| $e^{kx}$ | $\dfrac{\Delta Z}{Z} = \lvert k\rvert\Delta x$ |
+| $\ln x$ | $\Delta Z = \dfrac{\Delta x}{x}$ |
 
-**Propagation:**
+## Instruments
 
-| Operation | Error rule |
-|---|---|
-| $Z = A \pm B$ | $\Delta Z = \Delta A + \Delta B$ |
-| $Z = AB$ or $A/B$ | $\tfrac{\Delta Z}{Z} = \tfrac{\Delta A}{A} + \tfrac{\Delta B}{B}$ |
-| $Z = A^n$ | $\tfrac{\Delta Z}{Z} = \lvert n\rvert\tfrac{\Delta A}{A}$ |
-| $Z = \tfrac{A^pB^q}{C^r}$ | $\tfrac{\Delta Z}{Z} = p\tfrac{\Delta A}{A} + q\tfrac{\Delta B}{B} + r\tfrac{\Delta C}{C}$ |
+- Vernier: least count = 1 main division − 1 vernier division. Reading = main scale + $n$ × least count.
+- Screw gauge: least count = pitch ÷ circular divisions.
+- True reading = observed reading − zero error (with sign). Negative zero error of a vernier: $-(N-n)$ × least count.
 
 ---
 
-## ⚫ Other essentials
+📎 Original coaching notes, and a list of mistakes found in them: see [notes/README.md](./notes/README.md).
 
-- **Scientific notation:** $N \times 10^n$, $1 \le N < 10$; **order of magnitude** = $n$ (round $N$ up if $\ge 3.16$).
-- **Dimensional-analysis limits:** no dimensionless constants, no trig/exp/log, no multi-term (sum) laws.
-- **Precision** = repeatability (random error, least count); **accuracy** = closeness to truth (systematic error).
-- Report as $\bar x \pm \Delta x$.
-
----
-
-## 🎯 Exam cues
-
-> [!TIP]
-> - **"Find the dimensional formula"** → start from a defining equation.
-> - **"Is this equation correct?"** → check homogeneity (all terms same dimensions).
-> - **"Derive the relation"** → power-law method, equate M/L/T powers.
-> - **"Max % error"** → add relative errors × exponent magnitudes.
-> - **"How many significant figures?"** → leading zeros out, trailing-after-decimal in.
-> - **Convert units** → $n_2 = n_1\prod(\text{unit ratio})^{\text{power}}$.
-
----
-
-📄 **Google Drive source:** [`notes/scans/`](./notes/scans/) — three formula/revision sheets
-(`Units_And_Measurements.jpg`, `Units_And_Dimensions_Formula.jpg`, `Units_And_Dimensions_50Points.jpg`) and the
-full notes PDF (`class_11_phy_ch01_units-and-measurements.pdf`).
-
-**Back to:** [Concepts](./01-concepts.md) · [Flash sheet](./flash.html)
+**Back to:** [Concepts](./01-concepts.md) · [Solved Numericals](./02-solved-numericals.md) · [Practice](./03-practice.md) · [Deep Dive](./04-deep-dive.md)
