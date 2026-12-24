@@ -14,8 +14,8 @@ by copying [`/templates/TOPIC_TEMPLATE/`](../../templates/TOPIC_TEMPLATE/).
 | 06 | [Gravitation](./06-gravitation/) | ✅ built · ⭐ new standard |
 | 07 | [Mechanical Properties of Solids](./07-mechanical-properties-of-solids/) | ✅ built · ⭐ new standard |
 | 08 | [Mechanical Properties of Fluids](./08-mechanical-properties-of-fluids/) | ✅ built · ⭐ new standard |
-| 09 | Thermal Properties of Matter | ⬜ planned |
-| 10 | Thermodynamics | ⬜ planned |
+| 09 | [Thermal Properties of Matter](./09-thermal-properties-of-matter/) | ✅ built · ⭐ new standard |
+| 10 | [Thermodynamics](./10-thermodynamics/) | ✅ built · ⭐ new standard |
 | 11 | [Kinetic Theory of Gases](./11-Kinetic-Theory-of-Gases/) | ✅ built · ⭐ new standard |
 | 12 | Oscillations | ⬜ planned |
 | 13 | Waves | ⬜ planned |
@@ -81,6 +81,20 @@ notes are linked from `notes/README.md` (Google Drive). Own handwritten pages go
 ### 08 — Mechanical Properties of Fluids ✅ (built 2026-12-24, new standard)
 Same standard as the other chapters. Concepts (18 sections: 13 core + 4 Advanced + a **Go deeper** map:
 from pressure and floating over Bernoulli and viscosity to surface tension, then moving vessels, forces of jets, emptying tanks and joining drops) · **45 solved** (15/15/15) · **45 practice** (15/15/15, hints + solutions) ·
+deep dive (10 sections, including how astronomers use this chapter) · one-page printable formula sheet. Answers were checked with
+a program. All shown as handwritten-style colour cards with a text version under each card, plus printable PDFs in `assets/`. Source
+notes are linked from `notes/README.md` (Google Drive). Own handwritten pages go in `notes/my-pages/`.
+
+### 09 — Thermal Properties of Matter ✅ (built 2026-12-24, new standard)
+Same standard as the other chapters. Concepts (16 sections: 11 core + 4 Advanced + a **Go deeper** map:
+from temperature scales and expansion over mixing and melting to conduction, radiation and cooling, then shells, growing ice, heat shields and planets) · **45 solved** (15/15/15) · **45 practice** (15/15/15, hints + solutions) ·
+deep dive (10 sections, including how astronomers use this chapter) · one-page printable formula sheet. Answers were checked with
+a program. All shown as handwritten-style colour cards with a text version under each card, plus printable PDFs in `assets/`. Source
+notes are linked from `notes/README.md` (Google Drive). Own handwritten pages go in `notes/my-pages/`.
+
+### 10 — Thermodynamics ✅ (built 2026-12-24, new standard)
+Same standard as the other chapters. Concepts (16 sections: 11 core + 4 Advanced + a **Go deeper** map:
+from the first law and the four basic processes to cycles, engines, refrigerators and the second law, then general processes, hidden turning points, entropy and irreversible changes) · **45 solved** (15/15/15) · **45 practice** (15/15/15, hints + solutions) ·
 deep dive (10 sections, including how astronomers use this chapter) · one-page printable formula sheet. Answers were checked with
 a program. All shown as handwritten-style colour cards with a text version under each card, plus printable PDFs in `assets/`. Source
 notes are linked from `notes/README.md` (Google Drive). Own handwritten pages go in `notes/my-pages/`.
