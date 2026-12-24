@@ -1,7 +1,8 @@
 # Work, Energy & Power — Solved Numericals
 
 > **45 worked problems**: 🟢 Basic (15) · 🟡 Medium (15, JEE Main level) · 🔴 Advanced (15, two or three ideas in one problem).
-> Cover the solution, try for 5 minutes (10 for Advanced), then read **🧭 Think first** before the steps.
+> Cover the solution, try for 5 minutes (10 for Advanced), then read **Think first** before the steps.
+> **Print it in colour:** [solved-numericals.pdf](./assets/solved-numericals.pdf)
 
 > **Convention:** $g = 10\ \mathrm{m/s^2}$ unless stated.
 
@@ -27,6 +28,10 @@ Related: [Concepts](./01-concepts.md) · [Practice Range](./03-practice.md) · [
 <a id="b1"></a>
 ### B1 · Work from vectors
 
+![B1 Work from vectors](./assets/cards/b1.webp)
+
+<details><summary>📝 Text version (copy / search)</summary>
+
 > ❓ **Question.** A force $\vec F = 3\hat i + 4\hat j$ N moves a particle from $(1,2)$ m to $(5,3)$ m. Find the work done.
 
 **Step 1.** Displacement: $\vec d = 4\hat i + 1\hat j$ m.
@@ -35,10 +40,16 @@ Related: [Concepts](./01-concepts.md) · [Practice Range](./03-practice.md) · [
 
 **✅ Answer.** $16\ \mathrm{J}$
 
+</details>
+
 ---
 
 <a id="b2"></a>
 ### B2 · Lifting with acceleration
+
+![B2 Lifting with acceleration](./assets/cards/b2.webp)
+
+<details><summary>📝 Text version (copy / search)</summary>
 
 > ❓ **Question.** A $5$ kg box is pulled straight up by a rope through $2$ m with acceleration $2\ \mathrm{m/s^2}$. Find the work done by (i) the rope, (ii) gravity, (iii) the net force.
 
@@ -50,10 +61,16 @@ Related: [Concepts](./01-concepts.md) · [Practice Range](./03-practice.md) · [
 
 **✅ Answer.** $120$ J, $-100$ J, $20$ J
 
+</details>
+
 ---
 
 <a id="b3"></a>
 ### B3 · Same KE, different mass
+
+![B3 Same KE, different mass](./assets/cards/b3.webp)
+
+<details><summary>📝 Text version (copy / search)</summary>
 
 > ❓ **Question.** Two bodies of mass $1$ kg and $4$ kg have equal kinetic energy. Find the ratio of their momenta.
 
@@ -61,10 +78,16 @@ Related: [Concepts](./01-concepts.md) · [Practice Range](./03-practice.md) · [
 
 **✅ Answer.** $1:2$
 
+</details>
+
 ---
 
 <a id="b4"></a>
 ### B4 · Percentage change
+
+![B4 Percentage change](./assets/cards/b4.webp)
+
+<details><summary>📝 Text version (copy / search)</summary>
 
 > ❓ **Question.** The momentum of a body increases by $20\%$. By what percentage does its kinetic energy increase?
 
@@ -72,10 +95,16 @@ Related: [Concepts](./01-concepts.md) · [Practice Range](./03-practice.md) · [
 
 **✅ Answer.** $44\%$ (not $40\%$, because $20\%$ is not a small change)
 
+</details>
+
 ---
 
 <a id="b5"></a>
 ### B5 · Spring, not from zero
+
+![B5 Spring, not from zero](./assets/cards/b5.webp)
+
+<details><summary>📝 Text version (copy / search)</summary>
 
 > ❓ **Question.** A spring ($k = 200$ N/m) is already stretched by $5$ cm. Find the work needed to stretch it to $15$ cm.
 
@@ -83,10 +112,16 @@ Related: [Concepts](./01-concepts.md) · [Practice Range](./03-practice.md) · [
 
 **✅ Answer.** $2\ \mathrm{J}$ (using $\tfrac12k(0.10)^2 = 1$ J is wrong)
 
+</details>
+
 ---
 
 <a id="b6"></a>
 ### B6 · Stopping distance
+
+![B6 Stopping distance](./assets/cards/b6.webp)
+
+<details><summary>📝 Text version (copy / search)</summary>
 
 > ❓ **Question.** A car at $36$ km/h stops in $10$ m. With the same braking force, in what distance does it stop from $108$ km/h?
 
@@ -96,10 +131,16 @@ Related: [Concepts](./01-concepts.md) · [Practice Range](./03-practice.md) · [
 
 **✅ Answer.** $90\ \mathrm{m}$
 
+</details>
+
 ---
 
 <a id="b7"></a>
 ### B7 · Area under F–x
+
+![B7 Area under F–x](./assets/cards/b7.webp)
+
+<details><summary>📝 Text version (copy / search)</summary>
 
 > ❓ **Question.** A $1.2$ kg body starts from rest. The force on it is $10$ N from $x=0$ to $4$ m, then falls uniformly to zero at $x=8$ m. Find its speed at $x=8$ m.
 
@@ -109,10 +150,16 @@ Related: [Concepts](./01-concepts.md) · [Practice Range](./03-practice.md) · [
 
 **✅ Answer.** $10\ \mathrm{m/s}$
 
+</details>
+
 ---
 
 <a id="b8"></a>
 ### B8 · Force from U(x)
+
+![B8 Force from U(x)](./assets/cards/b8.webp)
+
+<details><summary>📝 Text version (copy / search)</summary>
 
 > ❓ **Question.** $U(x) = 5x^2-20x$ J. Find the force at $x=1$ m, the equilibrium position and its type.
 
@@ -122,10 +169,16 @@ Related: [Concepts](./01-concepts.md) · [Practice Range](./03-practice.md) · [
 
 **✅ Answer.** $+10$ N; stable equilibrium at $x=2$ m
 
+</details>
+
 ---
 
 <a id="b9"></a>
 ### B9 · Pump that also gives speed
+
+![B9 Pump that also gives speed](./assets/cards/b9.webp)
+
+<details><summary>📝 Text version (copy / search)</summary>
 
 > ❓ **Question.** A pump lifts $20$ kg of water per second through $10$ m and throws it out at $10$ m/s. Find its useful power.
 
@@ -133,10 +186,16 @@ Related: [Concepts](./01-concepts.md) · [Practice Range](./03-practice.md) · [
 
 **✅ Answer.** $3\ \mathrm{kW}$ (do not forget the kinetic part)
 
+</details>
+
 ---
 
 <a id="b10"></a>
 ### B10 · Top speed
+
+![B10 Top speed](./assets/cards/b10.webp)
+
+<details><summary>📝 Text version (copy / search)</summary>
 
 > ❓ **Question.** A car engine delivers $60$ kW. The total resistance is $1500$ N. Find its top speed.
 
@@ -146,10 +205,16 @@ Related: [Concepts](./01-concepts.md) · [Practice Range](./03-practice.md) · [
 
 **✅ Answer.** $40\ \mathrm{m/s}$
 
+</details>
+
 ---
 
 <a id="b11"></a>
 ### B11 · Pendulum from 60°
+
+![B11 Pendulum from 60°](./assets/cards/b11.webp)
+
+<details><summary>📝 Text version (copy / search)</summary>
 
 > ❓ **Question.** A bob on a $1.6$ m string is released from rest at $60°$ to the vertical. Find its speed at the lowest point and the tension there, in terms of its weight.
 
@@ -159,10 +224,16 @@ Related: [Concepts](./01-concepts.md) · [Practice Range](./03-practice.md) · [
 
 **✅ Answer.** $4\ \mathrm{m/s}$, $T = 2mg$
 
+</details>
+
 ---
 
 <a id="b12"></a>
 ### B12 · Two bounces
+
+![B12 Two bounces](./assets/cards/b12.webp)
+
+<details><summary>📝 Text version (copy / search)</summary>
 
 > ❓ **Question.** A ball dropped from $20$ m hits a floor with $e=0.8$. Find the heights after the first and second bounce.
 
@@ -170,10 +241,16 @@ Related: [Concepts](./01-concepts.md) · [Practice Range](./03-practice.md) · [
 
 **✅ Answer.** $12.8$ m and $8.19$ m
 
+</details>
+
 ---
 
 <a id="b13"></a>
 ### B13 · They stick
+
+![B13 They stick](./assets/cards/b13.webp)
+
+<details><summary>📝 Text version (copy / search)</summary>
 
 > ❓ **Question.** A $2$ kg block at $6$ m/s hits a $4$ kg block at rest and sticks. Find the common speed and the energy lost.
 
@@ -183,10 +260,16 @@ Related: [Concepts](./01-concepts.md) · [Practice Range](./03-practice.md) · [
 
 **✅ Answer.** $2\ \mathrm{m/s}$, $24$ J lost
 
+</details>
+
 ---
 
 <a id="b14"></a>
 ### B14 · Light hits heavy
+
+![B14 Light hits heavy](./assets/cards/b14.webp)
+
+<details><summary>📝 Text version (copy / search)</summary>
 
 > ❓ **Question.** A $1$ kg ball at $6$ m/s hits a $2$ kg ball at rest, head-on and elastically. Find both final velocities.
 
@@ -196,10 +279,16 @@ Related: [Concepts](./01-concepts.md) · [Practice Range](./03-practice.md) · [
 
 **✅ Answer.** $-2$ m/s (bounces back) and $+4$ m/s
 
+</details>
+
 ---
 
 <a id="b15"></a>
 ### B15 · Heat by friction
+
+![B15 Heat by friction](./assets/cards/b15.webp)
+
+<details><summary>📝 Text version (copy / search)</summary>
 
 > ❓ **Question.** A $2$ kg block slides from rest $4$ m down a $30°$ incline and reaches the bottom at $4$ m/s. Find the heat produced and the friction force.
 
@@ -209,6 +298,8 @@ Related: [Concepts](./01-concepts.md) · [Practice Range](./03-practice.md) · [
 
 **✅ Answer.** $24$ J, $f = 6$ N
 
+</details>
+
 ---
 
 <a id="medium"></a>
@@ -216,6 +307,10 @@ Related: [Concepts](./01-concepts.md) · [Practice Range](./03-practice.md) · [
 
 <a id="m1"></a>
 ### M1 · Constant power against drag
+
+![M1 Constant power against drag](./assets/cards/m1.webp)
+
+<details><summary>📝 Text version (copy / search)</summary>
 
 > ❓ **Question.** A car of mass $1200$ kg runs on a level road with its engine at constant power $64$ kW. The resistance is $kv^2$ and its top speed is $40$ m/s. Find the distance it covers while its speed rises from $10$ to $20$ m/s. $[\ln1.125 = 0.118]$
 
@@ -233,10 +328,16 @@ Related: [Concepts](./01-concepts.md) · [Practice Range](./03-practice.md) · [
 > [!WARNING]
 > **Trap.** Using $v^2=u^2+2as$. The acceleration changes all the time.
 
+</details>
+
 ---
 
 <a id="m2"></a>
 ### M2 · Reading a potential energy curve
+
+![M2 Reading a potential energy curve](./assets/cards/m2.webp)
+
+<details><summary>📝 Text version (copy / search)</summary>
 
 > ❓ **Question.** A $2$ kg particle has $U(x) = x^3-12x$ J. It is released from rest at $x=0$. Find (i) its maximum speed, (ii) where it turns back, (iii) the least speed it needs at $x=0$, directed towards $-x$, to escape to $-\infty$.
 
@@ -256,10 +357,16 @@ Related: [Concepts](./01-concepts.md) · [Practice Range](./03-practice.md) · [
 > [!WARNING]
 > **Trap.** Assuming it falls to the left. The force at $x=0$ points right.
 
+</details>
+
 ---
 
 <a id="m3"></a>
 ### M3 · Constant power from rest
+
+![M3 Constant power from rest](./assets/cards/m3.webp)
+
+<details><summary>📝 Text version (copy / search)</summary>
 
 > ❓ **Question.** A $2$ kg body starts from rest under constant power $9$ W. Find its displacement in the first $4$ s, and the ratio of distances covered in the first second and in the next three seconds.
 
@@ -277,10 +384,16 @@ Related: [Concepts](./01-concepts.md) · [Practice Range](./03-practice.md) · [
 > [!WARNING]
 > **Trap.** Using $x=\tfrac12at^2$. At constant power the acceleration keeps falling.
 
+</details>
+
 ---
 
 <a id="m4"></a>
 ### M4 · Power in circular motion
+
+![M4 Power in circular motion](./assets/cards/m4.webp)
+
+<details><summary>📝 Text version (copy / search)</summary>
 
 > ❓ **Question.** A particle of mass $m$ moves in a circle of radius $r$. Its centripetal acceleration varies as $a_c = k^2rt^2$. Find the power delivered to it by the net force at time $t$.
 
@@ -298,10 +411,16 @@ Related: [Concepts](./01-concepts.md) · [Practice Range](./03-practice.md) · [
 > [!WARNING]
 > **Trap.** Writing $P=ma_cv$. That force does no work.
 
+</details>
+
 ---
 
 <a id="m5"></a>
 ### M5 · Chain on a table
+
+![M5 Chain on a table](./assets/cards/m5.webp)
+
+<details><summary>📝 Text version (copy / search)</summary>
 
 > ❓ **Question.** A uniform chain of mass $4$ kg and length $2$ m lies on a smooth table with $60$ cm hanging over the edge. Find (i) the work needed to pull the hanging part slowly onto the table, (ii) if released instead, its speed when the last link leaves the table.
 
@@ -319,10 +438,16 @@ Related: [Concepts](./01-concepts.md) · [Practice Range](./03-practice.md) · [
 > [!WARNING]
 > **Trap.** Lifting the hanging mass by $0.6$ m. On average it rises only $0.3$ m.
 
+</details>
+
 ---
 
 <a id="m6"></a>
 ### M6 · Spring at the foot of an incline
+
+![M6 Spring at the foot of an incline](./assets/cards/m6.webp)
+
+<details><summary>📝 Text version (copy / search)</summary>
 
 > ❓ **Question.** A $2$ kg block is released from rest on a smooth $30°$ incline, $0.75$ m (along the slope) above the free end of a spring, $k=100$ N/m. Find (i) the maximum compression, (ii) the maximum speed.
 
@@ -340,10 +465,16 @@ Related: [Concepts](./01-concepts.md) · [Practice Range](./03-practice.md) · [
 > [!WARNING]
 > **Trap.** Leaving out $mg\sin\theta\cdot x$, or taking the speed at first contact as the maximum.
 
+</details>
+
 ---
 
 <a id="m7"></a>
 ### M7 · Up and back on a rough incline
+
+![M7 Up and back on a rough incline](./assets/cards/m7.webp)
+
+<details><summary>📝 Text version (copy / search)</summary>
 
 > ❓ **Question.** A $1$ kg block is projected at $10$ m/s up a rough $37°$ incline ($\mu=0.5$, $\sin37°=0.6$). Find the distance it goes up, its speed on returning, and the total heat.
 
@@ -361,10 +492,16 @@ Related: [Concepts](./01-concepts.md) · [Practice Range](./03-practice.md) · [
 > [!WARNING]
 > **Trap.** Not checking whether it slides back at all.
 
+</details>
+
 ---
 
 <a id="m8"></a>
 ### M8 · Bullet passes through
+
+![M8 Bullet passes through](./assets/cards/m8.webp)
+
+<details><summary>📝 Text version (copy / search)</summary>
 
 > ❓ **Question.** A $10$ g bullet at $400$ m/s passes through a $2$ kg block hanging from a long string and comes out at $100$ m/s. Find how high the block rises and the heat produced.
 
@@ -382,10 +519,16 @@ Related: [Concepts](./01-concepts.md) · [Practice Range](./03-practice.md) · [
 > [!WARNING]
 > **Trap.** Equating the bullet's energy loss to $Mgh$.
 
+</details>
+
 ---
 
 <a id="m9"></a>
 ### M9 · Partly elastic collision
+
+![M9 Partly elastic collision](./assets/cards/m9.webp)
+
+<details><summary>📝 Text version (copy / search)</summary>
 
 > ❓ **Question.** A $4$ kg block at $5$ m/s hits a $1$ kg block at rest with $e=0.5$. Find both velocities and the energy lost. Check the loss with the reduced-mass formula.
 
@@ -403,10 +546,16 @@ Related: [Concepts](./01-concepts.md) · [Practice Range](./03-practice.md) · [
 > [!WARNING]
 > **Trap.** Taking $1-e$ instead of $1-e^2$ in the loss formula.
 
+</details>
+
 ---
 
 <a id="m10"></a>
 ### M10 · Infinite bounces
+
+![M10 Infinite bounces](./assets/cards/m10.webp)
+
+<details><summary>📝 Text version (copy / search)</summary>
 
 > ❓ **Question.** A ball is dropped from $20$ m on a floor with $e=0.5$. Find the total distance travelled and the total time before it stops bouncing.
 
@@ -424,10 +573,16 @@ Related: [Concepts](./01-concepts.md) · [Practice Range](./03-practice.md) · [
 > [!WARNING]
 > **Trap.** Forgetting that the first fall is counted once, the others twice.
 
+</details>
+
 ---
 
 <a id="m11"></a>
 ### M11 · Oblique impact on a floor
+
+![M11 Oblique impact on a floor](./assets/cards/m11.webp)
+
+<details><summary>📝 Text version (copy / search)</summary>
 
 > ❓ **Question.** A ball hits a smooth floor at $10$ m/s, its path making $37°$ with the normal. If $e=0.75$, find its speed and direction after impact.
 
@@ -445,10 +600,16 @@ Related: [Concepts](./01-concepts.md) · [Practice Range](./03-practice.md) · [
 > [!WARNING]
 > **Trap.** Multiplying the whole velocity by $e$.
 
+</details>
+
 ---
 
 <a id="m12"></a>
 ### M12 · Spring between two moving blocks
+
+![M12 Spring between two moving blocks](./assets/cards/m12.webp)
+
+<details><summary>📝 Text version (copy / search)</summary>
 
 > ❓ **Question.** Block A ($2$ kg) moves at $6$ m/s towards block B ($4$ kg) at rest on a smooth floor. B carries a light spring, $k=1200$ N/m, facing A. Find the maximum compression and the greatest speed B ever gets.
 
@@ -466,10 +627,16 @@ Related: [Concepts](./01-concepts.md) · [Practice Range](./03-practice.md) · [
 > [!WARNING]
 > **Trap.** Setting both speeds to zero at maximum compression.
 
+</details>
+
 ---
 
 <a id="m13"></a>
 ### M13 · Tension ratio in a vertical circle
+
+![M13 Tension ratio in a vertical circle](./assets/cards/m13.webp)
+
+<details><summary>📝 Text version (copy / search)</summary>
 
 > ❓ **Question.** A stone on a string of length $\tfrac{10}{3}$ m moves in a vertical circle. The ratio of maximum to minimum tension is $4$. Find its speed at the top.
 
@@ -487,10 +654,16 @@ Related: [Concepts](./01-concepts.md) · [Practice Range](./03-practice.md) · [
 > [!WARNING]
 > **Trap.** Using $T_{bot}-T_{top}=2mg$. The change in speed adds $4mg$ more.
 
+</details>
+
 ---
 
 <a id="m14"></a>
 ### M14 · Work depends on the frame
+
+![M14 Work depends on the frame](./assets/cards/m14.webp)
+
+<details><summary>📝 Text version (copy / search)</summary>
 
 > ❓ **Question.** A $10$ kg box rests on a truck that starts from rest with $a=2\ \mathrm{m/s^2}$. The box does not slip. Find the work done by friction on the box in $5$ s as seen (i) from the ground, (ii) from the truck.
 
@@ -508,10 +681,16 @@ Related: [Concepts](./01-concepts.md) · [Practice Range](./03-practice.md) · [
 > [!WARNING]
 > **Trap.** Believing static friction can never do work.
 
+</details>
+
 ---
 
 <a id="m15"></a>
 ### M15 · Friction that grows with distance
+
+![M15 Friction that grows with distance](./assets/cards/m15.webp)
+
+<details><summary>📝 Text version (copy / search)</summary>
 
 > ❓ **Question.** A block enters a rough strip at $6$ m/s. The coefficient of friction grows as $\mu = 0.4x$ ($x$ in metre from the start of the strip). How far does it go?
 
@@ -527,6 +706,8 @@ Related: [Concepts](./01-concepts.md) · [Practice Range](./03-practice.md) · [
 > [!WARNING]
 > **Trap.** Using the final value of $\mu$ for the whole path. That gives a shorter, wrong distance.
 
+</details>
+
 ---
 
 <a id="advanced"></a>
@@ -534,6 +715,10 @@ Related: [Concepts](./01-concepts.md) · [Practice Range](./03-practice.md) · [
 
 <a id="a1"></a>
 ### A1 · Spring on a rough floor: total path
+
+![A1 Spring on a rough floor: total path](./assets/cards/a1.webp)
+
+<details><summary>📝 Text version (copy / search)</summary>
 
 > ❓ **Question.** *(Numerical)* A $2$ kg block on a rough floor ($\mu_s=\mu_k=0.2$) is attached to a wall by a spring, $k=100$ N/m. The spring is compressed $50$ cm and the block is released from rest. Find the total path length before it stops for good, and its final position.
 
@@ -553,10 +738,16 @@ Related: [Concepts](./01-concepts.md) · [Practice Range](./03-practice.md) · [
 > [!WARNING]
 > **Trap.** $\tfrac12kx^2=fd$ gives $3.125$ m. It assumes the block stops at the natural length.
 
+</details>
+
 ---
 
 <a id="a2"></a>
 ### A2 · Two blocks, spring and a wall
+
+![A2 Two blocks, spring and a wall](./assets/cards/a2.webp)
+
+<details><summary>📝 Text version (copy / search)</summary>
 
 > ❓ **Question.** *(One or more correct)* Blocks P ($2$ kg) and Q ($6$ kg) are joined by a light spring, $k=800$ N/m, on a smooth floor. Q touches a wall. P is pushed towards Q, compressing the spring $10$ cm, and released from rest.
 >
@@ -580,10 +771,16 @@ Related: [Concepts](./01-concepts.md) · [Practice Range](./03-practice.md) · [
 > [!WARNING]
 > **Trap.** "Energy is conserved, so extension = compression." The system now also moves as a whole.
 
+</details>
+
 ---
 
 <a id="a3"></a>
 ### A3 · Leaves the loop, lands at the lowest point
+
+![A3 Leaves the loop, lands at the lowest point](./assets/cards/a3.webp)
+
+<details><summary>📝 Text version (copy / search)</summary>
 
 > ❓ **Question.** *(Numerical)* A small block slides from rest at height $H$ down a smooth track into a smooth vertical loop of radius $R$. It loses contact above the level of the centre, and its flight takes it exactly to the lowest point of the loop. Find $H/R$.
 
@@ -605,10 +802,16 @@ Related: [Concepts](./01-concepts.md) · [Practice Range](./03-practice.md) · [
 > [!WARNING]
 > **Trap.** Using $H=2.5R$, which is the condition to complete the loop.
 
+</details>
+
 ---
 
 <a id="a4"></a>
 ### A4 · Block on a movable wedge
+
+![A4 Block on a movable wedge](./assets/cards/a4.webp)
+
+<details><summary>📝 Text version (copy / search)</summary>
 
 > ❓ **Question.** *(Numerical)* A $1$ kg block slides from rest, $0.6$ m high, down a smooth curved wedge of mass $3$ kg that is free to move on a smooth floor. The block leaves the wedge horizontally. Find both speeds and the work done by the normal force on the block.
 
@@ -626,10 +829,16 @@ Related: [Concepts](./01-concepts.md) · [Practice Range](./03-practice.md) · [
 > [!WARNING]
 > **Trap.** Writing $v=\sqrt{2gh}$. That needs a fixed wedge.
 
+</details>
+
 ---
 
 <a id="a5"></a>
 ### A5 · Pendulum and a peg
+
+![A5 Pendulum and a peg](./assets/cards/a5.webp)
+
+<details><summary>📝 Text version (copy / search)</summary>
 
 > ❓ **Question.** *(Numerical)* A bob on a string of length $L$ is released from rest at $60°$ to the vertical. A peg is fixed a distance $d$ vertically below the support. Find the least $d$ for which the bob makes a full circle round the peg, and the tension just before and just after the string touches the peg in that case.
 
@@ -647,10 +856,16 @@ Related: [Concepts](./01-concepts.md) · [Practice Range](./03-practice.md) · [
 > [!WARNING]
 > **Trap.** Using the standard $d=0.6L$. That is for release from the horizontal.
 
+</details>
+
 ---
 
 <a id="a6"></a>
 ### A6 · Slack string through the support
+
+![A6 Slack string through the support](./assets/cards/a6.webp)
+
+<details><summary>📝 Text version (copy / search)</summary>
 
 > ❓ **Question.** *(Advanced classic)* A bob hangs from a string of length $\ell$ and is given a horizontal speed $u$. The string goes slack and the bob then passes exactly through the point of support. Find $u$.
 
@@ -670,10 +885,16 @@ Related: [Concepts](./01-concepts.md) · [Practice Range](./03-practice.md) · [
 > [!WARNING]
 > **Trap.** Assuming the string goes slack at the top. There it would need $u=\sqrt{5g\ell}$ and would never go slack.
 
+</details>
+
 ---
 
 <a id="a7"></a>
 ### A7 · Best middle ball
+
+![A7 Best middle ball](./assets/cards/a7.webp)
+
+<details><summary>📝 Text version (copy / search)</summary>
 
 > ❓ **Question.** *(Numerical)* Balls of mass $1$ kg, $M$ and $16$ kg are in a line at rest except the first, which moves towards the others. All collisions are head-on and elastic. Find $M$ so that the last ball gets the greatest speed, and the percentage of energy it then gets. Compare with no middle ball.
 
@@ -691,10 +912,16 @@ Related: [Concepts](./01-concepts.md) · [Practice Range](./03-practice.md) · [
 > [!WARNING]
 > **Trap.** Guessing the average mass. The best value is the geometric mean $\sqrt{m_1m_3}$.
 
+</details>
+
 ---
 
 <a id="a8"></a>
 ### A8 · Chain falling on a scale
+
+![A8 Chain falling on a scale](./assets/cards/a8.webp)
+
+<details><summary>📝 Text version (copy / search)</summary>
 
 > ❓ **Question.** *(Numerical)* A uniform chain ($0.6$ kg, $1.2$ m) is held vertically with its lower end just touching a weighing scale, then released. Find the force on the scale when half the chain has landed, and the total heat produced.
 
@@ -714,10 +941,16 @@ Related: [Concepts](./01-concepts.md) · [Practice Range](./03-practice.md) · [
 > [!WARNING]
 > **Trap.** Reading only the weight of the landed part ($3$ N).
 
+</details>
+
 ---
 
 <a id="a9"></a>
 ### A9 · Sand on a moving belt
+
+![A9 Sand on a moving belt](./assets/cards/a9.webp)
+
+<details><summary>📝 Text version (copy / search)</summary>
 
 > ❓ **Question.** *(Numerical)* Sand falls vertically with negligible speed at $2$ kg/s on a belt moving at $3$ m/s. The belt also lifts the sand through a height of $5$ m. Find the motor power needed and the rate of heating.
 
@@ -735,10 +968,16 @@ Related: [Concepts](./01-concepts.md) · [Practice Range](./03-practice.md) · [
 > [!WARNING]
 > **Trap.** Using $\tfrac12v^2\thinspace dm/dt$ for the motor. Exactly half of the push is always lost.
 
+</details>
+
 ---
 
 <a id="a10"></a>
 ### A10 · Potential well with escape
+
+![A10 Potential well with escape](./assets/cards/a10.webp)
+
+<details><summary>📝 Text version (copy / search)</summary>
 
 > ❓ **Question.** *(One or more correct)* A $1$ kg particle moves on $x>0$ with $U(x)=\dfrac{8}{x^2}-\dfrac{8}{x}$ J. It is released from rest at $x=\tfrac43$ m.<br>(A) $x=2$ m is a stable equilibrium.<br>(B) It oscillates between $\tfrac43$ m and $4$ m.<br>(C) Its maximum speed is $1$ m/s.<br>(D) It needs $2$ J more to escape to infinity.
 
@@ -758,10 +997,16 @@ Related: [Concepts](./01-concepts.md) · [Practice Range](./03-practice.md) · [
 > [!WARNING]
 > **Trap.** Measuring the escape energy from the bottom of the well instead of from the particle's own energy.
 
+</details>
+
 ---
 
 <a id="a11"></a>
 ### A11 · Largest deflection
+
+![A11 Largest deflection](./assets/cards/a11.webp)
+
+<details><summary>📝 Text version (copy / search)</summary>
 
 > ❓ **Question.** *(Numerical)* A ball of mass $2m$ hits a ball of mass $m$ at rest. The collision is elastic but not head-on. Find the greatest angle through which the heavier ball can be deflected.
 
@@ -779,10 +1024,16 @@ Related: [Concepts](./01-concepts.md) · [Practice Range](./03-practice.md) · [
 > [!WARNING]
 > **Trap.** Using the $90°$ rule. It is only for equal masses.
 
+</details>
+
 ---
 
 <a id="a12"></a>
 ### A12 · Block sliding on a free plank
+
+![A12 Block sliding on a free plank](./assets/cards/a12.webp)
+
+<details><summary>📝 Text version (copy / search)</summary>
 
 > ❓ **Question.** *(Paragraph)* A $1$ kg block is given $6$ m/s on top of a $2$ kg plank at rest on a smooth floor. $\mu=0.4$ between them. Find (i) the final common speed, (ii) the least plank length so that the block does not fall off, (iii) the work done by friction on the block and on the plank.
 
@@ -800,10 +1051,16 @@ Related: [Concepts](./01-concepts.md) · [Practice Range](./03-practice.md) · [
 > [!WARNING]
 > **Trap.** Using the block's ground distance ($4$ m) in the heat equation.
 
+</details>
+
 ---
 
 <a id="a13"></a>
 ### A13 · Spring, pulley and hanging mass
+
+![A13 Spring, pulley and hanging mass](./assets/cards/a13.webp)
+
+<details><summary>📝 Text version (copy / search)</summary>
 
 > ❓ **Question.** *(Numerical)* A $3$ kg block on a smooth table is tied to a wall by a spring ($k=100$ N/m) and, by a string over a light pulley, to a hanging $1$ kg block. The system is released with the spring unstretched. Find the maximum extension, the maximum speed and the string tension at maximum extension.
 
@@ -821,10 +1078,16 @@ Related: [Concepts](./01-concepts.md) · [Practice Range](./03-practice.md) · [
 > [!WARNING]
 > **Trap.** Putting $kx=mg$ for the maximum extension. That gives only the equilibrium point.
 
+</details>
+
 ---
 
 <a id="a14"></a>
 ### A14 · Matching: string or rod
+
+![A14 Matching: string or rod](./assets/cards/a14.webp)
+
+<details><summary>📝 Text version (copy / search)</summary>
 
 > ❓ **Question.** *(Matching)* A $1$ kg bob at the lowest point is given speed $u$. Length $=1$ m, $g=10$. Match each case with what happens.
 >
@@ -851,10 +1114,16 @@ Related: [Concepts](./01-concepts.md) · [Practice Range](./03-practice.md) · [
 > [!WARNING]
 > **Trap.** Using $5g\ell$ for a rod. A rod can push, so $4g\ell$ is enough.
 
+</details>
+
 ---
 
 <a id="a15"></a>
 ### A15 · Is the force conservative?
+
+![A15 Is the force conservative?](./assets/cards/a15.webp)
+
+<details><summary>📝 Text version (copy / search)</summary>
 
 > ❓ **Question.** *(One or more correct)* $\vec F_1 = y\thinspace \hat i+2x\thinspace \hat j$ and $\vec F_2 = 2xy\thinspace \hat i+x^2\thinspace \hat j$ (SI). A particle goes from $(0,0)$ to $(1,1)$.<br>(A) Work by $\vec F_1$ along $y=x$ is $1.5$ J.<br>(B) Work by $\vec F_1$ is the same along every path.<br>(C) Work by $\vec F_2$ is $1$ J along every path.<br>(D) For $\vec F_2$, $U=-x^2y$ + constant.
 
@@ -873,6 +1142,8 @@ Related: [Concepts](./01-concepts.md) · [Practice Range](./03-practice.md) · [
 
 > [!WARNING]
 > **Trap.** Testing one path and concluding the force is conservative.
+
+</details>
 
 ---
 

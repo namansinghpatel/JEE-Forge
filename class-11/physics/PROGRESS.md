@@ -59,7 +59,7 @@ the full chapter notes PDF.
 ### 04 — Work, Energy & Power ✅ (reworked 2026-12-24, new standard)
 First chapter on the new standard. Concepts (12 sections, including frames and internal work, and a **Go deeper** map from
 each idea to its problems) · **45 solved** (15 Basic / 15 Medium at JEE Main level / 15 Advanced in JEE Advanced pattern, each
-with Think first, steps and Trap) · **45 practice** (same split, hints + solutions) · deep dive · one-page printable formula
+with Think first, steps and Trap, shown as handwritten-style colour cards) · **45 practice** (same split, hints + solutions) · deep dive · one-page printable formula
 sheet (`assets/formula-sheet.png` / `.pdf`) · flash cards · "JEE Questions by Me" log. Coaching notes are linked from
 `notes/README.md` (Google Drive), and own handwritten pages go in `notes/my-pages/`.
 
