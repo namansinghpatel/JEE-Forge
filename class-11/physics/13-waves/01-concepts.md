@@ -4,6 +4,8 @@
 > **Prerequisites:** oscillations and phase (Chapter 12), tension, gases ($\gamma$, Chapters 10 and 11)
 > **JEE weightage:** High: one question in nearly every JEE Main paper (strings, pipes, beats, Doppler) and a regular in Advanced.
 
+> 🌱 **New to this chapter? Start with [Learn It Step by Step](./00-learn.md).** This page is for revision.
+
 > 🖨️ **Print it in colour:** [concepts.pdf](./assets/concepts.pdf)
 
 ## 📑 Index
