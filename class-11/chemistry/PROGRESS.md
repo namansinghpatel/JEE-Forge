@@ -8,7 +8,7 @@ Chapters are tagged **Physical / Organic / Inorganic**, since that is how JEE ch
 
 | # | Chapter | Branch | Status |
 |---|---|---|---|
-| 01 | [Some Basic Concepts (Mole Concept)](./01-mole-concept/) | Physical | ✅ built |
+| 01 | [Some Basic Concepts (Mole Concept)](./01-mole-concept/) | Physical | ✅ built · ⭐ new standard |
 | 02 | [Structure of Atom](./02-structure-of-atom/) | Physical | ✅ built |
 | 03 | [Classification of Elements & Periodicity](./03-classification-periodicity/) | Inorganic | ✅ built |
 | 04 | [Chemical Bonding & Molecular Structure](./04-chemical-bonding/) | Inorganic | ✅ built |
@@ -24,11 +24,13 @@ Chapters are tagged **Physical / Organic / Inorganic**, since that is how JEE ch
 
 ## Built-chapter detail
 
-### 01 — Mole Concept ✅
-Concepts (8 sections, LaTeX + 3 SVGs: concept map, mole bridge, limiting reagent) ·
-35 solved numericals (10/15/10, with strategy steps) · 35 practice problems
-(approach-hints + collapsible solutions) · deep-dive · formula recap ·
-notes entry point (`notes/notes.md`) · "JEE Questions by Me" log.
+### 01 — Mole Concept ✅ (reworked 2026-12-24, new standard)
+Same standard as the reworked Physics chapters. Concepts (13 sections: 8 core, from the laws of combination to concentration, +
+Advanced on changing units, conservation of atoms, titrations and n-factor, gas analysis, oleum and volume strength, with a
+**Go deeper** map) · **45 solved** (15/15/15) · **45 practice** (15/15/15, hints + solutions) · deep dive (10 sections, including the
+astronomy connection) · one-page printable formula sheet. All shown as handwritten-style colour cards with a text version under each
+card, plus printable PDFs in `assets/`. Coaching notes are linked from `notes/README.md` (Google Drive), together with a list of
+**mistakes found in the coaching sheets** (5 wrong answers in their MCQ key). Own handwritten pages go in `notes/my-pages/`.
 
 ### 02 — Structure of Atom ✅
 Covers **atomic models, Bohr theory, dual nature, Heisenberg uncertainty, quantum numbers and

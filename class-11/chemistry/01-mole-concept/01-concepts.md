@@ -1,181 +1,425 @@
 # Mole Concept — Concepts
 
-> **Class 11 · Chemistry · Chapter 1** — Some Basic Concepts of Chemistry
-> **Branch:** Physical Chemistry
-> **Prerequisites:** basic atomic structure, simple algebra, ratios
-> **JEE weightage:** High & foundational — the mole is the "currency" of all of chemistry; stoichiometry questions appear every year, and this chapter underpins Physical and Inorganic numericals.
+> **Class 11 · Chemistry · Chapter 1** — Some Basic Concepts of Chemistry: laws, moles, formulae, stoichiometry, concentration
+> **Prerequisites:** ratios and percentages; [significant figures](../../physics/01-units-measurements/01-concepts.md) (Physics, Chapter 1)
+> **JEE weightage:** High. Direct questions every year, and almost every numerical in Physical Chemistry begins here.
 
-<!-- RENDERING: inside math use \cdot (not ·), \to (not →). Units as \text{} or \mathrm{}. Concept map is an SVG. -->
-
----
+> 🖨️ **Print it in colour:** [concepts.pdf](./assets/concepts.pdf)
 
 ## 📑 Index
 
-1. [Why we need the mole](#1-why-we-need-the-mole)
-2. [Laws of chemical combination](#2-laws-of-chemical-combination)
-3. [Atomic, molecular and formula mass](#3-atomic-molecular-and-formula-mass)
-4. [The mole and Avogadro's number](#4-the-mole-and-avogadros-number)
-5. [The mole bridge — converting between mass, number and volume](#5-the-mole-bridge--converting-between-mass-number-and-volume)
-6. [Percentage composition and formulae](#6-percentage-composition-and-formulae)
-7. [Stoichiometry and the limiting reagent](#7-stoichiometry-and-the-limiting-reagent)
-8. [Concentration of solutions](#8-concentration-of-solutions)
+1. [Matter and the laws of combination](#1-laws)
+2. [Atomic and molecular mass](#2-masses)
+3. [The mole](#3-mole)
+4. [The mole bridge](#4-bridge)
+5. [Percentage composition and formulae](#5-formulae)
+6. [Reading a balanced equation](#6-stoichiometry)
+7. [Limiting reagent, yield and purity](#7-limiting)
+8. [Concentration of solutions](#8-concentration)
 
-Related: [Solved Numericals](./02-solved-numericals.md) · [Practice Range](./03-practice.md) · [Deep Dive](./04-deep-dive.md) · [Formula Recap](./05-formula-recap.md)
+**Advanced (JEE Main & Advanced depth):**
+
+9. [Changing one concentration unit into another](#9-converting)
+10. [Conservation of atoms: skip the middle steps](#10-atoms)
+11. [Titrations, back titrations and n-factor](#11-titration)
+12. [Gas analysis, oleum and volume strength](#12-special)
+13. [🔭 Go deeper: which problem trains which idea](#13-go-deeper)
+
+Related: [Solved Numericals](./02-solved-numericals.md) · [Practice Range](./03-practice.md) · [Deep Dive](./04-deep-dive.md) · [Formula Sheet](./05-formula-recap.md)
 
 ---
 
 ## 🗺️ Concept map
 
-![Mole Concept concept map](./assets/concept-map.svg)
+![Mole Concept concept map](./assets/cards/c0.webp)
 
 ---
 
-## 1. Why we need the mole
+<a id="1-laws"></a>
+## 1. Matter and the laws of combination
 
-Atoms and molecules are unimaginably small — a single drop of water holds more molecules than there are stars in the observable universe. We cannot count them one by one, and we cannot weigh one atom on a balance. So chemistry needs a **counting unit** that links the invisible world of atoms to the grams we can actually measure in the lab.
+![1. Matter and the laws of combination](./assets/cards/c1.webp)
 
-That unit is the **mole**. Just as "a dozen" always means 12 and "a ream" always means 500, **a mole always means $6.022\times10^{23}$ particles**. The genius of the mole is that *one mole of any substance, in grams, equals its atomic or molecular mass*. So 1 mole of carbon weighs 12 g, 1 mole of water weighs 18 g — and both contain the same number of particles.
+<details><summary>📝 Text version (copy / search, clickable links)</summary>
+
+**Pure substances** (elements, compounds) have a fixed composition. **Mixtures** do not. A mixture is **homogeneous** (salt water, air) or **heterogeneous** (sand and water).
+
+| Law | In simple words | Example |
+|---|---|---|
+| Conservation of mass (Lavoisier) | total mass does not change | $10$ g $\mathrm{CaCO_3}\to5.6$ g CaO $+\ 4.4$ g $\mathrm{CO_2}$ |
+| Definite proportions (Proust) | one compound, one mass ratio | water is always H : O $=1:8$ |
+| Multiple proportions (Dalton) | two compounds of A and B: for a fixed mass of A, the masses of B are in a small whole-number ratio | CO and $\mathrm{CO_2}$: $16:32=1:2$ |
+| Gaseous volumes (Gay-Lussac) | gases react in simple volume ratios (same $T$, $P$) | $2$ L $\mathrm{H_2}+1$ L $\mathrm{O_2}\to2$ L steam |
+| Avogadro's law | equal volumes of gases at the same $T$, $P$ hold equal numbers of **molecules** | this is why the volume ratios are simple |
+
+**Dalton's atomic theory** explains the first three laws: atoms are only rearranged, never made or destroyed in a chemical reaction.
+
+> [!WARNING]
+> Two of Dalton's ideas are now corrected. Atoms **can** be divided (electrons, protons, neutrons). Atoms of one element **can** differ in mass (isotopes).
 
 > [!NOTE]
-> The mole is the bridge between two worlds: the **microscopic** (atoms, molecules — things we count) and the **macroscopic** (grams, litres — things we measure). Almost every calculation in this chapter is really "convert to moles, do the ratio, convert back."
+> Because of isotopes, the law of definite proportions holds only if the isotope mix is the same. $\mathrm{H_2O}$ and $\mathrm{D_2O}$ have different mass ratios.
+
+</details>
 
 ---
 
-## 2. Laws of chemical combination
+<a id="2-masses"></a>
+## 2. Atomic and molecular mass
 
-Before the mole, chemists discovered simple weight-ratio rules by careful experiment. These laws are *why* the mole idea works.
+![2. Atomic and molecular mass](./assets/cards/c2.webp)
 
-| Law | Statement | Example |
-|---|---|---|
-| **Conservation of mass** (Lavoisier) | Mass is neither created nor destroyed in a reaction. | Total mass of reactants = total mass of products. |
-| **Definite proportions** (Proust) | A given compound always has the same elements in the same mass ratio. | Water is always 1 : 8 (H : O) by mass. |
-| **Multiple proportions** (Dalton) | When two elements form more than one compound, the masses of one that combine with a fixed mass of the other are in small whole-number ratios. | $\text{CO}$ and $\text{CO}_2$: O per 12 g C is 16 g vs 32 g → ratio 1 : 2. |
-| **Gay-Lussac (gaseous volumes)** | Gases react in simple whole-number volume ratios (same T, P). | $\text{H}_2 + \text{Cl}_2 \to 2\text{HCl}$: 1 : 1 : 2 by volume. |
-| **Avogadro's law** | Equal volumes of all gases, at the same T and P, contain equal numbers of molecules. | This is what connects gas volume to number of molecules. |
+<details><summary>📝 Text version (copy / search, clickable links)</summary>
+
+$$1\ \text{u} = \tfrac{1}{12}\ \text{of the mass of one C-12 atom} = 1.66\times10^{-24}\ \text{g}$$
+
+- **Atomic mass:** the average over the natural isotopes, in u.
+- **Molecular mass:** the sum over the atoms of one molecule. $\mathrm{H_2O}$: $2(1)+16=18$ u.
+- **Formula mass:** the same sum for ionic solids, which have no molecules. NaCl: $23+35.5=58.5$ u.
+
+**Average atomic mass** (weights are the abundances):
+$$\boxed{\bar A = x_1A_1+x_2A_2+\cdots \qquad x_1+x_2+\cdots = 1}$$
 
 > [!TIP]
-> **Multiple proportions** is a favourite short MCQ: fix the mass of one element, compare the masses of the other across the two compounds, and show the ratio is small whole numbers.
+> The average always lies **between** the isotope masses, and closer to the more common one. For chlorine $35.45$ is much closer to $35$ than to $37$.
+
+> [!NOTE]
+> No single chlorine atom has a mass of $35.5$ u. It is an average, like "$2.3$ children per family".
+
+</details>
 
 ---
 
-## 3. Atomic, molecular and formula mass
+<a id="3-mole"></a>
+## 3. The mole
 
-- **Atomic mass** is measured in **atomic mass units (u)**, defined so that one carbon-12 atom weighs exactly $12\ \text{u}$. So $1\ \text{u} = \tfrac{1}{12}$ of a C-12 atom.
-- **Average atomic mass** accounts for isotopes — it is the weighted average by natural abundance:
-$$\bar{A} = \sum (\text{fractional abundance}\times\text{isotope mass})$$
-For chlorine: $0.75(35) + 0.25(37) = 35.5\ \text{u}$.
-- **Molecular mass** = sum of atomic masses of all atoms in a molecule. For $\text{H}_2\text{O}$: $2(1) + 16 = 18\ \text{u}$.
-- **Formula mass** is used for ionic compounds (which have no discrete molecules). For $\text{NaCl}$: $23 + 35.5 = 58.5\ \text{u}$.
+![3. The mole](./assets/cards/c3.webp)
+
+<details><summary>📝 Text version (copy / search, clickable links)</summary>
+
+A mole is a **number**, like a dozen:
+$$\boxed{1\ \text{mole} = 6.022\times10^{23}\ \text{particles} = N_A}$$
+
+**Molar mass** $M$ is the mass of one mole in g/mol. It has the **same number** as the mass of one particle in u. One atom of carbon: $12$ u. One mole of carbon: $12$ g.
+
+$$1\ \text{g} = N_A\ \text{u}$$
+
+| $1$ mol of | Mass | Contains |
+|---|---|---|
+| O atoms | $16$ g | $N_A$ atoms |
+| $\mathrm{O_2}$ | $32$ g | $N_A$ molecules, $2N_A$ atoms |
+| $\mathrm{H_2O}$ | $18$ g | $3N_A$ atoms, $10N_A$ electrons |
+| $\mathrm{CaCl_2}$ | $111$ g | $N_A\ \mathrm{Ca^{2+}}$ and $2N_A\ \mathrm{Cl^-}$: $3N_A$ ions |
+
+> [!WARNING]
+> Always ask "one mole of **what**?" One mole of oxygen **atoms** and one mole of oxygen **molecules** are different amounts.
+
+> [!NOTE]
+> Older books define the mole by "$12$ g of carbon-12". Since $2019$ it is defined by the exact number $6.02214076\times10^{23}$. Your calculations do not change.
+
+</details>
+
+---
+
+<a id="4-bridge"></a>
+## 4. The mole bridge
+
+![4. The mole bridge](./assets/cards/c4.webp)
+
+<details><summary>📝 Text version (copy / search, clickable links)</summary>
+
+**Everything goes through moles:**
+$$\boxed{n = \frac{\text{mass}}{M} = \frac{\text{number}}{N_A} = \frac{V_{gas}}{V_m}}$$
+
+| Condition | Molar volume $V_m$ of a gas |
+|---|---|
+| $0$ °C and $1$ atm (older STP) | $22.4$ L |
+| $0$ °C and $1$ bar (IUPAC and NCERT STP) | $22.7$ L |
+| any other $T$, $P$ | use $PV = nRT$ |
+
+**Useful for gases:**
+$$\rho = \frac{PM}{RT} \qquad M = 2\times\text{vapour density}$$
 
 > [!IMPORTANT]
-> **Gram atomic / molecular mass** is the atomic/molecular mass expressed in **grams** — and that quantity is exactly **one mole**. 12 u → 12 g = 1 mol of C atoms. This single idea is what makes "mass in grams" and "number of moles" interchangeable.
-
----
-
-## 4. The mole and Avogadro's number
-
-**Avogadro's number (constant):**
-$$N_A = 6.022\times10^{23}\ \text{particles per mole}$$
-
-**One mole** is the amount of substance containing $N_A$ elementary entities (atoms, molecules, ions, electrons — you must say *of what*).
-
-**Molar mass ($M$)** is the mass of one mole, in $\text{g mol}^{-1}$. Numerically it equals the atomic/molecular/formula mass in u.
-
-The three defining relationships:
-$$n = \frac{\text{mass } (m)}{\text{molar mass } (M)}, \qquad N = n\times N_A, \qquad V_{gas} = n\times 22.4\ \text{L (at STP)}$$
+> Use the molar volume that the question gives. In these notes STP means $1$ atm and $22.4$ L unless something else is stated.
 
 > [!WARNING]
-> "One mole of oxygen" is ambiguous — **1 mole of $\text{O}_2$ molecules** ($32\ \text{g}$, $N_A$ molecules, $2N_A$ atoms) is different from **1 mole of O atoms** ($16\ \text{g}$, $N_A$ atoms). Always track whether you are counting atoms, molecules or ions.
-
-> **STP note:** JEE/NCERT now uses the current STP (273.15 K, 1 bar) giving molar volume $22.711\ \text{L}$. The older value $22.4\ \text{L}$ (at 1 atm) is still widely used. **Read the question** — use the value it specifies; we use $22.4\ \text{L}$ here unless stated.
-
----
-
-## 5. The mole bridge — converting between mass, number and volume
-
-Almost every problem is a trip across this bridge. Moles sit in the middle; everything else is one multiply or divide away.
-
-![The mole bridge: mass ↔ moles ↔ number, and moles ↔ gas volume](./assets/mole-bridge.svg)
-
-$$\boxed{\;\text{mass (g)} \;\xrightleftharpoons[\;\times M\;]{\;\div M\;}\; \text{MOLES } (n) \;\xrightleftharpoons[\;\div N_A\;]{\;\times N_A\;}\; \text{number of particles}\;}$$
-$$\text{MOLES } (n) \;\xrightleftharpoons[\;\div 22.4\;]{\;\times 22.4\ \text{L}\;}\; \text{volume of gas at STP}$$
-
-**Worked mini-example.** How many molecules are in $9\ \text{g}$ of water?
-$$n = \frac{9}{18} = 0.5\ \text{mol} \;\Rightarrow\; N = 0.5\times6.022\times10^{23} = 3.011\times10^{23}\ \text{molecules}$$
+> $22.4$ L is only for **gases**. One mole of liquid water fills $18$ mL.
 
 > [!TIP]
-> Never jump straight from grams to molecules or from grams to litres. **Always land on moles first.** Moles is the airport every route connects through.
+> Gases at the same $T$ and $P$: volume ratio = mole ratio. You need no molar volume at all.
+
+</details>
 
 ---
 
-## 6. Percentage composition and formulae
+<a id="5-formulae"></a>
+## 5. Percentage composition and formulae
 
-**Percentage composition** — the mass % of each element in a compound:
-$$\%\,\text{element} = \frac{(\text{number of atoms})\times(\text{atomic mass})}{\text{molar mass}}\times 100$$
+![5. Percentage composition and formulae](./assets/cards/c5.webp)
 
-**Empirical formula** — the *simplest whole-number ratio* of atoms (e.g. $\text{CH}_2\text{O}$).
-**Molecular formula** — the *actual* number of atoms (e.g. glucose $\text{C}_6\text{H}_{12}\text{O}_6$).
+<details><summary>📝 Text version (copy / search, clickable links)</summary>
 
-$$\text{Molecular formula} = (\text{Empirical formula})\times n, \qquad n = \frac{\text{molar mass}}{\text{empirical formula mass}}$$
+$$\%\ \text{of an element} = \frac{\text{atoms}\times\text{atomic mass}}{M}\times100$$
 
-**Steps to find the empirical formula from % composition:**
-1. Take 100 g of compound → the % values become grams.
-2. Divide each element's mass by its atomic mass → moles of each.
-3. Divide all mole values by the smallest → simplest ratio.
-4. Round to whole numbers (multiply up if you get .5, .33, .25).
+**Empirical formula:** the simplest ratio of atoms. **Molecular formula:** the real number of atoms.
+$$\boxed{\text{molecular formula} = (\text{empirical formula})_k \qquad k = \frac{M}{\text{empirical mass}}}$$
 
----
+**From percentages to a formula:**
 
-## 7. Stoichiometry and the limiting reagent
+1. Take $100$ g. Percentages become grams.
+2. Divide each by the **atomic** mass.
+3. Divide all by the smallest result.
+4. If you see $.5$, multiply all by $2$. If $.33$ or $.67$, by $3$. If $.25$ or $.75$, by $4$.
 
-A **balanced equation** is a recipe in moles. The coefficients are **mole ratios**:
-$$2\text{H}_2 + \text{O}_2 \to 2\text{H}_2\text{O} \quad\text{means}\quad 2\ \text{mol H}_2 : 1\ \text{mol O}_2 : 2\ \text{mol H}_2\text{O}$$
-
-**The limiting reagent** is the reactant that runs out first — it decides how much product forms. The other reactant is "in excess" and some is left over.
-
-![Limiting reagent: the reactant that runs out first controls the product](./assets/limiting-reagent.svg)
-
-**How to find the limiting reagent:**
-1. Convert each reactant's mass to moles.
-2. Divide each by its coefficient in the balanced equation.
-3. The **smallest** result marks the **limiting reagent**.
-4. Base all product amounts on the limiting reagent.
+**From burning (C, H, O compounds):** C from $\mathrm{CO_2}$, H from $\mathrm{H_2O}$ (**two** H each), O by subtraction:
+$$m_C = \tfrac{12}{44}m(\mathrm{CO_2}) \qquad m_H = \tfrac{2}{18}m(\mathrm{H_2O}) \qquad m_O = m-m_C-m_H$$
 
 > [!WARNING]
-> You **cannot** tell the limiting reagent just by which reactant has fewer grams or fewer moles — you must compare *moles ÷ coefficient*. A reactant can be present in a larger amount and still run out if the recipe demands a lot of it.
+> Never round $1.5$ to $2$ or $1.33$ to $1$. Multiply. Only values such as $1.98$ or $3.02$ may be rounded.
 
-**Percentage yield** compares what you actually got to the theoretical maximum:
-$$\%\,\text{yield} = \frac{\text{actual yield}}{\text{theoretical yield}}\times 100$$
+</details>
 
 ---
 
+<a id="6-stoichiometry"></a>
+## 6. Reading a balanced equation
+
+![6. Reading a balanced equation](./assets/cards/c6.webp)
+
+<details><summary>📝 Text version (copy / search, clickable links)</summary>
+
+The coefficients count **moles** (and molecules), never grams.
+
+| | $\mathrm{N_2}$ | $\mathrm{3H_2}$ | $\mathrm{2NH_3}$ |
+|---|---|---|---|
+| Molecules | $1$ | $3$ | $2$ |
+| Moles | $1$ | $3$ | $2$ |
+| Gas volumes (same $T$, $P$) | $1$ | $3$ | $2$ |
+| Mass | $28$ g | $6$ g | $34$ g |
+
+Mass is conserved ($28+6=34$). The number of moles is **not** ($4\to2$).
+
+**For** $a\mathrm{A}+b\mathrm{B}\to c\mathrm{C}$ **the amounts that react or form obey:**
+$$\boxed{\frac{n_A}{a} = \frac{n_B}{b} = \frac{n_C}{c}}$$
+
+**Route:** grams of A → moles of A → moles of C → grams (or litres) of C.
+
+> [!TIP]
+> Balance first, always. In burning: balance C, then H, then O last.
+
+</details>
+
+---
+
+<a id="7-limiting"></a>
+## 7. Limiting reagent, yield and purity
+
+![7. Limiting reagent, yield and purity](./assets/cards/c7.webp)
+
+<details><summary>📝 Text version (copy / search, clickable links)</summary>
+
+The **limiting reagent** is used up first. It decides how much product forms.
+$$\boxed{\text{limiting reagent} = \text{the one with the smallest } \frac{\text{moles}}{\text{coefficient}}}$$
+
+**Reaction table** for $1$ mol $\mathrm{N_2}$ and $5$ mol $\mathrm{H_2}$:
+
+| | $\mathrm{N_2}$ | $\mathrm{3H_2}$ | $\mathrm{2NH_3}$ |
+|---|---|---|---|
+| Start | $1$ | $5$ | $0$ |
+| Change | $-1$ | $-3$ | $+2$ |
+| End | $0$ | $2$ | $2$ |
+
+$$\%\ \text{yield} = \frac{\text{actual}}{\text{possible}}\times100 \qquad \%\ \text{purity} = \frac{\text{pure mass}}{\text{sample mass}}\times100$$
+
+> [!WARNING]
+> Not the smallest mass, and not the smallest number of moles. Divide by the coefficient first.
+
+> [!NOTE]
+> If moles ÷ coefficient is the **same** for all reactants, nothing is left over and there is no single limiting reagent.
+
+</details>
+
+---
+
+<a id="8-concentration"></a>
 ## 8. Concentration of solutions
 
-How much solute sits in a given amount of solvent or solution. Learn which quantity is in the denominator — that is what makes each term different.
+![8. Concentration of solutions](./assets/cards/c8.webp)
 
-| Term | Formula | Denominator | Depends on T? |
-|---|---|---|---|
-| **Molarity ($M$)** | $\dfrac{\text{moles of solute}}{\text{litres of solution}}$ | volume of **solution** | Yes (volume expands) |
-| **Molality ($m$)** | $\dfrac{\text{moles of solute}}{\text{kg of solvent}}$ | mass of **solvent** | No (mass fixed) |
-| **Mole fraction ($x$)** | $\dfrac{\text{moles of component}}{\text{total moles}}$ | total moles | No |
-| **Mass %** | $\dfrac{\text{mass of solute}}{\text{mass of solution}}\times100$ | mass of solution | No |
-| **ppm** | $\dfrac{\text{mass of solute}}{\text{mass of solution}}\times10^{6}$ | mass of solution | No |
+<details><summary>📝 Text version (copy / search, clickable links)</summary>
 
-**Dilution** (adding solvent keeps moles of solute fixed):
-$$M_1 V_1 = M_2 V_2$$
+| Unit | Formula | Changes with $T$? |
+|---|---|---|
+| Molarity $M$ | moles of solute ÷ **litres of solution** | yes |
+| Molality $m$ | moles of solute ÷ **kg of solvent** | no |
+| Mole fraction $x$ | moles of one ÷ total moles | no |
+| Mass % (w/w) | mass of solute ÷ mass of solution × $100$ | no |
+| % w/v | grams of solute in $100$ mL of solution | yes |
+| ppm | mass of solute ÷ mass of solution × $10^6$ | no |
 
-**From density and mass %** (a common Advanced step), molarity is:
-$$M = \frac{10\times d\times(\text{mass }\%)}{\text{molar mass}} \qquad (d \text{ in g/mL})$$
+**Dilution and mixing (same solute):** moles are conserved.
+$$\boxed{M_1V_1 = M_2V_2 \qquad M = \frac{M_1V_1+M_2V_2}{V_{final}}}$$
+
+- mL × molarity = **millimoles**. This saves much writing.
+- In water, $1$ ppm is about $1$ mg per litre.
+
+> [!WARNING]
+> Volumes of different liquids do **not** simply add. $50$ mL ethanol $+\ 50$ mL water gives about $96$ mL. Masses always add. For dilute water solutions adding volumes is a good approximation.
 
 > [!TIP]
-> Molarity changes with temperature (the solution expands); **molality and mole fraction do not**, because they are built on mass, not volume. That is why molality is preferred for temperature-dependent work.
+> For ions multiply by the number in the formula: $0.1$ M $\mathrm{CaCl_2}$ has $0.2$ M $\mathrm{Cl^-}$.
+
+</details>
+
+---
+
+<a id="9-converting"></a>
+## 9. Changing one concentration unit into another
+
+![9. Changing one concentration unit into another](./assets/cards/c9.webp)
+
+<details><summary>📝 Text version (copy / search, clickable links)</summary>
+
+**The safe method: choose a convenient amount, then make a small list.**
+
+| Given | Take | Then write down |
+|---|---|---|
+| Molarity and density | $1$ L of solution | total mass, mass of solute, mass of solvent |
+| Molality | $1000$ g of solvent | moles of solute, moles of solvent |
+| Mass % | $100$ g of solution | grams of each |
+| Mole fraction | $1$ mol in total | moles of each |
+
+**Results** ($d$ in g/mL, $M_s$ = molar mass of solute, $M_0$ = molar mass of solvent):
+$$\boxed{M = \frac{10\thinspace d\times\%}{M_s} \qquad m = \frac{1000M}{1000d-M\thinspace M_s} \qquad m = \frac{1000\thinspace x}{(1-x)M_0}}$$
+
+Here $x$ is the mole fraction of the **solute**.
+
+> [!IMPORTANT]
+> Molarity ↔ molality always needs the **density of the solution**. If no density is given, look for another way.
+
+> [!NOTE]
+> In a very dilute solution in water, molarity and molality are nearly equal, because $1$ L of it holds nearly $1$ kg of water.
+
+</details>
+
+---
+
+<a id="10-atoms"></a>
+## 10. Conservation of atoms: skip the middle steps
+
+![10. Conservation of atoms: skip the middle steps](./assets/cards/c10.webp)
+
+<details><summary>📝 Text version (copy / search, clickable links)</summary>
+
+If all atoms of one element go from A to B, you do **not** need the equations in between:
+$$\boxed{(\text{atoms of X in A})\times n_A = (\text{atoms of X in B})\times n_B}$$
+
+**Example.** All the carbon of $n$ mol of $\mathrm{K_2CO_3}$ ends in $\mathrm{K_2Zn_3[Fe(CN)_6]_2}$. Carbon: $1\times n = 12\times n'$.
+
+**Where it helps:**
+
+- Many reactions in a row (ore → metal, sulphur → acid).
+- Several products at once, such as CO and $\mathrm{CO_2}$: write one equation for C and one for O.
+- Salts formed from $\mathrm{CO_2}$ and NaOH: one equation for C and one for Na.
+
+**Mixtures:** two unknown masses need two equations, usually total **mass** and total **moles** (of gas, of $\mathrm{Cl^-}$, of $\mathrm{H^+}$).
+
+**Yields in a chain multiply.** Steps of $80\%$ and $50\%$ give $40\%$ in total.
+
+> [!WARNING]
+> Use only an element that goes **completely** into the product you count. If some of it escapes or ends elsewhere, the method fails.
+
+</details>
+
+---
+
+<a id="11-titration"></a>
+## 11. Titrations, back titrations and n-factor
+
+![11. Titrations, back titrations and n-factor](./assets/cards/c11.webp)
+
+<details><summary>📝 Text version (copy / search, clickable links)</summary>
+
+**With moles (always works):** use the balanced equation $a\mathrm{A}+b\mathrm{B}\to\ldots$
+$$\frac{M_AV_A}{a} = \frac{M_BV_B}{b}$$
+
+**With equivalents (short way):** every substance has an **n-factor**. At the end point equivalents are equal:
+$$\boxed{n_1M_1V_1 = n_2M_2V_2}$$
+
+| Substance | n-factor |
+|---|---|
+| Acid | $\mathrm{H^+}$ given **in this reaction** |
+| Base | $\mathrm{OH^-}$ given, or $\mathrm{H^+}$ taken |
+| Salt (exchange of ions) | total positive charge: $\mathrm{Al_2(SO_4)_3}$ has $6$ |
+| Oxidiser or reducer | electrons gained or lost **per formula unit** |
+
+Normality $=n\text{-factor}\times$ molarity. Equivalent mass $=\dfrac{M}{n\text{-factor}}$.
+
+**Back titration:** add a known **excess** of acid, then titrate what is left.
+$$\text{used by the sample} = \text{taken}-\text{left}$$
+
+> [!WARNING]
+> The n-factor belongs to the **reaction**, not to the substance. $\mathrm{KMnO_4}$ has $5$ in acid, $3$ in neutral solution and $1$ in strong alkali.
+
+> [!TIP]
+> If the balanced equation is given, use moles. It is safer.
+
+</details>
+
+---
+
+<a id="12-special"></a>
+## 12. Gas analysis, oleum and volume strength
+
+![12. Gas analysis, oleum and volume strength](./assets/cards/c12.webp)
+
+<details><summary>📝 Text version (copy / search, clickable links)</summary>
+
+**Burning a hydrocarbon gas.** All volumes at the same $T$ and $P$:
+$$\mathrm{C}_x\mathrm{H}_y+\left(x+\frac y4\right)\mathrm{O_2}\to x\thinspace \mathrm{CO_2}+\frac y2\thinspace \mathrm{H_2O}$$
+
+- After cooling, water is **liquid**: count its volume as zero.
+- KOH solution absorbs $\mathrm{CO_2}$. Alkaline pyrogallol absorbs $\mathrm{O_2}$.
+- Contraction on cooling after the explosion: $1+\dfrac y4$ volumes for each volume of gas.
+
+**Oleum** is $\mathrm{H_2SO_4}$ with free $\mathrm{SO_3}$. A label of $(100+w)\%$ means: $100$ g needs $w$ g of water.
+$$\boxed{\%\ \text{free } \mathrm{SO_3} = \frac{80}{18}w}$$
+
+**Volume strength of** $\mathrm{H_2O_2}$**:** litres of $\mathrm{O_2}$ at STP from $1$ L of solution, by $\mathrm{2H_2O_2\to2H_2O+O_2}$.
+$$\text{molarity} = \frac{\text{volume strength}}{11.2} \qquad \%\thinspace \text{w/v} = \frac{17}{56}\times\text{volume strength}$$
+
+> [!NOTE]
+> The number $11.2$ belongs to STP at $1$ atm. At $1$ bar it is $11.35$.
+
+</details>
+
+---
+
+<a id="13-go-deeper"></a>
+## 13. 🔭 Go deeper: which problem trains which idea
+
+| Idea | Start here | Then this | Go deeper |
+|---|---|---|---|
+| Counting particles | [B1](./02-solved-numericals.md#b1), [B5](./02-solved-numericals.md#b5) | [P4](./03-practice.md#p4), [P6](./03-practice.md#p6) | [A7](./02-solved-numericals.md#a7), [A8](./02-solved-numericals.md#a8) |
+| Size of $N_A$ | [B2](./02-solved-numericals.md#b2) | [P30](./03-practice.md#p30) | [A14](./02-solved-numericals.md#a14), [P42](./03-practice.md#p42) |
+| Isotopes | [B4](./02-solved-numericals.md#b4) | [M10](./02-solved-numericals.md#m10) | [P28](./03-practice.md#p28) |
+| Finding formulae | [B7](./02-solved-numericals.md#b7) | [M1](./02-solved-numericals.md#m1), [M6](./02-solved-numericals.md#m6) | [M15](./02-solved-numericals.md#m15), [P45](./03-practice.md#p45) |
+| Limiting reagent, yield | [B9](./02-solved-numericals.md#b9) | [M5](./02-solved-numericals.md#m5), [M11](./02-solved-numericals.md#m11) | [A11](./02-solved-numericals.md#a11) |
+| Purity | [M4](./02-solved-numericals.md#m4) | [P29](./03-practice.md#p29) | [A13](./02-solved-numericals.md#a13), [P41](./03-practice.md#p41) |
+| Changing units | [B10](./02-solved-numericals.md#b10), [B12](./02-solved-numericals.md#b12) | [M2](./02-solved-numericals.md#m2), [M3](./02-solved-numericals.md#m3) | [A12](./02-solved-numericals.md#a12), [P44](./03-practice.md#p44) |
+| Mixing solutions | [B11](./02-solved-numericals.md#b11) | [M7](./02-solved-numericals.md#m7), [M8](./02-solved-numericals.md#m8) | [P25](./03-practice.md#p25) |
+| Conservation of atoms | [M9](./02-solved-numericals.md#m9) | [A2](./02-solved-numericals.md#a2), [P35](./03-practice.md#p35) | [A3](./02-solved-numericals.md#a3), [A15](./02-solved-numericals.md#a15) |
+| Mixtures of two solids | [M12](./02-solved-numericals.md#m12) | [A9](./02-solved-numericals.md#a9), [P32](./03-practice.md#p32) | [A10](./02-solved-numericals.md#a10) |
+| Titration | [P24](./03-practice.md#p24) | [A4](./02-solved-numericals.md#a4), [P40](./03-practice.md#p40) | [P37](./03-practice.md#p37) |
+| Gases, oleum, peroxide | [M14](./02-solved-numericals.md#m14), [P26](./03-practice.md#p26) | [P31](./03-practice.md#p31), [P36](./03-practice.md#p36) | [A1](./02-solved-numericals.md#a1), [A5](./02-solved-numericals.md#a5), [A6](./02-solved-numericals.md#a6) |
 
 ---
 
 ## ✅ One-line summary
 
-> The mole links grams to numbers of particles: $n = m/M$, $N = nN_A$, $V = 22.4n$ L at STP.
-> Balanced equations are mole-ratio recipes; the limiting reagent sets the yield; and
-> concentration terms differ only in what sits in their denominator.
+![The whole chapter in one box](./assets/cards/c14.webp)
+
+> Turn everything into **moles**: $n = \dfrac{\text{mass}}{M} = \dfrac{N}{N_A} = \dfrac{V}{V_m}$. A balanced equation is a recipe in moles. The smallest $\dfrac{\text{moles}}{\text{coefficient}}$ is the limiting reagent. Concentration units differ only in what stands below the line. In long chains just follow the **atoms**.
 
 **Next:** [Solved Numericals →](./02-solved-numericals.md)
