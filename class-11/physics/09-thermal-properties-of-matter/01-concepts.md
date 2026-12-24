@@ -4,6 +4,8 @@
 > **Prerequisites:** density and pressure (Chapter 8), heat stress (Chapter 7), ratios
 > **JEE weightage:** High: one or two questions in JEE Main (mixing with ice, conduction, radiation); radiation is a favourite in Advanced.
 
+> 🌱 **New to this chapter? Start with [Learn It Step by Step](./00-learn.md).** This page is for revision.
+
 > 🖨️ **Print it in colour:** [concepts.pdf](./assets/concepts.pdf)
 
 ## 📑 Index
