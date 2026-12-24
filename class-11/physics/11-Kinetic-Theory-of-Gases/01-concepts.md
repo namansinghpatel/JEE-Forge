@@ -4,6 +4,8 @@
 > **Prerequisites:** [Laws of Motion](../03-laws-of-motion/01-concepts.md) (momentum), [Work, Energy & Power](../04-work-energy-power/01-concepts.md)
 > **JEE weightage:** Medium. One question almost every year in Main. In Advanced it usually comes mixed with Thermodynamics.
 
+> 🌱 **New to this chapter? Start with [Learn It Step by Step](./00-learn.md).** This page is for revision.
+
 > 🖨️ **Print it in colour:** [concepts.pdf](./assets/concepts.pdf)
 
 ## 📑 Index
