@@ -1,224 +1,373 @@
 # Straight Lines — Concepts
 
-> **Class 11 · Mathematics · Chapter 6** — Straight Lines (slope, forms of a line, distance, angle, family of lines)
-> **Prerequisites:** coordinate geometry basics (distance, section formula), trigonometry (tan), basic algebra
-> **JEE weightage:** High — slope/angle, the forms of a line, perpendicular distance and the family-of-lines idea appear every year in Main, and feed straight into conic sections, 3-D geometry and vectors.
+> **Class 11 · Maths · Chapter 6** — points, slope, forms of a line, distances, image, families, bisectors, centres of a triangle, pair of lines, locus
+> **Prerequisites:** coordinates, Pythagoras, tangent of an angle, linear equations
+> **JEE weightage:** High: one or two direct questions a year in JEE Main, and the basis for circles and conics.
 
-<!-- RENDERING: inside math use \cdot (not ·), \to (not →), \sum, \frac, \geq/\leq. Concept map is an SVG. -->
-
----
+> 🖨️ **Print it in colour:** [concepts.pdf](./assets/concepts.pdf)
 
 ## 📑 Index
 
-1. [The coordinate plane, distance and slope](#1-slope)
-2. [Angle between two lines; parallel & perpendicular](#2-angle)
-3. [The five forms of a straight line](#3-forms)
-4. [General form and converting between forms](#4-general)
-5. [Distance of a point from a line; distance between parallels](#5-distance)
-6. [Collinearity, foot of perpendicular and image of a point](#6-foot)
-7. [The family of lines through an intersection](#7-family)
+1. [Points: distance, division, area](#1-points-distance-division-are)
+2. [Slope](#2-slope)
+3. [Angle between two lines](#3-angle-between-two-lines)
+4. [The forms of a line](#4-the-forms-of-a-line)
+5. [General form](#5-general-form)
+6. [Distances](#6-distances)
+7. [Foot and mirror image](#7-foot-and-mirror-image)
+8. [Lines through one point](#8-lines-through-one-point)
+9. [Centres of a triangle](#9-centres-of-a-triangle)
 
 **Advanced (JEE Main & Advanced depth):**
 
-8. [Angle bisectors of two lines](#8-bisectors)
-9. [Concurrency and the locus method](#9-concurrency)
-10. [Pair of straight lines (homogeneous second-degree)](#10-pair)
+10. [Bisectors of two lines](#10-bisectors-of-two-lines)
+11. [Pair of lines](#11-pair-of-lines)
+12. [Locus: the path of a point](#12-locus-the-path-of-a-point)
+13. [Shortest ways and moved axes](#13-shortest-ways-and-moved-axes)
+14. [🔭 Go deeper: which problem trains which idea](#14-go-deeper-which-problem-trai)
 
-Related: [Solved Numericals](./02-solved-numericals.md) · [Practice Range](./03-practice.md) · [Deep Dive](./04-deep-dive.md) · [Formula Recap](./05-formula-recap.md)
+Related: [Solved Numericals](./02-solved-numericals.md) · [Practice Range](./03-practice.md) · [Deep Dive](./04-deep-dive.md) · [Formula Sheet](./05-formula-recap.md)
 
 ---
 
 ## 🗺️ Concept map
 
-![Straight Lines concept map](./assets/concept-map.svg)
+![Straight Lines concept map](./assets/cards/c0.webp)
 
 ---
 
-<a id="1-slope"></a>
-## 1. The coordinate plane, distance and slope
+<a id="1-points-distance-division-are"></a>
+## 1. Points: distance, division, area
 
-For points $A(x_1, y_1)$ and $B(x_2, y_2)$:
+![1. Points: distance, division, area](./assets/cards/c1.webp)
 
-$$\text{distance } AB = \sqrt{(x_2 - x_1)^2 + (y_2 - y_1)^2}, \qquad \text{slope } m = \frac{y_2 - y_1}{x_2 - x_1} = \tan\theta$$
+<details><summary>📝 Text version (copy / search, clickable links)</summary>
 
-where $\theta$ is the angle the line makes with the **positive $x$-axis** ($0 \le \theta < 180°$).
+$$\boxed{AB=\sqrt{(x_2-x_1)^2+(y_2-y_1)^2}}$$
 
-- A **horizontal** line has $m = 0$; a **vertical** line has slope **undefined** ($\theta = 90°$).
-- Positive slope rises left-to-right; negative slope falls.
+**$P$ divides $AB$ in the ratio $m:n$** (that is $AP:PB$):
 
-> [!TIP]
-> Slope is the single most useful number for a line: it is $\tan\theta$, it decides parallel/perpendicular,
-> and it drives the angle formula. When $x_2 = x_1$ the line is vertical and slope is undefined — handle that
-> as a special case rather than dividing by zero.
+| | Point |
+|---|---|
+| internally | $\left(\dfrac{mx_2+nx_1}{m+n},\ \dfrac{my_2+ny_1}{m+n}\right)$ |
+| externally | the same with $-n$ instead of $n$ |
+| midpoint | $\left(\dfrac{x_1+x_2}2,\ \dfrac{y_1+y_2}2\right)$ |
 
----
-
-<a id="2-angle"></a>
-## 2. Angle between two lines; parallel & perpendicular
-
-If two lines have slopes $m_1$ and $m_2$, the angle $\theta$ between them satisfies
-
-$$\tan\theta = \left|\frac{m_1 - m_2}{1 + m_1 m_2}\right|.$$
-
-**Special cases:**
-- **Parallel:** $m_1 = m_2$ (same slope).
-- **Perpendicular:** $m_1 m_2 = -1$ (slopes are negative reciprocals).
-
-> [!IMPORTANT]
-> $m_1 m_2 = -1$ for perpendicular and $m_1 = m_2$ for parallel are the two conditions you will use
-> constantly. The angle formula's **denominator $1 + m_1 m_2 = 0$** is exactly the perpendicular case (angle
-> $90°$, $\tan$ undefined) — a neat consistency check.
-
----
-
-<a id="3-forms"></a>
-## 3. The five forms of a straight line
-
-Pick the form that matches the data you are given:
-
-| Form | Equation | Use when you know |
-|---|---|---|
-| Slope–intercept | $y = mx + c$ | slope $m$ and $y$-intercept $c$ |
-| Point–slope | $y - y_1 = m(x - x_1)$ | a point and the slope |
-| Two–point | $y - y_1 = \dfrac{y_2 - y_1}{x_2 - x_1}(x - x_1)$ | two points |
-| Intercept | $\dfrac xa + \dfrac yb = 1$ | $x$-intercept $a$, $y$-intercept $b$ |
-| Normal | $x\cos\alpha + y\sin\alpha = p$ | perp. distance $p$ from origin and its angle $\alpha$ |
-
-> [!IMPORTANT]
-> **Choosing the right form is half the problem.** Point + slope → point–slope; two intercepts → intercept
-> form; a perpendicular-from-origin description → normal form. All forms reduce to the general form
-> $ax + by + c = 0$.
-
----
-
-<a id="4-general"></a>
-## 4. General form and converting between forms
-
-Every line is $ax + by + c = 0$ (with $a, b$ not both zero). From it:
-
-$$\text{slope } m = -\frac ab, \qquad x\text{-intercept} = -\frac ca, \qquad y\text{-intercept} = -\frac cb.$$
-
-To get slope–intercept form, solve for $y$: $y = -\dfrac ab x - \dfrac cb$.
-
-> [!TIP]
-> From $ax + by + c = 0$, **slope $= -a/b$** instantly — no need to rearrange. This is the fastest way to test
-> parallel/perpendicular between two general-form lines: $a_1 b_2 = a_2 b_1$ (parallel), $a_1 a_2 + b_1 b_2 = 0$
-> (perpendicular).
-
----
-
-<a id="5-distance"></a>
-## 5. Distance of a point from a line; distance between parallels
-
-**Perpendicular distance** of $(x_1, y_1)$ from $ax + by + c = 0$:
-
-$$\boxed{d = \frac{|a x_1 + b y_1 + c|}{\sqrt{a^2 + b^2}}}$$
-
-**Distance between two parallel lines** $ax + by + c_1 = 0$ and $ax + by + c_2 = 0$ (same $a, b$):
-
-$$d = \frac{|c_1 - c_2|}{\sqrt{a^2 + b^2}}.$$
+**Area of a triangle:** $\dfrac12\bigl|x_1(y_2-y_3)+x_2(y_3-y_1)+x_3(y_1-y_2)\bigr|$. Area $0$ means: the points are collinear.
 
 > [!WARNING]
-> For the parallel-lines formula the **coefficients of $x$ and $y$ must be identical** in both equations —
-> scale one line first if they aren't (e.g. $2x + 4y + 3 = 0$ and $x + 2y + 1 = 0$ → make the second
-> $2x + 4y + 2 = 0$). Always keep the absolute value: distance is non-negative.
+> $m$ belongs to the **far** point: $m$ is multiplied by $B$, $n$ by $A$.
+
+</details>
 
 ---
 
-<a id="6-foot"></a>
-## 6. Collinearity, foot of perpendicular and image of a point
+<a id="2-slope"></a>
+## 2. Slope
 
-- **Collinear points** $A, B, C$: slope $AB =$ slope $BC$ (equivalently, area of triangle $= 0$).
-- **Area of triangle** with vertices $(x_1,y_1),(x_2,y_2),(x_3,y_3)$:
-$$\text{Area} = \frac12\big|x_1(y_2 - y_3) + x_2(y_3 - y_1) + x_3(y_1 - y_2)\big|.$$
-- **Foot of perpendicular** / **image (reflection)** of a point in a line use the formula
-$$\frac{x - x_1}{a} = \frac{y - y_1}{b} = -\frac{a x_1 + b y_1 + c}{a^2 + b^2}$$
-(the single ratio gives the foot; twice it gives the image).
+![2. Slope](./assets/cards/c2.webp)
+
+<details><summary>📝 Text version (copy / search, clickable links)</summary>
+
+$$\boxed{m=\tan\theta=\frac{y_2-y_1}{x_2-x_1}}$$
+
+| Line | Slope |
+|---|---|
+| horizontal | $0$ |
+| vertical | **no** slope |
+| rising to the right | positive |
+| falling to the right | negative |
+| $ax+by+c=0$ | $-\dfrac ab$ |
+
+- Parallel: $m_1=m_2$
+- Perpendicular: $m_1m_2=-1$
+
+> [!WARNING]
+> A vertical line is $x=k$. It is lost whenever you write $y=mx+c$. Always ask: could the line be vertical?
+
+</details>
+
+---
+
+<a id="3-angle-between-two-lines"></a>
+## 3. Angle between two lines
+
+![3. Angle between two lines](./assets/cards/c3.webp)
+
+<details><summary>📝 Text version (copy / search, clickable links)</summary>
+
+$$\boxed{\tan\theta=\left|\frac{m_1-m_2}{1+m_1m_2}\right|}$$
+
+gives the **acute** angle. If $1+m_1m_2=0$, the angle is $90^\circ$.
+
+**Example:** slopes $2$ and $\dfrac13$: $\tan\theta=\dfrac{5/3}{5/3}=1$, so $45^\circ$.
 
 > [!TIP]
-> Collinearity = "zero area" = "equal slopes" — pick whichever is less algebra. The reflection formula is just
-> "go perpendicular to the line and twice the distance across"; the $-\dfrac{ax_1+by_1+c}{a^2+b^2}$ ratio is the
-> same quantity that appears in the distance formula.
+> Lines that make a given angle with another line: usually **two** solutions. If the equation gives only one $m$, the second line is vertical.
+
+</details>
 
 ---
 
-<a id="7-family"></a>
-## 7. The family of lines through an intersection
+<a id="4-the-forms-of-a-line"></a>
+## 4. The forms of a line
 
-If $L_1: a_1 x + b_1 y + c_1 = 0$ and $L_2: a_2 x + b_2 y + c_2 = 0$ intersect, then **every** line through their
-point of intersection is
+![4. The forms of a line](./assets/cards/c4.webp)
 
-$$L_1 + \lambda L_2 = 0 \quad (\lambda \in \mathbb{R}),$$
+<details><summary>📝 Text version (copy / search, clickable links)</summary>
 
-for some parameter $\lambda$. Choose $\lambda$ from one extra condition (passes through a point, has a given
-slope, etc.).
-
-> [!IMPORTANT]
-> The **family-of-lines trick** lets you write the required line *without first finding the intersection
-> point*. Form $L_1 + \lambda L_2 = 0$, impose the one remaining condition to pin $\lambda$, and you're done —
-> a huge time-saver on JEE Main.
-
----
-
-<!-- ===== ADVANCED CLUSTER (required on every chapter) ===== -->
-
-<a id="8-bisectors"></a>
-## 8. Angle bisectors of two lines
-
-The bisectors of the angles between $a_1x + b_1y + c_1 = 0$ and $a_2x + b_2y + c_2 = 0$ are
-
-$$\frac{a_1 x + b_1 y + c_1}{\sqrt{a_1^2 + b_1^2}} = \pm\,\frac{a_2 x + b_2 y + c_2}{\sqrt{a_2^2 + b_2^2}}.$$
-
-The $+$ and $-$ signs give the two (mutually perpendicular) bisectors.
-
-> [!IMPORTANT]
-> A bisector is the locus of points **equidistant** from the two lines — that is literally the distance
-> formula set equal, hence the $\pm$. To pick the bisector of the **acute** angle vs the one containing the
-> origin, make $c_1, c_2 > 0$ and compare $a_1a_2 + b_1b_2$ with $0$ (a standard sign rule).
-
----
-
-<a id="9-concurrency"></a>
-## 9. Concurrency and the locus method
-
-Three lines are **concurrent** (meet at one point) iff
-
-$$\begin{vmatrix} a_1 & b_1 & c_1 \\ a_2 & b_2 & c_2 \\ a_3 & b_3 & c_3 \end{vmatrix} = 0.$$
-
-**Locus method:** to find the path of a moving point under a condition, let it be $(h, k)$, write the condition
-as an equation in $h, k$, then replace $(h, k) \to (x, y)$.
+| Form | Equation | Use it when you know |
+|---|---|---|
+| point and slope | $y-y_1=m(x-x_1)$ | a point and $m$ |
+| slope and intercept | $y=mx+c$ | $m$ and the height at $x=0$ |
+| two points | $y-y_1=\dfrac{y_2-y_1}{x_2-x_1}(x-x_1)$ | two points |
+| intercepts | $\dfrac xa+\dfrac yb=1$ | the cuts on both axes |
+| normal | $x\cos\alpha+y\sin\alpha=p$ | the perpendicular from the origin, $p\ge0$ |
+| walking | $x=x_1+r\cos\theta,\ y=y_1+r\sin\theta$ | a distance $r$ **along** the line |
 
 > [!TIP]
-> The $3\times3$ determinant $= 0$ is the quick concurrency test. For a locus problem, the discipline is always
-> the same: **call the point $(h,k)$, translate the geometric condition into algebra, eliminate parameters,
-> then rename to $(x,y)$.**
+> The walking form is the quickest for "at a distance of … on the line".
+
+> [!WARNING]
+> The intercept form cannot show lines through the origin or parallel to an axis.
+
+</details>
 
 ---
 
-<a id="10-pair"></a>
-## 10. Pair of straight lines (homogeneous second-degree)
+<a id="5-general-form"></a>
+## 5. General form
 
-A homogeneous equation $ax^2 + 2hxy + by^2 = 0$ represents **two straight lines through the origin**. If their
-slopes are $m_1, m_2$:
+![5. General form](./assets/cards/c5.webp)
 
-$$m_1 + m_2 = -\frac{2h}{b}, \qquad m_1 m_2 = \frac ab.$$
+<details><summary>📝 Text version (copy / search, clickable links)</summary>
 
-The **angle** between them: $\tan\theta = \left|\dfrac{2\sqrt{h^2 - ab}}{a + b}\right|$. They are **perpendicular**
-iff $a + b = 0$, and **coincident** iff $h^2 = ab$.
+$ax+by+c=0$: the vector $(a,b)$ is **perpendicular** to the line.
 
-> [!IMPORTANT]
-> A second-degree **homogeneous** equation is secretly two lines through the origin. Treat it like a quadratic
-> in $(y/x)$: dividing by $x^2$ gives $b\,m^2 + 2h\,m + a = 0$ whose roots are the slopes. The conditions
-> $a + b = 0$ (perpendicular) and $h^2 = ab$ (coincident) are high-yield.
+- Parallel lines: $ax+by+k=0$
+- Perpendicular lines: $bx-ay+k=0$
+- Two lines are the same line if all three coefficients are proportional.
+
+**Same side or not?** Put both points into $ax+by+c$. Equal signs: same side. Different signs: different sides.
+
+> [!TIP]
+> Normal form: divide by $\sqrt{a^2+b^2}$ and make the right side positive. $3x-4y+10=0\Rightarrow-\dfrac35x+\dfrac45y=2$.
+
+</details>
+
+---
+
+<a id="6-distances"></a>
+## 6. Distances
+
+![6. Distances](./assets/cards/c6.webp)
+
+<details><summary>📝 Text version (copy / search, clickable links)</summary>
+
+$$\boxed{d=\frac{|ax_1+by_1+c|}{\sqrt{a^2+b^2}}}$$
+
+is the distance of the point $(x_1,y_1)$ from the line. Between the parallels $ax+by+c_1=0$ and $ax+by+c_2=0$:
+$$d=\frac{|c_1-c_2|}{\sqrt{a^2+b^2}}$$
+
+> [!WARNING]
+> First make the coefficients of $x$ and $y$ **equal** in both equations. $3x+4y=5$ and $6x+8y=30$: write $3x+4y=15$.
+
+</details>
+
+---
+
+<a id="7-foot-and-mirror-image"></a>
+## 7. Foot and mirror image
+
+![7. Foot and mirror image](./assets/cards/c7.webp)
+
+<details><summary>📝 Text version (copy / search, clickable links)</summary>
+
+From $(x_1,y_1)$ walk along the normal $(a,b)$:
+$$\frac{x-x_1}a=\frac{y-y_1}b=-k\cdot\frac{ax_1+by_1+c}{a^2+b^2}$$
+
+| $k$ | You reach |
+|---|---|
+| $1$ | the foot of the perpendicular |
+| $2$ | the mirror image |
+
+**Quick ones:** in the $x$-axis $(x,-y)$; in the $y$-axis $(-x,y)$; in $y=x$ $(y,x)$; in $y=-x$ $(-y,-x)$.
+
+> [!TIP]
+> Check: the midpoint of point and image lies on the line.
+
+</details>
+
+---
+
+<a id="8-lines-through-one-point"></a>
+## 8. Lines through one point
+
+![8. Lines through one point](./assets/cards/c8.webp)
+
+<details><summary>📝 Text version (copy / search, clickable links)</summary>
+
+**Concurrent** lines meet in one point. Intersect two of them and test the third.
+
+**Family:** all lines through the intersection of $L_1=0$ and $L_2=0$:
+$$\boxed{L_1+\lambda L_2=0}$$
+
+(only $L_2$ itself is missing). One more condition fixes $\lambda$.
+
+**Fixed point:** if a parameter occurs only linearly, collect: $(2x+y-5)+k(x-y-1)=0$. Both brackets must be $0$: the point $(2,1)$.
+
+> [!TIP]
+> If the intersection is easy to calculate, calculate it. The family is useful when it has ugly coordinates.
+
+</details>
+
+---
+
+<a id="9-centres-of-a-triangle"></a>
+## 9. Centres of a triangle
+
+![9. Centres of a triangle](./assets/cards/c9.webp)
+
+<details><summary>📝 Text version (copy / search, clickable links)</summary>
+
+| Centre | Where | Formula |
+|---|---|---|
+| centroid $G$ | medians | mean of the corners |
+| incentre $I$ | angle bisectors | $\dfrac{aA+bB+cC}{a+b+c}$ |
+| circumcentre $O$ | perpendicular bisectors | equal distance from the corners |
+| orthocentre $H$ | altitudes | intersect two altitudes |
+
+$a,b,c$ are the sides **opposite** to $A,B,C$.
+
+$H$, $G$, $O$ lie on one line, and $HG:GO=2:1$.
+
+> [!TIP]
+> **Right triangle:** $H$ is the corner with the right angle, $O$ is the midpoint of the hypotenuse. **Equilateral:** all four are the same point.
+
+</details>
+
+---
+
+<a id="10-bisectors-of-two-lines"></a>
+## 10. Bisectors of two lines
+
+![10. Bisectors of two lines](./assets/cards/c10.webp)
+
+<details><summary>📝 Text version (copy / search, clickable links)</summary>
+
+Points on a bisector are equally far from both lines:
+$$\boxed{\frac{a_1x+b_1y+c_1}{\sqrt{a_1^2+b_1^2}}=\pm\frac{a_2x+b_2y+c_2}{\sqrt{a_2^2+b_2^2}}}$$
+
+The two bisectors are perpendicular to each other.
+
+**Which one?** First make $c_1$ and $c_2$ **both positive** (multiply by $-1$ if needed). Then:
+
+| | $+$ sign | $-$ sign |
+|---|---|---|
+| contains the origin | yes | no |
+| $a_1a_2+b_1b_2>0$ | obtuse angle | acute angle |
+| $a_1a_2+b_1b_2<0$ | acute angle | obtuse angle |
+
+> [!TIP]
+> Safe check: the angle between one line and a bisector is less than $45^\circ$ for the acute bisector.
+
+</details>
+
+---
+
+<a id="11-pair-of-lines"></a>
+## 11. Pair of lines
+
+![11. Pair of lines](./assets/cards/c11.webp)
+
+<details><summary>📝 Text version (copy / search, clickable links)</summary>
+
+$ax^2+2hxy+by^2=0$ is a pair of lines **through the origin** (real if $h^2\ge ab$). With slopes $m_1,m_2$ and $b\ne0$:
+$$m_1+m_2=-\frac{2h}b,\qquad m_1m_2=\frac ab$$
+$$\boxed{\tan\theta=\left|\frac{2\sqrt{h^2-ab}}{a+b}\right|}$$
+
+- Perpendicular: $a+b=0$. The same line twice: $h^2=ab$.
+- Bisectors: $\dfrac{x^2-y^2}{a-b}=\dfrac{xy}h$
+
+$ax^2+2hxy+by^2+2gx+2fy+c=0$ can be a pair of lines only if
+$$abc+2fgh-af^2-bg^2-ch^2=0$$
+
+> [!WARNING]
+> The middle coefficient is $2h$. In $6x^2-5xy+y^2$: $h=-\dfrac52$.
+
+</details>
+
+---
+
+<a id="12-locus-the-path-of-a-point"></a>
+## 12. Locus: the path of a point
+
+![12. Locus: the path of a point](./assets/cards/c12.webp)
+
+<details><summary>📝 Text version (copy / search, clickable links)</summary>
+
+1. Call the moving point $(h,k)$.
+2. Write the condition with $h$ and $k$.
+3. Remove all other letters.
+4. Write $x,y$ instead of $h,k$.
+
+**Example:** a segment of length $6$ slides on the axes. Midpoint $(h,k)$: ends $(2h,0)$ and $(0,2k)$. $4h^2+4k^2=36$: the circle $x^2+y^2=9$.
+
+> [!TIP]
+> $PA=PB$: perpendicular bisector. $PA^2-PB^2$ constant: a line perpendicular to $AB$. $PA^2+PB^2$ constant: a circle around the midpoint.
+
+> [!WARNING]
+> The path may be only a **part** of the curve. Check the limits.
+
+</details>
+
+---
+
+<a id="13-shortest-ways-and-moved-axes"></a>
+## 13. Shortest ways and moved axes
+
+![13. Shortest ways and moved axes](./assets/cards/c13.webp)
+
+<details><summary>📝 Text version (copy / search, clickable links)</summary>
+
+**Mirror trick:** least $PA+PB$ with $P$ on a line, $A$ and $B$ on the **same** side: reflect $A$, join $A'$ and $B$. A light ray does the same.
+
+**Greatest $|PA-PB|$** (same side): $P$ on the line $AB$, value $AB$.
+
+**Moving the origin** to $(h,k)$: $x=X+h$, $y=Y+k$.
+
+**Turning the axes** by $\theta$: $x=X\cos\theta-Y\sin\theta$, $y=X\sin\theta+Y\cos\theta$.
+
+> [!WARNING]
+> New origin at $(1,-2)$: $x=X+1$, not $X-1$. Test: the new origin has $X=0$, and there $x=1$.
+
+</details>
+
+---
+
+<a id="14-go-deeper-which-problem-trai"></a>
+## 14. 🔭 Go deeper: which problem trains which idea
+
+| Idea | Start here | Then this | Go deeper |
+|---|---|---|---|
+| Points and area | [B1](./02-solved-numericals.md#b1), [B2](./02-solved-numericals.md#b2), [B3](./02-solved-numericals.md#b3) | [M14](./02-solved-numericals.md#m14) | [A14](./02-solved-numericals.md#a14), [P44](./03-practice.md#p44) |
+| Slope and forms | [B4](./02-solved-numericals.md#b4), [B5](./02-solved-numericals.md#b5), [B7](./02-solved-numericals.md#b7) | [M3](./02-solved-numericals.md#m3), [M4](./02-solved-numericals.md#m4) | [A2](./02-solved-numericals.md#a2), [A11](./02-solved-numericals.md#a11) |
+| Angle | [P13](./03-practice.md#p13) | [M1](./02-solved-numericals.md#m1), [P16](./03-practice.md#p16) | [A13](./02-solved-numericals.md#a13) |
+| Distance | [B10](./02-solved-numericals.md#b10), [B11](./02-solved-numericals.md#b11) | [M13](./02-solved-numericals.md#m13), [P25](./03-practice.md#p25) | [A15](./02-solved-numericals.md#a15) |
+| Foot and image | [P18](./03-practice.md#p18) | [M2](./02-solved-numericals.md#m2), [P19](./03-practice.md#p19) | [A1](./02-solved-numericals.md#a1), [A10](./02-solved-numericals.md#a10) |
+| Families | [B13](./02-solved-numericals.md#b13) | [M5](./02-solved-numericals.md#m5), [M6](./02-solved-numericals.md#m6) | [A3](./02-solved-numericals.md#a3), [P31](./03-practice.md#p31) |
+| Centres | [B14](./02-solved-numericals.md#b14) | [M7](./02-solved-numericals.md#m7), [M8](./02-solved-numericals.md#m8), [M9](./02-solved-numericals.md#m9) | [A7](./02-solved-numericals.md#a7), [A8](./02-solved-numericals.md#a8), [P42](./03-practice.md#p42) |
+| Bisectors | [P28](./03-practice.md#p28) | [M10](./02-solved-numericals.md#m10) | [A6](./02-solved-numericals.md#a6) |
+| Pair of lines | [P37](./03-practice.md#p37), [P38](./03-practice.md#p38) | [P39](./03-practice.md#p39) | [A5](./02-solved-numericals.md#a5), [A9](./02-solved-numericals.md#a9) |
+| Locus | [P20](./03-practice.md#p20) | [M12](./02-solved-numericals.md#m12), [P40](./03-practice.md#p40) | [A12](./02-solved-numericals.md#a12) |
+| Moved axes | [P29](./03-practice.md#p29) | [M15](./02-solved-numericals.md#m15) | [A13](./02-solved-numericals.md#a13) |
 
 ---
 
 ## ✅ One-line summary
 
-> A line's **slope** $m = \tan\theta = -a/b$ decides parallel ($m_1=m_2$) and perpendicular ($m_1m_2=-1$); pick
-> the **form** that fits the data ($y=mx+c$, point–slope, intercept, normal), all reducing to $ax+by+c=0$.
-> **Distance** of a point is $\tfrac{|ax_1+by_1+c|}{\sqrt{a^2+b^2}}$; the **family** $L_1+\lambda L_2=0$ hits any
-> line through an intersection. Advanced: **angle bisectors** ($\pm$ distance), **concurrency** (determinant
-> $=0$), and the **pair of lines** $ax^2+2hxy+by^2=0$ (slopes sum $-2h/b$, product $a/b$).
+![The whole chapter in one box](./assets/cards/c15.webp)
+
+> A line is a point and a direction. The vector $(a,b)$ stands perpendicular on $ax+by+c=0$; this gives distance, foot and image. $L_1+\lambda L_2=0$ are all lines through one point. Bisector: equal distances. For a shortest way reflect a point. For a locus write the condition for $(h,k)$. Never forget the vertical line.
 
 **Next:** [Solved Numericals →](./02-solved-numericals.md)

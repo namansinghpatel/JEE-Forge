@@ -1,30 +1,37 @@
-# Straight Lines — Notes (entry point)
+# My Notes — Straight Lines
 
-Your personal workspace for this chapter. Drop class notes, doubts, and solved coaching problems here.
+> **Entry point for this topic.** A short, plain-English summary of the big ideas,
+> plus space for your own takeaways. Edit freely; ask Claude to extend it as your son learns more.
 
-## 📂 What's in this chapter
-
-| File | Purpose |
-|---|---|
-| [`../01-concepts.md`](../01-concepts.md) | Full theory — slope, forms, distance, foot/image, family + Advanced cluster (bisectors, concurrency, pair of lines) |
-| [`../02-solved-numericals.md`](../02-solved-numericals.md) | 35 worked examples (10 Basic / 15 Medium / 10 Advanced) |
-| [`../03-practice.md`](../03-practice.md) | 35 practice problems with hints + collapsible solutions |
-| [`../04-deep-dive.md`](../04-deep-dive.md) | Family, reflection, bisectors, pair of lines, triangle centres, locus method |
-| [`../05-formula-recap.md`](../05-formula-recap.md) | One-page revision sheet |
-| [`../flash.html`](../flash.html) | Printable flash cards (open in a browser) |
-
-## 📄 Google Drive source material
-
-Filed in [`scans/`](./scans/):
-
-- **`Class_11_MT_Straight_Lines_Formula.png`** — the chapter formula sheet (rendered image)
-- **`class_11_math_ch06_formula-sheet.pdf`** — the same sheet as a vector PDF
-
-> **Note:** Maths "Notes" folders on Google Drive are empty for Class 11, so there is no scanned notes PDF for
-> this chapter (unlike Physics/Chemistry). The formula sheet is the Drive source here.
-
-## ✍️ My notes
-
-_Add your own notes below this line — class doubts, alternative methods, mistakes to avoid._
+_Last updated: 2026-12-24_
 
 ---
+
+## 🎯 Quick summary (the whole topic in a nutshell)
+
+1. **Slope** $m=\tan\theta$; parallel equal, perpendicular product $-1$. Vertical lines have none.
+2. **Normal vector** $(a,b)$ of $ax+by+c=0$ gives distance, foot and image.
+3. **Family** $L_1+\lambda L_2=0$: all lines through the intersection.
+4. **Centres:** $G$ mean, $H$ altitudes, $O$ perpendicular bisectors, $I$ angle bisectors. $HG:GO=2:1$.
+5. **Bisectors:** equal distances, two solutions.
+6. **Pair of lines:** $a+b=0$ perpendicular, $h^2=ab$ the same.
+7. **Locus:** condition for $(h,k)$. **Shortest way:** reflect.
+
+Full theory: [Concepts](../01-concepts.md) · one page: [Formula Sheet](../05-formula-recap.md) · coaching notes and their mistakes: [README](./README.md)
+
+---
+
+## ✍️ What I learned / my takeaways
+
+> Add your own bullet points here as you study — things that finally "clicked",
+> mistakes to avoid, or your own way of remembering a formula.
+
+- _(your note…)_
+
+---
+
+## ❓ My doubts / to revisit
+
+> Park anything confusing here. Tell Claude and we'll turn it into a clear explanation.
+
+- _(your doubt…)_

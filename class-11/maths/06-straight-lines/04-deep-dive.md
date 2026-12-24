@@ -1,161 +1,227 @@
 # Straight Lines — Deep Dive
 
-> Beyond the textbook: the **techniques** that turn coordinate-geometry questions into routine. The common
-> thread — **translate the geometric condition into an algebraic one, then solve.**
+> The methods behind the questions. Read after the [Concepts](./01-concepts.md).
 
-<!-- RENDERING: inside math use \cdot (not ·), \to, \sum, \frac, \geq/\leq. -->
-
----
+> 🖨️ **Print it in colour:** [deep-dive.pdf](./assets/deep-dive.pdf)
 
 ## 📑 Index
 
-1. [The family of lines — writing a line without finding the intersection](#1-family)
-2. [Foot, image and reflection — one formula, three uses](#2-reflection)
-3. [Angle bisectors: acute vs obtuse, and the origin rule](#3-bisectors)
-4. [The pair of straight lines in depth](#4-pair)
-5. [Shifting the origin (translation of axes)](#5-translation)
-6. [Triangle centres on the coordinate plane](#6-centres)
-7. [The locus method as a universal tool](#7-locus)
+1. [One vector that explains the chapter](#1-one-vector-that-explains-the)
+2. [Which form saves time?](#2-which-form-saves-time)
+3. [The intersection with a slanted distance](#3-the-intersection-with-a-slan)
+4. [Triangles from two altitudes, medians or bisectors](#4-triangles-from-two-altitudes)
+5. [Useful facts about the centres](#5-useful-facts-about-the-centr)
+6. [Making a curve homogeneous](#6-making-a-curve-homogeneous)
+7. [Shapes from modulus equations](#7-shapes-from-modulus-equation)
+8. [Path or part of a path?](#8-path-or-part-of-a-path)
+9. [How astronomers use straight lines](#9-how-astronomers-use-straight)
+10. [Exam traps checklist](#10-exam-traps-checklist)
 
-Related: [Concepts](./01-concepts.md) · [Solved Numericals](./02-solved-numericals.md) · [Practice](./03-practice.md) · [Formula Recap](./05-formula-recap.md)
-
----
-
-<a id="1-family"></a>
-## 1. The family of lines — writing a line without finding the intersection
-
-Any line through the intersection of $L_1 = 0$ and $L_2 = 0$ is $L_1 + \lambda L_2 = 0$. The power is that you
-**never solve for the intersection point** — you impose the one extra condition directly on $\lambda$.
-
-**Workflow:**
-1. Write $S \equiv L_1 + \lambda L_2 = 0$ (a line for every $\lambda$).
-2. Apply the extra condition — passes through a point (substitute), given slope (set $-a/b$), perpendicular to a
-   line, etc.
-3. Solve the resulting equation for $\lambda$ and substitute back.
-
-> [!IMPORTANT]
-> The family trick converts a two-step problem (find intersection, then find line) into one step. It also
-> generalises: $S_1 + \lambda S_2 = 0$ gives the family of **curves** through the intersection of two curves —
-> the exact idea you'll reuse for circles and conics.
+Related: [Concepts](./01-concepts.md) · [Solved Numericals](./02-solved-numericals.md) · [Formula Sheet](./05-formula-recap.md)
 
 ---
 
-<a id="2-reflection"></a>
-## 2. Foot, image and reflection — one formula, three uses
+<a id="1-one-vector-that-explains-the"></a>
+## 1. One vector that explains the chapter
 
-For the line $ax + by + c = 0$ and a point $(x_1, y_1)$, compute the single ratio
-$$t = -\frac{a x_1 + b y_1 + c}{a^2 + b^2}.$$
-Then:
+![1. One vector that explains the chapter](./assets/cards/d1.webp)
 
-| Want | Formula |
+<details><summary>📝 Text version (copy / search, clickable links)</summary>
+
+Why is $(a,b)$ perpendicular to $ax+by+c=0$? For two points $P,Q$ on the line: $a(x_Q-x_P)+b(y_Q-y_P)=0$. This is a dot product equal to $0$.
+
+Now everything follows:
+
+- **Distance:** the shadow (projection) of a way to the line on the unit normal: $\dfrac{|ax_1+by_1+c|}{\sqrt{a^2+b^2}}$
+- **Foot:** go this distance back along the normal.
+- **Image:** go twice as far.
+- **Sign:** $ax+by+c$ grows in the direction of $(a,b)$. So its sign tells the side.
+
+> [!TIP]
+> $\dfrac{ax_1+by_1+c}{\sqrt{a^2+b^2}}$ without the bars is a distance **with a sign**.
+
+</details>
+
+---
+
+<a id="2-which-form-saves-time"></a>
+## 2. Which form saves time?
+
+![2. Which form saves time?](./assets/cards/d2.webp)
+
+<details><summary>📝 Text version (copy / search, clickable links)</summary>
+
+| The question says | Start with |
 |---|---|
-| Perpendicular **distance** | $\lvert t\rvert \sqrt{a^2 + b^2} = \dfrac{\lvert ax_1+by_1+c\rvert}{\sqrt{a^2+b^2}}$ |
-| **Foot** of perpendicular | $(x_1 + at,\ y_1 + bt)$ |
-| **Image** (reflection) | $(x_1 + 2at,\ y_1 + 2bt)$ |
+| area with the axes, intercepts | $\dfrac xa+\dfrac yb=1$ |
+| "at a distance … from the point, on the line" | walking form |
+| distance from the origin given | $x\cos\alpha+y\sin\alpha=p$ |
+| tangent-like condition, distance from a point | $y=mx+c$, and check the vertical line |
+| through the intersection of two lines | $L_1+\lambda L_2=0$ |
+| parallel or perpendicular to a given line | copy the coefficients |
 
-> [!TIP]
-> One computation, three answers. The foot is "move $t$ along the normal direction $(a, b)$"; the image is
-> "move twice as far." Reflecting a **whole line** in another line = reflect two of its points, then join —
-> or, for reflection in an axis, just flip the sign of the relevant variable.
+</details>
 
 ---
 
-<a id="3-bisectors"></a>
-## 3. Angle bisectors: acute vs obtuse, and the origin rule
+<a id="3-the-intersection-with-a-slan"></a>
+## 3. The intersection with a slanted distance
 
-The bisectors of $a_1x+b_1y+c_1 = 0$ and $a_2x+b_2y+c_2 = 0$ are
-$$\frac{a_1x+b_1y+c_1}{\sqrt{a_1^2+b_1^2}} = \pm\frac{a_2x+b_2y+c_2}{\sqrt{a_2^2+b_2^2}}.$$
+![3. The intersection with a slanted distance](./assets/cards/d3.webp)
 
-**To identify which is which**, first make $c_1, c_2 > 0$ (multiply through by $-1$ if needed). Then:
-- the **$+$ sign** gives the bisector of the angle **containing the origin**;
-- compare $a_1a_2 + b_1b_2$ with $0$: if $a_1a_2 + b_1b_2 > 0$, the origin lies in the **obtuse** angle, so the
-  $+$ bisector is the **obtuse-angle** bisector (and vice versa).
+<details><summary>📝 Text version (copy / search, clickable links)</summary>
+
+How far is it from $(1,2)$ to the line $x+y=9$, **measured in the direction** $\theta$ with $\tan\theta=\dfrac34$?
+
+Walk: $x=1+\dfrac45r$, $y=2+\dfrac35r$. Put it in: $3+\dfrac75r=9$, so $r=\dfrac{30}7$.
+
+> [!TIP]
+> One linear equation for $r$. No intersection point, no distance formula.
+
+</details>
+
+---
+
+<a id="4-triangles-from-two-altitudes"></a>
+## 4. Triangles from two altitudes, medians or bisectors
+
+![4. Triangles from two altitudes, medians or bisectors](./assets/cards/d4.webp)
+
+<details><summary>📝 Text version (copy / search, clickable links)</summary>
+
+| Given with corner $A$ | Idea |
+|---|---|
+| altitudes from $B$ and $C$ | $AC\perp$ altitude from $B$, $AB\perp$ altitude from $C$ |
+| medians from $B$ and $C$ | midpoint of $AC$ lies on the median from $B$; or use $G$ |
+| angle bisectors from $B$ and $C$ | the images of $A$ in both bisectors lie on $BC$ |
+| perpendicular bisectors of $AB$ and $AC$ | $B$ and $C$ are the images of $A$ |
 
 > [!IMPORTANT]
-> The $\pm$ comes straight from "equidistant from both lines." The sign-rule table (normalise $c > 0$, then
-> check $a_1a_2 + b_1b_2$) is the standard way to label the acute/obtuse bisector without plotting — worth
-> memorising for JEE Advanced.
+> The bisector case is the nicest: reflect $A$ twice, join the images, and you have the side $BC$.
+
+</details>
 
 ---
 
-<a id="4-pair"></a>
-## 4. The pair of straight lines in depth
+<a id="5-useful-facts-about-the-centr"></a>
+## 5. Useful facts about the centres
 
-$ax^2 + 2hxy + by^2 = 0$ (homogeneous) = two lines through the origin with slopes $m_1, m_2$:
-$$m_1 + m_2 = -\frac{2h}{b}, \qquad m_1 m_2 = \frac ab.$$
+![5. Useful facts about the centres](./assets/cards/d5.webp)
 
-- **Angle:** $\tan\theta = \left|\dfrac{2\sqrt{h^2 - ab}}{a + b}\right|$.
-- **Perpendicular** iff $a + b = 0$; **coincident** iff $h^2 = ab$.
-- The general second-degree $ax^2 + 2hxy + by^2 + 2gx + 2fy + c = 0$ is a pair of lines iff
-  $abc + 2fgh - af^2 - bg^2 - ch^2 = 0$ (the determinant condition).
+<details><summary>📝 Text version (copy / search, clickable links)</summary>
 
-> [!TIP]
-> Treat the homogeneous form as a **quadratic in $m = y/x$**: $bm^2 + 2hm + a = 0$. Sum and product of roots
-> give the slope relations instantly. The angle formula is just $|m_1 - m_2|/|1 + m_1 m_2|$ rewritten using
-> those symmetric functions.
-
----
-
-<a id="5-translation"></a>
-## 5. Shifting the origin (translation of axes)
-
-Moving the origin to $(h, k)$ replaces $x \to X + h$, $y \to Y + k$. A point's new coordinates are
-$(X, Y) = (x - h, y - k)$. This **kills the linear terms** of a curve when you shift to its centre — the trick
-that simplifies conic equations later.
+- $\overrightarrow{OH}=3\thinspace \overrightarrow{OG}$. With the circumcentre as origin: $H=A+B+C$.
+- The image of $H$ in any side lies on the circumcircle.
+- If all corners have rational coordinates, then $G$, $O$, $H$ do too. $I$ may not.
+- So an **equilateral** triangle never has three corners with integer coordinates.
 
 > [!NOTE]
-> Translation changes intercepts and constant terms but **not** slopes, lengths, or angles — those are
-> translation-invariant. Use it to move an awkward point (like a triangle's vertex) to the origin and shrink the
-> algebra.
+> Why? Its area is $\dfrac{\sqrt3}4s^2$ with $s^2$ an integer: irrational. The area formula with integer coordinates gives a rational number.
+
+</details>
 
 ---
 
-<a id="6-centres"></a>
-## 6. Triangle centres on the coordinate plane
+<a id="6-making-a-curve-homogeneous"></a>
+## 6. Making a curve homogeneous
 
-For a triangle with vertices $A(x_1,y_1), B(x_2,y_2), C(x_3,y_3)$:
+![6. Making a curve homogeneous](./assets/cards/d6.webp)
 
-| Centre | Coordinates / how |
-|---|---|
-| **Centroid** $G$ | $\left(\dfrac{x_1+x_2+x_3}{3}, \dfrac{y_1+y_2+y_3}{3}\right)$ |
-| **Circumcentre** $O$ | equidistant from all three vertices — solve two perpendicular bisectors |
-| **Orthocentre** $H$ | intersection of two altitudes; for a right triangle, $H$ = right-angle vertex |
-| **Incentre** $I$ | $\left(\dfrac{ax_1+bx_2+cx_3}{a+b+c}, \dots\right)$, weights = opposite side lengths |
+<details><summary>📝 Text version (copy / search, clickable links)</summary>
 
-A beautiful fact: $O$, $G$, $H$ are collinear (the **Euler line**) with $G$ dividing $OH$ in ratio $1:2$.
+The line $lx+my=1$ meets a curve of degree $2$ in $A$ and $B$. The lines $OA$ and $OB$ together:
 
-> [!IMPORTANT]
-> The **centroid is the easy average**; circumcentre and orthocentre need you to intersect two lines
-> (bisectors / altitudes). The Euler-line relation $H = 3G - 2O$ lets you get the third centre free once you
-> have two — a slick JEE shortcut.
+1. Terms of degree $2$: leave them.
+2. Terms of degree $1$: multiply by $(lx+my)$.
+3. Constant: multiply by $(lx+my)^2$.
 
----
+Now every term has degree $2$: a pair of lines through $O$. "$\angle AOB=90^\circ$" is: coefficient of $x^2$ $+$ coefficient of $y^2$ $=0$.
 
-<a id="7-locus"></a>
-## 7. The locus method as a universal tool
+> [!TIP]
+> You multiply by $1$, only written in another way. See [A9](./02-solved-numericals.md#a9).
 
-Almost every "find the path of a point such that…" problem follows one discipline:
-
-1. Let the moving point be $P(h, k)$.
-2. Write the given geometric condition as an **equation in $h, k$** (use distance, slope, section, area…).
-3. Eliminate any parameters.
-4. Replace $(h, k) \to (x, y)$ — that equation **is** the locus.
-
-> [!IMPORTANT]
-> The locus method is the single most transferable skill in coordinate geometry — it reappears for circles,
-> parabolas and the rest. The only art is step 2: faithfully turning words ("equidistant", "sum of distances",
-> "ratio") into algebra. Everything after is mechanical.
+</details>
 
 ---
 
-## ✅ Deep-dive takeaways
+<a id="7-shapes-from-modulus-equation"></a>
+## 7. Shapes from modulus equations
 
-> - **Family $L_1 + \lambda L_2 = 0$:** write any line through an intersection without solving for the point.
-> - **One ratio $t = -\tfrac{ax_1+by_1+c}{a^2+b^2}$** gives distance, foot and image together.
-> - **Bisectors:** $\pm$ from equidistance; normalise $c > 0$ then check $a_1a_2 + b_1b_2$ for acute/obtuse.
-> - **Pair of lines:** quadratic in $y/x$; perpendicular iff $a + b = 0$, coincident iff $h^2 = ab$.
-> - **Translation** kills linear terms and preserves slopes/angles.
-> - **Triangle centres:** centroid = average; $O, G, H$ collinear with $H = 3G - 2O$.
-> - **Locus method:** point $(h,k)$ → condition as algebra → rename to $(x,y)$.
+![7. Shapes from modulus equations](./assets/cards/d7.webp)
 
-**Next:** [Formula Recap →](./05-formula-recap.md)
+<details><summary>📝 Text version (copy / search, clickable links)</summary>
+
+| Equation | Figure | Area |
+|---|---|---|
+| $\lvert x\rvert+\lvert y\rvert=k$ | square, corners on the axes | $2k^2$ |
+| $\lvert ax\rvert+\lvert by\rvert=k$ | rhombus | $\dfrac{2k^2}{\lvert ab\rvert}$ |
+| $\max(\lvert x\rvert,\lvert y\rvert)=k$ | square, sides parallel to the axes | $4k^2$ |
+
+> [!TIP]
+> Draw only the first quadrant ($x+y=k$) and mirror it.
+
+</details>
+
+---
+
+<a id="8-path-or-part-of-a-path"></a>
+## 8. Path or part of a path?
+
+![8. Path or part of a path?](./assets/cards/d8.webp)
+
+<details><summary>📝 Text version (copy / search, clickable links)</summary>
+
+A point with $PA+PB=AB$ is on the **segment** $AB$, not on the whole line.
+
+$|PA-PB|=AB$ gives the line **without** the open segment.
+
+A sliding ladder ($x\ge0$, $y\ge0$) gives only a quarter circle for its midpoint.
+
+> [!WARNING]
+> After removing a parameter, ask which values the parameter could take.
+
+</details>
+
+---
+
+<a id="9-how-astronomers-use-straight"></a>
+## 9. How astronomers use straight lines
+
+![9. How astronomers use straight lines](./assets/cards/d9.webp)
+
+<details><summary>📝 Text version (copy / search, clickable links)</summary>
+
+**Finding a comet.** Photos from different times show a moving dot among fixed stars. For a short time its path on the picture is nearly a straight line. Two photos give the line, a third one tests it: are the three points collinear?
+
+**Where will it be?** The walking form with constant speed tells where to point the telescope next.
+
+**The meteor shower trick.** Meteors of one shower move on nearly parallel paths in space. On the sky their tracks, drawn backwards, seem to meet in one point, the **radiant**. A family of lines through one point, as with railway tracks. The Perseids are named after the constellation Perseus, where their radiant lies.
+
+**Best line through many points.** Edwin Hubble plotted speed against distance for galaxies (1929) and drew a straight line through the points: the farther a galaxy, the faster it moves away. Its slope is the Hubble constant.
+
+</details>
+
+---
+
+<a id="10-exam-traps-checklist"></a>
+## 10. Exam traps checklist
+
+![10. Exam traps checklist](./assets/cards/d10.webp)
+
+<details><summary>📝 Text version (copy / search, clickable links)</summary>
+
+- [ ] The vertical line has no slope.
+- [ ] Ratio $m:n$: $m$ goes with the far point.
+- [ ] Equal intercepts: also a line through the origin.
+- [ ] Area with the axes: $\frac12|ab|$.
+- [ ] Parallel distance: equal coefficients first.
+- [ ] Image: factor $2$.
+- [ ] Bisectors: two of them; constants positive before choosing.
+- [ ] Pair of lines: middle coefficient is $2h$.
+- [ ] Reflect only if both points are on the same side.
+- [ ] New origin: $x=X+h$.
+
+</details>
+
+---
+
