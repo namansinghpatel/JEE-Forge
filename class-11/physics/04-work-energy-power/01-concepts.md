@@ -8,6 +8,8 @@
 
 ---
 
+> 🖨️ **Print it in colour:** [concepts.pdf](./assets/concepts.pdf)
+
 ## 📑 Index
 
 1. [Work done by a force](#1-work)
@@ -32,12 +34,16 @@ Related: [Solved Numericals](./02-solved-numericals.md) · [Practice Range](./03
 
 ## 🗺️ Concept map
 
-![Work, Energy & Power concept map](./assets/concept-map.svg)
+![Work, Energy & Power concept map](./assets/cards/c0.webp)
 
 ---
 
 <a id="1-work"></a>
 ## 1. Work done by a force
+
+![1. Work done by a force](./assets/cards/c1.webp)
+
+<details><summary>📝 Text version (copy / search, clickable links)</summary>
 
 Work is done when a force moves its point of application. For a **constant** force $\vec F$ over
 displacement $\vec d$:
@@ -57,10 +63,16 @@ where $\theta$ is the angle between force and displacement. Work is a **scalar**
 > centripetal force, or normal force on a flat path), or no force. Friction and gravity-against-rise do
 > **negative** work. For a **variable** force, $W = \int \vec F \cdot d\vec r$ (Section 8).
 
+</details>
+
 ---
 
 <a id="2-work-energy-theorem"></a>
 ## 2. Kinetic energy and the work–energy theorem
+
+![2. Kinetic energy and the work–energy theorem](./assets/cards/c2.webp)
+
+<details><summary>📝 Text version (copy / search, clickable links)</summary>
 
 **Kinetic energy** is the energy of motion:
 $$K = \tfrac12 m v^2 \qquad (\text{also } K = \tfrac{p^2}{2m})$$
@@ -73,10 +85,16 @@ $$\boxed{W_{\text{net}} = \Delta K = \tfrac12 m v^2 - \tfrac12 m u^2}$$
 > time** — ideal when you don't care about (or can't easily find) the time taken. "Net work" means the
 > work of **all** forces added together (or the work of the net force).
 
+</details>
+
 ---
 
 <a id="3-potential-energy"></a>
 ## 3. Potential energy — gravitational and spring
+
+![3. Potential energy — gravitational and spring](./assets/cards/c3.webp)
+
+<details><summary>📝 Text version (copy / search, clickable links)</summary>
 
 **Potential energy (PE)** is stored energy of configuration/position.
 
@@ -92,10 +110,16 @@ $$\boxed{W_{\text{net}} = \Delta K = \tfrac12 m v^2 - \tfrac12 m u^2}$$
 > positive** (depends on $x^2$), whether stretched or compressed. The spring force does negative work as
 > you stretch it (storing energy) and positive work as it returns.
 
+</details>
+
 ---
 
 <a id="4-conservative"></a>
 ## 4. Conservative vs non-conservative forces
+
+![4. Conservative vs non-conservative forces](./assets/cards/c4.webp)
+
+<details><summary>📝 Text version (copy / search, clickable links)</summary>
 
 - **Conservative force:** work done is **path-independent** (depends only on endpoints); work around any
   closed loop is zero. Examples: gravity, spring force, electrostatic force. A potential energy can be
@@ -110,10 +134,16 @@ $$W_{\text{conservative}} = -\Delta U$$
 > — the energy it removes becomes heat and can't be recovered. In energy accounting, friction appears as a
 > loss term, not as a PE.
 
+</details>
+
 ---
 
 <a id="5-conservation"></a>
 ## 5. Conservation of mechanical energy
+
+![5. Conservation of mechanical energy](./assets/cards/c5.webp)
+
+<details><summary>📝 Text version (copy / search, clickable links)</summary>
 
 When **only conservative forces** do work, total mechanical energy $E = K + U$ is constant:
 $$\boxed{K_1 + U_1 = K_2 + U_2}$$
@@ -126,10 +156,16 @@ $$\Delta(K + U) = W_{\text{non-conservative}} \ (= -\,\text{energy lost to frict
 > PE = final KE + final PE."** A ball falling, a block on a spring, a pendulum swing, a loop-the-loop —
 > all collapse to this, provided you include every form of energy and any friction loss.
 
+</details>
+
 ---
 
 <a id="6-power"></a>
 ## 6. Power
+
+![6. Power](./assets/cards/c6.webp)
+
+<details><summary>📝 Text version (copy / search, clickable links)</summary>
 
 **Power** is the rate of doing work (watts, $\mathrm{W} = \mathrm{J/s}$):
 $$P_{\text{avg}} = \frac{W}{t}, \qquad P_{\text{inst}} = \frac{dW}{dt} = \vec F \cdot \vec v = Fv\cos\theta$$
@@ -152,10 +188,16 @@ $$v = \sqrt{\frac{2Pt}{m}}, \qquad x = \sqrt{\frac{8P}{9m}}\;t^{3/2}, \qquad v =
 | $F$ against $t$ | impulse, i.e. change in momentum (N s) |
 | $P$ against $t$ | work (J) |
 
+</details>
+
 ---
 
 <a id="7-collisions"></a>
 ## 7. Collisions and coefficient of restitution
+
+![7. Collisions and coefficient of restitution](./assets/cards/c7.webp)
+
+<details><summary>📝 Text version (copy / search, clickable links)</summary>
 
 In **every** collision (no external force during impact), **momentum is conserved**. Kinetic energy may or
 may not be.
@@ -184,12 +226,18 @@ For equal masses with one at rest: $v_1 = \dfrac{(1-e)u}{2}$ and $v_2 = \dfrac{(
 > barely slows. Always start a collision problem with **momentum conservation**, then add the energy
 > condition ($e$ or KE) as the second equation.
 
+</details>
+
 ---
 
 <!-- ===== ADVANCED CLUSTER (required on every chapter) ===== -->
 
 <a id="8-variable-force"></a>
 ## 8. Variable force, and force from a potential
+
+![8. Variable force, and force from a potential](./assets/cards/c8.webp)
+
+<details><summary>📝 Text version (copy / search, clickable links)</summary>
 
 For a force that varies with position, work is the **area under the force–displacement graph**:
 $$W = \int_{x_1}^{x_2} F(x)\,dx$$
@@ -210,10 +258,16 @@ Equilibrium is where $F=0$, i.e. $dU/dx = 0$: a **minimum** of $U$ is stable, a 
 > recover the force. The sign of $d^2U/dx^2$ tells you stability — this is the gateway to oscillations
 > (SHM sits in the bottom of a potential well, where $U \approx \tfrac12 k x^2$).
 
+</details>
+
 ---
 
 <a id="9-energy-method"></a>
 ## 9. Energy method for springs and vertical circles
+
+![9. Energy method for springs and vertical circles](./assets/cards/c9.webp)
+
+<details><summary>📝 Text version (copy / search, clickable links)</summary>
 
 **Spring–mass:** a block of mass $m$ pushed against a spring (compression $x$) and released leaves with
 $\tfrac12 kx^2 = \tfrac12 mv^2 \Rightarrow v = x\sqrt{k/m}$. On a rough surface, subtract the friction work
@@ -250,16 +304,22 @@ natural length. It stops for good where $kx \le \mu_s mg$.
 > the speed), then apply the force equation ($mv^2/r$ for circles, Hooke's law for springs) only where you
 > actually need a force or tension. Two tools, in that order, crack almost every setup.
 
+</details>
+
 ---
 
 <a id="10-collisions-advanced"></a>
 ## 10. Collisions in two dimensions and the CM frame
 
+![10. Collisions in two dimensions and the CM frame](./assets/cards/c10.webp)
+
+<details><summary>📝 Text version (copy / search, clickable links)</summary>
+
 **Oblique (2D) collisions:** conserve momentum **along each axis separately** ($x$ and $y$). For an elastic
 collision between equal masses where one is initially at rest, the two move off at **90° to each other**.
 
 **Centre-of-mass (CM) frame:** the total momentum is zero in the CM frame, which simplifies collisions —
-in an elastic collision the speeds are merely reversed in that frame. The CM moves at
+in an elastic collision each speed stays the same in that frame and only the direction changes (head-on, it reverses). The CM moves at
 $\vec v_{\text{cm}} = \dfrac{m_1\vec u_1 + m_2\vec u_2}{m_1+m_2}$ throughout (no external force).
 
 > [!IMPORTANT]
@@ -271,10 +331,16 @@ $\vec v_{\text{cm}} = \dfrac{m_1\vec u_1 + m_2\vec u_2}{m_1+m_2}$ throughout (no
 **Largest deflection.** When a heavier ball $m_1$ hits a lighter ball $m_2$ at rest elastically, it can turn by at most
 $\sin\theta_{max} = \dfrac{m_2}{m_1}$ (see solved problem [A11](./02-solved-numericals.md#a11)).
 
+</details>
+
 ---
 
 <a id="11-frames"></a>
 ## 11. Frames, pseudo force and internal work
+
+![11. Frames, pseudo force and internal work](./assets/cards/c11.webp)
+
+<details><summary>📝 Text version (copy / search, clickable links)</summary>
 
 **Work and kinetic energy depend on the observer.** A box standing on an accelerating truck gains kinetic energy for someone on
 the ground (static friction does positive work), but for someone on the truck it never moves, so friction does no work.
@@ -290,6 +356,8 @@ $$\text{Heat} = f_k \times (\text{distance slid relative to each other})$$
 > [!WARNING]
 > "Normal force does no work" is true only if the surface is at rest. If a wedge is free to move, the normal force does
 > **negative** work on the block and an equal **positive** work on the wedge. Only the total is zero.
+
+</details>
 
 ---
 
@@ -312,6 +380,8 @@ Finished the theory? Do these in order. If the last column feels easy, you are r
 ---
 
 ## ✅ One-line summary
+
+![The whole chapter in one box](./assets/cards/c13.webp)
 
 > Work $W = \vec F\cdot\vec d$ (area under $F$–$x$ for variable force); the **work–energy theorem**
 > $W_{\text{net}} = \Delta K$ links force·distance to speed without time. For conservative forces define a
