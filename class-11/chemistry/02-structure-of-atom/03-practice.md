@@ -1,521 +1,1112 @@
 # Structure of Atom — Practice Range
 
-> **35 problems to solve yourself**, split **Basic (10) · Medium (15) · Advanced (10)** across atomic
-> structure, Bohr's model, spectra, dual nature, quantum numbers and configuration. Each has a **💡 Approach
-> hint** (*how to think* — reveal only if stuck) and a **collapsible answer**. Attempt with pen and paper first.
+> **45 problems to solve yourself**: 🟢 Basic (P1–P15) · 🟡 Medium (P16–P30, JEE Main level) · 🔴 Advanced (P31–P45, JEE Advanced pattern).
+> Use pen and paper. Open the hint only after an honest try.
+> **Print it in colour:** [practice.pdf](./assets/practice.pdf) (questions first, then hints, then solutions)
 
-<!-- RENDERING: inside math use \cdot (not ·), \to for arrows, \lambda \nu. -->
+> **Convention:** $h = 6.626\times10^{-34}$ J s, $c = 3\times10^8$ m/s, $m_e = 9.1\times10^{-31}$ kg, $1$ eV $= 1.6\times10^{-19}$ J, $hc = 1240$ eV nm, $R = 1.097\times10^7$ per metre.
 
-> **Constants:** $E_n = -13.6\,Z^2/n^2$ eV, $r_n = 0.529\,n^2/Z$ Å, $R_H = 1.097\times10^7\ \mathrm{m^{-1}}$, $hc = 1240\ \mathrm{eV\,nm}$, $\lambda = 12.27/\sqrt{V}$ Å.
+Related: [Concepts](./01-concepts.md) · [Solved Numericals](./02-solved-numericals.md) · [Formula Sheet](./05-formula-recap.md)
 
 ---
 
 ## 📑 Index
 
-- [Basic (P1–P10)](#basic)
-- [Medium (P11–P25)](#medium)
-- [Advanced (P26–P35)](#advanced)
-- [How to log your attempts](#log)
+**🟢 Basic** — [P1](#p1) Particles in chloride · [P2](#p2) A mole of photons · [P3](#p3) Radio waves · [P4](#p4) Helium ion · [P5](#p5) Ratio of radii · [P6](#p6) Name the series · [P7](#p7) Inside the third shell · [P8](#p8) Name the orbitals · [P9](#p9) Orientations of f · [P10](#p10) Copper · [P11](#p11) Wavelength of a ball · [P12](#p12) Isoelectronic with argon · [P13](#p13) Nodes of 5s · [P14](#p14) Second ionisation of helium · [P15](#p15) Threshold wavelength
 
-Related: [Concepts](./01-concepts.md) · [Solved Numericals](./02-solved-numericals.md) · [Formula Recap](./05-formula-recap.md)
+**🟡 Medium (JEE Main level)** — [P16](#p16) Second Lyman line · [P17](#p17) Speed of a photoelectron · [P18](#p18) Limits compared · [P19](#p19) Excited by ultraviolet light · [P20](#p20) Voltage for electron waves · [P21](#p21) Same kinetic energy · [P22](#p22) Uncertainty for a dust grain · [P23](#p23) Cobalt ion · [P24](#p24) Zero magnetic quantum number · [P25](#p25) Most unpaired electrons · [P26](#p26) Unknown ion · [P27](#p27) Turns per second · [P28](#p28) A mole of excited atoms · [P29](#p29) Filling order · [P30](#p30) The last electron of potassium
+
+**🔴 Advanced (JEE Advanced pattern)** — [P31](#p31) From ionisation energy to X-rays · [P32](#p32) One atom lights up another · [P33](#p33) Lithium imitates hydrogen · [P34](#p34) Visible lines · [P35](#p35) Nodes of 3s · [P36](#p36) Counting waves · [P37](#p37) Photoelectric statements · [P38](#p38) Matching: Bohr's formulas · [P39](#p39) Four times the voltage · [P40](#p40) Exchange pairs in copper · [P41](#p41) Two magnetic moments · [P42](#p42) The Balmer jump of a star · [P43](#p43) Faint light · [P44](#p44) X-ray tube · [P45](#p45) Angular momentum of orbitals
+
+[How to log your attempts](#log)
 
 ---
 
 <a id="basic"></a>
-## 🟢 Basic (P1–P10)
+## 🟢 Basic
 
-**P1.** How many neutrons are in ${}^{35}_{17}\text{Cl}$?
+<a id="p1"></a>
+### P1 · Particles in chloride
 
-<details><summary>💡 Approach hint</summary>
+![P1 Particles in chloride](./assets/cards/p1.webp)
 
-neutrons $= A - Z$.
+<details><summary>💡 Hint</summary>
+
+One extra electron.
 </details>
 
-<details><summary>✅ Answer</summary>
+<details><summary>✅ Solution</summary>
 
-$35 - 17 = \mathbf{18}$.
+![P1 solution](./assets/cards/p1-solution.webp)
 </details>
 
----
+<details><summary>📝 Text version (question and solution)</summary>
 
-**P2.** Classify ${}^{40}_{18}\text{Ar}$, ${}^{40}_{19}\text{K}$, ${}^{40}_{20}\text{Ca}$.
+**Question.** How many protons, neutrons and electrons has $\mathrm{^{35}_{17}Cl^-}$?
 
-<details><summary>💡 Approach hint</summary>
-
-Same $A$, different $Z$?
-</details>
-
-<details><summary>✅ Answer</summary>
-
-Same mass number → **isobars**.
+**Solution.** $\mathbf{17,\ 18,\ 18}$
 </details>
 
 ---
 
-**P3.** Find the wavelength of light with frequency $6\times10^{14}\ \mathrm{Hz}$.
+<a id="p2"></a>
+### P2 · A mole of photons
 
-<details><summary>💡 Approach hint</summary>
+![P2 A mole of photons](./assets/cards/p2.webp)
 
-$\lambda = c/\nu$.
+<details><summary>💡 Hint</summary>
+
+$E=\dfrac{1240}{300}$ eV each.
 </details>
 
-<details><summary>✅ Answer</summary>
+<details><summary>✅ Solution</summary>
 
-$\lambda = \dfrac{3\times10^8}{6\times10^{14}} = 5\times10^{-7}\ \mathrm{m} = \mathbf{500\ nm}$.
+![P2 solution](./assets/cards/p2-solution.webp)
 </details>
 
----
+<details><summary>📝 Text version (question and solution)</summary>
 
-**P4.** Energy of a photon of wavelength $620\ \mathrm{nm}$ (in eV)?
+**Question.** Find the energy of one mole of photons of wavelength $300$ nm in kJ. ($1$ eV per particle $=96.5$ kJ/mol)
 
-<details><summary>💡 Approach hint</summary>
-
-$E = 1240/\lambda$.
-</details>
-
-<details><summary>✅ Answer</summary>
-
-$1240/620 = \mathbf{2\ eV}$.
+**Solution.** $4.13\times96.5=\mathbf{399\ kJ}$
 </details>
 
 ---
 
-**P5.** Radius of the 3rd Bohr orbit of hydrogen?
+<a id="p3"></a>
+### P3 · Radio waves
 
-<details><summary>💡 Approach hint</summary>
+![P3 Radio waves](./assets/cards/p3.webp)
 
-$r = 0.529\,n^2$.
+<details><summary>💡 Hint</summary>
+
+$\lambda=\dfrac c\nu$.
 </details>
 
-<details><summary>✅ Answer</summary>
+<details><summary>✅ Solution</summary>
 
-$0.529(9) = \mathbf{4.76\ Å}$.
+![P3 solution](./assets/cards/p3-solution.webp)
 </details>
 
----
+<details><summary>📝 Text version (question and solution)</summary>
 
-**P6.** Energy of the $n=2$ level of hydrogen?
+**Question.** Find the wavelength of a radio station at $100$ MHz.
 
-<details><summary>💡 Approach hint</summary>
-
-$E_n = -13.6/n^2$.
-</details>
-
-<details><summary>✅ Answer</summary>
-
-$-13.6/4 = \mathbf{-3.4\ eV}$.
+**Solution.** $\mathbf{3\ m}$
 </details>
 
 ---
 
-**P7.** Maximum electrons in the $n=3$ shell?
+<a id="p4"></a>
+### P4 · Helium ion
 
-<details><summary>💡 Approach hint</summary>
+![P4 Helium ion](./assets/cards/p4.webp)
 
-$2n^2$.
+<details><summary>💡 Hint</summary>
+
+$-13.6\dfrac{Z^2}{n^2}$.
 </details>
 
-<details><summary>✅ Answer</summary>
+<details><summary>✅ Solution</summary>
 
-$2(9) = \mathbf{18}$.
+![P4 solution](./assets/cards/p4-solution.webp)
 </details>
 
----
+<details><summary>📝 Text version (question and solution)</summary>
 
-**P8.** How many orbitals in the $2p$ subshell?
+**Question.** Find the energy of the electron in the level $n=3$ of $\mathrm{He^+}$.
 
-<details><summary>💡 Approach hint</summary>
-
-$2l+1$ with $l=1$.
-</details>
-
-<details><summary>✅ Answer</summary>
-
-$\mathbf{3}$.
+**Solution.** $-13.6\times\dfrac49=\mathbf{-6.04\ eV}$
 </details>
 
 ---
 
-**P9.** Configuration of oxygen ($Z=8$)?
+<a id="p5"></a>
+### P5 · Ratio of radii
 
-<details><summary>💡 Approach hint</summary>
+![P5 Ratio of radii](./assets/cards/p5.webp)
 
-Fill $1s,2s,2p$.
+<details><summary>💡 Hint</summary>
+
+$r\propto n^2$.
 </details>
 
-<details><summary>✅ Answer</summary>
+<details><summary>✅ Solution</summary>
 
-$1s^2\,2s^2\,2p^4$.
+![P5 solution](./assets/cards/p5-solution.webp)
+</details>
+
+<details><summary>📝 Text version (question and solution)</summary>
+
+**Question.** Find the ratio of the radii of the second and fourth orbits of hydrogen.
+
+**Solution.** $\mathbf{1:4}$
 </details>
 
 ---
 
-**P10.** Number of unpaired electrons in nitrogen ($Z=7$)?
+<a id="p6"></a>
+### P6 · Name the series
 
-<details><summary>💡 Approach hint</summary>
+![P6 Name the series](./assets/cards/p6.webp)
 
-$2p^3$, Hund's rule.
+<details><summary>💡 Hint</summary>
+
+The **final** level names the series.
 </details>
 
-<details><summary>✅ Answer</summary>
+<details><summary>✅ Solution</summary>
 
-$\mathbf{3}$ (each $2p$ singly filled).
+![P6 solution](./assets/cards/p6-solution.webp)
+</details>
+
+<details><summary>📝 Text version (question and solution)</summary>
+
+**Question.** A hydrogen atom falls from $n=4$ to $n=3$. Name the series and the region of the spectrum.
+
+**Solution.** **Paschen**, **infrared**
+</details>
+
+---
+
+<a id="p7"></a>
+### P7 · Inside the third shell
+
+![P7 Inside the third shell](./assets/cards/p7.webp)
+
+<details><summary>💡 Hint</summary>
+
+$l=0,1,2$.
+</details>
+
+<details><summary>✅ Solution</summary>
+
+![P7 solution](./assets/cards/p7-solution.webp)
+</details>
+
+<details><summary>📝 Text version (question and solution)</summary>
+
+**Question.** Which subshells belong to $n=3$? How many orbitals are there in all?
+
+**Solution.** $3s$, $3p$, $3d$: $1+3+5=\mathbf{9}$
+</details>
+
+---
+
+<a id="p8"></a>
+### P8 · Name the orbitals
+
+![P8 Name the orbitals](./assets/cards/p8.webp)
+
+<details><summary>💡 Hint</summary>
+
+$l=0,1,2,3$ are s, p, d, f.
+</details>
+
+<details><summary>✅ Solution</summary>
+
+![P8 solution](./assets/cards/p8-solution.webp)
+</details>
+
+<details><summary>📝 Text version (question and solution)</summary>
+
+**Question.** Name the orbitals with (i) $n=4$, $l=2$ (ii) $n=5$, $l=1$.
+
+**Solution.** $\mathbf{4d}$ and $\mathbf{5p}$
+</details>
+
+---
+
+<a id="p9"></a>
+### P9 · Orientations of f
+
+![P9 Orientations of f](./assets/cards/p9.webp)
+
+<details><summary>💡 Hint</summary>
+
+From $-l$ to $+l$.
+</details>
+
+<details><summary>✅ Solution</summary>
+
+![P9 solution](./assets/cards/p9-solution.webp)
+</details>
+
+<details><summary>📝 Text version (question and solution)</summary>
+
+**Question.** Write all values of $m_l$ for a $4f$ electron.
+
+**Solution.** $-3,-2,-1,0,+1,+2,+3$: $\mathbf{7}$ values
+</details>
+
+---
+
+<a id="p10"></a>
+### P10 · Copper
+
+![P10 Copper](./assets/cards/p10.webp)
+
+<details><summary>💡 Hint</summary>
+
+Cu is an exception.
+</details>
+
+<details><summary>✅ Solution</summary>
+
+![P10 solution](./assets/cards/p10-solution.webp)
+</details>
+
+<details><summary>📝 Text version (question and solution)</summary>
+
+**Question.** Write the configurations of Cu ($Z=29$) and $\mathrm{Cu^{2+}}$. How many unpaired electrons has $\mathrm{Cu^{2+}}$?
+
+**Solution.** $\mathrm{[Ar]\thinspace 3d^{10}\thinspace 4s^1}$ and $\mathrm{[Ar]\thinspace 3d^9}$: $\mathbf{1}$ unpaired
+</details>
+
+---
+
+<a id="p11"></a>
+### P11 · Wavelength of a ball
+
+![P11 Wavelength of a ball](./assets/cards/p11.webp)
+
+<details><summary>💡 Hint</summary>
+
+$\lambda=\dfrac h{mv}$.
+</details>
+
+<details><summary>✅ Solution</summary>
+
+![P11 solution](./assets/cards/p11-solution.webp)
+</details>
+
+<details><summary>📝 Text version (question and solution)</summary>
+
+**Question.** Find the de Broglie wavelength of a ball of $0.1$ kg moving at $10$ m/s.
+
+**Solution.** $\mathbf{6.6\times10^{-34}\ m}$, far too small to notice
+</details>
+
+---
+
+<a id="p12"></a>
+### P12 · Isoelectronic with argon
+
+![P12 Isoelectronic with argon](./assets/cards/p12.webp)
+
+<details><summary>💡 Hint</summary>
+
+Argon has $18$ electrons.
+</details>
+
+<details><summary>✅ Solution</summary>
+
+![P12 solution](./assets/cards/p12-solution.webp)
+</details>
+
+<details><summary>📝 Text version (question and solution)</summary>
+
+**Question.** Which of $\mathrm{K^+}$, $\mathrm{Ca^{2+}}$, $\mathrm{Na^+}$ and $\mathrm{Cl^-}$ is **not** isoelectronic with argon?
+
+**Solution.** $\mathbf{Na^+}$: it has $10$, like neon
+</details>
+
+---
+
+<a id="p13"></a>
+### P13 · Nodes of 5s
+
+![P13 Nodes of 5s](./assets/cards/p13.webp)
+
+<details><summary>💡 Hint</summary>
+
+$l=0$.
+</details>
+
+<details><summary>✅ Solution</summary>
+
+![P13 solution](./assets/cards/p13-solution.webp)
+</details>
+
+<details><summary>📝 Text version (question and solution)</summary>
+
+**Question.** How many radial and angular nodes has a $5s$ orbital?
+
+**Solution.** $\mathbf{4}$ radial, $\mathbf{0}$ angular
+</details>
+
+---
+
+<a id="p14"></a>
+### P14 · Second ionisation of helium
+
+![P14 Second ionisation of helium](./assets/cards/p14.webp)
+
+<details><summary>💡 Hint</summary>
+
+$Z=2$.
+</details>
+
+<details><summary>✅ Solution</summary>
+
+![P14 solution](./assets/cards/p14-solution.webp)
+</details>
+
+<details><summary>📝 Text version (question and solution)</summary>
+
+**Question.** How much energy removes the electron from $\mathrm{He^+}$ in its ground state?
+
+**Solution.** $13.6\times4=\mathbf{54.4\ eV}$
+</details>
+
+---
+
+<a id="p15"></a>
+### P15 · Threshold wavelength
+
+![P15 Threshold wavelength](./assets/cards/p15.webp)
+
+<details><summary>💡 Hint</summary>
+
+$\lambda_0=\dfrac{1240}{W_0}$ nm.
+</details>
+
+<details><summary>✅ Solution</summary>
+
+![P15 solution](./assets/cards/p15-solution.webp)
+</details>
+
+<details><summary>📝 Text version (question and solution)</summary>
+
+**Question.** The work function of a metal is $4.2$ eV. Find its threshold wavelength.
+
+**Solution.** $\mathbf{295\ nm}$, ultraviolet
 </details>
 
 ---
 
 <a id="medium"></a>
-## 🟡 Medium (P11–P25)
+## 🟡 Medium (JEE Main level)
 
-**P11.** Energy released in the $n=4\to2$ transition of hydrogen?
+<a id="p16"></a>
+### P16 · Second Lyman line
 
-<details><summary>💡 Approach hint</summary>
+![P16 Second Lyman line](./assets/cards/p16.webp)
 
-$\Delta E = 13.6(1/4 - 1/16)$.
+<details><summary>💡 Hint</summary>
+
+$3\to1$.
 </details>
 
-<details><summary>✅ Answer</summary>
+<details><summary>✅ Solution</summary>
 
-$13.6(0.25 - 0.0625) = 13.6(0.1875) = \mathbf{2.55\ eV}$.
+![P16 solution](./assets/cards/p16-solution.webp)
 </details>
 
----
+<details><summary>📝 Text version (question and solution)</summary>
 
-**P12.** Wavelength of the $n=2\to1$ line of hydrogen?
+**Question.** Find the wavelength of the second line of the Lyman series of hydrogen.
 
-<details><summary>💡 Approach hint</summary>
-
-$\Delta E = 10.2$ eV; $\lambda = 1240/E$.
-</details>
-
-<details><summary>✅ Answer</summary>
-
-$1240/10.2 \approx \mathbf{121.6\ nm}$.
+**Solution.** $\dfrac1\lambda=\dfrac89R \Rightarrow \mathbf{102.6\ nm}$
 </details>
 
 ---
 
-**P13.** Energy of the ground state of Li²⁺ ($Z=3$)?
+<a id="p17"></a>
+### P17 · Speed of a photoelectron
 
-<details><summary>💡 Approach hint</summary>
+![P17 Speed of a photoelectron](./assets/cards/p17.webp)
 
-$E = -13.6\,Z^2/n^2$.
+<details><summary>💡 Hint</summary>
+
+$K=1.7$ eV. Change to joule.
 </details>
 
-<details><summary>✅ Answer</summary>
+<details><summary>✅ Solution</summary>
 
-$-13.6(9)/1 = \mathbf{-122.4\ eV}$.
+![P17 solution](./assets/cards/p17-solution.webp)
 </details>
 
----
+<details><summary>📝 Text version (question and solution)</summary>
 
-**P14.** de Broglie wavelength of a proton ($m = 1.67\times10^{-27}$ kg) at $10^5\ \mathrm{m/s}$?
+**Question.** Photons of $4.0$ eV fall on a metal of work function $2.3$ eV. Find the greatest speed of the electrons.
 
-<details><summary>💡 Approach hint</summary>
-
-$\lambda = h/(mv)$.
-</details>
-
-<details><summary>✅ Answer</summary>
-
-$\dfrac{6.626\times10^{-34}}{1.67\times10^{-27}\times10^5} \approx \mathbf{3.97\times10^{-12}\ m}$.
+**Solution.** $\sqrt{\dfrac{2(1.7)(1.6\times10^{-19})}{9.1\times10^{-31}}}=\mathbf{7.7\times10^5\ m/s}$
 </details>
 
 ---
 
-**P15.** A metal's work function is $2.5\ \mathrm{eV}$. Threshold wavelength?
+<a id="p18"></a>
+### P18 · Limits compared
 
-<details><summary>💡 Approach hint</summary>
+![P18 Limits compared](./assets/cards/p18.webp)
 
-$\lambda_0 = 1240/W_0$.
+<details><summary>💡 Hint</summary>
+
+$\dfrac1\lambda=\dfrac{R}{n_1^2}$.
 </details>
 
-<details><summary>✅ Answer</summary>
+<details><summary>✅ Solution</summary>
 
-$1240/2.5 = \mathbf{496\ nm}$.
+![P18 solution](./assets/cards/p18-solution.webp)
 </details>
 
----
+<details><summary>📝 Text version (question and solution)</summary>
 
-**P16.** Which is not allowed: $n=3,l=0,m_l=0$; $n=3,l=3,m_l=0$; $n=4,l=2,m_l=-1$?
+**Question.** Find the ratio of the shortest wavelength of the Lyman series to that of the Balmer series.
 
-<details><summary>💡 Approach hint</summary>
-
-$l \le n-1$.
-</details>
-
-<details><summary>✅ Answer</summary>
-
-$n=3, l=3$ is invalid ($l$ max $= 2$).
+**Solution.** $\mathbf{1:4}$
 </details>
 
 ---
 
-**P17.** How many electrons can have $n=4, l=1$?
+<a id="p19"></a>
+### P19 · Excited by ultraviolet light
 
-<details><summary>💡 Approach hint</summary>
+![P19 Excited by ultraviolet light](./assets/cards/p19.webp)
 
-$4p$ subshell → $2(2l+1)$.
+<details><summary>💡 Hint</summary>
+
+$\dfrac{1240}{97.2}=12.75$ eV.
 </details>
 
-<details><summary>✅ Answer</summary>
+<details><summary>✅ Solution</summary>
 
-$2(3) = \mathbf{6}$.
+![P19 solution](./assets/cards/p19-solution.webp)
 </details>
 
----
+<details><summary>📝 Text version (question and solution)</summary>
 
-**P18.** Configuration of copper ($Z=29$)?
+**Question.** Hydrogen atoms in the ground state absorb light of $97.2$ nm. To which level do they go, and how many lines can the gas then emit?
 
-<details><summary>💡 Approach hint</summary>
-
-Fully-filled exception.
-</details>
-
-<details><summary>✅ Answer</summary>
-
-$[\text{Ar}]\,3d^{10}\,4s^1$.
+**Solution.** $-13.6+12.75=-0.85$ eV: $\mathbf{n=4}$, $\mathbf{6}$ lines
 </details>
 
 ---
 
-**P19.** Configuration of Mn²⁺ ($Z$ of Mn $=25$)?
+<a id="p20"></a>
+### P20 · Voltage for electron waves
 
-<details><summary>💡 Approach hint</summary>
+![P20 Voltage for electron waves](./assets/cards/p20.webp)
 
-Mn $= [\text{Ar}]3d^5 4s^2$; remove 4s first.
+<details><summary>💡 Hint</summary>
+
+$\lambda=\dfrac{12.27}{\sqrt V}$ Å.
 </details>
 
-<details><summary>✅ Answer</summary>
+<details><summary>✅ Solution</summary>
 
-$[\text{Ar}]\,3d^5$ (5 unpaired electrons).
+![P20 solution](./assets/cards/p20-solution.webp)
 </details>
 
----
+<details><summary>📝 Text version (question and solution)</summary>
 
-**P20.** Number of spectral lines from $n=5$ to ground?
+**Question.** Through what voltage must electrons be accelerated to have a wavelength of $0.5$ Å?
 
-<details><summary>💡 Approach hint</summary>
-
-$n(n-1)/2$.
-</details>
-
-<details><summary>✅ Answer</summary>
-
-$5(4)/2 = \mathbf{10}$.
+**Solution.** $\left(\dfrac{12.27}{0.5}\right)^2=\mathbf{602\ V}$
 </details>
 
 ---
 
-**P21.** Velocity of the electron in the 1st Bohr orbit of He⁺ ($Z=2$)?
+<a id="p21"></a>
+### P21 · Same kinetic energy
 
-<details><summary>💡 Approach hint</summary>
+![P21 Same kinetic energy](./assets/cards/p21.webp)
 
-$v_n = 2.18\times10^6\,Z/n$.
+<details><summary>💡 Hint</summary>
+
+$\lambda=\dfrac h{\sqrt{2mK}}$.
 </details>
 
-<details><summary>✅ Answer</summary>
+<details><summary>✅ Solution</summary>
 
-$2.18\times10^6(2)/1 = \mathbf{4.36\times10^6\ m/s}$.
+![P21 solution](./assets/cards/p21-solution.webp)
 </details>
 
----
+<details><summary>📝 Text version (question and solution)</summary>
 
-**P22.** Wavenumber of the series limit of the Balmer series?
+**Question.** An electron, a proton and an $\alpha$ particle have the same kinetic energy. Arrange them by decreasing wavelength.
 
-<details><summary>💡 Approach hint</summary>
-
-$\bar\nu = R_H(1/4 - 0)$.
-</details>
-
-<details><summary>✅ Answer</summary>
-
-$1.097\times10^7/4 \approx \mathbf{2.74\times10^6\ m^{-1}}$ ($\lambda \approx 365$ nm).
+**Solution.** **electron > proton > $\alpha$**
 </details>
 
 ---
 
-**P23.** Uncertainty in velocity of an electron confined to $\Delta x = 0.5\ \text{Å}$?
+<a id="p22"></a>
+### P22 · Uncertainty for a dust grain
 
-<details><summary>💡 Approach hint</summary>
+![P22 Uncertainty for a dust grain](./assets/cards/p22.webp)
 
-$\Delta v = h/(4\pi m\Delta x)$.
+<details><summary>💡 Hint</summary>
+
+$\Delta v=\dfrac h{4\pi m\Delta x}$.
 </details>
 
-<details><summary>✅ Answer</summary>
+<details><summary>✅ Solution</summary>
 
-$\dfrac{6.626\times10^{-34}}{4\pi(9.1\times10^{-31})(0.5\times10^{-10})} \approx \mathbf{1.16\times10^6\ m/s}$.
+![P22 solution](./assets/cards/p22-solution.webp)
 </details>
 
----
+<details><summary>📝 Text version (question and solution)</summary>
 
-**P24.** Number of unpaired electrons in Cr ($Z=24$)?
+**Question.** A dust grain of $10^{-6}$ kg is located within $10^{-6}$ m. Find the least uncertainty in its speed.
 
-<details><summary>💡 Approach hint</summary>
-
-$[\text{Ar}]3d^5 4s^1$.
-</details>
-
-<details><summary>✅ Answer</summary>
-
-$5 + 1 = \mathbf{6}$ unpaired.
+**Solution.** $\mathbf{5.3\times10^{-23}\ m/s}$: no effect at all
 </details>
 
 ---
 
-**P25.** Total number of nodes in a $3p$ orbital?
+<a id="p23"></a>
+### P23 · Cobalt ion
 
-<details><summary>💡 Approach hint</summary>
+![P23 Cobalt ion](./assets/cards/p23.webp)
 
-total $= n-1$.
+<details><summary>💡 Hint</summary>
+
+Remove the $4s$ electrons first.
 </details>
 
-<details><summary>✅ Answer</summary>
+<details><summary>✅ Solution</summary>
 
-$3-1 = \mathbf{2}$ (1 radial + 1 angular).
+![P23 solution](./assets/cards/p23-solution.webp)
+</details>
+
+<details><summary>📝 Text version (question and solution)</summary>
+
+**Question.** Find the number of unpaired electrons and the spin-only magnetic moment of $\mathrm{Co^{2+}}$ ($Z=27$).
+
+**Solution.** $\mathrm{3d^7}$: $\mathbf{3}$ unpaired, $\sqrt{15}=\mathbf{3.87\ BM}$
+</details>
+
+---
+
+<a id="p24"></a>
+### P24 · Zero magnetic quantum number
+
+![P24 Zero magnetic quantum number](./assets/cards/p24.webp)
+
+<details><summary>💡 Hint</summary>
+
+One orbital with $m_l=0$ in every subshell.
+</details>
+
+<details><summary>✅ Solution</summary>
+
+![P24 solution](./assets/cards/p24-solution.webp)
+</details>
+
+<details><summary>📝 Text version (question and solution)</summary>
+
+**Question.** How many electrons of an argon atom have $m_l=0$?
+
+**Solution.** $1s,2s,2p,3s,3p$: $5\times2=\mathbf{10}$
+</details>
+
+---
+
+<a id="p25"></a>
+### P25 · Most unpaired electrons
+
+![P25 Most unpaired electrons](./assets/cards/p25.webp)
+
+<details><summary>💡 Hint</summary>
+
+Write all three configurations.
+</details>
+
+<details><summary>✅ Solution</summary>
+
+![P25 solution](./assets/cards/p25-solution.webp)
+</details>
+
+<details><summary>📝 Text version (question and solution)</summary>
+
+**Question.** Which has the most unpaired electrons in the ground state: Mn, Cr or Fe?
+
+**Solution.** Mn $5$, Cr $6$, Fe $4$: **Cr**
+</details>
+
+---
+
+<a id="p26"></a>
+### P26 · Unknown ion
+
+![P26 Unknown ion](./assets/cards/p26.webp)
+
+<details><summary>💡 Hint</summary>
+
+Add the missing electrons.
+</details>
+
+<details><summary>✅ Solution</summary>
+
+![P26 solution](./assets/cards/p26-solution.webp)
+</details>
+
+<details><summary>📝 Text version (question and solution)</summary>
+
+**Question.** An ion $\mathrm{X^{3+}}$ has $23$ electrons and $30$ neutrons. Identify the nuclide.
+
+**Solution.** $Z=26$, $A=56$: $\mathbf{^{56}Fe}$
+</details>
+
+---
+
+<a id="p27"></a>
+### P27 · Turns per second
+
+![P27 Turns per second](./assets/cards/p27.webp)
+
+<details><summary>💡 Hint</summary>
+
+$\dfrac{v}{2\pi r}$.
+</details>
+
+<details><summary>✅ Solution</summary>
+
+![P27 solution](./assets/cards/p27-solution.webp)
+</details>
+
+<details><summary>📝 Text version (question and solution)</summary>
+
+**Question.** How many times per second does the electron go round the first orbit of hydrogen in Bohr's model?
+
+**Solution.** $\dfrac{2.18\times10^6}{2\pi(0.529\times10^{-10})}=\mathbf{6.6\times10^{15}}$
+</details>
+
+---
+
+<a id="p28"></a>
+### P28 · A mole of excited atoms
+
+![P28 A mole of excited atoms](./assets/cards/p28.webp)
+
+<details><summary>💡 Hint</summary>
+
+$10.2$ eV for each atom.
+</details>
+
+<details><summary>✅ Solution</summary>
+
+![P28 solution](./assets/cards/p28-solution.webp)
+</details>
+
+<details><summary>📝 Text version (question and solution)</summary>
+
+**Question.** One mole of hydrogen atoms falls from $n=2$ to $n=1$. Find the energy given out in kJ.
+
+**Solution.** $10.2\times96.5=\mathbf{984\ kJ}$
+</details>
+
+---
+
+<a id="p29"></a>
+### P29 · Filling order
+
+![P29 Filling order](./assets/cards/p29.webp)
+
+<details><summary>💡 Hint</summary>
+
+$(n+l)$: $7,6,7,6$.
+</details>
+
+<details><summary>✅ Solution</summary>
+
+![P29 solution](./assets/cards/p29-solution.webp)
+</details>
+
+<details><summary>📝 Text version (question and solution)</summary>
+
+**Question.** Arrange $4f$, $5p$, $5d$ and $6s$ in the order of filling.
+
+**Solution.** $\mathbf{5p<6s<4f<5d}$
+</details>
+
+---
+
+<a id="p30"></a>
+### P30 · The last electron of potassium
+
+![P30 The last electron of potassium](./assets/cards/p30.webp)
+
+<details><summary>💡 Hint</summary>
+
+$\mathrm{[Ar]\thinspace 4s^1}$.
+</details>
+
+<details><summary>✅ Solution</summary>
+
+![P30 solution](./assets/cards/p30-solution.webp)
+</details>
+
+<details><summary>📝 Text version (question and solution)</summary>
+
+**Question.** Give the four quantum numbers of the outermost electron of potassium ($Z=19$).
+
+**Solution.** $n=4,\ l=0,\ m_l=0,\ m_s=+\tfrac12$ (or $-\tfrac12$)
 </details>
 
 ---
 
 <a id="advanced"></a>
-## 🔴 Advanced (P26–P35)
+## 🔴 Advanced (JEE Advanced pattern)
 
-**P26.** Shortest wavelength of the Balmer series of hydrogen?
+<a id="p31"></a>
+### P31 · From ionisation energy to X-rays
 
-<details><summary>💡 Approach hint</summary>
+![P31 From ionisation energy to X-rays](./assets/cards/p31.webp)
 
-$n_2\to\infty$, $n_1=2$: $\bar\nu = R_H/4$.
+<details><summary>💡 Hint</summary>
+
+$13.6Z^2=122.4$.
 </details>
 
-<details><summary>✅ Answer</summary>
+<details><summary>✅ Solution</summary>
 
-$\lambda = 4/R_H = 4/(1.097\times10^7) \approx \mathbf{365\ nm}$.
+![P31 solution](./assets/cards/p31-solution.webp)
 </details>
 
----
+<details><summary>📝 Text version (question and solution)</summary>
 
-**P27.** Radial and angular nodes of a $5f$ orbital?
+**Question.** *(Numerical)* A hydrogen-like ion has ionisation energy $122.4$ eV. Find $Z$ and the wavelength of its first Lyman line.
 
-<details><summary>💡 Approach hint</summary>
-
-radial $= n-l-1$, angular $= l$, with $l=3$.
-</details>
-
-<details><summary>✅ Answer</summary>
-
-radial $= 5-3-1 = 1$; angular $= 3$; total $= 4$.
+**Solution.** $Z=\mathbf3$. $\Delta E=\tfrac34(122.4)=91.8$ eV, $\lambda=\mathbf{13.5\ nm}$
 </details>
 
 ---
 
-**P28.** Ionisation energy of Li²⁺ from the ground state?
+<a id="p32"></a>
+### P32 · One atom lights up another
 
-<details><summary>💡 Approach hint</summary>
+![P32 One atom lights up another](./assets/cards/p32.webp)
 
-$13.6\,Z^2$ with $Z=3$.
+<details><summary>💡 Hint</summary>
+
+Photon energy − $13.6$ eV.
 </details>
 
-<details><summary>✅ Answer</summary>
+<details><summary>✅ Solution</summary>
 
-$13.6(9) = \mathbf{122.4\ eV}$.
+![P32 solution](./assets/cards/p32-solution.webp)
 </details>
 
----
+<details><summary>📝 Text version (question and solution)</summary>
 
-**P29.** de Broglie wavelength of an electron accelerated through $400\ \mathrm{V}$?
+**Question.** *(Numerical)* The photon from the jump $2\to1$ of $\mathrm{He^+}$ is absorbed by a hydrogen atom in the ground state. Find the kinetic energy of the electron set free.
 
-<details><summary>💡 Approach hint</summary>
-
-$\lambda = 12.27/\sqrt{V}$ Å.
-</details>
-
-<details><summary>✅ Answer</summary>
-
-$12.27/20 \approx \mathbf{0.61\ Å}$.
+**Solution.** $40.8-13.6=\mathbf{27.2\ eV}$
 </details>
 
 ---
 
-**P30.** Photon of $150\ \mathrm{nm}$ hits a metal of work function $5\ \mathrm{eV}$. Find the stopping potential.
+<a id="p33"></a>
+### P33 · Lithium imitates hydrogen
 
-<details><summary>💡 Approach hint</summary>
+![P33 Lithium imitates hydrogen](./assets/cards/p33.webp)
 
-$E = 1240/150$; $V_0 = (E - W_0)$ in volts.
+<details><summary>💡 Hint</summary>
+
+Multiply each $n$ by $Z$.
 </details>
 
-<details><summary>✅ Answer</summary>
+<details><summary>✅ Solution</summary>
 
-$E = 8.27\ \mathrm{eV}$; $V_0 = 8.27 - 5 = \mathbf{3.27\ V}$.
+![P33 solution](./assets/cards/p33-solution.webp)
 </details>
 
----
+<details><summary>📝 Text version (question and solution)</summary>
 
-**P31.** Energy to ionise a hydrogen electron already in $n=2$?
+**Question.** *(Numerical)* Which jump of $\mathrm{Li^{2+}}$ has the same wavelength as the jump $2\to1$ of hydrogen?
 
-<details><summary>💡 Approach hint</summary>
-
-$IE = 0 - E_2 = 13.6/4$.
-</details>
-
-<details><summary>✅ Answer</summary>
-
-$\mathbf{3.4\ eV}$.
+**Solution.** $\mathbf{6\to3}$
 </details>
 
 ---
 
-**P32.** Four quantum numbers of the valence electron of sodium ($Z=11$)?
+<a id="p34"></a>
+### P34 · Visible lines
 
-<details><summary>💡 Approach hint</summary>
+![P34 Visible lines](./assets/cards/p34.webp)
 
-$[\text{Ne}]3s^1$.
+<details><summary>💡 Hint</summary>
+
+Balmer: all jumps that end at $n=2$.
 </details>
 
-<details><summary>✅ Answer</summary>
+<details><summary>✅ Solution</summary>
 
-$(3, 0, 0, +\tfrac12)$.
+![P34 solution](./assets/cards/p34-solution.webp)
 </details>
 
----
+<details><summary>📝 Text version (question and solution)</summary>
 
-**P33.** Ratio of radii of the 3rd orbit of hydrogen to the 1st orbit of He⁺?
+**Question.** *(Numerical)* Hydrogen atoms are excited to $n=6$. How many lines can be emitted in all, and how many of them belong to the Balmer series?
 
-<details><summary>💡 Approach hint</summary>
-
-$r \propto n^2/Z$.
-</details>
-
-<details><summary>✅ Answer</summary>
-
-$\dfrac{9/1}{1/2} = \mathbf{18}$.
+**Solution.** $\mathbf{15}$ lines; $\mathbf{4}$ Balmer lines ($656$, $486$, $434$, $410$ nm)
 </details>
 
 ---
 
-**P34.** An electron and a proton have the same KE. Which has the longer de Broglie wavelength?
+<a id="p35"></a>
+### P35 · Nodes of 3s
 
-<details><summary>💡 Approach hint</summary>
+![P35 Nodes of 3s](./assets/cards/p35.webp)
 
-$\lambda = h/\sqrt{2mKE}$ — larger $m$ → shorter $\lambda$.
+<details><summary>💡 Hint</summary>
+
+Solve the quadratic equation.
 </details>
 
-<details><summary>✅ Answer</summary>
+<details><summary>✅ Solution</summary>
 
-The **electron** (smaller mass → longer wavelength).
+![P35 solution](./assets/cards/p35-solution.webp)
+</details>
+
+<details><summary>📝 Text version (question and solution)</summary>
+
+**Question.** *(Numerical)* For the $3s$ state of hydrogen $\psi\propto(27-18\rho+2\rho^2)e^{-\rho/3}$ with $\rho=\dfrac r{a_0}$. Find the distances of the nodes.
+
+**Solution.** $\rho=\dfrac{18\pm\sqrt{108}}4$: $r=\mathbf{1.90a_0}$ and $\mathbf{7.10a_0}$
 </details>
 
 ---
 
-**P35.** The first excitation energy of He⁺ ($n=1\to2$)?
+<a id="p36"></a>
+### P36 · Counting waves
 
-<details><summary>💡 Approach hint</summary>
+![P36 Counting waves](./assets/cards/p36.webp)
 
-$\Delta E = 13.6\,Z^2(1 - 1/4)$ with $Z=2$.
+<details><summary>💡 Hint</summary>
+
+Find $r$, then $n$.
 </details>
 
-<details><summary>✅ Answer</summary>
+<details><summary>✅ Solution</summary>
 
-$13.6(4)(0.75) = \mathbf{40.8\ eV}$.
+![P36 solution](./assets/cards/p36-solution.webp)
+</details>
+
+<details><summary>📝 Text version (question and solution)</summary>
+
+**Question.** *(Numerical)* The circumference of a Bohr orbit of hydrogen is $53.2$ Å. How many de Broglie waves of the electron fit into it?
+
+**Solution.** $r=8.46$ Å $=16a_0$, so $n=4$: $\mathbf{4}$ waves
+</details>
+
+---
+
+<a id="p37"></a>
+### P37 · Photoelectric statements
+
+![P37 Photoelectric statements](./assets/cards/p37.webp)
+
+<details><summary>💡 Hint</summary>
+
+Intensity = number of photons. Frequency = energy of each.
+</details>
+
+<details><summary>✅ Solution</summary>
+
+![P37 solution](./assets/cards/p37-solution.webp)
+</details>
+
+<details><summary>📝 Text version (question and solution)</summary>
+
+**Question.** *(One or more correct)* (A) Above the threshold, doubling the intensity doubles the number of electrons per second. (B) Doubling the intensity doubles their greatest kinetic energy. (C) A higher frequency raises the stopping potential. (D) Below the threshold very bright light ejects electrons.
+
+**Solution.** **A, C**
+</details>
+
+---
+
+<a id="p38"></a>
+### P38 · Matching: Bohr's formulas
+
+![P38 Matching: Bohr's formulas](./assets/cards/p38.webp)
+
+<details><summary>💡 Hint</summary>
+
+Time $=\dfrac{2\pi r}v$.
+</details>
+
+<details><summary>✅ Solution</summary>
+
+![P38 solution](./assets/cards/p38-solution.webp)
+</details>
+
+<details><summary>📝 Text version (question and solution)</summary>
+
+**Question.** *(Matching)* For hydrogen-like ions match (P) radius (Q) speed (R) time for one turn (S) size of the energy — with (1) $\dfrac Zn$ (2) $\dfrac{n^3}{Z^2}$ (3) $\dfrac{Z^2}{n^2}$ (4) $\dfrac{n^2}Z$.
+
+**Solution.** **P→4, Q→1, R→2, S→3**
+</details>
+
+---
+
+<a id="p39"></a>
+### P39 · Four times the voltage
+
+![P39 Four times the voltage](./assets/cards/p39.webp)
+
+<details><summary>💡 Hint</summary>
+
+$\lambda\propto\dfrac1{\sqrt V}$.
+</details>
+
+<details><summary>✅ Solution</summary>
+
+![P39 solution](./assets/cards/p39-solution.webp)
+</details>
+
+<details><summary>📝 Text version (question and solution)</summary>
+
+**Question.** *(Numerical)* The accelerating voltage of an electron is raised from $V$ to $4V$. What happens to its wavelength?
+
+**Solution.** It becomes $\mathbf{half}$
+</details>
+
+---
+
+<a id="p40"></a>
+### P40 · Exchange pairs in copper
+
+![P40 Exchange pairs in copper](./assets/cards/p40.webp)
+
+<details><summary>💡 Hint</summary>
+
+Count each spin separately.
+</details>
+
+<details><summary>✅ Solution</summary>
+
+![P40 solution](./assets/cards/p40-solution.webp)
+</details>
+
+<details><summary>📝 Text version (question and solution)</summary>
+
+**Question.** *(Numerical)* Count the exchange pairs in $\mathrm{3d^{10}}$ and in $\mathrm{3d^9}$.
+
+**Solution.** $10+10=\mathbf{20}$ and $10+6=\mathbf{16}$. This favours $\mathrm{3d^{10}\thinspace 4s^1}$ for Cu.
+</details>
+
+---
+
+<a id="p41"></a>
+### P41 · Two magnetic moments
+
+![P41 Two magnetic moments](./assets/cards/p41.webp)
+
+<details><summary>💡 Hint</summary>
+
+$\mathrm{3d^6}$ and $\mathrm{3d^5}$.
+</details>
+
+<details><summary>✅ Solution</summary>
+
+![P41 solution](./assets/cards/p41-solution.webp)
+</details>
+
+<details><summary>📝 Text version (question and solution)</summary>
+
+**Question.** *(Numerical)* Find the spin-only magnetic moments of $\mathrm{Fe^{2+}}$ and $\mathrm{Mn^{2+}}$.
+
+**Solution.** $\sqrt{24}=\mathbf{4.90}$ and $\sqrt{35}=\mathbf{5.92\ BM}$
+</details>
+
+---
+
+<a id="p42"></a>
+### P42 · The Balmer jump of a star
+
+![P42 The Balmer jump of a star](./assets/cards/p42.webp)
+
+<details><summary>💡 Hint</summary>
+
+$3.4$ eV is needed.
+</details>
+
+<details><summary>✅ Solution</summary>
+
+![P42 solution](./assets/cards/p42-solution.webp)
+</details>
+
+<details><summary>📝 Text version (question and solution)</summary>
+
+**Question.** *(Numerical)* In hot stars many hydrogen atoms are in $n=2$. Their light is suddenly weaker below a certain wavelength, because photons can now ionise these atoms. Find this wavelength.
+
+**Solution.** $\dfrac{1240}{3.4}=\mathbf{365\ nm}$, the limit of the Balmer series
+</details>
+
+---
+
+<a id="p43"></a>
+### P43 · Faint light
+
+![P43 Faint light](./assets/cards/p43.webp)
+
+<details><summary>💡 Hint</summary>
+
+Energy per second ÷ energy of one photon.
+</details>
+
+<details><summary>✅ Solution</summary>
+
+![P43 solution](./assets/cards/p43-solution.webp)
+</details>
+
+<details><summary>📝 Text version (question and solution)</summary>
+
+**Question.** *(Numerical)* A dark-adapted eye receives $1.0\times10^{-17}$ W of green light ($500$ nm). How many photons per second is this?
+
+**Solution.** $\dfrac{10^{-17}}{3.98\times10^{-19}}\approx\mathbf{25}$
+</details>
+
+---
+
+<a id="p44"></a>
+### P44 · X-ray tube
+
+![P44 X-ray tube](./assets/cards/p44.webp)
+
+<details><summary>💡 Hint</summary>
+
+The whole energy of an electron can go into one photon.
+</details>
+
+<details><summary>✅ Solution</summary>
+
+![P44 solution](./assets/cards/p44-solution.webp)
+</details>
+
+<details><summary>📝 Text version (question and solution)</summary>
+
+**Question.** *(Numerical)* Electrons are accelerated through $10$ kV and stopped by a metal. Find the shortest X-ray wavelength. Compare it with the de Broglie wavelength of the electrons.
+
+**Solution.** $\dfrac{1240}{10^4}=\mathbf{0.124\ nm}$. Electron: $\dfrac{12.27}{100}$ Å $=\mathbf{0.0123\ nm}$
+</details>
+
+---
+
+<a id="p45"></a>
+### P45 · Angular momentum of orbitals
+
+![P45 Angular momentum of orbitals](./assets/cards/p45.webp)
+
+<details><summary>💡 Hint</summary>
+
+$\sqrt{l(l+1)}$.
+</details>
+
+<details><summary>✅ Solution</summary>
+
+![P45 solution](./assets/cards/p45-solution.webp)
+</details>
+
+<details><summary>📝 Text version (question and solution)</summary>
+
+**Question.** *(Numerical)* Find the orbital angular momentum of an electron in $4s$ and in $4f$, in units of $\dfrac h{2\pi}$.
+
+**Solution.** $\mathbf0$ and $\sqrt{12}=\mathbf{3.46}$
 </details>
 
 ---
@@ -533,4 +1124,4 @@ $13.6(4)(0.75) = \mathbf{40.8\ eV}$.
 
 ---
 
-**Next:** [Deep Dive →](./04-deep-dive.md) · [Formula Recap →](./05-formula-recap.md)
+**Next:** [Deep Dive →](./04-deep-dive.md) · [Formula Sheet →](./05-formula-recap.md)

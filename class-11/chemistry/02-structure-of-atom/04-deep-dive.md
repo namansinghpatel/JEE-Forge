@@ -1,140 +1,275 @@
 # Structure of Atom — Deep Dive
 
-> The ideas that tie the chapter together: why spectra prove quantisation, how to scale Bohr results with
-> $Z^2/n^2$, the wave–particle bridge, reading quantum numbers as an address, and the stability behind
-> configuration exceptions. Read once you're comfortable with the [Concepts](./01-concepts.md).
+> Where the formulas come from, and how to be fast and safe with them. Read after the [Concepts](./01-concepts.md).
 
-<!-- RENDERING: inside math use \cdot (not ·), \to for arrows, \lambda \nu. -->
-
----
+> 🖨️ **Print it in colour:** [deep-dive.pdf](./assets/deep-dive.pdf)
 
 ## 📑 Index
 
-1. [Why line spectra force quantisation](#1-quantisation)
-2. [Scaling Bohr results with Z²/n²](#2-scaling)
-3. [The wave–particle bridge](#3-bridge)
-4. [Quantum numbers as an address](#4-address)
-5. [Nodes without the algebra](#5-nodes)
-6. [The logic behind configuration exceptions](#6-exceptions)
-7. [Exam traps checklist](#7-exam-traps)
+1. [Bohr's formulas in four lines](#1-bohr-derivation)
+2. [Scale from hydrogen, do not recalculate](#2-scaling)
+3. [Counting lines without mistakes](#3-counting-lines)
+4. [Photon or particle? Two different energy formulas](#4-photon-or-particle)
+5. [Why colour beats brightness](#5-photoelectric)
+6. [How uncertainty keeps the atom alive](#6-uncertainty)
+7. [Finding n and l from a graph](#7-graphs)
+8. [The 4s and 3d puzzle](#8-4s-3d)
+9. [Reading starlight](#9-astronomy)
+10. [Exam traps checklist](#10-exam-traps)
 
-Related: [Concepts](./01-concepts.md) · [Formula Recap](./05-formula-recap.md)
+Related: [Concepts](./01-concepts.md) · [Solved Numericals](./02-solved-numericals.md) · [Formula Sheet](./05-formula-recap.md)
 
 ---
 
-<a id="1-quantisation"></a>
-## 1. Why line spectra force quantisation
+<a id="1-bohr-derivation"></a>
+## 1. Bohr's formulas in four lines
 
-A heated gas emits only **specific** wavelengths, not a continuous rainbow. If electron energies could be
-anything, every wavelength would appear. Discrete lines mean the energy *differences* — and hence the
-energy *levels* — are discrete. Each line is one jump $n_2 \to n_1$ with
-$$\Delta E = h\nu = \frac{hc}{\lambda}.$$
+![1. Bohr's formulas in four lines](./assets/cards/d1.webp)
 
-> [!IMPORTANT]
-> Emission vs absorption: an **emission** line appears when an electron falls to a lower level (releases a
-> photon); an **absorption** line is a dark gap where that same photon was absorbed to lift the electron
-> up. Both occur at the **same wavelengths** for a given element — its fingerprint.
+<details><summary>📝 Text version (copy / search, clickable links)</summary>
+
+One electron, nuclear charge $Ze$, and $k = 9\times10^9\ \mathrm{N\thinspace m^2/C^2}$.
+
+1. The electric force keeps it on the circle: $\dfrac{kZe^2}{r^2} = \dfrac{mv^2}r$, so $mv^2 = \dfrac{kZe^2}r$.
+2. Bohr's rule: $mvr = \dfrac{nh}{2\pi}$, so $v = \dfrac{nh}{2\pi mr}$.
+3. Put line 2 into line 1: $r = \dfrac{n^2h^2}{4\pi^2mkZe^2}$. So $r\propto\dfrac{n^2}Z$.
+4. $K = \tfrac12mv^2 = \dfrac{kZe^2}{2r}$ and $U = -\dfrac{kZe^2}r$. Add them:
+
+$$\boxed{E = -\frac{kZe^2}{2r}\propto-\frac{Z^2}{n^2}}$$
+
+> [!TIP]
+> Line 4 shows at once that $U = -2K$ and $E = -K$. This needs only the circle and the electric force, not Bohr's rule.
+
+> [!NOTE]
+> The mass $m$ is in the formulas: $r\propto\dfrac1m$ and $E\propto m$. A muon, $207$ times heavier, circles $207$ times closer.
+
+</details>
 
 ---
 
 <a id="2-scaling"></a>
-## 2. Scaling Bohr results with Z²/n²
+## 2. Scale from hydrogen, do not recalculate
 
-Every Bohr quantity scales cleanly, so you rarely plug in full constants:
+![2. Scale from hydrogen, do not recalculate](./assets/cards/d2.webp)
 
-| Quantity | Scaling | Remember |
-|---|---|---|
-| Radius $r_n$ | $\propto n^2/Z$ | $0.529\ \text{Å}$ at H, $n=1$ |
-| Energy $E_n$ | $\propto Z^2/n^2$ | $-13.6\ \mathrm{eV}$ at H, $n=1$ |
-| Velocity $v_n$ | $\propto Z/n$ | $2.18\times10^6\ \mathrm{m/s}$ at H, $n=1$ |
+<details><summary>📝 Text version (copy / search, clickable links)</summary>
 
-So He⁺ ($Z=2$) has energies $4\times$ hydrogen's; its ground-state ionisation energy is $54.4\ \mathrm{eV}$.
+Learn **one** set of numbers: hydrogen, $n = 1$. Then multiply.
 
-> [!TIP]
-> For any hydrogen-like ion, take the hydrogen value and multiply: energy and ionisation energy by $Z^2$,
-> radius by $1/Z$, velocity by $Z$. This turns most "He⁺ / Li²⁺" problems into one-line scalings.
+| Hydrogen, $n = 1$ | Multiply by |
+|---|---|
+| $E = -13.6$ eV | $\dfrac{Z^2}{n^2}$ |
+| $r = 0.529$ Å | $\dfrac{n^2}Z$ |
+| $v = 2.18\times10^6$ m/s | $\dfrac Zn$ |
 
----
+**Example.** $\mathrm{Li^{2+}}$ with $n = 3$: energy $-13.6\times\dfrac99 = -13.6$ eV, the **same** as hydrogen in $n = 1$. The speed is the same too. But the radius is $3$ times as large.
 
-<a id="3-bridge"></a>
-## 3. The wave–particle bridge
-
-Light is both wave ($\lambda, \nu$) and particle (photon, $E = h\nu$); de Broglie said matter is too
-($\lambda = h/mv$). Two numerical bridges carry most problems:
-
-- **Photon energy from wavelength:** $E(\text{eV}) = \dfrac{1240}{\lambda(\text{nm})}$.
-- **Electron wavelength from accelerating voltage:** $\lambda = \dfrac{12.27}{\sqrt{V}}\ \text{Å}$.
-
-> [!NOTE]
-> The de Broglie wavelength is inversely proportional to mass, so it matters only for electrons and other
-> tiny particles; for a cricket ball it is $\sim10^{-34}\ \mathrm{m}$ — utterly unobservable. This is why
-> we never notice the wave nature of everyday objects.
-
----
-
-<a id="4-address"></a>
-## 4. Quantum numbers as an address
-
-Think of $(n, l, m_l, m_s)$ as a unique address for every electron:
-
-- $n$ → the **shell** (size, main energy). Capacity $2n^2$.
-- $l$ → the **subshell/shape** ($s,p,d,f$). Capacity $2(2l+1)$; number of orbitals $2l+1$.
-- $m_l$ → the **orientation** (which specific orbital), $-l \dots +l$.
-- $m_s$ → the **spin** ($\pm\tfrac12$), the two seats in each orbital.
-
-**Pauli** forbids two electrons sharing all four; **Hund** fills the seats of a subshell singly before
-pairing (maximising parallel spin).
-
-> [!TIP]
-> Most "is this set allowed?" questions reduce to two checks: $0 \le l \le n-1$, and $-l \le m_l \le +l$.
-> If either fails, the set is impossible.
-
----
-
-<a id="5-nodes"></a>
-## 5. Nodes without the algebra
-
-For an orbital $(n, l)$:
-$$\text{total nodes} = n-1, \quad \text{angular} = l, \quad \text{radial} = n - l - 1.$$
-
-- $s$ orbitals ($l=0$) have **no angular nodes** (spherical); all their nodes are radial shells.
-- $p, d, f$ have $l$ nodal planes/cones (the "lobes" meet at these).
+**Other units:** $13.6$ eV $= 2.18\times10^{-18}$ J per atom $= 1312$ kJ per mole.
 
 > [!IMPORTANT]
-> Don't memorise node counts per orbital — derive them: write $n-1$ total, assign $l$ to angular, and the
-> leftover is radial. This works for any orbital, including exotic ones like $4f$ or $5g$.
+> If $\dfrac Zn$ is equal for two species, their energies and speeds are equal.
+
+</details>
 
 ---
 
-<a id="6-exceptions"></a>
-## 6. The logic behind configuration exceptions
+<a id="3-counting-lines"></a>
+## 3. Counting lines without mistakes
 
-Half-filled ($d^5, f^7$) and fully-filled ($d^{10}, f^{14}$) subshells are **extra stable** because of
-symmetric charge distribution and large **exchange energy** (more parallel-spin electron pairs lower the
-energy). So an electron will move from $4s$ to $3d$ to reach $d^5$ or $d^{10}$:
+![3. Counting lines without mistakes](./assets/cards/d3.webp)
 
-- Cr: $[\text{Ar}]3d^5 4s^1$ (not $3d^4 4s^2$).
-- Cu: $[\text{Ar}]3d^{10}4s^1$ (not $3d^9 4s^2$).
+<details><summary>📝 Text version (copy / search, clickable links)</summary>
 
-For **ions**, electrons leave from the **highest principal quantum number first** — $4s$ before $3d$:
-$$\text{Fe } [\text{Ar}]3d^6 4s^2 \to \text{Fe}^{2+}\ [\text{Ar}]3d^6, \quad \text{Fe}^{3+}\ [\text{Ar}]3d^5.$$
+| Question | Answer |
+|---|---|
+| many atoms, $n\to1$ | $\dfrac{n(n-1)}2$ |
+| many atoms, $n_2\to n_1$ and all steps between | $\dfrac{(n_2-n_1)(n_2-n_1+1)}2$ |
+| **one** atom, most photons | $n-1$ (one step at a time) |
+| **one** atom, fewest photons | $1$ (straight down) |
+| Lyman lines from $n$ | $n-1$ |
+| Balmer lines from $n$ | $n-2$ |
+
+**Longest and shortest.** The smallest jump gives the longest wavelength. From $n = 4$ the longest is $4\to3$, the shortest is $4\to1$.
 
 > [!WARNING]
-> The "remove 4s before 3d" rule trips up almost everyone: even though $4s$ fills *before* $3d$ (Aufbau),
-> once filled it is higher in energy, so it **empties first** on ionisation. Fe³⁺ being $3d^5$ (a stable
-> half-filled set) is why iron(III) is so common.
+> "First line of the Balmer series" is $3\to2$, not $2\to1$. "Second line" is $4\to2$.
+
+</details>
 
 ---
 
-<a id="7-exam-traps"></a>
-## 7. Exam traps checklist
+<a id="4-photon-or-particle"></a>
+## 4. Photon or particle? Two different energy formulas
+
+![4. Photon or particle? Two different energy formulas](./assets/cards/d4.webp)
+
+<details><summary>📝 Text version (copy / search, clickable links)</summary>
+
+| | Photon | Electron and other particles |
+|---|---|---|
+| Energy from $\lambda$ | $E = \dfrac{hc}\lambda$ | $K = \dfrac{h^2}{2m\lambda^2}$ |
+| Momentum | $p = \dfrac h\lambda$ | $p = \dfrac h\lambda$ |
+| Speed | always $c$ in vacuum | less than $c$ |
+| Shortcut | $\dfrac{1240}{\lambda(\text{nm})}$ eV | $V = \left(\dfrac{12.27}{\lambda(\text{Å})}\right)^2$ volt |
+
+**Only** $p = \dfrac h\lambda$ **is common to both.**
 
 > [!WARNING]
-> - **Bohr works only for one-electron species** (H, He⁺, Li²⁺) — never for multi-electron atoms.
-> - **Energies are negative**; ionisation energy $= 0 - E_n = +13.6\,Z^2/n^2$ eV from level $n$.
-> - **Photoelectric effect depends on frequency**, not intensity; no emission below threshold $\nu_0$.
-> - **de Broglie:** longer wavelength for lighter particles / lower momentum.
-> - **Quantum numbers:** $0\le l\le n-1$, $-l\le m_l\le +l$; node total $= n-1$.
-> - **Remove 4s before 3d** when writing cation configurations.
-> - **Cr and Cu exceptions** ($3d^5 4s^1$, $3d^{10}4s^1$) from half/fully-filled stability.
-> - **Match units:** use $hc = 1240\ \mathrm{eV\,nm}$ and keep $\lambda$ in nm, energy in eV.
+> Never use $\dfrac{hc}\lambda$ for an electron. Never use $\dfrac h{mv}$ with a mass for a photon.
+
+> [!NOTE]
+> At equal wavelength the electron needs far less energy. At $1$ nm: photon $1240$ eV, electron $1.5$ eV. This is why electron microscopes see such small things.
+
+</details>
+
+---
+
+<a id="5-photoelectric"></a>
+## 5. Why colour beats brightness
+
+![5. Why colour beats brightness](./assets/cards/d5.webp)
+
+<details><summary>📝 Text version (copy / search, clickable links)</summary>
+
+Think of a machine that needs a **single** coin of at least ₹10. A thousand ₹5 coins do not start it. One ₹20 coin does, and gives change.
+
+- Coin value = photon energy $h\nu$.
+- Price = work function $W_0$.
+- Change = kinetic energy.
+- Number of coins = intensity.
+
+**What waves could not explain:**
+
+1. There is a threshold frequency.
+2. Electrons come out **at once**, even in weak light.
+3. Their energy does not depend on the brightness.
+
+> [!TIP]
+> Two wavelengths, one metal: write $\dfrac{1240}{\lambda_1}-W_0 = K_1$ and $\dfrac{1240}{\lambda_2}-W_0 = K_2$. Subtract, and $W_0$ disappears.
+
+</details>
+
+---
+
+<a id="6-uncertainty"></a>
+## 6. How uncertainty keeps the atom alive
+
+![6. How uncertainty keeps the atom alive](./assets/cards/d6.webp)
+
+<details><summary>📝 Text version (copy / search, clickable links)</summary>
+
+Why does the electron not fall into the nucleus? In the nucleus $\Delta x$ would be about $10^{-15}$ m. Then
+$$\Delta p\ge\frac h{4\pi\Delta x}\approx5\times10^{-20}\ \mathrm{kg\thinspace m/s}$$
+
+This corresponds to an energy of about $100$ million eV. No electric pull in an atom could hold such an electron.
+
+So nature makes a deal: closer to the nucleus means lower potential energy, but **higher** kinetic energy. The best balance is reached near $0.5$ Å. That is the size of the hydrogen atom.
+
+> [!NOTE]
+> The same argument shows that electrons cannot live inside the nucleus. Those from $\beta$ decay are made at the moment of the decay.
+
+</details>
+
+---
+
+<a id="7-graphs"></a>
+## 7. Finding n and l from a graph
+
+![7. Finding n and l from a graph](./assets/cards/d7.webp)
+
+<details><summary>📝 Text version (copy / search, clickable links)</summary>
+
+**Shell graph** $4\pi r^2\psi^2$:
+
+1. Count the points between start and end where it touches zero: this is $n-l-1$.
+2. Count the peaks: $n-l$.
+3. You need one more fact ($l$ from the shape, or $n$ from the size).
+
+**Graph of** $\psi$**:** each crossing of the axis is a radial node. Does it start at a high value? Then it is an s orbital. Does it start at zero? Then $l\ge1$.
+
+| Graph shows | Could be |
+|---|---|
+| $1$ peak | $1s$, $2p$, $3d$, $4f$ |
+| $2$ peaks | $2s$, $3p$, $4d$ |
+| $3$ peaks | $3s$, $4p$, $5d$ |
+
+> [!WARNING]
+> $\psi^2$ is largest **at** the nucleus for $1s$. The most likely **distance** is $a_0$. Both are true, because a thin shell near $r = 0$ has almost no volume.
+
+</details>
+
+---
+
+<a id="8-4s-3d"></a>
+## 8. The 4s and 3d puzzle
+
+![8. The 4s and 3d puzzle](./assets/cards/d8.webp)
+
+<details><summary>📝 Text version (copy / search, clickable links)</summary>
+
+**Question:** if $4s$ is filled first, why is it also emptied first?
+
+- In K and Ca the $4s$ level lies below $3d$. The electrons go to $4s$.
+- From Sc on, the growing nuclear charge pulls the $3d$ level down. In these atoms $3d$ lies **below** $4s$.
+- Still, two electrons stay in $4s$, because the small $3d$ orbitals are crowded and electrons there repel each other strongly.
+- When the atom is ionised, the electron that is easiest to remove is the outer, higher one: $4s$.
+
+> [!IMPORTANT]
+> For writing configurations of **atoms** use the $n+l$ rule. For **ions** take away the highest $n$ first. You never need to know more in the exam.
+
+> [!NOTE]
+> The rule works for all ions of the d block: $\mathrm{Ti^{2+}}$ is $\mathrm{3d^2}$, $\mathrm{Ni^{2+}}$ is $\mathrm{3d^8}$, $\mathrm{Zn^{2+}}$ is $\mathrm{3d^{10}}$.
+
+</details>
+
+---
+
+<a id="9-astronomy"></a>
+## 9. Reading starlight
+
+![9. Reading starlight](./assets/cards/d9.webp)
+
+<details><summary>📝 Text version (copy / search, clickable links)</summary>
+
+All we know about what stars are made of comes from this chapter.
+
+| We see | We learn |
+|---|---|
+| dark lines in the rainbow of a star | which atoms are in its outer layers |
+| lines shifted to **longer** wavelength (red) | the source moves away |
+| lines shifted to **shorter** wavelength (blue) | it comes nearer |
+| strength of the hydrogen lines | the temperature |
+
+- **Helium** was found in the light of the Sun ($1868$) before it was found on Earth. Its name comes from *helios*, the Sun.
+- The dark lines arise because cooler gas in the outer layers absorbs exactly the wavelengths it could emit.
+- Balmer lines are strongest in stars of about $10000$ K. In cooler stars too few atoms are in $n = 2$. In hotter stars most hydrogen is ionised.
+
+> [!NOTE]
+> Nearly all galaxies show red-shifted lines. This was the first sign that the universe is expanding. Try [A14](./02-solved-numericals.md#a14) and [P42](./03-practice.md#p42).
+
+</details>
+
+---
+
+<a id="10-exam-traps"></a>
+## 10. Exam traps checklist
+
+![10. Exam traps checklist](./assets/cards/d10.webp)
+
+<details><summary>📝 Text version (copy / search, clickable links)</summary>
+
+- [ ] Bohr's formulas: **one-electron** species only.
+- [ ] $Z^2$ for energy, not $Z$.
+- [ ] First line = longest wavelength. Limit = shortest.
+- [ ] One atom or many atoms? It changes the number of lines.
+- [ ] Work function in eV, speed in SI: change to joule before $\tfrac12mv^2$.
+- [ ] $\dfrac{hc}\lambda$ only for photons.
+- [ ] $\Delta x\thinspace \Delta p$: $4\pi$, not $2\pi$.
+- [ ] Radial nodes $= n-l-1$. **Total** $= n-1$.
+- [ ] Orbital: three quantum numbers. Electron: four.
+- [ ] Angular momentum: $\dfrac{nh}{2\pi}$ in Bohr's orbit, $\sqrt{l(l+1)}\dfrac h{2\pi}$ in an orbital.
+- [ ] Ions of d-block metals: $4s$ goes first.
+- [ ] Cr, Cu: count unpaired electrons from the **real** configuration.
+
+</details>
+

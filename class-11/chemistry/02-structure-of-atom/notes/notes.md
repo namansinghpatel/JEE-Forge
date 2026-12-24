@@ -3,33 +3,20 @@
 > **Entry point for this topic.** A short, plain-English summary of the big ideas, plus space for
 > your own takeaways. Edit freely; ask Claude to extend it as your son learns more.
 
-_Last updated: 2026-11-20_
+_Last updated: 2026-12-24_
 
 ---
 
 ## 🎯 Quick summary (the whole topic in a nutshell)
 
-This chapter is about **where electrons are and how much energy they have** inside an atom — the
-foundation for the whole of chemistry (periodic table, bonding, reactivity).
+1. **Light comes in photons:** $E = h\nu$, or $1240\div\lambda$ (nm) in eV. Colour decides the energy, brightness the number.
+2. **Bohr (one electron only):** $E_n = -13.6\dfrac{Z^2}{n^2}$ eV and $r_n = 0.529\dfrac{n^2}Z$ Å. Scale everything from hydrogen.
+3. **Each spectral line is one jump.** The final level names the series.
+4. **Matter is also a wave:** $\lambda = \dfrac h{mv}$. So we speak of orbitals (chance), not of paths.
+5. **Quantum numbers** $n$, $l$, $m_l$ name the orbital, $m_s$ the spin. Radial nodes $= n-l-1$, angular nodes $= l$.
+6. **Filling:** Aufbau, Pauli, Hund. Exceptions Cr and Cu. For ions remove $4s$ before $3d$.
 
-**The seven things to really understand:**
-
-1. **Subatomic particles & isotopes.** $Z$ = protons (defines the element), $A$ = protons + neutrons.
-   Isotopes (same $Z$), isobars (same $A$), isoelectronic (same electrons).
-2. **Light is quantised energy.** $E = h\nu = hc/\lambda$. Atoms emit/absorb only certain wavelengths
-   (line spectra) → electron energies are **quantised**.
-3. **Bohr's model** (one-electron atoms only): $E_n = -13.6\,Z^2/n^2$ eV, $r_n = 0.529\,n^2/Z$ Å. Energy
-   is negative and rises toward zero as $n\to\infty$ (ionisation).
-4. **Dual nature.** Light is wave + particle; so is matter: $\lambda = h/mv$ (de Broglie). The
-   photoelectric effect depends on **frequency, not brightness**.
-5. **Uncertainty principle.** $\Delta x\,\Delta p \ge h/4\pi$ — we can't pin down both position and
-   momentum, so electrons live in **orbitals** (probability clouds), not fixed paths.
-6. **Four quantum numbers** $(n, l, m_l, m_s)$ are each electron's unique address. Nodes: total $= n-1$.
-7. **Electronic configuration** follows **Aufbau, Pauli, Hund**, with Cr and Cu as half/fully-filled
-   exceptions. For ions, **remove 4s before 3d**.
-
-**The master trick (advanced):** for any hydrogen-like ion (He⁺, Li²⁺) just **scale the hydrogen numbers**
-by $Z^2/n^2$ (energy), $1/Z$ (radius), $Z$ (velocity) — no need to redo the derivation.
+Full theory: [Concepts](../01-concepts.md) · one page: [Formula Sheet](../05-formula-recap.md) · coaching notes and their mistakes: [README](./README.md)
 
 ---
 

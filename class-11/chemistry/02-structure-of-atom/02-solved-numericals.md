@@ -1,472 +1,1091 @@
 # Structure of Atom — Solved Numericals
 
-> **35 worked problems**, split **Basic (10) · Medium (15) · Advanced (10)**, spanning subatomic counting,
-> Bohr's model, spectra, dual nature, quantum numbers and electronic configuration. Every problem marks the
-> **❓ Question** and **✅ Answer**; Medium and Advanced carry a **🧭 Strategy** block.
+> **45 worked problems**: 🟢 Basic (15) · 🟡 Medium (15, JEE Main level) · 🔴 Advanced (15, two or three ideas in one problem).
+> Cover the solution, try for 5 minutes (10 for Advanced), then read **Think first** before the steps.
+> **Print it in colour:** [solved-numericals.pdf](./assets/solved-numericals.pdf)
 
-<!-- RENDERING: inside math use \cdot (not ·), \to for arrows, \lambda \nu. -->
+> **Convention:** $h = 6.626\times10^{-34}$ J s, $c = 3\times10^8$ m/s, $m_e = 9.1\times10^{-31}$ kg, $1$ eV $= 1.6\times10^{-19}$ J, $hc = 1240$ eV nm, $R = 1.097\times10^7$ per metre.
 
-> **Useful constants:** $h = 6.626\times10^{-34}\ \mathrm{J\,s}$, $c = 3\times10^8\ \mathrm{m/s}$, $R_H = 1.097\times10^7\ \mathrm{m^{-1}}$, $E_n = -13.6\,Z^2/n^2$ eV, $r_n = 0.529\,n^2/Z$ Å, $hc = 1240\ \mathrm{eV\,nm}$.
+Related: [Concepts](./01-concepts.md) · [Practice Range](./03-practice.md) · [Deep Dive](./04-deep-dive.md) · [Formula Sheet](./05-formula-recap.md)
 
 ---
 
 ## 📑 Index
 
-- [Basic (B1–B10)](#basic) — particle counting, isotopes, $c=\nu\lambda$, $E=h\nu$, Bohr basics
-- [Medium (M1–M15)](#medium) — Bohr jumps, spectra, de Broglie, photoelectric, quantum numbers, configuration
-- [Advanced (A1–A10)](#advanced) — Rydberg/series, nodes, ionisation, accelerated electrons, exceptions
-- [⭐ JEE Questions by Me](#jee-questions-by-me)
+**🟢 Basic** — [B1](#b1) Counting particles · [B2](#b2) Energy of a photon · [B3](#b3) Wavenumber · [B4](#b4) Energy levels of hydrogen · [B5](#b5) Bohr radii · [B6](#b6) Speed in an orbit · [B7](#b7) The red line of hydrogen · [B8](#b8) How many lines? · [B9](#b9) Wavelength of an electron · [B10](#b10) Uncertainty in speed · [B11](#b11) Which sets are allowed? · [B12](#b12) Orbitals in a shell · [B13](#b13) Nodes · [B14](#b14) Iron and its ion · [B15](#b15) Photoelectric effect
 
-Related: [Concepts](./01-concepts.md) · [Practice Range](./03-practice.md) · [Formula Recap](./05-formula-recap.md)
+**🟡 Medium** — [M1](#m1) From threshold to speed · [M2](#m2) Absorbing and emitting · [M3](#m3) Same line from another ion · [M4](#m4) Electron and proton · [M5](#m5) Limits of two series · [M6](#m6) Kinetic and potential energy · [M7](#m7) Waves in an orbit · [M8](#m8) Counting electrons by quantum numbers · [M9](#m9) An ion of manganese · [M10](#m10) Order of energies · [M11](#m11) Tearing off the last electron · [M12](#m12) Ionising sodium · [M13](#m13) Electrons of each type · [M14](#m14) A mystery ion · [M15](#m15) How well is the position known?
+
+**🔴 Advanced** — [A1](#a1) Two colours on one metal · [A2](#a2) Planck's constant from a graph · [A3](#a3) Which ion and which level? · [A4](#a4) Lines from level four · [A5](#a5) A heavy electron · [A6](#a6) Matching: orbitals and nodes · [A7](#a7) Where is the node? · [A8](#a8) Most likely distance · [A9](#a9) Exchange pairs in chromium · [A10](#a10) Statements on orbitals · [A11](#a11) From angular momentum to infrared · [A12](#a12) Breaking iodine · [A13](#a13) Photon and electron of equal wavelength · [A14](#a14) A galaxy moving away · [A15](#a15) The lines that fooled astronomers
+
+**⭐ My own** — [JEE Questions by Me](#jee-questions-by-me)
 
 ---
 
 <a id="basic"></a>
-## 🟢 Basic (B1–B10)
+## 🟢 Basic
 
 <a id="b1"></a>
-### B1
+### B1 · Counting particles
 
-> ❓ **Question.** How many protons, neutrons and electrons are in ${}^{40}_{20}\text{Ca}$?
+![B1 Counting particles](./assets/cards/b1.webp)
 
-**✅ Answer.** Protons $= 20$, electrons $= 20$, neutrons $= 40 - 20 = \boxed{20}$.
+<details><summary>📝 Text version (copy / search)</summary>
+
+> ❓ **Question.** How many protons, neutrons and electrons are there in $\mathrm{^{27}_{13}Al^{3+}}$?
+
+**Step 1.** Protons $=Z=13$. Neutrons $=A-Z=27-13$.
+
+**Step 2.** Charge $+3$ means $3$ electrons are missing: $13-3$.
+
+**✅ Answer.** $13$ protons, $14$ neutrons, $10$ electrons
+
+</details>
 
 ---
 
 <a id="b2"></a>
-### B2
+### B2 · Energy of a photon
 
-> ❓ **Question.** Identify the relation: ${}^{14}_{6}\text{C}$ and ${}^{14}_{7}\text{N}$.
+![B2 Energy of a photon](./assets/cards/b2.webp)
 
-**✅ Answer.** Same mass number $A = 14$, different $Z$ → **isobars**.
+<details><summary>📝 Text version (copy / search)</summary>
+
+> ❓ **Question.** Yellow light has wavelength $600$ nm. Find its frequency and the energy of one photon in J and in eV.
+
+**Step 1.** $\nu=\dfrac c\lambda=\dfrac{3\times10^8}{600\times10^{-9}}$.
+
+**Step 2.** $E=h\nu$. In eV: $\dfrac{1240}{600}$.
+
+**✅ Answer.** $5\times10^{14}$ Hz; $3.31\times10^{-19}$ J $=2.07$ eV
+
+</details>
 
 ---
 
 <a id="b3"></a>
-### B3
+### B3 · Wavenumber
 
-> ❓ **Question.** Find the frequency of light of wavelength $600\ \mathrm{nm}$.
+![B3 Wavenumber](./assets/cards/b3.webp)
 
-**✅ Answer.** $\nu = \dfrac{c}{\lambda} = \dfrac{3\times10^8}{600\times10^{-9}} = \boxed{5\times10^{14}\ \mathrm{Hz}}$.
+<details><summary>📝 Text version (copy / search)</summary>
+
+> ❓ **Question.** Find the wavenumber of light of wavelength $400$ nm.
+
+**Step 1.** $\bar\nu=\dfrac1\lambda=\dfrac{1}{400\times10^{-9}}$.
+
+**✅ Answer.** $2.5\times10^6\ \mathrm{m^{-1}}=2.5\times10^4\ \mathrm{cm^{-1}}$
+
+</details>
 
 ---
 
 <a id="b4"></a>
-### B4
+### B4 · Energy levels of hydrogen
 
-> ❓ **Question.** Find the energy of one photon of wavelength $400\ \mathrm{nm}$ (in eV).
+![B4 Energy levels of hydrogen](./assets/cards/b4.webp)
 
-**✅ Answer.** $E = \dfrac{1240}{400} = \boxed{3.1\ \mathrm{eV}}$.
+<details><summary>📝 Text version (copy / search)</summary>
+
+> ❓ **Question.** Find the energy of the electron in the level $n=2$ of hydrogen. How much energy removes it from there?
+
+**Step 1.** $E_2=-\dfrac{13.6}{4}$ eV.
+
+**Step 2.** Free electron at rest: $E=0$. Needed: $0-E_2$.
+
+**✅ Answer.** $-3.4$ eV; $3.4$ eV
+
+</details>
 
 ---
 
 <a id="b5"></a>
-### B5
+### B5 · Bohr radii
 
-> ❓ **Question.** Find the radius of the 2nd Bohr orbit of hydrogen.
+![B5 Bohr radii](./assets/cards/b5.webp)
 
-**✅ Answer.** $r = 0.529\,n^2 = 0.529(4) = \boxed{2.116\ \text{Å}}$.
+<details><summary>📝 Text version (copy / search)</summary>
+
+> ❓ **Question.** Find the radius of (i) the third orbit of H, (ii) the first orbit of $\mathrm{Li^{2+}}$.
+
+**Step 1.** $r_n=0.529\dfrac{n^2}{Z}$ Å.
+
+**Step 2.** (i) $0.529\times9$. (ii) $\dfrac{0.529}{3}$.
+
+**✅ Answer.** $4.76$ Å; $0.176$ Å
+
+</details>
 
 ---
 
 <a id="b6"></a>
-### B6
+### B6 · Speed in an orbit
 
-> ❓ **Question.** Find the energy of the electron in the ground state ($n=1$) of hydrogen.
+![B6 Speed in an orbit](./assets/cards/b6.webp)
 
-**✅ Answer.** $E_1 = -13.6/1 = \boxed{-13.6\ \mathrm{eV}}$.
+<details><summary>📝 Text version (copy / search)</summary>
+
+> ❓ **Question.** Find the speed of the electron in the first orbit of $\mathrm{He^+}$.
+
+**Step 1.** $v=2.18\times10^6\dfrac Zn$ m/s, with $Z=2$, $n=1$.
+
+**✅ Answer.** $4.36\times10^6$ m/s
+
+</details>
 
 ---
 
 <a id="b7"></a>
-### B7
+### B7 · The red line of hydrogen
 
-> ❓ **Question.** What is the ionisation energy of hydrogen from its ground state?
+![B7 The red line of hydrogen](./assets/cards/b7.webp)
 
-**✅ Answer.** $E_\infty - E_1 = 0 - (-13.6) = \boxed{13.6\ \mathrm{eV}}$.
+<details><summary>📝 Text version (copy / search)</summary>
+
+> ❓ **Question.** Find the wavelength of the first line of the Balmer series of hydrogen. ($R=1.097\times10^7\ \mathrm{m^{-1}}$)
+
+**Step 1.** First line: $n_1=2$, $n_2=3$.
+
+**Step 2.** $\dfrac1\lambda=R\left(\dfrac14-\dfrac19\right)=\dfrac{5R}{36}$.
+
+**✅ Answer.** $656$ nm, red
+
+</details>
 
 ---
 
 <a id="b8"></a>
-### B8
+### B8 · How many lines?
 
-> ❓ **Question.** How many orbitals are in the $n = 3$ shell?
+![B8 How many lines?](./assets/cards/b8.webp)
 
-**✅ Answer.** $n^2 = 3^2 = \boxed{9}$ orbitals ($3s + 3p + 3d = 1+3+5$).
+<details><summary>📝 Text version (copy / search)</summary>
+
+> ❓ **Question.** Many hydrogen atoms are excited to $n=4$. How many different lines can they emit while returning to $n=1$?
+
+**Step 1.** Every pair of levels gives one line: $\dfrac{n(n-1)}{2}=\dfrac{4\times3}{2}$.
+
+**✅ Answer.** $6$
+
+</details>
 
 ---
 
 <a id="b9"></a>
-### B9
+### B9 · Wavelength of an electron
 
-> ❓ **Question.** What is the maximum number of electrons in the $n = 4$ shell?
+![B9 Wavelength of an electron](./assets/cards/b9.webp)
 
-**✅ Answer.** $2n^2 = 2(16) = \boxed{32}$.
+<details><summary>📝 Text version (copy / search)</summary>
+
+> ❓ **Question.** Find the de Broglie wavelength of an electron moving at $1.0\times10^6$ m/s.
+
+**Step 1.** $\lambda=\dfrac{h}{mv}=\dfrac{6.626\times10^{-34}}{9.1\times10^{-31}\times10^6}$.
+
+**✅ Answer.** $7.28\times10^{-10}$ m $=7.28$ Å, larger than an atom
+
+</details>
 
 ---
 
 <a id="b10"></a>
-### B10
+### B10 · Uncertainty in speed
 
-> ❓ **Question.** Write the ground-state electronic configuration of nitrogen ($Z = 7$).
+![B10 Uncertainty in speed](./assets/cards/b10.webp)
 
-**✅ Answer.** $1s^2\,2s^2\,2p^3$ (the three $2p$ electrons singly occupy each $p$ orbital — Hund's rule).
+<details><summary>📝 Text version (copy / search)</summary>
+
+> ❓ **Question.** An electron is known to be inside an atom, so $\Delta x=1.0\times10^{-10}$ m. Find the least uncertainty in its speed.
+
+**Step 1.** $\Delta v=\dfrac{h}{4\pi m\thinspace \Delta x}$.
+
+**Step 2.** $\dfrac{6.626\times10^{-34}}{4\pi(9.1\times10^{-31})(10^{-10})}$.
+
+**✅ Answer.** $5.8\times10^5$ m/s
+
+</details>
+
+---
+
+<a id="b11"></a>
+### B11 · Which sets are allowed?
+
+![B11 Which sets are allowed?](./assets/cards/b11.webp)
+
+<details><summary>📝 Text version (copy / search)</summary>
+
+> ❓ **Question.** Which of these sets $(n,l,m_l,m_s)$ are impossible? (i) $(3,3,0,+\tfrac12)$ (ii) $(2,1,-1,-\tfrac12)$ (iii) $(4,2,3,+\tfrac12)$
+
+**Step 1.** Check $l\le n-1$, then $-l\le m_l\le l$.
+
+**Step 2.** (i) $l=3$ is not below $n=3$. (iii) $m_l=3$ is larger than $l=2$.
+
+**✅ Answer.** (i) and (iii) are impossible
+
+</details>
+
+---
+
+<a id="b12"></a>
+### B12 · Orbitals in a shell
+
+![B12 Orbitals in a shell](./assets/cards/b12.webp)
+
+<details><summary>📝 Text version (copy / search)</summary>
+
+> ❓ **Question.** How many orbitals and how many electrons can the shell $n=4$ hold? How many orbitals has its f subshell?
+
+**Step 1.** Orbitals $=n^2$, electrons $=2n^2$.
+
+**Step 2.** f means $l=3$: $2l+1$.
+
+**✅ Answer.** $16$; $32$; $7$
+
+</details>
+
+---
+
+<a id="b13"></a>
+### B13 · Nodes
+
+![B13 Nodes](./assets/cards/b13.webp)
+
+<details><summary>📝 Text version (copy / search)</summary>
+
+> ❓ **Question.** Find the number of radial and angular nodes of a $4p$ orbital.
+
+**Step 1.** $n=4$, $l=1$. Angular $=l$.
+
+**Step 2.** Radial $=n-l-1$.
+
+**✅ Answer.** $2$ radial, $1$ angular, $3$ in total
+
+</details>
+
+---
+
+<a id="b14"></a>
+### B14 · Iron and its ion
+
+![B14 Iron and its ion](./assets/cards/b14.webp)
+
+<details><summary>📝 Text version (copy / search)</summary>
+
+> ❓ **Question.** Write the configurations of Fe ($Z=26$) and $\mathrm{Fe^{3+}}$. How many unpaired electrons has each?
+
+**Step 1.** Fe: $\mathrm{[Ar]\thinspace 3d^6\thinspace 4s^2}$. In $\mathrm{3d^6}$ one pair and $4$ single electrons.
+
+**Step 2.** Remove $4s$ first, then one $3d$: $\mathrm{[Ar]\thinspace 3d^5}$.
+
+**✅ Answer.** $4$ in Fe, $5$ in $\mathrm{Fe^{3+}}$
+
+</details>
+
+---
+
+<a id="b15"></a>
+### B15 · Photoelectric effect
+
+![B15 Photoelectric effect](./assets/cards/b15.webp)
+
+<details><summary>📝 Text version (copy / search)</summary>
+
+> ❓ **Question.** Light of $400$ nm falls on a metal of work function $2.0$ eV. Find the greatest kinetic energy of the electrons.
+
+**Step 1.** Photon: $\dfrac{1240}{400}=3.1$ eV.
+
+**Step 2.** $K_{max}=3.1-2.0$.
+
+**✅ Answer.** $1.1$ eV
+
+</details>
 
 ---
 
 <a id="medium"></a>
-## 🟡 Medium (M1–M15)
+## 🟡 Medium (JEE Main level)
 
 <a id="m1"></a>
-### M1
+### M1 · From threshold to speed
 
-> ❓ **Question.** Find the energy released when an electron in hydrogen falls from $n = 3$ to $n = 2$.
+![M1 From threshold to speed](./assets/cards/m1.webp)
+
+<details><summary>📝 Text version (copy / search)</summary>
+
+> ❓ **Question.** The threshold wavelength of a metal is $500$ nm. Find the greatest speed of the electrons ejected by light of $300$ nm.
 
 > [!TIP]
-> 🧭 **Strategy.** $\Delta E = 13.6\left(\dfrac{1}{n_1^2} - \dfrac{1}{n_2^2}\right)$ eV for H.
+> 🧭 **Think first.** Work function first. Then energy, then speed in SI units.
 
-**Steps.** $\Delta E = 13.6\left(\dfrac14 - \dfrac19\right) = 13.6\left(\dfrac{5}{36}\right) = 1.89\ \mathrm{eV}$.
+**Step 1.** $W_0=\dfrac{1240}{500}=2.48$ eV. Photon: $\dfrac{1240}{300}=4.13$ eV.
 
-**✅ Answer.** $\approx 1.89\ \mathrm{eV}$ (a Balmer line, visible — H-alpha).
+**Step 2.** $K=1.65$ eV $=2.65\times10^{-19}$ J.
+
+**Step 3.** $v=\sqrt{\dfrac{2K}{m}}$.
+
+**✅ Answer.** $7.6\times10^5$ m/s
+
+> [!WARNING]
+> **Trap.** Subtracting the wavelengths: $500-300=200$ nm.
+
+</details>
 
 ---
 
 <a id="m2"></a>
-### M2
+### M2 · Absorbing and emitting
 
-> ❓ **Question.** Find the wavelength of the photon emitted in the $n=2 \to n=1$ transition of hydrogen.
+![M2 Absorbing and emitting](./assets/cards/m2.webp)
+
+<details><summary>📝 Text version (copy / search)</summary>
+
+> ❓ **Question.** Hydrogen atoms in the ground state absorb photons of $12.09$ eV. To which level do they go? Which wavelengths can they emit afterwards?
 
 > [!TIP]
-> 🧭 **Strategy.** Get $\Delta E$ in eV, then $\lambda(\text{nm}) = 1240/E$.
+> 🧭 **Think first.** Add the energy to $-13.6$ eV and find $n$.
 
-**Steps.** $\Delta E = 13.6(1 - \tfrac14) = 10.2\ \mathrm{eV}$; $\lambda = 1240/10.2$.
+**Step 1.** $-13.6+12.09=-1.51$ eV $=-\dfrac{13.6}{9}$, so $n=3$.
 
-**✅ Answer.** $\lambda \approx 121.6\ \mathrm{nm}$ (Lyman-alpha, UV).
+**Step 2.** Jumps: $3\to1$, $3\to2$, $2\to1$.
+
+**Step 3.** $\lambda=\dfrac{1240}{12.09},\ \dfrac{1240}{1.89},\ \dfrac{1240}{10.2}$.
+
+**✅ Answer.** $n=3$; $103$ nm, $656$ nm, $122$ nm
+
+> [!WARNING]
+> **Trap.** Giving only the $3\to1$ line.
+
+</details>
 
 ---
 
 <a id="m3"></a>
-### M3
+### M3 · Same line from another ion
 
-> ❓ **Question.** Find the energy of the electron in the 2nd orbit of He⁺ ($Z = 2$).
+![M3 Same line from another ion](./assets/cards/m3.webp)
+
+<details><summary>📝 Text version (copy / search)</summary>
+
+> ❓ **Question.** Which jump of $\mathrm{He^+}$ gives the same wavelength as the first Lyman line of hydrogen ($2\to1$)?
 
 > [!TIP]
-> 🧭 **Strategy.** $E_n = -13.6\,Z^2/n^2$.
+> 🧭 **Think first.** The factor $Z^2=4$ must be cancelled by larger $n$ values.
 
-**Steps.** $E = -13.6(4)/4 = -13.6\ \mathrm{eV}$.
+**Step 1.** $4\left(\dfrac{1}{n_1^2}-\dfrac{1}{n_2^2}\right)=\dfrac{1}{(n_1/2)^2}-\dfrac{1}{(n_2/2)^2}$.
 
-**✅ Answer.** $-13.6\ \mathrm{eV}$ (same as H ground state — note $Z^2/n^2 = 1$).
+**Step 2.** So $\dfrac{n_1}2=1$ and $\dfrac{n_2}2=2$.
+
+**✅ Answer.** $4\to2$
+
+> [!WARNING]
+> **Trap.** Looking for another jump with the same $n$ values.
+
+</details>
 
 ---
 
 <a id="m4"></a>
-### M4
+### M4 · Electron and proton
 
-> ❓ **Question.** Calculate the de Broglie wavelength of an electron moving at $2.18\times10^6\ \mathrm{m/s}$. ($m_e = 9.1\times10^{-31}$ kg)
+![M4 Electron and proton](./assets/cards/m4.webp)
+
+<details><summary>📝 Text version (copy / search)</summary>
+
+> ❓ **Question.** An electron and a proton are both accelerated from rest through $100$ V. Find the wavelength of the electron and the ratio $\dfrac{\lambda_e}{\lambda_p}$. (Proton: $1836$ times heavier.)
 
 > [!TIP]
-> 🧭 **Strategy.** $\lambda = h/(mv)$.
+> 🧭 **Think first.** Same charge and voltage: same kinetic energy. $\lambda=\dfrac{h}{\sqrt{2mK}}$.
 
-**Steps.** $\lambda = \dfrac{6.626\times10^{-34}}{(9.1\times10^{-31})(2.18\times10^6)} = \dfrac{6.626\times10^{-34}}{1.98\times10^{-24}}$.
+**Step 1.** $\lambda_e=\dfrac{12.27}{\sqrt{100}}$ Å.
 
-**✅ Answer.** $\lambda \approx 3.34\times10^{-10}\ \mathrm{m} = 3.34\ \text{Å}$.
+**Step 2.** $\dfrac{\lambda_e}{\lambda_p}=\sqrt{\dfrac{m_p}{m_e}}=\sqrt{1836}$.
+
+**✅ Answer.** $1.23$ Å; $42.8$
+
+> [!WARNING]
+> **Trap.** Taking the ratio of masses, $1836$. That holds for equal **speeds**.
+
+</details>
 
 ---
 
 <a id="m5"></a>
-### M5
+### M5 · Limits of two series
 
-> ❓ **Question.** A metal has work function $2\ \mathrm{eV}$. Light of $3.1\ \mathrm{eV}$ falls on it. Find the maximum KE of ejected electrons.
+![M5 Limits of two series](./assets/cards/m5.webp)
+
+<details><summary>📝 Text version (copy / search)</summary>
+
+> ❓ **Question.** Find the shortest wavelengths of the Lyman and of the Balmer series of hydrogen.
 
 > [!TIP]
-> 🧭 **Strategy.** $KE_{\max} = h\nu - W_0$.
+> 🧭 **Think first.** The shortest wavelength is the largest jump: from $n=\infty$.
 
-**Steps.** $KE = 3.1 - 2 = 1.1\ \mathrm{eV}$.
+**Step 1.** Lyman: $\dfrac1\lambda=R$.
 
-**✅ Answer.** $1.1\ \mathrm{eV}$.
+**Step 2.** Balmer: $\dfrac1\lambda=\dfrac R4$.
+
+**✅ Answer.** $91.2$ nm; $365$ nm
+
+> [!WARNING]
+> **Trap.** Using $n_2=n_1+1$. That gives the **longest** wavelength.
+
+</details>
 
 ---
 
 <a id="m6"></a>
-### M6
+### M6 · Kinetic and potential energy
 
-> ❓ **Question.** Find the threshold wavelength for a metal with work function $3.1\ \mathrm{eV}$.
+![M6 Kinetic and potential energy](./assets/cards/m6.webp)
+
+<details><summary>📝 Text version (copy / search)</summary>
+
+> ❓ **Question.** The total energy of the electron in an orbit of hydrogen is $-3.4$ eV. Find its kinetic and potential energy, and $n$.
 
 > [!TIP]
-> 🧭 **Strategy.** At threshold, photon energy = work function: $\lambda_0 = 1240/W_0$ (nm).
+> 🧭 **Think first.** In every Bohr orbit $K=-E$ and $U=2E$.
 
-**Steps.** $\lambda_0 = 1240/3.1 = 400\ \mathrm{nm}$.
+**Step 1.** $K=+3.4$ eV, $U=-6.8$ eV.
 
-**✅ Answer.** $400\ \mathrm{nm}$ (longer wavelengths won't eject electrons).
+**Step 2.** $\dfrac{13.6}{n^2}=3.4$.
+
+**✅ Answer.** $3.4$ eV; $-6.8$ eV; $n=2$
+
+> [!WARNING]
+> **Trap.** Giving a negative kinetic energy.
+
+</details>
 
 ---
 
 <a id="m7"></a>
-### M7
+### M7 · Waves in an orbit
 
-> ❓ **Question.** Which set of quantum numbers is **not** allowed: (a) $n=2, l=1, m_l=0$; (b) $n=2, l=2, m_l=1$; (c) $n=3, l=2, m_l=-2$?
+![M7 Waves in an orbit](./assets/cards/m7.webp)
+
+<details><summary>📝 Text version (copy / search)</summary>
+
+> ❓ **Question.** Find the de Broglie wavelength of the electron in the third orbit of hydrogen.
 
 > [!TIP]
-> 🧭 **Strategy.** $l$ ranges $0$ to $n-1$; $m_l$ ranges $-l$ to $+l$.
+> 🧭 **Think first.** Bohr's condition says that exactly $n$ waves fit into the orbit.
 
-**Steps.** (b) has $l = 2$ with $n = 2$, but $l$ max is $n-1 = 1$. Not allowed.
+**Step 1.** $n\lambda=2\pi r_n\Rightarrow\lambda=\dfrac{2\pi(0.529)(9)}{3}$ Å.
 
-**✅ Answer.** **(b)** is invalid.
+**✅ Answer.** $9.97$ Å
+
+> [!WARNING]
+> **Trap.** Taking the whole circumference, $29.9$ Å, as one wave.
+
+</details>
 
 ---
 
 <a id="m8"></a>
-### M8
+### M8 · Counting electrons by quantum numbers
 
-> ❓ **Question.** How many electrons in an atom can have $n = 3, l = 2$?
+![M8 Counting electrons by quantum numbers](./assets/cards/m8.webp)
+
+<details><summary>📝 Text version (copy / search)</summary>
+
+> ❓ **Question.** What is the largest number of electrons in one atom with (i) $n=4$, $m_s=-\tfrac12$ (ii) $n=3$, $l=1$ (iii) $n=2$, $l=1$, $m_l=0$?
 
 > [!TIP]
-> 🧭 **Strategy.** $n=3, l=2$ is the $3d$ subshell; electrons $= 2(2l+1)$.
+> 🧭 **Think first.** Count the orbitals first. Each orbital has one electron of each spin.
 
-**Steps.** $2(2\cdot2+1) = 2(5) = 10$.
+**Step 1.** (i) $16$ orbitals, one such electron in each.
 
-**✅ Answer.** $10$ electrons.
+**Step 2.** (ii) $3p$: $3$ orbitals, $6$ electrons.
+
+**Step 3.** (iii) one orbital.
+
+**✅ Answer.** $16$; $6$; $2$
+
+> [!WARNING]
+> **Trap.** Answering $32$ in (i). Half of them have the other spin.
+
+</details>
 
 ---
 
 <a id="m9"></a>
-### M9
+### M9 · An ion of manganese
 
-> ❓ **Question.** Write the electronic configuration of chromium ($Z = 24$).
+![M9 An ion of manganese](./assets/cards/m9.webp)
+
+<details><summary>📝 Text version (copy / search)</summary>
+
+> ❓ **Question.** An ion of Mn ($Z=25$) has a spin-only magnetic moment of $3.87$ BM. Find its charge.
 
 > [!TIP]
-> 🧭 **Strategy.** Expect the half-filled-stability exception.
+> 🧭 **Think first.** $\mu=\sqrt{n(n+2)}$ gives the number $n$ of unpaired electrons.
 
-**Steps.** $[\text{Ar}]3d^5 4s^1$ (not $3d^4 4s^2$) — a half-filled $3d$ is extra stable.
+**Step 1.** $\sqrt{n(n+2)}=3.87\Rightarrow n=3$.
 
-**✅ Answer.** $[\text{Ar}]\,3d^5\,4s^1$.
+**Step 2.** Mn: $\mathrm{[Ar]\thinspace 3d^5\thinspace 4s^2}$. For $3$ unpaired electrons: $\mathrm{3d^3}$.
+
+**Step 3.** Lost: $2$ from $4s$ and $2$ from $3d$.
+
+**✅ Answer.** $+4$ ($\mathrm{Mn^{4+}}$)
+
+> [!WARNING]
+> **Trap.** Keeping $4s$ electrons in the ion.
+
+</details>
 
 ---
 
 <a id="m10"></a>
-### M10
+### M10 · Order of energies
 
-> ❓ **Question.** Write the configuration of the Fe²⁺ ion ($Z$ of Fe $= 26$).
+![M10 Order of energies](./assets/cards/m10.webp)
+
+<details><summary>📝 Text version (copy / search)</summary>
+
+> ❓ **Question.** Arrange these electrons of a many-electron atom by increasing energy, given as $(n,l)$: (a) $(4,0)$ (b) $(3,2)$ (c) $(4,1)$ (d) $(3,1)$.
 
 > [!TIP]
-> 🧭 **Strategy.** Write Fe first, then remove electrons from the **highest $n$ (4s) first**.
+> 🧭 **Think first.** The $(n+l)$ rule. If equal, the smaller $n$ comes first.
 
-**Steps.** Fe $= [\text{Ar}]3d^6 4s^2$; remove two $4s$: Fe²⁺ $= [\text{Ar}]3d^6$.
+**Step 1.** $n+l$: a $4$, b $5$, c $5$, d $4$.
 
-**✅ Answer.** $[\text{Ar}]\,3d^6$.
+**Step 2.** d before a ($n=3<4$); b before c.
+
+**✅ Answer.** d < a < b < c: $3p<4s<3d<4p$
+
+> [!WARNING]
+> **Trap.** Ordering by $n$ alone.
+
+</details>
 
 ---
 
 <a id="m11"></a>
-### M11
+### M11 · Tearing off the last electron
 
-> ❓ **Question.** Find the number of spectral lines produced when electrons de-excite from $n = 4$ to $n = 1$.
+![M11 Tearing off the last electron](./assets/cards/m11.webp)
+
+<details><summary>📝 Text version (copy / search)</summary>
+
+> ❓ **Question.** Find the energy needed to remove the electron from $\mathrm{Li^{2+}}$ in its ground state, and the wavelength of light that can just do it.
 
 > [!TIP]
-> 🧭 **Strategy.** Lines $= \dfrac{n(n-1)}{2}$ for de-excitation to ground from level $n$.
+> 🧭 **Think first.** Hydrogen-like: multiply by $Z^2$.
 
-**Steps.** $\dfrac{4(3)}{2} = 6$.
+**Step 1.** $13.6\times9$ eV.
 
-**✅ Answer.** $6$ lines.
+**Step 2.** $\lambda=\dfrac{1240}{122.4}$ nm.
+
+**✅ Answer.** $122.4$ eV; $10.1$ nm
+
+> [!WARNING]
+> **Trap.** Multiplying by $Z$ instead of $Z^2$.
+
+</details>
 
 ---
 
 <a id="m12"></a>
-### M12
+### M12 · Ionising sodium
 
-> ❓ **Question.** The wavelength of the first Balmer line ($n=3\to2$) — find its wavenumber using the Rydberg formula.
+![M12 Ionising sodium](./assets/cards/m12.webp)
+
+<details><summary>📝 Text version (copy / search)</summary>
+
+> ❓ **Question.** Light of $242$ nm is just enough to ionise a sodium atom. Find the ionisation enthalpy in kJ/mol. ($1$ eV per atom $=96.5$ kJ/mol)
 
 > [!TIP]
-> 🧭 **Strategy.** $\bar\nu = R_H\left(\dfrac{1}{2^2} - \dfrac{1}{3^2}\right)$.
+> 🧭 **Think first.** One photon for each atom.
 
-**Steps.** $\bar\nu = 1.097\times10^7\left(\dfrac14 - \dfrac19\right) = 1.097\times10^7(0.1389) = 1.524\times10^6\ \mathrm{m^{-1}}$.
+**Step 1.** $E=\dfrac{1240}{242}=5.12$ eV.
 
-**✅ Answer.** $\bar\nu \approx 1.52\times10^6\ \mathrm{m^{-1}}$ ($\lambda \approx 656\ \mathrm{nm}$).
+**Step 2.** $5.12\times96.5$.
+
+**✅ Answer.** $494$ kJ/mol
+
+> [!WARNING]
+> **Trap.** Forgetting that a mole of atoms needs a mole of photons.
+
+</details>
 
 ---
 
 <a id="m13"></a>
-### M13
+### M13 · Electrons of each type
 
-> ❓ **Question.** Find the velocity of the electron in the 3rd Bohr orbit of hydrogen.
+![M13 Electrons of each type](./assets/cards/m13.webp)
+
+<details><summary>📝 Text version (copy / search)</summary>
+
+> ❓ **Question.** For a copper atom ($Z=29$) find the number of electrons with $l=0$, $l=1$ and $l=2$.
 
 > [!TIP]
-> 🧭 **Strategy.** $v_n = 2.18\times10^6\,Z/n$ m/s.
+> 🧭 **Think first.** Write the real configuration of copper first.
 
-**Steps.** $v_3 = 2.18\times10^6/3$.
+**Step 1.** $\mathrm{1s^2\thinspace 2s^2\thinspace 2p^6\thinspace 3s^2\thinspace 3p^6\thinspace 3d^{10}\thinspace 4s^1}$.
 
-**✅ Answer.** $\approx 7.27\times10^5\ \mathrm{m/s}$.
+**Step 2.** s: $2+2+2+1$. p: $6+6$. d: $10$.
+
+**✅ Answer.** $7$, $12$, $10$ (total $29$ ✓)
+
+> [!WARNING]
+> **Trap.** Using $\mathrm{3d^9\thinspace 4s^2}$, which gives $8$, $12$, $9$.
+
+</details>
 
 ---
 
 <a id="m14"></a>
-### M14
+### M14 · A mystery ion
 
-> ❓ **Question.** The uncertainty in position of an electron is $1\ \text{Å}$. Find the minimum uncertainty in its velocity. ($m_e = 9.1\times10^{-31}$ kg)
+![M14 A mystery ion](./assets/cards/m14.webp)
+
+<details><summary>📝 Text version (copy / search)</summary>
+
+> ❓ **Question.** An ion $\mathrm{X^{2-}}$ has $18$ electrons and $16$ neutrons. Identify it and give its mass number.
 
 > [!TIP]
-> 🧭 **Strategy.** $\Delta v \ge \dfrac{h}{4\pi m\,\Delta x}$.
+> 🧭 **Think first.** A negative ion has **more** electrons than protons.
 
-**Steps.** $\Delta v = \dfrac{6.626\times10^{-34}}{4\pi(9.1\times10^{-31})(10^{-10})} = \dfrac{6.626\times10^{-34}}{1.143\times10^{-39}}$.
+**Step 1.** Protons: $18-2=16$: sulphur.
 
-**✅ Answer.** $\Delta v \approx 5.8\times10^5\ \mathrm{m/s}$.
+**Step 2.** $A=16+16$.
+
+**✅ Answer.** $\mathrm{^{32}S^{2-}}$
+
+> [!WARNING]
+> **Trap.** Adding: $18+2=20$, calcium.
+
+</details>
 
 ---
 
 <a id="m15"></a>
-### M15
+### M15 · How well is the position known?
 
-> ❓ **Question.** How many unpaired electrons are in the ground state of iron ($Z = 26$)?
+![M15 How well is the position known?](./assets/cards/m15.webp)
+
+<details><summary>📝 Text version (copy / search)</summary>
+
+> ❓ **Question.** The speed of an electron is $600$ m/s, known with an accuracy of $0.005\%$. Find the least uncertainty in its position.
 
 > [!TIP]
-> 🧭 **Strategy.** Configuration $[\text{Ar}]3d^6 4s^2$; apply Hund's rule to the $3d^6$.
+> 🧭 **Think first.** First find $\Delta v$.
 
-**Steps.** $3d^6$: five orbitals, six electrons → one orbital paired, four singly occupied.
+**Step 1.** $\Delta v=600\times\dfrac{0.005}{100}=0.03$ m/s.
 
-**✅ Answer.** $4$ unpaired electrons.
+**Step 2.** $\Delta x=\dfrac{h}{4\pi m\thinspace \Delta v}$.
+
+**✅ Answer.** $1.9\times10^{-3}$ m, about $2$ mm: enormous for an electron
+
+> [!WARNING]
+> **Trap.** Using $600$ m/s for $\Delta v$.
+
+</details>
 
 ---
 
 <a id="advanced"></a>
-## 🔴 Advanced (A1–A10)
+## 🔴 Advanced (JEE Advanced pattern)
 
 <a id="a1"></a>
-### A1
+### A1 · Two colours on one metal
 
-> ❓ **Question.** Find the shortest wavelength (series limit) of the Lyman series of hydrogen.
+![A1 Two colours on one metal](./assets/cards/a1.webp)
+
+<details><summary>📝 Text version (copy / search)</summary>
+
+> ❓ **Question.** *(Numerical)* Light of $248$ nm and light of $310$ nm eject electrons from a metal. Their greatest speeds are in the ratio $2:1$. Find the work function.
 
 > [!TIP]
-> 🧭 **Strategy.** Series limit: $n_2 \to \infty$, $n_1 = 1$. $\bar\nu = R_H(1)$.
+> 🧭 **Think first.** Speeds $2:1$ means kinetic energies $4:1$. The work function is the same in both.
 
-**Steps.** $\bar\nu = 1.097\times10^7\ \mathrm{m^{-1}} \Rightarrow \lambda = 1/\bar\nu = 9.11\times10^{-8}\ \mathrm{m}$.
+**Step 1.** Photons: $\dfrac{1240}{248}=5$ eV and $\dfrac{1240}{310}=4$ eV.
 
-**✅ Answer.** $\lambda \approx 91.2\ \mathrm{nm}$.
+**Step 2.** $5-W_0=4(4-W_0)$.
+
+**Step 3.** $3W_0=11$.
+
+**✅ Answer.** $3.67$ eV
+
+> [!WARNING]
+> **Trap.** Taking energies in the ratio $2:1$.
+
+</details>
 
 ---
 
 <a id="a2"></a>
-### A2
+### A2 · Planck's constant from a graph
 
-> ❓ **Question.** Find the number of radial and angular nodes in a $4d$ orbital.
+![A2 Planck's constant from a graph](./assets/cards/a2.webp)
+
+<details><summary>📝 Text version (copy / search)</summary>
+
+> ❓ **Question.** *(Numerical)* The graph shows the stopping potential $V_0$ against the frequency of the light. Find $h$ and the work function. *(See the figure on the card.)*
 
 > [!TIP]
-> 🧭 **Strategy.** Radial $= n-l-1$; angular $= l$; total $= n-1$.
+> 🧭 **Think first.** $eV_0=h\nu-W_0$ is a straight line. Slope $=\dfrac he$. It meets the axis at $\nu_0$.
 
-**Steps.** $n=4, l=2$: radial $= 4-2-1 = 1$; angular $= 2$; total $= 3$.
+**Step 1.** Slope $=\dfrac{2.07}{(10-5)\times10^{14}}=4.14\times10^{-15}$ V s.
 
-**✅ Answer.** $1$ radial node, $2$ angular nodes ($3$ total).
+**Step 2.** $h=1.6\times10^{-19}\times4.14\times10^{-15}$.
+
+**Step 3.** $W_0=h\nu_0$ with $\nu_0=5\times10^{14}$ Hz.
+
+**✅ Answer.** $6.62\times10^{-34}$ J s; $2.07$ eV
+
+> [!WARNING]
+> **Trap.** Taking the slope as $h$ in SI units. You must multiply by $e$.
+
+</details>
 
 ---
 
 <a id="a3"></a>
-### A3
+### A3 · Which ion and which level?
 
-> ❓ **Question.** The ionisation energy of He⁺ (from ground state) — find it.
+![A3 Which ion and which level?](./assets/cards/a3.webp)
+
+<details><summary>📝 Text version (copy / search)</summary>
+
+> ❓ **Question.** *(Numerical)* A hydrogen-like ion is in the level $n$. Falling to $n=2$ it gives out $27.2$ eV in all. Falling to $n=3$ it gives out $10.2$ eV. Find $Z$ and $n$.
 
 > [!TIP]
-> 🧭 **Strategy.** $IE = 13.6\,Z^2/n^2$ from $n=1$; $Z = 2$.
+> 🧭 **Think first.** Subtract the two: the unknown level $n$ disappears.
 
-**Steps.** $IE = 13.6(4)/1 = 54.4\ \mathrm{eV}$.
+**Step 1.** $E_3-E_2=27.2-10.2=17$ eV $=13.6Z^2\left(\dfrac14-\dfrac19\right)=1.889Z^2$.
 
-**✅ Answer.** $54.4\ \mathrm{eV}$ (4× hydrogen).
+**Step 2.** $Z^2=9$.
+
+**Step 3.** $122.4\left(\dfrac19-\dfrac1{n^2}\right)=10.2\Rightarrow\dfrac1{n^2}=\dfrac1{36}$.
+
+**✅ Answer.** $Z=3$ ($\mathrm{Li^{2+}}$), $n=6$
+
+> [!WARNING]
+> **Trap.** Guessing $Z$ and trying values.
+
+</details>
 
 ---
 
 <a id="a4"></a>
-### A4
+### A4 · Lines from level four
 
-> ❓ **Question.** Find the de Broglie wavelength of an electron accelerated through $100\ \mathrm{V}$.
+![A4 Lines from level four](./assets/cards/a4.webp)
+
+<details><summary>📝 Text version (copy / search)</summary>
+
+> ❓ **Question.** *(One or more correct)* A gas of hydrogen atoms is excited to $n=4$.<br>(A) It can emit $6$ different lines.<br>(B) Three of them belong to the Lyman series.<br>(C) The longest wavelength comes from $4\to3$.<br>(D) One single atom can emit $6$ photons on its way to $n=1$.
 
 > [!TIP]
-> 🧭 **Strategy.** $\lambda = \dfrac{12.27}{\sqrt{V}}\ \text{Å}$.
+> 🧭 **Think first.** The formula counts the lines of **many** atoms. One atom takes only one path.
 
-**Steps.** $\lambda = 12.27/\sqrt{100} = 12.27/10$.
+**Step 1.** $\dfrac{4\times3}2$. **(A) true.**
 
-**✅ Answer.** $\lambda \approx 1.227\ \text{Å}$.
+**Step 2.** $4\to1$, $3\to1$, $2\to1$. **(B) true.**
+
+**Step 3.** Smallest energy step. **(C) true.**
+
+**Step 4.** The longest path is $4\to3\to2\to1$: $3$ photons. **(D) false.**
+
+**✅ Answer.** A, B, C
+
+> [!WARNING]
+> **Trap.** Using $\dfrac{n(n-1)}2$ for one atom.
+
+</details>
 
 ---
 
 <a id="a5"></a>
-### A5
+### A5 · A heavy electron
 
-> ❓ **Question.** An electron drops from $n=5$ to $n=2$ in hydrogen. Find the wavelength of the emitted photon.
+![A5 A heavy electron](./assets/cards/a5.webp)
+
+<details><summary>📝 Text version (copy / search)</summary>
+
+> ❓ **Question.** *(Numerical)* A muon has the charge of an electron but $207$ times its mass. It circles a proton in place of the electron. Treat the proton as fixed. Find the first Bohr radius and the ground state energy.
 
 > [!TIP]
-> 🧭 **Strategy.** $\Delta E = 13.6(1/4 - 1/25)$ eV, then $\lambda = 1240/\Delta E$ nm.
+> 🧭 **Think first.** How do $r$ and $E$ depend on the mass? $r\propto\dfrac1m$ and $E\propto m$.
 
-**Steps.** $\Delta E = 13.6(0.25 - 0.04) = 13.6(0.21) = 2.856\ \mathrm{eV}$; $\lambda = 1240/2.856$.
+**Step 1.** $r=\dfrac{0.529}{207}$ Å.
 
-**✅ Answer.** $\lambda \approx 434\ \mathrm{nm}$ (a Balmer line, violet).
+**Step 2.** $E=-13.6\times207$ eV.
+
+**✅ Answer.** $2.56\times10^{-3}$ Å; $-2.8$ keV
+
+> [!WARNING]
+> **Trap.** Thinking that the Bohr radius is the same for every particle. (If the motion of the proton is included, $207$ becomes $186$.)
+
+</details>
 
 ---
 
 <a id="a6"></a>
-### A6
+### A6 · Matching: orbitals and nodes
 
-> ❓ **Question.** A photon of $\lambda = 200\ \mathrm{nm}$ ejects an electron from a metal with work function $4\ \mathrm{eV}$. Find the stopping potential.
+![A6 Matching: orbitals and nodes](./assets/cards/a6.webp)
+
+<details><summary>📝 Text version (copy / search)</summary>
+
+> ❓ **Question.** *(Matching)* Match each orbital with its (radial, angular) nodes.
+>
+> | Orbital | Nodes |
+> |---|---|
+> | (P) $3s$ | (1) $(0,2)$ |
+> | (Q) $3p$ | (2) $(1,2)$ |
+> | (R) $3d$ | (3) $(2,0)$ |
+> | (S) $4d$ | (4) $(1,1)$ |
 
 > [!TIP]
-> 🧭 **Strategy.** $E_{\text{photon}} = 1240/\lambda$; $KE_{\max} = E - W_0$; $V_0 = KE_{\max}/e$ (in volts, with $KE$ in eV).
+> 🧭 **Think first.** Angular $=l$. Radial $=n-l-1$.
 
-**Steps.** $E = 1240/200 = 6.2\ \mathrm{eV}$; $KE = 6.2 - 4 = 2.2\ \mathrm{eV}$; $V_0 = 2.2\ \mathrm{V}$.
+**Step 1.** P: $l=0$, radial $2$ → 3. Q: $l=1$, radial $1$ → 4.
 
-**✅ Answer.** Stopping potential $= 2.2\ \mathrm{V}$.
+**Step 2.** R: $l=2$, radial $0$ → 1. S: $l=2$, radial $1$ → 2.
+
+**✅ Answer.** P→3, Q→4, R→1, S→2
+
+> [!WARNING]
+> **Trap.** Writing the total $n-1$ as the number of radial nodes.
+
+</details>
 
 ---
 
 <a id="a7"></a>
-### A7
+### A7 · Where is the node?
 
-> ❓ **Question.** The energy required to excite a hydrogen electron from $n=1$ to $n=2$ — find it, and compare with the energy to go from $n=2$ to $n=3$.
+![A7 Where is the node?](./assets/cards/a7.webp)
+
+<details><summary>📝 Text version (copy / search)</summary>
+
+> ❓ **Question.** *(Numerical)* The $2s$ wave function of a hydrogen-like ion is $\psi=N\left(2-\dfrac{Zr}{a_0}\right)e^{-Zr/2a_0}$. Find the distance of the node from the nucleus (i) in H, (ii) in $\mathrm{Li^{2+}}$. ($a_0=0.529$ Å)
 
 > [!TIP]
-> 🧭 **Strategy.** Use $\Delta E = 13.6(1/n_1^2 - 1/n_2^2)$ for each.
+> 🧭 **Think first.** At a node $\psi=0$. The exponential is never zero.
 
-**Steps.** $1\to2$: $13.6(1 - 1/4) = 10.2\ \mathrm{eV}$. $2\to3$: $13.6(1/4 - 1/9) = 1.89\ \mathrm{eV}$.
+**Step 1.** $2-\dfrac{Zr}{a_0}=0\Rightarrow r=\dfrac{2a_0}{Z}$.
 
-**✅ Answer.** $10.2\ \mathrm{eV}$ vs $1.89\ \mathrm{eV}$ — levels crowd together at higher $n$, so jumps need less energy.
+**Step 2.** (i) $2\times0.529$. (ii) $\dfrac23\times0.529$.
+
+**✅ Answer.** $1.06$ Å; $0.353$ Å
+
+> [!WARNING]
+> **Trap.** Calling $r=\infty$ a node. There $\psi$ only tends to zero.
+
+</details>
 
 ---
 
 <a id="a8"></a>
-### A8
+### A8 · Most likely distance
 
-> ❓ **Question.** Give the four quantum numbers of the last (differentiating) electron of phosphorus ($Z = 15$).
+![A8 Most likely distance](./assets/cards/a8.webp)
+
+<details><summary>📝 Text version (copy / search)</summary>
+
+> ❓ **Question.** *(Numerical)* For the $1s$ state of a hydrogen-like ion the chance of finding the electron at distance $r$ is proportional to $r^2e^{-2Zr/a_0}$. Find the most likely distance for H and for $\mathrm{He^+}$.
 
 > [!TIP]
-> 🧭 **Strategy.** Configuration $1s^2 2s^2 2p^6 3s^2 3p^3$; the last electron is the 3rd in $3p$ (Hund → singly filled, $m_l = +1$ by convention).
+> 🧭 **Think first.** Set the derivative of $P(r)$ equal to zero.
 
-**Steps.** $n=3, l=1$ (p), $m_l = +1$ (third of $-1,0,+1$), $m_s = +\tfrac12$.
+**Step 1.** $\dfrac{dP}{dr}\propto\left(2r-\dfrac{2Zr^2}{a_0}\right)e^{-2Zr/a_0}=0$.
 
-**✅ Answer.** $(3,\ 1,\ +1,\ +\tfrac12)$.
+**Step 2.** $r=\dfrac{a_0}{Z}$.
+
+**✅ Answer.** $0.529$ Å; $0.265$ Å, exactly Bohr's radii
+
+> [!WARNING]
+> **Trap.** Saying $r=0$, where $\psi^2$ is largest. At $r=0$ the shell has no volume.
+
+</details>
 
 ---
 
 <a id="a9"></a>
-### A9
+### A9 · Exchange pairs in chromium
 
-> ❓ **Question.** Find the wavelength associated with a cricket ball of mass $0.15\ \mathrm{kg}$ moving at $40\ \mathrm{m/s}$, and comment.
+![A9 Exchange pairs in chromium](./assets/cards/a9.webp)
+
+<details><summary>📝 Text version (copy / search)</summary>
+
+> ❓ **Question.** *(Numerical)* Count the exchange pairs in the d subshell for $\mathrm{3d^5}$ and for $\mathrm{3d^4}$. How does this help to explain the configuration of chromium?
 
 > [!TIP]
-> 🧭 **Strategy.** $\lambda = h/(mv)$ — expect an absurdly tiny value.
+> 🧭 **Think first.** $k$ electrons with parallel spins form $\dfrac{k(k-1)}2$ exchange pairs. Each pair lowers the energy.
 
-**Steps.** $\lambda = \dfrac{6.626\times10^{-34}}{0.15(40)} = \dfrac{6.626\times10^{-34}}{6}$.
+**Step 1.** $\mathrm{3d^5}$: $\dfrac{5\times4}2$. $\mathrm{3d^4}$: $\dfrac{4\times3}2$.
 
-**✅ Answer.** $\lambda \approx 1.1\times10^{-34}\ \mathrm{m}$ — immeasurably small, so wave nature is irrelevant for macroscopic objects.
+**Step 2.** In $\mathrm{3d^5\thinspace 4s^1}$ there is more exchange energy and no paired $4s$ electrons.
+
+**✅ Answer.** $10$ and $6$. So Cr is $\mathrm{[Ar]\thinspace 3d^5\thinspace 4s^1}$
+
+> [!WARNING]
+> **Trap.** Saying that half-filled shells are stable "because they are symmetrical" and nothing more.
+
+</details>
 
 ---
 
 <a id="a10"></a>
-### A10
+### A10 · Statements on orbitals
 
-> ❓ **Question.** Copper has $Z = 29$. Write its configuration, and that of Cu²⁺, and give the number of unpaired electrons in Cu²⁺.
+![A10 Statements on orbitals](./assets/cards/a10.webp)
+
+<details><summary>📝 Text version (copy / search)</summary>
+
+> ❓ **Question.** *(One or more correct)* Which statements are true?<br>(A) In a hydrogen atom $3s$, $3p$ and $3d$ have the same energy.<br>(B) In an iron atom $3s$, $3p$ and $3d$ have the same energy.<br>(C) The orbital angular momentum of a $3p$ electron is $\sqrt2\thinspace \dfrac{h}{2\pi}$.<br>(D) At most $6$ electrons of an atom can have $n=3$ and $m_l=0$.
 
 > [!TIP]
-> 🧭 **Strategy.** Cu is a fully-filled-stability exception; for the ion remove 4s first, then 3d.
+> 🧭 **Think first.** With one electron the energy depends on $n$ only. With many electrons it depends on $n$ **and** $l$.
 
-**Steps.** Cu $= [\text{Ar}]3d^{10}4s^1$. Cu²⁺: remove the $4s^1$ and one $3d$ → $[\text{Ar}]3d^9$, which has one unpaired electron.
+**Step 1.** One electron. **(A) true.**
 
-**✅ Answer.** Cu $= [\text{Ar}]3d^{10}4s^1$; Cu²⁺ $= [\text{Ar}]3d^9$; **1** unpaired electron.
+**Step 2.** Many electrons: $3s<3p<3d$. **(B) false.**
+
+**Step 3.** $\sqrt{l(l+1)}=\sqrt{1\times2}$. **(C) true.**
+
+**Step 4.** One orbital each in $3s$, $3p$, $3d$: $3\times2$. **(D) true.**
+
+**✅ Answer.** A, C, D
+
+> [!WARNING]
+> **Trap.** Using Bohr's $\dfrac{nh}{2\pi}$ for an orbital.
+
+</details>
+
+---
+
+<a id="a11"></a>
+### A11 · From angular momentum to infrared
+
+![A11 From angular momentum to infrared](./assets/cards/a11.webp)
+
+<details><summary>📝 Text version (copy / search)</summary>
+
+> ❓ **Question.** *(Numerical)* In Bohr's model the electron of a hydrogen atom has angular momentum $3.16\times10^{-34}$ J s. Find its energy, and the longest wavelength of light that it can absorb from there.
+
+> [!TIP]
+> 🧭 **Think first.** $mvr=\dfrac{nh}{2\pi}$ gives $n$. The longest wavelength is the smallest step up.
+
+**Step 1.** $\dfrac{h}{2\pi}=1.055\times10^{-34}$, so $n=3$. $E=-1.51$ eV.
+
+**Step 2.** $3\to4$: $\dfrac1\lambda=R\left(\dfrac19-\dfrac1{16}\right)$.
+
+**✅ Answer.** $-1.51$ eV; $1.88\times10^{-6}$ m (infrared)
+
+> [!WARNING]
+> **Trap.** Taking the step to $n=\infty$. That is the shortest wavelength.
+
+</details>
+
+---
+
+<a id="a12"></a>
+### A12 · Breaking iodine
+
+![A12 Breaking iodine](./assets/cards/a12.webp)
+
+<details><summary>📝 Text version (copy / search)</summary>
+
+> ❓ **Question.** *(Numerical)* An $\mathrm{I_2}$ molecule absorbs light of $450$ nm and breaks into two atoms. The bond energy is $240$ kJ/mol. Find the kinetic energy of each atom.
+
+> [!TIP]
+> 🧭 **Think first.** Energy of the photon = energy to break the bond + kinetic energy of **two** atoms.
+
+**Step 1.** Photon: $\dfrac{6.626\times10^{-34}\times3\times10^8}{450\times10^{-9}}=4.42\times10^{-19}$ J.
+
+**Step 2.** Bond: $\dfrac{2.40\times10^5}{6.022\times10^{23}}=3.99\times10^{-19}$ J.
+
+**Step 3.** Left: $4.3\times10^{-20}$ J for two atoms.
+
+**✅ Answer.** $2.2\times10^{-20}$ J
+
+> [!WARNING]
+> **Trap.** Forgetting to divide by $2$.
+
+</details>
+
+---
+
+<a id="a13"></a>
+### A13 · Photon and electron of equal wavelength
+
+![A13 Photon and electron of equal wavelength](./assets/cards/a13.webp)
+
+<details><summary>📝 Text version (copy / search)</summary>
+
+> ❓ **Question.** *(Numerical)* A photon and an electron both have wavelength $1.00$ nm. Find the energy of the photon and the kinetic energy of the electron, in eV.
+
+> [!TIP]
+> 🧭 **Think first.** Photon: $E=\dfrac{hc}\lambda$. Electron: $K=\dfrac{h^2}{2m\lambda^2}$, or use $\lambda=\dfrac{12.27}{\sqrt V}$ Å.
+
+**Step 1.** Photon: $\dfrac{1240}{1.00}$ eV.
+
+**Step 2.** Electron: $\sqrt V=\dfrac{12.27}{10}$, so $V=1.51$ V.
+
+**✅ Answer.** $1240$ eV; $1.5$ eV
+
+> [!WARNING]
+> **Trap.** Using $E=\dfrac{hc}\lambda$ for the electron.
+
+</details>
+
+---
+
+<a id="a14"></a>
+### A14 · A galaxy moving away
+
+![A14 A galaxy moving away](./assets/cards/a14.webp)
+
+<details><summary>📝 Text version (copy / search)</summary>
+
+> ❓ **Question.** *(Numerical)* The red hydrogen line ($656.3$ nm in the laboratory) is seen at $669.4$ nm in the light of a galaxy. For small speeds $\dfrac{\Delta\lambda}{\lambda}=\dfrac vc$. Find the speed of the galaxy. Is it coming or going?
+
+> [!TIP]
+> 🧭 **Think first.** The pattern of lines is the fingerprint of hydrogen everywhere. Only its place is shifted.
+
+**Step 1.** $\dfrac{\Delta\lambda}\lambda=\dfrac{13.1}{656.3}=0.0200$.
+
+**Step 2.** $v=0.0200\times3\times10^8$. A longer wavelength means moving away.
+
+**✅ Answer.** $6.0\times10^6$ m/s, moving away
+
+> [!WARNING]
+> **Trap.** Dividing by the shifted wavelength.
+
+</details>
+
+---
+
+<a id="a15"></a>
+### A15 · The lines that fooled astronomers
+
+![A15 The lines that fooled astronomers](./assets/cards/a15.webp)
+
+<details><summary>📝 Text version (copy / search)</summary>
+
+> ❓ **Question.** *(Paragraph)* Some hot stars show lines at nearly the places of the Balmer lines of hydrogen. They come from $\mathrm{He^+}$ falling to $n=4$. (i) Which jump of $\mathrm{He^+}$ matches $\mathrm H\alpha$ ($3\to2$ of H)? (ii) Which one matches $\mathrm H\beta$ ($4\to2$)? (iii) Which $\mathrm{He^+}$ jump lies between these two and matches no line of hydrogen?
+
+> [!TIP]
+> 🧭 **Think first.** $Z=2$: every $n$ of hydrogen is doubled. Odd levels of $\mathrm{He^+}$ have no partner in hydrogen.
+
+**Step 1.** (i) $2\times3\to2\times2$.
+
+**Step 2.** (ii) $2\times4\to2\times2$.
+
+**Step 3.** (iii) $7\to4$: $\dfrac1\lambda=4R\left(\dfrac1{16}-\dfrac1{49}\right)$, $\lambda=541$ nm, between $656$ and $486$ nm.
+
+**✅ Answer.** $6\to4$; $8\to4$; $7\to4$
+
+> [!WARNING]
+> **Trap.** Thinking that all lines of $\mathrm{He^+}$ must match hydrogen.
+
+</details>
 
 ---
 
@@ -522,4 +1141,4 @@ TEMPLATE for each entry — copy below when adding one:
 
 ---
 
-**Next:** [Practice Range →](./03-practice.md) · [Formula Recap →](./05-formula-recap.md)
+**Next:** [Practice Range →](./03-practice.md) · [Formula Sheet →](./05-formula-recap.md)

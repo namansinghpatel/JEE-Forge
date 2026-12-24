@@ -1,229 +1,443 @@
 # Structure of Atom — Concepts
 
-> **Class 11 · Chemistry · Chapter 2** — Structure of Atom (atomic models, Bohr theory, dual nature, quantum numbers, electronic configuration)
-> **Branch:** Physical / Atomic Chemistry
-> **Prerequisites:** basic atomic idea (protons, neutrons, electrons), powers of ten & logarithms, simple algebra
-> **JEE weightage:** Very High — Bohr-model numericals, de Broglie / photoelectric effect, quantum numbers and electronic configuration are asked every year in Main and underpin the periodic table, bonding and coordination chemistry.
+> **Class 11 · Chemistry · Chapter 2** — atomic models, photons, Bohr's atom, matter waves, orbitals, electronic configuration
+> **Prerequisites:** [Mole Concept](../01-mole-concept/01-concepts.md), powers of ten
+> **JEE weightage:** Very high. Bohr's model, photoelectric effect, quantum numbers and configurations are asked every year.
 
-<!-- RENDERING: inside math use \cdot (not ·), \to for arrows, \lambda \nu for wavelength/frequency, superscripts for configs. Concept map is an SVG. -->
-
----
+> 🖨️ **Print it in colour:** [concepts.pdf](./assets/concepts.pdf)
 
 ## 📑 Index
 
-1. [Subatomic particles and early models](#1-early-models)
-2. [Electromagnetic radiation and atomic spectra](#2-spectra)
-3. [Bohr's model of the hydrogen atom](#3-bohr)
-4. [Dual nature: photoelectric effect and de Broglie](#4-dual-nature)
-5. [Heisenberg's uncertainty principle](#5-uncertainty)
-6. [Quantum numbers and orbitals](#6-quantum-numbers)
-7. [Electronic configuration: Aufbau, Pauli, Hund](#7-configuration)
+1. [Inside the atom: the discoveries](#1-discoveries)
+2. [Light and photons](#2-light)
+3. [Bohr's atom](#3-bohr)
+4. [The hydrogen spectrum](#4-spectrum)
+5. [Matter waves and uncertainty](#5-waves)
+6. [The four quantum numbers](#6-quantum-numbers)
+7. [Shapes of orbitals and nodes](#7-shapes)
+8. [Filling the orbitals](#8-filling)
 
 **Advanced (JEE Main & Advanced depth):**
 
-8. [Hydrogen spectral series and the Rydberg formula](#8-spectral-series)
-9. [Nodes, orbital counting and quantum-number depth](#9-nodes)
-10. [Numerical depth: photoelectric, de Broglie, and configuration exceptions](#10-numerical-depth)
+9. [Photoelectric effect: graphs and numbers](#9-photoelectric)
+10. [Bohr's atom in depth](#10-bohr-advanced)
+11. [Reading the graphs of orbitals](#11-graphs)
+12. [Exchange energy, exceptions and magnetism](#12-exchange)
+13. [🔭 Go deeper: which problem trains which idea](#13-go-deeper)
 
-Related: [Solved Numericals](./02-solved-numericals.md) · [Practice Range](./03-practice.md) · [Deep Dive](./04-deep-dive.md) · [Formula Recap](./05-formula-recap.md)
+Related: [Solved Numericals](./02-solved-numericals.md) · [Practice Range](./03-practice.md) · [Deep Dive](./04-deep-dive.md) · [Formula Sheet](./05-formula-recap.md)
 
 ---
 
 ## 🗺️ Concept map
 
-![Structure of Atom concept map](./assets/concept-map.svg)
+![Structure of Atom concept map](./assets/cards/c0.webp)
 
 ---
 
-<a id="1-early-models"></a>
-## 1. Subatomic particles and early models
+<a id="1-discoveries"></a>
+## 1. Inside the atom: the discoveries
 
-An atom is built from three subatomic particles:
+![1. Inside the atom: the discoveries](./assets/cards/c1.webp)
 
-| Particle | Charge | Mass | Discovered by |
+<details><summary>📝 Text version (copy / search, clickable links)</summary>
+
+| Particle | Charge | Mass | Found by |
 |---|---|---|---|
-| Electron | $-1$ ($1.6\times10^{-19}$ C) | $9.1\times10^{-31}$ kg | J.J. Thomson (cathode rays) |
-| Proton | $+1$ | $1.67\times10^{-27}$ kg | Goldstein (anode/canal rays) |
-| Neutron | $0$ | $1.67\times10^{-27}$ kg | Chadwick |
+| Electron | $-1.6\times10^{-19}$ C | $9.1\times10^{-31}$ kg | Thomson, $1897$ (cathode rays) |
+| Proton | $+1.6\times10^{-19}$ C | $1.673\times10^{-27}$ kg | Rutherford, $1919$ |
+| Neutron | $0$ | $1.675\times10^{-27}$ kg | Chadwick, $1932$ |
 
-- **Atomic number** $Z$ = number of protons; **mass number** $A$ = protons + neutrons.
-- **Thomson's model** ("plum pudding"): electrons embedded in a positive sphere — failed to explain scattering.
-- **Rutherford's model** (gold-foil experiment): a tiny, dense, positive **nucleus** with electrons around it — but couldn't explain why orbiting electrons don't spiral into the nucleus (classical physics predicts they radiate energy).
+Thomson measured $\dfrac em$ of the electron. Millikan's oil drops gave its charge $e$. Together they give its mass.
+
+**Rutherford's gold foil:** most $\alpha$ particles went straight through, a few were bent, about $1$ in $20000$ came back. So the atom is mostly **empty**, with a tiny, heavy, positive **nucleus** ($10^{-15}$ m in an atom of $10^{-10}$ m).
+
+**What his model could not explain:** a circling electron should radiate energy and fall into the nucleus. It also could not explain line spectra.
+
+| Word | Same | Different | Example |
+|---|---|---|---|
+| Isotopes | $Z$ | $A$ | $\mathrm{^{12}C}$, $\mathrm{^{14}C}$ |
+| Isobars | $A$ | $Z$ | $\mathrm{^{14}C}$, $\mathrm{^{14}N}$ |
+| Isotones | neutrons | $Z$ | $\mathrm{^{14}C}$, $\mathrm{^{16}O}$ |
+| Isoelectronic | electrons | $Z$ | $\mathrm{O^{2-}}$, Ne, $\mathrm{Mg^{2+}}$ |
 
 > [!NOTE]
-> **Isotopes** have the same $Z$, different $A$ (same element, different neutrons: ${}^{1}\text{H}, {}^{2}\text{H}, {}^{3}\text{H}$). **Isobars** have the same $A$, different $Z$. **Isotones** have the same number of neutrons. **Isoelectronic** species have the same number of electrons ($\text{Na}^+$, $\text{Mg}^{2+}$, $\text{Ne}$).
+> Goldstein saw positive "canal rays" in $1886$, long before the proton was named. Those rays were positive ions of the **gas** in the tube. Cathode rays are the same for every gas.
+
+</details>
 
 ---
 
-<a id="2-spectra"></a>
-## 2. Electromagnetic radiation and atomic spectra
+<a id="2-light"></a>
+## 2. Light and photons
 
-Light is electromagnetic radiation characterised by:
-$$c = \nu\lambda, \qquad \bar\nu = \frac{1}{\lambda}, \qquad E = h\nu = \frac{hc}{\lambda}$$
+![2. Light and photons](./assets/cards/c2.webp)
 
-where $c = 3\times10^8\ \mathrm{m/s}$, $h = 6.626\times10^{-34}\ \mathrm{J\,s}$ (Planck's constant), $\nu$ = frequency, $\lambda$ = wavelength, $\bar\nu$ = wavenumber.
+<details><summary>📝 Text version (copy / search, clickable links)</summary>
 
-- **Continuous spectrum:** all wavelengths (white light through a prism).
-- **Line (atomic) spectrum:** only certain discrete wavelengths — a "fingerprint" of each element. Hydrogen's visible lines form the **Balmer series**.
+Light is a wave: $c = \nu\lambda$, with $c = 3\times10^8$ m/s. The wavenumber is $\bar\nu = \dfrac1\lambda$.
+
+Radio → micro → infrared → **visible ($400$–$750$ nm)** → ultraviolet → X → $\gamma$: the wavelength falls, the energy rises.
+
+**Light also comes in packets, called photons (Planck, Einstein):**
+$$\boxed{E = h\nu = \frac{hc}{\lambda} \qquad E(\text{eV}) = \frac{1240}{\lambda(\text{nm})}}$$
+
+**Photoelectric effect:** light ejects electrons from a metal only above a **threshold frequency** $\nu_0$:
+$$h\nu = W_0+K_{max} \qquad W_0 = h\nu_0$$
+
+| Change | Effect |
+|---|---|
+| more intensity (above $\nu_0$) | **more** electrons, same energy |
+| higher frequency | electrons with **more energy** |
+| below $\nu_0$ | none, however bright the light |
 
 > [!IMPORTANT]
-> The existence of **discrete lines** is the key clue: atoms emit/absorb only specific energies, so electron energies inside the atom must be **quantised** (not continuous). This is exactly what Bohr's model explains.
+> One photon gives its whole energy to **one** electron. This is why colour matters and brightness does not.
+
+> [!TIP]
+> Learn $hc = 1240$ eV nm. It turns most problems into one division.
+
+</details>
 
 ---
 
 <a id="3-bohr"></a>
-## 3. Bohr's model of the hydrogen atom
+## 3. Bohr's atom
 
-Bohr postulated that electrons orbit the nucleus only in certain **stationary states** (fixed energy), where the angular momentum is quantised:
-$$mvr = \frac{nh}{2\pi}, \qquad n = 1, 2, 3, \dots$$
+![3. Bohr's atom](./assets/cards/c3.webp)
 
-For a hydrogen-like species (nuclear charge $Z$, electron in level $n$):
+<details><summary>📝 Text version (copy / search, clickable links)</summary>
 
-| Quantity | Formula | Hydrogen ($Z=1$) |
-|---|---|---|
-| Radius | $r_n = 0.529\,\dfrac{n^2}{Z}\ \text{Å}$ | $0.529\,n^2$ Å |
-| Energy | $E_n = -13.6\,\dfrac{Z^2}{n^2}\ \text{eV}$ | $-\dfrac{13.6}{n^2}$ eV |
-| Velocity | $v_n = 2.18\times10^6\,\dfrac{Z}{n}\ \text{m/s}$ | $\dfrac{2.18\times10^6}{n}$ |
+**Bohr's ideas ($1913$):** the electron moves only in certain orbits, without radiating. In them
+$$mvr = \frac{nh}{2\pi} \qquad n = 1, 2, 3, \ldots$$
 
-Energy released/absorbed in a jump from $n_2 \to n_1$:
-$$\Delta E = 13.6\,Z^2\left(\frac{1}{n_1^2} - \frac{1}{n_2^2}\right)\ \text{eV}$$
+Light is sent out or absorbed only in a jump between two orbits: $h\nu = \lvert E_2-E_1\rvert$.
+
+**For one electron and nuclear charge** $Z$ **(H,** $\mathrm{He^+}$**,** $\mathrm{Li^{2+}}$**):**
+$$\boxed{E_n = -13.6\frac{Z^2}{n^2}\ \text{eV} \qquad r_n = 0.529\frac{n^2}{Z}\ \text{Å} \qquad v_n = 2.18\times10^6\frac Zn\ \text{m/s}}$$
+
+- $E = 0$ is a free electron at rest. Negative means **bound**.
+- The levels crowd together as $n$ grows: $-13.6,\ -3.4,\ -1.51,\ -0.85$ eV for hydrogen.
+- **Ionisation energy** from the ground state: $13.6Z^2$ eV.
 
 > [!WARNING]
-> Energy is **negative** (bound electron) and gets **less negative** (higher) as $n$ increases; $E = 0$ at $n = \infty$ (ionisation). The ground state of hydrogen is $-13.6\ \mathrm{eV}$, so its **ionisation energy is $13.6\ \mathrm{eV}$**. Bohr's model works only for **one-electron** species (H, He⁺, Li²⁺).
-
----
-
-<a id="4-dual-nature"></a>
-## 4. Dual nature: photoelectric effect and de Broglie
-
-**Photoelectric effect:** light shone on a metal ejects electrons, but only if the frequency exceeds a **threshold** $\nu_0$ — proving light behaves as **particles (photons)** of energy $h\nu$.
-$$h\nu = h\nu_0 + \tfrac12 mv^2 = W_0 + KE_{\max}$$
-where $W_0 = h\nu_0$ is the **work function**.
-
-**de Broglie:** if light is both wave and particle, so is matter. A particle of momentum $p = mv$ has a wavelength:
-$$\boxed{\lambda = \frac{h}{mv} = \frac{h}{p}}$$
-
-> [!IMPORTANT]
-> The photoelectric effect depends on **frequency, not intensity**: below $\nu_0$ no electrons are emitted no matter how bright the light; above $\nu_0$, intensity controls the *number* of electrons while frequency controls their *energy*. de Broglie wavelength is significant only for very light particles (electrons) — negligible for everyday objects.
-
----
-
-<a id="5-uncertainty"></a>
-## 5. Heisenberg's uncertainty principle
-
-You cannot simultaneously know a particle's exact position and momentum:
-$$\boxed{\Delta x \cdot \Delta p \ge \frac{h}{4\pi}} \qquad (\Delta x \cdot \Delta v \ge \frac{h}{4\pi m})$$
+> These formulas are for **one-electron** species only. They fail for He, Li and all others.
 
 > [!NOTE]
-> This is why Bohr's neat "orbits" (a precise path) are unphysical for electrons — we can only speak of the **probability** of finding an electron in a region. That probability picture is the **orbital** of the quantum-mechanical model.
+> Bohr's model also cannot explain the fine splitting of lines, the effect of a magnetic field (Zeeman) or of an electric field (Stark), nor why atoms form bonds.
+
+</details>
+
+---
+
+<a id="4-spectrum"></a>
+## 4. The hydrogen spectrum
+
+![4. The hydrogen spectrum](./assets/cards/c4.webp)
+
+<details><summary>📝 Text version (copy / search, clickable links)</summary>
+
+A hot gas gives **separate lines**, not a rainbow. Each line is one jump:
+$$\boxed{\frac1\lambda = RZ^2\left(\frac1{n_1^2}-\frac1{n_2^2}\right) \qquad R = 1.097\times10^7\ \mathrm{m^{-1}}}$$
+
+| Series | Ends at $n_1$ | Region |
+|---|---|---|
+| Lyman | $1$ | ultraviolet |
+| Balmer | $2$ | visible (its limit is in the near ultraviolet) |
+| Paschen | $3$ | infrared |
+| Brackett | $4$ | infrared |
+| Pfund | $5$ | infrared |
+
+- **First line** of a series ($n_2 = n_1+1$): longest wavelength.
+- **Series limit** ($n_2 = \infty$): shortest wavelength, $\lambda = \dfrac{n_1^2}{RZ^2}$.
+- **Number of lines** from level $n$ down to $1$, for many atoms: $\dfrac{n(n-1)}2$. Down to $n_1$: use $\dfrac{(n-n_1)(n-n_1+1)}2$.
+
+> [!TIP]
+> The visible hydrogen lines are $656$ (red), $486$ (blue-green), $434$ and $410$ nm (violet).
+
+> [!WARNING]
+> **Emission** is a jump down, **absorption** a jump up. Cold hydrogen is in $n = 1$, so it absorbs only Lyman lines.
+
+</details>
+
+---
+
+<a id="5-waves"></a>
+## 5. Matter waves and uncertainty
+
+![5. Matter waves and uncertainty](./assets/cards/c5.webp)
+
+<details><summary>📝 Text version (copy / search, clickable links)</summary>
+
+**de Broglie:** every moving particle has a wavelength:
+$$\boxed{\lambda = \frac hp = \frac h{mv} = \frac h{\sqrt{2mK}}}$$
+
+For an electron accelerated from rest through $V$ volts:
+$$\lambda = \frac{12.27}{\sqrt V}\ \text{Å}$$
+
+| Particles with the same… | $\lambda$ is proportional to |
+|---|---|
+| speed | $\dfrac1m$ |
+| kinetic energy | $\dfrac1{\sqrt m}$ |
+| momentum | all equal |
+
+**Heisenberg:** position and momentum cannot both be sharp:
+$$\boxed{\Delta x\cdot\Delta p\ge\frac h{4\pi}}$$
+
+For an electron in an atom $\Delta v$ is about $10^6$ m/s, as large as its speed. So a sharp **orbit** has no meaning. We can only speak of the **chance** of finding it.
+
+> [!NOTE]
+> The uncertainty is not a fault of our instruments. It is a property of nature. For a cricket ball it is far too small to matter.
+
+</details>
 
 ---
 
 <a id="6-quantum-numbers"></a>
-## 6. Quantum numbers and orbitals
+## 6. The four quantum numbers
 
-The quantum-mechanical model (Schrödinger) describes each electron by **four quantum numbers**:
+![6. The four quantum numbers](./assets/cards/c6.webp)
 
-| Symbol | Name | Values | Tells you |
-|---|---|---|---|
-| $n$ | Principal | $1, 2, 3,\dots$ | shell, size & energy |
-| $l$ | Azimuthal | $0$ to $(n-1)$ | subshell/shape ($0{=}s, 1{=}p, 2{=}d, 3{=}f$) |
-| $m_l$ | Magnetic | $-l$ to $+l$ | orbital orientation |
-| $m_s$ | Spin | $+\tfrac12$ or $-\tfrac12$ | electron spin direction |
+<details><summary>📝 Text version (copy / search, clickable links)</summary>
 
-- Number of orbitals in a subshell $= 2l+1$; in a shell $= n^2$.
-- Maximum electrons in a shell $= 2n^2$; in a subshell $= 2(2l+1)$.
+Schrödinger's equation gives wave functions $\psi$, called **orbitals**. $\psi^2$ is the chance of finding the electron per unit volume. Three numbers name an orbital. A fourth is needed for the electron in it.
 
-![s, p and d orbital shapes](./assets/orbitals.svg)
+| Number | Values | Tells |
+|---|---|---|
+| $n$ principal | $1,2,3,\ldots$ | size and (mainly) energy |
+| $l$ azimuthal | $0$ to $n-1$ | shape: $0$ s, $1$ p, $2$ d, $3$ f |
+| $m_l$ magnetic | $-l$ to $+l$ | direction in space |
+| $m_s$ spin | $+\tfrac12$ or $-\tfrac12$ | spin of the electron |
 
-> [!TIP]
-> Read $(n, l, m_l, m_s)$ like an address: $n$ = which building (shell), $l$ = which floor type (subshell shape), $m_l$ = which room (orientation), $m_s$ = which of two seats (spin). No two electrons in an atom share all four (Pauli).
+| | Orbitals | Electrons |
+|---|---|---|
+| in a subshell | $2l+1$ | $2(2l+1)$ |
+| in a shell | $n^2$ | $2n^2$ |
 
----
-
-<a id="7-configuration"></a>
-## 7. Electronic configuration: Aufbau, Pauli, Hund
-
-Electrons fill orbitals according to three rules:
-
-1. **Aufbau principle:** fill lowest-energy orbitals first. Order by increasing $(n+l)$; for equal $(n+l)$, lower $n$ first:
-   $$1s\,2s\,2p\,3s\,3p\,4s\,3d\,4p\,5s\,4d\,5p\,6s\dots$$
-2. **Pauli exclusion principle:** no two electrons have all four quantum numbers identical (so an orbital holds at most 2, with opposite spins).
-3. **Hund's rule:** within a subshell, electrons occupy orbitals **singly first** (all with parallel spin) before pairing.
-
-**Example — oxygen (Z = 8):** $1s^2\,2s^2\,2p^4$.
+**Orbital angular momentum:** $\sqrt{l(l+1)}\thinspace \dfrac h{2\pi}$. It is **zero** for every s electron.
 
 > [!WARNING]
-> **Half-filled and fully-filled subshells have extra stability** (symmetry + exchange energy), causing the famous exceptions: chromium is $[\text{Ar}]3d^5 4s^1$ (not $3d^4 4s^2$) and copper is $[\text{Ar}]3d^{10}4s^1$ (not $3d^9 4s^2$).
-
----
-
-<!-- ===== ADVANCED CLUSTER (required on every chapter) ===== -->
-
-<a id="8-spectral-series"></a>
-## 8. Hydrogen spectral series and the Rydberg formula
-
-Every line in hydrogen's spectrum is a jump from a higher level $n_2$ to a lower level $n_1$, with wavenumber:
-$$\bar\nu = \frac{1}{\lambda} = R_H Z^2\left(\frac{1}{n_1^2} - \frac{1}{n_2^2}\right), \qquad R_H = 1.097\times10^7\ \mathrm{m^{-1}}$$
-
-| Series | $n_1$ | Region |
-|---|---|---|
-| Lyman | 1 | ultraviolet |
-| Balmer | 2 | visible |
-| Paschen | 3 | infrared |
-| Brackett | 4 | far IR |
-| Pfund | 5 | far IR |
-
-- The **series limit** ($n_2 \to \infty$) gives the shortest wavelength of a series.
-- Number of spectral lines from level $n$ to ground $= \dfrac{n(n-1)}{2}$.
-
-> [!IMPORTANT]
-> The Lyman series lands on $n=1$ and is highest-energy (UV); Balmer lands on $n=2$ and is the visible one you actually see. For hydrogen-like ions multiply by $Z^2$, so He⁺ lines are 4× the energy of the corresponding H lines.
-
----
-
-<a id="9-nodes"></a>
-## 9. Nodes, orbital counting and quantum-number depth
-
-A **node** is a region of zero probability. For an orbital with quantum numbers $n, l$:
-$$\text{total nodes} = n-1, \quad \text{angular (nodal planes)} = l, \quad \text{radial nodes} = n-l-1$$
-
-| Orbital | $n$ | $l$ | Radial nodes | Angular nodes |
-|---|---|---|---|---|
-| $1s$ | 1 | 0 | 0 | 0 |
-| $2s$ | 2 | 0 | 1 | 0 |
-| $2p$ | 2 | 1 | 0 | 1 |
-| $3d$ | 3 | 2 | 0 | 2 |
-
-**Counting shortcuts:** orbitals in a subshell $= 2l+1$; electrons in a shell $= 2n^2$; number of electrons with a given $(n,l)$ when full $= 2(2l+1)$.
+> An **orbital** needs three numbers $(n, l, m_l)$. An **electron** needs all four.
 
 > [!TIP]
-> Node counting is a guaranteed-mark topic: just remember **total nodes $= n-1$**, of which $l$ are angular (nodal planes/cones) and the rest ($n-l-1$) are radial (spherical shells). Everything else follows.
+> To test a set: is $l<n$? Is $\lvert m_l\rvert\le l$? Is $m_s = \pm\tfrac12$? The first "no" ends it.
+
+</details>
 
 ---
 
-<a id="10-numerical-depth"></a>
-## 10. Numerical depth: photoelectric, de Broglie, and configuration exceptions
+<a id="7-shapes"></a>
+## 7. Shapes of orbitals and nodes
 
-**Photoelectric numericals.** Convert the work function (often in eV) and incident energy consistently, then $KE_{\max} = h\nu - W_0$; the stopping potential $V_0$ satisfies $eV_0 = KE_{\max}$.
+![7. Shapes of orbitals and nodes](./assets/cards/c7.webp)
 
-**de Broglie for an accelerated electron** (through potential $V$): $\lambda = \dfrac{h}{\sqrt{2meV}} = \dfrac{12.27}{\sqrt{V}}\ \text{Å}$ (with $V$ in volts).
+<details><summary>📝 Text version (copy / search, clickable links)</summary>
 
-**Energy–wavelength shortcuts:** $E(\text{eV}) = \dfrac{12400}{\lambda(\text{Å})}$ — handy for photon energy from wavelength.
+- **s:** a sphere.
+- **p:** two lobes, along $x$, $y$ or $z$.
+- **d:** four lobes for $d_{xy}$, $d_{yz}$, $d_{zx}$ (**between** the axes) and $d_{x^2-y^2}$ (**on** the axes). $d_{z^2}$ has two lobes and a ring.
 
-**Configuration exceptions** (half/fully-filled stability): Cr $[\text{Ar}]3d^5 4s^1$, Cu $[\text{Ar}]3d^{10}4s^1$, and similarly Mo, Ag, Au. Always write ions by removing electrons from the **highest $n$ first** (4s before 3d): Fe²⁺ is $[\text{Ar}]3d^6$, not $3d^4 4s^2$.
+A **node** is a place where $\psi = 0$: the electron is never found there.
+$$\boxed{\text{angular nodes} = l \qquad \text{radial nodes} = n-l-1 \qquad \text{total} = n-1}$$
+
+Radial nodes are spheres. Angular nodes are planes through the nucleus (two cones for $d_{z^2}$).
+
+| Orbital | Radial | Angular |
+|---|---|---|
+| $1s$ | $0$ | $0$ |
+| $2s$, $3s$ | $1$, $2$ | $0$ |
+| $2p$, $3p$ | $0$, $1$ | $1$ |
+| $3d$, $4d$ | $0$, $1$ | $2$ |
+
+> [!NOTE]
+> $\psi$ has a sign, $+$ or $-$, in different lobes. The sign is not a charge. It matters when orbitals overlap to form bonds.
+
+</details>
+
+---
+
+<a id="8-filling"></a>
+## 8. Filling the orbitals
+
+![8. Filling the orbitals](./assets/cards/c8.webp)
+
+<details><summary>📝 Text version (copy / search, clickable links)</summary>
+
+1. **Aufbau:** the lowest energy first. The smaller $n+l$ comes first. If equal, the smaller $n$.
+2. **Pauli:** no two electrons of an atom have the same four quantum numbers. So one orbital holds at most $2$ electrons, with opposite spins.
+3. **Hund:** in orbitals of equal energy, electrons first sit **alone**, with parallel spins.
+
+$$1s\ 2s\ 2p\ 3s\ 3p\ 4s\ 3d\ 4p\ 5s\ 4d\ 5p\ 6s\ 4f\ 5d\ 6p\ 7s$$
+
+**Two exceptions to learn now:**
+$$\mathrm{Cr:\ [Ar]\thinspace 3d^5\thinspace 4s^1 \qquad Cu:\ [Ar]\thinspace 3d^{10}\thinspace 4s^1}$$
+
+**Positive ions:** remove electrons from the **highest** $n$ first, so $4s$ goes before $3d$.
+$$\mathrm{Fe:\ [Ar]\thinspace 3d^6\thinspace 4s^2 \qquad Fe^{2+}:\ [Ar]\thinspace 3d^6 \qquad Fe^{3+}:\ [Ar]\thinspace 3d^5}$$
+
+> [!WARNING]
+> $4s$ is **filled** before $3d$, and also **emptied** before $3d$. Both are true. See the [Deep Dive](./04-deep-dive.md#8-4s-3d).
+
+> [!NOTE]
+> In hydrogen and other one-electron species the energy depends on $n$ only: $2s = 2p$ and $3s = 3p = 3d$. The $n+l$ rule is for atoms with many electrons.
+
+</details>
+
+---
+
+<a id="9-photoelectric"></a>
+## 9. Photoelectric effect: graphs and numbers
+
+![9. Photoelectric effect: graphs and numbers](./assets/cards/c9.webp)
+
+<details><summary>📝 Text version (copy / search, clickable links)</summary>
+
+**Stopping potential** $V_0$: the reverse voltage that stops even the fastest electrons.
+$$\boxed{eV_0 = K_{max} = h\nu-h\nu_0}$$
+
+| Graph | Shape | Reads out |
+|---|---|---|
+| $K_{max}$ against $\nu$ | straight line | slope $h$, meets the axis at $\nu_0$ |
+| $V_0$ against $\nu$ | straight line | slope $\dfrac he$ |
+| current against intensity | line through the origin | number of electrons ∝ number of photons |
+
+- Different metals give **parallel** lines. The slope is the same for all.
+- In eV the numbers are easy: $K_{max}$ in eV has the same number as $V_0$ in volt.
+
+**Number of photons per second** from a source of power $P$:
+$$\frac{P}{h\nu} = \frac{P\lambda}{hc}$$
+
+> [!WARNING]
+> $K_{max}$ is **not** proportional to $\nu$. Doubling $\nu$ **more than** doubles $K_{max}$, because $W_0$ is subtracted only once.
+
+</details>
+
+---
+
+<a id="10-bohr-advanced"></a>
+## 10. Bohr's atom in depth
+
+![10. Bohr's atom in depth](./assets/cards/c10.webp)
+
+<details><summary>📝 Text version (copy / search, clickable links)</summary>
+
+**Energies in an orbit:**
+$$\boxed{K = -E \qquad U = 2E}$$
+
+So a higher orbit has less kinetic energy, but more potential and more total energy.
+
+**How things depend on** $n$ **and** $Z$**:**
+
+| Quantity | Proportional to |
+|---|---|
+| radius | $\dfrac{n^2}Z$ |
+| speed | $\dfrac Zn$ |
+| time for one turn | $\dfrac{n^3}{Z^2}$ |
+| energy | $\dfrac{Z^2}{n^2}$ |
+| angular momentum | $n$ |
+
+**Standing waves.** Bohr's rule means that whole waves fit into the orbit:
+$$2\pi r_n = n\lambda$$
+
+**Same line, different ion.** If every $n$ is multiplied by $Z$, the wavelength stays the same. H: $2\to1$ equals $\mathrm{He^+}$: $4\to2$ equals $\mathrm{Li^{2+}}$: $6\to3$.
+
+> [!NOTE]
+> **Excitation by an electron beam:** a passing electron can give **part** of its energy. A photon must have **exactly** the energy of the jump, or enough to ionise the atom.
+
+</details>
+
+---
+
+<a id="11-graphs"></a>
+## 11. Reading the graphs of orbitals
+
+![11. Reading the graphs of orbitals](./assets/cards/c11.webp)
+
+<details><summary>📝 Text version (copy / search, clickable links)</summary>
+
+| Graph | At the nucleus, s orbital | Meaning |
+|---|---|---|
+| $\psi$ against $r$ | largest | can be negative |
+| $\psi^2$ against $r$ | largest | chance per unit **volume** |
+| $4\pi r^2\psi^2$ against $r$ | zero | chance in a thin **shell** at distance $r$ |
+
+**The shell graph (radial probability) is the most asked one:**
+
+- It touches the axis at every **radial node**.
+- Number of peaks $= n-l$. For $1s$ one, $2s$ two, $2p$ one, $3s$ three.
+- For $1s$ the peak is at $\dfrac{a_0}Z$, exactly Bohr's radius.
+- The outer peak of $2s$ is a little farther out than that of $2p$. But $2s$ also has a small **inner** peak close to the nucleus.
 
 > [!IMPORTANT]
-> Two reusable constants save time: $hc = 1240\ \mathrm{eV\,nm}$ (photon energy) and $\lambda = 12.27/\sqrt{V}\ \text{Å}$ (electron de Broglie wavelength from accelerating voltage). And for ions, **remove 4s before 3d** — the most-tested configuration subtlety.
+> That inner peak is called **penetration**. It is why $2s$ lies lower than $2p$ in atoms with many electrons. For one shell the order is $s<p<d<f$.
+
+> [!TIP]
+> For $l = 1, 2, 3$ the function $\psi$ is **zero** at the nucleus. Only s electrons touch it.
+
+</details>
+
+---
+
+<a id="12-exchange"></a>
+## 12. Exchange energy, exceptions and magnetism
+
+![12. Exchange energy, exceptions and magnetism](./assets/cards/c12.webp)
+
+<details><summary>📝 Text version (copy / search, clickable links)</summary>
+
+**Exchange energy.** Electrons with parallel spins in orbitals of equal energy can change places. Each such pair lowers the energy.
+$$\boxed{k\ \text{parallel electrons give}\ \frac{k(k-1)}2\ \text{exchange pairs}}$$
+
+| | Spin up | Spin down | Pairs |
+|---|---|---|---|
+| $\mathrm{3d^4}$ | $4$ | $0$ | $6$ |
+| $\mathrm{3d^5}$ | $5$ | $0$ | $10$ |
+| $\mathrm{3d^9}$ | $5$ | $4$ | $16$ |
+| $\mathrm{3d^{10}}$ | $5$ | $5$ | $20$ |
+
+This makes half-filled and filled subshells extra stable. It also explains Hund's rule.
+
+**Magnetism.** Unpaired electrons make a substance **paramagnetic** (pulled into a magnet). Without them it is **diamagnetic** (weakly pushed out). For $n$ unpaired electrons:
+$$\boxed{\mu = \sqrt{n(n+2)}\ \text{BM}}$$
+
+| $n$ | $1$ | $2$ | $3$ | $4$ | $5$ |
+|---|---|---|---|---|---|
+| $\mu$ | $1.73$ | $2.83$ | $3.87$ | $4.90$ | $5.92$ |
+
+> [!TIP]
+> Quick check: $\mu$ is a little less than $n+1$.
+
+> [!NOTE]
+> More exceptions: Mo, Ag and Au follow Cr and Cu. Pd is $\mathrm{[Kr]\thinspace 4d^{10}}$ with an empty $5s$. But W is $\mathrm{5d^4\thinspace 6s^2}$: the rule is not perfect.
+
+</details>
+
+---
+
+<a id="13-go-deeper"></a>
+## 13. 🔭 Go deeper: which problem trains which idea
+
+| Idea | Start here | Then this | Go deeper |
+|---|---|---|---|
+| Counting particles | [B1](./02-solved-numericals.md#b1) | [M14](./02-solved-numericals.md#m14) | [P26](./03-practice.md#p26) |
+| Photons | [B2](./02-solved-numericals.md#b2), [P2](./03-practice.md#p2) | [M12](./02-solved-numericals.md#m12), [P43](./03-practice.md#p43) | [A12](./02-solved-numericals.md#a12) |
+| Photoelectric effect | [B15](./02-solved-numericals.md#b15) | [M1](./02-solved-numericals.md#m1) | [A1](./02-solved-numericals.md#a1), [A2](./02-solved-numericals.md#a2) |
+| Bohr energies and radii | [B4](./02-solved-numericals.md#b4), [B5](./02-solved-numericals.md#b5) | [M6](./02-solved-numericals.md#m6), [M11](./02-solved-numericals.md#m11) | [A3](./02-solved-numericals.md#a3), [A5](./02-solved-numericals.md#a5) |
+| Spectral lines | [B7](./02-solved-numericals.md#b7), [B8](./02-solved-numericals.md#b8) | [M2](./02-solved-numericals.md#m2), [M3](./02-solved-numericals.md#m3) | [A4](./02-solved-numericals.md#a4), [A15](./02-solved-numericals.md#a15) |
+| Matter waves | [B9](./02-solved-numericals.md#b9) | [M4](./02-solved-numericals.md#m4), [M7](./02-solved-numericals.md#m7) | [A13](./02-solved-numericals.md#a13), [P44](./03-practice.md#p44) |
+| Uncertainty | [B10](./02-solved-numericals.md#b10) | [M15](./02-solved-numericals.md#m15) | [P22](./03-practice.md#p22) |
+| Quantum numbers | [B11](./02-solved-numericals.md#b11), [B12](./02-solved-numericals.md#b12) | [M8](./02-solved-numericals.md#m8) | [A10](./02-solved-numericals.md#a10), [P24](./03-practice.md#p24) |
+| Nodes and graphs | [B13](./02-solved-numericals.md#b13) | [A6](./02-solved-numericals.md#a6), [A7](./02-solved-numericals.md#a7) | [A8](./02-solved-numericals.md#a8), [P35](./03-practice.md#p35) |
+| Configurations | [B14](./02-solved-numericals.md#b14) | [M10](./02-solved-numericals.md#m10), [M13](./02-solved-numericals.md#m13) | [A9](./02-solved-numericals.md#a9), [P40](./03-practice.md#p40) |
+| Magnetic moment | [P23](./03-practice.md#p23) | [M9](./02-solved-numericals.md#m9) | [P41](./03-practice.md#p41) |
+| Light from the stars | [P34](./03-practice.md#p34) | [P42](./03-practice.md#p42) | [A14](./02-solved-numericals.md#a14) |
 
 ---
 
 ## ✅ One-line summary
 
-> Atoms have a dense nucleus ($Z$ protons) with electrons in **quantised** energy levels. Bohr gives
-> $E_n = -13.6\,Z^2/n^2$ eV, $r_n = 0.529\,n^2/Z$ Å for one-electron species; light and matter are
-> **dual** ($E = h\nu$, $\lambda = h/mv$), and position/momentum obey $\Delta x\,\Delta p \ge h/4\pi$. The
-> quantum model labels electrons by $(n,l,m_l,m_s)$; configurations follow **Aufbau, Pauli, Hund**, with
-> half/fully-filled stability giving the Cr/Cu exceptions.
+![The whole chapter in one box](./assets/cards/c14.webp)
+
+> Light comes in photons: $E = \dfrac{1240}{\lambda}$ eV. One-electron atoms have $E_n = -13.6\dfrac{Z^2}{n^2}$ eV and $r_n = 0.529\dfrac{n^2}Z$ Å, and every spectral line is a jump. Electrons are also waves, $\lambda = \dfrac h{mv}$, so they live in orbitals, named by $n$, $l$, $m_l$. Fill by Aufbau, Pauli and Hund. Remove $4s$ before $3d$.
 
 **Next:** [Solved Numericals →](./02-solved-numericals.md)
