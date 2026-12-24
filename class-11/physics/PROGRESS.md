@@ -11,9 +11,9 @@ by copying [`/templates/TOPIC_TEMPLATE/`](../../templates/TOPIC_TEMPLATE/).
 | 03 | [Laws of Motion](./03-laws-of-motion/) | ✅ built · ⭐ new standard |
 | 04 | [Work, Energy & Power](./04-work-energy-power/) | ✅ built · ⭐ new standard |
 | 05 | [System of Particles & Rotational Motion](./05-rotational-motion/) | ✅ built · ⭐ new standard |
-| 06 | Gravitation | ⬜ planned |
-| 07 | Mechanical Properties of Solids | ⬜ planned |
-| 08 | Mechanical Properties of Fluids | ⬜ planned |
+| 06 | [Gravitation](./06-gravitation/) | ✅ built · ⭐ new standard |
+| 07 | [Mechanical Properties of Solids](./07-mechanical-properties-of-solids/) | ✅ built · ⭐ new standard |
+| 08 | [Mechanical Properties of Fluids](./08-mechanical-properties-of-fluids/) | ✅ built · ⭐ new standard |
 | 09 | Thermal Properties of Matter | ⬜ planned |
 | 10 | Thermodynamics | ⬜ planned |
 | 11 | [Kinetic Theory of Gases](./11-Kinetic-Theory-of-Gases/) | ✅ built · ⭐ new standard |
@@ -63,6 +63,27 @@ hinge force, collisions with rods, toppling and ladders, with a **Go deeper** ma
 shown as handwritten-style colour cards with a text version under each card, plus printable PDFs in `assets/`. Coaching notes are
 linked from `notes/README.md` (Google Drive), together with a list of **mistakes found in the coaching sheets**. Own handwritten
 pages go in `notes/my-pages/`.
+
+### 06 — Gravitation ✅ (built 2026-12-24, new standard)
+Same standard as the other chapters. Concepts (15 sections: 10 core + 4 Advanced + a **Go deeper** map:
+from Newton's law and the shell theorem to satellites and Kepler's laws, then ellipses, double stars, tunnels and rings) · **45 solved** (15/15/15) · **45 practice** (15/15/15, hints + solutions) ·
+deep dive (10 sections, including how astronomers use this chapter) · one-page printable formula sheet. Answers were checked with
+a program. All shown as handwritten-style colour cards with a text version under each card, plus printable PDFs in `assets/`. Source
+notes are linked from `notes/README.md` (Google Drive). Own handwritten pages go in `notes/my-pages/`.
+
+### 07 — Mechanical Properties of Solids ✅ (built 2026-12-24, new standard)
+Same standard as the other chapters. Concepts (15 sections: 10 core + 4 Advanced + a **Go deeper** map:
+from stress and strain to the elastic constants, energy and breaking, then own weight, rotation, heat stress and wires together) · **45 solved** (15/15/15) · **45 practice** (15/15/15, hints + solutions) ·
+deep dive (10 sections, including how astronomers use this chapter) · one-page printable formula sheet. Answers were checked with
+a program. All shown as handwritten-style colour cards with a text version under each card, plus printable PDFs in `assets/`. Source
+notes are linked from `notes/README.md` (Google Drive). Own handwritten pages go in `notes/my-pages/`.
+
+### 08 — Mechanical Properties of Fluids ✅ (built 2026-12-24, new standard)
+Same standard as the other chapters. Concepts (18 sections: 13 core + 4 Advanced + a **Go deeper** map:
+from pressure and floating over Bernoulli and viscosity to surface tension, then moving vessels, forces of jets, emptying tanks and joining drops) · **45 solved** (15/15/15) · **45 practice** (15/15/15, hints + solutions) ·
+deep dive (10 sections, including how astronomers use this chapter) · one-page printable formula sheet. Answers were checked with
+a program. All shown as handwritten-style colour cards with a text version under each card, plus printable PDFs in `assets/`. Source
+notes are linked from `notes/README.md` (Google Drive). Own handwritten pages go in `notes/my-pages/`.
 
 ### 11 — Kinetic Theory of Gases ✅ (reworked 2026-12-24, new standard)
 Same standard as Chapters 01 to 05. Concepts (13 sections: 8 core, from the gas laws to mixtures, + Advanced on the speed
