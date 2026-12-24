@@ -4,6 +4,8 @@
 > **Prerequisites:** [Structure of Atom](../02-structure-of-atom/01-concepts.md) and [Periodicity](../03-classification-periodicity/01-concepts.md)
 > **JEE weightage:** Very high. Shape, hybridisation and molecular orbitals are asked every year, and all of inorganic and organic chemistry needs them.
 
+> 🌱 **New to this chapter? Start with [Learn It Step by Step](./00-learn.md).** This page is for revision.
+
 > 🖨️ **Print it in colour:** [concepts.pdf](./assets/concepts.pdf)
 
 ## 📑 Index
