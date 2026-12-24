@@ -13,7 +13,7 @@ Chapters are tagged **Physical / Organic / Inorganic**, since that is how JEE ch
 | 03 | [Classification of Elements & Periodicity](./03-classification-periodicity/) | Inorganic | ✅ built |
 | 04 | [Chemical Bonding & Molecular Structure](./04-chemical-bonding/) | Inorganic | ✅ built |
 | 05 | [Thermodynamics (chemical)](./05-thermodynamics/) | Physical | ✅ built · ⭐ new standard |
-| 06 | [Equilibrium (Chemical Equilibrium)](./06-chemical-equilibrium/) | Physical | ✅ built (chemical) |
+| 06 | [Equilibrium (Chemical Equilibrium)](./06-chemical-equilibrium/) | Physical | ✅ built · ⭐ new standard (chemical) |
 | 07 | Redox Reactions | Physical | ⬜ planned |
 | 08 | [Organic Chemistry — Basic Principles (GOC)](./08-organic-basic-principles/) | Organic | ✅ built |
 | 09 | Hydrocarbons | Organic | ⬜ planned |
@@ -70,16 +70,19 @@ printable formula sheet. All shown as handwritten-style colour cards with a text
 `assets/`. Coaching notes are linked from `notes/README.md` (Google Drive), together with a list of **mistakes found in the coaching
 sheets**. Own handwritten pages go in `notes/my-pages/`.
 
-### 06 — Equilibrium (Chemical Equilibrium half) ✅
-Concepts (8 sections: dynamic equilibrium, Kc, Kp = Kc(RT)^Δn, properties of K, Q vs K,
-degree of dissociation, Le Chatelier, homo/heterogeneous — LaTeX + 3 SVGs: concept map,
-dynamic-equilibrium graph, Le Chatelier) · 35 solved numericals (10/15/10, with strategy steps,
-ICE tables, vapour-density method) · 35 practice problems (approach-hints + collapsible solutions) ·
-deep-dive (ΔG°–K link, ICE mastery, square-root trick, pressure/volume/inert-gas, exam traps) ·
-formula recap · notes entry point (`notes/notes.md`) · "JEE Questions by Me" log.
+### 06 — Equilibrium (Chemical Equilibrium half) ✅ (reworked 2026-12-24, new standard)
+Same standard as Chapters 01, 02 and 05. Concepts (13 sections: 8 core, from dynamic equilibrium to Le Chatelier, + Advanced on
+solids, inert gas and volume, Gibbs energy and temperature, vapour density and simultaneous equilibria, with a **Go deeper** map) ·
+**45 solved** (15/15/15) · **45 practice** (15/15/15, hints + solutions) · deep dive (10 sections, including stars and planets) ·
+one-page printable formula sheet. All shown as handwritten-style colour cards with a text version under each card, plus printable
+PDFs in `assets/`. Coaching notes are linked from `notes/README.md` (Google Drive), together with a list of **mistakes found in the
+coaching sheets**. Own handwritten pages go in `notes/my-pages/`.
 
 > **Note:** The JEE "Equilibrium" chapter also covers *ionic equilibrium* (acids/bases, pH, buffers,
 > solubility product). That half is a separate planned topic and can live as `06-ionic-equilibrium/`.
+
+---
+
 
 ---
 

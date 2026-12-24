@@ -1,531 +1,1118 @@
 # Chemical Equilibrium — Practice Range
 
-> **35 problems to solve yourself**, split **Basic (10) · Medium (15) · Advanced (10)**.
-> Each problem comes with a **💡 Approach hint** (*how to think about it* — reveal only if
-> stuck) and a **collapsible answer** so you can check without spoiling the next one.
-> Work with pen and paper first; peek at the hint only after a genuine attempt.
+> **45 problems to solve yourself**: 🟢 Basic (P1–P15) · 🟡 Medium (P16–P30, JEE Main level) · 🔴 Advanced (P31–P45, JEE Advanced pattern).
+> Use pen and paper. Open the hint only after an honest try.
+> **Print it in colour:** [practice.pdf](./assets/practice.pdf) (questions first, then hints, then solutions)
 
-<!-- RENDERING: inside math use \cdot (not ·), \rightleftharpoons for equilibrium, \Delta n. R = 0.0821 L atm/mol/K. -->
+> **Convention:** $R = 0.0821$ L atm/(mol K) $= 0.0831$ L bar/(mol K) $= 8.314$ J/(mol K). Gases are ideal. $K$ is given with its usual exam unit.
+
+Related: [Concepts](./01-concepts.md) · [Solved Numericals](./02-solved-numericals.md) · [Formula Sheet](./05-formula-recap.md)
 
 ---
 
 ## 📑 Index
 
-- [Basic (P1–P10)](#basic)
-- [Medium (P11–P25)](#medium)
-- [Advanced (P26–P35)](#advanced)
-- [How to log your attempts](#log)
+**🟢 Basic** — [P1](#p1) With pressures · [P2](#p2) Hydrogen iodide · [P3](#p3) The reverse reaction · [P4](#p4) For one HI · [P5](#p5) Equal constants · [P6](#p6) A very small constant · [P7](#p7) Direction · [P8](#p8) Ice and pressure · [P9](#p9) Brown gas in hot water · [P10](#p10) Taking product away · [P11](#p11) Moles of product · [P12](#p12) Backward rate constant · [P13](#p13) Still moving? · [P14](#p14) What changes K? · [P15](#p15) Soda bottle
 
-Related: [Concepts](./01-concepts.md) · [Solved Numericals](./02-solved-numericals.md) · [Formula Recap](./05-formula-recap.md)
+**🟡 Medium (JEE Main level)** — [P16](#p16) Equal starting amounts · [P17](#p17) Nitrosyl chloride · [P18](#p18) Turning the brown gas round · [P19](#p19) A quadratic · [P20](#p20) Vapour density of phosphorus pentachloride · [P21](#p21) Total pressure from the constant · [P22](#p22) Three molecules of gas · [P23](#p23) Hot carbon · [P24](#p24) Gibbs energy from K · [P25](#p25) Heating an exothermic reaction · [P26](#p26) Ammonia vessel · [P27](#p27) Lower pressure for the oxide · [P28](#p28) Sulphur trioxide · [P29](#p29) Ester · [P30](#p30) Too little solid
+
+**🔴 Advanced (JEE Advanced pattern)** — [P31](#p31) Two solids again · [P32](#p32) Small degree of dissociation · [P33](#p33) Two types compared · [P34](#p34) What changes the number? · [P35](#p35) Matching: which way? · [P36](#p36) At half the pressure · [P37](#p37) Squeezing the brown gas · [P38](#p38) Slope of a graph · [P39](#p39) Where ammonia is even · [P40](#p40) Atoms in thin gas · [P41](#p41) Ozone · [P42](#p42) Unequal amounts · [P43](#p43) Iron from its oxide · [P44](#p44) Poison gas · [P45](#p45) Breaking ammonia
+
+[How to log your attempts](#log)
 
 ---
 
 <a id="basic"></a>
-## 🟢 Basic (P1–P10)
+## 🟢 Basic
 
-**P1.** Write $K_c$ for $2\text{SO}_2(g) + \text{O}_2(g) \rightleftharpoons 2\text{SO}_3(g)$.
+<a id="p1"></a>
+### P1 · With pressures
 
-<details><summary>💡 Approach hint</summary>
+![P1 With pressures](./assets/cards/p1.webp)
 
-Products over reactants, each concentration raised to its coefficient.
+<details><summary>💡 Hint</summary>
+
+Coefficients become powers.
 </details>
 
-<details><summary>✅ Answer</summary>
+<details><summary>✅ Solution</summary>
 
-$K_c = \dfrac{[\text{SO}_3]^2}{[\text{SO}_2]^2[\text{O}_2]}$
+![P1 solution](./assets/cards/p1-solution.webp)
 </details>
 
----
+<details><summary>📝 Text version (question and solution)</summary>
 
-**P2.** Find $\Delta n$ for $\text{PCl}_5 \rightleftharpoons \text{PCl}_3 + \text{Cl}_2$.
+**Question.** Write $K_p$ for $\mathrm{2SO_2(g)+O_2(g)\rightleftharpoons2SO_3(g)}$. What is its unit in bar?
 
-<details><summary>💡 Approach hint</summary>
-
-Gas moles of products minus gas moles of reactants.
-</details>
-
-<details><summary>✅ Answer</summary>
-
-$\Delta n = 2 - 1 = +1$.
+**Solution.** $\dfrac{p(\mathrm{SO_3})^2}{p(\mathrm{SO_2})^2\thinspace p(\mathrm{O_2})}$, unit $\mathbf{bar^{-1}}$
 </details>
 
 ---
 
-**P3.** For $\text{H}_2 + \text{I}_2 \rightleftharpoons 2\text{HI}$, equilibrium concentrations are $[\text{H}_2]=0.5$, $[\text{I}_2]=0.5$, $[\text{HI}]=2.0$. Find $K_c$.
+<a id="p2"></a>
+### P2 · Hydrogen iodide
 
-<details><summary>💡 Approach hint</summary>
+![P2 Hydrogen iodide](./assets/cards/p2.webp)
 
-Plug directly into $K_c = [\text{HI}]^2/([\text{H}_2][\text{I}_2])$.
+<details><summary>💡 Hint</summary>
+
+Square the top.
 </details>
 
-<details><summary>✅ Answer</summary>
+<details><summary>✅ Solution</summary>
 
-$K_c = \dfrac{2^2}{0.5\times0.5} = \dfrac{4}{0.25} = \mathbf{16}$.
+![P2 solution](./assets/cards/p2-solution.webp)
 </details>
 
----
+<details><summary>📝 Text version (question and solution)</summary>
 
-**P4.** A forward reaction has $K = 25$. What is $K$ for the reverse?
+**Question.** At equilibrium $[\mathrm{H_2}]=[\mathrm{I_2}]=0.010$ M and [HI] $=0.080$ M. Find $K_c$ for $\mathrm{H_2+I_2\rightleftharpoons2HI}$.
 
-<details><summary>💡 Approach hint</summary>
-
-Reverse → invert.
-</details>
-
-<details><summary>✅ Answer</summary>
-
-$K' = 1/25 = \mathbf{0.04}$.
+**Solution.** $\dfrac{0.0064}{0.0001}=\mathbf{64}$
 </details>
 
 ---
 
-**P5.** For which does $K_p = K_c$: (a) $2\text{NO} + \text{O}_2 \rightleftharpoons 2\text{NO}_2$, (b) $\text{H}_2 + \text{Cl}_2 \rightleftharpoons 2\text{HCl}$?
+<a id="p3"></a>
+### P3 · The reverse reaction
 
-<details><summary>💡 Approach hint</summary>
+![P3 The reverse reaction](./assets/cards/p3.webp)
 
-$K_p = K_c$ requires $\Delta n = 0$.
+<details><summary>💡 Hint</summary>
+
+$\dfrac1K$.
 </details>
 
-<details><summary>✅ Answer</summary>
+<details><summary>✅ Solution</summary>
 
-(a) $\Delta n = 2-3 = -1$; (b) $\Delta n = 2-2 = 0$ → **(b)**.
+![P3 solution](./assets/cards/p3-solution.webp)
 </details>
 
----
+<details><summary>📝 Text version (question and solution)</summary>
 
-**P6.** State the units of $K_c$ for $\text{N}_2 + 3\text{H}_2 \rightleftharpoons 2\text{NH}_3$.
+**Question.** Find $K_c$ for $\mathrm{2HI\rightleftharpoons H_2+I_2}$ with the data of P2.
 
-<details><summary>💡 Approach hint</summary>
-
-Units are $(\text{mol/L})^{\Delta n}$.
-</details>
-
-<details><summary>✅ Answer</summary>
-
-$\Delta n = 2-4 = -2$, so units $= (\text{mol/L})^{-2} = \mathbf{L^2\,mol^{-2}}$.
+**Solution.** $\mathbf{0.0156}$
 </details>
 
 ---
 
-**P7.** $K = 12$ and currently $Q = 30$. Which direction?
+<a id="p4"></a>
+### P4 · For one HI
 
-<details><summary>💡 Approach hint</summary>
+![P4 For one HI](./assets/cards/p4.webp)
 
-Compare $Q$ to $K$.
+<details><summary>💡 Hint</summary>
+
+Power one half.
 </details>
 
-<details><summary>✅ Answer</summary>
+<details><summary>✅ Solution</summary>
 
-$Q > K$ → shifts **backward (←)**.
+![P4 solution](./assets/cards/p4-solution.webp)
 </details>
 
----
+<details><summary>📝 Text version (question and solution)</summary>
 
-**P8.** Write $K_p$ for $\text{C}(s) + \text{CO}_2(g) \rightleftharpoons 2\text{CO}(g)$.
+**Question.** Find $K_c$ for $\mathrm{\frac12H_2+\frac12I_2\rightleftharpoons HI}$ with the data of P2.
 
-<details><summary>💡 Approach hint</summary>
-
-Leave out pure solid carbon.
-</details>
-
-<details><summary>✅ Answer</summary>
-
-$K_p = \dfrac{(p_{\text{CO}})^2}{p_{\text{CO}_2}}$.
+**Solution.** $\mathbf{8}$
 </details>
 
 ---
 
-**P9.** For $A \rightleftharpoons B$, $K = 7$. Find $K$ for $3A \rightleftharpoons 3B$.
+<a id="p5"></a>
+### P5 · Equal constants
 
-<details><summary>💡 Approach hint</summary>
+![P5 Equal constants](./assets/cards/p5.webp)
 
-Coefficients ×3 → $K^3$.
+<details><summary>💡 Hint</summary>
+
+$\Delta n_g=0$. A solid does not count.
 </details>
 
-<details><summary>✅ Answer</summary>
+<details><summary>✅ Solution</summary>
 
-$K' = 7^3 = \mathbf{343}$.
+![P5 solution](./assets/cards/p5-solution.webp)
+</details>
+
+<details><summary>📝 Text version (question and solution)</summary>
+
+**Question.** For which is $K_p=K_c$? (i) $\mathrm{N_2+O_2\rightleftharpoons2NO}$ (ii) $\mathrm{2CO+O_2\rightleftharpoons2CO_2}$ (iii) $\mathrm{C(s)+H_2O(g)\rightleftharpoons CO(g)+H_2(g)}$. In (i) and (ii) all are gases.
+
+**Solution.** Only **(i)**. In (iii) $\Delta n_g=1$.
 </details>
 
 ---
 
-**P10.** For an exothermic reaction, does $K$ increase or decrease as temperature rises?
+<a id="p6"></a>
+### P6 · A very small constant
 
-<details><summary>💡 Approach hint</summary>
+![P6 A very small constant](./assets/cards/p6.webp)
 
-Heat is a product; adding heat pushes an exothermic reaction backward.
+<details><summary>💡 Hint</summary>
+
+Compare top and bottom of the fraction.
 </details>
 
-<details><summary>✅ Answer</summary>
+<details><summary>✅ Solution</summary>
 
-$K$ **decreases** as $T$ rises (equilibrium shifts backward).
+![P6 solution](./assets/cards/p6-solution.webp)
+</details>
+
+<details><summary>📝 Text version (question and solution)</summary>
+
+**Question.** For a reaction $K=10^{-30}$. What does it tell you about the mixture at equilibrium? Does it tell you the speed?
+
+**Solution.** Almost only **reactants**. It says **nothing** about speed.
+</details>
+
+---
+
+<a id="p7"></a>
+### P7 · Direction
+
+![P7 Direction](./assets/cards/p7.webp)
+
+<details><summary>💡 Hint</summary>
+
+$Q$ must fall.
+</details>
+
+<details><summary>✅ Solution</summary>
+
+![P7 solution](./assets/cards/p7-solution.webp)
+</details>
+
+<details><summary>📝 Text version (question and solution)</summary>
+
+**Question.** A reaction has $K=50$. At some moment $Q=100$. Which way does it go?
+
+**Solution.** **Backward**
+</details>
+
+---
+
+<a id="p8"></a>
+### P8 · Ice and pressure
+
+![P8 Ice and pressure](./assets/cards/p8.webp)
+
+<details><summary>💡 Hint</summary>
+
+Ice needs more space than water.
+</details>
+
+<details><summary>✅ Solution</summary>
+
+![P8 solution](./assets/cards/p8-solution.webp)
+</details>
+
+<details><summary>📝 Text version (question and solution)</summary>
+
+**Question.** Ice and water are in equilibrium at $0$ °C. The pressure is increased. What happens?
+
+**Solution.** Ice **melts**: the melting point falls a little
+</details>
+
+---
+
+<a id="p9"></a>
+### P9 · Brown gas in hot water
+
+![P9 Brown gas in hot water](./assets/cards/p9.webp)
+
+<details><summary>💡 Hint</summary>
+
+Heat favours the endothermic direction.
+</details>
+
+<details><summary>✅ Solution</summary>
+
+![P9 solution](./assets/cards/p9-solution.webp)
+</details>
+
+<details><summary>📝 Text version (question and solution)</summary>
+
+**Question.** A closed tube with $\mathrm{N_2O_4}$ (colourless) and $\mathrm{NO_2}$ (brown) is put into hot water. $\mathrm{N_2O_4\rightleftharpoons2NO_2}$ needs heat. What do you see?
+
+**Solution.** The colour becomes **darker brown**
+</details>
+
+---
+
+<a id="p10"></a>
+### P10 · Taking product away
+
+![P10 Taking product away](./assets/cards/p10.webp)
+
+<details><summary>💡 Hint</summary>
+
+What happens to the $\mathrm{CO_2}$?
+</details>
+
+<details><summary>✅ Solution</summary>
+
+![P10 solution](./assets/cards/p10-solution.webp)
+</details>
+
+<details><summary>📝 Text version (question and solution)</summary>
+
+**Question.** Why does limestone break up completely in an open kiln?
+
+**Solution.** $\mathrm{CO_2}$ escapes, so $Q$ always stays **below** $K$
+</details>
+
+---
+
+<a id="p11"></a>
+### P11 · Moles of product
+
+![P11 Moles of product](./assets/cards/p11.webp)
+
+<details><summary>💡 Hint</summary>
+
+$2$ HI for one $\mathrm{I_2}$.
+</details>
+
+<details><summary>✅ Solution</summary>
+
+![P11 solution](./assets/cards/p11-solution.webp)
+</details>
+
+<details><summary>📝 Text version (question and solution)</summary>
+
+**Question.** $4.0$ mol HI is heated. At equilibrium there is $0.40$ mol $\mathrm{I_2}$. Find $\alpha$.
+
+**Solution.** $\dfrac{0.80}{4.0}=\mathbf{0.20}$
+</details>
+
+---
+
+<a id="p12"></a>
+### P12 · Backward rate constant
+
+![P12 Backward rate constant](./assets/cards/p12.webp)
+
+<details><summary>💡 Hint</summary>
+
+$K=\dfrac{k_f}{k_b}$.
+</details>
+
+<details><summary>✅ Solution</summary>
+
+![P12 solution](./assets/cards/p12-solution.webp)
+</details>
+
+<details><summary>📝 Text version (question and solution)</summary>
+
+**Question.** $K=100$ and $k_f=0.20\ \mathrm{s^{-1}}$ for A ⇌ B. Find $k_b$.
+
+**Solution.** $\mathbf{2.0\times10^{-3}\ s^{-1}}$
+</details>
+
+---
+
+<a id="p13"></a>
+### P13 · Still moving?
+
+![P13 Still moving?](./assets/cards/p13.webp)
+
+<details><summary>💡 Hint</summary>
+
+Think of a shop where as many people enter as leave.
+</details>
+
+<details><summary>✅ Solution</summary>
+
+![P13 solution](./assets/cards/p13-solution.webp)
+</details>
+
+<details><summary>📝 Text version (question and solution)</summary>
+
+**Question.** At equilibrium the concentrations are constant. Has the reaction stopped?
+
+**Solution.** **No**. Both directions go on at the same rate.
+</details>
+
+---
+
+<a id="p14"></a>
+### P14 · What changes K?
+
+![P14 What changes K?](./assets/cards/p14.webp)
+
+<details><summary>💡 Hint</summary>
+
+Only one.
+</details>
+
+<details><summary>✅ Solution</summary>
+
+![P14 solution](./assets/cards/p14-solution.webp)
+</details>
+
+<details><summary>📝 Text version (question and solution)</summary>
+
+**Question.** Which of these changes the value of $K$ for a given equation: pressure, catalyst, temperature, more reactant?
+
+**Solution.** **Temperature**
+</details>
+
+---
+
+<a id="p15"></a>
+### P15 · Soda bottle
+
+![P15 Soda bottle](./assets/cards/p15.webp)
+
+<details><summary>💡 Hint</summary>
+
+$\mathrm{CO_2(g)}$ ⇌ $\mathrm{CO_2}$ dissolved.
+</details>
+
+<details><summary>✅ Solution</summary>
+
+![P15 solution](./assets/cards/p15-solution.webp)
+</details>
+
+<details><summary>📝 Text version (question and solution)</summary>
+
+**Question.** Why does a soda bottle give off bubbles when you open it?
+
+**Solution.** The pressure of $\mathrm{CO_2}$ falls, so the dissolved gas **leaves** (Henry's law)
 </details>
 
 ---
 
 <a id="medium"></a>
-## 🟡 Medium (P11–P25)
+## 🟡 Medium (JEE Main level)
 
-**P11.** 2 mol $\text{H}_2$ + 2 mol $\text{I}_2$ in a 1 L flask; at equilibrium 1.5 mol $\text{H}_2$ remains. Find $K_c$ for $\text{H}_2 + \text{I}_2 \rightleftharpoons 2\text{HI}$.
+<a id="p16"></a>
+### P16 · Equal starting amounts
 
-<details><summary>💡 Approach hint</summary>
+![P16 Equal starting amounts](./assets/cards/p16.webp)
 
-Change in $\text{H}_2$ = $2 - 1.5 = 0.5$; HI formed = $2\times0.5$. Build the ICE table (1 L → moles are concentrations).
+<details><summary>💡 Hint</summary>
+
+Take the square root.
 </details>
 
-<details><summary>✅ Answer</summary>
+<details><summary>✅ Solution</summary>
 
-Eqm: $[\text{H}_2]=[\text{I}_2]=1.5$, $[\text{HI}]=1.0$. $K_c = \dfrac{1^2}{1.5\times1.5} = \dfrac{1}{2.25} = \mathbf{0.44}$.
+![P16 solution](./assets/cards/p16-solution.webp)
 </details>
 
----
+<details><summary>📝 Text version (question and solution)</summary>
 
-**P12.** For $\text{N}_2\text{O}_4 \rightleftharpoons 2\text{NO}_2$, $K_c = 0.25$ mol/L at 350 K. Find $K_p$.
+**Question.** $1$ mol A and $1$ mol B in $1$ L: A + B ⇌ C + D with $K=9$. Find [C].
 
-<details><summary>💡 Approach hint</summary>
-
-$K_p = K_c(RT)^{\Delta n}$, $\Delta n = +1$.
-</details>
-
-<details><summary>✅ Answer</summary>
-
-$K_p = 0.25 \times 0.0821 \times 350 = 0.25 \times 28.7 = \mathbf{7.18\ atm}$.
+**Solution.** $\dfrac x{1-x}=3$: $\mathbf{0.75\ M}$
 </details>
 
 ---
 
-**P13.** $\text{PCl}_5 \rightleftharpoons \text{PCl}_3 + \text{Cl}_2$ with $\alpha = 0.4$ at total pressure 3 atm. Find $K_p$.
+<a id="p17"></a>
+### P17 · Nitrosyl chloride
 
-<details><summary>💡 Approach hint</summary>
+![P17 Nitrosyl chloride](./assets/cards/p17.webp)
 
-Use $K_p = \dfrac{\alpha^2}{1-\alpha^2}P$ ($A \to B + C$ case).
+<details><summary>💡 Hint</summary>
+
+$\Delta n_g=1$, $R=0.0831$.
 </details>
 
-<details><summary>✅ Answer</summary>
+<details><summary>✅ Solution</summary>
 
-$K_p = \dfrac{0.16}{1-0.16}\times 3 = \dfrac{0.16}{0.84}\times 3 = \mathbf{0.571\ atm}$.
+![P17 solution](./assets/cards/p17-solution.webp)
 </details>
 
----
+<details><summary>📝 Text version (question and solution)</summary>
 
-**P14.** For $A \rightleftharpoons B$, $K_c = 9$, start $[A]=1$, $[B]=0$. Find equilibrium concentrations.
+**Question.** $\mathrm{2NOCl(g)\rightleftharpoons2NO(g)+Cl_2(g)}$ has $K_c=3.75\times10^{-6}$ M at $1069$ K. Find $K_p$ in bar.
 
-<details><summary>💡 Approach hint</summary>
-
-$K_c = x/(1-x)$; solve the linear equation.
-</details>
-
-<details><summary>✅ Answer</summary>
-
-$x/(1-x)=9 \Rightarrow x = 0.9$. $[A]=0.1$, $[B]=0.9$.
+**Solution.** $\mathbf{3.3\times10^{-4}}$ bar
 </details>
 
 ---
 
-**P15.** $\text{N}_2\text{O}_4 \rightleftharpoons 2\text{NO}_2$, 1 mol $\text{N}_2\text{O}_4$ at 1 atm, 50% dissociated. Find $K_p$.
+<a id="p18"></a>
+### P18 · Turning the brown gas round
 
-<details><summary>💡 Approach hint</summary>
+![P18 Turning the brown gas round](./assets/cards/p18.webp)
 
-$A \to 2B$ case: $K_p = \dfrac{4\alpha^2}{1-\alpha^2}P$, with $\alpha=0.5$.
+<details><summary>💡 Hint</summary>
+
+Reverse and halve.
 </details>
 
-<details><summary>✅ Answer</summary>
+<details><summary>✅ Solution</summary>
 
-$K_p = \dfrac{4(0.25)}{1-0.25}\times1 = \dfrac{1}{0.75} = \mathbf{1.33\ atm}$.
+![P18 solution](./assets/cards/p18-solution.webp)
 </details>
 
----
+<details><summary>📝 Text version (question and solution)</summary>
 
-**P16.** Given $A \rightleftharpoons B$ ($K_1=4$) and $B \rightleftharpoons C$ ($K_2=0.5$), find $K$ for $A \rightleftharpoons C$.
+**Question.** $\mathrm{N_2O_4\rightleftharpoons2NO_2}$ has $K=0.14$. Find $K$ for $\mathrm{NO_2\rightleftharpoons\frac12N_2O_4}$.
 
-<details><summary>💡 Approach hint</summary>
-
-Adding reactions multiplies constants.
-</details>
-
-<details><summary>✅ Answer</summary>
-
-$K = 4 \times 0.5 = \mathbf{2}$.
+**Solution.** $\sqrt{\dfrac1{0.14}}=\mathbf{2.7}$
 </details>
 
 ---
 
-**P17.** At equilibrium a 4 L vessel holds 2 mol $\text{SO}_2$, 2 mol $\text{O}_2$, 4 mol $\text{SO}_3$. Find $K_c$ for $2\text{SO}_2 + \text{O}_2 \rightleftharpoons 2\text{SO}_3$.
+<a id="p19"></a>
+### P19 · A quadratic
 
-<details><summary>💡 Approach hint</summary>
+![P19 A quadratic](./assets/cards/p19.webp)
 
-Divide every mole figure by $V=4$ first.
+<details><summary>💡 Hint</summary>
+
+$\dfrac{4x^2}{0.10-x}=K_c$.
 </details>
 
-<details><summary>✅ Answer</summary>
+<details><summary>✅ Solution</summary>
 
-$[\text{SO}_2]=0.5$, $[\text{O}_2]=0.5$, $[\text{SO}_3]=1.0$. $K_c = \dfrac{1^2}{0.5^2\times0.5} = \dfrac{1}{0.125} = \mathbf{8\ L\,mol^{-1}}$.
+![P19 solution](./assets/cards/p19-solution.webp)
 </details>
 
----
+<details><summary>📝 Text version (question and solution)</summary>
 
-**P18.** $\text{N}_2\text{O}_4 \rightleftharpoons 2\text{NO}_2$ at 1 atm, $K_p = 0.667$ atm. Find $\alpha$.
+**Question.** $0.10$ M $\mathrm{N_2O_4}$ breaks up with $K_c=4.6\times10^{-3}$ M. Find $\alpha$.
 
-<details><summary>💡 Approach hint</summary>
-
-$K_p = \dfrac{4\alpha^2}{1-\alpha^2}P$; solve for $\alpha^2$.
-</details>
-
-<details><summary>✅ Answer</summary>
-
-$0.667 = \dfrac{4\alpha^2}{1-\alpha^2} \Rightarrow 0.667 = 4.667\alpha^2 \Rightarrow \alpha^2 = 0.143 \Rightarrow \alpha = \mathbf{0.378}$.
+**Solution.** $x=0.0102$ M: $\mathbf{\alpha=0.10}$
 </details>
 
 ---
 
-**P19.** $\text{N}_2 + 3\text{H}_2 \rightleftharpoons 2\text{NH}_3$, $K_p = 2$. At one instant $p_{\text{N}_2}=2$, $p_{\text{H}_2}=1$, $p_{\text{NH}_3}=2$ atm. Direction?
+<a id="p20"></a>
+### P20 · Vapour density of phosphorus pentachloride
 
-<details><summary>💡 Approach hint</summary>
+![P20 Vapour density of phosphorus pentachloride](./assets/cards/p20.webp)
 
-Compute $Q_p$ and compare to $K_p$.
+<details><summary>💡 Hint</summary>
+
+$1+\alpha=\dfrac Dd$ with $D=104.25$.
 </details>
 
-<details><summary>✅ Answer</summary>
+<details><summary>✅ Solution</summary>
 
-$Q_p = \dfrac{2^2}{2\times1^3} = \dfrac{4}{2} = 2 = K_p$ → **already at equilibrium**.
+![P20 solution](./assets/cards/p20-solution.webp)
 </details>
 
----
+<details><summary>📝 Text version (question and solution)</summary>
 
-**P20.** For $\text{PCl}_5 \rightleftharpoons \text{PCl}_3 + \text{Cl}_2$, $K_c = 2$ mol/L at 600 K. Find $K_p$.
+**Question.** The vapour density of partly broken $\mathrm{PCl_5}$ ($M=208.5$) is $60$. Find $\alpha$.
 
-<details><summary>💡 Approach hint</summary>
-
-$\Delta n = +1$; $K_p = K_c(RT)$.
-</details>
-
-<details><summary>✅ Answer</summary>
-
-$K_p = 2 \times 0.0821 \times 600 = \mathbf{98.5\ atm}$.
+**Solution.** $\mathbf{0.74}$
 </details>
 
 ---
 
-**P21.** Explain, using Le Chatelier, why removing $\text{NH}_3$ as it forms increases the conversion in $\text{N}_2 + 3\text{H}_2 \rightleftharpoons 2\text{NH}_3$.
+<a id="p21"></a>
+### P21 · Total pressure from the constant
 
-<details><summary>💡 Approach hint</summary>
+![P21 Total pressure from the constant](./assets/cards/p21.webp)
 
-Removing a product lowers $Q$ below $K$.
+<details><summary>💡 Hint</summary>
+
+Two equal pressures.
 </details>
 
-<details><summary>✅ Answer</summary>
+<details><summary>✅ Solution</summary>
 
-Removing product makes $Q < K$, so the system shifts **forward** to replace it, converting more $\text{N}_2$ and $\text{H}_2$. (Industrially $\text{NH}_3$ is condensed out to drive the reaction.)
+![P21 solution](./assets/cards/p21-solution.webp)
 </details>
 
----
+<details><summary>📝 Text version (question and solution)</summary>
 
-**P22.** Vapour density of $\text{N}_2\text{O}_4$ falls from a normal $D = 46$ to an observed $d = 30$ ($n=2$). Find $\alpha$.
+**Question.** $\mathrm{NH_4HS(s)\rightleftharpoons NH_3(g)+H_2S(g)}$ has $K_p=0.16\ \mathrm{atm^2}$. Find the total pressure above the solid.
 
-<details><summary>💡 Approach hint</summary>
-
-$\alpha = \dfrac{D-d}{(n-1)d}$.
-</details>
-
-<details><summary>✅ Answer</summary>
-
-$\alpha = \dfrac{46-30}{30} = \dfrac{16}{30} = \mathbf{0.53}$.
+**Solution.** $2\sqrt{0.16}=\mathbf{0.80\ atm}$
 </details>
 
 ---
 
-**P23.** $2\text{HI} \rightleftharpoons \text{H}_2 + \text{I}_2$, $K_c = 0.02$. Does increasing total pressure shift this equilibrium? Explain.
+<a id="p22"></a>
+### P22 · Three molecules of gas
 
-<details><summary>💡 Approach hint</summary>
+![P22 Three molecules of gas](./assets/cards/p22.webp)
 
-Count gas moles on each side.
+<details><summary>💡 Hint</summary>
+
+$0.60$ and $0.30$ atm.
 </details>
 
-<details><summary>✅ Answer</summary>
+<details><summary>✅ Solution</summary>
 
-Moles are equal (2 ↔ 2), so $\Delta n = 0$. **Pressure has no effect** on the position.
+![P22 solution](./assets/cards/p22-solution.webp)
 </details>
 
----
+<details><summary>📝 Text version (question and solution)</summary>
 
-**P24.** For $\text{CaCO}_3(s) \rightleftharpoons \text{CaO}(s) + \text{CO}_2(g)$, the equilibrium $\text{CO}_2$ pressure is 0.5 atm. What is $K_p$?
+**Question.** $\mathrm{NH_2COONH_4(s)\rightleftharpoons2NH_3(g)+CO_2(g)}$ gives a total pressure of $0.90$ atm. Find $K_p$.
 
-<details><summary>💡 Approach hint</summary>
-
-Only the gas appears.
-</details>
-
-<details><summary>✅ Answer</summary>
-
-$K_p = p_{\text{CO}_2} = \mathbf{0.5\ atm}$.
+**Solution.** $0.36\times0.30=\mathbf{0.108\ atm^3}$
 </details>
 
 ---
 
-**P25.** An endothermic equilibrium is cooled. State what happens to (a) the position and (b) $K$.
+<a id="p23"></a>
+### P23 · Hot carbon
 
-<details><summary>💡 Approach hint</summary>
+![P23 Hot carbon](./assets/cards/p23.webp)
 
-Heat is a reactant for an endothermic reaction.
+<details><summary>💡 Hint</summary>
+
+Pressures: $1-x$ and $2x$. The total grows by $x$.
 </details>
 
-<details><summary>✅ Answer</summary>
+<details><summary>✅ Solution</summary>
 
-(a) Shifts **backward** (toward reactants, releasing where heat was absorbed); (b) $K$ **decreases**.
+![P23 solution](./assets/cards/p23-solution.webp)
+</details>
+
+<details><summary>📝 Text version (question and solution)</summary>
+
+**Question.** $\mathrm{CO_2}$ at $1.0$ atm stands over hot carbon in a closed vessel: $\mathrm{C(s)+CO_2(g)\rightleftharpoons2CO(g)}$. At equilibrium the pressure is $1.4$ atm. Find $K_p$.
+
+**Solution.** $\dfrac{(0.8)^2}{0.6}=\mathbf{1.07\ atm}$
+</details>
+
+---
+
+<a id="p24"></a>
+### P24 · Gibbs energy from K
+
+![P24 Gibbs energy from K](./assets/cards/p24.webp)
+
+<details><summary>💡 Hint</summary>
+
+$-5.71\log K$ kJ.
+</details>
+
+<details><summary>✅ Solution</summary>
+
+![P24 solution](./assets/cards/p24-solution.webp)
+</details>
+
+<details><summary>📝 Text version (question and solution)</summary>
+
+**Question.** A reaction has $K=10^{-3}$ at $298$ K. Find $\Delta G^\circ$.
+
+**Solution.** $\mathbf{+17.1\ kJ}$
+</details>
+
+---
+
+<a id="p25"></a>
+### P25 · Heating an exothermic reaction
+
+![P25 Heating an exothermic reaction](./assets/cards/p25.webp)
+
+<details><summary>💡 Hint</summary>
+
+van 't Hoff. $K$ must become smaller.
+</details>
+
+<details><summary>✅ Solution</summary>
+
+![P25 solution](./assets/cards/p25-solution.webp)
+</details>
+
+<details><summary>📝 Text version (question and solution)</summary>
+
+**Question.** $K=100$ at $300$ K and $\Delta H^\circ=-40$ kJ. Find $K$ at $350$ K.
+
+**Solution.** $\ln\dfrac{K_2}{K_1}=-2.29$: $\mathbf{10}$
+</details>
+
+---
+
+<a id="p26"></a>
+### P26 · Ammonia vessel
+
+![P26 Ammonia vessel](./assets/cards/p26.webp)
+
+<details><summary>💡 Hint</summary>
+
+Do not forget the power $3$.
+</details>
+
+<details><summary>✅ Solution</summary>
+
+![P26 solution](./assets/cards/p26-solution.webp)
+</details>
+
+<details><summary>📝 Text version (question and solution)</summary>
+
+**Question.** $\mathrm{N_2+3H_2\rightleftharpoons2NH_3}$ has $K_c=0.50$. A $1$ L vessel holds $1$ mol $\mathrm{N_2}$, $2$ mol $\mathrm{H_2}$, $3$ mol $\mathrm{NH_3}$. Which way?
+
+**Solution.** $Q=\dfrac98=1.1>K$: **backward**
+</details>
+
+---
+
+<a id="p27"></a>
+### P27 · Lower pressure for the oxide
+
+![P27 Lower pressure for the oxide](./assets/cards/p27.webp)
+
+<details><summary>💡 Hint</summary>
+
+Partial pressures fall.
+</details>
+
+<details><summary>✅ Solution</summary>
+
+![P27 solution](./assets/cards/p27-solution.webp)
+</details>
+
+<details><summary>📝 Text version (question and solution)</summary>
+
+**Question.** $\mathrm{2SO_3\rightleftharpoons2SO_2+O_2}$ (gases) is at equilibrium. Argon is added at constant total pressure. What happens?
+
+**Solution.** **More** $\mathrm{SO_3}$ breaks up
+</details>
+
+---
+
+<a id="p28"></a>
+### P28 · Sulphur trioxide
+
+![P28 Sulphur trioxide](./assets/cards/p28.webp)
+
+<details><summary>💡 Hint</summary>
+
+Left: $0.4$ and $0.2$ mol. Total $2.2$ mol, so moles and pressures have equal numbers.
+</details>
+
+<details><summary>✅ Solution</summary>
+
+![P28 solution](./assets/cards/p28-solution.webp)
+</details>
+
+<details><summary>📝 Text version (question and solution)</summary>
+
+**Question.** $2$ mol $\mathrm{SO_2}$ and $1$ mol $\mathrm{O_2}$ react. At equilibrium there is $1.6$ mol $\mathrm{SO_3}$ and the total pressure is $2.2$ atm. Find $K_p$ for $\mathrm{2SO_2+O_2\rightleftharpoons2SO_3}$.
+
+**Solution.** $\dfrac{(1.6)^2}{(0.4)^2(0.2)}=\mathbf{80\ atm^{-1}}$
+</details>
+
+---
+
+<a id="p29"></a>
+### P29 · Ester
+
+![P29 Ester](./assets/cards/p29.webp)
+
+<details><summary>💡 Hint</summary>
+
+$\dfrac{x^2}{(1-x)(2-x)}=4$.
+</details>
+
+<details><summary>✅ Solution</summary>
+
+![P29 solution](./assets/cards/p29-solution.webp)
+</details>
+
+<details><summary>📝 Text version (question and solution)</summary>
+
+**Question.** Acid + alcohol ⇌ ester + water has $K=4$. $1$ mol acid is mixed with $2$ mol alcohol. How much ester forms?
+
+**Solution.** $\mathbf{0.85\ mol}$ (with equal amounts only $0.67$)
+</details>
+
+---
+
+<a id="p30"></a>
+### P30 · Too little solid
+
+![P30 Too little solid](./assets/cards/p30.webp)
+
+<details><summary>💡 Hint</summary>
+
+How many moles would $0.20$ atm need?
+</details>
+
+<details><summary>✅ Solution</summary>
+
+![P30 solution](./assets/cards/p30-solution.webp)
+</details>
+
+<details><summary>📝 Text version (question and solution)</summary>
+
+**Question.** $1.0$ g $\mathrm{CaCO_3}$ is heated to $1000$ K in $8.21$ L. $K_p=0.20$ atm. Find the final pressure of $\mathrm{CO_2}$.
+
+**Solution.** $0.020$ mol needed, only $0.010$ mol there. All breaks: $\mathbf{0.10\ atm}$, **no** equilibrium
 </details>
 
 ---
 
 <a id="advanced"></a>
-## 🔴 Advanced (P26–P35)
+## 🔴 Advanced (JEE Advanced pattern)
 
-**P26.** $\text{H}_2 + \text{I}_2 \rightleftharpoons 2\text{HI}$, $K_c = 49$. Start 1 mol each in 1 L. Find equilibrium concentrations.
+<a id="p31"></a>
+### P31 · Two solids again
 
-<details><summary>💡 Approach hint</summary>
+![P31 Two solids again](./assets/cards/p31.webp)
 
-Symmetric → take the square root of $K_c$ to dodge the quadratic.
+<details><summary>💡 Hint</summary>
+
+$p_C^2=K_1+K_2$.
 </details>
 
-<details><summary>✅ Answer</summary>
+<details><summary>✅ Solution</summary>
 
-$\dfrac{2x}{1-x} = 7 \Rightarrow 2x = 7-7x \Rightarrow x = 0.778$. $[\text{HI}]=1.556$, $[\text{H}_2]=[\text{I}_2]=0.222$.
+![P31 solution](./assets/cards/p31-solution.webp)
 </details>
 
----
+<details><summary>📝 Text version (question and solution)</summary>
 
-**P27.** $\text{PCl}_5 \rightleftharpoons \text{PCl}_3 + \text{Cl}_2$ at 2 atm has $K_p = 0.5$ atm. Find $\alpha$.
+**Question.** *(Numerical)* $X(s)\rightleftharpoons A(g)+C(g)$ has $K_1=0.27\ \mathrm{atm^2}$. $Y(s)\rightleftharpoons B(g)+C(g)$ has $K_2=0.09\ \mathrm{atm^2}$. Both solids are in one vessel. Find the total pressure and the ratio $p_A:p_B$.
 
-<details><summary>💡 Approach hint</summary>
-
-$K_p = \dfrac{\alpha^2}{1-\alpha^2}P$; solve for $\alpha^2$.
-</details>
-
-<details><summary>✅ Answer</summary>
-
-$0.5 = \dfrac{2\alpha^2}{1-\alpha^2} \Rightarrow 0.5 = 2.5\alpha^2 \Rightarrow \alpha^2 = 0.2 \Rightarrow \alpha = \mathbf{0.447}$.
+**Solution.** $2\times0.60=\mathbf{1.2\ atm}$; $\mathbf{3:1}$
 </details>
 
 ---
 
-**P28.** $\text{N}_2\text{O}_4 \rightleftharpoons 2\text{NO}_2$, $K_c = 0.36$ M. Start $[\text{N}_2\text{O}_4]=0.2$ M. Find $[\text{NO}_2]$ at equilibrium.
+<a id="p32"></a>
+### P32 · Small degree of dissociation
 
-<details><summary>💡 Approach hint</summary>
+![P32 Small degree of dissociation](./assets/cards/p32.webp)
 
-Quadratic: $4x^2 + K_c x - 0.2K_c = 0$; keep the positive root.
+<details><summary>💡 Hint</summary>
+
+For $1$ mol $\mathrm{AB_2}$: $1$, $\alpha$, $\dfrac\alpha2$, total about $1$.
 </details>
 
-<details><summary>✅ Answer</summary>
+<details><summary>✅ Solution</summary>
 
-$4x^2 + 0.36x - 0.072 = 0 \Rightarrow x = \dfrac{-0.36+\sqrt{0.1296+1.152}}{8} = \dfrac{-0.36+1.132}{8} = 0.0965$. $[\text{NO}_2] = 2x = \mathbf{0.193\ M}$.
+![P32 solution](./assets/cards/p32-solution.webp)
 </details>
 
----
+<details><summary>📝 Text version (question and solution)</summary>
 
-**P29.** $2\text{NH}_3 \rightleftharpoons \text{N}_2 + 3\text{H}_2$ at 300 K, $K_p = 8.1\ \text{atm}^2$. Find $K_c$.
+**Question.** *(Numerical)* $\mathrm{2AB_2(g)\rightleftharpoons2AB(g)+B_2(g)}$ with $\alpha$ much smaller than $1$. Express $\alpha$ by $K_p$ and the total pressure $P$.
 
-<details><summary>💡 Approach hint</summary>
-
-$\Delta n = +2$; $K_c = K_p/(RT)^2$.
-</details>
-
-<details><summary>✅ Answer</summary>
-
-$(RT)^2 = (0.0821\times300)^2 = 24.63^2 = 606.6$. $K_c = 8.1/606.6 = \mathbf{0.0134\ (mol/L)^2}$.
+**Solution.** $K_p=\dfrac{\alpha^3P}2$, so $\mathbf{\alpha=\left(\dfrac{2K_p}P\right)^{1/3}}$
 </details>
 
 ---
 
-**P30.** For $\text{PCl}_5 \rightleftharpoons \text{PCl}_3 + \text{Cl}_2$, $K_p = 0.5$ atm (fixed $T$). Compute $\alpha$ at $P=2$ atm and at $P=0.5$ atm, and state the trend.
+<a id="p33"></a>
+### P33 · Two types compared
 
-<details><summary>💡 Approach hint</summary>
+![P33 Two types compared](./assets/cards/p33.webp)
 
-Solve $K_p = \dfrac{\alpha^2}{1-\alpha^2}P$ twice; lower $P$ should give larger $\alpha$.
+<details><summary>💡 Hint</summary>
+
+$\dfrac{4\alpha^2P_1}{1-\alpha^2}$ and $\dfrac{\alpha^2P_2}{1-\alpha^2}$.
 </details>
 
-<details><summary>✅ Answer</summary>
+<details><summary>✅ Solution</summary>
 
-$P=2$: $0.5 = 2\alpha^2/(1-\alpha^2) \Rightarrow \alpha^2 = 0.2 \Rightarrow \alpha = 0.447$.
-$P=0.5$: $0.5 = 0.5\alpha^2/(1-\alpha^2) \Rightarrow \alpha^2 = 0.5 \Rightarrow \alpha = 0.707$.
-Lower pressure → **more dissociation** (0.45 → 0.71), as Le Chatelier predicts.
+![P33 solution](./assets/cards/p33-solution.webp)
 </details>
 
----
+<details><summary>📝 Text version (question and solution)</summary>
 
-**P31.** $\text{PCl}_5$: normal vapour density $D = 104.25$, observed $d = 70$ ($n=2$). Find $\alpha$, then $K_p$ at 1 atm.
+**Question.** *(Numerical)* A ⇌ 2B and C ⇌ D + E are gas reactions with $K_{p1}:K_{p2}=1:9$. Both have the same $\alpha$. Find the ratio of the total pressures.
 
-<details><summary>💡 Approach hint</summary>
-
-$\alpha = \dfrac{D-d}{d}$, then $K_p = \dfrac{\alpha^2}{1-\alpha^2}P$.
-</details>
-
-<details><summary>✅ Answer</summary>
-
-$\alpha = \dfrac{104.25-70}{70} = \dfrac{34.25}{70} = 0.489$. $K_p = \dfrac{0.239}{1-0.239}\times1 = \dfrac{0.239}{0.761} = \mathbf{0.314\ atm}$.
+**Solution.** $\dfrac{4P_1}{P_2}=\dfrac19$: $\mathbf{1:36}$
 </details>
 
 ---
 
-**P32.** The equilibrium $2\text{SO}_3 \rightleftharpoons 2\text{SO}_2 + \text{O}_2$ is at balance in a rigid vessel; the volume is then **halved**. Using $Q$, predict the shift.
+<a id="p34"></a>
+### P34 · What changes the number?
 
-<details><summary>💡 Approach hint</summary>
+![P34 What changes the number?](./assets/cards/p34.webp)
 
-Halving volume doubles every concentration; plug into $Q$ and compare to $K$.
+<details><summary>💡 Hint</summary>
+
+$K$ belongs to one equation at one temperature.
 </details>
 
-<details><summary>✅ Answer</summary>
+<details><summary>✅ Solution</summary>
 
-Let $K_c = \dfrac{[\text{SO}_2]^2[\text{O}_2]}{[\text{SO}_3]^2}$. Doubling each conc.: $Q = \dfrac{(2s)^2(2o)}{(2t)^2} = \dfrac{8\,s^2 o}{4\,t^2} = 2K$. $Q > K$ → shifts **backward** (toward $\text{SO}_3$, the fewer-moles side) — expected when pressure rises.
+![P34 solution](./assets/cards/p34-solution.webp)
 </details>
 
----
+<details><summary>📝 Text version (question and solution)</summary>
 
-**P33.** Given $\text{N}_2 + \text{O}_2 \rightleftharpoons 2\text{NO}$ ($K_1 = 4\times10^{-4}$) and $2\text{NO} + \text{O}_2 \rightleftharpoons 2\text{NO}_2$ ($K_2 = 6\times10^{10}$), find $K$ for $\text{N}_2 + 2\text{O}_2 \rightleftharpoons 2\text{NO}_2$.
+**Question.** *(One or more correct)* The number $K$ of an equilibrium changes if (A) the temperature changes (B) a catalyst is added (C) the equation is multiplied by $2$ (D) the pressure changes.
 
-<details><summary>💡 Approach hint</summary>
-
-The target is the sum of the two given reactions → multiply the constants.
-</details>
-
-<details><summary>✅ Answer</summary>
-
-$K = K_1 K_2 = (4\times10^{-4})(6\times10^{10}) = \mathbf{2.4\times10^{7}}$.
+**Solution.** **A, C**
 </details>
 
 ---
 
-**P34.** 3 mol $\text{PCl}_5$ is heated in a 3 L vessel; at equilibrium 1.5 mol has dissociated ($\text{PCl}_5 \rightleftharpoons \text{PCl}_3 + \text{Cl}_2$). Find $K_c$.
+<a id="p35"></a>
+### P35 · Matching: which way?
 
-<details><summary>💡 Approach hint</summary>
+![P35 Matching: which way?](./assets/cards/p35.webp)
 
-ICE in moles, then divide by $V=3$ to get concentrations.
+<details><summary>💡 Hint</summary>
+
+Use $Q$ and $K$.
 </details>
 
-<details><summary>✅ Answer</summary>
+<details><summary>✅ Solution</summary>
 
-Eqm moles: $\text{PCl}_5 = 1.5$, $\text{PCl}_3 = 1.5$, $\text{Cl}_2 = 1.5$. Concentrations (÷3): all $0.5$ M. $K_c = \dfrac{0.5\times0.5}{0.5} = \mathbf{0.5\ mol/L}$.
+![P35 solution](./assets/cards/p35-solution.webp)
+</details>
+
+<details><summary>📝 Text version (question and solution)</summary>
+
+**Question.** *(Matching)* $\mathrm{N_2O_4\rightleftharpoons2NO_2}$ ($\Delta H>0$). Match (P) heating (Q) smaller volume (R) argon at constant volume (S) more $\mathrm{NO_2}$ — with (1) forward (2) backward (3) no shift. An answer may be used twice.
+
+**Solution.** **P→1, Q→2, R→3, S→2**
 </details>
 
 ---
 
-**P35.** For $\text{N}_2 + 3\text{H}_2 \rightleftharpoons 2\text{NH}_3$ an equilibrium is set up from 1 mol $\text{N}_2$ + 3 mol $\text{H}_2$ in a 1 L vessel; at equilibrium 50% of the $\text{N}_2$ has reacted. Find $K_c$.
+<a id="p36"></a>
+### P36 · At half the pressure
 
-<details><summary>💡 Approach hint</summary>
+![P36 At half the pressure](./assets/cards/p36.webp)
 
-$\text{N}_2$ reacted $= 0.5$ mol; use stoichiometry (3:1 for $\text{H}_2$, 2:1 for $\text{NH}_3$) for the others. 1 L so moles = concentrations.
+<details><summary>💡 Hint</summary>
+
+$\alpha^2=\dfrac{K_p}{4P+K_p}$.
 </details>
 
-<details><summary>✅ Answer</summary>
+<details><summary>✅ Solution</summary>
 
-Eqm: $[\text{N}_2]=0.5$, $[\text{H}_2]=3-1.5=1.5$, $[\text{NH}_3]=1.0$. $K_c = \dfrac{1^2}{0.5\times1.5^3} = \dfrac{1}{1.6875} = \mathbf{0.59\ L^2\,mol^{-2}}$.
+![P36 solution](./assets/cards/p36-solution.webp)
+</details>
+
+<details><summary>📝 Text version (question and solution)</summary>
+
+**Question.** *(Numerical)* $\mathrm{N_2O_4\rightleftharpoons2NO_2}$ has $K_p=0.267$ atm. Find $\alpha$ at a total pressure of $0.50$ atm.
+
+**Solution.** $\mathbf{0.34}$ (at $1$ atm it was $0.25$)
+</details>
+
+---
+
+<a id="p37"></a>
+### P37 · Squeezing the brown gas
+
+![P37 Squeezing the brown gas](./assets/cards/p37.webp)
+
+<details><summary>💡 Hint</summary>
+
+$K_c=0.20$ M. $\dfrac{(0.2-2x)^2}{0.5(0.2+x)}=0.20$.
+</details>
+
+<details><summary>✅ Solution</summary>
+
+![P37 solution](./assets/cards/p37-solution.webp)
+</details>
+
+<details><summary>📝 Text version (question and solution)</summary>
+
+**Question.** *(Numerical)* In $1$ L at equilibrium: $0.20$ mol $\mathrm{N_2O_4}$ and $0.20$ mol $\mathrm{NO_2}$. The volume is halved. Find the new concentrations. Is it darker or lighter than before?
+
+**Solution.** $x=0.025$ mol: $[\mathrm{NO_2}]=\mathbf{0.30\ M}$, $[\mathrm{N_2O_4}]=\mathbf{0.45\ M}$. **Darker**: $0.30$ M is more than $0.20$ M, although some $\mathrm{NO_2}$ was used up.
+</details>
+
+---
+
+<a id="p38"></a>
+### P38 · Slope of a graph
+
+![P38 Slope of a graph](./assets/cards/p38.webp)
+
+<details><summary>💡 Hint</summary>
+
+Slope $=-\dfrac{\Delta H^\circ}R$.
+</details>
+
+<details><summary>✅ Solution</summary>
+
+![P38 solution](./assets/cards/p38-solution.webp)
+</details>
+
+<details><summary>📝 Text version (question and solution)</summary>
+
+**Question.** *(Numerical)* The graph of $\ln K$ against $\dfrac1T$ is a line with slope $-6000$ K. Find $\Delta H^\circ$.
+
+**Solution.** $\mathbf{+49.9\ kJ}$
+</details>
+
+---
+
+<a id="p39"></a>
+### P39 · Where ammonia is even
+
+![P39 Where ammonia is even](./assets/cards/p39.webp)
+
+<details><summary>💡 Hint</summary>
+
+$\Delta G^\circ=0$.
+</details>
+
+<details><summary>✅ Solution</summary>
+
+![P39 solution](./assets/cards/p39-solution.webp)
+</details>
+
+<details><summary>📝 Text version (question and solution)</summary>
+
+**Question.** *(Numerical)* For $\mathrm{N_2+3H_2\rightleftharpoons2NH_3}$: $\Delta H^\circ=-92.2$ kJ, $\Delta S^\circ=-198.7$ J/K. At which temperature is $K_p=1$? Why does industry work near $700$ K and at high pressure?
+
+**Solution.** $\mathbf{464\ K}$. At $700$ K the catalyst works fast enough. The high pressure makes up for the small $K$.
+</details>
+
+---
+
+<a id="p40"></a>
+### P40 · Atoms in thin gas
+
+![P40 Atoms in thin gas](./assets/cards/p40.webp)
+
+<details><summary>💡 Hint</summary>
+
+$\alpha^2=\dfrac{K_p}{4P+K_p}$.
+</details>
+
+<details><summary>✅ Solution</summary>
+
+![P40 solution](./assets/cards/p40-solution.webp)
+</details>
+
+<details><summary>📝 Text version (question and solution)</summary>
+
+**Question.** *(Numerical)* For $\mathrm{H_2\rightleftharpoons2H}$, $K_p=1$ bar near $4400$ K. Find $\alpha$ at a total pressure of (i) $1$ bar (ii) $0.01$ bar. What does this mean for the thin outer gas of a star?
+
+**Solution.** $\mathbf{0.45}$; $\mathbf{0.98}$. In thin gas nearly all molecules are broken.
+</details>
+
+---
+
+<a id="p41"></a>
+### P41 · Ozone
+
+![P41 Ozone](./assets/cards/p41.webp)
+
+<details><summary>💡 Hint</summary>
+
+$[\mathrm{O_3}]^2=K_c[\mathrm{O_2}]^3$.
+</details>
+
+<details><summary>✅ Solution</summary>
+
+![P41 solution](./assets/cards/p41-solution.webp)
+</details>
+
+<details><summary>📝 Text version (question and solution)</summary>
+
+**Question.** *(Numerical)* $\mathrm{3O_2\rightleftharpoons2O_3}$ has $K_c=2.0\times10^{-50}$ at $25$ °C. In air $[\mathrm{O_2}]=1.6\times10^{-2}$ M. Find the equilibrium concentration of ozone. Where does real ozone come from?
+
+**Solution.** $\mathbf{2.9\times10^{-28}\ M}$, practically none. Real ozone is made with energy from **ultraviolet light**, not by this equilibrium.
+</details>
+
+---
+
+<a id="p42"></a>
+### P42 · Unequal amounts
+
+![P42 Unequal amounts](./assets/cards/p42.webp)
+
+<details><summary>💡 Hint</summary>
+
+$\dfrac{4x^2}{(1-x)(2-x)}=54.8$. Only $x<1$ is possible.
+</details>
+
+<details><summary>✅ Solution</summary>
+
+![P42 solution](./assets/cards/p42-solution.webp)
+</details>
+
+<details><summary>📝 Text version (question and solution)</summary>
+
+**Question.** *(Numerical)* $1.0$ M $\mathrm{H_2}$ and $2.0$ M $\mathrm{I_2}$ react with $K_c=54.8$ to HI. Find [HI].
+
+**Solution.** $x=0.939$: $\mathbf{1.88\ M}$
+</details>
+
+---
+
+<a id="p43"></a>
+### P43 · Iron from its oxide
+
+![P43 Iron from its oxide](./assets/cards/p43.webp)
+
+<details><summary>💡 Hint</summary>
+
+$Q=0.571>K$: backward.
+</details>
+
+<details><summary>✅ Solution</summary>
+
+![P43 solution](./assets/cards/p43-solution.webp)
+</details>
+
+<details><summary>📝 Text version (question and solution)</summary>
+
+**Question.** *(Numerical)* $\mathrm{FeO(s)+CO(g)\rightleftharpoons Fe(s)+CO_2(g)}$ has $K_p=0.265$ at $1050$ K. The start is $1.4$ atm CO and $0.80$ atm $\mathrm{CO_2}$. Find the equilibrium pressures.
+
+**Solution.** $\dfrac{0.80-x}{1.4+x}=0.265$, $x=0.34$: CO $\mathbf{1.74}$, $\mathrm{CO_2}$ $\mathbf{0.46\ atm}$
+</details>
+
+---
+
+<a id="p44"></a>
+### P44 · Poison gas
+
+![P44 Poison gas](./assets/cards/p44.webp)
+
+<details><summary>💡 Hint</summary>
+
+The two forms of haemoglobin are equal.
+</details>
+
+<details><summary>✅ Solution</summary>
+
+![P44 solution](./assets/cards/p44-solution.webp)
+</details>
+
+<details><summary>📝 Text version (question and solution)</summary>
+
+**Question.** *(Numerical)* In blood: (Hb with $\mathrm{O_2}$) + CO ⇌ (Hb with CO) + $\mathrm{O_2}$ with $K\approx200$. Oxygen is at $0.20$ atm. At which CO pressure is half of the loaded haemoglobin blocked?
+
+**Solution.** $\dfrac{0.20}{200}=\mathbf{0.001\ atm}$, only $0.1\%$ of the air. How treatment works: pure $\mathrm{O_2}$ pushes the reaction **backward**.
+</details>
+
+---
+
+<a id="p45"></a>
+### P45 · Breaking ammonia
+
+![P45 Breaking ammonia](./assets/cards/p45.webp)
+
+<details><summary>💡 Hint</summary>
+
+From $1$ mol: $0.5$, $0.25$, $0.75$ mol. Total $1.5$.
+</details>
+
+<details><summary>✅ Solution</summary>
+
+![P45 solution](./assets/cards/p45-solution.webp)
+</details>
+
+<details><summary>📝 Text version (question and solution)</summary>
+
+**Question.** *(Numerical)* Pure $\mathrm{NH_3}$ is $50\%$ dissociated at a total pressure of $1$ atm: $\mathrm{2NH_3\rightleftharpoons N_2+3H_2}$. Find $K_p$.
+
+**Solution.** $\dfrac{\frac16\left(\frac12\right)^3}{\left(\frac13\right)^2}=\mathbf{0.19\ atm^2}$
 </details>
 
 ---
 
 <a id="log"></a>
 ## 🗒️ How to log your attempts
-
-Track which problems you got right first try, which needed the hint, and which you got wrong —
-that pattern tells you exactly what to revise.
 
 | Date | Problems attempted | First-try correct | Needed hint | Revisit |
 |---|---|---|---|---|
@@ -537,4 +1124,4 @@ that pattern tells you exactly what to revise.
 
 ---
 
-**Next:** [Deep Dive →](./04-deep-dive.md) · [Formula Recap →](./05-formula-recap.md)
+**Next:** [Deep Dive →](./04-deep-dive.md) · [Formula Sheet →](./05-formula-recap.md)
