@@ -1,28 +1,36 @@
-# Chemical Bonding & Molecular Structure — Notes (entry point)
+# My Notes — Chemical Bonding
 
-Your personal workspace for this chapter. Drop class notes, doubts, and solved coaching problems here.
+> **Entry point for this topic.** A short, plain-English summary of the big ideas, plus space for
+> your own takeaways. Edit freely; ask Claude to extend it as your son learns more.
 
-## 📂 What's in this chapter
-
-| File | Purpose |
-|---|---|
-| [`../01-concepts.md`](../01-concepts.md) | Full theory — octet, ionic & covalent bonding, Lewis & formal charge, bond parameters, VSEPR, hybridization, MOT + Advanced cluster (resonance, dipole & Fajans, hydrogen bonding) |
-| [`../02-solved-numericals.md`](../02-solved-numericals.md) | 35 worked problems (10 Basic / 15 Medium / 10 Advanced) |
-| [`../03-practice.md`](../03-practice.md) | 35 practice problems with hints + collapsible solutions |
-| [`../04-deep-dive.md`](../04-deep-dive.md) | Lewis + formal-charge procedure, VSEPR steric-number method, hybridization, MOT filling, polarity, theory comparison, Fajans |
-| [`../05-formula-recap.md`](../05-formula-recap.md) | One-page revision sheet (VSEPR & hybridization tables) |
-| [`../flash.html`](../flash.html) | Printable flash cards (open in a browser) |
-
-## 📄 Google Drive source material
-
-Filed in [`scans/`](./scans/):
-
-- **`Class_11_CH_Chemical_Bonding_Formula.png`** — the chapter concept/formula sheet (8 panels: ionic, covalent & octet, VSEPR, hybridization, bond parameters, MOT, resonance & polarity, must-remember facts)
-- **`class_11_chem_ch04_formula-sheet.pdf`** — the same sheet as a vector PDF
-- **`class_11_chem_ch04_chemical-bonding.pdf`** — the full chapter notes PDF (~26 MB, added directly to the repo)
-
-## ✍️ My notes
-
-_Add your own notes below this line — class doubts, alternative methods, mistakes to avoid._
+_Last updated: 2026-12-24_
 
 ---
+
+## 🎯 Quick summary (the whole topic in a nutshell)
+
+1. **Lewis:** count outer electrons, give octets, check formal charges (outer − lone − bonds).
+2. **Shape:** places = $\sigma$ bonds + lone pairs. $2$ linear, $3$ planar, $4$ tetrahedral, $5$ bipyramid, $6$ octahedron. Lone pairs are not named.
+3. **Hybridisation** follows the places: $sp$, $sp^2$, $sp^3$, $sp^3d$, $sp^3d^2$.
+4. **Dipole moment:** add the arrows, also those of lone pairs. Symmetrical shapes give zero.
+5. **Molecular orbitals:** bond order $\dfrac{N_b-N_a}2$. $14$ electrons → $3$, each step away $-0.5$. $\mathrm{O_2}$ and $\mathrm{B_2}$ are paramagnetic.
+6. **Fajans:** small, highly charged cation + large anion → covalent. **Hydrogen bond:** H on F, O or N.
+
+Full theory: [Concepts](../01-concepts.md) · one page: [Formula Sheet](../05-formula-recap.md) · coaching notes and their mistakes: [README](./README.md)
+
+---
+
+## ✍️ What I learned / my takeaways
+
+> Add your own bullet points here as you study — things that finally "clicked",
+> mistakes to avoid, or your own way of remembering a formula.
+
+- _(your note…)_
+
+---
+
+## ❓ My doubts / to revisit
+
+> Park anything confusing here. Tell Claude and we'll turn it into a clear explanation.
+
+- _(your doubt…)_

@@ -1,172 +1,266 @@
-# Chemical Bonding & Molecular Structure — Deep Dive
+# Chemical Bonding — Deep Dive
 
-> Beyond the textbook: the **decision procedures** that turn "predict the structure/property" into a routine. The
-> common thread — **count the electrons, then let repulsion, overlap or MO energy decide.**
+> Which theory to use when, and how to avoid learning shapes by heart. Read after the [Concepts](./01-concepts.md).
 
-<!-- RENDERING: inside math use \cdot, \to, \text{...} for formulae, subscripts. -->
-
----
+> 🖨️ **Print it in colour:** [deep-dive.pdf](./assets/deep-dive.pdf)
 
 ## 📑 Index
 
-1. [A reliable Lewis-structure + formal-charge procedure](#1-lewis)
-2. [VSEPR: the steric-number method for any molecule](#2-vsepr)
-3. [Hybridization without memorising examples](#3-hybrid)
-4. [MOT: filling diagrams and the s–p mixing switch](#4-mot)
-5. [Deciding polarity from shape](#5-polarity)
-6. [When each theory wins — VBT vs MOT vs VSEPR](#6-compare)
-7. [Fajans' rules and the ionic–covalent continuum](#7-fajans)
+1. [Which theory answers which question?](#1-which-theory)
+2. [One recipe for every molecule](#2-recipe)
+3. [Counting without drawing](#3-counting)
+4. [Why lone pairs choose the equator](#4-equator)
+5. [Symmetry decides about the dipole](#5-symmetry)
+6. [Why the orbital order changes after nitrogen](#6-mixing)
+7. [The 14-electron ladder](#7-ladder)
+8. [Forces between molecules](#8-forces)
+9. [Molecules in space](#9-astronomy)
+10. [Exam traps checklist](#10-exam-traps)
 
-Related: [Concepts](./01-concepts.md) · [Solved Numericals](./02-solved-numericals.md) · [Practice](./03-practice.md) · [Formula Recap](./05-formula-recap.md)
-
----
-
-<a id="1-lewis"></a>
-## 1. A reliable Lewis-structure + formal-charge procedure
-
-1. **Total valence electrons** = sum over atoms (add for anion charge, subtract for cation).
-2. **Skeleton:** least electronegative atom central (never H); connect with single bonds.
-3. **Complete octets** on outer atoms with lone pairs.
-4. **Leftover electrons** → lone pairs on the central atom.
-5. **Electron-deficient centre?** Form multiple bonds using outer-atom lone pairs.
-6. **Check with formal charge** $\text{FC} = V - L - \tfrac12 B$; choose the structure with FCs nearest zero and
-   any negative FC on the most electronegative atom.
-
-> [!IMPORTANT]
-> Formal charge is the **tie-breaker**, not an afterthought — compute it for every candidate structure. The sum
-> of formal charges must equal the overall charge of the species; use that as a built-in check.
+Related: [Concepts](./01-concepts.md) · [Solved Numericals](./02-solved-numericals.md) · [Formula Sheet](./05-formula-recap.md)
 
 ---
 
-<a id="2-vsepr"></a>
-## 2. VSEPR: the steric-number method for any molecule
+<a id="1-which-theory"></a>
+## 1. Which theory answers which question?
 
-Define the **steric number** of the central atom:
-$$\text{SN} = (\text{number of }\sigma\text{-bonded atoms}) + (\text{number of lone pairs}).$$
+![1. Which theory answers which question?](./assets/cards/d1.webp)
 
-SN gives the **electron geometry**; subtracting lone pairs gives the **molecular shape**:
+<details><summary>📝 Text version (copy / search, clickable links)</summary>
 
-| SN | Electron geometry | 0 LP | 1 LP | 2 LP | 3 LP |
-|---|---|---|---|---|---|
-| 2 | Linear | linear | — | — | — |
-| 3 | Trigonal planar | trigonal planar | bent | — | — |
-| 4 | Tetrahedral | tetrahedral | pyramidal | bent | — |
-| 5 | Trigonal bipyramidal | TBP | see-saw | T-shaped | linear |
-| 6 | Octahedral | octahedral | square pyramidal | square planar | — |
-
-Lone pairs occupy **equatorial** positions in TBP (less repulsion) and **axial/opposite** positions in octahedral.
-
-> [!IMPORTANT]
-> Memorise this one table and you can predict **any** main-group shape. The trick for SN 5 and 6 is where the
-> lone pairs go: **equatorial** in trigonal bipyramidal, **trans (opposite)** in octahedral — that placement is
-> what makes $\text{SF}_4$ see-saw and $\text{XeF}_4$ square planar.
-
----
-
-<a id="3-hybrid"></a>
-## 3. Hybridization without memorising examples
-
-The **steric number = hybridization** directly:
-
-| SN | Hybridization |
+| Question | Use |
 |---|---|
-| 2 | $sp$ |
-| 3 | $sp^2$ |
-| 4 | $sp^3$ |
-| 5 | $sp^3d$ |
-| 6 | $sp^3d^2$ |
-
-Only **σ-bonds and lone pairs** count; **π-bonds use leftover unhybridized p-orbitals**. For a quick formula on
-simple molecules: hybridization index $= \tfrac12(\text{valence e⁻ of central atom} + \text{monovalent atoms} \pm \text{charge})$.
-
-> [!TIP]
-> Never count π-bonds toward hybridization. A C with a double bond ($sp^2$) still has SN 3 because the second
-> bond of the double is a π. This is the most common hybridization mistake — count **atoms bonded + lone pairs**,
-> full stop.
-
----
-
-<a id="4-mot"></a>
-## 4. MOT: filling diagrams and the s–p mixing switch
-
-For homonuclear diatomics of period 2, fill MOs in energy order. **Crucial detail:** for
-$\text{B}_2, \text{C}_2, \text{N}_2$ (and lighter) the order is
-$$\sigma_{2s} < \sigma^*_{2s} < \pi_{2p} < \sigma_{2p} < \pi^*_{2p} < \sigma^*_{2p},$$
-but for $\text{O}_2, \text{F}_2$ the $\sigma_{2p}$ drops **below** the $\pi_{2p}$ (the s–p mixing that raised
-$\sigma_{2p}$ in lighter atoms weakens).
-
-Then: **bond order** $= \tfrac{N_b - N_a}{2}$; **unpaired electrons → paramagnetic**.
+| How many bonds and lone pairs? | Lewis structure |
+| Which of several structures is best? | formal charge |
+| Shape and approximate angle? | VSEPR |
+| Which orbitals, $\sigma$ or $\pi$, can it rotate? | valence bond, hybridisation |
+| Magnetic? Bond order of an ion like $\mathrm{O_2^-}$? | molecular orbitals |
+| Exact angle in $\mathrm{PH_3}$ against $\mathrm{NH_3}$? | electronegativity and size |
+| Melting point of a salt? | lattice enthalpy, then Fajans |
 
 > [!IMPORTANT]
-> The $\pi$-before-$\sigma$ switch (≤ N₂) vs $\sigma$-before-$\pi$ (O₂, F₂) changes which orbital electrons enter,
-> and so predicts magnetism. This is exactly why $\text{B}_2$ and $\text{O}_2$ are paramagnetic while $\text{C}_2$
-> and $\text{N}_2$ are diamagnetic. Know both orderings.
+> No theory is "the right one". Each is a tool for certain questions.
+
+> [!NOTE]
+> The Lewis structure O=O shows no unpaired electron. But liquid oxygen hangs between the poles of a magnet. Only molecular orbitals explain it.
+
+</details>
 
 ---
 
-<a id="5-polarity"></a>
-## 5. Deciding polarity from shape
+<a id="2-recipe"></a>
+## 2. One recipe for every molecule
 
-A molecule is **polar** only if the vector sum of its bond dipoles (and lone-pair dipoles) is non-zero.
+![2. One recipe for every molecule](./assets/cards/d2.webp)
 
-**Procedure:**
-1. Identify polar bonds ($\Delta\text{EN} \ne 0$).
-2. Draw the 3-D shape (from VSEPR).
-3. Add bond dipoles as vectors — **symmetry cancels** them.
+<details><summary>📝 Text version (copy / search, clickable links)</summary>
 
-Symmetric shapes with identical outer atoms ($\text{CO}_2$, $\text{BF}_3$, $\text{CH}_4$, $\text{PCl}_5$,
-$\text{SF}_6$) are **non-polar**; lone pairs or unlike atoms break symmetry and create a net dipole.
+**Example** $\mathrm{XeOF_4}$:
+
+1. Outer electrons of the middle atom: Xe $8$.
+2. Bonds use: O $2$, four F $4$. Left: $2$ → **one lone pair**.
+3. Places: $5$ atoms + $1$ lone pair $=6$ → octahedral arrangement, $sp^3d^2$.
+4. Take away the lone pair: **square pyramid**.
+5. O needs more room (double bond): it stands on top, the lone pair opposite below.
+6. Dipole: not symmetrical → polar.
 
 > [!TIP]
-> The fast rule: **symmetric molecule with all-identical terminal atoms ⟹ non-polar**; a lone pair on the central
-> atom almost always makes it polar (its dipole has nothing to cancel it). Shape, not just bond polarity, decides.
+> Do it in this order every time. After ten molecules you need twenty seconds.
+
+</details>
 
 ---
 
-<a id="6-compare"></a>
-## 6. When each theory wins — VBT vs MOT vs VSEPR
+<a id="3-counting"></a>
+## 3. Counting without drawing
 
-| Theory | Good for | Fails at |
+![3. Counting without drawing](./assets/cards/d3.webp)
+
+<details><summary>📝 Text version (copy / search, clickable links)</summary>
+
+**Hybridisation of the middle atom:** places $=\frac12(V+M-q)$.
+
+| Species | $V$ | $M$ | $-q$ | Places | Atoms around | Lone pairs |
+|---|---|---|---|---|---|---|
+| $\mathrm{SO_4^{2-}}$ | $6$ | $0$ | $+2$ | $4$ | $4$ | $0$ |
+| $\mathrm{ICl_4^-}$ | $7$ | $4$ | $+1$ | $6$ | $4$ | $2$ |
+| $\mathrm{NO_2^+}$ | $5$ | $0$ | $-1$ | $2$ | $2$ | $0$ |
+| $\mathrm{XeO_3}$ | $8$ | $0$ | $0$ | $4$ | $3$ | $1$ |
+
+Lone pairs = places − atoms around.
+
+**Lone pairs in the whole molecule:** half of all outer electrons − number of bonds.
+
+> [!WARNING]
+> The formula needs a middle atom with paired electrons. For $\mathrm{NO_2}$ it gives $2.5$: take $3$, $sp^2$, with a single electron in one place.
+
+</details>
+
+---
+
+<a id="4-equator"></a>
+## 4. Why lone pairs choose the equator
+
+![4. Why lone pairs choose the equator](./assets/cards/d4.webp)
+
+<details><summary>📝 Text version (copy / search, clickable links)</summary>
+
+In a trigonal bipyramid the places are **not** equal:
+
+| Place | Neighbours at $90°$ | Neighbours at $120°$ |
 |---|---|---|
-| **VSEPR** | predicting shapes & bond angles | bond strength, magnetism, delocalisation |
-| **VBT / hybridization** | σ/π framework, geometry, localized bonds | paramagnetism of $\text{O}_2$, delocalised/odd-e⁻ species |
-| **MOT** | bond order, magnetism, spectra, ions | quick shape prediction (no simple geometry output) |
+| axial | $3$ | $0$ |
+| equatorial | $2$ | $2$ |
 
-> [!IMPORTANT]
-> No single theory does everything. Use **VSEPR for shape**, **hybridization for the bonding framework**, and
-> **MOT for bond order and magnetism**. Questions that ask "why is $\text{O}_2$ paramagnetic?" are signalling
-> **MOT**; "what is the shape of…?" signals **VSEPR**.
+Repulsion at $90°$ is much stronger than at $120°$. A lone pair needs most room, so it goes where only **two** neighbours are at $90°$: to the equator.
 
----
+- $\mathrm{SF_4}$: one on the equator → see-saw.
+- $\mathrm{ClF_3}$: two → T.
+- $\mathrm{XeF_2}$: three → a straight line.
 
-<a id="7-fajans"></a>
-## 7. Fajans' rules and the ionic–covalent continuum
+> [!TIP]
+> The same rule places double bonds: in $\mathrm{SOF_4}$ the O is on the equator.
 
-No bond is purely ionic or purely covalent. **Fajans' rules** predict covalent character in a nominally ionic
-bond:
-
-Covalent character **increases** with:
-1. **Small, highly charged cation** (high polarising power),
-2. **Large, highly charged anion** (high polarisability),
-3. **Pseudo-noble-gas (18-electron) cation configuration** (e.g. $\text{Cu}^+$, $\text{Ag}^+$).
-
-This explains colour, lower melting points and solubility of "ionic" compounds like $\text{AgI}$, $\text{AlCl}_3$.
-
-> [!IMPORTANT]
-> Fajans' rules connect to **percentage ionic character** and dipole moment: more polarisation ⟹ more electron
-> sharing ⟹ more covalent. The cation's **polarising power** ($\text{charge}/\text{size}^2$) and the anion's
-> **polarisability** (size) are the two levers — a compact way to rank covalent character across a series.
+</details>
 
 ---
 
-## ✅ Deep-dive takeaways
+<a id="5-symmetry"></a>
+## 5. Symmetry decides about the dipole
 
-> - **Lewis:** count valence e⁻ → skeleton → octets → multiple bonds; use **formal charge** as tie-breaker.
-> - **VSEPR:** steric number (σ + lone pairs) → electron geometry → subtract lone pairs for shape.
-> - **Hybridization = steric number** ($sp$…$sp^3d^2$); π-bonds don't count.
-> - **MOT:** mind the $\pi/\sigma$ ordering switch at O₂; bond order $= \tfrac{N_b - N_a}{2}$; unpaired e⁻ ⟹ paramagnetic.
-> - **Polarity:** vector-sum bond dipoles; symmetry cancels.
-> - **Theory choice:** VSEPR (shape), VBT (framework), MOT (bond order/magnetism).
-> - **Fajans:** small/highly-charged cation + large anion ⟹ more covalent character.
+![5. Symmetry decides about the dipole](./assets/cards/d5.webp)
 
-**Next:** [Formula Recap →](./05-formula-recap.md)
+<details><summary>📝 Text version (copy / search, clickable links)</summary>
+
+**Zero** for equal partners in these shapes: linear, trigonal planar, tetrahedral, trigonal bipyramidal, octahedral, and also **square planar** and linear with three lone pairs.
+
+**Not zero** if one partner is different, or the shape is bent, pyramidal, see-saw, T or square pyramidal.
+
+| Pair | Which is polar? |
+|---|---|
+| $\mathrm{BF_3}$, $\mathrm{NF_3}$ | $\mathrm{NF_3}$ (pyramid) |
+| $\mathrm{SF_4}$, $\mathrm{XeF_4}$ | $\mathrm{SF_4}$ (see-saw) |
+| cis- and trans-CHCl=CHCl | cis |
+| $\mathrm{CO_2}$, $\mathrm{SO_2}$ | $\mathrm{SO_2}$ |
+
+> [!IMPORTANT]
+> A measured dipole moment is a proof of shape. $\mu=0$ for $\mathrm{CO_2}$ **proves** that it is linear.
+
+</details>
+
+---
+
+<a id="6-mixing"></a>
+## 6. Why the orbital order changes after nitrogen
+
+![6. Why the orbital order changes after nitrogen](./assets/cards/d6.webp)
+
+<details><summary>📝 Text version (copy / search, clickable links)</summary>
+
+$\sigma_{2s}$ and $\sigma_{2p}$ have the same symmetry. If $2s$ and $2p$ are close in energy, they push each other apart: $\sigma_{2p}$ is pushed **up**, above $\pi_{2p}$.
+
+| | B | C | N | O | F |
+|---|---|---|---|---|---|
+| Gap $2s$–$2p$ | small | small | medium | large | very large |
+| Mixing | strong | strong | enough | weak | none |
+
+**The proof:** $\mathrm{B_2}$ is paramagnetic. This is only possible if its last two electrons are in the two $\pi$ orbitals.
+
+> [!NOTE]
+> The bond order does not depend on this order. The **magnetism** of $\mathrm{B_2}$ and $\mathrm{C_2}$ does.
+
+</details>
+
+---
+
+<a id="7-ladder"></a>
+## 7. The 14-electron ladder
+
+![7. The 14-electron ladder](./assets/cards/d7.webp)
+
+<details><summary>📝 Text version (copy / search, clickable links)</summary>
+
+Total electrons (with $1s$):
+
+| Electrons | 10 | 11 | 12 | 13 | **14** | 15 | 16 | 17 | 18 |
+|---|---|---|---|---|---|---|---|---|---|
+| Bond order | $1$ | $1.5$ | $2$ | $2.5$ | **3** | $2.5$ | $2$ | $1.5$ | $1$ |
+| Examples | $\mathrm{B_2}$ | | $\mathrm{C_2}$ | $\mathrm{N_2^+}$, CN | $\mathrm{N_2}$, CO, $\mathrm{NO^+}$, $\mathrm{CN^-}$ | NO, $\mathrm{O_2^+}$ | $\mathrm{O_2}$ | $\mathrm{O_2^-}$ | $\mathrm{F_2}$, $\mathrm{O_2^{2-}}$ |
+
+- Below $14$: the electrons fill bonding orbitals. Above: antibonding ones.
+- Odd number of electrons → always paramagnetic. Even → diamagnetic, except $\mathrm{B_2}$ ($10$) and $\mathrm{O_2}$ ($16$).
+
+> [!TIP]
+> Learn this one line, and nearly every question about bond order takes five seconds.
+
+</details>
+
+---
+
+<a id="8-forces"></a>
+## 8. Forces between molecules
+
+![8. Forces between molecules](./assets/cards/d8.webp)
+
+<details><summary>📝 Text version (copy / search, clickable links)</summary>
+
+| Force | Between | About |
+|---|---|---|
+| Dispersion (London) | all molecules, grows with size | $1$ to $40$ kJ/mol |
+| Dipole–dipole | polar molecules | $2$ to $10$ kJ/mol |
+| Hydrogen bond | H on F, O, N | $10$ to $40$ kJ/mol |
+| For comparison: covalent bond | atoms | $150$ to $950$ kJ/mol |
+
+**Boiling needs only these forces, not the bonds inside.** So $\mathrm{I_2}$ is solid and $\mathrm{Cl_2}$ is a gas, although the bond in $\mathrm{Cl_2}$ is stronger.
+
+> [!WARNING]
+> "Water boils at $100$ °C because the O–H bond is strong" is wrong. Steam is still $\mathrm{H_2O}$.
+
+</details>
+
+---
+
+<a id="9-astronomy"></a>
+## 9. Molecules in space
+
+![9. Molecules in space](./assets/cards/d9.webp)
+
+<details><summary>📝 Text version (copy / search, clickable links)</summary>
+
+More than $300$ kinds of molecules are known between the stars.
+
+- $\mathrm{HeH^+}$ was the **first molecule** of the universe. It was seen in space only in 2019. Bond order $1$, although helium "does not bond".
+- $\mathrm{H_3^+}$, a triangle with only two electrons, starts most of the chemistry in cold clouds.
+- **CO** has the strongest bond of all diatomic molecules ($1072$ kJ/mol). It survives the light of stars, so astronomers use it to map cold gas.
+- $\mathrm{H_2}$ and $\mathrm{N_2}$ have no dipole moment. They hardly send radio waves and are difficult to see. CO has a small one, so it gives a signal.
+
+**Why is the Earth warm?** $\mathrm{CO_2}$ and $\mathrm{H_2O}$ absorb infrared light, because their dipole moments change when they vibrate. $\mathrm{N_2}$ and $\mathrm{O_2}$ do not.
+
+> [!NOTE]
+> A molecule without dipole moment can still absorb: when $\mathrm{CO_2}$ **bends**, its dipole moment is no longer zero for a moment.
+
+</details>
+
+---
+
+<a id="10-exam-traps"></a>
+## 10. Exam traps checklist
+
+![10. Exam traps checklist](./assets/cards/d10.webp)
+
+<details><summary>📝 Text version (copy / search, clickable links)</summary>
+
+- [ ] Shape names the atoms only, not the lone pairs.
+- [ ] $\mathrm{SF_4}$ is not tetrahedral, $\mathrm{XeF_4}$ is not tetrahedral, $\mathrm{I_3^-}$ is linear.
+- [ ] Double bond = **one** place.
+- [ ] $\mathrm{B_2}$ and $\mathrm{C_2}$: $\pi$ below $\sigma$.
+- [ ] $\mathrm{O_2^+}$ is shorter than $\mathrm{O_2}$, $\mathrm{N_2^+}$ longer than $\mathrm{N_2}$.
+- [ ] $\mathrm{NF_3}$ has a smaller dipole moment than $\mathrm{NH_3}$.
+- [ ] More Cl is not more polar: $\mathrm{CHCl_3}$ is less polar than $\mathrm{CH_3Cl}$.
+- [ ] Hydrogen bond **inside** a molecule does not raise the boiling point.
+- [ ] $\mathrm{BF_3}$ is the weakest Lewis acid of the boron halides.
+- [ ] Chlorides of small, highly charged cations are covalent.
+- [ ] No more than four bonds for C, N, O, F.
+
+</details>
+

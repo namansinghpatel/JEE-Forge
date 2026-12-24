@@ -1,557 +1,1127 @@
-# Chemical Bonding & Molecular Structure — Practice Range
+# Chemical Bonding — Practice Range
 
-> **35 practice problems**, graded **Basic (10) · Medium (15) · Advanced (10)**. Each has an **approach hint**
-> (open after a real attempt) and a **collapsible full solution**. Topics: Lewis & formal charge, VSEPR,
-> hybridization, bond parameters, MOT, dipole moment, resonance, hydrogen bonding, Fajans' rules.
+> **45 problems to solve yourself**: 🟢 Basic (P1–P15) · 🟡 Medium (P16–P30, JEE Main level) · 🔴 Advanced (P31–P45, JEE Advanced pattern).
+> Use pen and paper. Open the hint only after an honest try.
+> **Print it in colour:** [practice.pdf](./assets/practice.pdf) (questions first, then hints, then solutions)
 
-<!-- RENDERING: inside math use \cdot, \to, \text{...} for formulae, subscripts. -->
+> **Convention:** dipole arrows point to the negative end. $e\times1$ Å $=4.80$ D. Expanded octets are described with $sp^3d$ and $sp^3d^2$, as in NCERT and JEE.
 
-> **Key tools:** FC $= V - L - \tfrac12 B$; steric number (σ + lone pairs) → hybridization; bond order $= \tfrac{N_b - N_a}{2}$; $\mu = q\,d$ (vector); H-bond needs H–F/O/N.
+Related: [Concepts](./01-concepts.md) · [Solved Numericals](./02-solved-numericals.md) · [Formula Sheet](./05-formula-recap.md)
 
 ---
 
 ## 📑 Index
 
-- [Basic (P1–P10)](#basic)
-- [Medium (P11–P25)](#medium)
-- [Advanced (P26–P35)](#advanced)
+**🟢 Basic** — [P1](#p1) Two counts · [P2](#p2) Charge on sulphur · [P3](#p3) Two dioxides · [P4](#p4) Lone pairs in the middle · [P5](#p5) Boron takes a fourth partner · [P6](#p6) Ethyne and benzene · [P7](#p7) The simplest molecules · [P8](#p8) Find the polar ones · [P9](#p9) Stronger lattice · [P10](#p10) Inside or outside? · [P11](#p11) One more proton · [P12](#p12) Not attracted · [P13](#p13) Halogen hydrides · [P14](#p14) Floating ice · [P15](#p15) Growing covalent character
 
-Related: [Concepts](./01-concepts.md) · [Solved Numericals](./02-solved-numericals.md) · [Formula Recap](./05-formula-recap.md)
+**🟡 Medium (JEE Main level)** — [P16](#p16) More shapes · [P17](#p17) Cyanate · [P18](#p18) One electron makes the difference · [P19](#p19) Three light molecules · [P20](#p20) Four look-alikes · [P21](#p21) Water and hydrogen sulphide · [P22](#p22) How ionic is HBr? · [P23](#p23) Chlorinated methanes · [P24](#p24) Equal bonds · [P25](#p25) Propyne · [P26](#p26) Water beats hydrogen fluoride · [P27](#p27) Sodium halides · [P28](#p28) Six fluorines · [P29](#p29) Count the angles · [P30](#p30) Antibonding electrons
+
+**🔴 Advanced (JEE Advanced pattern)** — [P31](#p31) Angle of water · [P32](#p32) s character in ammonia · [P33](#p33) Same electrons, same shape · [P34](#p34) Matching: bond orders · [P35](#p35) A rare shape · [P36](#p36) All lone pairs · [P37](#p37) Lattice of sodium fluoride · [P38](#p38) Bonds in a glass of ice · [P39](#p39) Lithium fluoride · [P40](#p40) Oxygen in three solids · [P41](#p41) Aluminium chloride vapour · [P42](#p42) Bent's rule · [P43](#p43) Solid phosphorus pentachloride · [P44](#p44) The first molecules · [P45](#p45) A polar element
+
+[How to log your attempts](#log)
 
 ---
 
 <a id="basic"></a>
-## 🟢 Basic (P1–P10)
+## 🟢 Basic
 
-### P1
-> Classify the bond in $\text{MgO}$ as ionic or covalent.
+<a id="p1"></a>
+### P1 · Two counts
 
-<details><summary>🧭 Approach</summary>
+![P1 Two counts](./assets/cards/p1.webp)
 
-Metal + non-metal with large EN difference.
+<details><summary>💡 Hint</summary>
+
+Positive charge: subtract. Negative: add.
 </details>
 
 <details><summary>✅ Solution</summary>
 
-Ionic ($\text{Mg}^{2+}\,\text{O}^{2-}$).
+![P1 solution](./assets/cards/p1-solution.webp)
+</details>
+
+<details><summary>📝 Text version (question and solution)</summary>
+
+**Question.** How many outer electrons are in the Lewis structures of $\mathrm{NH_4^+}$ and $\mathrm{SO_4^{2-}}$?
+
+**Solution.** $\mathbf8$ and $\mathbf{32}$
 </details>
 
 ---
 
-### P2
-> How many lone pairs are on the oxygen in water?
+<a id="p2"></a>
+### P2 · Charge on sulphur
 
-<details><summary>🧭 Approach</summary>
+![P2 Charge on sulphur](./assets/cards/p2.webp)
 
-O has 6 valence e⁻, 2 in bonds.
+<details><summary>💡 Hint</summary>
+
+$6-$ bonds.
 </details>
 
 <details><summary>✅ Solution</summary>
 
-2 lone pairs.
+![P2 solution](./assets/cards/p2-solution.webp)
+</details>
+
+<details><summary>📝 Text version (question and solution)</summary>
+
+**Question.** Find the formal charge of S in $\mathrm{SO_4^{2-}}$ (i) with four single bonds (ii) with two double and two single bonds.
+
+**Solution.** $\mathbf{+2}$ and $\mathbf0$
 </details>
 
 ---
 
-### P3
-> State the shape of $\text{BF}_3$.
+<a id="p3"></a>
+### P3 · Two dioxides
 
-<details><summary>🧭 Approach</summary>
+![P3 Two dioxides](./assets/cards/p3.webp)
 
-3 bond pairs, no lone pair.
+<details><summary>💡 Hint</summary>
+
+Lone pairs on the central atom?
 </details>
 
 <details><summary>✅ Solution</summary>
 
-Trigonal planar ($120°$).
+![P3 solution](./assets/cards/p3-solution.webp)
+</details>
+
+<details><summary>📝 Text version (question and solution)</summary>
+
+**Question.** Why is $\mathrm{CO_2}$ linear and $\mathrm{SO_2}$ bent?
+
+**Solution.** C has **none**, S has **one**
 </details>
 
 ---
 
-### P4
-> Hybridization of carbon in $\text{CO}_2$?
+<a id="p4"></a>
+### P4 · Lone pairs in the middle
 
-<details><summary>🧭 Approach</summary>
+![P4 Lone pairs in the middle](./assets/cards/p4.webp)
 
-Steric number = 2 σ + 0 LP.
+<details><summary>💡 Hint</summary>
+
+Outer electrons − bonds, divided by $2$.
 </details>
 
 <details><summary>✅ Solution</summary>
 
-$sp$.
+![P4 solution](./assets/cards/p4-solution.webp)
+</details>
+
+<details><summary>📝 Text version (question and solution)</summary>
+
+**Question.** How many lone pairs has the central atom in $\mathrm{NH_3}$, $\mathrm{XeF_2}$, $\mathrm{ClF_3}$, $\mathrm{SF_6}$?
+
+**Solution.** $\mathbf{1,3,2,0}$
 </details>
 
 ---
 
-### P5
-> Which bond is stronger: single or triple C–C?
+<a id="p5"></a>
+### P5 · Boron takes a fourth partner
 
-<details><summary>🧭 Approach</summary>
+![P5 Boron takes a fourth partner](./assets/cards/p5.webp)
 
-Bond energy ∝ bond order.
+<details><summary>💡 Hint</summary>
+
+$3$ and $4$ $\sigma$ bonds.
 </details>
 
 <details><summary>✅ Solution</summary>
 
-Triple.
+![P5 solution](./assets/cards/p5-solution.webp)
+</details>
+
+<details><summary>📝 Text version (question and solution)</summary>
+
+**Question.** Give hybridisation and shape of $\mathrm{BF_3}$ and $\mathrm{BF_4^-}$.
+
+**Solution.** $\mathbf{sp^2}$, planar; $\mathbf{sp^3}$, tetrahedral
 </details>
 
 ---
 
-### P6
-> Does $\text{CCl}_4$ have a net dipole moment?
+<a id="p6"></a>
+### P6 · Ethyne and benzene
 
-<details><summary>🧭 Approach</summary>
+![P6 Ethyne and benzene](./assets/cards/p6.webp)
 
-Symmetric tetrahedral.
+<details><summary>💡 Hint</summary>
+
+Benzene: $6$ C–C, $6$ C–H, three double bonds.
 </details>
 
 <details><summary>✅ Solution</summary>
 
-No ($\mu = 0$, dipoles cancel).
+![P6 solution](./assets/cards/p6-solution.webp)
+</details>
+
+<details><summary>📝 Text version (question and solution)</summary>
+
+**Question.** Count $\sigma$ and $\pi$ bonds in $\mathrm{C_2H_2}$ and $\mathrm{C_6H_6}$.
+
+**Solution.** $\mathbf{3\sigma,2\pi}$; $\mathbf{12\sigma,3\pi}$
 </details>
 
 ---
 
-### P7
-> Name the three atoms that enable hydrogen bonding.
+<a id="p7"></a>
+### P7 · The simplest molecules
 
-<details><summary>🧭 Approach</summary>
+![P7 The simplest molecules](./assets/cards/p7.webp)
 
-Small, highly electronegative.
+<details><summary>💡 Hint</summary>
+
+$1$, $2$, $4$ electrons.
 </details>
 
 <details><summary>✅ Solution</summary>
 
-F, O, N.
+![P7 solution](./assets/cards/p7-solution.webp)
+</details>
+
+<details><summary>📝 Text version (question and solution)</summary>
+
+**Question.** Find the bond order of $\mathrm{H_2^+}$, $\mathrm{H_2}$ and $\mathrm{He_2}$.
+
+**Solution.** $\mathbf{0.5,1,0}$
 </details>
 
 ---
 
-### P8
-> What is the bond order of a single bond?
+<a id="p8"></a>
+### P8 · Find the polar ones
 
-<details><summary>🧭 Approach</summary>
+![P8 Find the polar ones](./assets/cards/p8.webp)
 
-Definition.
+<details><summary>💡 Hint</summary>
+
+Symmetry.
 </details>
 
 <details><summary>✅ Solution</summary>
 
-1.
+![P8 solution](./assets/cards/p8-solution.webp)
+</details>
+
+<details><summary>📝 Text version (question and solution)</summary>
+
+**Question.** Which are polar: $\mathrm{NH_3}$, $\mathrm{BF_3}$, HCl, $\mathrm{SF_6}$?
+
+**Solution.** $\mathbf{NH_3}$ and **HCl**
 </details>
 
 ---
 
-### P9
-> How many σ bonds in $\text{CH}_4$?
+<a id="p9"></a>
+### P9 · Stronger lattice
 
-<details><summary>🧭 Approach</summary>
+![P9 Stronger lattice](./assets/cards/p9.webp)
 
-4 C–H bonds.
+<details><summary>💡 Hint</summary>
+
+Distance; charges.
 </details>
 
 <details><summary>✅ Solution</summary>
 
-4 σ-bonds.
+![P9 solution](./assets/cards/p9-solution.webp)
+</details>
+
+<details><summary>📝 Text version (question and solution)</summary>
+
+**Question.** Which has the larger lattice enthalpy: (i) NaF or CsI (ii) CaO or NaF?
+
+**Solution.** (i) **NaF** (ii) **CaO**
 </details>
 
 ---
 
-### P10
-> Is $\text{N}_2$ diamagnetic or paramagnetic?
+<a id="p10"></a>
+### P10 · Inside or outside?
 
-<details><summary>🧭 Approach</summary>
+![P10 Inside or outside?](./assets/cards/p10.webp)
 
-All electrons paired in MOT.
+<details><summary>💡 Hint</summary>
+
+OH and CHO are neighbours.
 </details>
 
 <details><summary>✅ Solution</summary>
 
-Diamagnetic.
+![P10 solution](./assets/cards/p10-solution.webp)
+</details>
+
+<details><summary>📝 Text version (question and solution)</summary>
+
+**Question.** Is the hydrogen bond in salicylaldehyde (2-hydroxybenzaldehyde) between molecules or inside one?
+
+**Solution.** **Inside** (intramolecular)
+</details>
+
+---
+
+<a id="p11"></a>
+### P11 · One more proton
+
+![P11 One more proton](./assets/cards/p11.webp)
+
+<details><summary>💡 Hint</summary>
+
+Who gives both electrons?
+</details>
+
+<details><summary>✅ Solution</summary>
+
+![P11 solution](./assets/cards/p11-solution.webp)
+</details>
+
+<details><summary>📝 Text version (question and solution)</summary>
+
+**Question.** Which kind of bond forms when $\mathrm{H^+}$ joins $\mathrm{H_2O}$? What is the shape of $\mathrm{H_3O^+}$?
+
+**Solution.** **Coordinate** bond from O; **pyramidal**
+</details>
+
+---
+
+<a id="p12"></a>
+### P12 · Not attracted
+
+![P12 Not attracted](./assets/cards/p12.webp)
+
+<details><summary>💡 Hint</summary>
+
+NO has an odd number of electrons.
+</details>
+
+<details><summary>✅ Solution</summary>
+
+![P12 solution](./assets/cards/p12-solution.webp)
+</details>
+
+<details><summary>📝 Text version (question and solution)</summary>
+
+**Question.** Which is diamagnetic: $\mathrm{N_2}$, $\mathrm{O_2}$, NO?
+
+**Solution.** $\mathbf{N_2}$
+</details>
+
+---
+
+<a id="p13"></a>
+### P13 · Halogen hydrides
+
+![P13 Halogen hydrides](./assets/cards/p13.webp)
+
+<details><summary>💡 Hint</summary>
+
+Size of the halogen.
+</details>
+
+<details><summary>✅ Solution</summary>
+
+![P13 solution](./assets/cards/p13-solution.webp)
+</details>
+
+<details><summary>📝 Text version (question and solution)</summary>
+
+**Question.** Arrange HF, HCl, HBr, HI by bond length and by bond enthalpy.
+
+**Solution.** Length: $\mathbf{HF<HCl<HBr<HI}$. Enthalpy: the **opposite** order.
+</details>
+
+---
+
+<a id="p14"></a>
+### P14 · Floating ice
+
+![P14 Floating ice](./assets/cards/p14.webp)
+
+<details><summary>💡 Hint</summary>
+
+Four hydrogen bonds hold each molecule in a fixed, open pattern.
+</details>
+
+<details><summary>✅ Solution</summary>
+
+![P14 solution](./assets/cards/p14-solution.webp)
+</details>
+
+<details><summary>📝 Text version (question and solution)</summary>
+
+**Question.** Why does ice float on water?
+
+**Solution.** The open structure needs **more space**: the density of ice is lower ($0.92$)
+</details>
+
+---
+
+<a id="p15"></a>
+### P15 · Growing covalent character
+
+![P15 Growing covalent character](./assets/cards/p15.webp)
+
+<details><summary>💡 Hint</summary>
+
+Charge of the cation grows, size falls.
+</details>
+
+<details><summary>✅ Solution</summary>
+
+![P15 solution](./assets/cards/p15-solution.webp)
+</details>
+
+<details><summary>📝 Text version (question and solution)</summary>
+
+**Question.** Arrange $\mathrm{AlCl_3}$, NaCl, $\mathrm{MgCl_2}$ by covalent character.
+
+**Solution.** $\mathbf{NaCl<MgCl_2<AlCl_3}$
 </details>
 
 ---
 
 <a id="medium"></a>
-## 🟡 Medium (P11–P25)
+## 🟡 Medium (JEE Main level)
 
-### P11
-> Formal charge on nitrogen in $\text{NH}_4^+$ (4 N–H bonds, no lone pair).
+<a id="p16"></a>
+### P16 · More shapes
 
-<details><summary>🧭 Approach</summary>
+![P16 More shapes](./assets/cards/p16.webp)
 
-FC $= V - L - \tfrac12 B$, $V = 5$, $L = 0$, $B = 8$.
+<details><summary>💡 Hint</summary>
+
+Total pairs: $6$, $5$, $4$.
 </details>
 
 <details><summary>✅ Solution</summary>
 
-$5 - 0 - 4 = +1$.
+![P16 solution](./assets/cards/p16-solution.webp)
+</details>
+
+<details><summary>📝 Text version (question and solution)</summary>
+
+**Question.** Find the shapes of $\mathrm{BrF_5}$, $\mathrm{ICl_2^-}$ and $\mathrm{SF_2}$.
+
+**Solution.** **Square pyramidal, linear, bent**
 </details>
 
 ---
 
-### P12
-> Shape and hybridization of $\text{H}_2\text{O}$.
+<a id="p17"></a>
+### P17 · Cyanate
 
-<details><summary>🧭 Approach</summary>
+![P17 Cyanate](./assets/cards/p17.webp)
 
-Steric number = 2 + 2.
+<details><summary>💡 Hint</summary>
+
+On which atom is the charge $-1$?
 </details>
 
 <details><summary>✅ Solution</summary>
 
-$sp^3$, bent ($104.5°$).
+![P17 solution](./assets/cards/p17-solution.webp)
+</details>
+
+<details><summary>📝 Text version (question and solution)</summary>
+
+**Question.** Which structure of $\mathrm{OCN^-}$ counts more: $\mathrm{[O=C=N]^-}$ or $\mathrm{[O-C\equiv N]^-}$?
+
+**Solution.** $\mathbf{[O-C\equiv N]^-}$: the charge is on O, the more electronegative atom
 </details>
 
 ---
 
-### P13
-> Predict the shape of $\text{BeCl}_2$.
+<a id="p18"></a>
+### P18 · One electron makes the difference
 
-<details><summary>🧭 Approach</summary>
+![P18 One electron makes the difference](./assets/cards/p18.webp)
 
-2 bond pairs, no lone pair.
+<details><summary>💡 Hint</summary>
+
+$0$, $1$, $2$ non-bonding electrons on N.
 </details>
 
 <details><summary>✅ Solution</summary>
 
-Linear ($180°$), $sp$.
+![P18 solution](./assets/cards/p18-solution.webp)
+</details>
+
+<details><summary>📝 Text version (question and solution)</summary>
+
+**Question.** The angles in $\mathrm{NO_2^+}$, $\mathrm{NO_2}$, $\mathrm{NO_2^-}$ are $180°$, $134°$, $115°$. Explain.
+
+**Solution.** **No** lone electron, **one**, a **pair**: the repulsion grows
 </details>
 
 ---
 
-### P14
-> Bond order of $\text{F}_2$ ($N_b = 10$, $N_a = 8$).
+<a id="p19"></a>
+### P19 · Three light molecules
 
-<details><summary>🧭 Approach</summary>
+![P19 Three light molecules](./assets/cards/p19.webp)
 
-Bond-order formula.
+<details><summary>💡 Hint</summary>
+
+$6$, $8$, $14$ outer electrons.
 </details>
 
 <details><summary>✅ Solution</summary>
 
-$\tfrac{10-8}{2} = 1$.
+![P19 solution](./assets/cards/p19-solution.webp)
+</details>
+
+<details><summary>📝 Text version (question and solution)</summary>
+
+**Question.** Find bond order and unpaired electrons of $\mathrm{B_2}$, $\mathrm{C_2}$, $\mathrm{F_2}$.
+
+**Solution.** $\mathbf{1,2}$; $\mathbf{2,0}$; $\mathbf{1,0}$
 </details>
 
 ---
 
-### P15
-> Which has a larger bond angle: $\text{NH}_3$ or $\text{H}_2\text{O}$?
+<a id="p20"></a>
+### P20 · Four look-alikes
 
-<details><summary>🧭 Approach</summary>
+![P20 Four look-alikes](./assets/cards/p20.webp)
 
-Fewer lone pairs ⟹ larger angle.
+<details><summary>💡 Hint</summary>
+
+Count electrons.
 </details>
 
 <details><summary>✅ Solution</summary>
 
-$\text{NH}_3$ ($107°$ vs $104.5°$).
+![P20 solution](./assets/cards/p20-solution.webp)
+</details>
+
+<details><summary>📝 Text version (question and solution)</summary>
+
+**Question.** $\mathrm{N_2}$, CO, $\mathrm{CN^-}$ and $\mathrm{NO^+}$ have the same bond order. Which one, and why?
+
+**Solution.** $\mathbf3$: all have $\mathbf{14}$ electrons
 </details>
 
 ---
 
-### P16
-> Number of σ and π bonds in $\text{CO}_2$ (O=C=O).
+<a id="p21"></a>
+### P21 · Water and hydrogen sulphide
 
-<details><summary>🧭 Approach</summary>
+![P21 Water and hydrogen sulphide](./assets/cards/p21.webp)
 
-Each double bond = 1σ + 1π.
+<details><summary>💡 Hint</summary>
+
+Where are the bonding pairs?
 </details>
 
 <details><summary>✅ Solution</summary>
 
-2 σ and 2 π.
+![P21 solution](./assets/cards/p21-solution.webp)
+</details>
+
+<details><summary>📝 Text version (question and solution)</summary>
+
+**Question.** Why is the angle in $\mathrm{H_2S}$ ($92°$) smaller than in $\mathrm{H_2O}$ ($104.5°$)?
+
+**Solution.** S is larger and less electronegative: bonding pairs **farther** from S repel less; nearly pure $p$ bonds
 </details>
 
 ---
 
-### P17
-> Hybridization of sulfur in $\text{SF}_6$.
+<a id="p22"></a>
+### P22 · How ionic is HBr?
 
-<details><summary>🧭 Approach</summary>
+![P22 How ionic is HBr?](./assets/cards/p22.webp)
 
-Steric number 6.
+<details><summary>💡 Hint</summary>
+
+$4.80$ D for each Å.
 </details>
 
 <details><summary>✅ Solution</summary>
 
-$sp^3d^2$.
+![P22 solution](./assets/cards/p22-solution.webp)
+</details>
+
+<details><summary>📝 Text version (question and solution)</summary>
+
+**Question.** HBr: $1.41$ Å, $0.82$ D. Find the percentage ionic character.
+
+**Solution.** $\dfrac{0.82}{6.77}=\mathbf{12\%}$
 </details>
 
 ---
 
-### P18
-> Which is more covalent by Fajans' rules: $\text{LiCl}$ or $\text{KCl}$?
+<a id="p23"></a>
+### P23 · Chlorinated methanes
 
-<details><summary>🧭 Approach</summary>
+![P23 Chlorinated methanes](./assets/cards/p23.webp)
 
-Smaller cation ⟹ more covalent.
+<details><summary>💡 Hint</summary>
+
+Add the arrows. In $\mathrm{CHCl_3}$ they partly cancel.
 </details>
 
 <details><summary>✅ Solution</summary>
 
-$\text{LiCl}$ ($\text{Li}^+$ smaller, higher polarising power).
+![P23 solution](./assets/cards/p23-solution.webp)
+</details>
+
+<details><summary>📝 Text version (question and solution)</summary>
+
+**Question.** Arrange $\mathrm{CH_3Cl}$, $\mathrm{CH_2Cl_2}$, $\mathrm{CHCl_3}$, $\mathrm{CCl_4}$ by dipole moment.
+
+**Solution.** $\mathbf{CH_3Cl>CH_2Cl_2>CHCl_3>CCl_4}$ ($1.87$, $1.60$, $1.04$, $0$ D)
 </details>
 
 ---
 
-### P19
-> Shape of $\text{PCl}_5$.
+<a id="p24"></a>
+### P24 · Equal bonds
 
-<details><summary>🧭 Approach</summary>
+![P24 Equal bonds](./assets/cards/p24.webp)
 
-5 bond pairs.
+<details><summary>💡 Hint</summary>
+
+Bonds ÷ places.
 </details>
 
 <details><summary>✅ Solution</summary>
 
-Trigonal bipyramidal ($sp^3d$).
+![P24 solution](./assets/cards/p24-solution.webp)
+</details>
+
+<details><summary>📝 Text version (question and solution)</summary>
+
+**Question.** Find the average bond order in $\mathrm{NO_3^-}$ and $\mathrm{O_3}$.
+
+**Solution.** $\mathbf{1.33}$ and $\mathbf{1.5}$
 </details>
 
 ---
 
-### P20
-> Why is ice less dense than liquid water?
+<a id="p25"></a>
+### P25 · Propyne
 
-<details><summary>🧭 Approach</summary>
+![P25 Propyne](./assets/cards/p25.webp)
 
-Hydrogen-bonded open structure.
+<details><summary>💡 Hint</summary>
+
+$sp$ atoms make $180°$.
 </details>
 
 <details><summary>✅ Solution</summary>
 
-In ice, H-bonds hold molecules in an open hexagonal lattice with more empty space, lowering density.
+![P25 solution](./assets/cards/p25-solution.webp)
+</details>
+
+<details><summary>📝 Text version (question and solution)</summary>
+
+**Question.** Give the hybridisation of the three carbons in $\mathrm{CH_3{-}C{\equiv}CH}$. How many atoms lie on one straight line?
+
+**Solution.** $\mathbf{sp^3,sp,sp}$; $\mathbf4$ atoms: C–C≡C–H
 </details>
 
 ---
 
-### P21
-> Bond order of $\text{CO}$ ($N_b = 10$, $N_a = 4$).
+<a id="p26"></a>
+### P26 · Water beats hydrogen fluoride
 
-<details><summary>🧭 Approach</summary>
+![P26 Water beats hydrogen fluoride](./assets/cards/p26.webp)
 
-Bond-order formula.
+<details><summary>💡 Hint</summary>
+
+How many hydrogen bonds for each molecule?
 </details>
 
 <details><summary>✅ Solution</summary>
 
-$\tfrac{10-4}{2} = 3$.
+![P26 solution](./assets/cards/p26-solution.webp)
+</details>
+
+<details><summary>📝 Text version (question and solution)</summary>
+
+**Question.** The hydrogen bond in HF is stronger. Why does water boil higher ($100$ against $20$ °C)?
+
+**Solution.** Water: up to **four** for each molecule, HF only **two**
 </details>
 
 ---
 
-### P22
-> Hybridization of carbon in $\text{HC≡CH}$.
+<a id="p27"></a>
+### P27 · Sodium halides
 
-<details><summary>🧭 Approach</summary>
+![P27 Sodium halides](./assets/cards/p27.webp)
 
-Steric number = 2 σ + 0 LP.
+<details><summary>💡 Hint</summary>
+
+Distance between the ions, and Fajans.
 </details>
 
 <details><summary>✅ Solution</summary>
 
-$sp$.
+![P27 solution](./assets/cards/p27-solution.webp)
+</details>
+
+<details><summary>📝 Text version (question and solution)</summary>
+
+**Question.** Arrange NaF, NaCl, NaBr, NaI by melting point.
+
+**Solution.** $\mathbf{NaF>NaCl>NaBr>NaI}$
 </details>
 
 ---
 
-### P23
-> Is $\text{BF}_3$ polar or non-polar?
+<a id="p28"></a>
+### P28 · Six fluorines
 
-<details><summary>🧭 Approach</summary>
+![P28 Six fluorines](./assets/cards/p28.webp)
 
-Symmetric trigonal planar.
+<details><summary>💡 Hint</summary>
+
+Size and orbitals.
 </details>
 
 <details><summary>✅ Solution</summary>
 
-Non-polar ($\mu = 0$; bond dipoles cancel).
+![P28 solution](./assets/cards/p28-solution.webp)
+</details>
+
+<details><summary>📝 Text version (question and solution)</summary>
+
+**Question.** Why does $\mathrm{SF_6}$ exist, but not $\mathrm{OF_6}$?
+
+**Solution.** O is in period 2: only **four** outer orbitals, and too small
 </details>
 
 ---
 
-### P24
-> Formal charge on each O in $\text{CO}_3^{2-}$ (two single-bonded O⁻, one double-bonded O).
+<a id="p29"></a>
+### P29 · Count the angles
 
-<details><summary>🧭 Approach</summary>
+![P29 Count the angles](./assets/cards/p29.webp)
 
-Single-bonded O: $6 - 6 - 1$; double-bonded O: $6 - 4 - 2$.
+<details><summary>💡 Hint</summary>
+
+$10$ pairs in all.
 </details>
 
 <details><summary>✅ Solution</summary>
 
-Single-bonded O $= -1$ (each), double-bonded O $= 0$. (By resonance all three are equivalent, average $-\tfrac23$.)
+![P29 solution](./assets/cards/p29-solution.webp)
+</details>
+
+<details><summary>📝 Text version (question and solution)</summary>
+
+**Question.** In $\mathrm{PCl_5}$ how many Cl–P–Cl angles are $90°$, $120°$ and $180°$?
+
+**Solution.** $\mathbf{6,3,1}$
 </details>
 
 ---
 
-### P25
-> Give the shape of $\text{SO}_2$.
+<a id="p30"></a>
+### P30 · Antibonding electrons
 
-<details><summary>🧭 Approach</summary>
+![P30 Antibonding electrons](./assets/cards/p30.webp)
 
-S: 2 bond pairs + 1 lone pair = steric number 3.
+<details><summary>💡 Hint</summary>
+
+$\sigma_{1s}^*$, $\sigma_{2s}^*$, $\pi_{2p}^*$.
 </details>
 
 <details><summary>✅ Solution</summary>
 
-Bent ($sp^2$, ~$119°$).
+![P30 solution](./assets/cards/p30-solution.webp)
+</details>
+
+<details><summary>📝 Text version (question and solution)</summary>
+
+**Question.** How many electrons are in antibonding orbitals in $\mathrm{O_2}$ (with the $1s$ shell)?
+
+**Solution.** $2+2+2=\mathbf6$
 </details>
 
 ---
 
 <a id="advanced"></a>
-## 🔴 Advanced (P26–P35)
+## 🔴 Advanced (JEE Advanced pattern)
 
-### P26
-> Write the MO configuration of $\text{N}_2$ and give its bond order.
+<a id="p31"></a>
+### P31 · Angle of water
 
-<details><summary>🧭 Approach</summary>
+![P31 Angle of water](./assets/cards/p31.webp)
 
-14 electrons; note the $\pi_{2p}$ below $\sigma_{2p}$ ordering for N₂.
+<details><summary>💡 Hint</summary>
+
+$\cos\dfrac\theta2=\dfrac{\mu}{2\mu_b}$.
 </details>
 
 <details><summary>✅ Solution</summary>
 
-$\sigma_{1s}^2\sigma^{*2}_{1s}\sigma_{2s}^2\sigma^{*2}_{2s}\pi_{2p}^4\sigma_{2p}^2$; $N_b = 10$, $N_a = 4$ → bond order 3.
+![P31 solution](./assets/cards/p31-solution.webp)
+</details>
+
+<details><summary>📝 Text version (question and solution)</summary>
+
+**Question.** *(Numerical)* The dipole moment of water is $1.85$ D, the O–H bond moment $1.51$ D. Find the angle.
+
+**Solution.** $\cos\dfrac\theta2=0.6126$: $\mathbf{104.4°}$
 </details>
 
 ---
 
-### P27
-> Compare bond orders of $\text{N}_2$ and $\text{N}_2^+$.
+<a id="p32"></a>
+### P32 · s character in ammonia
 
-<details><summary>🧭 Approach</summary>
+![P32 s character in ammonia](./assets/cards/p32.webp)
 
-Remove one bonding electron.
+<details><summary>💡 Hint</summary>
+
+Three bonds and one lone pair share one $s$ orbital.
 </details>
 
 <details><summary>✅ Solution</summary>
 
-$\text{N}_2$: 3. $\text{N}_2^+$: remove a $\sigma_{2p}$ electron → $N_b = 9$, bond order $= \tfrac{9-4}{2} = 2.5$.
+![P32 solution](./assets/cards/p32-solution.webp)
+</details>
+
+<details><summary>📝 Text version (question and solution)</summary>
+
+**Question.** *(Numerical)* The angle in $\mathrm{NH_3}$ is $107°$. Find the $s$ character of the bonds and of the lone pair with $\cos\theta=\dfrac s{s-1}$.
+
+**Solution.** $\mathbf{22.6\%}$; lone pair $1-3(0.226)=\mathbf{32\%}$
 </details>
 
 ---
 
-### P28
-> Shape and hybridization of $\text{ClF}_3$.
+<a id="p33"></a>
+### P33 · Same electrons, same shape
 
-<details><summary>🧭 Approach</summary>
+![P33 Same electrons, same shape](./assets/cards/p33.webp)
 
-Cl: 3 bonds + 2 lone pairs = steric number 5.
+<details><summary>💡 Hint</summary>
+
+Count all electrons.
 </details>
 
 <details><summary>✅ Solution</summary>
 
-$sp^3d$; two equatorial lone pairs give a **T-shaped** molecule.
+![P33 solution](./assets/cards/p33-solution.webp)
+</details>
+
+<details><summary>📝 Text version (question and solution)</summary>
+
+**Question.** *(One or more correct)* Which pairs are isoelectronic **and** have the same shape? (A) $\mathrm{NO_3^-}$, $\mathrm{CO_3^{2-}}$ (B) $\mathrm{NH_3}$, $\mathrm{H_3O^+}$ (C) $\mathrm{CO_2}$, $\mathrm{N_3^-}$ (D) $\mathrm{SO_2}$, $\mathrm{CO_2}$
+
+**Solution.** **A, B, C** ($32$, $10$, $22$ electrons)
 </details>
 
 ---
 
-### P29
-> Explain why $\text{H}_2\text{O}$ has a higher boiling point than $\text{H}_2\text{S}$.
+<a id="p34"></a>
+### P34 · Matching: bond orders
 
-<details><summary>🧭 Approach</summary>
+![P34 Matching: bond orders](./assets/cards/p34.webp)
 
-Compare hydrogen bonding.
+<details><summary>💡 Hint</summary>
+
+Fill the orbitals.
 </details>
 
 <details><summary>✅ Solution</summary>
 
-O is small and very electronegative, so water has strong intermolecular H-bonding; S is larger/less electronegative, so $\text{H}_2\text{S}$ has only weak dipole forces. Hence $\text{H}_2\text{O}$ boils much higher.
+![P34 solution](./assets/cards/p34-solution.webp)
+</details>
+
+<details><summary>📝 Text version (question and solution)</summary>
+
+**Question.** *(Matching)* Match (P) $\mathrm{C_2}$ (Q) $\mathrm{O_2}$ (R) $\mathrm{O_2^{2-}}$ (S) $\mathrm{N_2}$ — with bond order and unpaired electrons (1) $3$, $0$ (2) $2$, $0$ (3) $1$, $0$ (4) $2$, $2$.
+
+**Solution.** **P→2, Q→4, R→3, S→1**
 </details>
 
 ---
 
-### P30
-> Determine the shape of $\text{XeF}_2$.
+<a id="p35"></a>
+### P35 · A rare shape
 
-<details><summary>🧭 Approach</summary>
+![P35 A rare shape](./assets/cards/p35.webp)
 
-Xe: 2 bonds + 3 lone pairs = steric number 5.
+<details><summary>💡 Hint</summary>
+
+$8+5+1$ electrons.
 </details>
 
 <details><summary>✅ Solution</summary>
 
-$sp^3d$; three equatorial lone pairs → **linear**.
+![P35 solution](./assets/cards/p35-solution.webp)
+</details>
+
+<details><summary>📝 Text version (question and solution)</summary>
+
+**Question.** *(Numerical)* Find the number of pairs and lone pairs on Xe in $\mathrm{XeF_5^-}$. What is its shape?
+
+**Solution.** $\mathbf7$ pairs, $\mathbf2$ lone pairs (above and below): **pentagonal planar**
 </details>
 
 ---
 
-### P31
-> $\text{O}_2^{2-}$ (peroxide): find bond order and magnetism.
+<a id="p36"></a>
+### P36 · All lone pairs
 
-<details><summary>🧭 Approach</summary>
+![P36 All lone pairs](./assets/cards/p36.webp)
 
-18 electrons; fill $\pi^*$ completely.
+<details><summary>💡 Hint</summary>
+
+$36$ outer electrons.
 </details>
 
 <details><summary>✅ Solution</summary>
 
-$N_b = 10$, $N_a = 8$ → bond order 1; all electrons paired → diamagnetic.
+![P36 solution](./assets/cards/p36-solution.webp)
+</details>
+
+<details><summary>📝 Text version (question and solution)</summary>
+
+**Question.** *(Numerical)* How many lone pairs are in the whole molecule $\mathrm{XeF_4}$?
+
+**Solution.** $18-4=\mathbf{14}$
 </details>
 
 ---
 
-### P32
-> Why is $p$-nitrophenol's boiling point higher than $o$-nitrophenol's?
+<a id="p37"></a>
+### P37 · Lattice of sodium fluoride
 
-<details><summary>🧭 Approach</summary>
+![P37 Lattice of sodium fluoride](./assets/cards/p37.webp)
 
-Inter- vs intramolecular H-bonding.
+<details><summary>💡 Hint</summary>
+
+Same charges.
 </details>
 
 <details><summary>✅ Solution</summary>
 
-The para isomer forms intermolecular H-bonds (association raises b.p.); the ortho isomer forms an intramolecular H-bond and does not associate.
+![P37 solution](./assets/cards/p37-solution.webp)
+</details>
+
+<details><summary>📝 Text version (question and solution)</summary>
+
+**Question.** *(Numerical)* Estimate the lattice enthalpy of NaF ($231$ pm) from NaCl ($788$ kJ/mol, $282$ pm).
+
+**Solution.** $\mathbf{962\ kJ/mol}$ (real: $923$)
 </details>
 
 ---
 
-### P33
-> Rank the dipole moments: $\text{CO}_2$, $\text{H}_2\text{O}$, $\text{CHCl}_3$.
+<a id="p38"></a>
+### P38 · Bonds in a glass of ice
 
-<details><summary>🧭 Approach</summary>
+![P38 Bonds in a glass of ice](./assets/cards/p38.webp)
 
-Symmetry decides cancellation.
+<details><summary>💡 Hint</summary>
+
+Two for each molecule.
 </details>
 
 <details><summary>✅ Solution</summary>
 
-$\text{CO}_2$ = 0 (linear, cancels) < $\text{CHCl}_3$ (polar, partial) < $\text{H}_2\text{O}$ (bent, large $\mu$). So $\text{H}_2\text{O} > \text{CHCl}_3 > \text{CO}_2$.
+![P38 solution](./assets/cards/p38-solution.webp)
+</details>
+
+<details><summary>📝 Text version (question and solution)</summary>
+
+**Question.** *(Numerical)* How many moles of hydrogen bonds are in $18$ g of ice? How much of their energy is lost on melting, if melting needs $6$ kJ/mol and one mole of these bonds $20$ kJ?
+
+**Solution.** $\mathbf2$ mol, $40$ kJ. Melting breaks only about $\mathbf{15\%}$
 </details>
 
 ---
 
-### P34
-> Explain, using MOT, why $\text{O}_2^+$ has a shorter bond than $\text{O}_2$.
+<a id="p39"></a>
+### P39 · Lithium fluoride
 
-<details><summary>🧭 Approach</summary>
+![P39 Lithium fluoride](./assets/cards/p39.webp)
 
-Removing an antibonding electron raises bond order.
+<details><summary>💡 Hint</summary>
+
+$\Delta\chi=3$.
 </details>
 
 <details><summary>✅ Solution</summary>
 
-$\text{O}_2^+$ loses a $\pi^*$ (antibonding) electron, raising bond order from 2 to 2.5; higher bond order ⟹ shorter, stronger bond.
+![P39 solution](./assets/cards/p39-solution.webp)
+</details>
+
+<details><summary>📝 Text version (question and solution)</summary>
+
+**Question.** *(Numerical)* Use $16\Delta\chi+3.5\Delta\chi^2$ for LiF ($1.0$ and $4.0$).
+
+**Solution.** $\mathbf{80\%}$: even this bond is not $100\%$ ionic
 </details>
 
 ---
 
-### P35
-> Account for the shape of $\text{I}_3^-$.
+<a id="p40"></a>
+### P40 · Oxygen in three solids
 
-<details><summary>🧭 Approach</summary>
+![P40 Oxygen in three solids](./assets/cards/p40.webp)
 
-Central I: 2 bonds + 3 lone pairs = steric number 5.
+<details><summary>💡 Hint</summary>
+
+$\mathrm{O_2^-}$ and $\mathrm{O_2^{2-}}$.
 </details>
 
 <details><summary>✅ Solution</summary>
 
-$sp^3d$ with three equatorial lone pairs → **linear** ($180°$).
+![P40 solution](./assets/cards/p40-solution.webp)
+</details>
+
+<details><summary>📝 Text version (question and solution)</summary>
+
+**Question.** *(Numerical)* The O–O distances $121$, $128$ and $149$ pm belong to $\mathrm{O_2}$, $\mathrm{KO_2}$ and $\mathrm{Na_2O_2}$. Match them with bond orders.
+
+**Solution.** $\mathbf2$: $121$; $\mathbf{1.5}$: $128$; $\mathbf1$: $149$ pm
 </details>
 
 ---
 
-**Next:** [Deep Dive →](./04-deep-dive.md) · [Formula Recap →](./05-formula-recap.md)
+<a id="p41"></a>
+### P41 · Aluminium chloride vapour
+
+![P41 Aluminium chloride vapour](./assets/cards/p41.webp)
+
+<details><summary>💡 Hint</summary>
+
+Each Al needs one more pair.
+</details>
+
+<details><summary>✅ Solution</summary>
+
+![P41 solution](./assets/cards/p41-solution.webp)
+</details>
+
+<details><summary>📝 Text version (question and solution)</summary>
+
+**Question.** *(Numerical)* In $\mathrm{Al_2Cl_6}$: how many Cl atoms are bridges, how many coordinate bonds are there, and what is the hybridisation of Al?
+
+**Solution.** $\mathbf2$ bridges, $\mathbf2$ coordinate bonds, $\mathbf{sp^3}$
+</details>
+
+---
+
+<a id="p42"></a>
+### P42 · Bent's rule
+
+![P42 Bent's rule](./assets/cards/p42.webp)
+
+<details><summary>💡 Hint</summary>
+
+Larger angle → more $s$.
+</details>
+
+<details><summary>✅ Solution</summary>
+
+![P42 solution](./assets/cards/p42-solution.webp)
+</details>
+
+<details><summary>📝 Text version (question and solution)</summary>
+
+**Question.** *(Numerical)* In $\mathrm{CH_2F_2}$ the F–C–F angle is $108°$ and the H–C–H angle $114°$. Which bonds have more $s$ character?
+
+**Solution.** The **C–H** bonds. C uses more $p$ character toward the electronegative F
+</details>
+
+---
+
+<a id="p43"></a>
+### P43 · Solid phosphorus pentachloride
+
+![P43 Solid phosphorus pentachloride](./assets/cards/p43.webp)
+
+<details><summary>💡 Hint</summary>
+
+$4$ and $6$ bonds, no lone pairs.
+</details>
+
+<details><summary>✅ Solution</summary>
+
+![P43 solution](./assets/cards/p43-solution.webp)
+</details>
+
+<details><summary>📝 Text version (question and solution)</summary>
+
+**Question.** *(Numerical)* Solid $\mathrm{PCl_5}$ consists of $\mathrm{[PCl_4]^+}$ and $\mathrm{[PCl_6]^-}$. Give shape and hybridisation of both.
+
+**Solution.** **Tetrahedral** $\mathbf{sp^3}$; **octahedral** $\mathbf{sp^3d^2}$
+</details>
+
+---
+
+<a id="p44"></a>
+### P44 · The first molecules
+
+![P44 The first molecules](./assets/cards/p44.webp)
+
+<details><summary>💡 Hint</summary>
+
+One pair in each. In the triangle it is shared by three sides.
+</details>
+
+<details><summary>✅ Solution</summary>
+
+![P44 solution](./assets/cards/p44-solution.webp)
+</details>
+
+<details><summary>📝 Text version (question and solution)</summary>
+
+**Question.** *(Numerical)* The first molecule of the universe was $\mathrm{HeH^+}$. Later came $\mathrm{H_3^+}$, a triangle. How many electrons has each? Find the bond order of $\mathrm{HeH^+}$, and of each side of $\mathrm{H_3^+}$.
+
+**Solution.** $\mathbf2$ electrons each; $\mathbf1$; $\mathbf{\dfrac13}$
+</details>
+
+---
+
+<a id="p45"></a>
+### P45 · A polar element
+
+![P45 A polar element](./assets/cards/p45.webp)
+
+<details><summary>💡 Hint</summary>
+
+Formal charges and shape.
+</details>
+
+<details><summary>✅ Solution</summary>
+
+![P45 solution](./assets/cards/p45-solution.webp)
+</details>
+
+<details><summary>📝 Text version (question and solution)</summary>
+
+**Question.** *(Numerical)* Ozone consists of one element, yet has $\mu=0.53$ D. Why?
+
+**Solution.** The middle atom is $\mathbf{+}$, the ends share the $\mathbf{-}$, and the molecule is **bent** ($117°$)
+</details>
+
+---
+
+<a id="log"></a>
+## 🗒️ How to log your attempts
+
+| Date | Problems attempted | First-try correct | Needed hint | Revisit |
+|---|---|---|---|---|
+| | | | | |
+
+> [!TIP]
+> Any problem you got wrong, copy into **[⭐ JEE Questions by Me](./02-solved-numericals.md#jee-questions-by-me)**
+> and I'll write out the full strategy + solution so you master that exact type.
+
+---
+
+**Next:** [Deep Dive →](./04-deep-dive.md) · [Formula Sheet →](./05-formula-recap.md)
