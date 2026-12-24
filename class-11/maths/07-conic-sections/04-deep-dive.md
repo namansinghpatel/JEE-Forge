@@ -1,191 +1,230 @@
 # Conic Sections — Deep Dive
 
-> The toolkit that turns conic-section problems from slow to fast: the parametric forms, the
-> tangent/normal "T = 0" machinery, focal-chord facts, the director circle, and the recurring exam
-> traps. Read once you're solid on the [Concepts](./01-concepts.md).
+> The methods behind the questions. Read after the [Concepts](./01-concepts.md).
 
-<!-- RENDERING: inside math use \cdot (not ·), \perp as plain words, \to for arrows. -->
-
----
+> 🖨️ **Print it in colour:** [deep-dive.pdf](./assets/deep-dive.pdf)
 
 ## 📑 Index
 
-1. [Parametric forms — the fastest way to name a point](#1-parametric-forms)
-2. [The "T = 0" rule for tangents and chords](#2-the-t0-rule)
-3. [Focal chords and focal distances](#3-focal-chords)
-4. [Tangency conditions you must memorise](#4-tangency-conditions)
-5. [The director circle (perpendicular tangents)](#5-director-circle)
-6. [Shifting the origin — non-centred conics](#6-shifting-the-origin)
-7. [Ellipse and hyperbola as a mirror pair](#7-ellipse-hyperbola-pair)
-8. [Exam traps checklist](#8-exam-traps)
+1. [How to read any equation of degree two](#1-how-to-read-any-equation-of)
+2. [Tangent conditions side by side](#2-tangent-conditions-side-by-s)
+3. [Points with a parameter](#3-points-with-a-parameter)
+4. [The circle behind the ellipse](#4-the-circle-behind-the-ellips)
+5. [Perpendicular tangents](#5-perpendicular-tangents)
+6. [Greatest and least distances](#6-greatest-and-least-distances)
+7. [Focus questions without coordinates](#7-focus-questions-without-coor)
+8. [How astronomers use conics](#8-how-astronomers-use-conics)
+9. [Exam traps checklist](#9-exam-traps-checklist)
 
-Related: [Concepts](./01-concepts.md) · [Formula Recap](./05-formula-recap.md)
+Related: [Concepts](./01-concepts.md) · [Solved Numericals](./02-solved-numericals.md) · [Formula Sheet](./05-formula-recap.md)
 
 ---
 
-<a id="1-parametric-forms"></a>
-## 1. Parametric forms — the fastest way to name a point
+<a id="1-how-to-read-any-equation-of"></a>
+## 1. How to read any equation of degree two
 
-Instead of carrying two coordinates tied by an equation, name a point with a **single parameter**.
-This collapses most chord/tangent problems to one variable.
+![1. How to read any equation of degree two](./assets/cards/d1.webp)
 
-| Conic | Parametric point |
+<details><summary>📝 Text version (copy / search, clickable links)</summary>
+
+1. Is there an $xy$ term? No: go on. (Yes: turn the axes, or look at $h^2-ab$.)
+2. Collect $x$ and $y$, complete the squares.
+3. Bring it to a right side of $1$ (or to $y^2=4ax$).
+4. Move the centre back.
+
+**Test for $ax^2+2hxy+by^2+\dots=0$** (if it is not a pair of lines, a point or empty):
+
+| $h^2-ab$ | Curve |
 |---|---|
-| Circle $x^2+y^2=r^2$ | $(r\cos\theta,\ r\sin\theta)$ |
-| Parabola $y^2=4ax$ | $(at^2,\ 2at)$ |
-| Ellipse $\dfrac{x^2}{a^2}+\dfrac{y^2}{b^2}=1$ | $(a\cos\theta,\ b\sin\theta)$ |
-| Hyperbola $\dfrac{x^2}{a^2}-\dfrac{y^2}{b^2}=1$ | $(a\sec\theta,\ b\tan\theta)$ |
+| $<0$ | ellipse (circle if $a=b$, $h=0$) |
+| $=0$ | parabola |
+| $>0$ | hyperbola (rectangular if $a+b=0$) |
+
+</details>
+
+---
+
+<a id="2-tangent-conditions-side-by-s"></a>
+## 2. Tangent conditions side by side
+
+![2. Tangent conditions side by side](./assets/cards/d2.webp)
+
+<details><summary>📝 Text version (copy / search, clickable links)</summary>
+
+$y=mx+c$ touches
+
+| Curve | if |
+|---|---|
+| $x^2+y^2=r^2$ | $c^2=r^2(1+m^2)$ |
+| $y^2=4ax$ | $c=\dfrac am$ |
+| $\dfrac{x^2}{a^2}+\dfrac{y^2}{b^2}=1$ | $c^2=a^2m^2+b^2$ |
+| $\dfrac{x^2}{a^2}-\dfrac{y^2}{b^2}=1$ | $c^2=a^2m^2-b^2$ |
+| $xy=k$ | $c^2=-4km$ |
+
+**Common tangent of two curves:** write the tangent of the first with $m$, put it into the condition of the second.
 
 > [!TIP]
-> The parabola's $(at^2,2at)$ is the workhorse of JEE parabola questions. Two points $t_1,t_2$ give
-> clean results: chord slope $=\dfrac{2}{t_1+t_2}$, and the chord passes through the focus exactly
-> when $t_1t_2=-1$. Commit those two to memory.
+> All of them come from one idea: put the line in, and the quadratic must have $D=0$.
+
+</details>
 
 ---
 
-<a id="2-the-t0-rule"></a>
-## 2. The "T = 0" rule for tangents and chords
+<a id="3-points-with-a-parameter"></a>
+## 3. Points with a parameter
 
-There's **one pattern** behind the tangent at a point, the chord of contact, and the polar line.
-Start from the curve's equation $S=0$ and "split" every term using the external/contact point
-$(x_1,y_1)$:
+![3. Points with a parameter](./assets/cards/d3.webp)
 
-- $x^2 \to x x_1$
-- $y^2 \to y y_1$
-- $x \to \dfrac{x+x_1}{2}$, and $y \to \dfrac{y+y_1}{2}$
+<details><summary>📝 Text version (copy / search, clickable links)</summary>
 
-The result is called $T$. Then:
-
-| You want… | Use |
-|---|---|
-| Tangent **at** a point on the curve | $T=0$ |
-| **Chord of contact** from an external point | $T=0$ |
-| Check a point inside/outside | sign of $S_1$ (plug the point into $S$) |
-
-**Examples.**
-- Circle $x^2+y^2=r^2$: tangent at $(x_1,y_1)$ is $xx_1+yy_1=r^2$.
-- Parabola $y^2=4ax$: tangent at $(x_1,y_1)$ is $yy_1=2a(x+x_1)$.
-- Ellipse: tangent at $(x_1,y_1)$ is $\dfrac{xx_1}{a^2}+\dfrac{yy_1}{b^2}=1$.
-- Hyperbola: tangent at $(x_1,y_1)$ is $\dfrac{xx_1}{a^2}-\dfrac{yy_1}{b^2}=1$.
-
-> [!IMPORTANT]
-> Learn the *rule* (split the terms), not four separate formulas. "$T=0$" gives the tangent when the
-> point is on the curve and the chord of contact when it's outside — same expression, different
-> interpretation. This single idea answers a large share of coordinate-geometry questions.
-
----
-
-<a id="3-focal-chords"></a>
-## 3. Focal chords and focal distances
-
-**Focal distance** = distance from a point on the conic to a focus. Because of the focus–directrix
-definition, these have shortcut formulas (no distance formula needed):
-
-| Conic | Focal distance of a point |
-|---|---|
-| Parabola $y^2=4ax$ | $x+a$ (= distance to directrix) |
-| Ellipse (point $(x,y)$) | $a\pm ex$ → the two foci give $a-ex$ and $a+ex$ |
-| Hyperbola | $|ex\pm a|$ |
-
-**Parabola focal chord facts** (ends at $t_1,t_2$ with $t_1t_2=-1$):
-- Length $=a\left(t+\dfrac1t\right)^2$ for an end at parameter $t$.
-- The **latus rectum** is the focal chord with $t=1$ (length $4a$) — the shortest focal chord.
-- Semi-latus rectum is the harmonic mean of the two focal segment lengths.
-
-> [!TIP]
-> If a question gives "a focal chord of the parabola," your first move is to write the ends as
-> $t$ and $-1/t$. Everything (length, midpoint, slope) then falls out in terms of one variable.
-
----
-
-<a id="4-tangency-conditions"></a>
-## 4. Tangency conditions you must memorise
-
-For a line $y=mx+c$ to **touch** a conic, substitute and set the discriminant to zero. The results
-are worth memorising because they appear constantly:
-
-| Conic | Tangent condition | Tangent line form |
+| Curve | Point | Chord facts |
 |---|---|---|
-| Circle $x^2+y^2=r^2$ | $c^2=r^2(1+m^2)$ | $y=mx\pm r\sqrt{1+m^2}$ |
-| Parabola $y^2=4ax$ | $c=\dfrac{a}{m}$ | $y=mx+\dfrac{a}{m}$ |
-| Ellipse $\dfrac{x^2}{a^2}+\dfrac{y^2}{b^2}=1$ | $c^2=a^2m^2+b^2$ | $y=mx\pm\sqrt{a^2m^2+b^2}$ |
-| Hyperbola $\dfrac{x^2}{a^2}-\dfrac{y^2}{b^2}=1$ | $c^2=a^2m^2-b^2$ | $y=mx\pm\sqrt{a^2m^2-b^2}$ |
+| $y^2=4ax$ | $(at^2,2at)$ | slope $\dfrac2{t_1+t_2}$ |
+| ellipse | $(a\cos\theta,b\sin\theta)$ | $\theta$ is **not** the angle of $OP$ |
+| hyperbola | $(a\sec\theta,b\tan\theta)$ | |
+| $xy=c^2$ | $\left(ct,\frac ct\right)$ | slope $-\dfrac1{t_1t_2}$ |
 
-> [!WARNING]
-> Note the **sign flip** between ellipse ($+b^2$) and hyperbola ($-b^2$) — the same sign flip as in
-> their standard equations. For the hyperbola, $a^2m^2-b^2$ must be $\ge 0$, so not every slope gives
-> a (real) tangent; that condition itself is often the crux of a problem.
+**Parabola, special chords:**
+
+- focal chord: $t_1t_2=-1$
+- right angle at the vertex: $t_1t_2=-4$; passes through $(4a,0)$
+- normal at $t_1$ meets the curve again at $t_2=-t_1-\dfrac2{t_1}$
+
+</details>
 
 ---
 
-<a id="5-director-circle"></a>
-## 5. The director circle (perpendicular tangents)
+<a id="4-the-circle-behind-the-ellips"></a>
+## 4. The circle behind the ellipse
 
-The **director circle** is the locus of points from which the two tangents to a conic are
-**perpendicular** to each other:
+![4. The circle behind the ellipse](./assets/cards/d4.webp)
 
-| Conic | Director circle |
+<details><summary>📝 Text version (copy / search, clickable links)</summary>
+
+Squeeze the circle $x^2+y^2=a^2$ in the $y$-direction by the factor $\dfrac ba$ and you get the ellipse. Therefore:
+
+- area of the ellipse $=\pi ab$
+- straight lines stay straight, midpoints stay midpoints, tangents stay tangents
+- **ratios of areas** stay the same
+
+**Example:** the largest triangle in a circle has $\dfrac{3\sqrt3}4a^2$. In the ellipse: $\dfrac{3\sqrt3}4ab$.
+
+> [!TIP]
+> Area questions about ellipses: solve them in the circle, multiply by $\dfrac ba$.
+
+</details>
+
+---
+
+<a id="5-perpendicular-tangents"></a>
+## 5. Perpendicular tangents
+
+![5. Perpendicular tangents](./assets/cards/d5.webp)
+
+<details><summary>📝 Text version (copy / search, clickable links)</summary>
+
+| Curve | They meet on |
 |---|---|
-| Ellipse $\dfrac{x^2}{a^2}+\dfrac{y^2}{b^2}=1$ | $x^2+y^2=a^2+b^2$ |
-| Hyperbola $\dfrac{x^2}{a^2}-\dfrac{y^2}{b^2}=1$ | $x^2+y^2=a^2-b^2$ (real only if $a>b$) |
-| Parabola | degenerates to the **directrix** |
+| $x^2+y^2=r^2$ | $x^2+y^2=2r^2$ |
+| $y^2=4ax$ | the directrix $x=-a$ |
+| ellipse | $x^2+y^2=a^2+b^2$ |
+| hyperbola | $x^2+y^2=a^2-b^2$, only if $a>b$ |
+
+**Why?** Tangents through $(h,k)$ give a quadratic in $m$. Set the product of its roots to $-1$.
 
 > [!NOTE]
-> Derivation idea: write both tangents as $y=mx\pm\sqrt{a^2m^2+b^2}$, impose that they pass through
-> $(h,k)$ and that the two slopes multiply to $-1$. The $m$ eliminates to give $h^2+k^2=a^2+b^2$.
-> For a parabola, perpendicular tangents always meet on the directrix — a neat, frequently-tested fact.
+> For $b>a$ a hyperbola has no perpendicular tangents at all. For $a=b$ only the pair of asymptotes would do it, and these are not tangents.
+
+</details>
 
 ---
 
-<a id="6-shifting-the-origin"></a>
-## 6. Shifting the origin — non-centred conics
+<a id="6-greatest-and-least-distances"></a>
+## 6. Greatest and least distances
 
-Real exam equations are rarely centred at the origin. The move is always **complete the square**:
-turn $Ax^2+Cy^2+Dx+Ey+F=0$ into a centred standard form in $(x-h)$ and $(y-k)$.
+![6. Greatest and least distances](./assets/cards/d6.webp)
 
-**Worked pattern** for $9x^2+4y^2-18x-16y-11=0$:
-1. Group: $9(x^2-2x)+4(y^2-4y)=11$.
-2. Complete squares: $9[(x-1)^2-1]+4[(y-2)^2-4]=11$.
-3. Tidy: $9(x-1)^2+4(y-2)^2=36 \Rightarrow \dfrac{(x-1)^2}{4}+\dfrac{(y-2)^2}{9}=1$.
-4. Read off: ellipse, centre $(1,2)$, axes as usual **about the new centre**.
+<details><summary>📝 Text version (copy / search, clickable links)</summary>
+
+**Point and circle:** $|d-r|$ and $d+r$, through the centre.
+
+**Line and conic:** tangent parallel to the line.
+
+**Point and conic:** the shortest way is a **normal**. For $(h,0)$ and $y^2=4ax$: if $h\le2a$ the vertex is nearest (distance $h$ for $h\ge0$). If $h>2a$ the nearest points have $x=h-2a$.
 
 > [!TIP]
-> Once centred, *every* formula (foci, directrices, latus rectum) applies as if the centre were the
-> origin — then translate the final points back by $(h,k)$. Don't try to use the origin formulas on
-> the un-shifted equation.
+> Two curves: a common normal gives the shortest way. For a curve and a circle take the way to the centre and subtract $r$.
+
+</details>
 
 ---
 
-<a id="7-ellipse-hyperbola-pair"></a>
-## 7. Ellipse and hyperbola as a mirror pair
+<a id="7-focus-questions-without-coor"></a>
+## 7. Focus questions without coordinates
 
-Treat these two together — they differ by a single sign in several places:
+![7. Focus questions without coordinates](./assets/cards/d7.webp)
 
-| | Ellipse | Hyperbola |
-|---|---|---|
-| Equation | $\dfrac{x^2}{a^2}+\dfrac{y^2}{b^2}=1$ | $\dfrac{x^2}{a^2}-\dfrac{y^2}{b^2}=1$ |
-| $b^2$ | $a^2(1-e^2)$ | $a^2(e^2-1)$ |
-| Eccentricity | $\sqrt{1-b^2/a^2}<1$ | $\sqrt{1+b^2/a^2}>1$ |
-| Focal property | sum $=2a$ | difference $=2a$ |
-| Tangent condition | $c^2=a^2m^2+b^2$ | $c^2=a^2m^2-b^2$ |
-| Director circle | $x^2+y^2=a^2+b^2$ | $x^2+y^2=a^2-b^2$ |
-| Asymptotes | none | $y=\pm(b/a)x$ |
+<details><summary>📝 Text version (copy / search, clickable links)</summary>
 
-**Conjugate hyperbola identity:** if $e_1,e_2$ are the eccentricities of a hyperbola and its
-conjugate, then $\dfrac{1}{e_1^2}+\dfrac{1}{e_2^2}=1$.
+Use only the definition.
+
+- **Ellipse:** $PF_1+PF_2=2a$, $F_1F_2=2ae$. Triangle $PF_1F_2$ has the fixed perimeter $2a+2ae$ and the area $b^2\tan\dfrac\phi2$, $\phi=\angle F_1PF_2$.
+- **Hyperbola:** area $b^2\cot\dfrac\phi2$.
+- **Parabola:** distance to the focus = distance to the directrix. Least $PA+PS$ for a point $A$ inside: go parallel to the axis to the directrix.
+
+**Check with A7:** $b^2\tan30^\circ=\dfrac{16}{\sqrt3}$. Correct.
+
+</details>
 
 ---
 
-<a id="8-exam-traps"></a>
-## 8. Exam traps checklist
+<a id="8-how-astronomers-use-conics"></a>
+## 8. How astronomers use conics
+
+![8. How astronomers use conics](./assets/cards/d8.webp)
+
+<details><summary>📝 Text version (copy / search, clickable links)</summary>
+
+**Orbits.** Under the gravity of one body every free orbit is a conic with this body in a **focus** (Kepler 1609, Newton 1687).
+
+| Total energy | Orbit |
+|---|---|
+| negative | ellipse (or circle) |
+| zero | parabola |
+| positive | hyperbola: comes once and never returns |
+
+**Numbers:** Earth's orbit has $e=0.017$, nearly a circle. Halley's comet has $e=0.967$. The visitor 1I/ʻOumuamua (2017) had $e\approx1.2$: it came from outside the solar system.
+
+**Nearest and farthest point:** $a(1-e)$ and $a(1+e)$.
+
+**Telescope mirrors.** A concave mirror shaped like a parabola collects parallel starlight in its focus. In a Cassegrain telescope a small **hyperbolic** mirror sends the light on to its second focus, behind a hole in the main mirror.
 
 > [!WARNING]
-> - **Which axis is major/transverse?** Compare the denominators: the larger one (ellipse) or the
->   positive-term one (hyperbola) sets the axis direction. Don't assume it's $x$.
-> - **Centred at the origin?** If there are linear $x$ or $y$ terms, complete the square first.
-> - **Right $b^2$ relation:** $1-e^2$ for ellipse, $e^2-1$ for hyperbola.
-> - **Latus rectum** is $4a$ for a parabola but $\dfrac{2b^2}{a}$ for ellipse/hyperbola — don't mix them.
-> - **Focal distance** shortcuts ($x+a$, $a\pm ex$) save time — use them instead of the distance formula.
-> - **Tangent sign:** $+b^2$ (ellipse) vs $-b^2$ (hyperbola).
-> - **Hyperbola director circle** is real only when $a>b$.
-> - **Parabola:** square term names the axis; the sign names the direction of opening.
+> On the old posters a car headlight, a dish antenna and the Hohmann orbit are called hyperbolas. Headlight and dish are parabolas (or free forms today), and the Hohmann transfer orbit is half of an **ellipse**.
+
+</details>
+
+---
+
+<a id="9-exam-traps-checklist"></a>
+## 9. Exam traps checklist
+
+![9. Exam traps checklist](./assets/cards/d9.webp)
+
+<details><summary>📝 Text version (copy / search, clickable links)</summary>
+
+- [ ] Coefficients of $x^2$ and $y^2$ equal to $1$ before reading the centre.
+- [ ] $4a$ is the latus rectum, $a$ the focal length.
+- [ ] Ellipse: larger denominator is $a^2$. Hyperbola: positive term is $a^2$.
+- [ ] Ellipse $c^2=a^2-b^2$, hyperbola $c^2=a^2+b^2$.
+- [ ] Is the point on the curve before you use $T=0$ as a tangent?
+- [ ] Normal of a circle: through the centre.
+- [ ] Midpoint: $T=S_1$, not $T=0$.
+- [ ] Move focus and directrix together with the vertex.
+- [ ] $t_1t_2=-1$ for a focal chord.
+- [ ] $\theta$ in $(a\cos\theta,b\sin\theta)$ is not the angle of $OP$.
+
+</details>
+
+---
+

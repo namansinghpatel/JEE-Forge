@@ -1,264 +1,438 @@
 # Conic Sections — Concepts
 
-> **Class 11 · Mathematics · Chapter 7** — Conic Sections
-> **Branch:** Coordinate Geometry
-> **Prerequisites:** straight lines, distance & section formulae, shifting of origin, basic algebra of quadratics
-> **JEE weightage:** Very high — the parabola, ellipse and hyperbola together carry several questions every year in Main *and* Advanced, and the circle underpins all of coordinate geometry.
+> **Class 11 · Maths · Chapter 7** — circle, parabola, ellipse, hyperbola: equations, focus, tangents, chords, families
+> **Prerequisites:** straight lines (distance of a point from a line), completing the square, quadratic equations
+> **JEE weightage:** Very high: two or three questions a year in JEE Main, and regularly several marks in JEE Advanced.
 
-<!-- RENDERING: inside math use \cdot (not ·), \perp spelled as plain words, \to for arrows. Diagrams are SVGs. -->
-
----
+> 🖨️ **Print it in colour:** [concepts.pdf](./assets/concepts.pdf)
 
 ## 📑 Index
 
-1. [What is a conic? — slicing a cone](#1-what-is-a-conic--slicing-a-cone)
-2. [The focus–directrix definition and eccentricity](#2-the-focusdirectrix-definition-and-eccentricity)
-3. [The Circle](#3-the-circle)
-4. [The Parabola](#4-the-parabola)
-5. [The Ellipse](#5-the-ellipse)
-6. [The Hyperbola](#6-the-hyperbola)
-7. [The four conics side by side](#7-the-four-conics-side-by-side)
+1. [One family: slicing a cone](#1-one-family-slicing-a-cone)
+2. [The circle](#2-the-circle)
+3. [Circle and line](#3-circle-and-line)
+4. [Two circles](#4-two-circles)
+5. [The parabola](#5-the-parabola)
+6. [Tangent and normal of the parabola](#6-tangent-and-normal-of-the-pa)
+7. [The ellipse](#7-the-ellipse)
+8. [Tangents of the ellipse](#8-tangents-of-the-ellipse)
+9. [The hyperbola](#9-the-hyperbola)
+10. [Tangents of the hyperbola](#10-tangents-of-the-hyperbola)
 
 **Advanced (JEE Main & Advanced depth):**
 
-8. [Position of a point and a line relative to a conic](#8-position-of-a-point-and-a-line)
-9. [Tangents — point, slope and parametric forms](#9-tangents)
-10. [Normals and co-normal points](#10-normals)
-11. [Chords: chord of contact, mid-point chord, pole and polar](#11-chords-pole-and-polar)
-12. [Special properties worth memorising](#12-special-properties)
+11. [One rule for all conics: T, S₁](#11-one-rule-for-all-conics-t-s)
+12. [Families of circles](#12-families-of-circles)
+13. [Focal chords and reflection](#13-focal-chords-and-reflection)
+14. [Normals and moved axes](#14-normals-and-moved-axes)
+15. [🔭 Go deeper: which problem trains which idea](#15-go-deeper-which-problem-trai)
 
-Related: [Solved Numericals](./02-solved-numericals.md) · [Practice Range](./03-practice.md) · [Deep Dive](./04-deep-dive.md) · [Formula Recap](./05-formula-recap.md)
+Related: [Solved Numericals](./02-solved-numericals.md) · [Practice Range](./03-practice.md) · [Deep Dive](./04-deep-dive.md) · [Formula Sheet](./05-formula-recap.md)
 
 ---
 
 ## 🗺️ Concept map
 
-![Conic Sections concept map](./assets/concept-map.svg)
+![Conic Sections concept map](./assets/cards/c0.webp)
 
 ---
 
-<a id="1-what-is-a-conic--slicing-a-cone"></a>
-## 1. What is a conic? — slicing a cone
+<a id="1-one-family-slicing-a-cone"></a>
+## 1. One family: slicing a cone
 
-Take a **double cone** (two ice-cream cones joined tip to tip) and slice it with a flat plane. The
-shape of the cut edge is a **conic section** — and which shape you get depends only on the *angle*
-of the slice:
+![1. One family: slicing a cone](./assets/cards/c1.webp)
 
-- Slice **straight across** (horizontal) → a **circle**.
-- Tilt the slice a little → an **ellipse** (a squashed circle).
-- Tilt until the plane is **parallel to the slant** of the cone → a **parabola** (it never closes).
-- Tilt **steeper still**, so the plane cuts *both* cones → a **hyperbola** (two separate branches).
+<details><summary>📝 Text version (copy / search, clickable links)</summary>
 
-![The four conic sections as slices of a double cone](./assets/concept-map.svg)
+$P$ moves so that its distance from a fixed point $S$ (**focus**) is $e$ times its distance from a fixed line (**directrix**):
+$$\boxed{PS=e\cdot PM}$$
 
-> [!NOTE]
-> That's the geometric picture. But for solving problems we need *equations*, and for that there's
-> one unifying idea — the **focus–directrix** definition — that produces all four conics from a
-> single rule, just by changing one number (the eccentricity $e$).
-
----
-
-<a id="2-the-focusdirectrix-definition-and-eccentricity"></a>
-## 2. The focus–directrix definition and eccentricity
-
-> **A conic is the set of all points $P$ whose distance from a fixed point (the focus $S$) is a
-> constant multiple $e$ of its distance from a fixed line (the directrix).**
-
-$$\frac{PS}{PM} = e \qquad (PM = \text{perpendicular distance from } P \text{ to the directrix})$$
-
-The constant $e$ is the **eccentricity**, and it alone decides the shape:
-
-| Eccentricity | Conic |
-|---|---|
-| $e = 0$ | Circle (focus and centre coincide; directrix at infinity) |
-| $0 < e < 1$ | Ellipse |
-| $e = 1$ | Parabola |
-| $e > 1$ | Hyperbola |
-
-> [!IMPORTANT]
-> Eccentricity is the single most important number in this chapter. "How round or how stretched"
-> is entirely captured by $e$: a circle ($e=0$) is perfectly round, an ellipse is mildly stretched,
-> a parabola ($e=1$) is the borderline open curve, and a hyperbola ($e>1$) flings apart into two
-> branches. Many JEE questions reduce to "find $e$."
-
-**The general second-degree equation.** Every conic can be written as
-$$Ax^2 + Bxy + Cy^2 + Dx + Ey + F = 0.$$
-With no $xy$ term ($B=0$) you can read off the type at a glance: $A = C$ → circle; only one square
-term → parabola; both squares present with the *same sign* → ellipse; both squares with *opposite
-signs* → hyperbola.
-
----
-
-<a id="3-the-circle"></a>
-## 3. The Circle
-
-A **circle** is the set of points at a fixed distance (the **radius** $r$) from a fixed point (the
-**centre**). It's the conic with $e = 0$.
-
-![Circle: centre, radius, and the standard/general forms](./assets/circle.svg)
-
-**Standard equation** (centre at origin): $\;x^2 + y^2 = r^2$.
-
-**Centre–radius form** (centre $(h,k)$):
-$$\boxed{(x-h)^2 + (y-k)^2 = r^2}$$
-
-**General form:**
-$$x^2 + y^2 + 2gx + 2fy + c = 0$$
-with
-$$\text{centre} = (-g,\,-f), \qquad \text{radius} = \sqrt{g^2 + f^2 - c}.$$
+| $e$ | Curve | Squares in the equation |
+|---|---|---|
+| $0$ (limit) | circle | equal coefficients, no $xy$ |
+| $0<e<1$ | ellipse | equal signs |
+| $1$ | parabola | only one square |
+| $e>1$ | hyperbola | different signs |
 
 > [!TIP]
-> To convert general → centre/radius: the centre is just "half the $x$-coefficient and half the
-> $y$-coefficient, both negated." If $g^2 + f^2 - c < 0$ there's **no real circle** (imaginary); if
-> it $= 0$ the "circle" is a single **point**.
+> First look at the squares, then complete the squares, then name the parts.
 
-**Other useful forms.**
-- **Diameter form:** if $(x_1,y_1)$ and $(x_2,y_2)$ are ends of a diameter,
-  $(x-x_1)(x-x_2) + (y-y_1)(y-y_2) = 0$.
-- A circle needs **3 conditions** to be fixed (3 points, or centre + radius, etc.) — matching its 3 constants $g, f, c$.
+> [!WARNING]
+> A parabola is **not** a special ellipse, and a hyperbola is not one either. They are different members of one family.
 
-**Line and circle.** Substitute the line into the circle to get a quadratic; its discriminant tells you:
-secant (2 points), tangent (1 point), or no intersection. A line is tangent exactly when the
-perpendicular distance from the centre equals the radius.
+</details>
 
 ---
 
-<a id="4-the-parabola"></a>
-## 4. The Parabola
+<a id="2-the-circle"></a>
+## 2. The circle
 
-A **parabola** is the set of points **equidistant** from the focus and the directrix ($e = 1$). It's
-the path of a thrown ball and the shape of a satellite dish.
+![2. The circle](./assets/cards/c2.webp)
 
-![Parabola: focus, directrix, vertex, axis and latus rectum](./assets/parabola.svg)
+<details><summary>📝 Text version (copy / search, clickable links)</summary>
 
-**Standard form** (vertex at origin, opening right):
-$$\boxed{y^2 = 4ax}$$
+$$\boxed{(x-h)^2+(y-k)^2=r^2}$$
 
-Here $a > 0$ is the distance from vertex to focus. Key features:
+**General form** $x^2+y^2+2gx+2fy+c=0$: centre $(-g,-f)$, $r=\sqrt{g^2+f^2-c}$. It is real only if $g^2+f^2-c>0$ (for $0$: a point).
 
-| Feature | For $y^2 = 4ax$ |
+| Given | Equation |
 |---|---|
-| Vertex | $(0,0)$ |
-| Focus | $(a, 0)$ |
-| Directrix | $x = -a$ |
-| Axis | the $x$-axis ($y = 0$) |
-| Latus rectum (length) | $4a$ |
-| Endpoints of latus rectum | $(a, \pm 2a)$ |
+| ends $A$, $B$ of a diameter | $(x-x_1)(x-x_2)+(y-y_1)(y-y_2)=0$ |
+| point on the circle, parameter | $x=h+r\cos\theta,\ y=k+r\sin\theta$ |
+| touches the $x$-axis | $r=\lvert k\rvert$, that is $g^2=c$ |
+| touches the $y$-axis | $r=\lvert h\rvert$, that is $f^2=c$ |
+| three points | put them in, solve for $g,f,c$ |
 
-**The four orientations** (vertex at origin):
+**Point:** $S_1<0$ inside, $S_1=0$ on it, $S_1>0$ outside.
 
-| Equation | Opens | Focus | Directrix |
+> [!WARNING]
+> Divide first, so that $x^2$ and $y^2$ have the coefficient $1$.
+
+</details>
+
+---
+
+<a id="3-circle-and-line"></a>
+## 3. Circle and line
+
+![3. Circle and line](./assets/cards/c3.webp)
+
+<details><summary>📝 Text version (copy / search, clickable links)</summary>
+
+Let $d$ be the distance of the centre from the line.
+
+| | |
+|---|---|
+| $d>r$ | no meeting point |
+| $d=r$ | **tangent** |
+| $d<r$ | chord of length $2\sqrt{r^2-d^2}$ |
+
+- Tangent at $(x_1,y_1)$ of $x^2+y^2=r^2$: $xx_1+yy_1=r^2$. In general: $T=0$.
+- Tangent with slope $m$: $y=mx\pm r\sqrt{1+m^2}$
+- Length of the tangent from outside: $\sqrt{S_1}$
+- **Normal** = line through the **centre** and the point.
+
+> [!WARNING]
+> The old poster says that a line is a normal if its distance from the centre is $r$. That is wrong. A normal passes **through** the centre: $ah+bk+c=0$.
+
+</details>
+
+---
+
+<a id="4-two-circles"></a>
+## 4. Two circles
+
+![4. Two circles](./assets/cards/c4.webp)
+
+<details><summary>📝 Text version (copy / search, clickable links)</summary>
+
+$d$ = distance of the centres.
+
+| Condition | Position | Common tangents |
+|---|---|---|
+| $d>r_1+r_2$ | apart | $4$ |
+| $d=r_1+r_2$ | touch from outside | $3$ |
+| $\lvert r_1-r_2\rvert<d<r_1+r_2$ | cut in two points | $2$ |
+| $d=\lvert r_1-r_2\rvert$ ($r_1\ne r_2$) | touch from inside | $1$ |
+| $d<\lvert r_1-r_2\rvert$ | one inside the other | $0$ |
+
+**Lengths:** direct common tangent $\sqrt{d^2-(r_1-r_2)^2}$, transverse $\sqrt{d^2-(r_1+r_2)^2}$.
+
+> [!TIP]
+> Circles touching from outside: direct tangent $=2\sqrt{r_1r_2}$.
+
+</details>
+
+---
+
+<a id="5-the-parabola"></a>
+## 5. The parabola
+
+![5. The parabola](./assets/cards/c5.webp)
+
+<details><summary>📝 Text version (copy / search, clickable links)</summary>
+
+$$\boxed{y^2=4ax}$$
+
+| Equation ($a>0$) | Opens | Focus | Directrix |
 |---|---|---|---|
-| $y^2 = 4ax$ | right | $(a,0)$ | $x=-a$ |
-| $y^2 = -4ax$ | left | $(-a,0)$ | $x=a$ |
-| $x^2 = 4ay$ | up | $(0,a)$ | $y=-a$ |
-| $x^2 = -4ay$ | down | $(0,-a)$ | $y=a$ |
+| $y^2=4ax$ | right | $(a,0)$ | $x=-a$ |
+| $y^2=-4ax$ | left | $(-a,0)$ | $x=a$ |
+| $x^2=4ay$ | up | $(0,a)$ | $y=-a$ |
+| $x^2=-4ay$ | down | $(0,-a)$ | $y=a$ |
 
-> [!IMPORTANT]
-> The **latus rectum** is the chord through the focus perpendicular to the axis; its length $4a$
-> sets the "width" of the parabola and appears constantly in problems. Remember: square term tells
-> you the axis (if $y^2$ → horizontal axis; if $x^2$ → vertical axis), sign tells you the direction.
+- Latus rectum $4a$, ends $(a,\pm2a)$
+- Focal distance of $(x_1,y_1)$: $x_1+a$
+- Point with parameter: $(at^2,2at)$
 
-**Parametric form:** a point on $y^2 = 4ax$ is $(at^2,\ 2at)$ — extremely handy for chords and
-tangents (see the [Deep Dive](./04-deep-dive.md)).
-
----
-
-<a id="5-the-ellipse"></a>
-## 5. The Ellipse
-
-An **ellipse** is the set of points whose distances from **two** fixed foci add up to a constant
-($0 < e < 1$). Pin a loop of string over two tacks and trace it taut — that's an ellipse.
-
-![Ellipse: foci, major/minor axes, vertices and eccentricity](./assets/ellipse.svg)
-
-**Standard form** (centre at origin, major axis along $x$, with $a > b$):
-$$\boxed{\frac{x^2}{a^2} + \frac{y^2}{b^2} = 1}$$
-
-| Feature | Value |
-|---|---|
-| Semi-major axis | $a$ (along $x$) |
-| Semi-minor axis | $b$ (along $y$) |
-| Relation | $b^2 = a^2(1 - e^2)$ |
-| Foci | $(\pm ae,\ 0)$ |
-| Vertices | $(\pm a,\ 0)$ |
-| Directrices | $x = \pm a/e$ |
-| Eccentricity | $e = \sqrt{1 - b^2/a^2}$ |
-| Latus rectum (length) | $2b^2/a$ |
-| Sum of focal distances | $PS_1 + PS_2 = 2a$ |
-
-> [!IMPORTANT]
-> The **defining property** $PS_1 + PS_2 = 2a$ (sum of distances to the two foci is constant and
-> equals the major axis length) is the single fact that unlocks most ellipse problems. Also note:
-> if the **larger** denominator is under $y^2$, the major axis is vertical instead — always compare
-> $a^2$ and $b^2$ first to see which way the ellipse is stretched.
-
-**Relation to remember:** $c = ae$ where $c$ is the centre-to-focus distance, and $a^2 = b^2 + c^2$
-(semi-major² = semi-minor² + focal-distance²) — the ellipse's own "Pythagoras."
-
----
-
-<a id="6-the-hyperbola"></a>
-## 6. The Hyperbola
-
-A **hyperbola** is the set of points whose distances from two foci **differ** by a constant
-($e > 1$). It has two separate branches and two **asymptotes** the curve approaches but never
-touches.
-
-![Hyperbola: foci, vertices, asymptotes and conjugate axis](./assets/hyperbola.svg)
-
-**Standard form** (centre at origin, transverse axis along $x$):
-$$\boxed{\frac{x^2}{a^2} - \frac{y^2}{b^2} = 1}$$
-
-| Feature | Value |
-|---|---|
-| Transverse semi-axis | $a$ (along $x$, between the two vertices) |
-| Conjugate semi-axis | $b$ (along $y$) |
-| Relation | $b^2 = a^2(e^2 - 1)$ |
-| Foci | $(\pm ae,\ 0)$ |
-| Vertices | $(\pm a,\ 0)$ |
-| Directrices | $x = \pm a/e$ |
-| Eccentricity | $e = \sqrt{1 + b^2/a^2}$ |
-| Latus rectum (length) | $2b^2/a$ |
-| Asymptotes | $y = \pm \dfrac{b}{a}x$ |
-| Difference of focal distances | $|PS_1 - PS_2| = 2a$ |
-
-> [!IMPORTANT]
-> Three things make the hyperbola different from the ellipse: (1) a **minus** sign between the
-> squares, (2) the $+$ in $b^2 = a^2(e^2 - 1)$ (so $e > 1$ always), and (3) the **asymptotes**
-> $y = \pm (b/a)x$, which the branches hug at infinity. The defining property is a *difference* of
-> focal distances, not a sum.
-
-**Rectangular (equilateral) hyperbola:** when $a = b$, the equation is $x^2 - y^2 = a^2$, the
-asymptotes are perpendicular ($y = \pm x$), and $e = \sqrt{2}$. Its other common form is $xy = c^2$
-(asymptotes along the axes).
-
----
-
-<a id="7-the-four-conics-side-by-side"></a>
-## 7. The four conics side by side
-
-| | Circle | Parabola | Ellipse | Hyperbola |
-|---|---|---|---|---|
-| Eccentricity $e$ | $0$ | $1$ | $0<e<1$ | $>1$ |
-| Standard eqn | $x^2+y^2=r^2$ | $y^2=4ax$ | $\dfrac{x^2}{a^2}+\dfrac{y^2}{b^2}=1$ | $\dfrac{x^2}{a^2}-\dfrac{y^2}{b^2}=1$ |
-| Foci | centre | $(a,0)$ | $(\pm ae,0)$ | $(\pm ae,0)$ |
-| Defining property | fixed distance $r$ | $PS = PM$ | $PS_1+PS_2=2a$ | $|PS_1-PS_2|=2a$ |
-| $b^2$ relation | — | — | $a^2(1-e^2)$ | $a^2(e^2-1)$ |
-| Latus rectum | — | $4a$ | $2b^2/a$ | $2b^2/a$ |
-| Asymptotes | none | none | none | $y=\pm(b/a)x$ |
+**Moved:** $(y-k)^2=4a(x-h)$ has vertex $(h,k)$. Move everything by $(h,k)$.
 
 > [!TIP]
-> Notice how much the ellipse and hyperbola share — same foci form, same latus rectum, almost the
-> same $b^2$ relation (just a sign flip). Learn them as a *pair* and you've nearly halved the work.
+> The variable with the square is **not** the axis. $y^2$: axis along $x$.
+
+</details>
+
+---
+
+<a id="6-tangent-and-normal-of-the-pa"></a>
+## 6. Tangent and normal of the parabola
+
+![6. Tangent and normal of the parabola](./assets/cards/c6.webp)
+
+<details><summary>📝 Text version (copy / search, clickable links)</summary>
+
+For $y^2=4ax$:
+
+| | Tangent | Normal |
+|---|---|---|
+| at $(x_1,y_1)$ | $yy_1=2a(x+x_1)$ | slope $-\dfrac{y_1}{2a}$ |
+| at $t$ | $ty=x+at^2$ | $y=-tx+2at+at^3$ |
+| with slope $m$ | $y=mx+\dfrac am$ | $y=mx-2am-am^3$ |
+
+- Contact for slope $m$: $\left(\dfrac a{m^2},\dfrac{2a}m\right)$
+- Tangents at $t_1,t_2$ meet in $\bigl(at_1t_2,\ a(t_1+t_2)\bigr)$
+
+> [!TIP]
+> Shortest distance from a parabola to a line: find the tangent parallel to the line.
+
+> [!WARNING]
+> $y=mx+c$ touches $y^2=4ax$ only if $c=\dfrac am$. For $x^2=4ay$ the condition is $c=-am^2$.
+
+</details>
+
+---
+
+<a id="7-the-ellipse"></a>
+## 7. The ellipse
+
+![7. The ellipse](./assets/cards/c7.webp)
+
+<details><summary>📝 Text version (copy / search, clickable links)</summary>
+
+$$\boxed{\frac{x^2}{a^2}+\frac{y^2}{b^2}=1,\quad a>b,\quad b^2=a^2(1-e^2)}$$
+
+| Part | Value |
+|---|---|
+| foci | $(\pm ae,0)$, $c=ae=\sqrt{a^2-b^2}$ |
+| directrices | $x=\pm\dfrac ae$ |
+| latus rectum | $\dfrac{2b^2}a$ |
+| focal distances of $(x_1,y_1)$ | $a\mp ex_1$ |
+| parameter | $(a\cos\theta,b\sin\theta)$ |
+
+$$PF_1+PF_2=2a$$
+
+If the larger number is under $y^2$, the ellipse stands upright: foci $(0,\pm c)$.
+
+> [!WARNING]
+> $a$ is always the **larger** half axis. Compare the denominators first.
+
+</details>
+
+---
+
+<a id="8-tangents-of-the-ellipse"></a>
+## 8. Tangents of the ellipse
+
+![8. Tangents of the ellipse](./assets/cards/c8.webp)
+
+<details><summary>📝 Text version (copy / search, clickable links)</summary>
+
+| | Equation |
+|---|---|
+| at $(x_1,y_1)$ | $\dfrac{xx_1}{a^2}+\dfrac{yy_1}{b^2}=1$ |
+| at $\theta$ | $\dfrac{x\cos\theta}a+\dfrac{y\sin\theta}b=1$ |
+| with slope $m$ | $y=mx\pm\sqrt{a^2m^2+b^2}$ |
+| normal at $(x_1,y_1)$ | $\dfrac{a^2x}{x_1}-\dfrac{b^2y}{y_1}=a^2-b^2$ |
+
+- **Director circle** (perpendicular tangents meet here): $x^2+y^2=a^2+b^2$
+- Product of the distances of the foci from any tangent: $b^2$
+- The tangent makes equal angles with the two focal distances.
+
+> [!TIP]
+> Greatest area, greatest distance: use $(a\cos\theta,b\sin\theta)$. One variable is enough.
+
+</details>
+
+---
+
+<a id="9-the-hyperbola"></a>
+## 9. The hyperbola
+
+![9. The hyperbola](./assets/cards/c9.webp)
+
+<details><summary>📝 Text version (copy / search, clickable links)</summary>
+
+$$\boxed{\frac{x^2}{a^2}-\frac{y^2}{b^2}=1,\quad b^2=a^2(e^2-1),\quad c^2=a^2+b^2}$$
+
+| Part | Value |
+|---|---|
+| foci | $(\pm ae,0)$ |
+| directrices | $x=\pm\dfrac ae$ |
+| latus rectum | $\dfrac{2b^2}a$, ends $\left(\pm c,\pm\dfrac{b^2}a\right)$ |
+| asymptotes | $y=\pm\dfrac bax$ |
+| parameter | $(a\sec\theta,b\tan\theta)$ |
+
+$$|PF_1-PF_2|=2a$$
+
+$\dfrac{y^2}{a^2}-\dfrac{x^2}{b^2}=1$ opens up and down: foci $(0,\pm c)$, asymptotes $y=\pm\dfrac abx$.
+
+> [!WARNING]
+> In the hyperbola $a$ belongs to the **positive** term. It may be smaller than $b$. And $c^2=a^2+b^2$, so $b^2=c^2-a^2$.
+
+</details>
+
+---
+
+<a id="10-tangents-of-the-hyperbola"></a>
+## 10. Tangents of the hyperbola
+
+![10. Tangents of the hyperbola](./assets/cards/c10.webp)
+
+<details><summary>📝 Text version (copy / search, clickable links)</summary>
+
+| | Equation |
+|---|---|
+| at $(x_1,y_1)$ | $\dfrac{xx_1}{a^2}-\dfrac{yy_1}{b^2}=1$ |
+| with slope $m$ | $y=mx\pm\sqrt{a^2m^2-b^2}$, needs $a^2m^2>b^2$ |
+| normal at $(x_1,y_1)$ | $\dfrac{a^2x}{x_1}+\dfrac{b^2y}{y_1}=a^2+b^2$ |
+
+**Rectangular hyperbola:** $a=b$, $e=\sqrt2$, asymptotes perpendicular. Turned by $45^\circ$ it is $xy=c^2$:
+
+- point $\left(ct,\dfrac ct\right)$, tangent $\dfrac x{x_1}+\dfrac y{y_1}=2$
+- triangle between tangent and asymptotes: area $2c^2$, always
+
+> [!TIP]
+> From ellipse to hyperbola: replace $b^2$ by $-b^2$. Then most formulas are right.
+
+</details>
+
+---
+
+<a id="11-one-rule-for-all-conics-t-s"></a>
+## 11. One rule for all conics: T, S₁
+
+![11. One rule for all conics: T, S₁](./assets/cards/c11.webp)
+
+<details><summary>📝 Text version (copy / search, clickable links)</summary>
+
+For **every** conic $S=0$ and a point $(x_1,y_1)$:
+
+| Equation | Meaning | Point |
+|---|---|---|
+| $T=0$ | tangent | on the curve |
+| $T=0$ | chord of contact | outside |
+| $T=S_1$ | chord with this **midpoint** | inside |
+| $T^2=S\thinspace S_1$ | both tangents together | outside |
+
+**Example:** $x^2+y^2=25$, midpoint $(2,1)$: $2x+y-25=5-25$, so $2x+y=5$.
+
+> [!IMPORTANT]
+> The same equation $T=0$ has two meanings. Check first where the point is.
+
+</details>
+
+---
+
+<a id="12-families-of-circles"></a>
+## 12. Families of circles
+
+![12. Families of circles](./assets/cards/c12.webp)
+
+<details><summary>📝 Text version (copy / search, clickable links)</summary>
+
+| Circles | Equation |
+|---|---|
+| through the meeting points of $S=0$ and $L=0$ | $S+\lambda L=0$ |
+| through the meeting points of $S=0$ and $S'=0$ | $S+\lambda S'=0$, $\lambda\ne-1$ |
+| touching the line $L=0$ at $(x_1,y_1)$ | $(x-x_1)^2+(y-y_1)^2+\lambda L=0$ |
+
+**Radical axis:** $S-S'=0$ (coefficients of $x^2$ equal to $1$). Points with equally long tangents. It is perpendicular to the line of centres. If the circles cut, it is the common chord.
+
+**Cutting at right angles:** $2g_1g_2+2f_1f_2=c_1+c_2$, because $d^2=r_1^2+r_2^2$.
+
+> [!TIP]
+> Smallest circle through two points: they are the ends of a diameter.
+
+</details>
+
+---
+
+<a id="13-focal-chords-and-reflection"></a>
+## 13. Focal chords and reflection
+
+![13. Focal chords and reflection](./assets/cards/c13.webp)
+
+<details><summary>📝 Text version (copy / search, clickable links)</summary>
+
+**Parabola** $y^2=4ax$, ends $t_1,t_2$ of a chord through the focus:
+$$\boxed{t_1t_2=-1}$$
+
+- Length $a\left(t+\dfrac1t\right)^2=\dfrac{4a}{\sin^2\theta}$ ($\theta$ = angle with the axis). The shortest is the latus rectum.
+- $\dfrac1{SP}+\dfrac1{SQ}=\dfrac1a$
+- Tangents at the ends are perpendicular and meet on the directrix.
+- The circle on a focal chord as diameter touches the directrix.
+
+**Reflection:**
+
+| Mirror | A ray … | goes … |
+|---|---|---|
+| parabola | parallel to the axis | through the focus |
+| ellipse | from one focus | through the other focus |
+| hyperbola | aimed at one focus | through the other focus |
+
+> [!WARNING]
+> At a hyperbola a ray **from** one focus is reflected so that it seems to **come from** the other. It does not go there.
+
+</details>
+
+---
+
+<a id="14-normals-and-moved-axes"></a>
+## 14. Normals and moved axes
+
+![14. Normals and moved axes](./assets/cards/c14.webp)
+
+<details><summary>📝 Text version (copy / search, clickable links)</summary>
+
+**Three normals.** Through $(h,k)$ pass the normals of $y^2=4ax$ with $am^3+(2a-h)m+k=0$. So at most three, and
+$$m_1+m_2+m_3=0$$
+
+Their feet have $y$-values with sum $0$. From a point $(h,0)$ three different normals exist only for $h>2a$.
+
+**Moving the curve** by $(h,k)$: replace $x$ by $x-h$ and $y$ by $y-k$.
+
+**Turning the axes** by $\theta$: $x=X\cos\theta-Y\sin\theta$, $y=X\sin\theta+Y\cos\theta$. To remove the $xy$ term of $ax^2+2hxy+by^2+\dots$: $\tan2\theta=\dfrac{2h}{a-b}$.
+
+> [!WARNING]
+> Turning does not change the shape: $e$ stays the same. $x^2-y^2=1$ turned by $45^\circ$ is $XY=-\dfrac12$, still rectangular.
+
+</details>
+
+---
+
+<a id="15-go-deeper-which-problem-trai"></a>
+## 15. 🔭 Go deeper: which problem trains which idea
+
+| Idea | Start here | Then this | Go deeper |
+|---|---|---|---|
+| Which conic, parts | [B10](./02-solved-numericals.md#b10), [B5](./02-solved-numericals.md#b5), [B7](./02-solved-numericals.md#b7), [B9](./02-solved-numericals.md#b9) | [M5](./02-solved-numericals.md#m5), [M8](./02-solved-numericals.md#m8) | [A9](./02-solved-numericals.md#a9), [P34](./03-practice.md#p34) |
+| Circle equation | [B1](./02-solved-numericals.md#b1), [B2](./02-solved-numericals.md#b2), [B3](./02-solved-numericals.md#b3) | [M1](./02-solved-numericals.md#m1), [M13](./02-solved-numericals.md#m13) | [A12](./02-solved-numericals.md#a12) |
+| Circle and line | [B12](./02-solved-numericals.md#b12), [B15](./02-solved-numericals.md#b15) | [M2](./02-solved-numericals.md#m2), [M3](./02-solved-numericals.md#m3) | [A1](./02-solved-numericals.md#a1) |
+| Two circles | [P18](./03-practice.md#p18) | [M4](./02-solved-numericals.md#m4), [P27](./03-practice.md#p27) | [A2](./02-solved-numericals.md#a2), [A11](./02-solved-numericals.md#a11) |
+| Parabola tangent | [P15](./03-practice.md#p15) | [M6](./02-solved-numericals.md#m6) | [A3](./02-solved-numericals.md#a3), [A13](./02-solved-numericals.md#a13) |
+| Focal chord, normals | [B13](./02-solved-numericals.md#b13) | [M7](./02-solved-numericals.md#m7), [P33](./03-practice.md#p33) | [A4](./02-solved-numericals.md#a4), [A5](./02-solved-numericals.md#a5) |
+| Ellipse | [B8](./02-solved-numericals.md#b8), [B14](./02-solved-numericals.md#b14) | [M9](./02-solved-numericals.md#m9), [M12](./02-solved-numericals.md#m12), [M15](./02-solved-numericals.md#m15) | [A6](./02-solved-numericals.md#a6), [A7](./02-solved-numericals.md#a7), [A10](./02-solved-numericals.md#a10) |
+| Hyperbola | [B9](./02-solved-numericals.md#b9), [P14](./03-practice.md#p14) | [M10](./02-solved-numericals.md#m10), [M11](./02-solved-numericals.md#m11) | [A8](./02-solved-numericals.md#a8), [A14](./02-solved-numericals.md#a14) |
+| Chords with midpoint | [P39](./03-practice.md#p39) | [M14](./02-solved-numericals.md#m14) | [A15](./02-solved-numericals.md#a15) |
+| Common tangents | [P18](./03-practice.md#p18) | [P32](./03-practice.md#p32) | [A13](./02-solved-numericals.md#a13) |
+| Moved conics | [P20](./03-practice.md#p20), [P22](./03-practice.md#p22) | [M5](./02-solved-numericals.md#m5) | [P43](./03-practice.md#p43) |
 
 ---
 
 ## ✅ One-line summary
 
-> Every conic is "distance to a focus $= e \times$ distance to a directrix." The number $e$ picks the
-> shape: $e=0$ circle, $e<1$ ellipse, $e=1$ parabola, $e>1$ hyperbola. Memorise each one's standard
-> equation and its focus / directrix / latus-rectum / eccentricity package, and the ellipse and
-> hyperbola as a mirror-image pair.
+![The whole chapter in one box](./assets/cards/c16.webp)
+
+> $PS=e\cdot PM$ makes all conics. Circle: compare the distance from the centre with $r$. Parabola $y^2=4ax$: focus $(a,0)$. Ellipse: sum of the focal distances $2a$, $c^2=a^2-b^2$. Hyperbola: difference $2a$, $c^2=a^2+b^2$. Tangent or chord of contact: $T=0$. Chord with a known midpoint: $T=S_1$.
 
 **Next:** [Solved Numericals →](./02-solved-numericals.md)

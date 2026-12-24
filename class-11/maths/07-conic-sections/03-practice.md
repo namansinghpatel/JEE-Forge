@@ -1,519 +1,1112 @@
 # Conic Sections — Practice Range
 
-> **35 problems to solve yourself**, split **Basic (10) · Medium (15) · Advanced (10)** across all
-> four conics. Each has a **💡 Approach hint** (*how to think about it* — reveal only if stuck) and a
-> **collapsible answer**. Attempt with pen and paper before peeking.
+> **45 problems to solve yourself**: 🟢 Basic (P1–P15) · 🟡 Medium (P16–P30, JEE Main level) · 🔴 Advanced (P31–P45, JEE Advanced pattern).
+> Use pen and paper. Open the hint only after an honest try.
+> **Print it in colour:** [practice.pdf](./assets/practice.pdf) (questions first, then hints, then solutions)
 
-<!-- RENDERING: inside math use \cdot (not ·), \perp as plain words, \to for arrows. -->
+> **Convention:** $S$ is the left side of the equation, $S_1$ its value at $(x_1,y_1)$, $T$ the expression after replacing $x^2\to xx_1$, $y^2\to yy_1$, $2x\to x+x_1$, $2y\to y+y_1$.
+
+Related: [Concepts](./01-concepts.md) · [Solved Numericals](./02-solved-numericals.md) · [Formula Sheet](./05-formula-recap.md)
 
 ---
 
 ## 📑 Index
 
-- [Basic (P1–P10)](#basic)
-- [Medium (P11–P25)](#medium)
-- [Advanced (P26–P35)](#advanced)
-- [How to log your attempts](#log)
+**🟢 Basic** — [P1](#p1) Read off · [P2](#p2) Is it a circle? · [P3](#p3) Touching an axis · [P4](#p4) Same centre · [P5](#p5) Focus of a parabola · [P6](#p6) Opens to the left · [P7](#p7) Latus rectum · [P8](#p8) Axes of an ellipse · [P9](#p9) Eccentricity · [P10](#p10) Ellipse from vertices · [P11](#p11) Hyperbola foci · [P12](#p12) Upright hyperbola · [P13](#p13) Hyperbola latus rectum · [P14](#p14) Difference of distances · [P15](#p15) Tangent
 
-Related: [Concepts](./01-concepts.md) · [Solved Numericals](./02-solved-numericals.md) · [Formula Recap](./05-formula-recap.md)
+**🟡 Medium (JEE Main level)** — [P16](#p16) Tangent circle · [P17](#p17) Tangent length · [P18](#p18) Position of circles · [P19](#p19) Line and circle · [P20](#p20) Moved parabola · [P21](#p21) Double the ordinate · [P22](#p22) Moved ellipse · [P23](#p23) Ellipse through two points · [P24](#p24) Tangent slope · [P25](#p25) Tangent to a hyperbola · [P26](#p26) Asymptotes · [P27](#p27) Radical axis · [P28](#p28) Focal distance · [P29](#p29) Bridge · [P30](#p30) Circle and origin
+
+**🔴 Advanced (JEE Advanced pattern)** — [P31](#p31) Greatest distance · [P32](#p32) Common tangent length · [P33](#p33) Focal chord length · [P34](#p34) Which are true? · [P35](#p35) Matching: foci · [P36](#p36) Right angle circle · [P37](#p37) Perpendicular tangents · [P38](#p38) Perpendicular tangents again · [P39](#p39) Midpoint chord of a parabola · [P40](#p40) Product of perpendiculars · [P41](#p41) Perpendicular chord at the vertex · [P42](#p42) Same foci · [P43](#p43) Normal of an ellipse · [P44](#p44) Equilateral in a parabola · [P45](#p45) Halley's comet
+
+[How to log your attempts](#log)
 
 ---
 
 <a id="basic"></a>
-## 🟢 Basic (P1–P10)
+## 🟢 Basic
 
-**P1.** Find the centre and radius of $x^2+y^2-6x-8y=0$.
+<a id="p1"></a>
+### P1 · Read off
 
-<details><summary>💡 Approach hint</summary>
+![P1 Read off](./assets/cards/p1.webp)
 
-Centre $=(-g,-f)$, radius $=\sqrt{g^2+f^2-c}$. Here $c=0$.
+<details><summary>💡 Hint</summary>
+
+$(-g,-f)$.
 </details>
 
-<details><summary>✅ Answer</summary>
+<details><summary>✅ Solution</summary>
 
-$g=-3,f=-4,c=0$. Centre $(3,4)$, radius $\sqrt{9+16}=\mathbf{5}$.
+![P1 solution](./assets/cards/p1-solution.webp)
 </details>
 
----
+<details><summary>📝 Text version (question and solution)</summary>
 
-**P2.** Write the equation of the circle centred at the origin with radius $7$.
+**Question.** Find centre and radius of $x^2+y^2+4x-10y+20=0$.
 
-<details><summary>💡 Approach hint</summary>
-
-Standard form $x^2+y^2=r^2$.
-</details>
-
-<details><summary>✅ Answer</summary>
-
-$x^2+y^2=49$.
+**Solution.** $\mathbf{(-2,5)}$, $r=\mathbf3$
 </details>
 
 ---
 
-**P3.** For $y^2=20x$, find the focus and directrix.
+<a id="p2"></a>
+### P2 · Is it a circle?
 
-<details><summary>💡 Approach hint</summary>
+![P2 Is it a circle?](./assets/cards/p2.webp)
+
+<details><summary>💡 Hint</summary>
+
+$g^2+f^2-c$.
+</details>
+
+<details><summary>✅ Solution</summary>
+
+![P2 solution](./assets/cards/p2-solution.webp)
+</details>
+
+<details><summary>📝 Text version (question and solution)</summary>
+
+**Question.** Is $x^2+y^2-2x+4y+9=0$ a real circle?
+
+**Solution.** $1+4-9<0$: **no**
+</details>
+
+---
+
+<a id="p3"></a>
+### P3 · Touching an axis
+
+![P3 Touching an axis](./assets/cards/p3.webp)
+
+<details><summary>💡 Hint</summary>
+
+Radius $=$ distance from the axis.
+</details>
+
+<details><summary>✅ Solution</summary>
+
+![P3 solution](./assets/cards/p3-solution.webp)
+</details>
+
+<details><summary>📝 Text version (question and solution)</summary>
+
+**Question.** A circle with centre $(4,-3)$ touches the $x$-axis. Find it.
+
+**Solution.** $\mathbf{(x-4)^2+(y+3)^2=9}$
+</details>
+
+---
+
+<a id="p4"></a>
+### P4 · Same centre
+
+![P4 Same centre](./assets/cards/p4.webp)
+
+<details><summary>💡 Hint</summary>
+
+Centre $(1,3)$.
+</details>
+
+<details><summary>✅ Solution</summary>
+
+![P4 solution](./assets/cards/p4-solution.webp)
+</details>
+
+<details><summary>📝 Text version (question and solution)</summary>
+
+**Question.** Find the circle with the same centre as $x^2+y^2-2x-6y=0$ through $(4,7)$.
+
+**Solution.** $\mathbf{(x-1)^2+(y-3)^2=25}$
+</details>
+
+---
+
+<a id="p5"></a>
+### P5 · Focus of a parabola
+
+![P5 Focus of a parabola](./assets/cards/p5.webp)
+
+<details><summary>💡 Hint</summary>
 
 $4a=20$.
 </details>
 
-<details><summary>✅ Answer</summary>
+<details><summary>✅ Solution</summary>
 
-$a=5$. Focus $(5,0)$, directrix $x=-5$.
+![P5 solution](./assets/cards/p5-solution.webp)
+</details>
+
+<details><summary>📝 Text version (question and solution)</summary>
+
+**Question.** Find focus and directrix of $x^2=20y$.
+
+**Solution.** $\mathbf{(0,5)}$, $\mathbf{y=-5}$
 </details>
 
 ---
 
-**P4.** State the direction of opening and the value of $a$ for $x^2=16y$.
+<a id="p6"></a>
+### P6 · Opens to the left
 
-<details><summary>💡 Approach hint</summary>
+![P6 Opens to the left](./assets/cards/p6.webp)
 
-$x^2$ positive → opens up; $4a=16$.
+<details><summary>💡 Hint</summary>
+
+$y^2=-4ax$.
 </details>
 
-<details><summary>✅ Answer</summary>
+<details><summary>✅ Solution</summary>
 
-Opens **up**, $a=4$ (focus $(0,4)$, directrix $y=-4$).
+![P6 solution](./assets/cards/p6-solution.webp)
 </details>
 
----
+<details><summary>📝 Text version (question and solution)</summary>
 
-**P5.** Find the eccentricity of $\dfrac{x^2}{9}+\dfrac{y^2}{4}=1$.
+**Question.** Find the parabola with focus $(-3,0)$ and directrix $x=3$.
 
-<details><summary>💡 Approach hint</summary>
-
-$e=\sqrt{1-b^2/a^2}$ with $a^2=9,b^2=4$.
-</details>
-
-<details><summary>✅ Answer</summary>
-
-$e=\sqrt{1-\tfrac49}=\sqrt{\tfrac59}=\dfrac{\sqrt5}{3}$.
+**Solution.** $\mathbf{y^2=-12x}$
 </details>
 
 ---
 
-**P6.** Find the latus rectum of $\dfrac{x^2}{36}+\dfrac{y^2}{16}=1$.
+<a id="p7"></a>
+### P7 · Latus rectum
 
-<details><summary>💡 Approach hint</summary>
+![P7 Latus rectum](./assets/cards/p7.webp)
 
-$\dfrac{2b^2}{a}$, $a=6,b=4$.
+<details><summary>💡 Hint</summary>
+
+$x=a$.
 </details>
 
-<details><summary>✅ Answer</summary>
+<details><summary>✅ Solution</summary>
 
-$\dfrac{2\cdot16}{6}=\dfrac{32}{6}=\mathbf{\tfrac{16}{3}}$.
+![P7 solution](./assets/cards/p7-solution.webp)
 </details>
 
----
+<details><summary>📝 Text version (question and solution)</summary>
 
-**P7.** Find $e$ and the foci of $\dfrac{x^2}{9}-\dfrac{y^2}{16}=1$.
+**Question.** Find the ends of the latus rectum of $y^2=4x$.
 
-<details><summary>💡 Approach hint</summary>
-
-Hyperbola: $e=\sqrt{1+b^2/a^2}$, foci $(\pm ae,0)$.
-</details>
-
-<details><summary>✅ Answer</summary>
-
-$e=\sqrt{1+\tfrac{16}{9}}=\tfrac53$; foci $(\pm3\cdot\tfrac53,0)=(\pm5,0)$.
+**Solution.** $\mathbf{(1,\pm2)}$
 </details>
 
 ---
 
-**P8.** Write the asymptotes of $\dfrac{x^2}{25}-\dfrac{y^2}{4}=1$.
+<a id="p8"></a>
+### P8 · Axes of an ellipse
 
-<details><summary>💡 Approach hint</summary>
+![P8 Axes of an ellipse](./assets/cards/p8.webp)
 
-$y=\pm\dfrac{b}{a}x$.
+<details><summary>💡 Hint</summary>
+
+Divide by $100$.
 </details>
 
-<details><summary>✅ Answer</summary>
+<details><summary>✅ Solution</summary>
 
-$y=\pm\dfrac{2}{5}x$.
+![P8 solution](./assets/cards/p8-solution.webp)
 </details>
 
----
+<details><summary>📝 Text version (question and solution)</summary>
 
-**P9.** Identify the conic: $4x^2+4y^2=1$.
+**Question.** Find the lengths of the axes of $4x^2+25y^2=100$.
 
-<details><summary>💡 Approach hint</summary>
-
-Equal coefficients of $x^2$ and $y^2$ → circle.
-</details>
-
-<details><summary>✅ Answer</summary>
-
-$x^2+y^2=\tfrac14$ → **circle**, radius $\tfrac12$.
+**Solution.** $\mathbf{10}$ and $\mathbf4$
 </details>
 
 ---
 
-**P10.** What type of conic is $x^2-y^2=9$, and what is its eccentricity?
+<a id="p9"></a>
+### P9 · Eccentricity
 
-<details><summary>💡 Approach hint</summary>
+![P9 Eccentricity](./assets/cards/p9.webp)
 
-Opposite signs → hyperbola; $a=b$ here.
+<details><summary>💡 Hint</summary>
+
+$c=8$.
 </details>
 
-<details><summary>✅ Answer</summary>
+<details><summary>✅ Solution</summary>
 
-Rectangular **hyperbola** ($a=b=3$), $e=\sqrt2$.
+![P9 solution](./assets/cards/p9-solution.webp)
+</details>
+
+<details><summary>📝 Text version (question and solution)</summary>
+
+**Question.** Find $e$ of $\dfrac{x^2}{100}+\dfrac{y^2}{36}=1$.
+
+**Solution.** $\mathbf{0.8}$
+</details>
+
+---
+
+<a id="p10"></a>
+### P10 · Ellipse from vertices
+
+![P10 Ellipse from vertices](./assets/cards/p10.webp)
+
+<details><summary>💡 Hint</summary>
+
+$b^2=169-25$.
+</details>
+
+<details><summary>✅ Solution</summary>
+
+![P10 solution](./assets/cards/p10-solution.webp)
+</details>
+
+<details><summary>📝 Text version (question and solution)</summary>
+
+**Question.** Vertices $(\pm13,0)$, foci $(\pm5,0)$. Find the ellipse.
+
+**Solution.** $\mathbf{\dfrac{x^2}{169}+\dfrac{y^2}{144}=1}$
+</details>
+
+---
+
+<a id="p11"></a>
+### P11 · Hyperbola foci
+
+![P11 Hyperbola foci](./assets/cards/p11.webp)
+
+<details><summary>💡 Hint</summary>
+
+$a^2=16$, $b^2=9$.
+</details>
+
+<details><summary>✅ Solution</summary>
+
+![P11 solution](./assets/cards/p11-solution.webp)
+</details>
+
+<details><summary>📝 Text version (question and solution)</summary>
+
+**Question.** Find the foci of $9x^2-16y^2=144$.
+
+**Solution.** $\mathbf{(\pm5,0)}$
+</details>
+
+---
+
+<a id="p12"></a>
+### P12 · Upright hyperbola
+
+![P12 Upright hyperbola](./assets/cards/p12.webp)
+
+<details><summary>💡 Hint</summary>
+
+Transverse axis along $y$.
+</details>
+
+<details><summary>✅ Solution</summary>
+
+![P12 solution](./assets/cards/p12-solution.webp)
+</details>
+
+<details><summary>📝 Text version (question and solution)</summary>
+
+**Question.** Find vertices and foci of $\dfrac{y^2}9-\dfrac{x^2}{27}=1$.
+
+**Solution.** $\mathbf{(0,\pm3)}$, $\mathbf{(0,\pm6)}$
+</details>
+
+---
+
+<a id="p13"></a>
+### P13 · Hyperbola latus rectum
+
+![P13 Hyperbola latus rectum](./assets/cards/p13.webp)
+
+<details><summary>💡 Hint</summary>
+
+$\dfrac{2b^2}a$.
+</details>
+
+<details><summary>✅ Solution</summary>
+
+![P13 solution](./assets/cards/p13-solution.webp)
+</details>
+
+<details><summary>📝 Text version (question and solution)</summary>
+
+**Question.** Find the latus rectum of $\dfrac{x^2}4-\dfrac{y^2}{12}=1$.
+
+**Solution.** $\mathbf{12}$
+</details>
+
+---
+
+<a id="p14"></a>
+### P14 · Difference of distances
+
+![P14 Difference of distances](./assets/cards/p14.webp)
+
+<details><summary>💡 Hint</summary>
+
+$2a$.
+</details>
+
+<details><summary>✅ Solution</summary>
+
+![P14 solution](./assets/cards/p14-solution.webp)
+</details>
+
+<details><summary>📝 Text version (question and solution)</summary>
+
+**Question.** $P$ lies on $\dfrac{x^2}{36}-\dfrac{y^2}{13}=1$. Find $|PF_1-PF_2|$.
+
+**Solution.** $\mathbf{12}$
+</details>
+
+---
+
+<a id="p15"></a>
+### P15 · Tangent
+
+![P15 Tangent](./assets/cards/p15.webp)
+
+<details><summary>💡 Hint</summary>
+
+$yy_1=4(x+x_1)$.
+</details>
+
+<details><summary>✅ Solution</summary>
+
+![P15 solution](./assets/cards/p15-solution.webp)
+</details>
+
+<details><summary>📝 Text version (question and solution)</summary>
+
+**Question.** Find the tangent to $y^2=8x$ at $(2,4)$.
+
+**Solution.** $\mathbf{y=x+2}$
 </details>
 
 ---
 
 <a id="medium"></a>
-## 🟡 Medium (P11–P25)
+## 🟡 Medium (JEE Main level)
 
-**P11.** Find the circle through $(0,0)$, $(a,0)$ and $(0,b)$.
+<a id="p16"></a>
+### P16 · Tangent circle
 
-<details><summary>💡 Approach hint</summary>
+![P16 Tangent circle](./assets/cards/p16.webp)
 
-Through origin → $c=0$; substitute the other two points.
+<details><summary>💡 Hint</summary>
+
+$\frac{|k|}5=2$.
 </details>
 
-<details><summary>✅ Answer</summary>
+<details><summary>✅ Solution</summary>
 
-$x^2+y^2-ax-by=0$ (centre $(\tfrac a2,\tfrac b2)$).
+![P16 solution](./assets/cards/p16-solution.webp)
 </details>
 
----
+<details><summary>📝 Text version (question and solution)</summary>
 
-**P12.** Find the circle with centre $(-1,2)$ tangent to the $y$-axis.
+**Question.** For which $k$ does $3x-4y+k=0$ touch $x^2+y^2=4$?
 
-<details><summary>💡 Approach hint</summary>
-
-Radius = distance from centre to the $y$-axis $=|x\text{-coordinate}|$.
-</details>
-
-<details><summary>✅ Answer</summary>
-
-$r=1$; $(x+1)^2+(y-2)^2=1$.
+**Solution.** $\mathbf{\pm10}$
 </details>
 
 ---
 
-**P13.** Find the parabola with vertex $(0,0)$ and directrix $y=3$.
+<a id="p17"></a>
+### P17 · Tangent length
 
-<details><summary>💡 Approach hint</summary>
+![P17 Tangent length](./assets/cards/p17.webp)
 
-Directrix above vertex → opens **down**, $a=3$, form $x^2=-4ay$.
+<details><summary>💡 Hint</summary>
+
+$\sqrt{S_1}$.
 </details>
 
-<details><summary>✅ Answer</summary>
+<details><summary>✅ Solution</summary>
 
-$x^2=-12y$.
+![P17 solution](./assets/cards/p17-solution.webp)
 </details>
 
----
+<details><summary>📝 Text version (question and solution)</summary>
 
-**P14.** A parabola $y^2=4ax$ passes through $(3,6)$. Find $a$ and the latus rectum.
+**Question.** Find the length of the tangents from $(5,4)$ to $x^2+y^2-2x-4y+1=0$.
 
-<details><summary>💡 Approach hint</summary>
-
-Substitute the point to get $4a$ in one step.
-</details>
-
-<details><summary>✅ Answer</summary>
-
-$36=4a(3)\Rightarrow 4a=12$, so $a=3$, latus rectum $=12$.
+**Solution.** $\sqrt{25+16-10-16+1}=\mathbf4$
 </details>
 
 ---
 
-**P15.** Find the ellipse with vertices $(\pm6,0)$ and foci $(\pm4,0)$.
+<a id="p18"></a>
+### P18 · Position of circles
 
-<details><summary>💡 Approach hint</summary>
+![P18 Position of circles](./assets/cards/p18.webp)
 
-$a=6$, $c=4$, $b^2=a^2-c^2$.
+<details><summary>💡 Hint</summary>
+
+$5>1+2$.
 </details>
 
-<details><summary>✅ Answer</summary>
+<details><summary>✅ Solution</summary>
 
-$b^2=36-16=20$; $\dfrac{x^2}{36}+\dfrac{y^2}{20}=1$.
+![P18 solution](./assets/cards/p18-solution.webp)
 </details>
 
----
+<details><summary>📝 Text version (question and solution)</summary>
 
-**P16.** Find the eccentricity of an ellipse whose minor axis equals the distance between the foci.
+**Question.** How many common tangents have $x^2+y^2=1$ and $(x-5)^2+y^2=4$?
 
-<details><summary>💡 Approach hint</summary>
-
-Minor axis $=2b$, distance between foci $=2c=2ae$; set equal → relate $b$ and $ae$, then use $b^2=a^2(1-e^2)$.
-</details>
-
-<details><summary>✅ Answer</summary>
-
-$2b=2ae\Rightarrow b=ae\Rightarrow b^2=a^2e^2$. Also $b^2=a^2(1-e^2)$, so $e^2=1-e^2\Rightarrow e=\dfrac{1}{\sqrt2}$.
+**Solution.** $\mathbf4$
 </details>
 
 ---
 
-**P17.** Find the hyperbola with vertices $(\pm2,0)$ and eccentricity $2$.
+<a id="p19"></a>
+### P19 · Line and circle
 
-<details><summary>💡 Approach hint</summary>
+![P19 Line and circle](./assets/cards/p19.webp)
 
-$a=2$, $b^2=a^2(e^2-1)$.
+<details><summary>💡 Hint</summary>
+
+$d=2\sqrt2$.
 </details>
 
-<details><summary>✅ Answer</summary>
+<details><summary>✅ Solution</summary>
 
-$b^2=4(4-1)=12$; $\dfrac{x^2}{4}-\dfrac{y^2}{12}=1$.
+![P19 solution](./assets/cards/p19-solution.webp)
 </details>
 
----
+<details><summary>📝 Text version (question and solution)</summary>
 
-**P18.** Find the tangent to $x^2+y^2=13$ at $(2,3)$.
+**Question.** How far is the chord $x+y=4$ from the centre of $x^2+y^2=16$, and how long is it?
 
-<details><summary>💡 Approach hint</summary>
-
-$xx_1+yy_1=r^2$.
-</details>
-
-<details><summary>✅ Answer</summary>
-
-$2x+3y=13$.
+**Solution.** $\mathbf{2\sqrt2}$, length $\mathbf{4\sqrt2}$
 </details>
 
 ---
 
-**P19.** For $y^2=12x$, find the focal distance of the point $(3,6)$.
+<a id="p20"></a>
+### P20 · Moved parabola
 
-<details><summary>💡 Approach hint</summary>
+![P20 Moved parabola](./assets/cards/p20.webp)
 
-Focal distance $=x+a$; $4a=12$.
+<details><summary>💡 Hint</summary>
+
+$(x-3)^2=4(y-2)$.
 </details>
 
-<details><summary>✅ Answer</summary>
+<details><summary>✅ Solution</summary>
 
-$a=3$; focal distance $=3+3=6$.
+![P20 solution](./assets/cards/p20-solution.webp)
 </details>
 
----
+<details><summary>📝 Text version (question and solution)</summary>
 
-**P20.** Find the directrices of $\dfrac{x^2}{16}+\dfrac{y^2}{7}=1$.
+**Question.** Find vertex and focus of $x^2-6x-4y+17=0$.
 
-<details><summary>💡 Approach hint</summary>
-
-$e=\sqrt{1-b^2/a^2}$, directrices $x=\pm a/e$.
-</details>
-
-<details><summary>✅ Answer</summary>
-
-$e=\sqrt{1-\tfrac{7}{16}}=\tfrac34$; $x=\pm\dfrac{4}{3/4}=\pm\dfrac{16}{3}$.
+**Solution.** $\mathbf{(3,2)}$, $\mathbf{(3,3)}$
 </details>
 
 ---
 
-**P21.** For what $c$ is $y=3x+c$ tangent to $y^2=12x$?
+<a id="p21"></a>
+### P21 · Double the ordinate
 
-<details><summary>💡 Approach hint</summary>
+![P21 Double the ordinate](./assets/cards/p21.webp)
 
-$c=a/m$ with $4a=12$.
+<details><summary>💡 Hint</summary>
+
+$4x^2=12x$.
 </details>
 
-<details><summary>✅ Answer</summary>
+<details><summary>✅ Solution</summary>
 
-$a=3,m=3\Rightarrow c=\dfrac{3}{3}=1$.
+![P21 solution](./assets/cards/p21-solution.webp)
 </details>
 
----
+<details><summary>📝 Text version (question and solution)</summary>
 
-**P22.** Find the circle on the join of $(2,-3)$ and $(-4,5)$ as a diameter.
+**Question.** Which point of $y^2=12x$ has a $y$ that is twice its $x$?
 
-<details><summary>💡 Approach hint</summary>
-
-Diameter form $(x-x_1)(x-x_2)+(y-y_1)(y-y_2)=0$.
-</details>
-
-<details><summary>✅ Answer</summary>
-
-$(x-2)(x+4)+(y+3)(y-5)=0 \Rightarrow x^2+y^2+2x-2y-23=0$.
+**Solution.** $\mathbf{(3,6)}$ (and $(0,0)$)
 </details>
 
 ---
 
-**P23.** A point on $\dfrac{x^2}{25}+\dfrac{y^2}{16}=1$ is $4$ units from one focus. How far is it from the other focus?
+<a id="p22"></a>
+### P22 · Moved ellipse
 
-<details><summary>💡 Approach hint</summary>
+![P22 Moved ellipse](./assets/cards/p22.webp)
 
-$PS_1+PS_2=2a$.
+<details><summary>💡 Hint</summary>
+
+$c=4$.
 </details>
 
-<details><summary>✅ Answer</summary>
+<details><summary>✅ Solution</summary>
 
-$2a=10$, so other distance $=10-4=6$.
+![P22 solution](./assets/cards/p22-solution.webp)
 </details>
 
----
+<details><summary>📝 Text version (question and solution)</summary>
 
-**P24.** Find the eccentricity of the hyperbola $\dfrac{x^2}{9}-\dfrac{y^2}{9}=1$.
+**Question.** Find centre and foci of $\dfrac{(x-1)^2}{25}+\dfrac{(y+2)^2}9=1$.
 
-<details><summary>💡 Approach hint</summary>
-
-$a=b$ → rectangular hyperbola.
-</details>
-
-<details><summary>✅ Answer</summary>
-
-$e=\sqrt{1+1}=\sqrt2$.
+**Solution.** $\mathbf{(1,-2)}$; $\mathbf{(5,-2),(-3,-2)}$
 </details>
 
 ---
 
-**P25.** The line $x+y=5$ touches a circle centred at the origin. Find the radius.
+<a id="p23"></a>
+### P23 · Ellipse through two points
 
-<details><summary>💡 Approach hint</summary>
+![P23 Ellipse through two points](./assets/cards/p23.webp)
 
-Tangent ⇒ radius = perpendicular distance from centre to the line.
+<details><summary>💡 Hint</summary>
+
+Unknowns $\frac1A,\frac1B$.
 </details>
 
-<details><summary>✅ Answer</summary>
+<details><summary>✅ Solution</summary>
 
-$r=\dfrac{|0+0-5|}{\sqrt{1^2+1^2}}=\dfrac{5}{\sqrt2}$.
+![P23 solution](./assets/cards/p23-solution.webp)
+</details>
+
+<details><summary>📝 Text version (question and solution)</summary>
+
+**Question.** Find the ellipse $\dfrac{x^2}{A}+\dfrac{y^2}{B}=1$ through $(4,3)$ and $(-1,4)$.
+
+**Solution.** $\mathbf{7x^2+15y^2=247}$
+</details>
+
+---
+
+<a id="p24"></a>
+### P24 · Tangent slope
+
+![P24 Tangent slope](./assets/cards/p24.webp)
+
+<details><summary>💡 Hint</summary>
+
+$c^2=9\cdot\frac49+5$.
+</details>
+
+<details><summary>✅ Solution</summary>
+
+![P24 solution](./assets/cards/p24-solution.webp)
+</details>
+
+<details><summary>📝 Text version (question and solution)</summary>
+
+**Question.** Find the tangents to $\dfrac{x^2}9+\dfrac{y^2}5=1$ with slope $\dfrac23$.
+
+**Solution.** $\mathbf{y=\dfrac23x\pm3}$
+</details>
+
+---
+
+<a id="p25"></a>
+### P25 · Tangent to a hyperbola
+
+![P25 Tangent to a hyperbola](./assets/cards/p25.webp)
+
+<details><summary>💡 Hint</summary>
+
+$c^2=9-4$.
+</details>
+
+<details><summary>✅ Solution</summary>
+
+![P25 solution](./assets/cards/p25-solution.webp)
+</details>
+
+<details><summary>📝 Text version (question and solution)</summary>
+
+**Question.** Find the tangents to $\dfrac{x^2}9-\dfrac{y^2}4=1$ with slope $1$.
+
+**Solution.** $\mathbf{y=x\pm\sqrt5}$
+</details>
+
+---
+
+<a id="p26"></a>
+### P26 · Asymptotes
+
+![P26 Asymptotes](./assets/cards/p26.webp)
+
+<details><summary>💡 Hint</summary>
+
+$y=\pm\frac x{\sqrt3}$.
+</details>
+
+<details><summary>✅ Solution</summary>
+
+![P26 solution](./assets/cards/p26-solution.webp)
+</details>
+
+<details><summary>📝 Text version (question and solution)</summary>
+
+**Question.** Find the angle between the asymptotes of $x^2-3y^2=3$ (the one containing the curve).
+
+**Solution.** $\mathbf{60^\circ}$
+</details>
+
+---
+
+<a id="p27"></a>
+### P27 · Radical axis
+
+![P27 Radical axis](./assets/cards/p27.webp)
+
+<details><summary>💡 Hint</summary>
+
+Subtract.
+</details>
+
+<details><summary>✅ Solution</summary>
+
+![P27 solution](./assets/cards/p27-solution.webp)
+</details>
+
+<details><summary>📝 Text version (question and solution)</summary>
+
+**Question.** From which points are the tangents to $x^2+y^2=9$ and $x^2+y^2-8x+7=0$ equally long?
+
+**Solution.** **The points of $x=2$** outside the circles
+</details>
+
+---
+
+<a id="p28"></a>
+### P28 · Focal distance
+
+![P28 Focal distance](./assets/cards/p28.webp)
+
+<details><summary>💡 Hint</summary>
+
+$a\pm ex$.
+</details>
+
+<details><summary>✅ Solution</summary>
+
+![P28 solution](./assets/cards/p28-solution.webp)
+</details>
+
+<details><summary>📝 Text version (question and solution)</summary>
+
+**Question.** $P(3,y)$ lies on $\dfrac{x^2}{25}+\dfrac{y^2}{16}=1$. Find its distances from the foci.
+
+**Solution.** $5\pm\frac95$: $\mathbf{6.8}$ and $\mathbf{3.2}$
+</details>
+
+---
+
+<a id="p29"></a>
+### P29 · Bridge
+
+![P29 Bridge](./assets/cards/p29.webp)
+
+<details><summary>💡 Hint</summary>
+
+$x^2=10(10-y)$.
+</details>
+
+<details><summary>✅ Solution</summary>
+
+![P29 solution](./assets/cards/p29-solution.webp)
+</details>
+
+<details><summary>📝 Text version (question and solution)</summary>
+
+**Question.** A parabolic arch is $10$ m high and $20$ m wide at the ground. How wide is it at a height of $6$ m?
+
+**Solution.** $x^2=40$: $\mathbf{4\sqrt{10}}\approx12.6$ m
+</details>
+
+---
+
+<a id="p30"></a>
+### P30 · Circle and origin
+
+![P30 Circle and origin](./assets/cards/p30.webp)
+
+<details><summary>💡 Hint</summary>
+
+Right angle at the origin.
+</details>
+
+<details><summary>✅ Solution</summary>
+
+![P30 solution](./assets/cards/p30-solution.webp)
+</details>
+
+<details><summary>📝 Text version (question and solution)</summary>
+
+**Question.** Find the circle through the origin that cuts off $4$ and $6$ on the positive axes.
+
+**Solution.** $\mathbf{x^2+y^2-4x-6y=0}$
 </details>
 
 ---
 
 <a id="advanced"></a>
-## 🔴 Advanced (P26–P35)
+## 🔴 Advanced (JEE Advanced pattern)
 
-**P26.** Find the circle through $(5,7)$, $(6,6)$ and $(2,-2)$.
+<a id="p31"></a>
+### P31 · Greatest distance
 
-<details><summary>💡 Approach hint</summary>
+![P31 Greatest distance](./assets/cards/p31.webp)
 
-General form; subtract equations pairwise to eliminate $c$.
+<details><summary>💡 Hint</summary>
+
+Line through the centre.
 </details>
 
-<details><summary>✅ Answer</summary>
+<details><summary>✅ Solution</summary>
 
-$x^2+y^2-4x-6y-12=0$ (centre $(2,3)$, radius $5$).
+![P31 solution](./assets/cards/p31-solution.webp)
 </details>
 
----
+<details><summary>📝 Text version (question and solution)</summary>
 
-**P27.** For what $c$ is $y=2x+c$ tangent to $\dfrac{x^2}{9}+\dfrac{y^2}{4}=1$?
+**Question.** *(Numerical)* Find the least and the greatest distance of $(6,8)$ from the points of $x^2+y^2=16$.
 
-<details><summary>💡 Approach hint</summary>
-
-$c^2=a^2m^2+b^2$.
-</details>
-
-<details><summary>✅ Answer</summary>
-
-$c^2=9(4)+4=40\Rightarrow c=\pm2\sqrt{10}$.
+**Solution.** $\mathbf6$ and $\mathbf{14}$
 </details>
 
 ---
 
-**P28.** A focal chord of $y^2=8x$ has one end at $t=1$. Find the other end and the chord length.
+<a id="p32"></a>
+### P32 · Common tangent length
 
-<details><summary>💡 Approach hint</summary>
+![P32 Common tangent length](./assets/cards/p32.webp)
 
-Points $(at^2,2at)$ with $a=2$; focal chord ⇒ $t_1t_2=-1$; length $=a(t+1/t)^2$.
+<details><summary>💡 Hint</summary>
+
+$2\sqrt{r_1r_2}$.
 </details>
 
-<details><summary>✅ Answer</summary>
+<details><summary>✅ Solution</summary>
 
-$t_2=-1$. Ends $(2,4)$ and $(2,-4)$. Length $=2(1+1)^2=8$ (this is the latus rectum, since $t=1$).
+![P32 solution](./assets/cards/p32-solution.webp)
 </details>
 
----
+<details><summary>📝 Text version (question and solution)</summary>
 
-**P29.** Find the eccentricity of an ellipse whose latus rectum equals one-third of the major axis.
+**Question.** *(Numerical)* Two circles with radii $9$ and $4$ touch from outside. Find the length of a direct common tangent.
 
-<details><summary>💡 Approach hint</summary>
-
-$\dfrac{2b^2}{a}=\dfrac13(2a)$; reduce to $b^2/a^2$.
-</details>
-
-<details><summary>✅ Answer</summary>
-
-$\dfrac{2b^2}{a}=\dfrac{2a}{3}\Rightarrow \dfrac{b^2}{a^2}=\dfrac13$; $e=\sqrt{1-\tfrac13}=\sqrt{\tfrac23}=\dfrac{\sqrt6}{3}$.
+**Solution.** $\mathbf{12}$
 </details>
 
 ---
 
-**P30.** Find the hyperbola (centre origin, transverse axis along $x$) with asymptotes $y=\pm\tfrac12 x$ passing through $(4,0)$... then check: is $(4,0)$ consistent? Instead take it through $(\sqrt{20},1)$.
+<a id="p33"></a>
+### P33 · Focal chord length
 
-<details><summary>💡 Approach hint</summary>
+![P33 Focal chord length](./assets/cards/p33.webp)
 
-$b/a=\tfrac12$ → $a=2b$; write $\dfrac{x^2}{4b^2}-\dfrac{y^2}{b^2}=1$ and substitute the point.
+<details><summary>💡 Hint</summary>
+
+$\dfrac{4a}{\sin^2\theta}$.
 </details>
 
-<details><summary>✅ Answer</summary>
+<details><summary>✅ Solution</summary>
 
-$\dfrac{20}{4b^2}-\dfrac{1}{b^2}=\dfrac{5}{b^2}-\dfrac{1}{b^2}=\dfrac{4}{b^2}=1\Rightarrow b^2=4,\ a^2=16$. Equation $\dfrac{x^2}{16}-\dfrac{y^2}{4}=1$.
+![P33 solution](./assets/cards/p33-solution.webp)
 </details>
 
----
+<details><summary>📝 Text version (question and solution)</summary>
 
-**P31.** Reduce $4x^2+9y^2+16x-18y-11=0$ to standard form; state type, centre and $e$.
+**Question.** *(Numerical)* A focal chord of $y^2=4x$ makes $30^\circ$ with the axis. Find its length.
 
-<details><summary>💡 Approach hint</summary>
-
-Complete the square in $x$ and $y$ separately.
-</details>
-
-<details><summary>✅ Answer</summary>
-
-$4(x+2)^2+9(y-1)^2=36\Rightarrow \dfrac{(x+2)^2}{9}+\dfrac{(y-1)^2}{4}=1$. Ellipse, centre $(-2,1)$, $a=3,b=2$, $e=\dfrac{\sqrt5}{3}$.
+**Solution.** $\mathbf{16}$
 </details>
 
 ---
 
-**P32.** Find the chord of contact from $(4,5)$ to $x^2+y^2=10$, and the tangent length.
+<a id="p34"></a>
+### P34 · Which are true?
 
-<details><summary>💡 Approach hint</summary>
+![P34 Which are true?](./assets/cards/p34.webp)
 
-Chord of contact $xx_1+yy_1=r^2$; tangent length $\sqrt{S_1}=\sqrt{x_1^2+y_1^2-r^2}$.
+<details><summary>💡 Hint</summary>
+
+Look at the signs of both denominators.
 </details>
 
-<details><summary>✅ Answer</summary>
+<details><summary>✅ Solution</summary>
 
-Chord of contact $4x+5y=10$; tangent length $\sqrt{16+25-10}=\sqrt{31}$.
+![P34 solution](./assets/cards/p34-solution.webp)
 </details>
 
----
+<details><summary>📝 Text version (question and solution)</summary>
 
-**P33.** Find the locus of points from which the tangents to $\dfrac{x^2}{9}-\dfrac{y^2}{4}=1$... use the director circle $x^2+y^2=a^2-b^2$. Where is it real?
+**Question.** *(One or more correct)* For $\dfrac{x^2}{k-3}+\dfrac{y^2}{7-k}=1$: (A) $k=4$ gives an ellipse (B) $k=5$ gives a circle (C) $k=8$ gives a hyperbola (D) $k=2$ gives an ellipse
 
-<details><summary>💡 Approach hint</summary>
-
-For a hyperbola the director circle is $x^2+y^2=a^2-b^2$; it is a real circle only if $a^2>b^2$.
-</details>
-
-<details><summary>✅ Answer</summary>
-
-$x^2+y^2=9-4=5$ — a real circle of radius $\sqrt5$ (real because $a^2>b^2$).
+**Solution.** **A, B, C**. $k=2$: signs $-,+$, a hyperbola.
 </details>
 
 ---
 
-**P34.** An ellipse has foci $(\pm3,0)$ and passes through $(0,4)$. Find its equation.
+<a id="p35"></a>
+### P35 · Matching: foci
 
-<details><summary>💡 Approach hint</summary>
+![P35 Matching: foci](./assets/cards/p35.webp)
 
-Use $PS_1+PS_2=2a$ at $(0,4)$, then $b^2=a^2-c^2$.
+<details><summary>💡 Hint</summary>
+
+$a=2$ for P and Q.
 </details>
 
-<details><summary>✅ Answer</summary>
+<details><summary>✅ Solution</summary>
 
-Each focal distance $=\sqrt{9+16}=5$, so $2a=10,a=5$; $b^2=25-9=16$. $\dfrac{x^2}{25}+\dfrac{y^2}{16}=1$.
+![P35 solution](./assets/cards/p35-solution.webp)
+</details>
+
+<details><summary>📝 Text version (question and solution)</summary>
+
+**Question.** *(Matching)* Match (P) $y^2=8x$ (Q) $x^2=-8y$ (R) $\frac{x^2}5+\frac{y^2}9=1$ (S) $x^2-\frac{y^2}8=1$ — with a focus (1) $(0,2)$ (2) $(3,0)$ (3) $(2,0)$ (4) $(0,-2)$.
+
+**Solution.** **P→3, Q→4, R→1, S→2**
 </details>
 
 ---
 
-**P35.** Find the equation of the parabola with focus $(3,0)$ and vertex $(1,0)$.
+<a id="p36"></a>
+### P36 · Right angle circle
 
-<details><summary>💡 Approach hint</summary>
+![P36 Right angle circle](./assets/cards/p36.webp)
 
-Axis is the $x$-axis; vertex not at origin, so shift. Distance vertex→focus $=a$; opens toward the focus. Use $(y-k)^2=4a(x-h)$.
+<details><summary>💡 Hint</summary>
+
+$2g_1g_2+2f_1f_2=c_1+c_2$.
 </details>
 
-<details><summary>✅ Answer</summary>
+<details><summary>✅ Solution</summary>
 
-$a=2$, opens right from vertex $(1,0)$: $(y-0)^2=4(2)(x-1)\Rightarrow y^2=8(x-1)$.
+![P36 solution](./assets/cards/p36-solution.webp)
+</details>
+
+<details><summary>📝 Text version (question and solution)</summary>
+
+**Question.** *(Numerical)* For which $k$ do $x^2+y^2+2x-2y-4=0$ and $x^2+y^2+4x-2ky+2=0$ cut at right angles?
+
+**Solution.** $4+2k=-2$: $\mathbf{k=-3}$
+</details>
+
+---
+
+<a id="p37"></a>
+### P37 · Perpendicular tangents
+
+![P37 Perpendicular tangents](./assets/cards/p37.webp)
+
+<details><summary>💡 Hint</summary>
+
+Square with side $3$.
+</details>
+
+<details><summary>✅ Solution</summary>
+
+![P37 solution](./assets/cards/p37-solution.webp)
+</details>
+
+<details><summary>📝 Text version (question and solution)</summary>
+
+**Question.** *(Numerical)* From a point of which circle are the tangents to $x^2+y^2=9$ perpendicular?
+
+**Solution.** $\mathbf{x^2+y^2=18}$
+</details>
+
+---
+
+<a id="p38"></a>
+### P38 · Perpendicular tangents again
+
+![P38 Perpendicular tangents again](./assets/cards/p38.webp)
+
+<details><summary>💡 Hint</summary>
+
+The directrix.
+</details>
+
+<details><summary>✅ Solution</summary>
+
+![P38 solution](./assets/cards/p38-solution.webp)
+</details>
+
+<details><summary>📝 Text version (question and solution)</summary>
+
+**Question.** *(Numerical)* On which line do perpendicular tangents of $y^2=20x$ meet?
+
+**Solution.** $\mathbf{x=-5}$
+</details>
+
+---
+
+<a id="p39"></a>
+### P39 · Midpoint chord of a parabola
+
+![P39 Midpoint chord of a parabola](./assets/cards/p39.webp)
+
+<details><summary>💡 Hint</summary>
+
+$T=S_1$: $-3y-4(x+2)=9-16$.
+</details>
+
+<details><summary>✅ Solution</summary>
+
+![P39 solution](./assets/cards/p39-solution.webp)
+</details>
+
+<details><summary>📝 Text version (question and solution)</summary>
+
+**Question.** *(Numerical)* Find the chord of $y^2=8x$ with midpoint $(2,-3)$.
+
+**Solution.** $\mathbf{4x+3y+1=0}$
+</details>
+
+---
+
+<a id="p40"></a>
+### P40 · Product of perpendiculars
+
+![P40 Product of perpendiculars](./assets/cards/p40.webp)
+
+<details><summary>💡 Hint</summary>
+
+It is $b^2$. Test the tangent $y=3$.
+</details>
+
+<details><summary>✅ Solution</summary>
+
+![P40 solution](./assets/cards/p40-solution.webp)
+</details>
+
+<details><summary>📝 Text version (question and solution)</summary>
+
+**Question.** *(Numerical)* Find the product of the distances of the foci of $\dfrac{x^2}{25}+\dfrac{y^2}9=1$ from any tangent.
+
+**Solution.** $\mathbf9$
+</details>
+
+---
+
+<a id="p41"></a>
+### P41 · Perpendicular chord at the vertex
+
+![P41 Perpendicular chord at the vertex](./assets/cards/p41.webp)
+
+<details><summary>💡 Hint</summary>
+
+$t_1t_2=-4$.
+</details>
+
+<details><summary>✅ Solution</summary>
+
+![P41 solution](./assets/cards/p41-solution.webp)
+</details>
+
+<details><summary>📝 Text version (question and solution)</summary>
+
+**Question.** *(Numerical)* $PQ$ is a chord of $y^2=4ax$ with $\angle POQ=90^\circ$. Through which fixed point does it pass?
+
+**Solution.** $\mathbf{(4a,0)}$
+</details>
+
+---
+
+<a id="p42"></a>
+### P42 · Same foci
+
+![P42 Same foci](./assets/cards/p42.webp)
+
+<details><summary>💡 Hint</summary>
+
+$c=4$, $a=2$.
+</details>
+
+<details><summary>✅ Solution</summary>
+
+![P42 solution](./assets/cards/p42-solution.webp)
+</details>
+
+<details><summary>📝 Text version (question and solution)</summary>
+
+**Question.** *(Numerical)* A hyperbola has the foci of $\dfrac{x^2}{25}+\dfrac{y^2}{9}=1$ and $e=2$. Find it.
+
+**Solution.** $\mathbf{\dfrac{x^2}4-\dfrac{y^2}{12}=1}$
+</details>
+
+---
+
+<a id="p43"></a>
+### P43 · Normal of an ellipse
+
+![P43 Normal of an ellipse](./assets/cards/p43.webp)
+
+<details><summary>💡 Hint</summary>
+
+$\dfrac{a^2x}{x_1}-\dfrac{b^2y}{y_1}=a^2-b^2$.
+</details>
+
+<details><summary>✅ Solution</summary>
+
+![P43 solution](./assets/cards/p43-solution.webp)
+</details>
+
+<details><summary>📝 Text version (question and solution)</summary>
+
+**Question.** *(Numerical)* Find the normal to $\dfrac{x^2}{16}+\dfrac{y^2}{12}=1$ at $(2,3)$.
+
+**Solution.** $8x-4y=4$: $\mathbf{2x-y=1}$
+</details>
+
+---
+
+<a id="p44"></a>
+### P44 · Equilateral in a parabola
+
+![P44 Equilateral in a parabola](./assets/cards/p44.webp)
+
+<details><summary>💡 Hint</summary>
+
+$y=\frac x{\sqrt3}$.
+</details>
+
+<details><summary>✅ Solution</summary>
+
+![P44 solution](./assets/cards/p44-solution.webp)
+</details>
+
+<details><summary>📝 Text version (question and solution)</summary>
+
+**Question.** *(Numerical)* An equilateral triangle in $y^2=4x$ has one corner at the vertex. Find its side.
+
+**Solution.** $x=12$, side $\mathbf{8\sqrt3}$
+</details>
+
+---
+
+<a id="p45"></a>
+### P45 · Halley's comet
+
+![P45 Halley's comet](./assets/cards/p45.webp)
+
+<details><summary>💡 Hint</summary>
+
+$a(1-e)$ and $a(1+e)$.
+</details>
+
+<details><summary>✅ Solution</summary>
+
+![P45 solution](./assets/cards/p45-solution.webp)
+</details>
+
+<details><summary>📝 Text version (question and solution)</summary>
+
+**Question.** *(Numerical)* Halley's comet has an orbit with $a=17.8$ AU and $e=0.967$. Find its least and greatest distance from the Sun.
+
+**Solution.** $\approx\mathbf{0.59}$ AU and $\mathbf{35.0}$ AU
 </details>
 
 ---
@@ -531,4 +1124,4 @@ $a=2$, opens right from vertex $(1,0)$: $(y-0)^2=4(2)(x-1)\Rightarrow y^2=8(x-1)
 
 ---
 
-**Next:** [Deep Dive →](./04-deep-dive.md) · [Formula Recap →](./05-formula-recap.md)
+**Next:** [Deep Dive →](./04-deep-dive.md) · [Formula Sheet →](./05-formula-recap.md)
