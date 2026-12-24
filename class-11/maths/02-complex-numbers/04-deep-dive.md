@@ -1,134 +1,230 @@
 # Complex Numbers — Deep Dive
 
-> The techniques that make complex numbers fast: compare-parts, the conjugate trick, polar form as the key
-> to powers/roots, De Moivre for trig identities, the roots-of-unity shortcuts, and "complex numbers as
-> geometry." Read once you're comfortable with the [Concepts](./01-concepts.md).
+> The methods behind the questions. Read after the [Concepts](./01-concepts.md).
 
-<!-- RENDERING: inside math use \cdot (not ·), \to, i, \bar z, |z|, \arg z, \omega. -->
-
----
+> 🖨️ **Print it in colour:** [deep-dive.pdf](./assets/deep-dive.pdf)
 
 ## 📑 Index
 
-1. [Compare-parts and the conjugate trick](#1-compare)
-2. [Why polar form wins](#2-polar)
-3. [De Moivre for trig identities](#3-de-moivre)
-4. [Roots of unity shortcuts](#4-roots)
-5. [Complex numbers as geometry](#5-geometry)
-6. [Finding square roots directly](#6-square-roots)
-7. [Exam traps checklist](#7-exam-traps)
+1. [Why complex numbers are not "imaginary"](#1-why-complex-numbers-are-not)
+2. [Which form, when?](#2-which-form-when)
+3. [Half-angle trick](#3-half-angle-trick)
+4. [Summing cosines and sines](#4-summing-cosines-and-sines)
+5. [Picking every third term](#5-picking-every-third-term)
+6. [Two unit arrows and three unit arrows](#6-two-unit-arrows-and-three-un)
+7. [The angle condition step by step](#7-the-angle-condition-step-by)
+8. [Tangents from the origin](#8-tangents-from-the-origin)
+9. [How astronomers use complex numbers](#9-how-astronomers-use-complex)
+10. [Exam traps checklist](#10-exam-traps-checklist)
 
-Related: [Concepts](./01-concepts.md) · [Formula Recap](./05-formula-recap.md)
-
----
-
-<a id="1-compare"></a>
-## 1. Compare-parts and the conjugate trick
-
-Two tools solve most "find $x, y$" problems:
-- **Compare parts:** $a + ib = c + id \iff a = c$ and $b = d$. Split any complex equation into two real ones.
-- **Conjugate trick:** to simplify $\dfrac{1}{z}$ or $\dfrac{z_1}{z_2}$, multiply by the conjugate of the
-  denominator — since $z\bar z = |z|^2$ is real, the denominator becomes real.
-
-> [!TIP]
-> Tests for special numbers: $z$ is **real** iff $z = \bar z$; **purely imaginary** iff $z + \bar z = 0$
-> (with $z\ne0$). Use $\operatorname{Re}(z) = \frac{z+\bar z}{2}$ and $\operatorname{Im}(z) = \frac{z-\bar z}{2i}$
-> to turn "real/imaginary part = …" conditions into algebra.
+Related: [Concepts](./01-concepts.md) · [Solved Numericals](./02-solved-numericals.md) · [Formula Sheet](./05-formula-recap.md)
 
 ---
 
-<a id="2-polar"></a>
-## 2. Why polar form wins
+<a id="1-why-complex-numbers-are-not"></a>
+## 1. Why complex numbers are not "imaginary"
 
-In **polar form** $z = re^{i\theta}$, multiplication, division, powers and roots are trivial:
-$$z_1 z_2 = r_1 r_2 e^{i(\theta_1+\theta_2)}, \quad \frac{z_1}{z_2} = \frac{r_1}{r_2}e^{i(\theta_1-\theta_2)}, \quad z^n = r^n e^{in\theta}$$
+![1. Why complex numbers are not "imaginary"](./assets/cards/d1.webp)
 
-So: **moduli multiply, arguments add.** Powers that would be painful in $a+ib$ form are one line in polar.
+<details><summary>📝 Text version (copy / search, clickable links)</summary>
 
-> [!WARNING]
-> Getting the **argument's quadrant** right is the usual slip: $\tan^{-1}(b/a)$ only gives the reference
-> angle. For $(a,b)$ in the 2nd quadrant add $\pi$ (or $180°$); in the 3rd subtract $\pi$; in the 4th the
-> angle is negative. Always sketch the point on the Argand plane first.
+Multiplying a number by $-1$ turns the number line by $180^\circ$. Which operation, done **twice**, gives this half turn? A quarter turn. That quarter turn is $i$.
 
----
+So $i^2=-1$ means only: two quarter turns make a half turn. Nothing mysterious.
 
-<a id="3-de-moivre"></a>
-## 3. De Moivre for trig identities
+> [!NOTE]
+> With complex numbers every polynomial of degree $n$ has exactly $n$ roots (counted with repetition). This is the Fundamental Theorem of Algebra.
 
-$(\cos\theta + i\sin\theta)^n = \cos n\theta + i\sin n\theta$. Expanding the left side by the binomial
-theorem and **comparing real/imaginary parts** gives multiple-angle formulas:
-- Real part → $\cos n\theta$ in terms of $\cos\theta, \sin\theta$.
-- Imaginary part → $\sin n\theta$.
-
-E.g. $\cos3\theta = 4\cos^3\theta - 3\cos\theta$, $\sin3\theta = 3\sin\theta - 4\sin^3\theta$.
-
-> [!TIP]
-> The identity $z + \frac1z = 2\cos\theta$ (for $z = e^{i\theta}$) gives $z^n + \frac1{z^n} = 2\cos n\theta$
-> and $z^n - \frac1{z^n} = 2i\sin n\theta$ — a fast route to powers of cosines/sines and to summing certain
-> series.
+</details>
 
 ---
 
-<a id="4-roots"></a>
-## 4. Roots of unity shortcuts
+<a id="2-which-form-when"></a>
+## 2. Which form, when?
 
-The $n$-th roots of unity are $1, \alpha, \dots, \alpha^{n-1}$ with $\alpha = e^{2\pi i/n}$:
-- **Sum $= 0$** (for $n \ge 2$) — collapses many summations.
-- **Product $= (-1)^{n-1}$.**
-- They are the vertices of a **regular $n$-gon** on the unit circle.
-- **Cube roots:** $1, \omega, \omega^2$ with $1 + \omega + \omega^2 = 0$, $\omega^3 = 1$, $\bar\omega = \omega^2$. Reduce any power of $\omega$ **mod 3**.
+![2. Which form, when?](./assets/cards/d2.webp)
 
-> [!IMPORTANT]
-> $1 + \omega + \omega^2 = 0$ is the single most useful identity here: it zeroes out grouped sums, factorises
-> $a^3 + b^3 + c^3 - 3abc$, and simplifies $\omega^{\text{big}}$ (take the exponent mod 3). For general
-> $n$-th roots of $z = re^{i\theta}$: radius $r^{1/n}$, angles $\frac{\theta + 2\pi k}{n}$, $n$ of them equally spaced.
+<details><summary>📝 Text version (copy / search, clickable links)</summary>
 
----
-
-<a id="5-geometry"></a>
-## 5. Complex numbers as geometry
-
-A complex number is a point/vector, so:
-- $|z_1 - z_2|$ = distance; $\arg(z_1 - z_2)$ = direction of the segment.
-- **Rotation:** multiply by $e^{i\theta}$ to rotate about the origin; $z' = z_0 + (z - z_0)e^{i\theta}$ about $z_0$.
-- **Rotation formula** (angle $\theta$ at vertex $B = z_2$): $\dfrac{z_3 - z_2}{z_1 - z_2} = \dfrac{|z_3-z_2|}{|z_1-z_2|}e^{i\theta}$.
-
-| Condition | Shape |
+| The question contains | Do this |
 |---|---|
-| $\|z - z_0\| = r$ | circle |
-| $\|z - z_1\| = \|z - z_2\|$ | perpendicular bisector |
-| $\|z - z_1\| + \|z - z_2\| = k$ | ellipse |
-| $\arg\frac{z-z_1}{z-z_2} = \alpha$ | arc of a circle |
-
-> [!IMPORTANT]
-> Translate every $|...|$ into a **distance** and every $\arg(...)$ into an **angle/direction**; the condition
-> then names a familiar shape. The rotation formula proves equilateral-triangle and square conditions in one
-> step — this is the heart of the Advanced geometry problems.
-
----
-
-<a id="6-square-roots"></a>
-## 6. Finding square roots directly
-
-To find $\sqrt{a + ib}$ without polar form, set $\sqrt{a+ib} = x + iy$ and square:
-$$x^2 - y^2 = a, \qquad 2xy = b, \qquad x^2 + y^2 = \sqrt{a^2 + b^2}.$$
-Add/subtract the first and third to get $x^2$ and $y^2$; the sign of $b$ fixes the relative signs of $x, y$.
+| a high power | polar form |
+| "is real", "is purely imaginary" | $\bar z=z$, $\bar z=-z$ |
+| $\lvert z\rvert=1$ | replace $\bar z$ by $\dfrac1z$, or $z=e^{i\theta}$ |
+| $\lvert z-a\rvert$ | draw distances |
+| both $z$ and $\bar z$, no picture | $z=x+iy$, two equations |
+| $x^2+x+1$ | $\omega$ |
+| a regular polygon, a turn | $e^{i\alpha}$ |
 
 > [!TIP]
-> The extra equation $x^2 + y^2 = |a + ib|$ (from $|{\sqrt{z}}|^2 = |z|$) is what makes this quick: you get
-> $x^2$ and $y^2$ immediately, then pick signs so that $2xy$ matches the sign of $b$.
+> Put $z=x+iy$ only when nothing better is visible. It always works, but it is the longest way.
+
+</details>
 
 ---
 
-<a id="7-exam-traps"></a>
-## 7. Exam traps checklist
+<a id="3-half-angle-trick"></a>
+## 3. Half-angle trick
+
+![3. Half-angle trick](./assets/cards/d3.webp)
+
+<details><summary>📝 Text version (copy / search, clickable links)</summary>
+
+For $1+e^{i\theta}$ take out half the angle:
+$$1+e^{i\theta}=2\cos\frac\theta2\thinspace e^{i\theta/2},\qquad1-e^{i\theta}=-2i\sin\frac\theta2\thinspace e^{i\theta/2}$$
+
+The arrow $1+e^{i\theta}$ is the diagonal of a rhombus, so it halves the angle.
+
+**Example:** $\left|1-e^{i\theta}\right|=2\left|\sin\dfrac\theta2\right|$: the length of a chord of the unit circle.
 
 > [!WARNING]
-> - **$\sqrt{a}\sqrt{b} \ne \sqrt{ab}$ for negatives** — convert to $i$ first ($\sqrt{-2}\sqrt{-3} = -\sqrt6$).
-> - **Argument needs the correct quadrant**, not just $\tan^{-1}(b/a)$.
-> - **$z\bar z = |z|^2$** (real) — the rationalising tool.
-> - **Powers of $\omega$:** reduce the exponent **mod 3**; $1 + \omega + \omega^2 = 0$.
-> - **De Moivre needs integer $n$** (for the simple statement); compare real/imag parts for trig identities.
-> - **Complex roots of real quadratics come in conjugate pairs.**
-> - **$n$-th roots of unity sum to 0** and form a regular polygon.
-> - **Geometry:** $|...|$ → distance, $\arg(...)$ → angle; use the rotation formula.
+> $2\cos\frac\theta2$ can be negative (for $\pi<\theta<2\pi$ here). Then the argument is $\frac\theta2$ plus or minus $\pi$.
+
+</details>
+
+---
+
+<a id="4-summing-cosines-and-sines"></a>
+## 4. Summing cosines and sines
+
+![4. Summing cosines and sines](./assets/cards/d4.webp)
+
+<details><summary>📝 Text version (copy / search, clickable links)</summary>
+
+$C=\cos\theta+\cos2\theta+\dots+\cos n\theta$ is the real part of $z+z^2+\dots+z^n$ with $z=e^{i\theta}$: a geometric series.
+
+With the half-angle trick:
+$$C=\frac{\sin\frac{n\theta}2}{\sin\frac\theta2}\cos\frac{(n+1)\theta}2,\qquad S=\frac{\sin\frac{n\theta}2}{\sin\frac\theta2}\sin\frac{(n+1)\theta}2$$
+
+Here $\theta$ is not a multiple of $2\pi$.
+
+> [!TIP]
+> "Sum of cosines" → think "real part of a sum of powers".
+
+</details>
+
+---
+
+<a id="5-picking-every-third-term"></a>
+## 5. Picking every third term
+
+![5. Picking every third term](./assets/cards/d5.webp)
+
+<details><summary>📝 Text version (copy / search, clickable links)</summary>
+
+$\omega$ is a filter: $1+\omega^k+\omega^{2k}$ is $3$ for multiples of $3$ and $0$ otherwise.
+
+**Example.** Add every third binomial coefficient: $\binom n0+\binom n3+\binom n6+\cdots$
+
+Put $x=1,\omega,\omega^2$ into $(1+x)^n$ and add:
+$$\frac{2^n+(1+\omega)^n+(1+\omega^2)^n}3=\frac{2^n+2\cos\frac{n\pi}3}3$$
+
+Test $n=3$: $\dfrac{8-2}3=2$, and $\binom30+\binom33=2$. Correct.
+
+</details>
+
+---
+
+<a id="6-two-unit-arrows-and-three-un"></a>
+## 6. Two unit arrows and three unit arrows
+
+![6. Two unit arrows and three unit arrows](./assets/cards/d6.webp)
+
+<details><summary>📝 Text version (copy / search, clickable links)</summary>
+
+If $|z_1|=|z_2|=|z_3|=1$ and $z_1+z_2+z_3=0$, the three points form an **equilateral triangle**.
+
+**Why?** $z_1+z_2=-z_3$ has length $1$. Two unit arrows with a sum of length $1$ make an angle of $120^\circ$. The same holds for every pair.
+
+Also: $|z_1+z_2+z_3|=\left|\dfrac1{z_1}+\dfrac1{z_2}+\dfrac1{z_3}\right|$, because $\dfrac1z=\bar z$ on the unit circle.
+
+> [!NOTE]
+> Parallelogram law, useful very often: $|z+w|^2+|z-w|^2=2|z|^2+2|w|^2$.
+
+</details>
+
+---
+
+<a id="7-the-angle-condition-step-by"></a>
+## 7. The angle condition step by step
+
+![7. The angle condition step by step](./assets/cards/d7.webp)
+
+<details><summary>📝 Text version (copy / search, clickable links)</summary>
+
+$\arg\dfrac{z-a}{z-b}=\theta$: from $z$ the segment $ab$ is seen under the angle $\theta$.
+
+1. All such points lie on an arc through $a$ and $b$ (equal angles over a chord).
+2. $\theta=90^\circ$: half circle. $\theta<90^\circ$: the larger arc. $\theta>90^\circ$: the smaller arc.
+3. **Which side?** Test one point. For $a=2$, $b=-2$, $\theta>0$ it is the upper side.
+4. The end points $a$, $b$ never belong to it.
+
+> [!WARNING]
+> With $\theta=0$ you get the line through $a$, $b$ **outside** the segment, with $\theta=\pi$ the open segment between them.
+
+</details>
+
+---
+
+<a id="8-tangents-from-the-origin"></a>
+## 8. Tangents from the origin
+
+![8. Tangents from the origin](./assets/cards/d8.webp)
+
+<details><summary>📝 Text version (copy / search, clickable links)</summary>
+
+For the disc $|z-c|\le r$ with $|c|>r$:
+
+- nearest point: distance $|c|-r$; farthest point: $|c|+r$
+- greatest and least argument: the ray **touches** the circle
+- tangent length $\sqrt{|c|^2-r^2}$, half angle $\phi$ with $\sin\phi=\dfrac r{|c|}$
+
+> [!IMPORTANT]
+> The point with the smallest argument is not the rightmost point of the circle. See [A15](./02-solved-numericals.md#a15).
+
+</details>
+
+---
+
+<a id="9-how-astronomers-use-complex"></a>
+## 9. How astronomers use complex numbers
+
+![9. How astronomers use complex numbers](./assets/cards/d9.webp)
+
+<details><summary>📝 Text version (copy / search, clickable links)</summary>
+
+**Radio telescopes.** A radio wave has a strength and a phase: exactly one complex number $Ae^{i\phi}$. Two dishes that look at the same source record two such numbers. A computer multiplies one with the **conjugate** of the other. The product keeps the phase **difference**, and this tells from which direction the wave came.
+
+**Many dishes, one picture.** The Event Horizon Telescope combined dishes on several continents in this way. The result was the first picture of the shadow of a black hole (galaxy M87, published in 2019).
+
+**Turning a telescope camera.** When a picture has to be turned by an angle $\alpha$, every point $x+iy$ is multiplied by $e^{i\alpha}$.
+
+> [!NOTE]
+> Two waves with the same strength and opposite phase cancel: $1+e^{i\pi}=0$.
+
+</details>
+
+---
+
+<a id="10-exam-traps-checklist"></a>
+## 10. Exam traps checklist
+
+![10. Exam traps checklist](./assets/cards/d10.webp)
+
+<details><summary>📝 Text version (copy / search, clickable links)</summary>
+
+- [ ] $\sqrt{-a}\sqrt{-b}=-\sqrt{ab}$ for positive $a$, $b$.
+- [ ] $\operatorname{Im}(3-4i)=-4$, not $-4i$.
+- [ ] Principal argument in $(-\pi,\pi]$. Quadrant first, then $\tan^{-1}$.
+- [ ] $|z+3|$: distance from $-3$.
+- [ ] Conjugate roots only with real coefficients.
+- [ ] nth roots: there are $n$ of them.
+- [ ] $\arg\dfrac{z-a}{z-b}=\theta$: only one arc.
+- [ ] Sum of distances: compare with the distance of the foci.
+- [ ] A bound must be reached.
+- [ ] No $<$ or $>$ between complex numbers.
+
+</details>
+
+---
+

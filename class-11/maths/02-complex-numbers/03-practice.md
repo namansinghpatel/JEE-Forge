@@ -1,521 +1,1112 @@
 # Complex Numbers — Practice Range
 
-> **35 problems to solve yourself**, split **Basic (10) · Medium (15) · Advanced (10)** across algebra,
-> conjugate/modulus, polar form, De Moivre, roots of unity and geometry. Each has a **💡 Approach hint**
-> (reveal only if stuck) and a **collapsible answer**. Attempt with pen and paper first.
+> **45 problems to solve yourself**: 🟢 Basic (P1–P15) · 🟡 Medium (P16–P30, JEE Main level) · 🔴 Advanced (P31–P45, JEE Advanced pattern).
+> Use pen and paper. Open the hint only after an honest try.
+> **Print it in colour:** [practice.pdf](./assets/practice.pdf) (questions first, then hints, then solutions)
 
-<!-- RENDERING: inside math use \cdot (not ·), \to, i, \bar z, |z|, \arg z, \omega. -->
+> **Convention:** $\arg z$ always means the principal argument, $-\pi<\arg z\le\pi$. $\omega=e^{2\pi i/3}$.
 
-> **Reminders:** $i^2=-1$; $z\bar z=|z|^2$; $z=re^{i\theta}$; $1+\omega+\omega^2=0$; De Moivre $(\cos\theta+i\sin\theta)^n=\cos n\theta+i\sin n\theta$.
+Related: [Concepts](./01-concepts.md) · [Solved Numericals](./02-solved-numericals.md) · [Formula Sheet](./05-formula-recap.md)
 
 ---
 
 ## 📑 Index
 
-- [Basic (P1–P10)](#basic)
-- [Medium (P11–P25)](#medium)
-- [Advanced (P26–P35)](#advanced)
-- [How to log your attempts](#log)
+**🟢 Basic** — [P1](#p1) Two powers · [P2](#p2) Square of a difference · [P3](#p3) Reciprocal · [P4](#p4) Compare parts · [P5](#p5) Modulus · [P6](#p6) Real part · [P7](#p7) Argument on the axis · [P8](#p8) Second quadrant · [P9](#p9) Conjugate of a product · [P10](#p10) Two solutions · [P11](#p11) Complete the square · [P12](#p12) Omega once · [P13](#p13) A circle · [P14](#p14) Power by angle · [P15](#p15) Real sum
 
-Related: [Concepts](./01-concepts.md) · [Solved Numericals](./02-solved-numericals.md) · [Formula Recap](./05-formula-recap.md)
+**🟡 Medium (JEE Main level)** — [P16](#p16) Eighth power · [P17](#p17) Square root again · [P18](#p18) Square roots of i · [P19](#p19) Purely real · [P20](#p20) Conjugate equation · [P21](#p21) Argument of a power · [P22](#p22) Omega fraction · [P23](#p23) Bisector · [P24](#p24) Cube roots · [P25](#p25) Nearest and farthest · [P26](#p26) Given root · [P27](#p27) Sine of three angles · [P28](#p28) Sixth power · [P29](#p29) Turn by sixty · [P30](#p30) Modulus and value
+
+**🔴 Advanced (JEE Advanced pattern)** — [P31](#p31) Sum of roots of unity · [P32](#p32) Least value · [P33](#p33) Greatest modulus · [P34](#p34) Which are true? · [P35](#p35) Matching: values · [P36](#p36) Half circle · [P37](#p37) Third corner · [P38](#p38) Real coefficients · [P39](#p39) Cosines in a row · [P40](#p40) How many solutions? · [P41](#p41) Area · [P42](#p42) Product over roots · [P43](#p43) Ratio of distances · [P44](#p44) Sum of squares · [P45](#p45) Radio waves
+
+[How to log your attempts](#log)
 
 ---
 
 <a id="basic"></a>
-## 🟢 Basic (P1–P10)
+## 🟢 Basic
 
-**P1.** Simplify $i^{15}$.
+<a id="p1"></a>
+### P1 · Two powers
 
-<details><summary>💡 Approach hint</summary>
+![P1 Two powers](./assets/cards/p1.webp)
 
-Reduce exponent mod 4.
+<details><summary>💡 Hint</summary>
+
+$i^{-1}=-i$.
 </details>
 
-<details><summary>✅ Answer</summary>
+<details><summary>✅ Solution</summary>
 
-$i^{15}=i^3=\mathbf{-i}$.
+![P1 solution](./assets/cards/p1-solution.webp)
 </details>
 
----
+<details><summary>📝 Text version (question and solution)</summary>
 
-**P2.** $(4 - i) - (2 + 3i)$?
+**Question.** Find $i^{99}+i^{-99}$.
 
-<details><summary>💡 Approach hint</summary>
-
-Subtract parts.
-</details>
-
-<details><summary>✅ Answer</summary>
-
-$2 - 4i$.
+**Solution.** $-i+i=\mathbf0$
 </details>
 
 ---
 
-**P3.** $(1 + i)(1 - i)$?
+<a id="p2"></a>
+### P2 · Square of a difference
 
-<details><summary>💡 Approach hint</summary>
+![P2 Square of a difference](./assets/cards/p2.webp)
 
-$(a+b)(a-b)=a^2-b^2$.
+<details><summary>💡 Hint</summary>
+
+$i^2=-1$.
 </details>
 
-<details><summary>✅ Answer</summary>
+<details><summary>✅ Solution</summary>
 
-$1 - i^2 = \mathbf{2}$.
+![P2 solution](./assets/cards/p2-solution.webp)
 </details>
 
----
+<details><summary>📝 Text version (question and solution)</summary>
 
-**P4.** Modulus of $z = 5 + 12i$?
+**Question.** Find $(2-3i)^2$.
 
-<details><summary>💡 Approach hint</summary>
-
-$\sqrt{a^2+b^2}$.
-</details>
-
-<details><summary>✅ Answer</summary>
-
-$\sqrt{25+144}=\mathbf{13}$.
+**Solution.** $4-12i-9=\mathbf{-5-12i}$
 </details>
 
 ---
 
-**P5.** Conjugate of $z = -2 + 7i$?
+<a id="p3"></a>
+### P3 · Reciprocal
 
-<details><summary>💡 Approach hint</summary>
+![P3 Reciprocal](./assets/cards/p3.webp)
 
-Flip sign of imaginary part.
+<details><summary>💡 Hint</summary>
+
+Multiply by the conjugate.
 </details>
 
-<details><summary>✅ Answer</summary>
+<details><summary>✅ Solution</summary>
 
-$-2 - 7i$.
+![P3 solution](./assets/cards/p3-solution.webp)
 </details>
 
----
+<details><summary>📝 Text version (question and solution)</summary>
 
-**P6.** $\sqrt{-25}$?
+**Question.** Write $\dfrac1{3+4i}$ as $a+ib$.
 
-<details><summary>💡 Approach hint</summary>
-
-Factor out $i$.
-</details>
-
-<details><summary>✅ Answer</summary>
-
-$5i$.
+**Solution.** $\mathbf{\dfrac3{25}-\dfrac4{25}i}$
 </details>
 
 ---
 
-**P7.** $z\bar z$ for $z = 1 + 2i$?
+<a id="p4"></a>
+### P4 · Compare parts
 
-<details><summary>💡 Approach hint</summary>
+![P4 Compare parts](./assets/cards/p4.webp)
 
-$|z|^2$.
+<details><summary>💡 Hint</summary>
+
+Real $=$ real.
 </details>
 
-<details><summary>✅ Answer</summary>
+<details><summary>✅ Solution</summary>
 
-$\mathbf{5}$.
+![P4 solution](./assets/cards/p4-solution.webp)
 </details>
 
----
+<details><summary>📝 Text version (question and solution)</summary>
 
-**P8.** Argument of $z = i$?
+**Question.** Find real $x,y$ with $(2x-1)+(y+3)i=5-2i$.
 
-<details><summary>💡 Approach hint</summary>
-
-On the positive imaginary axis.
-</details>
-
-<details><summary>✅ Answer</summary>
-
-$\dfrac{\pi}{2}$.
+**Solution.** $\mathbf{x=3,\ y=-5}$
 </details>
 
 ---
 
-**P9.** $1 + \omega + \omega^2 = ?$
+<a id="p5"></a>
+### P5 · Modulus
 
-<details><summary>💡 Approach hint</summary>
+![P5 Modulus](./assets/cards/p5.webp)
 
-Cube roots of unity.
+<details><summary>💡 Hint</summary>
+
+Moduli multiply.
 </details>
 
-<details><summary>✅ Answer</summary>
+<details><summary>✅ Solution</summary>
 
-$\mathbf{0}$.
+![P5 solution](./assets/cards/p5-solution.webp)
+</details>
+
+<details><summary>📝 Text version (question and solution)</summary>
+
+**Question.** Find $|(3+4i)(5-12i)|$.
+
+**Solution.** $5\cdot13=\mathbf{65}$
 </details>
 
 ---
 
-**P10.** Modulus of $z = -1 - i$?
+<a id="p6"></a>
+### P6 · Real part
 
-<details><summary>💡 Approach hint</summary>
+![P6 Real part](./assets/cards/p6.webp)
 
-$\sqrt{1+1}$.
+<details><summary>💡 Hint</summary>
+
+$-3i^2=3$.
 </details>
 
-<details><summary>✅ Answer</summary>
+<details><summary>✅ Solution</summary>
 
-$\sqrt2$.
+![P6 solution](./assets/cards/p6-solution.webp)
+</details>
+
+<details><summary>📝 Text version (question and solution)</summary>
+
+**Question.** Find the real part of $(1+i)(2-3i)$.
+
+**Solution.** $2+3=\mathbf5$
+</details>
+
+---
+
+<a id="p7"></a>
+### P7 · Argument on the axis
+
+![P7 Argument on the axis](./assets/cards/p7.webp)
+
+<details><summary>💡 Hint</summary>
+
+Draw the points.
+</details>
+
+<details><summary>✅ Solution</summary>
+
+![P7 solution](./assets/cards/p7-solution.webp)
+</details>
+
+<details><summary>📝 Text version (question and solution)</summary>
+
+**Question.** Find the principal argument of $-5$ and of $-2i$.
+
+**Solution.** $\mathbf{\pi}$ and $\mathbf{-\dfrac\pi2}$
+</details>
+
+---
+
+<a id="p8"></a>
+### P8 · Second quadrant
+
+![P8 Second quadrant](./assets/cards/p8.webp)
+
+<details><summary>💡 Hint</summary>
+
+$r=2$; angle $180^\circ-30^\circ$.
+</details>
+
+<details><summary>✅ Solution</summary>
+
+![P8 solution](./assets/cards/p8-solution.webp)
+</details>
+
+<details><summary>📝 Text version (question and solution)</summary>
+
+**Question.** Write $-\sqrt3+i$ in polar form.
+
+**Solution.** $\mathbf{2e^{5\pi i/6}}$
+</details>
+
+---
+
+<a id="p9"></a>
+### P9 · Conjugate of a product
+
+![P9 Conjugate of a product](./assets/cards/p9.webp)
+
+<details><summary>💡 Hint</summary>
+
+First $zw=3-i$.
+</details>
+
+<details><summary>✅ Solution</summary>
+
+![P9 solution](./assets/cards/p9-solution.webp)
+</details>
+
+<details><summary>📝 Text version (question and solution)</summary>
+
+**Question.** $z=2+i$, $w=1-i$. Find $\overline{zw}$.
+
+**Solution.** $\mathbf{3+i}$
+</details>
+
+---
+
+<a id="p10"></a>
+### P10 · Two solutions
+
+![P10 Two solutions](./assets/cards/p10.webp)
+
+<details><summary>💡 Hint</summary>
+
+$x^2=-9$.
+</details>
+
+<details><summary>✅ Solution</summary>
+
+![P10 solution](./assets/cards/p10-solution.webp)
+</details>
+
+<details><summary>📝 Text version (question and solution)</summary>
+
+**Question.** Solve $x^2+9=0$.
+
+**Solution.** $\mathbf{\pm3i}$
+</details>
+
+---
+
+<a id="p11"></a>
+### P11 · Complete the square
+
+![P11 Complete the square](./assets/cards/p11.webp)
+
+<details><summary>💡 Hint</summary>
+
+$(x+1)^2=-4$.
+</details>
+
+<details><summary>✅ Solution</summary>
+
+![P11 solution](./assets/cards/p11-solution.webp)
+</details>
+
+<details><summary>📝 Text version (question and solution)</summary>
+
+**Question.** Solve $x^2+2x+5=0$.
+
+**Solution.** $\mathbf{-1\pm2i}$
+</details>
+
+---
+
+<a id="p12"></a>
+### P12 · Omega once
+
+![P12 Omega once](./assets/cards/p12.webp)
+
+<details><summary>💡 Hint</summary>
+
+$1+\omega=-\omega^2$.
+</details>
+
+<details><summary>✅ Solution</summary>
+
+![P12 solution](./assets/cards/p12-solution.webp)
+</details>
+
+<details><summary>📝 Text version (question and solution)</summary>
+
+**Question.** Find $(1+\omega)^3$.
+
+**Solution.** $-\omega^6=\mathbf{-1}$
+</details>
+
+---
+
+<a id="p13"></a>
+### P13 · A circle
+
+![P13 A circle](./assets/cards/p13.webp)
+
+<details><summary>💡 Hint</summary>
+
+$z+3=z-(-3)$.
+</details>
+
+<details><summary>✅ Solution</summary>
+
+![P13 solution](./assets/cards/p13-solution.webp)
+</details>
+
+<details><summary>📝 Text version (question and solution)</summary>
+
+**Question.** Which points satisfy $|z+3|=2$?
+
+**Solution.** **Circle, centre $(-3,0)$, radius $2$**
+</details>
+
+---
+
+<a id="p14"></a>
+### P14 · Power by angle
+
+![P14 Power by angle](./assets/cards/p14.webp)
+
+<details><summary>💡 Hint</summary>
+
+Angle times $9$.
+</details>
+
+<details><summary>✅ Solution</summary>
+
+![P14 solution](./assets/cards/p14-solution.webp)
+</details>
+
+<details><summary>📝 Text version (question and solution)</summary>
+
+**Question.** Find $(\cos10^\circ+i\sin10^\circ)^9$.
+
+**Solution.** $\cos90^\circ+i\sin90^\circ=\mathbf i$
+</details>
+
+---
+
+<a id="p15"></a>
+### P15 · Real sum
+
+![P15 Real sum](./assets/cards/p15.webp)
+
+<details><summary>💡 Hint</summary>
+
+$2a$ and $a^2+b^2$.
+</details>
+
+<details><summary>✅ Solution</summary>
+
+![P15 solution](./assets/cards/p15-solution.webp)
+</details>
+
+<details><summary>📝 Text version (question and solution)</summary>
+
+**Question.** $z=4-7i$. Find $z+\bar z$ and $z\bar z$.
+
+**Solution.** $\mathbf8$ and $\mathbf{65}$
 </details>
 
 ---
 
 <a id="medium"></a>
-## 🟡 Medium (P11–P25)
+## 🟡 Medium (JEE Main level)
 
-**P11.** Express $\dfrac{1}{1 - i}$ as $a + ib$.
+<a id="p16"></a>
+### P16 · Eighth power
 
-<details><summary>💡 Approach hint</summary>
+![P16 Eighth power](./assets/cards/p16.webp)
 
-Multiply by conjugate.
+<details><summary>💡 Hint</summary>
+
+$(1-i)^2=-2i$.
 </details>
 
-<details><summary>✅ Answer</summary>
+<details><summary>✅ Solution</summary>
 
-$\dfrac{1+i}{2}=\dfrac12+\dfrac12 i$.
+![P16 solution](./assets/cards/p16-solution.webp)
 </details>
 
----
+<details><summary>📝 Text version (question and solution)</summary>
 
-**P12.** Argument of $z = -\sqrt3 + i$?
+**Question.** Find $(1-i)^8$.
 
-<details><summary>💡 Approach hint</summary>
-
-2nd quadrant.
-</details>
-
-<details><summary>✅ Answer</summary>
-
-$150°$ ($5\pi/6$).
+**Solution.** $(-2i)^4=\mathbf{16}$
 </details>
 
 ---
 
-**P13.** $(1 - i)^4$ using De Moivre?
+<a id="p17"></a>
+### P17 · Square root again
 
-<details><summary>💡 Approach hint</summary>
+![P17 Square root again](./assets/cards/p17.webp)
 
-$r=\sqrt2$, $\theta=-45°$.
+<details><summary>💡 Hint</summary>
+
+$x^2-y^2=5$, $x^2+y^2=13$.
 </details>
 
-<details><summary>✅ Answer</summary>
+<details><summary>✅ Solution</summary>
 
-$(\sqrt2)^4\text{cis}(-180°)=4(-1)=\mathbf{-4}$.
+![P17 solution](./assets/cards/p17-solution.webp)
 </details>
 
----
+<details><summary>📝 Text version (question and solution)</summary>
 
-**P14.** $\omega^{25} + \omega^{50}$?
+**Question.** Find the square roots of $5+12i$.
 
-<details><summary>💡 Approach hint</summary>
-
-Reduce mod 3.
-</details>
-
-<details><summary>✅ Answer</summary>
-
-$25\equiv1,50\equiv2$: $\omega+\omega^2=\mathbf{-1}$.
+**Solution.** $\mathbf{\pm(3+2i)}$
 </details>
 
 ---
 
-**P15.** Modulus and argument of $z = 1 + i\sqrt3$?
+<a id="p18"></a>
+### P18 · Square roots of i
 
-<details><summary>💡 Approach hint</summary>
+![P18 Square roots of i](./assets/cards/p18.webp)
 
-$r=2$, 1st quadrant.
+<details><summary>💡 Hint</summary>
+
+Half the angle.
 </details>
 
-<details><summary>✅ Answer</summary>
+<details><summary>✅ Solution</summary>
 
-$|z|=2$, $\arg=60°$.
+![P18 solution](./assets/cards/p18-solution.webp)
 </details>
 
----
+<details><summary>📝 Text version (question and solution)</summary>
 
-**P16.** $\left|\dfrac{2+i}{1-2i}\right|$?
+**Question.** Find the square roots of $i$.
 
-<details><summary>💡 Approach hint</summary>
-
-Ratio of moduli.
-</details>
-
-<details><summary>✅ Answer</summary>
-
-$\dfrac{\sqrt5}{\sqrt5}=\mathbf{1}$.
+**Solution.** $\mathbf{\pm\dfrac{1+i}{\sqrt2}}$
 </details>
 
 ---
 
-**P17.** Solve $z^2 = -1$ for all $z$.
+<a id="p19"></a>
+### P19 · Purely real
 
-<details><summary>💡 Approach hint</summary>
+![P19 Purely real](./assets/cards/p19.webp)
 
-Square roots of $-1$.
+<details><summary>💡 Hint</summary>
+
+Multiply by $2+i$; imaginary part $0$.
 </details>
 
-<details><summary>✅ Answer</summary>
+<details><summary>✅ Solution</summary>
 
-$z=\pm i$.
+![P19 solution](./assets/cards/p19-solution.webp)
 </details>
 
----
+<details><summary>📝 Text version (question and solution)</summary>
 
-**P18.** Real $x$: $(x + 2i)(x - 2i) = 13$.
+**Question.** For which real $k$ is $\dfrac{k+i}{2-i}$ real?
 
-<details><summary>💡 Approach hint</summary>
-
-$x^2+4=13$.
-</details>
-
-<details><summary>✅ Answer</summary>
-
-$x=\pm3$.
+**Solution.** $k+2=0$: $\mathbf{k=-2}$
 </details>
 
 ---
 
-**P19.** Polar form of $z = -4$?
+<a id="p20"></a>
+### P20 · Conjugate equation
 
-<details><summary>💡 Approach hint</summary>
+![P20 Conjugate equation](./assets/cards/p20.webp)
 
-Negative real axis.
+<details><summary>💡 Hint</summary>
+
+$z=x+iy$.
 </details>
 
-<details><summary>✅ Answer</summary>
+<details><summary>✅ Solution</summary>
 
-$4(\cos180°+i\sin180°)$.
+![P20 solution](./assets/cards/p20-solution.webp)
 </details>
 
----
+<details><summary>📝 Text version (question and solution)</summary>
 
-**P20.** $(\cos15°+i\sin15°)^{12}$?
+**Question.** Solve $2z-\bar z=1+6i$.
 
-<details><summary>💡 Approach hint</summary>
-
-Angle ×12.
-</details>
-
-<details><summary>✅ Answer</summary>
-
-$\cos180°+i\sin180°=\mathbf{-1}$.
+**Solution.** $x+3iy$: $\mathbf{z=1+2i}$
 </details>
 
 ---
 
-**P21.** Solve $z^2 - z + 1 = 0$.
+<a id="p21"></a>
+### P21 · Argument of a power
 
-<details><summary>💡 Approach hint</summary>
+![P21 Argument of a power](./assets/cards/p21.webp)
 
-Quadratic formula with $D<0$.
+<details><summary>💡 Hint</summary>
+
+$5\cdot45^\circ=225^\circ$.
 </details>
 
-<details><summary>✅ Answer</summary>
+<details><summary>✅ Solution</summary>
 
-$z=\dfrac{1\pm i\sqrt3}{2}$ (these are $-\omega,-\omega^2$).
+![P21 solution](./assets/cards/p21-solution.webp)
 </details>
 
----
+<details><summary>📝 Text version (question and solution)</summary>
 
-**P22.** Locus of $|z - 3i| = 2$?
+**Question.** Find the principal argument of $(1+i)^5$.
 
-<details><summary>💡 Approach hint</summary>
-
-$|z-z_0|=r$.
-</details>
-
-<details><summary>✅ Answer</summary>
-
-Circle, centre $(0,3)$, radius $2$.
+**Solution.** $\mathbf{-\dfrac{3\pi}4}$
 </details>
 
 ---
 
-**P23.** Find the square roots of $-15 + 8i$.
+<a id="p22"></a>
+### P22 · Omega fraction
 
-<details><summary>💡 Approach hint</summary>
+![P22 Omega fraction](./assets/cards/p22.webp)
 
-$a^2-b^2=-15$, $2ab=8$, $a^2+b^2=17$.
+<details><summary>💡 Hint</summary>
+
+Multiply the denominator by $\omega$.
 </details>
 
-<details><summary>✅ Answer</summary>
+<details><summary>✅ Solution</summary>
 
-$a^2=1,b^2=16$: $z=\pm(1+4i)$.
+![P22 solution](./assets/cards/p22-solution.webp)
 </details>
 
----
+<details><summary>📝 Text version (question and solution)</summary>
 
-**P24.** $\operatorname{Re}(z)$ and $\operatorname{Im}(z)$ for $z = (2 - i)^2$.
+**Question.** Find $\dfrac{a+b\omega+c\omega^2}{b+c\omega+a\omega^2}$.
 
-<details><summary>💡 Approach hint</summary>
-
-Expand.
-</details>
-
-<details><summary>✅ Answer</summary>
-
-$4-4i+i^2=3-4i$: Re $=3$, Im $=-4$.
+**Solution.** $\omega(b+c\omega+a\omega^2)=b\omega+c\omega^2+a$: value $\mathbf\omega$
 </details>
 
 ---
 
-**P25.** If $|z| = 1$, what is $z\bar z$?
+<a id="p23"></a>
+### P23 · Bisector
 
-<details><summary>💡 Approach hint</summary>
+![P23 Bisector](./assets/cards/p23.webp)
 
-$z\bar z=|z|^2$.
+<details><summary>💡 Hint</summary>
+
+$(x-4)^2+y^2=x^2+(y-2)^2$.
 </details>
 
-<details><summary>✅ Answer</summary>
+<details><summary>✅ Solution</summary>
 
-$\mathbf{1}$.
+![P23 solution](./assets/cards/p23-solution.webp)
+</details>
+
+<details><summary>📝 Text version (question and solution)</summary>
+
+**Question.** Which curve is $|z-4|=|z-2i|$?
+
+**Solution.** **The line $2x-y=3$**
+</details>
+
+---
+
+<a id="p24"></a>
+### P24 · Cube roots
+
+![P24 Cube roots](./assets/cards/p24.webp)
+
+<details><summary>💡 Hint</summary>
+
+$8i=8e^{i\pi/2}$; angles $30^\circ,150^\circ,270^\circ$.
+</details>
+
+<details><summary>✅ Solution</summary>
+
+![P24 solution](./assets/cards/p24-solution.webp)
+</details>
+
+<details><summary>📝 Text version (question and solution)</summary>
+
+**Question.** Solve $z^3=8i$.
+
+**Solution.** $\mathbf{\sqrt3+i,\ -\sqrt3+i,\ -2i}$
+</details>
+
+---
+
+<a id="p25"></a>
+### P25 · Nearest and farthest
+
+![P25 Nearest and farthest](./assets/cards/p25.webp)
+
+<details><summary>💡 Hint</summary>
+
+The centre is $10$ away.
+</details>
+
+<details><summary>✅ Solution</summary>
+
+![P25 solution](./assets/cards/p25-solution.webp)
+</details>
+
+<details><summary>📝 Text version (question and solution)</summary>
+
+**Question.** $|z-6-8i|=4$. Find the least and the greatest $|z|$.
+
+**Solution.** $\mathbf6$ and $\mathbf{14}$
+</details>
+
+---
+
+<a id="p26"></a>
+### P26 · Given root
+
+![P26 Given root](./assets/cards/p26.webp)
+
+<details><summary>💡 Hint</summary>
+
+The other root is $1+2i$.
+</details>
+
+<details><summary>✅ Solution</summary>
+
+![P26 solution](./assets/cards/p26-solution.webp)
+</details>
+
+<details><summary>📝 Text version (question and solution)</summary>
+
+**Question.** $1-2i$ is a root of a quadratic with real coefficients and leading coefficient $1$. Find it.
+
+**Solution.** $\mathbf{x^2-2x+5=0}$
+</details>
+
+---
+
+<a id="p27"></a>
+### P27 · Sine of three angles
+
+![P27 Sine of three angles](./assets/cards/p27.webp)
+
+<details><summary>💡 Hint</summary>
+
+Imaginary part of $(\cos\theta+i\sin\theta)^3$.
+</details>
+
+<details><summary>✅ Solution</summary>
+
+![P27 solution](./assets/cards/p27-solution.webp)
+</details>
+
+<details><summary>📝 Text version (question and solution)</summary>
+
+**Question.** Use De Moivre to write $\sin3\theta$ with $\sin\theta$.
+
+**Solution.** $\mathbf{3\sin\theta-4\sin^3\theta}$
+</details>
+
+---
+
+<a id="p28"></a>
+### P28 · Sixth power
+
+![P28 Sixth power](./assets/cards/p28.webp)
+
+<details><summary>💡 Hint</summary>
+
+$e^{i\pi/6}$.
+</details>
+
+<details><summary>✅ Solution</summary>
+
+![P28 solution](./assets/cards/p28-solution.webp)
+</details>
+
+<details><summary>📝 Text version (question and solution)</summary>
+
+**Question.** Find $\left(\dfrac{\sqrt3+i}2\right)^6$.
+
+**Solution.** $e^{i\pi}=\mathbf{-1}$
+</details>
+
+---
+
+<a id="p29"></a>
+### P29 · Turn by sixty
+
+![P29 Turn by sixty](./assets/cards/p29.webp)
+
+<details><summary>💡 Hint</summary>
+
+Multiply by $e^{i\pi/3}$.
+</details>
+
+<details><summary>✅ Solution</summary>
+
+![P29 solution](./assets/cards/p29-solution.webp)
+</details>
+
+<details><summary>📝 Text version (question and solution)</summary>
+
+**Question.** Turn $2$ by $60^\circ$ anticlockwise about the origin.
+
+**Solution.** $\mathbf{1+i\sqrt3}$
+</details>
+
+---
+
+<a id="p30"></a>
+### P30 · Modulus and value
+
+![P30 Modulus and value](./assets/cards/p30.webp)
+
+<details><summary>💡 Hint</summary>
+
+Equal distance from $0$ and $6$: $x=3$.
+</details>
+
+<details><summary>✅ Solution</summary>
+
+![P30 solution](./assets/cards/p30-solution.webp)
+</details>
+
+<details><summary>📝 Text version (question and solution)</summary>
+
+**Question.** $|z|=5$ and $|z-6|=5$. Find $z$.
+
+**Solution.** $\mathbf{3\pm4i}$
 </details>
 
 ---
 
 <a id="advanced"></a>
-## 🔴 Advanced (P26–P35)
+## 🔴 Advanced (JEE Advanced pattern)
 
-**P26.** Find all cube roots of unity in $a + ib$ form.
+<a id="p31"></a>
+### P31 · Sum of roots of unity
 
-<details><summary>💡 Approach hint</summary>
+![P31 Sum of roots of unity](./assets/cards/p31.webp)
 
-$z^3=1$.
+<details><summary>💡 Hint</summary>
+
+$z^4+z^3+z^2+z+1$ at $z=1$.
 </details>
 
-<details><summary>✅ Answer</summary>
+<details><summary>✅ Solution</summary>
 
-$1,\ \dfrac{-1+i\sqrt3}{2},\ \dfrac{-1-i\sqrt3}{2}$.
+![P31 solution](./assets/cards/p31-solution.webp)
 </details>
 
----
+<details><summary>📝 Text version (question and solution)</summary>
 
-**P27.** Find the fourth roots of $-16$.
+**Question.** *(Numerical)* $\alpha$ is a fifth root of unity, not $1$. Find $1+\alpha+\alpha^2+\alpha^3+\alpha^4$ and $(1-\alpha)(1-\alpha^2)(1-\alpha^3)(1-\alpha^4)$.
 
-<details><summary>💡 Approach hint</summary>
-
-$-16=16e^{i\pi}$; roots $2e^{i(\pi+2\pi k)/4}$.
-</details>
-
-<details><summary>✅ Answer</summary>
-
-$2\text{cis}45°,2\text{cis}135°,2\text{cis}225°,2\text{cis}315°$ (i.e. $\sqrt2(\pm1\pm i)$).
+**Solution.** $\mathbf0$ and $\mathbf5$
 </details>
 
 ---
 
-**P28.** Rotate $z = 2$ by $60°$ about the origin.
+<a id="p32"></a>
+### P32 · Least value
 
-<details><summary>💡 Approach hint</summary>
+![P32 Least value](./assets/cards/p32.webp)
 
-Multiply by $e^{i60°}$.
+<details><summary>💡 Hint</summary>
+
+The straight way is the shortest.
 </details>
 
-<details><summary>✅ Answer</summary>
+<details><summary>✅ Solution</summary>
 
-$2(\cos60°+i\sin60°)=1+i\sqrt3$.
+![P32 solution](./assets/cards/p32-solution.webp)
 </details>
 
----
+<details><summary>📝 Text version (question and solution)</summary>
 
-**P29.** Sum $1+\omega+\omega^2+\dots+\omega^{3n-1}$.
+**Question.** *(Numerical)* Find the least value of $|z-3|+|z+5i|$.
 
-<details><summary>💡 Approach hint</summary>
-
-Groups of 3.
-</details>
-
-<details><summary>✅ Answer</summary>
-
-$\mathbf{0}$.
+**Solution.** Distance from $3$ to $-5i$: $\mathbf{\sqrt{34}}$
 </details>
 
 ---
 
-**P30.** If $z = \cos\theta + i\sin\theta$, find $z^5 + \dfrac{1}{z^5}$.
+<a id="p33"></a>
+### P33 · Greatest modulus
 
-<details><summary>💡 Approach hint</summary>
+![P33 Greatest modulus](./assets/cards/p33.webp)
 
-$z^n+z^{-n}=2\cos n\theta$.
+<details><summary>💡 Hint</summary>
+
+$\bigl|r-\frac1r\bigr|\le3$.
 </details>
 
-<details><summary>✅ Answer</summary>
+<details><summary>✅ Solution</summary>
 
-$2\cos5\theta$.
+![P33 solution](./assets/cards/p33-solution.webp)
 </details>
 
----
+<details><summary>📝 Text version (question and solution)</summary>
 
-**P31.** Locus of $|z - 1| = |z - i|$.
+**Question.** *(Numerical)* $\left|z+\dfrac1z\right|=3$. Find the greatest and the least $|z|$.
 
-<details><summary>💡 Approach hint</summary>
-
-Perpendicular bisector of the segment joining $1$ and $i$.
-</details>
-
-<details><summary>✅ Answer</summary>
-
-The line $y = x$.
+**Solution.** $\mathbf{\dfrac{\sqrt{13}+3}2}$ and $\mathbf{\dfrac{\sqrt{13}-3}2}$ (reached for $z=ir$)
 </details>
 
 ---
 
-**P32.** Use De Moivre to express $\sin3\theta$ in terms of $\sin\theta$.
+<a id="p34"></a>
+### P34 · Which are true?
 
-<details><summary>💡 Approach hint</summary>
+![P34 Which are true?](./assets/cards/p34.webp)
 
-Imaginary part of $(\cos\theta+i\sin\theta)^3$.
+<details><summary>💡 Hint</summary>
+
+Test $z=-1$ in (D).
 </details>
 
-<details><summary>✅ Answer</summary>
+<details><summary>✅ Solution</summary>
 
-$\sin3\theta=3\sin\theta-4\sin^3\theta$.
+![P34 solution](./assets/cards/p34-solution.webp)
 </details>
 
----
+<details><summary>📝 Text version (question and solution)</summary>
 
-**P33.** If $1,\alpha,\alpha^2,\dots,\alpha^{n-1}$ are the $n$th roots of unity, find their product.
+**Question.** *(One or more correct)* Always true? (A) $|z^2|=|z|^2$ (B) $|z_1+z_2|=|z_1|+|z_2|$ (C) $\overline{z^2}=(\bar z)^2$ (D) $\arg(z^2)=2\arg z$ for principal arguments
 
-<details><summary>💡 Approach hint</summary>
-
-Product $=(-1)^{n-1}$.
-</details>
-
-<details><summary>✅ Answer</summary>
-
-$(-1)^{n-1}$.
+**Solution.** **A, C**. In (D) $\arg1=0$, but $2\arg(-1)=2\pi$.
 </details>
 
 ---
 
-**P34.** Find $\left|\,(1+i)^{10}\,\right|$.
+<a id="p35"></a>
+### P35 · Matching: values
 
-<details><summary>💡 Approach hint</summary>
+![P35 Matching: values](./assets/cards/p35.webp)
 
-$|z^n|=|z|^n$.
+<details><summary>💡 Hint</summary>
+
+$(1+i)^2=2i$.
 </details>
 
-<details><summary>✅ Answer</summary>
+<details><summary>✅ Solution</summary>
 
-$(\sqrt2)^{10}=\mathbf{32}$.
+![P35 solution](./assets/cards/p35-solution.webp)
+</details>
+
+<details><summary>📝 Text version (question and solution)</summary>
+
+**Question.** *(Matching)* Match (P) $(1+i)^4$ (Q) $\omega^4+\omega^5$ (R) $i^{50}+i^{51}+i^{52}$ (S) $|3-4i|$ — with (1) $5$ (2) $-1$ (3) $-4$ (4) $-i$.
+
+**Solution.** **P→3, Q→2, R→4, S→1**
 </details>
 
 ---
 
-**P35.** For which $z$ is $\dfrac{z-1}{z+1}$ purely imaginary?
+<a id="p36"></a>
+### P36 · Half circle
 
-<details><summary>💡 Approach hint</summary>
+![P36 Half circle](./assets/cards/p36.webp)
 
-Purely imaginary ⇔ its real part is 0 ⇔ $|z|=1$.
+<details><summary>💡 Hint</summary>
+
+Angle in a semicircle; test $z=i$.
 </details>
 
-<details><summary>✅ Answer</summary>
+<details><summary>✅ Solution</summary>
 
-On the unit circle $|z|=1$ (excluding $z=\pm1$).
+![P36 solution](./assets/cards/p36-solution.webp)
+</details>
+
+<details><summary>📝 Text version (question and solution)</summary>
+
+**Question.** *(Numerical)* Find the curve $\arg\dfrac{z-1}{z+1}=\dfrac\pi2$ and its length.
+
+**Solution.** **Upper half of $|z|=1$**, length $\mathbf\pi$
+</details>
+
+---
+
+<a id="p37"></a>
+### P37 · Third corner
+
+![P37 Third corner](./assets/cards/p37.webp)
+
+<details><summary>💡 Hint</summary>
+
+Turn $4$ by $60^\circ$ and add $1+i$.
+</details>
+
+<details><summary>✅ Solution</summary>
+
+![P37 solution](./assets/cards/p37-solution.webp)
+</details>
+
+<details><summary>📝 Text version (question and solution)</summary>
+
+**Question.** *(Numerical)* $1+i$ and $5+i$ are corners of an equilateral triangle. Find the third corner above them.
+
+**Solution.** $\mathbf{3+(1+2\sqrt3)i}$
+</details>
+
+---
+
+<a id="p38"></a>
+### P38 · Real coefficients
+
+![P38 Real coefficients](./assets/cards/p38.webp)
+
+<details><summary>💡 Hint</summary>
+
+The conjugate, then the sum of the roots.
+</details>
+
+<details><summary>✅ Solution</summary>
+
+![P38 solution](./assets/cards/p38-solution.webp)
+</details>
+
+<details><summary>📝 Text version (question and solution)</summary>
+
+**Question.** *(Numerical)* $z^3-5z^2+9z-5=0$ has the root $2+i$. Find the others.
+
+**Solution.** $\mathbf{2-i,\ 1}$
+</details>
+
+---
+
+<a id="p39"></a>
+### P39 · Cosines in a row
+
+![P39 Cosines in a row](./assets/cards/p39.webp)
+
+<details><summary>💡 Hint</summary>
+
+Fifth roots of unity.
+</details>
+
+<details><summary>✅ Solution</summary>
+
+![P39 solution](./assets/cards/p39-solution.webp)
+</details>
+
+<details><summary>📝 Text version (question and solution)</summary>
+
+**Question.** *(Numerical)* Find $\cos\dfrac{2\pi}5+\cos\dfrac{4\pi}5$.
+
+**Solution.** $\mathbf{-\dfrac12}$
+</details>
+
+---
+
+<a id="p40"></a>
+### P40 · How many solutions?
+
+![P40 How many solutions?](./assets/cards/p40.webp)
+
+<details><summary>💡 Hint</summary>
+
+Take moduli: $|z|=0$ or $1$. Then $z^3=1$.
+</details>
+
+<details><summary>✅ Solution</summary>
+
+![P40 solution](./assets/cards/p40-solution.webp)
+</details>
+
+<details><summary>📝 Text version (question and solution)</summary>
+
+**Question.** *(Numerical)* How many complex numbers satisfy $z^2=\bar z$?
+
+**Solution.** $0,1,\omega,\omega^2$: $\mathbf4$
+</details>
+
+---
+
+<a id="p41"></a>
+### P41 · Area
+
+![P41 Area](./assets/cards/p41.webp)
+
+<details><summary>💡 Hint</summary>
+
+$z\perp iz$, three corners of a square.
+</details>
+
+<details><summary>✅ Solution</summary>
+
+![P41 solution](./assets/cards/p41-solution.webp)
+</details>
+
+<details><summary>📝 Text version (question and solution)</summary>
+
+**Question.** *(Numerical)* Find the area of the triangle with corners $z$, $iz$ and $z+iz$ for $|z|=4$.
+
+**Solution.** $\dfrac12|z|^2=\mathbf8$
+</details>
+
+---
+
+<a id="p42"></a>
+### P42 · Product over roots
+
+![P42 Product over roots](./assets/cards/p42.webp)
+
+<details><summary>💡 Hint</summary>
+
+$1+z+\dots+z^9$ at $z=1$.
+</details>
+
+<details><summary>✅ Solution</summary>
+
+![P42 solution](./assets/cards/p42-solution.webp)
+</details>
+
+<details><summary>📝 Text version (question and solution)</summary>
+
+**Question.** *(Numerical)* $1,\alpha_1,\dots,\alpha_9$ are the tenth roots of unity. Find $(1-\alpha_1)(1-\alpha_2)\cdots(1-\alpha_9)$.
+
+**Solution.** $\mathbf{10}$
+</details>
+
+---
+
+<a id="p43"></a>
+### P43 · Ratio of distances
+
+![P43 Ratio of distances](./assets/cards/p43.webp)
+
+<details><summary>💡 Hint</summary>
+
+Square: $8x^2+8y^2+8x-16=0$.
+</details>
+
+<details><summary>✅ Solution</summary>
+
+![P43 solution](./assets/cards/p43-solution.webp)
+</details>
+
+<details><summary>📝 Text version (question and solution)</summary>
+
+**Question.** *(Numerical)* $|z-4|=3|z|$ is a circle. Find centre and radius.
+
+**Solution.** Centre $\mathbf{-\dfrac12}$, radius $\mathbf{\dfrac32}$
+</details>
+
+---
+
+<a id="p44"></a>
+### P44 · Sum of squares
+
+![P44 Sum of squares](./assets/cards/p44.webp)
+
+<details><summary>💡 Hint</summary>
+
+Parallelogram law.
+</details>
+
+<details><summary>✅ Solution</summary>
+
+![P44 solution](./assets/cards/p44-solution.webp)
+</details>
+
+<details><summary>📝 Text version (question and solution)</summary>
+
+**Question.** *(Numerical)* $|z_1|=3$, $|z_2|=4$. Find $|z_1+z_2|^2+|z_1-z_2|^2$.
+
+**Solution.** $2(9+16)=\mathbf{50}$
+</details>
+
+---
+
+<a id="p45"></a>
+### P45 · Radio waves
+
+![P45 Radio waves](./assets/cards/p45.webp)
+
+<details><summary>💡 Hint</summary>
+
+The angle between them is $90^\circ$.
+</details>
+
+<details><summary>✅ Solution</summary>
+
+![P45 solution](./assets/cards/p45-solution.webp)
+</details>
+
+<details><summary>📝 Text version (question and solution)</summary>
+
+**Question.** *(Numerical)* Two telescopes receive the waves $3e^{i\pi/6}$ and $4e^{2\pi i/3}$. Find the modulus of the sum.
+
+**Solution.** $\sqrt{9+16}=\mathbf5$
 </details>
 
 ---
@@ -533,4 +1124,4 @@ On the unit circle $|z|=1$ (excluding $z=\pm1$).
 
 ---
 
-**Next:** [Deep Dive →](./04-deep-dive.md) · [Formula Recap →](./05-formula-recap.md)
+**Next:** [Deep Dive →](./04-deep-dive.md) · [Formula Sheet →](./05-formula-recap.md)

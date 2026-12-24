@@ -1,473 +1,1081 @@
 # Complex Numbers — Solved Numericals
 
-> **35 worked problems**, split **Basic (10) · Medium (15) · Advanced (10)**, spanning algebra of complex
-> numbers, conjugate/modulus, polar form, De Moivre's theorem, cube/nth roots of unity, and the geometry of
-> complex numbers. Every problem marks the **❓ Question** and **✅ Answer**; Medium and Advanced carry a
-> **🧭 Strategy** block.
+> **45 worked problems**: 🟢 Basic (15) · 🟡 Medium (15, JEE Main level) · 🔴 Advanced (15, two or three ideas in one problem).
+> Cover the solution, try for 5 minutes (10 for Advanced), then read **Think first** before the steps.
+> **Print it in colour:** [solved-numericals.pdf](./assets/solved-numericals.pdf)
 
-<!-- RENDERING: inside math use \cdot (not ·), \to, i, \bar z, |z|, \arg z, \omega. -->
+> **Convention:** $\arg z$ always means the principal argument, $-\pi<\arg z\le\pi$. $\omega=e^{2\pi i/3}$.
 
-> **Reminders:** $i^2=-1$; $z\bar z=|z|^2$; polar $z=re^{i\theta}$; $1+\omega+\omega^2=0$, $\omega^3=1$; De Moivre $(\cos\theta+i\sin\theta)^n=\cos n\theta+i\sin n\theta$.
+Related: [Concepts](./01-concepts.md) · [Practice Range](./03-practice.md) · [Deep Dive](./04-deep-dive.md) · [Formula Sheet](./05-formula-recap.md)
 
 ---
 
 ## 📑 Index
 
-- [Basic (B1–B10)](#basic) — powers of i, algebra, conjugate, modulus, simple polar
-- [Medium (M1–M15)](#medium) — division, polar form, De Moivre, cube roots of unity, equations
-- [Advanced (A1–A10)](#advanced) — nth roots, rotation, loci, modulus identities
-- [⭐ JEE Questions by Me](#jee-questions-by-me)
+**🟢 Basic** — [B1](#b1) Powers of i · [B2](#b2) Add and multiply · [B3](#b3) Divide · [B4](#b4) Equal complex numbers · [B5](#b5) Modulus and conjugate · [B6](#b6) Negative under the root · [B7](#b7) Four arguments · [B8](#b8) Polar form · [B9](#b9) Back from polar form · [B10](#b10) Product in polar form · [B11](#b11) A quadratic without real roots · [B12](#b12) Powers of omega · [B13](#b13) Distance · [B14](#b14) Which curve? · [B15](#b15) De Moivre
 
-Related: [Concepts](./01-concepts.md) · [Practice Range](./03-practice.md) · [Formula Recap](./05-formula-recap.md)
+**🟡 Medium** — [M1](#m1) A large power · [M2](#m2) Smallest exponent · [M3](#m3) Square root · [M4](#m4) Purely imaginary · [M5](#m5) Equation with conjugate · [M6](#m6) Modulus of a long fraction · [M7](#m7) Argument of a quotient · [M8](#m8) Omega in brackets · [M9](#m9) Equal distances · [M10](#m10) Apollonius · [M11](#m11) Largest and smallest distance · [M12](#m12) One complex root is given · [M13](#m13) Triple angle · [M14](#m14) Fourth roots · [M15](#m15) A rotation
+
+**🔴 Advanced** — [A1](#a1) Equilateral triangle · [A2](#a2) Sum of a power chain · [A3](#a3) Greatest modulus · [A4](#a4) Statements about modulus one · [A5](#a5) Angle condition · [A6](#a6) Cubic with omega · [A7](#a7) Matching: curves · [A8](#a8) Two conditions · [A9](#a9) An equation with modulus · [A10](#a10) The nearest point · [A11](#a11) Trigonometric sum · [A12](#a12) Square on a side · [A13](#a13) Real or not · [A14](#a14) Sum of a series with i · [A15](#a15) Smallest argument
+
+**⭐ My own** — [JEE Questions by Me](#jee-questions-by-me)
 
 ---
 
 <a id="basic"></a>
-## 🟢 Basic (B1–B10)
+## 🟢 Basic
 
 <a id="b1"></a>
-### B1
+### B1 · Powers of i
 
-> ❓ **Question.** Simplify $i^{23}$.
+![B1 Powers of i](./assets/cards/b1.webp)
 
-**✅ Answer.** $23 = 4(5) + 3$, so $i^{23} = i^3 = \boxed{-i}$.
+<details><summary>📝 Text version (copy / search)</summary>
+
+> ❓ **Question.** Find $i^{2026}$, $i^{-7}$ and $i^{10}+i^{11}+i^{12}+i^{13}$.
+
+**Step 1.** Divide the exponent by $4$. Only the remainder counts: $2026=4\cdot506+2$.
+
+**Step 2.** $-7=4(-2)+1$, so $i^{-7}=i$.
+
+**Step 3.** Four powers in a row always give $0$.
+
+**✅ Answer.** $-1$, $i$, $0$
+
+</details>
 
 ---
 
 <a id="b2"></a>
-### B2
+### B2 · Add and multiply
 
-> ❓ **Question.** Find $(3 + 2i) + (1 - 4i)$.
+![B2 Add and multiply](./assets/cards/b2.webp)
 
-**✅ Answer.** $4 - 2i$.
+<details><summary>📝 Text version (copy / search)</summary>
+
+> ❓ **Question.** $z=3+2i$, $w=1-4i$. Find $z+w$, $z-w$ and $zw$.
+
+**Step 1.** Add real to real, imaginary to imaginary.
+
+**Step 2.** $zw=3-12i+2i-8i^2=3-10i+8$.
+
+**✅ Answer.** $4-2i$, $2+6i$, $11-10i$
+
+</details>
 
 ---
 
 <a id="b3"></a>
-### B3
+### B3 · Divide
 
-> ❓ **Question.** Multiply $(2 + 3i)(1 - i)$.
+![B3 Divide](./assets/cards/b3.webp)
 
-**✅ Answer.** $2 - 2i + 3i - 3i^2 = 2 + i + 3 = \boxed{5 + i}$.
+<details><summary>📝 Text version (copy / search)</summary>
+
+> ❓ **Question.** Write $\dfrac{2+3i}{1-2i}$ in the form $a+ib$.
+
+**Step 1.** Multiply top and bottom by the conjugate $1+2i$.
+
+**Step 2.** $\dfrac{(2+3i)(1+2i)}{1+4}=\dfrac{2+4i+3i-6}5$.
+
+**✅ Answer.** $-\dfrac45+\dfrac75i$
+
+</details>
 
 ---
 
 <a id="b4"></a>
-### B4
+### B4 · Equal complex numbers
 
-> ❓ **Question.** Find the conjugate and modulus of $z = 3 - 4i$.
+![B4 Equal complex numbers](./assets/cards/b4.webp)
 
-**✅ Answer.** $\bar z = 3 + 4i$; $|z| = \sqrt{9 + 16} = \boxed{5}$.
+<details><summary>📝 Text version (copy / search)</summary>
+
+> ❓ **Question.** Find real $x,y$ with $(x+y)+(x-y)i=7+3i$.
+
+**Step 1.** Real parts are equal, imaginary parts are equal.
+
+**Step 2.** $x+y=7$, $x-y=3$.
+
+**✅ Answer.** $x=5$, $y=2$
+
+</details>
 
 ---
 
 <a id="b5"></a>
-### B5
+### B5 · Modulus and conjugate
 
-> ❓ **Question.** Simplify $\sqrt{-16}$.
+![B5 Modulus and conjugate](./assets/cards/b5.webp)
 
-**✅ Answer.** $\sqrt{-16} = 4i$.
+<details><summary>📝 Text version (copy / search)</summary>
+
+> ❓ **Question.** $z=5-12i$. Find $\bar z$, $|z|$ and $\dfrac1z$.
+
+**Step 1.** $|z|=\sqrt{25+144}=13$.
+
+**Step 2.** $\dfrac1z=\dfrac{\bar z}{|z|^2}$.
+
+**✅ Answer.** $5+12i$, $13$, $\dfrac{5+12i}{169}$
+
+</details>
 
 ---
 
 <a id="b6"></a>
-### B6
+### B6 · Negative under the root
 
-> ❓ **Question.** Compute $\sqrt{-2}\cdot\sqrt{-8}$ (careful!).
+![B6 Negative under the root](./assets/cards/b6.webp)
 
-**✅ Answer.** $i\sqrt2 \cdot i\sqrt8 = i^2\sqrt{16} = -4$ (not $+4$).
+<details><summary>📝 Text version (copy / search)</summary>
+
+> ❓ **Question.** Find $\sqrt{-4}\times\sqrt{-9}$.
+
+**Step 1.** First write with $i$: $\sqrt{-4}=2i$, $\sqrt{-9}=3i$.
+
+**Step 2.** $2i\cdot3i=6i^2$.
+
+**✅ Answer.** $-6$ (not $+6$)
+
+</details>
 
 ---
 
 <a id="b7"></a>
-### B7
+### B7 · Four arguments
 
-> ❓ **Question.** Find $z\bar z$ for $z = 2 + 5i$.
+![B7 Four arguments](./assets/cards/b7.webp)
 
-**✅ Answer.** $|z|^2 = 4 + 25 = \boxed{29}$.
+<details><summary>📝 Text version (copy / search)</summary>
+
+> ❓ **Question.** Find the principal argument of $1+i$, $-1+i$, $-1-i$ and $1-i$.
+
+**Step 1.** All four make $45^\circ$ with the real axis. Now look at the quadrant.
+
+**Step 2.** Principal argument: from $-\pi$ (not included) to $\pi$ (included).
+
+**✅ Answer.** $\dfrac\pi4$, $\dfrac{3\pi}4$, $-\dfrac{3\pi}4$, $-\dfrac\pi4$
+
+</details>
 
 ---
 
 <a id="b8"></a>
-### B8
+### B8 · Polar form
 
-> ❓ **Question.** Write $1 + i$ in modulus–argument form.
+![B8 Polar form](./assets/cards/b8.webp)
 
-**✅ Answer.** $r = \sqrt2$, $\theta = 45°$: $\sqrt2(\cos45° + i\sin45°)$.
+<details><summary>📝 Text version (copy / search)</summary>
+
+> ❓ **Question.** Write $1+i\sqrt3$ in polar form.
+
+**Step 1.** $r=\sqrt{1+3}=2$.
+
+**Step 2.** First quadrant, $\tan\theta=\sqrt3$, so $\theta=\dfrac\pi3$.
+
+**✅ Answer.** $2\left(\cos\dfrac\pi3+i\sin\dfrac\pi3\right)=2e^{i\pi/3}$
+
+</details>
 
 ---
 
 <a id="b9"></a>
-### B9
+### B9 · Back from polar form
 
-> ❓ **Question.** State the value of $1 + \omega + \omega^2$.
+![B9 Back from polar form](./assets/cards/b9.webp)
 
-**✅ Answer.** $0$.
+<details><summary>📝 Text version (copy / search)</summary>
+
+> ❓ **Question.** Write $4e^{5\pi i/6}$ in the form $a+ib$.
+
+**Step 1.** $\cos\dfrac{5\pi}6=-\dfrac{\sqrt3}2$, $\sin\dfrac{5\pi}6=\dfrac12$.
+
+**✅ Answer.** $-2\sqrt3+2i$
+
+</details>
 
 ---
 
 <a id="b10"></a>
-### B10
+### B10 · Product in polar form
 
-> ❓ **Question.** Find the modulus of $z = -3 + 4i$.
+![B10 Product in polar form](./assets/cards/b10.webp)
 
-**✅ Answer.** $\sqrt{9 + 16} = \boxed{5}$.
+<details><summary>📝 Text version (copy / search)</summary>
+
+> ❓ **Question.** $z_1=2e^{i\pi/3}$, $z_2=3e^{i\pi/6}$. Find $z_1z_2$ and $\dfrac{z_1}{z_2}$.
+
+**Step 1.** Lengths multiply, angles add: $6e^{i\pi/2}$.
+
+**Step 2.** Lengths divide, angles subtract: $\dfrac23e^{i\pi/6}$.
+
+**✅ Answer.** $6i$; $\dfrac23e^{i\pi/6}=\dfrac{\sqrt3}3+\dfrac i3$
+
+</details>
+
+---
+
+<a id="b11"></a>
+### B11 · A quadratic without real roots
+
+![B11 A quadratic without real roots](./assets/cards/b11.webp)
+
+<details><summary>📝 Text version (copy / search)</summary>
+
+> ❓ **Question.** Solve $x^2-4x+13=0$.
+
+**Step 1.** $D=16-52=-36$.
+
+**Step 2.** $x=\dfrac{4\pm6i}2$.
+
+**✅ Answer.** $2\pm3i$
+
+</details>
+
+---
+
+<a id="b12"></a>
+### B12 · Powers of omega
+
+![B12 Powers of omega](./assets/cards/b12.webp)
+
+<details><summary>📝 Text version (copy / search)</summary>
+
+> ❓ **Question.** $\omega$ is a cube root of unity, not $1$. Find $\omega^{100}+\omega^{200}$.
+
+**Step 1.** $\omega^3=1$: $100=3\cdot33+1$, $200=3\cdot66+2$.
+
+**Step 2.** $\omega+\omega^2=-1$.
+
+**✅ Answer.** $-1$
+
+</details>
+
+---
+
+<a id="b13"></a>
+### B13 · Distance
+
+![B13 Distance](./assets/cards/b13.webp)
+
+<details><summary>📝 Text version (copy / search)</summary>
+
+> ❓ **Question.** How far apart are $z_1=2+i$ and $z_2=-1+5i$ in the plane?
+
+**Step 1.** Distance $=|z_1-z_2|=|3-4i|$.
+
+**✅ Answer.** $5$
+
+</details>
+
+---
+
+<a id="b14"></a>
+### B14 · Which curve?
+
+![B14 Which curve?](./assets/cards/b14.webp)
+
+<details><summary>📝 Text version (copy / search)</summary>
+
+> ❓ **Question.** What is described by $|z-2i|=3$?
+
+**Step 1.** $|z-2i|$ is the distance of $z$ from the point $2i=(0,2)$.
+
+**✅ Answer.** The circle with centre $(0,2)$ and radius $3$
+
+</details>
+
+---
+
+<a id="b15"></a>
+### B15 · De Moivre
+
+![B15 De Moivre](./assets/cards/b15.webp)
+
+<details><summary>📝 Text version (copy / search)</summary>
+
+> ❓ **Question.** Find $\left(\cos\dfrac\pi{12}+i\sin\dfrac\pi{12}\right)^6$.
+
+**Step 1.** The power multiplies the angle: $6\cdot\dfrac\pi{12}=\dfrac\pi2$.
+
+**✅ Answer.** $i$
+
+</details>
 
 ---
 
 <a id="medium"></a>
-## 🟡 Medium (M1–M15)
+## 🟡 Medium (JEE Main level)
 
 <a id="m1"></a>
-### M1
+### M1 · A large power
 
-> ❓ **Question.** Express $\dfrac{1}{2 + 3i}$ in the form $a + ib$.
+![M1 A large power](./assets/cards/m1.webp)
+
+<details><summary>📝 Text version (copy / search)</summary>
+
+> ❓ **Question.** Find $(1+i)^{20}$.
 
 > [!TIP]
-> 🧭 **Strategy.** Multiply numerator and denominator by the conjugate $2 - 3i$.
+> 🧭 **Think first.** Do not multiply out. Go to polar form, or square once.
 
-**Steps.** $\dfrac{2 - 3i}{(2)^2 + (3)^2} = \dfrac{2 - 3i}{13}$.
+**Step 1.** $(1+i)^2=2i$.
 
-**✅ Answer.** $\dfrac{2}{13} - \dfrac{3}{13}i$.
+**Step 2.** $(2i)^{10}=2^{10}i^{10}=-1024$.
+
+**✅ Answer.** $-1024$
+
+> [!WARNING]
+> **Trap.** Writing $i^{10}=1$. The remainder of $10$ on division by $4$ is $2$.
+
+</details>
 
 ---
 
 <a id="m2"></a>
-### M2
+### M2 · Smallest exponent
 
-> ❓ **Question.** Find the argument of $z = -1 + i$.
+![M2 Smallest exponent](./assets/cards/m2.webp)
+
+<details><summary>📝 Text version (copy / search)</summary>
+
+> ❓ **Question.** Find the smallest positive integer $n$ with $\left(\dfrac{1+i}{1-i}\right)^n=1$.
 
 > [!TIP]
-> 🧭 **Strategy.** It's in the 2nd quadrant, so adjust $\tan^{-1}(b/a)$.
+> 🧭 **Think first.** Simplify the bracket first.
 
-**Steps.** Reference angle $45°$; 2nd quadrant → $\theta = 135°$ ($3\pi/4$).
+**Step 1.** $\dfrac{1+i}{1-i}=\dfrac{(1+i)^2}2=i$.
 
-**✅ Answer.** $\dfrac{3\pi}{4}$.
+**Step 2.** $i^n=1$ for $n=4,8,\dots$
+
+**✅ Answer.** $4$
+
+> [!WARNING]
+> **Trap.** Taking $n=2$: that gives $-1$.
+
+</details>
 
 ---
 
 <a id="m3"></a>
-### M3
+### M3 · Square root
 
-> ❓ **Question.** Use De Moivre to find $(1 + i)^8$.
+![M3 Square root](./assets/cards/m3.webp)
+
+<details><summary>📝 Text version (copy / search)</summary>
+
+> ❓ **Question.** Find the square roots of $-7-24i$.
 
 > [!TIP]
-> 🧭 **Strategy.** Convert to polar ($r = \sqrt2$, $\theta = 45°$), raise to the 8th power.
+> 🧭 **Think first.** Put $\sqrt{-7-24i}=x+iy$ and use the modulus as a third equation.
 
-**Steps.** $(\sqrt2)^8[\cos(8\cdot45°) + i\sin(360°)] = 16[\cos360° + i\sin360°] = 16(1)$.
+**Step 1.** $x^2-y^2=-7$, $2xy=-24$.
 
-**✅ Answer.** $16$.
+**Step 2.** $x^2+y^2=|-7-24i|=25$.
+
+**Step 3.** $x^2=9$, $y^2=16$. Since $xy<0$ the signs are different.
+
+**✅ Answer.** $\pm(3-4i)$
+
+> [!WARNING]
+> **Trap.** Choosing the signs freely. $2xy=-24$ fixes them.
+
+</details>
 
 ---
 
 <a id="m4"></a>
-### M4
+### M4 · Purely imaginary
 
-> ❓ **Question.** Simplify $\omega^{10} + \omega^{20}$ (where $\omega$ is a cube root of unity).
+![M4 Purely imaginary](./assets/cards/m4.webp)
+
+<details><summary>📝 Text version (copy / search)</summary>
+
+> ❓ **Question.** Find all real $\theta$ for which $\dfrac{3+2i\sin\theta}{1-2i\sin\theta}$ is purely imaginary.
 
 > [!TIP]
-> 🧭 **Strategy.** Reduce exponents mod 3 ($\omega^3 = 1$).
+> 🧭 **Think first.** Make the denominator real. Then the real part must be $0$.
 
-**Steps.** $10 \equiv 1$, $20 \equiv 2 \pmod 3$: $\omega + \omega^2 = -1$.
+**Step 1.** Numerator $\times(1+2i\sin\theta)$: real part $3-4\sin^2\theta$.
 
-**✅ Answer.** $-1$.
+**Step 2.** $\sin^2\theta=\dfrac34$, so $\sin\theta=\pm\dfrac{\sqrt3}2$.
+
+**✅ Answer.** $\theta=n\pi\pm\dfrac\pi3$, $n\in\mathbb Z$
+
+> [!WARNING]
+> **Trap.** Forgetting the negative value of $\sin\theta$.
+
+</details>
 
 ---
 
 <a id="m5"></a>
-### M5
+### M5 · Equation with conjugate
 
-> ❓ **Question.** Find the modulus and argument of $z = \sqrt3 + i$.
+![M5 Equation with conjugate](./assets/cards/m5.webp)
+
+<details><summary>📝 Text version (copy / search)</summary>
+
+> ❓ **Question.** Solve $z+2\bar z=9-4i$.
 
 > [!TIP]
-> 🧭 **Strategy.** $r = \sqrt{3+1}$; $\theta = \tan^{-1}(1/\sqrt3)$.
+> 🧭 **Think first.** Put $z=x+iy$, then $\bar z=x-iy$.
 
-**Steps.** $r = 2$, $\theta = 30°$ (1st quadrant).
+**Step 1.** $3x-iy=9-4i$.
 
-**✅ Answer.** $|z| = 2$, $\arg z = 30°$ ($\pi/6$).
+**Step 2.** $3x=9$, $-y=-4$.
+
+**✅ Answer.** $z=3+4i$
+
+> [!WARNING]
+> **Trap.** Treating $z$ and $\bar z$ as the same letter.
+
+</details>
 
 ---
 
 <a id="m6"></a>
-### M6
+### M6 · Modulus of a long fraction
 
-> ❓ **Question.** Solve $z^2 = -5 + 12i$ (find the square roots).
+![M6 Modulus of a long fraction](./assets/cards/m6.webp)
+
+<details><summary>📝 Text version (copy / search)</summary>
+
+> ❓ **Question.** Find the modulus of $\dfrac{(1+i)^4(3-4i)}{(2+i)^2}$.
 
 > [!TIP]
-> 🧭 **Strategy.** Let $z = a + ib$; then $a^2 - b^2 = -5$ and $2ab = 12$. Solve the pair.
+> 🧭 **Think first.** The modulus goes through products, quotients and powers. No multiplying out.
 
-**Steps.** $ab = 6$; with $a^2 - b^2 = -5$ and $a^2 + b^2 = |{-5+12i}| = 13$: $a^2 = 4, b^2 = 9 \Rightarrow a = 2, b = 3$ (same sign as $ab>0$).
+**Step 1.** $|1+i|^4=(\sqrt2)^4=4$, $|3-4i|=5$, $|2+i|^2=5$.
 
-**✅ Answer.** $z = \pm(2 + 3i)$.
+**Step 2.** $\dfrac{4\cdot5}5$.
+
+**✅ Answer.** $4$
+
+> [!WARNING]
+> **Trap.** Splitting the modulus of a **sum** in the same way. That is false.
+
+</details>
 
 ---
 
 <a id="m7"></a>
-### M7
+### M7 · Argument of a quotient
 
-> ❓ **Question.** If $z = 2 + 3i$, find $\operatorname{Re}(z^2)$ and $\operatorname{Im}(z^2)$.
+![M7 Argument of a quotient](./assets/cards/m7.webp)
+
+<details><summary>📝 Text version (copy / search)</summary>
+
+> ❓ **Question.** Find the principal argument of $\dfrac{1+i\sqrt3}{\sqrt3+i}\cdot(-1)$.
 
 > [!TIP]
-> 🧭 **Strategy.** Expand $z^2 = (a+ib)^2 = a^2 - b^2 + 2abi$.
+> 🧭 **Think first.** Arguments subtract, and $-1$ turns by $\pi$. Then come back into $(-\pi,\pi]$.
 
-**Steps.** $z^2 = 4 - 9 + 12i = -5 + 12i$.
+**Step 1.** $\dfrac\pi3-\dfrac\pi6=\dfrac\pi6$.
 
-**✅ Answer.** $\operatorname{Re} = -5$, $\operatorname{Im} = 12$.
+**Step 2.** $\dfrac\pi6+\pi=\dfrac{7\pi}6$, too large. Subtract $2\pi$.
+
+**✅ Answer.** $-\dfrac{5\pi}6$
+
+> [!WARNING]
+> **Trap.** Leaving $\dfrac{7\pi}6$ as the principal argument.
+
+</details>
 
 ---
 
 <a id="m8"></a>
-### M8
+### M8 · Omega in brackets
 
-> ❓ **Question.** Find the cube roots of unity's product $\omega \cdot \omega^2$ and $\omega + \omega^2$.
+![M8 Omega in brackets](./assets/cards/m8.webp)
+
+<details><summary>📝 Text version (copy / search)</summary>
+
+> ❓ **Question.** Find $(1-\omega+\omega^2)^5+(1+\omega-\omega^2)^5$.
 
 > [!TIP]
-> 🧭 **Strategy.** $\omega^3 = 1$ and $1 + \omega + \omega^2 = 0$.
+> 🧭 **Think first.** Use $1+\omega+\omega^2=0$ inside each bracket.
 
-**Steps.** $\omega\cdot\omega^2 = \omega^3 = 1$; $\omega + \omega^2 = -1$.
+**Step 1.** $1+\omega^2=-\omega$: first bracket $-2\omega$. $1+\omega=-\omega^2$: second bracket $-2\omega^2$.
 
-**✅ Answer.** Product $= 1$; sum $= -1$.
+**Step 2.** $-32(\omega^5+\omega^{10})=-32(\omega^2+\omega)$.
+
+**✅ Answer.** $32$
+
+> [!WARNING]
+> **Trap.** Losing the sign in $(-2)^5$.
+
+</details>
 
 ---
 
 <a id="m9"></a>
-### M9
+### M9 · Equal distances
 
-> ❓ **Question.** For what real $x, y$ is $(x + iy)(2 - 3i) = 13$?
+![M9 Equal distances](./assets/cards/m9.webp)
+
+<details><summary>📝 Text version (copy / search)</summary>
+
+> ❓ **Question.** Which curve is described by $|z-1|=|z+i|$?
 
 > [!TIP]
-> 🧭 **Strategy.** Expand and equate real and imaginary parts to $13 + 0i$.
+> 🧭 **Think first.** $z$ is equally far from the points $1$ and $-i$. Think before you calculate.
 
-**Steps.** $(2x + 3y) + i(2y - 3x) = 13$: so $2x + 3y = 13$, $2y - 3x = 0 \Rightarrow y = \tfrac{3x}{2}$. Then $2x + \tfrac{9x}{2} = 13 \Rightarrow \tfrac{13x}{2} = 13 \Rightarrow x = 2, y = 3$.
+**Step 1.** Perpendicular bisector of $(1,0)$ and $(0,-1)$.
 
-**✅ Answer.** $x = 2$, $y = 3$.
+**Step 2.** Check: $(x-1)^2+y^2=x^2+(y+1)^2\Rightarrow-2x=2y$.
+
+**✅ Answer.** The line $y=-x$
+
+> [!WARNING]
+> **Trap.** Reading $|z+i|$ as distance from $+i$. It is the distance from $-i$.
+
+</details>
 
 ---
 
 <a id="m10"></a>
-### M10
+### M10 · Apollonius
 
-> ❓ **Question.** Find $\left|\dfrac{3 + 4i}{1 - 2i}\right|$.
+![M10 Apollonius](./assets/cards/m10.webp)
+
+<details><summary>📝 Text version (copy / search)</summary>
+
+> ❓ **Question.** Show that $|z-3|=2|z|$ is a circle. Find centre and radius.
 
 > [!TIP]
-> 🧭 **Strategy.** $\left|\frac{z_1}{z_2}\right| = \frac{|z_1|}{|z_2|}$.
+> 🧭 **Think first.** Square both sides with $z=x+iy$.
 
-**Steps.** $\dfrac{\sqrt{9+16}}{\sqrt{1+4}} = \dfrac{5}{\sqrt5} = \sqrt5$.
+**Step 1.** $(x-3)^2+y^2=4(x^2+y^2)$.
 
-**✅ Answer.** $\sqrt5$.
+**Step 2.** $3x^2+3y^2+6x-9=0\Rightarrow(x+1)^2+y^2=4$.
+
+**✅ Answer.** Centre $-1$, radius $2$
+
+> [!WARNING]
+> **Trap.** Thinking that the centre lies between $0$ and $3$.
+
+</details>
 
 ---
 
 <a id="m11"></a>
-### M11
+### M11 · Largest and smallest distance
 
-> ❓ **Question.** Express $z = -1 - i$ in polar form.
+![M11 Largest and smallest distance](./assets/cards/m11.webp)
+
+<details><summary>📝 Text version (copy / search)</summary>
+
+> ❓ **Question.** $|z-(3+4i)|=2$. Find the greatest and the least value of $|z|$.
 
 > [!TIP]
-> 🧭 **Strategy.** 3rd quadrant: adjust the argument.
+> 🧭 **Think first.** Draw the circle. The line from the origin through the centre meets it at the nearest and the farthest point.
 
-**Steps.** $r = \sqrt2$; reference $45°$; 3rd quadrant → $\theta = -135°$ (or $225°$).
+**Step 1.** The centre is $|3+4i|=5$ away from the origin.
 
-**✅ Answer.** $\sqrt2(\cos(-135°) + i\sin(-135°))$.
+**Step 2.** $5+2$ and $5-2$.
+
+**✅ Answer.** $7$ and $3$
+
+> [!WARNING]
+> **Trap.** Putting in only a few easy points of the circle.
+
+</details>
 
 ---
 
 <a id="m12"></a>
-### M12
+### M12 · One complex root is given
 
-> ❓ **Question.** Compute $(\cos20° + i\sin20°)^9$.
+![M12 One complex root is given](./assets/cards/m12.webp)
+
+<details><summary>📝 Text version (copy / search)</summary>
+
+> ❓ **Question.** $2+i$ is a root of $x^2+px+q=0$ with $p,q$ real. Find $p$ and $q$.
 
 > [!TIP]
-> 🧭 **Strategy.** De Moivre: multiply the angle by 9.
+> 🧭 **Think first.** With **real** coefficients the conjugate is a root too.
 
-**Steps.** $\cos180° + i\sin180° = -1$.
+**Step 1.** Roots $2+i$ and $2-i$.
 
-**✅ Answer.** $-1$.
+**Step 2.** Sum $4=-p$, product $4+1=q$.
+
+**✅ Answer.** $p=-4$, $q=5$
+
+> [!WARNING]
+> **Trap.** Using the conjugate rule when the coefficients are not real.
+
+</details>
 
 ---
 
 <a id="m13"></a>
-### M13
+### M13 · Triple angle
 
-> ❓ **Question.** Solve $z^2 + z + 1 = 0$.
+![M13 Triple angle](./assets/cards/m13.webp)
+
+<details><summary>📝 Text version (copy / search)</summary>
+
+> ❓ **Question.** Use De Moivre's theorem to write $\cos3\theta$ in terms of $\cos\theta$.
 
 > [!TIP]
-> 🧭 **Strategy.** The roots are the non-real cube roots of unity ($\omega, \omega^2$).
+> 🧭 **Think first.** Expand $(\cos\theta+i\sin\theta)^3$ in two ways and compare the real parts.
 
-**Steps.** $z = \dfrac{-1 \pm \sqrt{1 - 4}}{2} = \dfrac{-1 \pm i\sqrt3}{2}$.
+**Step 1.** Binomial: real part $\cos^3\theta-3\cos\theta\sin^2\theta$.
 
-**✅ Answer.** $z = \omega, \omega^2 = \dfrac{-1 \pm i\sqrt3}{2}$.
+**Step 2.** Replace $\sin^2\theta=1-\cos^2\theta$.
+
+**✅ Answer.** $\cos3\theta=4\cos^3\theta-3\cos\theta$
+
+> [!WARNING]
+> **Trap.** Forgetting $i^2=-1$ in the term with $\sin^2\theta$.
+
+</details>
 
 ---
 
 <a id="m14"></a>
-### M14
+### M14 · Fourth roots
 
-> ❓ **Question.** If $z = x + iy$ and $|z - 1| = |z + 1|$, find the locus.
+![M14 Fourth roots](./assets/cards/m14.webp)
+
+<details><summary>📝 Text version (copy / search)</summary>
+
+> ❓ **Question.** Solve $z^4=-16$.
 
 > [!TIP]
-> 🧭 **Strategy.** Equal distances from $1$ and $-1$ → perpendicular bisector.
+> 🧭 **Think first.** Write $-16=16e^{i\pi}$. There must be four roots.
 
-**Steps.** $(x-1)^2 + y^2 = (x+1)^2 + y^2 \Rightarrow -4x = 0 \Rightarrow x = 0$.
+**Step 1.** $z=2e^{i(\pi+2k\pi)/4}$, $k=0,1,2,3$.
 
-**✅ Answer.** The imaginary axis ($x = 0$).
+**Step 2.** Angles $45^\circ,135^\circ,225^\circ,315^\circ$.
+
+**✅ Answer.** $\pm\sqrt2\pm i\sqrt2$ (all four sign choices)
+
+> [!WARNING]
+> **Trap.** Giving only one root, $2e^{i\pi/4}$.
+
+</details>
 
 ---
 
 <a id="m15"></a>
-### M15
+### M15 · A rotation
 
-> ❓ **Question.** Find $|z|$ and $\arg z$ for $z = -2i$.
+![M15 A rotation](./assets/cards/m15.webp)
+
+<details><summary>📝 Text version (copy / search)</summary>
+
+> ❓ **Question.** The point $3+4i$ is turned by $90^\circ$ anticlockwise about the origin. Where does it land? And if it is turned about $1+i$?
 
 > [!TIP]
-> 🧭 **Strategy.** Purely imaginary, negative → points down the imaginary axis.
+> 🧭 **Think first.** Turning by $90^\circ$ means multiplying by $i$. For another centre use the vector from that centre.
 
-**Steps.** $r = 2$; $\theta = -90°$ ($-\pi/2$).
+**Step 1.** $i(3+4i)=-4+3i$.
 
-**✅ Answer.** $|z| = 2$, $\arg z = -\dfrac{\pi}{2}$.
+**Step 2.** Vector from $1+i$: $2+3i$. Turned: $-3+2i$. Add the centre.
+
+**✅ Answer.** $-4+3i$; $-2+3i$
+
+> [!WARNING]
+> **Trap.** Multiplying the point itself by $i$ when the centre is not the origin.
+
+</details>
 
 ---
 
 <a id="advanced"></a>
-## 🔴 Advanced (A1–A10)
+## 🔴 Advanced (JEE Advanced pattern)
 
 <a id="a1"></a>
-### A1
+### A1 · Equilateral triangle
 
-> ❓ **Question.** Find all 4th roots of unity.
+![A1 Equilateral triangle](./assets/cards/a1.webp)
+
+<details><summary>📝 Text version (copy / search)</summary>
+
+> ❓ **Question.** *(Numerical)* $z_1=0$ and $z_2=4$ are two corners of an equilateral triangle. Find the possible third corners.
 
 > [!TIP]
-> 🧭 **Strategy.** $z_k = e^{2\pi i k/4}$ for $k = 0,1,2,3$.
+> 🧭 **Think first.** The side $z_2-z_1$ turned by $\pm60^\circ$ is the other side.
 
-**Steps.** $e^0, e^{i\pi/2}, e^{i\pi}, e^{3i\pi/2} = 1, i, -1, -i$.
+**Step 1.** $z_3-z_1=(z_2-z_1)e^{\pm i\pi/3}$.
 
-**✅ Answer.** $1, i, -1, -i$ (sum $= 0$, a square on the unit circle).
+**Step 2.** $4\left(\dfrac12\pm\dfrac{\sqrt3}2i\right)$.
+
+**✅ Answer.** $2\pm2\sqrt3\thinspace i$
+
+> [!WARNING]
+> **Trap.** Giving only one triangle. There is one on each side.
+
+</details>
 
 ---
 
 <a id="a2"></a>
-### A2
+### A2 · Sum of a power chain
 
-> ❓ **Question.** Find the cube roots of $8i$.
+![A2 Sum of a power chain](./assets/cards/a2.webp)
+
+<details><summary>📝 Text version (copy / search)</summary>
+
+> ❓ **Question.** *(Numerical)* $\alpha=e^{2\pi i/7}$. Find $\displaystyle\sum_{k=1}^{6}\alpha^k$, $\displaystyle\prod_{k=1}^6(2-\alpha^k)$.
 
 > [!TIP]
-> 🧭 **Strategy.** $8i = 8e^{i\pi/2}$; roots are $8^{1/3}e^{i(\pi/2 + 2\pi k)/3}$ for $k=0,1,2$.
+> 🧭 **Think first.** $1,\alpha,\dots,\alpha^6$ are the roots of $z^7-1=0$.
 
-**Steps.** $r^{1/3} = 2$; angles $\frac{\pi/2 + 2\pi k}{3} = 30°, 150°, 270°$.
+**Step 1.** All seven roots add up to $0$, so the sum without $1$ is $-1$.
 
-**✅ Answer.** $2\,\text{cis}\,30°,\ 2\,\text{cis}\,150°,\ 2\,\text{cis}\,270°$ (i.e. $\sqrt3 + i,\ -\sqrt3 + i,\ -2i$).
+**Step 2.** $\dfrac{z^7-1}{z-1}=(z-\alpha)\cdots(z-\alpha^6)$. Put $z=2$: $\dfrac{127}1$.
+
+**✅ Answer.** $-1$; $127$
+
+> [!WARNING]
+> **Trap.** Including the root $1$ in the product: that factor must be divided out.
+
+</details>
 
 ---
 
 <a id="a3"></a>
-### A3
+### A3 · Greatest modulus
 
-> ❓ **Question.** Prove/evaluate $1 + \omega^n + \omega^{2n}$ for $n$ a multiple of 3 vs not.
+![A3 Greatest modulus](./assets/cards/a3.webp)
+
+<details><summary>📝 Text version (copy / search)</summary>
+
+> ❓ **Question.** *(Numerical)* $\left|z-\dfrac4z\right|=2$. Find the greatest value of $|z|$.
 
 > [!TIP]
-> 🧭 **Strategy.** If $3 \mid n$, each term is 1; otherwise it's $1 + \omega + \omega^2$ (reindexed).
+> 🧭 **Think first.** Triangle inequality: $\bigl||z|-\tfrac4{|z|}\bigr|\le\left|z-\tfrac4z\right|$.
 
-**Steps.** $3 \mid n$: $1+1+1 = 3$. Else: $1 + \omega^n + \omega^{2n} = 0$.
+**Step 1.** With $r=|z|$: $r-\dfrac4r\le2\Rightarrow r^2-2r-4\le0$.
 
-**✅ Answer.** $3$ if $3 \mid n$, else $0$.
+**Step 2.** $r\le1+\sqrt5$.
+
+**Step 3.** Is it reached? $z=1+\sqrt5$ is real and $z-\frac4z=2$. Yes.
+
+**✅ Answer.** $1+\sqrt5$
+
+> [!WARNING]
+> **Trap.** Not checking whether the bound is really reached.
+
+</details>
 
 ---
 
 <a id="a4"></a>
-### A4
+### A4 · Statements about modulus one
 
-> ❓ **Question.** The vertices of an equilateral triangle on the Argand plane are $z_1, z_2, z_3$. Show $z_1^2 + z_2^2 + z_3^2 = z_1 z_2 + z_2 z_3 + z_3 z_1$.
+![A4 Statements about modulus one](./assets/cards/a4.webp)
+
+<details><summary>📝 Text version (copy / search)</summary>
+
+> ❓ **Question.** *(One or more correct)* $|z|=1$, $z\ne\pm1$. Which are true?<br>(A) $\dfrac1z=\bar z$<br>(B) $\dfrac{z-1}{z+1}$ is purely imaginary<br>(C) $z+\dfrac1z$ is real<br>(D) $z-\dfrac1z$ is real
 
 > [!TIP]
-> 🧭 **Strategy.** Equilateral ⇔ $z_1 + \omega z_2 + \omega^2 z_3 = 0$ (or its conjugate); expand.
+> 🧭 **Think first.** Everything follows from $z\bar z=1$.
 
-**Steps.** The equilateral condition is equivalent to $z_1^2+z_2^2+z_3^2 - (z_1z_2+z_2z_3+z_3z_1) = 0$ (a standard result).
+**Step 1.** **(A) true.** $z\bar z=|z|^2=1$.
 
-**✅ Answer.** $z_1^2 + z_2^2 + z_3^2 = z_1z_2 + z_2z_3 + z_3z_1$ (the equilateral-triangle identity).
+**Step 2.** **(B) true.** The conjugate is $\dfrac{1/z-1}{1/z+1}=\dfrac{1-z}{1+z}$: the negative.
+
+**Step 3.** **(C) true.** $z+\bar z=2\operatorname{Re}z$.
+
+**Step 4.** **(D) false.** $z-\bar z=2i\operatorname{Im}z\ne0$ is imaginary.
+
+**✅ Answer.** (A), (B), (C)
+
+> [!WARNING]
+> **Trap.** In (B) forgetting the geometry: an angle in a semicircle is $90^\circ$.
+
+</details>
 
 ---
 
 <a id="a5"></a>
-### A5
+### A5 · Angle condition
 
-> ❓ **Question.** If $|z - 2| = 3$, describe the locus and give its centre and radius.
+![A5 Angle condition](./assets/cards/a5.webp)
+
+<details><summary>📝 Text version (copy / search)</summary>
+
+> ❓ **Question.** *(Numerical)* Find the curve $\arg\left(\dfrac{z-2}{z+2}\right)=\dfrac\pi2$.
 
 > [!TIP]
-> 🧭 **Strategy.** $|z - z_0| = r$ is a circle.
+> 🧭 **Think first.** $\arg(z-2)-\arg(z+2)$ is the angle at $z$ under which the segment from $-2$ to $2$ is seen. But only on one side.
 
-**Steps.** Centre at $z_0 = 2$ (point $(2,0)$), radius $3$.
+**Step 1.** Angle $90^\circ$: circle with diameter from $-2$ to $2$.
 
-**✅ Answer.** A circle, centre $(2, 0)$, radius $3$.
+**Step 2.** Sign $+$: test $z=2i$: $\dfrac{2i-2}{2i+2}=i$, argument $+\dfrac\pi2$. Test $-2i$: $-\dfrac\pi2$.
+
+**✅ Answer.** The upper half of $|z|=2$, without $\pm2$
+
+> [!WARNING]
+> **Trap.** Giving the whole circle.
+
+</details>
 
 ---
 
 <a id="a6"></a>
-### A6
+### A6 · Cubic with omega
 
-> ❓ **Question.** Rotate the point $z = 1 + i$ by $90°$ about the origin.
+![A6 Cubic with omega](./assets/cards/a6.webp)
+
+<details><summary>📝 Text version (copy / search)</summary>
+
+> ❓ **Question.** *(Numerical)* Factorise $x^2+xy+y^2$ with $\omega$ and find the value of $a^2+b^2+c^2-ab-bc-ca$ for $a=7$, $b=5$, $c=2$ as $|a+b\omega+c\omega^2|^2$.
 
 > [!TIP]
-> 🧭 **Strategy.** Multiply by $e^{i90°} = i$.
+> 🧭 **Think first.** $(a+b\omega+c\omega^2)$ and $(a+b\omega^2+c\omega)$ are conjugates.
 
-**Steps.** $(1 + i)\cdot i = i + i^2 = -1 + i$.
+**Step 1.** $x^2+xy+y^2=(x-\omega y)(x-\omega^2y)$.
 
-**✅ Answer.** $-1 + i$.
+**Step 2.** $|a+b\omega+c\omega^2|^2=a^2+b^2+c^2-ab-bc-ca$.
+
+**Step 3.** $49+25+4-35-10-14$.
+
+**✅ Answer.** $19$
+
+> [!WARNING]
+> **Trap.** Writing $(x+\omega y)$: that gives $x^2-xy+y^2$.
+
+</details>
 
 ---
 
 <a id="a7"></a>
-### A7
+### A7 · Matching: curves
 
-> ❓ **Question.** Find the sum $1 + \omega + \omega^2 + \dots + \omega^{98}$ ($\omega$ a cube root of unity).
+![A7 Matching: curves](./assets/cards/a7.webp)
+
+<details><summary>📝 Text version (copy / search)</summary>
+
+> ❓ **Question.** *(Matching)* Match each condition with its curve.
+>
+> | Condition | Curve |
+> |---|---|
+> | (P) $\lvert z-1\rvert+\lvert z+1\rvert=4$ | (1) circle |
+> | (Q) $\lvert z-1\rvert=\lvert z+1\rvert$ | (2) ellipse |
+> | (R) $\lvert z-1\rvert=3\lvert z+1\rvert$ | (3) segment |
+> | (S) $\lvert z-1\rvert+\lvert z+1\rvert=2$ | (4) line |
 
 > [!TIP]
-> 🧭 **Strategy.** Group in threes ($1 + \omega + \omega^2 = 0$); count leftover terms.
+> 🧭 **Think first.** The points $1$ and $-1$ are $2$ apart. Compare with the sum of the distances.
 
-**Steps.** 99 terms = 33 complete groups of 3, each summing to 0.
+**Step 1.** P: sum $4>2$ → ellipse. S: sum $=2$ → only the segment between them.
 
-**✅ Answer.** $0$.
+**Step 2.** Q: equal distances → line. R: ratio not $1$ → circle.
+
+**✅ Answer.** P→2, Q→4, R→1, S→3
+
+> [!WARNING]
+> **Trap.** Calling S an ellipse. It is squeezed flat.
+
+</details>
 
 ---
 
 <a id="a8"></a>
-### A8
+### A8 · Two conditions
 
-> ❓ **Question.** If $z + \dfrac{1}{z} = 2\cos\theta$, find $z^n + \dfrac{1}{z^n}$.
+![A8 Two conditions](./assets/cards/a8.webp)
+
+<details><summary>📝 Text version (copy / search)</summary>
+
+> ❓ **Question.** *(Numerical)* Find all $z$ with $|z|=|z-2|$ and $|z-1|=2$.
 
 > [!TIP]
-> 🧭 **Strategy.** $z = e^{i\theta}$, so $z^n + z^{-n} = 2\cos n\theta$ (De Moivre).
+> 🧭 **Think first.** First condition: a line. Second: a circle.
 
-**Steps.** From $z + 1/z = 2\cos\theta$, $z = \cos\theta + i\sin\theta$; then $z^n + z^{-n} = 2\cos n\theta$.
+**Step 1.** Equal distance from $0$ and $2$: $x=1$.
 
-**✅ Answer.** $2\cos n\theta$.
+**Step 2.** $|iy|=2$: $y=\pm2$.
+
+**✅ Answer.** $1\pm2i$
+
+> [!WARNING]
+> **Trap.** Forgetting that a line can meet a circle twice.
+
+</details>
 
 ---
 
 <a id="a9"></a>
-### A9
+### A9 · An equation with modulus
 
-> ❓ **Question.** Find the locus of $z$ if $\arg\!\left(\dfrac{z - 1}{z + 1}\right) = \dfrac{\pi}{2}$.
+![A9 An equation with modulus](./assets/cards/a9.webp)
+
+<details><summary>📝 Text version (copy / search)</summary>
+
+> ❓ **Question.** *(Numerical)* Solve $z^2+|z|=0$.
 
 > [!TIP]
-> 🧭 **Strategy.** $\arg = \pi/2$ means the vector is purely imaginary → the two position vectors are perpendicular → a circle (semicircle) on diameter from $-1$ to $1$.
+> 🧭 **Think first.** $z^2=-|z|$ is a real number $\le0$. What does that say about $z$?
 
-**Steps.** The condition gives a circle with the segment from $z=1$ to $z=-1$ as a diameter (excluding the endpoints), i.e. $|z| = 1$ in the upper half.
+**Step 1.** $z$ must be purely imaginary or $0$: $z=iy$.
 
-**✅ Answer.** The arc of the unit circle $|z| = 1$ (with $\operatorname{Im} z > 0$).
+**Step 2.** $-y^2+|y|=0$: $|y|=0$ or $1$.
+
+**✅ Answer.** $0$, $i$, $-i$
+
+> [!WARNING]
+> **Trap.** Expecting two solutions as for a quadratic. The modulus changes the rules.
+
+</details>
 
 ---
 
 <a id="a10"></a>
-### A10
+### A10 · The nearest point
 
-> ❓ **Question.** Using De Moivre, express $\cos3\theta$ in terms of $\cos\theta$.
+![A10 The nearest point](./assets/cards/a10.webp)
+
+<details><summary>📝 Text version (copy / search)</summary>
+
+> ❓ **Question.** *(Numerical)* $|z-2-2i|\le1$. Find the greatest value of $|3iz+6|$.
 
 > [!TIP]
-> 🧭 **Strategy.** Expand $(\cos\theta + i\sin\theta)^3$ and compare real parts.
+> 🧭 **Think first.** Take out the factor of $z$ so that the bars show a distance.
 
-**Steps.** $(\cos\theta+i\sin\theta)^3 = \cos^3\theta + 3\cos^2\theta(i\sin\theta) + 3\cos\theta(i^2\sin^2\theta) + i^3\sin^3\theta$. Real part: $\cos^3\theta - 3\cos\theta\sin^2\theta = \cos^3\theta - 3\cos\theta(1-\cos^2\theta)$.
+**Step 1.** $|3iz+6|=3\left|z+\dfrac2i\right|=3|z-2i|$.
 
-**✅ Answer.** $\cos3\theta = 4\cos^3\theta - 3\cos\theta$.
+**Step 2.** The centre $2+2i$ is $2$ away from $2i$. Farthest point: $2+1=3$.
+
+**✅ Answer.** $9$
+
+> [!WARNING]
+> **Trap.** Writing $\dfrac2i=2i$. It is $-2i$.
+
+</details>
+
+---
+
+<a id="a11"></a>
+### A11 · Trigonometric sum
+
+![A11 Trigonometric sum](./assets/cards/a11.webp)
+
+<details><summary>📝 Text version (copy / search)</summary>
+
+> ❓ **Question.** *(Numerical)* Find $\cos\dfrac{2\pi}7+\cos\dfrac{4\pi}7+\cos\dfrac{6\pi}7$.
+
+> [!TIP]
+> 🧭 **Think first.** Real parts of the seventh roots of unity. They come in conjugate pairs.
+
+**Step 1.** $\sum_{k=1}^6\alpha^k=-1$.
+
+**Step 2.** $\alpha^k+\alpha^{7-k}=2\cos\dfrac{2\pi k}7$, so twice the sum is $-1$.
+
+**✅ Answer.** $-\dfrac12$
+
+> [!WARNING]
+> **Trap.** Looking for the single values. They are not nice, only the sum is.
+
+</details>
+
+---
+
+<a id="a12"></a>
+### A12 · Square on a side
+
+![A12 Square on a side](./assets/cards/a12.webp)
+
+<details><summary>📝 Text version (copy / search)</summary>
+
+> ❓ **Question.** *(Numerical)* $A=1+i$ and $B=4+2i$ are neighbouring corners of a square $ABCD$, corners taken anticlockwise. Find $C$ and $D$.
+
+> [!TIP]
+> 🧭 **Think first.** Turn the side $\overrightarrow{AB}$ by $+90^\circ$ to get $\overrightarrow{AD}$.
+
+**Step 1.** $B-A=3+i$, times $i$: $-1+3i$.
+
+**Step 2.** $D=A+(-1+3i)$, $C=B+(-1+3i)$.
+
+**✅ Answer.** $C=3+5i$, $D=4i$
+
+> [!WARNING]
+> **Trap.** Turning in the wrong direction: anticlockwise corners need $+i$.
+
+</details>
+
+---
+
+<a id="a13"></a>
+### A13 · Real or not
+
+![A13 Real or not](./assets/cards/a13.webp)
+
+<details><summary>📝 Text version (copy / search)</summary>
+
+> ❓ **Question.** *(Numerical)* For which complex $z$ with $|z|=1$ is $z^2+z+1$ real?
+
+> [!TIP]
+> 🧭 **Think first.** A number is real if it equals its conjugate. Here $\bar z=\dfrac1z$.
+
+**Step 1.** With $z=e^{i\theta}$ the imaginary part is $\sin2\theta+\sin\theta=\sin\theta(2\cos\theta+1)$.
+
+**Step 2.** $\sin\theta=0$: $z=\pm1$. $\cos\theta=-\dfrac12$: $z=\omega,\omega^2$.
+
+**✅ Answer.** $1,-1,\omega,\omega^2$
+
+> [!WARNING]
+> **Trap.** Dividing by $\sin\theta$ and losing $\pm1$.
+
+</details>
+
+---
+
+<a id="a14"></a>
+### A14 · Sum of a series with i
+
+![A14 Sum of a series with i](./assets/cards/a14.webp)
+
+<details><summary>📝 Text version (copy / search)</summary>
+
+> ❓ **Question.** *(Numerical)* Find $S=i+2i^2+3i^3+\dots+100i^{100}$.
+
+> [!TIP]
+> 🧭 **Think first.** Group four neighbours together.
+
+**Step 1.** $(4k+1)i-(4k+2)-(4k+3)i+(4k+4)=2-2i$.
+
+**Step 2.** There are $25$ groups.
+
+**✅ Answer.** $50-50i$
+
+> [!WARNING]
+> **Trap.** Using 'four powers give $0$'. The factors in front are different.
+
+</details>
+
+---
+
+<a id="a15"></a>
+### A15 · Smallest argument
+
+![A15 Smallest argument](./assets/cards/a15.webp)
+
+<details><summary>📝 Text version (copy / search)</summary>
+
+> ❓ **Question.** *(Numerical)* $|z-5i|\le3$. Which $z$ has the smallest argument? The figure shows the disc. *(See the figure on the card.)*
+
+> [!TIP]
+> 🧭 **Think first.** The ray from the origin with the smallest angle just touches the circle.
+
+**Step 1.** Tangent length $\sqrt{25-9}=4$.
+
+**Step 2.** Angle between tangent and imaginary axis: $\sin\phi=\dfrac35$.
+
+**Step 3.** Argument $\theta=90^\circ-\phi$: $\cos\theta=\dfrac35$, $\sin\theta=\dfrac45$. So $z=4\left(\dfrac35+\dfrac45i\right)$.
+
+**✅ Answer.** $z=\dfrac{12}5+\dfrac{16}5i$
+
+> [!WARNING]
+> **Trap.** Taking the rightmost point $3+5i$. Its ray does not touch, it cuts the disc.
+
+</details>
 
 ---
 
@@ -479,7 +1087,7 @@ Related: [Concepts](./01-concepts.md) · [Practice Range](./03-practice.md) · [
 > with its difficulty and sub-topic (algebra / polar / De Moivre / roots of unity / geometry).
 
 > [!NOTE]
-> _No questions added yet._ Drop a problem in `notes/scans/` (photo) or paste the text, and it will
+> _No questions added yet._ Drop a problem in `notes/my-pages/` (photo) or paste the text, and it will
 > be solved and logged here with the date.
 
 <!--
@@ -499,4 +1107,4 @@ TEMPLATE for each entry — copy below when adding one:
 
 ---
 
-**Next:** [Practice Range →](./03-practice.md) · [Formula Recap →](./05-formula-recap.md)
+**Next:** [Practice Range →](./03-practice.md) · [Formula Sheet →](./05-formula-recap.md)

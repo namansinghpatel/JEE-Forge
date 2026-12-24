@@ -7,13 +7,13 @@ by copying [`/templates/TOPIC_TEMPLATE/`](../../templates/TOPIC_TEMPLATE/).
 | # | Chapter | Status |
 |---|---|---|
 | 01 | [Sets, Relations & Functions](./01-sets-relations-functions/) | ✅ built · ⭐ new standard |
-| 02 | Complex Numbers & Quadratic Equations — [*Complex Numbers*](./02-complex-numbers/) + [*Quadratic Equations*](./02-quadratic-equations/) | ✅ built (both halves) |
-| 03 | [Sequences & Series](./03-sequences-series/) | ✅ built |
+| 02 | Complex Numbers & Quadratic Equations — [*Complex Numbers*](./02-complex-numbers/) + [*Quadratic Equations*](./02-quadratic-equations/) | ✅ built · ⭐ new standard (both halves) |
+| 03 | [Sequences & Series](./03-sequences-series/) | ✅ built · ⭐ new standard |
 | 04 | Permutations & Combinations | ⬜ planned |
 | 05 | Binomial Theorem | ⬜ planned |
-| 06 | [Straight Lines](./06-straight-lines/) | ✅ built |
-| 07 | [Conic Sections](./07-conic-sections/) | ✅ built |
-| 08 | [Trigonometry](./08-trigonometry/) | ✅ built |
+| 06 | [Straight Lines](./06-straight-lines/) | ✅ built · ⭐ new standard |
+| 07 | [Conic Sections](./07-conic-sections/) | ✅ built · ⭐ new standard |
+| 08 | [Trigonometry](./08-trigonometry/) | ✅ built · ⭐ new standard |
 | 09 | Limits (introduction) | ⬜ planned |
 | 10 | Statistics & Probability (basics) | ⬜ planned |
 
@@ -34,60 +34,48 @@ astronomers use sets and functions) · one-page printable formula sheet. Answers
 handwritten-style colour cards with a text version under each card, plus printable PDFs in `assets/`. The graph poster and the old
 formula sheet are linked from `notes/README.md` (Google Drive). Own handwritten pages go in `notes/my-pages/`.
 
-### 02 — Complex Numbers ✅
-Covers **the imaginary unit & algebra, conjugate/modulus, Argand plane & polar form, De Moivre's theorem,
-cube & nth roots of unity, and the geometry of complex numbers**. Concepts (10 sections: 7 core + a
-3-section Advanced cluster — nth roots of unity, rotation & loci, modulus–argument identities & the triangle
-inequality; LaTeX + 2 SVGs: concept map, Argand plane) · 35 solved numericals (10/15/10, with strategy
-steps) · 35 practice problems (approach-hints + collapsible solutions) · deep-dive · formula recap · notes
-entry point (`notes/notes.md`) · "JEE Questions by Me" log. Google Drive source material filed in
-`notes/scans/`: the formula sheet (rendered PNG + vector PDF, shared with quadratics).
+### 02 — Complex Numbers ✅ (reworked 2026-12-24, new standard)
+Same standard as the reworked Physics and Chemistry chapters. Concepts (15 sections: 10 core + 4 Advanced + a **Go deeper** map:
+from the number i to nth roots of unity, rotation, loci and greatest/least modulus) · **45 solved** (15/15/15) · **45 practice** (15/15/15, hints + solutions) ·
+deep dive (10 sections, including how astronomers use this chapter) · one-page printable formula sheet. Answers were checked with
+a program. All shown as handwritten-style colour cards with a text version under each card, plus printable PDFs in `assets/`. Source
+notes are linked from `notes/README.md` (Google Drive). Own handwritten pages go in `notes/my-pages/`.
 
-### 02 — Quadratic Equations ✅
-Concepts (8 sections, LaTeX + 3 SVGs: concept map, discriminant cases, parabola) ·
-35 solved numericals (10/15/10, with strategy steps) · 35 practice problems
-(approach-hints + collapsible solutions) · deep-dive (root-location toolkit, range method) ·
-formula recap · notes entry point (`notes/notes.md`) · "JEE Questions by Me" log.
+### 02 — Quadratic Equations ✅ (reworked 2026-12-24, new standard)
+Same standard as the reworked Physics and Chemistry chapters. Concepts (15 sections: 10 core + 4 Advanced + a **Go deeper** map:
+from solving to location of roots, common roots, range of quotients and cubic relations) · **45 solved** (15/15/15) · **45 practice** (15/15/15, hints + solutions) ·
+deep dive (10 sections, including how astronomers use this chapter) · one-page printable formula sheet. Answers were checked with
+a program. All shown as handwritten-style colour cards with a text version under each card, plus printable PDFs in `assets/`. Source
+notes are linked from `notes/README.md` (Google Drive). Own handwritten pages go in `notes/my-pages/`.
 
-### 03 — Sequences & Series ✅
-Covers **AP, GP, infinite GP, the three means (AM/GM/HM), HP, and special-power sums**. Concepts (10 sections:
-7 core + a 3-section Advanced cluster — AGP & the multiply-by-$r$ method, telescoping / method of differences,
-the Vₙ method & summation techniques; LaTeX + 1 SVG concept map) · 35 solved numericals (10/15/10, with strategy
-steps) · 35 practice problems (approach-hints + collapsible solutions) · deep-dive (a_n from S_n, AGP engine,
-telescoping, Vₙ, AM–GM optimisation, power-series sums, ratio-of-sums shortcut) · formula recap · notes entry
-point (`notes/notes.md`) · "JEE Questions by Me" log. Google Drive source material filed in `notes/scans/`: the
-formula sheet (rendered PNG + vector PDF). _No scanned notes PDF — Maths Notes folders are empty for Class 11._
+### 03 — Sequences & Series ✅ (reworked 2026-12-24, new standard)
+Same standard as the reworked Physics and Chemistry chapters. Concepts (14 sections: 9 core + 4 Advanced + a **Go deeper** map:
+from AP and GP to AGP, method of differences, telescoping and greatest/least values) · **45 solved** (15/15/15) · **45 practice** (15/15/15, hints + solutions) ·
+deep dive (10 sections, including how astronomers use this chapter) · one-page printable formula sheet. Answers were checked with
+a program. All shown as handwritten-style colour cards with a text version under each card, plus printable PDFs in `assets/`. Source
+notes are linked from `notes/README.md` (Google Drive). Own handwritten pages go in `notes/my-pages/`.
 
-### 06 — Straight Lines ✅
-Covers **slope & angle, the five forms of a line, general form, perpendicular distance & distance between
-parallels, collinearity/area, foot & image of a point, and the family of lines**. Concepts (10 sections: 7 core
-+ a 3-section Advanced cluster — angle bisectors, concurrency & the locus method, pair of straight lines
-$ax^2+2hxy+by^2=0$; LaTeX + 1 SVG concept map) · 35 solved numericals (10/15/10, with strategy steps) · 35
-practice problems (approach-hints + collapsible solutions) · deep-dive (family trick, one-ratio foot/image,
-bisector sign rule, pair of lines, translation of axes, triangle centres & Euler line, locus method) · formula
-recap · notes entry point (`notes/notes.md`) · "JEE Questions by Me" log. Google Drive source material filed in
-`notes/scans/`: the formula sheet (rendered PNG + vector PDF). _No scanned notes PDF — Maths Notes folders are
-empty for Class 11._
+### 06 — Straight Lines ✅ (reworked 2026-12-24, new standard)
+Same standard as the reworked Physics and Chemistry chapters. Concepts (14 sections: 9 core + 4 Advanced + a **Go deeper** map:
+from distance and slope to families, bisectors, reflection, triangle centres, pair of lines and locus) · **45 solved** (15/15/15) · **45 practice** (15/15/15, hints + solutions) ·
+deep dive (10 sections, including how astronomers use this chapter) · one-page printable formula sheet. Answers were checked with
+a program. All shown as handwritten-style colour cards with a text version under each card, plus printable PDFs in `assets/`. Source
+notes are linked from `notes/README.md` (Google Drive). Own handwritten pages go in `notes/my-pages/`.
 
-### 08 — Trigonometric Functions ✅
-Covers **angles & radians, the six ratios & ASTC, Pythagorean identities, allied angles & periodicity,
-compound-angle formulae, multiple/sub-multiple angles, and sum↔product**. Concepts (10 sections: 7 core + a
-3-section Advanced cluster — general solutions of trig equations, the $R$-form range of $a\cos\theta+b\sin\theta$
-& conditional identities, inverse-ratio awareness & the sine/cosine laws; LaTeX + 1 SVG concept map) · 35 solved
-numericals (10/15/10, with strategy steps) · 35 practice problems (approach-hints + collapsible solutions) ·
-deep-dive (identity-proving discipline, R-form, equation pipeline, Weierstrass t-sub, conditional identities,
-trig series, power-reduction for integration) · formula recap · notes entry point (`notes/notes.md`) · "JEE
-Questions by Me" log. Google Drive source material filed in `notes/scans/`: the formula sheet (rendered PNG +
-vector PDF). _No scanned notes PDF — Maths Notes folders are empty for Class 11._
+### 08 — Trigonometric Functions ✅ (reworked 2026-12-24, new standard)
+Same standard as the reworked Physics and Chemistry chapters. Concepts (15 sections: 10 core + 4 Advanced + a **Go deeper** map:
+from angles and the unit circle to equations, then triangle laws, heights and distances, conditional identities and extreme values) · **45 solved** (15/15/15) · **45 practice** (15/15/15, hints + solutions) ·
+deep dive (9 sections, including how astronomers use this chapter) · one-page printable formula sheet. Answers were checked with
+a program. All shown as handwritten-style colour cards with a text version under each card, plus printable PDFs in `assets/`. Source
+notes are linked from `notes/README.md` (Google Drive). Own handwritten pages go in `notes/my-pages/`.
 
-### 07 — Conic Sections ✅
-Concepts (7 sections covering all four conics — circle, parabola, ellipse, hyperbola —
-with the focus–directrix / eccentricity unifying idea; LaTeX + 5 SVGs: concept map + one per conic) ·
-35 solved numericals (10/15/10, across all four conics, with strategy steps) ·
-35 practice problems (approach-hints + collapsible solutions) ·
-deep-dive (parametric forms, the "T = 0" tangent rule, focal chords, tangency conditions,
-director circle, completing the square) · formula recap · notes entry point (`notes/notes.md`) ·
-"JEE Questions by Me" log.
+### 07 — Conic Sections ✅ (reworked 2026-12-24, new standard)
+Same standard as the reworked Physics and Chemistry chapters. Concepts (15 sections: 10 core + 4 Advanced + a **Go deeper** map:
+the four conics with focus, tangents and parametric points, then T = S₁, families of circles, focal chords, normals and the rectangular hyperbola) · **45 solved** (15/15/15) · **45 practice** (15/15/15, hints + solutions) ·
+deep dive (9 sections, including how astronomers use this chapter) · one-page printable formula sheet. Answers were checked with
+a program. All shown as handwritten-style colour cards with a text version under each card, plus printable PDFs in `assets/`. Source
+notes are linked from `notes/README.md` (Google Drive). Own handwritten pages go in `notes/my-pages/`.
+
 
 ---
 

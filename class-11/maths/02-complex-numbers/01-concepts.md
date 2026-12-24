@@ -1,236 +1,411 @@
 # Complex Numbers — Concepts
 
-> **Class 11 · Mathematics · Chapter 2** — Complex Numbers (the *Complex Numbers* half of "Complex Numbers & Quadratic Equations")
-> **Prerequisites:** real-number algebra, [Quadratic Equations](../02-quadratic-equations/01-concepts.md), basic trigonometry (for polar form), coordinate geometry
-> **JEE weightage:** High — modulus/argument, De Moivre's theorem, cube roots of unity and the geometry of complex numbers appear every year in Main and feed into vectors, conics and trigonometry in Advanced.
+> **Class 11 · Maths · Chapter 2** — the number $i$, plane, modulus, argument, De Moivre, cube roots of unity, rotation, loci
+> **Prerequisites:** roots of a quadratic equation, sine and cosine, distance between two points
+> **JEE weightage:** High: two or three questions a year in JEE Main, and a favourite of JEE Advanced (loci, rotation, roots of unity).
 
-<!-- RENDERING: inside math use \cdot (not ·), \to (not →), i for the imaginary unit, \bar z for conjugate, |z| for modulus, \arg z. Concept map is an SVG. -->
-
----
+> 🖨️ **Print it in colour:** [concepts.pdf](./assets/concepts.pdf)
 
 ## 📑 Index
 
-1. [The imaginary unit and complex numbers](#1-imaginary-unit)
-2. [Algebra of complex numbers](#2-algebra)
-3. [Conjugate and modulus](#3-conjugate-modulus)
-4. [Argand plane and polar form](#4-polar)
-5. [De Moivre's theorem](#5-de-moivre)
-6. [Cube roots of unity](#6-cube-roots)
-7. [Complex roots of quadratics](#7-quadratic-roots)
+1. [The number i](#1-the-number-i)
+2. [Calculating with complex numbers](#2-calculating-with-complex-num)
+3. [Conjugate and modulus](#3-conjugate-and-modulus)
+4. [The plane](#4-the-plane)
+5. [The argument](#5-the-argument)
+6. [Polar form and Euler form](#6-polar-form-and-euler-form)
+7. [De Moivre's theorem](#7-de-moivre-s-theorem)
+8. [Square roots](#8-square-roots)
+9. [Cube roots of unity](#9-cube-roots-of-unity)
+10. [Quadratic equations with complex roots](#10-quadratic-equations-with-com)
 
 **Advanced (JEE Main & Advanced depth):**
 
-8. [nth roots of unity and their properties](#8-nth-roots)
-9. [Geometry of complex numbers: rotation and loci](#9-geometry)
-10. [Modulus–argument identities and the triangle inequality](#10-identities)
+11. [nth roots of unity](#11-nth-roots-of-unity)
+12. [Multiplying is turning](#12-multiplying-is-turning)
+13. [Curves from conditions](#13-curves-from-conditions)
+14. [Greatest and least modulus](#14-greatest-and-least-modulus)
+15. [🔭 Go deeper: which problem trains which idea](#15-go-deeper-which-problem-trai)
 
-Related: [Solved Numericals](./02-solved-numericals.md) · [Practice Range](./03-practice.md) · [Deep Dive](./04-deep-dive.md) · [Formula Recap](./05-formula-recap.md)
+Related: [Solved Numericals](./02-solved-numericals.md) · [Practice Range](./03-practice.md) · [Deep Dive](./04-deep-dive.md) · [Formula Sheet](./05-formula-recap.md)
 
 ---
 
 ## 🗺️ Concept map
 
-![Complex Numbers concept map](./assets/concept-map.svg)
+![Complex Numbers concept map](./assets/cards/c0.webp)
 
 ---
 
-<a id="1-imaginary-unit"></a>
-## 1. The imaginary unit and complex numbers
+<a id="1-the-number-i"></a>
+## 1. The number i
 
-The equation $x^2 = -1$ has no real solution, so we define the **imaginary unit**:
-$$i = \sqrt{-1}, \qquad i^2 = -1$$
+![1. The number i](./assets/cards/c1.webp)
 
-A **complex number** is $z = a + ib$ where $a, b \in \mathbb{R}$:
-- $a = \operatorname{Re}(z)$ (real part), $b = \operatorname{Im}(z)$ (imaginary part).
-- **Purely real** if $b = 0$; **purely imaginary** if $a = 0$.
+<details><summary>📝 Text version (copy / search, clickable links)</summary>
 
-**Powers of $i$ cycle** with period 4:
-$$i^1 = i,\quad i^2 = -1,\quad i^3 = -i,\quad i^4 = 1,\quad i^{4k+r} = i^r$$
+There is no real number with $x^2=-1$. So we invent one and call it $i$:
+$$\boxed{i^2=-1}$$
 
-> [!WARNING]
-> The rule $\sqrt{a}\cdot\sqrt{b} = \sqrt{ab}$ **fails** for negative numbers: $\sqrt{-2}\cdot\sqrt{-3} \ne
-> \sqrt{6}$. Always convert to $i$ first: $\sqrt{-2} = i\sqrt2$, $\sqrt{-3} = i\sqrt3$, so the product is
-> $i^2\sqrt6 = -\sqrt6$. This is a classic trap.
+A **complex number** is $z=a+ib$ with real $a$ and $b$. $a=\operatorname{Re}z$ is the real part, $b=\operatorname{Im}z$ the imaginary part. The imaginary part is the **real** number $b$, without the $i$.
 
----
+| $i^1$ | $i^2$ | $i^3$ | $i^4$ | $i^5$ |
+|---|---|---|---|---|
+| $i$ | $-1$ | $-i$ | $1$ | $i$ |
 
-<a id="2-algebra"></a>
-## 2. Algebra of complex numbers
-
-With $z_1 = a + ib$ and $z_2 = c + id$:
-
-| Operation | Result |
-|---|---|
-| Addition | $(a+c) + i(b+d)$ |
-| Subtraction | $(a-c) + i(b-d)$ |
-| Multiplication | $(ac - bd) + i(ad + bc)$ |
-| Division | multiply by the conjugate: $\dfrac{z_1}{z_2} = \dfrac{z_1 \bar{z_2}}{|z_2|^2}$ |
-
-Two complex numbers are **equal** iff both real and imaginary parts match.
+The powers repeat after $4$ steps. Divide the exponent by $4$ and look only at the remainder.
 
 > [!TIP]
-> To divide, **multiply numerator and denominator by the conjugate of the denominator** — this makes the
-> denominator real ($z\bar z = |z|^2$). Equate real and imaginary parts to solve equations; "compare parts"
-> is the workhorse technique of the whole chapter.
+> Four powers in a row always add up to $0$.
+
+> [!WARNING]
+> $\sqrt{-4}\cdot\sqrt{-9}$ is not $\sqrt{36}$. First write $2i\cdot3i=-6$. The rule $\sqrt a\sqrt b=\sqrt{ab}$ fails if both numbers are negative.
+
+</details>
 
 ---
 
-<a id="3-conjugate-modulus"></a>
+<a id="2-calculating-with-complex-num"></a>
+## 2. Calculating with complex numbers
+
+![2. Calculating with complex numbers](./assets/cards/c2.webp)
+
+<details><summary>📝 Text version (copy / search, clickable links)</summary>
+
+Calculate as with $a+bx$ and replace $i^2$ by $-1$.
+
+| | $z=a+ib$, $w=c+id$ |
+|---|---|
+| add | $(a+c)+i(b+d)$ |
+| multiply | $(ac-bd)+i(ad+bc)$ |
+| divide | multiply top and bottom by the conjugate $c-id$ |
+
+**Equal** means: real parts equal **and** imaginary parts equal. One complex equation gives two real equations.
+
+> [!WARNING]
+> There is no "larger" or "smaller" for complex numbers. $3+i>2$ has no meaning. Only moduli can be compared.
+
+</details>
+
+---
+
+<a id="3-conjugate-and-modulus"></a>
 ## 3. Conjugate and modulus
 
-For $z = a + ib$:
-- **Conjugate:** $\bar z = a - ib$ (reflect in the real axis).
-- **Modulus:** $|z| = \sqrt{a^2 + b^2}$ (distance from the origin).
+![3. Conjugate and modulus](./assets/cards/c3.webp)
 
-**Key properties:**
-$$z\bar z = |z|^2, \quad \overline{z_1 z_2} = \bar z_1 \bar z_2, \quad \overline{z_1 + z_2} = \bar z_1 + \bar z_2$$
-$$|z_1 z_2| = |z_1||z_2|, \quad \left|\frac{z_1}{z_2}\right| = \frac{|z_1|}{|z_2|}, \quad |\bar z| = |z|$$
-$$\operatorname{Re}(z) = \frac{z + \bar z}{2}, \qquad \operatorname{Im}(z) = \frac{z - \bar z}{2i}$$
+<details><summary>📝 Text version (copy / search, clickable links)</summary>
 
-> [!IMPORTANT]
-> $z\bar z = |z|^2$ is used constantly (it rationalises denominators and proves identities). A number is
-> **real** iff $z = \bar z$, and **purely imaginary** iff $z = -\bar z$ (with $z \ne 0$) — handy tests.
+**Conjugate:** $\bar z=a-ib$. **Modulus:** $|z|=\sqrt{a^2+b^2}$.
+$$\boxed{z\bar z=|z|^2}$$
 
----
+- $z+\bar z=2\operatorname{Re}z$ and $z-\bar z=2i\operatorname{Im}z$
+- $\overline{z+w}=\bar z+\bar w$, $\overline{zw}=\bar z\bar w$
+- $|zw|=|z||w|$, $\left|\dfrac zw\right|=\dfrac{|z|}{|w|}$, $|z^n|=|z|^n$
+- $\dfrac1z=\dfrac{\bar z}{|z|^2}$. For $|z|=1$: $\dfrac1z=\bar z$.
 
-<a id="4-polar"></a>
-## 4. Argand plane and polar form
-
-A complex number $z = a + ib$ is the point $(a, b)$ on the **Argand plane**. In polar coordinates:
-$$z = r(\cos\theta + i\sin\theta), \qquad r = |z| = \sqrt{a^2+b^2}, \quad \theta = \arg z = \tan^{-1}\!\frac{b}{a}$$
-
-![Argand plane: modulus and argument](./assets/argand.svg)
-
-- **Argument** $\theta$ is the angle from the positive real axis (choose the correct quadrant!). The **principal argument** lies in $(-\pi, \pi]$.
-- Shorthand: $z = r\,\text{cis}\,\theta = re^{i\theta}$ (Euler form).
-
-**Multiplication/division in polar form** (moduli multiply/divide, arguments add/subtract):
-$$z_1 z_2 = r_1 r_2\,[\cos(\theta_1+\theta_2) + i\sin(\theta_1+\theta_2)], \qquad \frac{z_1}{z_2} = \frac{r_1}{r_2}[\cos(\theta_1-\theta_2) + i\sin(\theta_1-\theta_2)]$$
+| $z$ is | Test |
+|---|---|
+| real | $\bar z=z$ |
+| purely imaginary | $\bar z=-z$ and $z\ne0$ |
 
 > [!WARNING]
-> When finding the argument, **use the quadrant of $(a, b)$**, not just $\tan^{-1}(b/a)$ — the calculator
-> value needs adjusting by $\pm\pi$ in the 2nd/3rd quadrants. Multiplying by a complex number of modulus 1
-> is a pure **rotation** (Section 9).
+> $|z+w|$ is in general **not** $|z|+|w|$.
+
+</details>
 
 ---
 
-<a id="5-de-moivre"></a>
-## 5. De Moivre's theorem
+<a id="4-the-plane"></a>
+## 4. The plane
 
-For any integer $n$:
-$$\boxed{(\cos\theta + i\sin\theta)^n = \cos n\theta + i\sin n\theta}$$
+![4. The plane](./assets/cards/c4.webp)
 
-Equivalently $(re^{i\theta})^n = r^n e^{in\theta}$ — raise the modulus to the power and multiply the argument.
+<details><summary>📝 Text version (copy / search, clickable links)</summary>
 
-> [!TIP]
-> De Moivre's theorem turns powers and roots of complex numbers into simple angle arithmetic. It's the key
-> to finding $n$-th roots (Section 8) and to deriving multiple-angle trig identities (expand
-> $(\cos\theta + i\sin\theta)^n$ and compare real/imaginary parts).
+Every complex number is a **point** $(a,b)$ and at the same time an **arrow** from the origin.
 
----
+- $|z|$ is the length of the arrow.
+- $\bar z$ is the mirror image in the real axis. $-z$ is the opposite point.
+- $z+w$: put the arrows one after the other (parallelogram).
 
-<a id="6-cube-roots"></a>
-## 6. Cube roots of unity
-
-The three cube roots of 1 solve $z^3 = 1$:
-$$1, \quad \omega = \frac{-1 + i\sqrt3}{2}, \quad \omega^2 = \frac{-1 - i\sqrt3}{2}$$
-
-**Key properties:**
-$$1 + \omega + \omega^2 = 0, \qquad \omega^3 = 1, \qquad \bar\omega = \omega^2$$
+$$\boxed{|z-w|=\text{distance between } z \text{ and } w}$$
 
 > [!IMPORTANT]
-> The identity $1 + \omega + \omega^2 = 0$ (and $\omega^3 = 1$) is one of the most-used results in JEE
-> algebra — it collapses sums, factorises $a^3 + b^3 + c^3 - 3abc = (a+b+c)(a+\omega b+\omega^2 c)(a+\omega^2 b+\omega c)$,
-> and simplifies powers (reduce the exponent mod 3). The three roots form an **equilateral triangle** on the unit circle.
+> Read $|z-2i|$ as "distance from $z$ to $2i$" and $|z+3|$ as "distance from $z$ to $-3$". This one habit solves half of the chapter.
+
+</details>
 
 ---
 
-<a id="7-quadratic-roots"></a>
-## 7. Complex roots of quadratics
+<a id="5-the-argument"></a>
+## 5. The argument
 
-A real quadratic $ax^2 + bx + c = 0$ with **negative discriminant** ($b^2 - 4ac < 0$) has two **complex
-conjugate** roots:
-$$x = \frac{-b \pm i\sqrt{4ac - b^2}}{2a}$$
+![5. The argument](./assets/cards/c5.webp)
 
-- For a quadratic with **real coefficients**, complex roots always occur in **conjugate pairs**.
-- Sum of roots $= -b/a$, product $= c/a$ (Vieta's relations hold over $\mathbb{C}$ too).
+<details><summary>📝 Text version (copy / search, clickable links)</summary>
 
-> [!NOTE]
-> This closes the loop with [Quadratic Equations](../02-quadratic-equations/01-concepts.md): the "no real
-> roots" case ($D < 0$) now has a full solution in $\mathbb{C}$. Over the complex numbers, **every**
-> degree-$n$ polynomial has exactly $n$ roots (Fundamental Theorem of Algebra).
+The **argument** is the angle of the arrow with the positive real axis. The **principal** argument lies in $(-\pi,\pi]$.
 
----
+Let $\alpha$ be the acute angle with $\tan\alpha=\left|\dfrac ba\right|$.
 
-<!-- ===== ADVANCED CLUSTER (required on every chapter) ===== -->
+| Quadrant | $\arg z$ | Example |
+|---|---|---|
+| I | $\alpha$ | $1+i$: $\frac\pi4$ |
+| II | $\pi-\alpha$ | $-1+i$: $\frac{3\pi}4$ |
+| III | $-\pi+\alpha$ | $-1-i$: $-\frac{3\pi}4$ |
+| IV | $-\alpha$ | $1-i$: $-\frac\pi4$ |
 
-<a id="8-nth-roots"></a>
-## 8. nth roots of unity and their properties
+$\arg(zw)=\arg z+\arg w$ and $\arg\dfrac zw=\arg z-\arg w$. If the result leaves $(-\pi,\pi]$, add or subtract $2\pi$.
 
-The $n$-th roots of unity solve $z^n = 1$:
-$$z_k = \cos\frac{2\pi k}{n} + i\sin\frac{2\pi k}{n} = e^{2\pi i k/n}, \qquad k = 0, 1, \dots, n-1$$
+> [!WARNING]
+> $\tan^{-1}\dfrac ba$ alone is right only for $a>0$. Draw the point first. The number $0$ has no argument.
 
-If $\alpha = e^{2\pi i/n}$ (the primitive root), the roots are $1, \alpha, \alpha^2, \dots, \alpha^{n-1}$.
-
-**Properties:**
-- They form a **regular $n$-gon** on the unit circle.
-- **Sum $= 0$** (for $n \ge 2$): $1 + \alpha + \alpha^2 + \dots + \alpha^{n-1} = 0$.
-- **Product $= (-1)^{n-1}$**.
-
-> [!IMPORTANT]
-> The general $n$-th roots of any complex number $z = re^{i\theta}$ are $r^{1/n}e^{i(\theta + 2\pi k)/n}$ for
-> $k = 0,\dots,n-1$ — $n$ points equally spaced ($2\pi/n$ apart) on a circle of radius $r^{1/n}$. The
-> "sum of all $n$-th roots of unity is zero" is a frequent shortcut in summation problems.
+</details>
 
 ---
 
-<a id="9-geometry"></a>
-## 9. Geometry of complex numbers: rotation and loci
+<a id="6-polar-form-and-euler-form"></a>
+## 6. Polar form and Euler form
 
-Complex numbers **are** points/vectors, so geometry becomes algebra:
-- $|z_1 - z_2|$ = distance between the points.
-- **Rotation theorem:** to rotate the point $z$ about the origin by angle $\theta$, multiply by $e^{i\theta}$. To rotate $z$ about a point $z_0$: $z' = z_0 + (z - z_0)e^{i\theta}$.
+![6. Polar form and Euler form](./assets/cards/c6.webp)
 
-**Standard loci:**
+<details><summary>📝 Text version (copy / search, clickable links)</summary>
 
-| Equation | Locus |
+$$\boxed{z=r(\cos\theta+i\sin\theta)=re^{i\theta}}$$
+
+| | Best form |
 |---|---|
-| $\|z - z_0\| = r$ | circle, centre $z_0$, radius $r$ |
-| $\|z - z_1\| = \|z - z_2\|$ | perpendicular bisector of $z_1 z_2$ |
-| $\|z - z_1\| + \|z - z_2\| = k$ | ellipse (foci $z_1, z_2$) |
-| $\arg\!\left(\dfrac{z - z_1}{z - z_2}\right) = \alpha$ | arc of a circle |
+| adding, subtracting | $a+ib$ |
+| multiplying, dividing, powers, roots | $re^{i\theta}$ |
+
+$$z_1z_2=r_1r_2\thinspace e^{i(\theta_1+\theta_2)},\qquad \frac{z_1}{z_2}=\frac{r_1}{r_2}\thinspace e^{i(\theta_1-\theta_2)}$$
+
+**Lengths multiply, angles add.**
 
 > [!TIP]
-> The **rotation formula** $\dfrac{z_3 - z_2}{z_1 - z_2} = \dfrac{|z_3 - z_2|}{|z_1 - z_2|}e^{i\theta}$ (angle
-> at vertex $z_2$) handles almost every "complex numbers as geometry" problem — equilateral triangles,
-> squares, perpendicularity. Translating $|...|$ and $\arg(...)$ conditions into shapes is the core Advanced skill.
+> Know these by heart: $e^{i\pi}=-1$, $e^{i\pi/2}=i$, $1+i=\sqrt2\thinspace e^{i\pi/4}$, $\sqrt3+i=2e^{i\pi/6}$, $1+i\sqrt3=2e^{i\pi/3}$.
+
+</details>
 
 ---
 
-<a id="10-identities"></a>
-## 10. Modulus–argument identities and the triangle inequality
+<a id="7-de-moivre-s-theorem"></a>
+## 7. De Moivre's theorem
 
-$$|z_1 + z_2|^2 = |z_1|^2 + |z_2|^2 + 2\operatorname{Re}(z_1 \bar z_2)$$
-$$|z_1 + z_2|^2 + |z_1 - z_2|^2 = 2(|z_1|^2 + |z_2|^2) \quad(\text{parallelogram law})$$
+![7. De Moivre's theorem](./assets/cards/c7.webp)
 
-**Triangle inequality:**
-$$\big||z_1| - |z_2|\big| \le |z_1 + z_2| \le |z_1| + |z_2|$$
+<details><summary>📝 Text version (copy / search, clickable links)</summary>
 
-**Argument rules:** $\arg(z_1 z_2) = \arg z_1 + \arg z_2$, $\arg(z_1/z_2) = \arg z_1 - \arg z_2$ (modulo $2\pi$).
+$$\boxed{(\cos\theta+i\sin\theta)^n=\cos n\theta+i\sin n\theta}$$
+
+This is just "multiply $n$ times: the angle adds up $n$ times". It holds for every integer $n$.
+
+**What it is good for:**
+
+- large powers: $(1+i)^{20}=(\sqrt2)^{20}e^{5\pi i}=-1024$
+- formulas for $\cos n\theta$ and $\sin n\theta$: expand, then compare real and imaginary parts
+- for $z=e^{i\theta}$: $z^n+\dfrac1{z^n}=2\cos n\theta$ and $z^n-\dfrac1{z^n}=2i\sin n\theta$
+
+> [!WARNING]
+> It works only for $\cos\theta+i\sin\theta$. For $\sin\theta+i\cos\theta$ write $\cos(90^\circ-\theta)+i\sin(90^\circ-\theta)$ first.
+
+</details>
+
+---
+
+<a id="8-square-roots"></a>
+## 8. Square roots
+
+![8. Square roots](./assets/cards/c8.webp)
+
+<details><summary>📝 Text version (copy / search, clickable links)</summary>
+
+To find $\sqrt{a+ib}$ put it equal to $x+iy$ and square:
+
+- $x^2-y^2=a$
+- $2xy=b$: this gives the **signs**
+- $x^2+y^2=\sqrt{a^2+b^2}$: this makes it quick
+
+**Example:** $\sqrt{-7-24i}$: $x^2-y^2=-7$, $x^2+y^2=25$, so $x^2=9$, $y^2=16$. $xy<0$: $\pm(3-4i)$.
+
+$$\boxed{\sqrt{re^{i\theta}}=\pm\sqrt r\thinspace e^{i\theta/2}}$$
+
+> [!TIP]
+> Check by squaring. It takes five seconds.
+
+</details>
+
+---
+
+<a id="9-cube-roots-of-unity"></a>
+## 9. Cube roots of unity
+
+![9. Cube roots of unity](./assets/cards/c9.webp)
+
+<details><summary>📝 Text version (copy / search, clickable links)</summary>
+
+$z^3=1$ has three solutions: $1$, $\omega$, $\omega^2$ with
+$$\omega=\frac{-1+i\sqrt3}2,\qquad\omega^2=\bar\omega=\frac{-1-i\sqrt3}2$$
+$$\boxed{1+\omega+\omega^2=0\qquad\omega^3=1}$$
+
+They form an equilateral triangle on the unit circle.
+
+- $1+\omega=-\omega^2$, $1+\omega^2=-\omega$
+- $1+\omega^n+\omega^{2n}=3$ if $n$ is a multiple of $3$, otherwise $0$
+- $x^2+x+1=(x-\omega)(x-\omega^2)$
+- $a^3+b^3+c^3-3abc=(a+b+c)(a+b\omega+c\omega^2)(a+b\omega^2+c\omega)$
+
+> [!TIP]
+> If you see $x^2+x+1=0$ or $x+\dfrac1x=-1$, write at once: $x=\omega$ or $\omega^2$.
+
+</details>
+
+---
+
+<a id="10-quadratic-equations-with-com"></a>
+## 10. Quadratic equations with complex roots
+
+![10. Quadratic equations with complex roots](./assets/cards/c10.webp)
+
+<details><summary>📝 Text version (copy / search, clickable links)</summary>
+
+For $ax^2+bx+c=0$ with real coefficients and $D<0$:
+$$\boxed{x=\frac{-b\pm i\sqrt{|D|}}{2a}}$$
+
+The two roots are **conjugates**. If you know one, you know both.
+
+**Example:** real quadratic with the root $2+i$: the other is $2-i$. Sum $4$, product $5$: $x^2-4x+5=0$.
+
+> [!WARNING]
+> The conjugate rule needs **real** coefficients. $x^2-ix=0$ has the roots $0$ and $i$, but not $-i$.
+
+</details>
+
+---
+
+<a id="11-nth-roots-of-unity"></a>
+## 11. nth roots of unity
+
+![11. nth roots of unity](./assets/cards/c11.webp)
+
+<details><summary>📝 Text version (copy / search, clickable links)</summary>
+
+$z^n=1$ has $n$ solutions: $1,\alpha,\alpha^2,\dots,\alpha^{n-1}$ with $\alpha=e^{2\pi i/n}$. They are the corners of a regular $n$-gon.
+
+- Sum: $1+\alpha+\dots+\alpha^{n-1}=0$
+- Product: $(-1)^{n-1}$
+
+$$\boxed{(1-\alpha)(1-\alpha^2)\cdots(1-\alpha^{n-1})=n}$$
+
+**Why?** $\dfrac{z^n-1}{z-1}=1+z+\dots+z^{n-1}$ has exactly these roots. Put $z=1$.
+
+**Roots of any number:** $z^n=re^{i\theta}$ has the $n$ solutions $\sqrt[n]r\thinspace e^{i(\theta+2k\pi)/n}$, $k=0,\dots,n-1$.
+
+> [!TIP]
+> The **real part** of "sum $=0$" gives sums of cosines, for example $\cos\frac{2\pi}5+\cos\frac{4\pi}5=-\frac12$.
+
+</details>
+
+---
+
+<a id="12-multiplying-is-turning"></a>
+## 12. Multiplying is turning
+
+![12. Multiplying is turning](./assets/cards/c12.webp)
+
+<details><summary>📝 Text version (copy / search, clickable links)</summary>
+
+Multiplying by $e^{i\alpha}$ turns the arrow by $\alpha$ anticlockwise. Multiplying by $i$ turns by $90^\circ$.
+
+About another centre $z_0$ turn the **vector from $z_0$**:
+$$\boxed{z'-z_0=(z-z_0)\thinspace e^{i\alpha}}$$
+
+| Figure | Condition |
+|---|---|
+| equilateral triangle | $z_3-z_1=(z_2-z_1)e^{\pm i\pi/3}$ |
+| square, side $AB$ | $D-A=\pm i\thinspace (B-A)$ |
+| right angle at $z_1$ | $\dfrac{z_3-z_1}{z_2-z_1}$ purely imaginary |
+| three points in one line | the same quotient is real |
 
 > [!IMPORTANT]
-> Equality in $|z_1 + z_2| = |z_1| + |z_2|$ holds iff $z_1, z_2$ have the **same argument** (point the same
-> way). The identity $|z_1 + z_2|^2 = |z_1|^2 + |z_2|^2 + 2\operatorname{Re}(z_1\bar z_2)$ is the complex
-> analogue of the cosine rule and expands most "find the modulus" problems.
+> Equilateral triangle in one formula: $z_1^2+z_2^2+z_3^2=z_1z_2+z_2z_3+z_3z_1$.
+
+</details>
+
+---
+
+<a id="13-curves-from-conditions"></a>
+## 13. Curves from conditions
+
+![13. Curves from conditions](./assets/cards/c13.webp)
+
+<details><summary>📝 Text version (copy / search, clickable links)</summary>
+
+| Condition | Curve |
+|---|---|
+| $\lvert z-a\rvert=r$ | circle, centre $a$ |
+| $\lvert z-a\rvert=\lvert z-b\rvert$ | perpendicular bisector of $ab$ |
+| $\lvert z-a\rvert=k\lvert z-b\rvert$, $k\ne1$ | circle (Apollonius) |
+| $\lvert z-a\rvert+\lvert z-b\rvert=2c$, $2c>\lvert a-b\rvert$ | ellipse with foci $a$, $b$ |
+| $\bigl\lvert\lvert z-a\rvert-\lvert z-b\rvert\bigr\rvert=2c$, $0<2c<\lvert a-b\rvert$ | hyperbola with foci $a$, $b$ |
+| $\arg(z-a)=\theta$ | ray starting at $a$, without $a$ |
+| $\arg\dfrac{z-a}{z-b}=\theta$, $0<\theta<\pi$ | **arc** of a circle through $a$, $b$ |
+
+> [!WARNING]
+> If the sum of the distances is exactly $|a-b|$, the ellipse shrinks to the segment. And the argument condition gives only **one** arc, never the whole circle.
+
+> [!TIP]
+> Picture not clear? Put $z=x+iy$ and square.
+
+</details>
+
+---
+
+<a id="14-greatest-and-least-modulus"></a>
+## 14. Greatest and least modulus
+
+![14. Greatest and least modulus](./assets/cards/c14.webp)
+
+<details><summary>📝 Text version (copy / search, clickable links)</summary>
+
+$$\boxed{\bigl||z|-|w|\bigr|\le|z\pm w|\le|z|+|w|}$$
+
+It says: one side of a triangle is shorter than the other two together.
+
+**On a circle** $|z-c|=r$ the distance from a point $p$ lies between $\bigl||p-c|-r\bigr|$ and $|p-c|+r$.
+
+**With** $\left|z-\dfrac kz\right|=m$ ($k,m>0$): $\bigl||z|-\frac k{|z|}\bigr|\le m$ gives $|z|_{\max}=\dfrac{m+\sqrt{m^2+4k}}2$.
+
+> [!IMPORTANT]
+> A bound is the greatest value only if it is **reached**. Give one $z$ that does it.
+
+</details>
+
+---
+
+<a id="15-go-deeper-which-problem-trai"></a>
+## 15. 🔭 Go deeper: which problem trains which idea
+
+| Idea | Start here | Then this | Go deeper |
+|---|---|---|---|
+| Powers of $i$, calculating | [B1](./02-solved-numericals.md#b1), [B3](./02-solved-numericals.md#b3) | [M1](./02-solved-numericals.md#m1), [M2](./02-solved-numericals.md#m2) | [A14](./02-solved-numericals.md#a14) |
+| Conjugate and modulus | [B5](./02-solved-numericals.md#b5) | [M5](./02-solved-numericals.md#m5), [M6](./02-solved-numericals.md#m6) | [A4](./02-solved-numericals.md#a4), [A9](./02-solved-numericals.md#a9) |
+| Argument, polar form | [B7](./02-solved-numericals.md#b7), [B8](./02-solved-numericals.md#b8) | [M7](./02-solved-numericals.md#m7) | [A15](./02-solved-numericals.md#a15), [P21](./03-practice.md#p21) |
+| De Moivre | [B15](./02-solved-numericals.md#b15) | [M13](./02-solved-numericals.md#m13) | [A11](./02-solved-numericals.md#a11), [P39](./03-practice.md#p39) |
+| Square roots | [P17](./03-practice.md#p17) | [M3](./02-solved-numericals.md#m3) | [P18](./03-practice.md#p18) |
+| Cube roots of unity | [B12](./02-solved-numericals.md#b12) | [M8](./02-solved-numericals.md#m8), [P22](./03-practice.md#p22) | [A6](./02-solved-numericals.md#a6), [A13](./02-solved-numericals.md#a13) |
+| nth roots | [P24](./03-practice.md#p24) | [M14](./02-solved-numericals.md#m14) | [A2](./02-solved-numericals.md#a2), [P42](./03-practice.md#p42) |
+| Rotation | [P29](./03-practice.md#p29) | [M15](./02-solved-numericals.md#m15) | [A1](./02-solved-numericals.md#a1), [A12](./02-solved-numericals.md#a12) |
+| Curves | [B14](./02-solved-numericals.md#b14) | [M9](./02-solved-numericals.md#m9), [M10](./02-solved-numericals.md#m10) | [A5](./02-solved-numericals.md#a5), [A7](./02-solved-numericals.md#a7) |
+| Greatest and least | [P25](./03-practice.md#p25) | [M11](./02-solved-numericals.md#m11) | [A3](./02-solved-numericals.md#a3), [A10](./02-solved-numericals.md#a10) |
 
 ---
 
 ## ✅ One-line summary
 
-> A complex number $z = a + ib$ ($i^2 = -1$) lives on the **Argand plane** with modulus $|z| = \sqrt{a^2+b^2}$
-> and argument $\arg z$; its conjugate satisfies $z\bar z = |z|^2$. In **polar form** $z = re^{i\theta}$,
-> multiplication multiplies moduli and adds arguments (**De Moivre:** $(re^{i\theta})^n = r^n e^{in\theta}$).
-> **Cube roots of unity** give $1 + \omega + \omega^2 = 0$; the $n$-th roots of unity sum to zero and form a
-> regular polygon; and multiplying by $e^{i\theta}$ is a **rotation** — turning geometry into algebra.
+![The whole chapter in one box](./assets/cards/c16.webp)
+
+> A complex number is a point and an arrow. $a+ib$ is for adding, $re^{i\theta}$ for multiplying: lengths multiply, angles add. $|z-w|$ is a distance. Roots of unity sit on a regular polygon and add up to zero. Multiplying by $e^{i\alpha}$ turns.
 
 **Next:** [Solved Numericals →](./02-solved-numericals.md)
