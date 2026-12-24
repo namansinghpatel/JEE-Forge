@@ -9,13 +9,13 @@ by copying [`/templates/TOPIC_TEMPLATE/`](../../templates/TOPIC_TEMPLATE/).
 | 01 | [Sets, Relations & Functions](./01-sets-relations-functions/) | ✅ built · ⭐ new standard |
 | 02 | Complex Numbers & Quadratic Equations — [*Complex Numbers*](./02-complex-numbers/) + [*Quadratic Equations*](./02-quadratic-equations/) | ✅ built · ⭐ new standard (both halves) |
 | 03 | [Sequences & Series](./03-sequences-series/) | ✅ built · ⭐ new standard |
-| 04 | Permutations & Combinations | ⬜ planned |
-| 05 | Binomial Theorem | ⬜ planned |
+| 04 | [Permutations & Combinations](./04-permutations-combinations/) | ✅ built · ⭐ new standard |
+| 05 | [Binomial Theorem](./05-binomial-theorem/) | ✅ built · ⭐ new standard |
 | 06 | [Straight Lines](./06-straight-lines/) | ✅ built · ⭐ new standard |
 | 07 | [Conic Sections](./07-conic-sections/) | ✅ built · ⭐ new standard |
 | 08 | [Trigonometry](./08-trigonometry/) | ✅ built · ⭐ new standard |
-| 09 | Limits (introduction) | ⬜ planned |
-| 10 | Statistics & Probability (basics) | ⬜ planned |
+| 09 | [Limits (introduction)](./09-limits/) | ✅ built · ⭐ new standard |
+| 10 | [Statistics & Probability (basics)](./10-statistics-probability/) | ✅ built · ⭐ new standard |
 
 **Legend:** ✅ built · 🟨 in progress · ⬜ planned
 
@@ -55,6 +55,20 @@ deep dive (10 sections, including how astronomers use this chapter) · one-page 
 a program. All shown as handwritten-style colour cards with a text version under each card, plus printable PDFs in `assets/`. Source
 notes are linked from `notes/README.md` (Google Drive). Own handwritten pages go in `notes/my-pages/`.
 
+### 04 — Permutations & Combinations ✅ (built 2026-12-24, new standard)
+Same standard as the reworked Physics and Chemistry chapters. Concepts (14 sections: 9 core + 4 Advanced + a **Go deeper** map:
+from the counting principle to circles, distribution into boxes, stars and bars, derangements and prime powers in n!) · **45 solved** (15/15/15) · **45 practice** (15/15/15, hints + solutions) ·
+deep dive (10 sections, including how astronomers use this chapter) · one-page printable formula sheet. Answers were checked with
+a program. All shown as handwritten-style colour cards with a text version under each card, plus printable PDFs in `assets/`. Source
+notes are linked from `notes/README.md` (Google Drive). Own handwritten pages go in `notes/my-pages/`.
+
+### 05 — Binomial Theorem ✅ (built 2026-12-24, new standard)
+Same standard as the reworked Physics and Chemistry chapters. Concepts (14 sections: 9 core + 4 Advanced + a **Go deeper** map:
+from Pascal's triangle and the general term to sums of coefficients, remainders, multinomials and series for any exponent) · **45 solved** (15/15/15) · **45 practice** (15/15/15, hints + solutions) ·
+deep dive (10 sections, including how astronomers use this chapter) · one-page printable formula sheet. Answers were checked with
+a program. All shown as handwritten-style colour cards with a text version under each card, plus printable PDFs in `assets/`. Source
+notes are linked from `notes/README.md` (Google Drive). Own handwritten pages go in `notes/my-pages/`.
+
 ### 06 — Straight Lines ✅ (reworked 2026-12-24, new standard)
 Same standard as the reworked Physics and Chemistry chapters. Concepts (14 sections: 9 core + 4 Advanced + a **Go deeper** map:
 from distance and slope to families, bisectors, reflection, triangle centres, pair of lines and locus) · **45 solved** (15/15/15) · **45 practice** (15/15/15, hints + solutions) ·
@@ -73,6 +87,20 @@ notes are linked from `notes/README.md` (Google Drive). Own handwritten pages go
 Same standard as the reworked Physics and Chemistry chapters. Concepts (15 sections: 10 core + 4 Advanced + a **Go deeper** map:
 the four conics with focus, tangents and parametric points, then T = S₁, families of circles, focal chords, normals and the rectangular hyperbola) · **45 solved** (15/15/15) · **45 practice** (15/15/15, hints + solutions) ·
 deep dive (9 sections, including how astronomers use this chapter) · one-page printable formula sheet. Answers were checked with
+a program. All shown as handwritten-style colour cards with a text version under each card, plus printable PDFs in `assets/`. Source
+notes are linked from `notes/README.md` (Google Drive). Own handwritten pages go in `notes/my-pages/`.
+
+### 09 — Limits (introduction) ✅ (built 2026-12-24, new standard)
+Same standard as the reworked Physics and Chemistry chapters. Concepts (15 sections: 10 core + 4 Advanced + a **Go deeper** map:
+from left and right limits through the standard limits to 1^∞, squeeze, series and the first rules of derivatives) · **45 solved** (15/15/15) · **45 practice** (15/15/15, hints + solutions) ·
+deep dive (10 sections, including how astronomers use this chapter) · one-page printable formula sheet. Answers were checked with
+a program. All shown as handwritten-style colour cards with a text version under each card, plus printable PDFs in `assets/`. Source
+notes are linked from `notes/README.md` (Google Drive). Own handwritten pages go in `notes/my-pages/`.
+
+### 10 — Statistics & Probability (basics) ✅ (built 2026-12-24, new standard)
+Same standard as the reworked Physics and Chemistry chapters. Concepts (15 sections: 10 core + 4 Advanced + a **Go deeper** map:
+from mean, median and variance (also corrected and combined data) to sample spaces, the addition rule, counting, independent events and geometric probability) · **45 solved** (15/15/15) · **45 practice** (15/15/15, hints + solutions) ·
+deep dive (10 sections, including how astronomers use this chapter) · one-page printable formula sheet. Answers were checked with
 a program. All shown as handwritten-style colour cards with a text version under each card, plus printable PDFs in `assets/`. Source
 notes are linked from `notes/README.md` (Google Drive). Own handwritten pages go in `notes/my-pages/`.
 
