@@ -4,6 +4,8 @@
 > **Prerequisites:** [Mole Concept](../01-mole-concept/01-concepts.md) and [Thermodynamics](../05-thermodynamics/01-concepts.md) (for $\Delta G$ and $K$)
 > **JEE weightage:** High. $K_p$, $K_c$ and $\alpha$ are asked almost every year. [Ionic equilibrium](../06b-ionic-equilibrium/01-concepts.md), the second half of the chapter, is built on this one.
 
+> 🌱 **New to this chapter? Start with [Learn It Step by Step](./00-learn.md).** This page is for revision.
+
 > 🖨️ **Print it in colour:** [concepts.pdf](./assets/concepts.pdf)
 
 ## 📑 Index
