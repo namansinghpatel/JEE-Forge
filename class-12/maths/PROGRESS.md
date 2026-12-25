@@ -6,7 +6,7 @@ Live status of every chapter. Each built chapter has `00-learn` (first learning)
 | # | Chapter | Status |
 |---|---|---|
 | 01 | [Relations & Functions](./01-relations-functions/) | ✅ built · ⭐ new standard |
-| 02 | Inverse Trigonometric Functions | ⬜ planned |
+| 02 | [Inverse Trigonometric Functions](./02-inverse-trigonometry/) | ✅ built · ⭐ new standard |
 | 03 | Matrices | ⬜ planned |
 | 04 | Determinants | ⬜ planned |
 | 05 | Continuity & Differentiability | ⬜ planned |
@@ -29,6 +29,14 @@ Live status of every chapter. Each built chapter has `00-learn` (first learning)
 **Learn It Step by Step** (13 lessons, each with three practice steps) · 8 moving pictures in the chapter ·
 concepts (17 sections: 10 core + 6 Advanced + a **Go deeper** map:
 from relations and classes over one-one, onto and counting to composition and inverse, then piecewise composition, equations with $f$, symmetry and period, and $[x]$) · **45 solved** (15/15/15) · **45 practice** (15/15/15, hints + solutions) ·
+deep dive (10 sections, including this chapter in the sky) · one-page printable formula sheet. Answers were checked with
+a program. All shown as handwritten-style colour cards with a text version under each card, plus printable PDFs in `assets/`. Source
+notes are linked from `notes/README.md` (Google Drive). Own handwritten pages go in `notes/my-pages/`.
+
+### 02 — Inverse Trigonometric Functions ✅ (built 2026-12-25, new standard)
+**Learn It Step by Step** (12 lessons, each with three practice steps) · 6 moving pictures in the chapter ·
+concepts (17 sections: 10 core + 6 Advanced + a **Go deeper** map:
+from principal values and the six graphs over conversions, complementary angles and sums with the $\pi$ correction to double angles, then zigzag graphs, equations, telescoping series and range questions) · **45 solved** (15/15/15) · **45 practice** (15/15/15, hints + solutions) ·
 deep dive (10 sections, including this chapter in the sky) · one-page printable formula sheet. Answers were checked with
 a program. All shown as handwritten-style colour cards with a text version under each card, plus printable PDFs in `assets/`. Source
 notes are linked from `notes/README.md` (Google Drive). Own handwritten pages go in `notes/my-pages/`.
