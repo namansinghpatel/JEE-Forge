@@ -4,6 +4,8 @@
 > **Prerequisites:** [Mole Concept](../01-mole-concept/01-concepts.md); gas laws and $C_V$, $C_P$ from [Kinetic Theory](../../physics/11-Kinetic-Theory-of-Gases/01-concepts.md)
 > **JEE weightage:** Very high. Work, enthalpy cycles and $\Delta G$ are asked every year. Equilibrium and Electrochemistry build on this chapter.
 
+> 🌱 **New to this chapter? Start with [Learn It Step by Step](./00-learn.md).** This page is for revision.
+
 > 🖨️ **Print it in colour:** [concepts.pdf](./assets/concepts.pdf)
 
 ## 📑 Index
