@@ -12,9 +12,9 @@ Live status of every chapter. Each built chapter has `00-learn` (first learning)
 | 05 | [Magnetism & Matter](./05-magnetism-matter/) | ✅ built · ⭐ new standard |
 | 06 | [Electromagnetic Induction](./06-electromagnetic-induction/) | ✅ built · ⭐ new standard |
 | 07 | [Alternating Current](./07-alternating-current/) | ✅ built · ⭐ new standard |
-| 08 | Electromagnetic Waves | ⬜ planned |
-| 09 | Ray Optics | ⬜ planned |
-| 10 | Wave Optics | ⬜ planned |
+| 08 | [Electromagnetic Waves](./08-electromagnetic-waves/) | ✅ built · ⭐ new standard |
+| 09 | [Ray Optics](./09-ray-optics/) | ✅ built · ⭐ new standard |
+| 10 | [Wave Optics](./10-wave-optics/) | ✅ built · ⭐ new standard |
 | 11 | Dual Nature of Radiation & Matter | ⬜ planned |
 | 12 | Atoms | ⬜ planned |
 | 13 | Nuclei | ⬜ planned |
@@ -78,6 +78,30 @@ notes are linked from `notes/README.md` (Google Drive). Own handwritten pages go
 **Learn It Step by Step** (13 lessons, each with three practice steps) · 8 moving pictures in the chapter ·
 concepts (15 sections: 9 core + 5 Advanced + a **Go deeper** map:
 from peak, mean and rms values over resistor, coil and capacitor on AC, phasors, impedance, resonance, quality factor, power factor and transformer to LC oscillations, then other wave forms, AC with DC, parallel branches, power factor correction and the method of complex numbers) · **45 solved** (15/15/15) · **45 practice** (15/15/15, hints + solutions) ·
+deep dive (7 sections, including this chapter in the sky) · one-page printable formula sheet. Answers were checked with
+a program. All shown as handwritten-style colour cards with a text version under each card, plus printable PDFs in `assets/`. Source
+notes are linked from `notes/README.md` (Google Drive). Own handwritten pages go in `notes/my-pages/`.
+
+### 08 — Electromagnetic Waves ✅ (built 2026-12-25, new standard)
+**Learn It Step by Step** (13 lessons, each with three practice steps) · 8 moving pictures in the chapter ·
+concepts (16 sections: 10 core + 5 Advanced + a **Go deeper** map:
+from the displacement current and Maxwell's four laws over the travelling wave, its speed in vacuum and matter, reading a wave equation, energy, intensity, momentum and pressure to the whole spectrum with sources and uses, then point sources, forces on charges, slanted and partly reflecting surfaces, waves in matter and energy flow) · **45 solved** (15/15/15) · **45 practice** (15/15/15, hints + solutions) ·
+deep dive (6 sections, including this chapter in the sky) · one-page printable formula sheet. Answers were checked with
+a program. All shown as handwritten-style colour cards with a text version under each card, plus printable PDFs in `assets/`. Source
+notes are linked from `notes/README.md` (Google Drive). Own handwritten pages go in `notes/my-pages/`.
+
+### 09 — Ray Optics ✅ (built 2026-12-25, new standard)
+**Learn It Step by Step** (13 lessons, each with three practice steps) · 8 moving pictures in the chapter ·
+concepts (20 sections: 12 core + 7 Advanced + a **Go deeper** map:
+from plane and curved mirrors over Snell's law, slab and apparent depth, total reflection, one curved surface, lenses, power and combinations, prism and dispersion to eye, microscope and telescope, then silvered, cut and wet lenses, moving images, the two-position method, layers, prisms at the limit and achromatic pairs) · **45 solved** (15/15/15) · **45 practice** (15/15/15, hints + solutions) ·
+deep dive (7 sections, including this chapter in the sky) · one-page printable formula sheet. Answers were checked with
+a program. All shown as handwritten-style colour cards with a text version under each card, plus printable PDFs in `assets/`. Source
+notes are linked from `notes/README.md` (Google Drive). Own handwritten pages go in `notes/my-pages/`.
+
+### 10 — Wave Optics ✅ (built 2026-12-25, new standard)
+**Learn It Step by Step** (13 lessons, each with three practice steps) · 8 moving pictures in the chapter ·
+concepts (19 sections: 12 core + 6 Advanced + a **Go deeper** map:
+from wavefronts and Huygens over path and phase, coherent light, Young's fringes and the brightness on the screen to the single slit, resolving power, polaroids and Brewster's angle, then slabs, liquids, slanted light, two colours, thin films, other two-source set-ups and missing orders) · **45 solved** (15/15/15) · **45 practice** (15/15/15, hints + solutions) ·
 deep dive (7 sections, including this chapter in the sky) · one-page printable formula sheet. Answers were checked with
 a program. All shown as handwritten-style colour cards with a text version under each card, plus printable PDFs in `assets/`. Source
 notes are linked from `notes/README.md` (Google Drive). Own handwritten pages go in `notes/my-pages/`.
