@@ -4,6 +4,8 @@
 > **Prerequisites:** [Structure of Atom](../02-structure-of-atom/01-concepts.md) (configurations and shells)
 > **JEE weightage:** Medium by itself, but all of inorganic chemistry uses it. "Arrange in order" questions come every year.
 
+> 🌱 **New to this chapter? Start with [Learn It Step by Step](./00-learn.md).** This page is for revision.
+
 > 🖨️ **Print it in colour:** [concepts.pdf](./assets/concepts.pdf)
 
 ## 📑 Index
