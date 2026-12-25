@@ -4,6 +4,8 @@
 > **Prerequisites:** ratios and percentages; [significant figures](../../physics/01-units-measurements/01-concepts.md) (Physics, Chapter 1)
 > **JEE weightage:** High. Direct questions every year, and almost every numerical in Physical Chemistry begins here.
 
+> 🌱 **New to this chapter? Start with [Learn It Step by Step](./00-learn.md).** This page is for revision.
+
 > 🖨️ **Print it in colour:** [concepts.pdf](./assets/concepts.pdf)
 
 ## 📑 Index
