@@ -14,8 +14,8 @@ Live status of every chapter. Each built chapter has `00-learn` (first learning)
 | 07 | [Haloalkanes & Haloarenes](./07-haloalkanes-haloarenes/) | ✅ built · ⭐ new standard |
 | 08 | [Alcohols, Phenols & Ethers](./08-alcohols-phenols-ethers/) | ✅ built · ⭐ new standard |
 | 09 | [Aldehydes, Ketones & Carboxylic Acids](./09-aldehydes-ketones-acids/) | ✅ built · ⭐ new standard |
-| 10 | Amines | ⬜ planned |
-| 11 | Biomolecules | ⬜ planned |
+| 10 | [Amines](./10-amines/) | ✅ built · ⭐ new standard |
+| 11 | [Biomolecules](./11-biomolecules/) | ✅ built · ⭐ new standard |
 
 **Legend:** ✅ built · 🟨 in progress · ⬜ planned
 
@@ -94,5 +94,22 @@ from the polar C=O over all ways to aldehydes, ketones and acids, nucleophilic a
 deep dive (7 sections, including this chemistry in space) · one-page printable formula sheet. Answers were checked with
 a program. All shown as handwritten-style colour cards with a text version under each card, plus printable PDFs in `assets/`. Source
 notes are linked from `notes/README.md` (Google Drive). Own handwritten pages go in `notes/my-pages/`.
+
+### 10 — Amines ✅ (built 2026-12-25, new standard)
+**Learn It Step by Step** (13 lessons, each with three practice steps) · 8 moving pictures in the chapter ·
+concepts (18 sections: 12 core + 5 Advanced + a **Go deeper** map:
+from names and all ways to amines over the Hofmann degradation, basic strength in gas and water, aniline, acylation, carbylamine, nitrous acid and Hinsberg to the ring reactions of aniline, diazonium salts and azo dyes, then Hofmann elimination, Curtius and Schmidt, strong nitrogen bases, ring expansion and the reduction of nitrobenzene) · **45 solved** (15/15/15) · **45 practice** (15/15/15, hints + solutions) ·
+deep dive (7 sections, including this chemistry in space) · one-page printable formula sheet. Answers were checked with
+a program. All shown as handwritten-style colour cards with a text version under each card, plus printable PDFs in `assets/`. Source
+notes are linked from `notes/README.md` (Google Drive). Own handwritten pages go in `notes/my-pages/`.
+
+### 11 — Biomolecules ✅ (built 2026-12-25, new standard)
+**Learn It Step by Step** (12 lessons, each with three practice steps) · 8 moving pictures in the chapter ·
+concepts (18 sections: 12 core + 5 Advanced + a **Go deeper** map:
+from the open chain of glucose and its proofs over rings, anomers and mutarotation, fructose, disaccharides and polysaccharides to amino acids, zwitterions, peptides, protein structure, enzymes, vitamins, hormones, DNA and RNA, then osazones, periodic acid, epimers and chain changes, isoelectric point and peptide sequence, counting) · **45 solved** (15/15/15) · **45 practice** (15/15/15, hints + solutions) ·
+deep dive (6 sections, including this chemistry in space) · one-page printable formula sheet. Answers were checked with
+a program. All shown as handwritten-style colour cards with a text version under each card, plus printable PDFs in `assets/`. Source
+notes are linked from `notes/README.md` (Google Drive). Own handwritten pages go in `notes/my-pages/`.
+
 
 ---
