@@ -1,0 +1,448 @@
+# Alcohols, Phenols and Ethers — Concepts
+
+> **Class 12 · Chemistry · Chapter 8** — hydrogen bonds, making alcohols, why phenol is an acid, dehydration and oxidation, tests, the busy ring of phenol, Williamson and the splitting of ethers
+> **Prerequisites:** haloalkanes with SN1, SN2 and elimination (Chapter 7), hydration of alkenes (Class 11, Ch 9), acids and $\mathrm{p}K_a$ (Class 11, Ch 6b)
+> **JEE weightage:** High: one or two questions in every JEE Main paper (acidity, tests, name reactions, HI with ethers). In Advanced: pinacol, epoxides, diols with periodic acid, longer reaction chains.
+
+> 🌱 **New to this chapter? Start with [Learn It Step by Step](./00-learn.md).** This page is for revision.
+
+> 🖨️ **Print it in colour:** [concepts.pdf](./assets/concepts.pdf)
+
+## 📑 Index
+
+1. [Classes and names](#1-classes-and-names)
+2. [Making alcohols](#2-making-alcohols)
+3. [Making phenol](#3-making-phenol)
+4. [Boiling and dissolving](#4-boiling-and-dissolving)
+5. [Who is the stronger acid?](#5-who-is-the-stronger-acid)
+6. [O–H breaks](#6-o-h-breaks)
+7. [C–O breaks](#7-c-o-breaks)
+8. [Oxidation](#8-oxidation)
+9. [Telling them apart](#9-telling-them-apart)
+10. [The busy ring of phenol](#10-the-busy-ring-of-phenol)
+11. [Making ethers](#11-making-ethers)
+12. [Splitting ethers](#12-splitting-ethers)
+13. [Two alcohols of industry](#13-two-alcohols-of-industry)
+
+**Advanced (JEE Main & Advanced depth):**
+
+14. [Pinacol: a group moves house](#14-pinacol-a-group-moves-house)
+15. [Epoxides open](#15-epoxides-open)
+16. [Cutting diols](#16-cutting-diols)
+17. [Two shifts on the ring](#17-two-shifts-on-the-ring)
+18. [Fine points of acidity](#18-fine-points-of-acidity)
+19. [🔭 Go deeper: which problem trains which idea](#19-go-deeper-which-problem-trai)
+
+Related: [Solved Numericals](./02-solved-numericals.md) · [Practice Range](./03-practice.md) · [Deep Dive](./04-deep-dive.md) · [Formula Sheet](./05-formula-recap.md)
+
+---
+
+## 🗺️ Concept map
+
+![Alcohols, Phenols and Ethers concept map](./assets/cards/c0.webp)
+
+---
+
+<a id="1-classes-and-names"></a>
+## 1. Classes and names
+
+![1. Classes and names](./assets/cards/c1.webp)
+
+<details><summary>📝 Text version (copy / search, clickable links)</summary>
+
+| Compound | OH or O sits on | Example |
+|---|---|---|
+| alcohol $1^\circ$, $2^\circ$, $3^\circ$ | $sp^3$ carbon | ethanol, propan-2-ol, 2-methylpropan-2-ol |
+| allylic, benzylic alcohol | $sp^3$ carbon beside C=C or ring | $\mathrm{C_6H_5CH_2OH}$ |
+| phenol | carbon **of** the ring | $\mathrm{C_6H_5OH}$ |
+| ether | O between two carbons | ethoxyethane, methoxybenzene (anisole) |
+
+**Names of the ring:** cresol = methylphenol. Catechol (1,2), resorcinol (1,3), hydroquinone (1,4) = benzenediols. Picric acid = 2,4,6-trinitrophenol.
+
+Isomers $\mathrm{C}_n\mathrm{H}_{2n+2}\mathrm{O}$: alcohols **and** ethers.
+
+</details>
+
+---
+
+<a id="2-making-alcohols"></a>
+## 2. Making alcohols
+
+![2. Making alcohols](./assets/cards/c2.webp)
+
+<details><summary>📝 Text version (copy / search, clickable links)</summary>
+
+| From | With | Remember |
+|---|---|---|
+| alkene | $\mathrm{H_2O}$, $\mathrm{H^+}$ | Markovnikov, shifts possible |
+| alkene | 1. $\mathrm{Hg(OAc)_2}$, $\mathrm{H_2O}$ 2. $\mathrm{NaBH_4}$ | Markovnikov, **no** shift |
+| alkene | 1. $\mathrm{BH_3}$ 2. $\mathrm{H_2O_2}$, $\mathrm{HO^-}$ | **anti**-Markovnikov, H and OH from the same side |
+| aldehyde, ketone | $\mathrm{NaBH_4}$, $\mathrm{LiAlH_4}$, $\mathrm{H_2/Ni}$ | $1^\circ$, $2^\circ$ |
+| acid, ester | $\mathrm{LiAlH_4}$ (**not** $\mathrm{NaBH_4}$) | $1^\circ$ |
+
+**With RMgX:** HCHO gives $1^\circ$, other aldehydes $2^\circ$, ketones and esters $3^\circ$, ethylene oxide $1^\circ$ with **two** C more.
+
+</details>
+
+---
+
+<a id="3-making-phenol"></a>
+## 3. Making phenol
+
+![3. Making phenol](./assets/cards/c3.webp)
+
+<details><summary>📝 Text version (copy / search, clickable links)</summary>
+
+| From | How |
+|---|---|
+| cumene (industry) | $\mathrm{O_2}$ (air), then $\mathrm{H^+}$: phenol **and acetone** |
+| chlorobenzene | NaOH, $623$ K, $300$ atm, then $\mathrm{H^+}$ (Dow) |
+| benzenesulphonic acid | melted with NaOH, then $\mathrm{H^+}$ |
+| aniline | $\mathrm{NaNO_2/HCl}$ at $0$ to $5$ °C, then warm water |
+
+</details>
+
+---
+
+<a id="4-boiling-and-dissolving"></a>
+## 4. Boiling and dissolving
+
+![4. Boiling and dissolving](./assets/cards/c4.webp)
+
+🎬 **Moving picture.** Hydrogen bonds open and close all the time. Ether molecules have no H to offer, so they fly off easily.
+
+![Moving picture: hbond](./assets/anim/hbond.svg)
+
+<details><summary>📝 Text version (copy / search, clickable links)</summary>
+
+- O–H⋯O bonds: ethanol $78$, methoxymethane $-24$, propane $-42$ °C
+- more branches: lower: butan-1-ol $118$, 2-methylpropan-2-ol $82$ °C
+- up to three C: mix with water in every ratio. Longer chain: less
+- ethers take part only as **acceptor**: soluble like alcohols, boil like alkanes
+- o-nitrophenol holds its H itself: more volatile, **goes with steam**; p-nitrophenol does not
+
+</details>
+
+---
+
+<a id="5-who-is-the-stronger-acid"></a>
+## 5. Who is the stronger acid?
+
+![5. Who is the stronger acid?](./assets/cards/c5.webp)
+
+🎬 **Moving picture.** The minus of phenoxide does not stay on oxygen. It visits two ortho places and the para place.
+
+![Moving picture: phenoxide](./assets/anim/phenoxide.svg)
+
+<details><summary>📝 Text version (copy / search, clickable links)</summary>
+
+$$\boxed{\mathrm{RCOOH\gt H_2CO_3\gt C_6H_5OH\gt H_2O\gt ROH}}$$
+
+- phenoxide shares its charge with the ring: $\mathrm{p}K_a\approx10$, ethanol $16$
+- pulling groups help, most in o and p: p-nitrophenol $7.1$, picric acid $0.4$
+- pushing groups ($\mathrm{CH_3}$, $\mathrm{OCH_3}$ in p) weaken: p-cresol $10.2$
+- alcohols: $1^\circ\gt2^\circ\gt3^\circ$
+
+| | NaOH | $\mathrm{NaHCO_3}$ |
+|---|---|---|
+| alcohol | no | no |
+| phenol | **dissolves** | no |
+| carboxylic acid, picric acid | dissolves | **$\mathrm{CO_2}$** |
+
+</details>
+
+---
+
+<a id="6-o-h-breaks"></a>
+## 6. O–H breaks
+
+![6. O–H breaks](./assets/cards/c6.webp)
+
+<details><summary>📝 Text version (copy / search, clickable links)</summary>
+
+- with Na: $\mathrm{2ROH+2Na\to2RONa+H_2}$
+- with acids: $\mathrm{RCOOH+R'OH\rightleftharpoons RCOOR'+H_2O}$ (conc. $\mathrm{H_2SO_4}$)
+- with $\mathrm{RCOCl}$ or $\mathrm{(RCO)_2O}$ and pyridine: ester, not reversible
+- salicylic acid with acetic anhydride: **aspirin**
+
+Speed: $1^\circ\gt2^\circ\gt3^\circ$
+
+</details>
+
+---
+
+<a id="7-c-o-breaks"></a>
+## 7. C–O breaks
+
+![7. C–O breaks](./assets/cards/c7.webp)
+
+🎬 **Moving picture.** First H⁺ makes a good leaving group, then water goes, then a base takes H from the neighbour.
+
+![Moving picture: dehyd](./assets/anim/dehyd.svg)
+
+<details><summary>📝 Text version (copy / search, clickable links)</summary>
+
+OH must first become a good leaving group.
+
+- $\mathrm{ROH+HX\to RX+H_2O}$: $3^\circ\gt2^\circ\gt1^\circ$; $\mathrm{HI\gt HBr\gt HCl}$
+- **dehydration**, conc. $\mathrm{H_2SO_4}$ or $\mathrm{H_3PO_4}$: over the cation, Saytzeff, shifts possible
+
+| Ethanol, $\mathrm{H_2SO_4}$ | Product |
+|---|---|
+| $413$ K, much ethanol | ethoxyethane |
+| $443$ K | ethene |
+
+Ease: $3^\circ\gt2^\circ\gt1^\circ$ ($3^\circ$: already $20\%$ $\mathrm{H_3PO_4}$ at $358$ K).
+
+</details>
+
+---
+
+<a id="8-oxidation"></a>
+## 8. Oxidation
+
+![8. Oxidation](./assets/cards/c8.webp)
+
+<details><summary>📝 Text version (copy / search, clickable links)</summary>
+
+| Alcohol | PCC or $\mathrm{CrO_3}$/pyridine | $\mathrm{K_2Cr_2O_7}$ or $\mathrm{KMnO_4}$, acid | Cu, $573$ K |
+|---|---|---|---|
+| $1^\circ$ | aldehyde | **acid** | aldehyde |
+| $2^\circ$ | ketone | ketone | ketone |
+| $3^\circ$ | – | – (only when forced: C–C breaks) | **alkene** |
+
+$\mathrm{MnO_2}$: only allylic and benzylic OH.
+
+</details>
+
+---
+
+<a id="9-telling-them-apart"></a>
+## 9. Telling them apart
+
+![9. Telling them apart](./assets/cards/c9.webp)
+
+🎬 **Moving picture.** Three alcohols in Lucas reagent. The cloud is the chloride, which does not dissolve.
+
+![Moving picture: lucas](./assets/anim/lucas.svg)
+
+<details><summary>📝 Text version (copy / search, clickable links)</summary>
+
+| Test | Positive | Sees |
+|---|---|---|
+| **Lucas** (conc. HCl, $\mathrm{ZnCl_2}$) | cloudy | $3^\circ$ at once, $2^\circ$ in $5$ min, $1^\circ$ only hot |
+| **iodoform** ($\mathrm{I_2}$, NaOH) | yellow $\mathrm{CHI_3}$ | $\mathrm{CH_3CH(OH)}$–, also ethanol, $\mathrm{CH_3CO}$– |
+| **neutral $\mathrm{FeCl_3}$** | violet | phenols |
+| **bromine water** | white | phenol, aniline |
+| **Victor Meyer** | red, blue, colourless | $1^\circ$, $2^\circ$, $3^\circ$ |
+| sodium | $\mathrm{H_2}$ | O–H, not ethers |
+
+</details>
+
+---
+
+<a id="10-the-busy-ring-of-phenol"></a>
+## 10. The busy ring of phenol
+
+![10. The busy ring of phenol](./assets/cards/c10.webp)
+
+<details><summary>📝 Text version (copy / search, clickable links)</summary>
+
+| With | Product |
+|---|---|
+| bromine **water** | 2,4,6-tribromophenol, white |
+| $\mathrm{Br_2}$ in $\mathrm{CS_2}$, cold | p-bromophenol (main), o- |
+| **dilute** $\mathrm{HNO_3}$ | o- and p-nitrophenol |
+| **conc.** $\mathrm{HNO_3}$ | picric acid (little; better over the sulphonic acid) |
+| 1. NaOH 2. $\mathrm{CO_2}$, $400$ K, $4$ to $7$ atm 3. $\mathrm{H^+}$ (**Kolbe**) | salicylic acid |
+| $\mathrm{CHCl_3}$, NaOH, then $\mathrm{H^+}$ (**Reimer–Tiemann**) | salicylaldehyde |
+| $\mathrm{C_6H_5N_2^+}$, weakly basic | p-hydroxyazobenzene, orange |
+| $\mathrm{Na_2Cr_2O_7}$, $\mathrm{H_2SO_4}$ | benzoquinone |
+| zinc dust, hot | benzene |
+
+> [!WARNING]
+> Phenol does not react with HX: C–O of the ring does not break.
+
+</details>
+
+---
+
+<a id="11-making-ethers"></a>
+## 11. Making ethers
+
+![11. Making ethers](./assets/cards/c11.webp)
+
+<details><summary>📝 Text version (copy / search, clickable links)</summary>
+
+**Williamson:** $\mathrm{RO^-+R'X\to ROR'}$, an SN2. So $\mathrm{R'X}$ must be $\mathrm{CH_3}$ or $1^\circ$:
+
+- $\mathrm{(CH_3)_3CONa+CH_3Br}$: good
+- $\mathrm{CH_3ONa+(CH_3)_3CBr}$: only 2-methylpropene
+- $\mathrm{C_6H_5ONa+CH_3I}$: anisole. Never $\mathrm{C_6H_5Br+CH_3ONa}$
+
+From alcohols with acid: only good for symmetric ethers of $1^\circ$ alcohols.
+
+</details>
+
+---
+
+<a id="12-splitting-ethers"></a>
+## 12. Splitting ethers
+
+![12. Splitting ethers](./assets/cards/c12.webp)
+
+<details><summary>📝 Text version (copy / search, clickable links)</summary>
+
+$$\mathrm{R{-}O{-}R'+HI\to RI+R'OH}\qquad\text{much HI, hot: two iodides}$$
+
+| Ether | I goes to | Why |
+|---|---|---|
+| $\mathrm{CH_3{-}O{-}C_2H_5}$ | the **smaller** group: $\mathrm{CH_3I}$ | SN2 |
+| $\mathrm{CH_3{-}O{-}C(CH_3)_3}$ | the $3^\circ$ group | SN1 |
+| $\mathrm{C_6H_5{-}O{-}CH_3}$ | $\mathrm{CH_3I}$ **and phenol** | ring C–O stays |
+
+Ring of anisole: activated, o and p (p main).
+
+> [!NOTE]
+> Old ether contains explosive **peroxides**. Test it before you distil it.
+
+</details>
+
+---
+
+<a id="13-two-alcohols-of-industry"></a>
+## 13. Two alcohols of industry
+
+![13. Two alcohols of industry](./assets/cards/c13.webp)
+
+<details><summary>📝 Text version (copy / search, clickable links)</summary>
+
+**Methanol:** $\mathrm{CO+2H_2}$ over $\mathrm{ZnO{-}Cr_2O_3}$, $200$ to $300$ atm, $573$ to $673$ K. Very poisonous: blindness.
+
+**Ethanol:** sugar $\xrightarrow{\text{invertase}}$ glucose, fructose $\xrightarrow{\text{zymase}}$ $\mathrm{2C_2H_5OH+2CO_2}$. Stops at about $14\%$. With water it boils as a constant mixture of $95\%$.
+
+</details>
+
+---
+
+<a id="14-pinacol-a-group-moves-house"></a>
+## 14. Pinacol: a group moves house
+
+![14. Pinacol: a group moves house](./assets/cards/c14.webp)
+
+🎬 **Moving picture.** Water leaves, a methyl group jumps, and the oxygen closes the gap with a double bond.
+
+![Moving picture: pinacol](./assets/anim/pinacol.svg)
+
+<details><summary>📝 Text version (copy / search, clickable links)</summary>
+
+Two OH on neighbours, acid: water off, a group jumps, C=O appears: $\mathrm{(CH_3)_2C(OH)C(OH)(CH_3)_2\to(CH_3)_3C{-}CO{-}CH_3}$ (pinacolone).
+
+- OH leaves where the **better cation** forms
+- then moves: $\mathrm{C_6H_5\gt H\gt CH_3}$ (rough order)
+
+</details>
+
+---
+
+<a id="15-epoxides-open"></a>
+## 15. Epoxides open
+
+![15. Epoxides open](./assets/cards/c15.webp)
+
+🎬 **Moving picture.** The same ring, opened in base and in acid. The visitor chooses different carbons.
+
+![Moving picture: epoxide](./assets/anim/epoxide.svg)
+
+<details><summary>📝 Text version (copy / search, clickable links)</summary>
+
+| | Nucleophile goes to | Why |
+|---|---|---|
+| **base** ($\mathrm{RO^-}$, RMgX, $\mathrm{NH_3}$) | the **less** crowded carbon | SN2 |
+| **acid** ($\mathrm{H^+}$, ROH) | the **more** substituted carbon | cation character: clear for $3^\circ$ and benzylic, else a mixture |
+
+Always from the back: anti.
+
+</details>
+
+---
+
+<a id="16-cutting-diols"></a>
+## 16. Cutting diols
+
+![16. Cutting diols](./assets/cards/c16.webp)
+
+<details><summary>📝 Text version (copy / search, clickable links)</summary>
+
+$\mathrm{HIO_4}$ (or $\mathrm{Pb(OAc)_4}$) cuts C–C between two neighbours with OH (or C=O): each C–OH becomes C=O. One $\mathrm{HIO_4}$ for each cut.
+
+Glycerol with $2\thinspace \mathrm{HIO_4}$: $\mathrm{2HCHO+HCOOH}$. trans-diols that cannot come near each other in a rigid ring: no reaction.
+
+</details>
+
+---
+
+<a id="17-two-shifts-on-the-ring"></a>
+## 17. Two shifts on the ring
+
+![17. Two shifts on the ring](./assets/cards/c17.webp)
+
+<details><summary>📝 Text version (copy / search, clickable links)</summary>
+
+**Fries:** phenyl ester with $\mathrm{AlCl_3}$: acyl moves to o (hot) or p (cold).
+
+**Claisen:** allyl phenyl ether, heat: o-allylphenol. The chain turns round: the **far** carbon of the allyl group joins the ring. Both o places taken: p.
+
+</details>
+
+---
+
+<a id="18-fine-points-of-acidity"></a>
+## 18. Fine points of acidity
+
+![18. Fine points of acidity](./assets/cards/c18.webp)
+
+<details><summary>📝 Text version (copy / search, clickable links)</summary>
+
+- o-nitrophenol ($7.2$) a bit weaker than p- ($7.1$): inner hydrogen bond. m- $8.3$: only $-I$
+- p-chlorophenol $9.4$, p-fluorophenol $9.9$: $+R$ of F nearly balances $-I$
+- 2,6-di-tert-butylphenol: does not even dissolve in NaOH
+- in the gas phase the order of alcohols is turned round: water makes small ions stable
+
+</details>
+
+---
+
+<a id="19-go-deeper-which-problem-trai"></a>
+## 19. 🔭 Go deeper: which problem trains which idea
+
+| Idea | Start here | Then this | Go deeper |
+|---|---|---|---|
+| Classes, names | [B1](./02-solved-numericals.md#b1), [B2](./02-solved-numericals.md#b2), [P1](./03-practice.md#p1), [P2](./03-practice.md#p2) | [P16](./03-practice.md#p16) |  |
+| Making alcohols | [B3](./02-solved-numericals.md#b3), [B4](./02-solved-numericals.md#b4), [P3](./03-practice.md#p3), [P4](./03-practice.md#p4) | [M1](./02-solved-numericals.md#m1), [M2](./02-solved-numericals.md#m2), [M3](./02-solved-numericals.md#m3), [P17](./03-practice.md#p17), [P18](./03-practice.md#p18) | [A9](./02-solved-numericals.md#a9), [P31](./03-practice.md#p31), [P32](./03-practice.md#p32) |
+| Making phenol | [B5](./02-solved-numericals.md#b5), [P5](./03-practice.md#p5) | [P19](./03-practice.md#p19) |  |
+| Boiling, dissolving | [B6](./02-solved-numericals.md#b6), [P6](./03-practice.md#p6) | [M4](./02-solved-numericals.md#m4), [P20](./03-practice.md#p20) |  |
+| Acidity | [B7](./02-solved-numericals.md#b7), [P7](./03-practice.md#p7), [P8](./03-practice.md#p8) | [M5](./02-solved-numericals.md#m5), [P21](./03-practice.md#p21) |  |
+| O–H breaks | [B8](./02-solved-numericals.md#b8), [P9](./03-practice.md#p9) | [M6](./02-solved-numericals.md#m6) |  |
+| C–O breaks | [B9](./02-solved-numericals.md#b9), [P10](./03-practice.md#p10) | [M7](./02-solved-numericals.md#m7), [P22](./03-practice.md#p22) | [A1](./02-solved-numericals.md#a1), [P33](./03-practice.md#p33), [P34](./03-practice.md#p34) |
+| Oxidation | [B10](./02-solved-numericals.md#b10), [P11](./03-practice.md#p11) | [M8](./02-solved-numericals.md#m8), [P23](./03-practice.md#p23) | [A8](./02-solved-numericals.md#a8) |
+| Telling them apart | [B11](./02-solved-numericals.md#b11), [B12](./02-solved-numericals.md#b12), [P12](./03-practice.md#p12) | [M9](./02-solved-numericals.md#m9), [P24](./03-practice.md#p24) | [A12](./02-solved-numericals.md#a12) |
+| Phenol ring | [B13](./02-solved-numericals.md#b13), [P13](./03-practice.md#p13) | [M10](./02-solved-numericals.md#m10), [M11](./02-solved-numericals.md#m11), [P25](./03-practice.md#p25), [P26](./03-practice.md#p26) | [A7](./02-solved-numericals.md#a7), [A13](./02-solved-numericals.md#a13), [P35](./03-practice.md#p35), [P36](./03-practice.md#p36) |
+| Making ethers | [B14](./02-solved-numericals.md#b14), [P14](./03-practice.md#p14) | [M12](./02-solved-numericals.md#m12), [P27](./03-practice.md#p27) |  |
+| Splitting ethers | [B15](./02-solved-numericals.md#b15), [P15](./03-practice.md#p15) | [M13](./02-solved-numericals.md#m13), [M14](./02-solved-numericals.md#m14), [P28](./03-practice.md#p28), [P29](./03-practice.md#p29) | [A10](./02-solved-numericals.md#a10), [P37](./03-practice.md#p37) |
+| Industry |  | [M15](./02-solved-numericals.md#m15), [P30](./03-practice.md#p30) |  |
+| Pinacol |  |  | [A2](./02-solved-numericals.md#a2), [A3](./02-solved-numericals.md#a3), [P38](./03-practice.md#p38), [P39](./03-practice.md#p39) |
+| Epoxides |  |  | [A4](./02-solved-numericals.md#a4), [A5](./02-solved-numericals.md#a5), [P40](./03-practice.md#p40), [P41](./03-practice.md#p41) |
+| Cutting diols |  |  | [A6](./02-solved-numericals.md#a6), [P42](./03-practice.md#p42), [P43](./03-practice.md#p43) |
+| Fries, Claisen |  |  | [A11](./02-solved-numericals.md#a11), [A14](./02-solved-numericals.md#a14), [P44](./03-practice.md#p44) |
+| Fine points |  |  | [A15](./02-solved-numericals.md#a15), [P45](./03-practice.md#p45) |
+
+---
+
+## ✅ One-line summary
+
+![The whole chapter in one box](./assets/cards/c20.webp)
+
+> Alcohols: hydrogen bonds, boil high. Phenol: acid ($\mathrm{p}K_a$ $10$), dissolves in NaOH, not in $\mathrm{NaHCO_3}$. HX: $3^\circ\gt2^\circ\gt1^\circ$. $\mathrm{H_2SO_4}$: $413$ K ether, $443$ K alkene. PCC: aldehyde, dichromate: acid. Lucas: $3^\circ$ at once. Phenol ring: bromine water white, Kolbe salicylic acid, Reimer–Tiemann salicylaldehyde. Williamson: SN2, $1^\circ$ halide. HI: anisole gives phenol and $\mathrm{CH_3I}$.
+
+**Next:** [Solved Numericals →](./02-solved-numericals.md)

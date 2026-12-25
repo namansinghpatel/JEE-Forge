@@ -1,0 +1,438 @@
+# Aldehydes, Ketones and Carboxylic Acids — Concepts
+
+> **Class 12 · Chemistry · Chapter 9** — the C=O bond, ways to make it, nucleophiles that add, reduction and oxidation, tests, aldol and Cannizzaro, why acids are acids, and what the COOH group does
+> **Prerequisites:** alcohols and their oxidation (Chapter 8), Grignard reagents (Chapter 7), acids and $\mathrm{p}K_a$ (Class 11, Ch 6b), hydration and ozonolysis of alkenes and alkynes (Class 11, Ch 9)
+> **JEE weightage:** Very high: two questions in many JEE Main papers (tests, aldol, Cannizzaro, name reactions, acid strength). In Advanced nearly every organic chain passes through C=O: intramolecular aldol, β-keto acids, protection, cyanohydrins.
+
+> 🌱 **New to this chapter? Start with [Learn It Step by Step](./00-learn.md).** This page is for revision.
+
+> 🖨️ **Print it in colour:** [concepts.pdf](./assets/concepts.pdf)
+
+## 📑 Index
+
+1. [Names](#1-names)
+2. [Ways to an aldehyde](#2-ways-to-an-aldehyde)
+3. [Ways to a ketone](#3-ways-to-a-ketone)
+4. [Boiling and dissolving](#4-boiling-and-dissolving)
+5. [The nucleophile adds](#5-the-nucleophile-adds)
+6. [What adds](#6-what-adds)
+7. [Reduction](#7-reduction)
+8. [Oxidation and tests](#8-oxidation-and-tests)
+9. [Aldol](#9-aldol)
+10. [Cannizzaro](#10-cannizzaro)
+11. [Ways to an acid](#11-ways-to-an-acid)
+12. [Why COOH is an acid](#12-why-cooh-is-an-acid)
+13. [What COOH does](#13-what-cooh-does)
+
+**Advanced (JEE Main & Advanced depth):**
+
+14. [The ladder of acid derivatives](#14-the-ladder-of-acid-derivativ)
+15. [A cap for C=O](#15-a-cap-for-c-o)
+16. [More ways to join carbon](#16-more-ways-to-join-carbon)
+17. [Losing carbon dioxide](#17-losing-carbon-dioxide)
+18. [Two jumps to oxygen and nitrogen](#18-two-jumps-to-oxygen-and-nitr)
+19. [🔭 Go deeper: which problem trains which idea](#19-go-deeper-which-problem-trai)
+
+Related: [Solved Numericals](./02-solved-numericals.md) · [Practice Range](./03-practice.md) · [Deep Dive](./04-deep-dive.md) · [Formula Sheet](./05-formula-recap.md)
+
+---
+
+## 🗺️ Concept map
+
+![Aldehydes, Ketones and Carboxylic Acids concept map](./assets/cards/c0.webp)
+
+---
+
+<a id="1-names"></a>
+## 1. Names
+
+![1. Names](./assets/cards/c1.webp)
+
+<details><summary>📝 Text version (copy / search, clickable links)</summary>
+
+| Class | Group | Ending | Example |
+|---|---|---|---|
+| aldehyde | $\mathrm{{-}CHO}$ | -al (on a ring: -carbaldehyde) | 3-methylbutanal |
+| ketone | $\mathrm{C{-}CO{-}C}$ | -one | pentan-2-one |
+| carboxylic acid | $\mathrm{{-}COOH}$ | -oic acid (on a ring: -carboxylic acid) | 2-chloropropanoic acid |
+
+CHO and COOH are always carbon $1$. Rank: COOH before CHO before CO before OH. C=O as a side group: **oxo**.
+
+Old names: formaldehyde, acetaldehyde, acetone, benzaldehyde, acetophenone $\mathrm{C_6H_5COCH_3}$, benzophenone; formic, acetic, benzoic acid.
+
+</details>
+
+---
+
+<a id="2-ways-to-an-aldehyde"></a>
+## 2. Ways to an aldehyde
+
+![2. Ways to an aldehyde](./assets/cards/c2.webp)
+
+<details><summary>📝 Text version (copy / search, clickable links)</summary>
+
+| From | With | Name |
+|---|---|---|
+| $1^\circ$ alcohol | PCC; or Cu, $573$ K | |
+| $\mathrm{RCOCl}$ | $\mathrm{H_2}$, $\mathrm{Pd/BaSO_4}$ | **Rosenmund** |
+| $\mathrm{RCN}$ | 1. $\mathrm{SnCl_2/HCl}$ 2. $\mathrm{H_2O}$ | **Stephen** |
+| $\mathrm{RCN}$, ester | 1. DIBAL-H, cold 2. $\mathrm{H_2O}$ | |
+| toluene | 1. $\mathrm{CrO_2Cl_2}$, $\mathrm{CS_2}$ 2. $\mathrm{H_2O}$ | **Etard** |
+| toluene | 1. $\mathrm{Cl_2}$, light 2. $\mathrm{H_2O}$, $373$ K | |
+| benzene | CO, HCl, $\mathrm{AlCl_3}$/CuCl | **Gattermann–Koch** |
+| alkene | $\mathrm{O_3}$, then Zn/$\mathrm{H_2O}$ | ozonolysis |
+
+</details>
+
+---
+
+<a id="3-ways-to-a-ketone"></a>
+## 3. Ways to a ketone
+
+![3. Ways to a ketone](./assets/cards/c3.webp)
+
+<details><summary>📝 Text version (copy / search, clickable links)</summary>
+
+| From | With |
+|---|---|
+| $2^\circ$ alcohol | any oxidiser |
+| alkyne | $\mathrm{H_2O}$, $\mathrm{Hg^{2+}}$, $\mathrm{H_2SO_4}$ (ethyne: ethanal) |
+| $\mathrm{RCOCl}$ | $\mathrm{R'_2Cd}$ (**not** RMgX: that goes on) |
+| $\mathrm{RCN}$ | 1. $\mathrm{R'MgX}$ 2. $\mathrm{H_3O^+}$ |
+| benzene | $\mathrm{RCOCl}$, $\mathrm{AlCl_3}$ (**Friedel–Crafts**) |
+
+</details>
+
+---
+
+<a id="4-boiling-and-dissolving"></a>
+## 4. Boiling and dissolving
+
+![4. Boiling and dissolving](./assets/cards/c4.webp)
+
+<details><summary>📝 Text version (copy / search, clickable links)</summary>
+
+- $M\approx60$: butane $0$, propanal $49$, propanone $56$, propan-1-ol $97$, ethanoic acid $118$ °C
+- aldehydes, ketones: dipoles, no H-bond **among themselves**
+- acids: two H-bonds, pairs (**dimers**), even in the vapour and in benzene
+- up to four C: soluble in water
+
+</details>
+
+---
+
+<a id="5-the-nucleophile-adds"></a>
+## 5. The nucleophile adds
+
+![5. The nucleophile adds](./assets/cards/c5.webp)
+
+🎬 **Moving picture.** The nucleophile comes from the side, the π electrons go to oxygen, the flat carbon becomes a tetrahedron.
+
+![Moving picture: nuadd](./assets/anim/nuadd.svg)
+
+<details><summary>📝 Text version (copy / search, clickable links)</summary>
+
+C is $sp^2$, flat, $\delta+$. The nucleophile comes from above or below, O becomes O⁻, then takes H⁺. C is now $sp^3$.
+
+$$\boxed{\mathrm{HCHO\gt RCHO\gt C_6H_5CHO\gt RCOR\gt C_6H_5COR}}$$
+
+- **room:** H is smaller than R
+- **charge:** R pushes and calms $\delta+$; $\mathrm{NO_2}$, Cl pull and make it faster
+- a ring next to C=O shares its electrons: slower
+
+</details>
+
+---
+
+<a id="6-what-adds"></a>
+## 6. What adds
+
+![6. What adds](./assets/cards/c6.webp)
+
+<details><summary>📝 Text version (copy / search, clickable links)</summary>
+
+| Reagent | Product |
+|---|---|
+| HCN (trace of base) | cyanohydrin $\mathrm{C(OH)CN}$ → with $\mathrm{H_3O^+}$: α-hydroxy acid |
+| $\mathrm{NaHSO_3}$ | crystals; back with acid or base: cleaning. Aldehydes and small methyl ketones |
+| ROH, dry HCl | hemiacetal, **acetal** |
+| RMgX, then $\mathrm{H_2O}$ | alcohol |
+| $\mathrm{H_2N{-}Z}$, pH about $4$ to $5$ | $\mathrm{C{=}N{-}Z}$ $+\ \mathrm{H_2O}$ |
+
+| $\mathrm{Z}$ | Reagent | Product |
+|---|---|---|
+| $\mathrm{R}$ | amine | imine (Schiff base) |
+| OH | hydroxylamine | oxime |
+| $\mathrm{NH_2}$ | hydrazine | hydrazone |
+| $\mathrm{NHC_6H_3(NO_2)_2}$ | 2,4-DNP | **orange** solid |
+| $\mathrm{NHCONH_2}$ | semicarbazide | semicarbazone |
+
+</details>
+
+---
+
+<a id="7-reduction"></a>
+## 7. Reduction
+
+![7. Reduction](./assets/cards/c7.webp)
+
+<details><summary>📝 Text version (copy / search, clickable links)</summary>
+
+| To | With |
+|---|---|
+| alcohol | $\mathrm{NaBH_4}$, $\mathrm{LiAlH_4}$, $\mathrm{H_2/Ni}$ |
+| $\mathrm{CH_2}$, in **acid** | Zn–Hg, conc. HCl (**Clemmensen**) |
+| $\mathrm{CH_2}$, in **base** | $\mathrm{N_2H_4}$, then KOH in glycol, hot (**Wolff–Kishner**) |
+
+</details>
+
+---
+
+<a id="8-oxidation-and-tests"></a>
+## 8. Oxidation and tests
+
+![8. Oxidation and tests](./assets/cards/c8.webp)
+
+🎬 **Moving picture.** An aldehyde gives electrons to silver ions: a mirror grows on the glass. The ketone does nothing.
+
+![Moving picture: tollens](./assets/anim/tollens.svg)
+
+<details><summary>📝 Text version (copy / search, clickable links)</summary>
+
+| Test | Aldehyde RCHO | $\mathrm{C_6H_5CHO}$ | Ketone |
+|---|---|---|---|
+| **2,4-DNP** | orange | orange | orange |
+| **Tollens** $\mathrm{[Ag(NH_3)_2]^+}$ | silver mirror | silver mirror | no |
+| **Fehling**, Benedict $\mathrm{Cu^{2+}}$ | red $\mathrm{Cu_2O}$ | **no** | no |
+| **Schiff** | pink | pink | no |
+
+**Iodoform** ($\mathrm{I_2}$, NaOH): $\mathrm{CH_3CO}$– and $\mathrm{CH_3CH(OH)}$–. Of the aldehydes only **ethanal**.
+
+$$\mathrm{RCOCH_3+3I_2+4NaOH\to RCOONa+CHI_3+3NaI+3H_2O}$$
+
+Also positive with Tollens: HCOOH, α-hydroxy ketones.
+
+</details>
+
+---
+
+<a id="9-aldol"></a>
+## 9. Aldol
+
+![9. Aldol](./assets/cards/c9.webp)
+
+🎬 **Moving picture.** Base takes an α-H. The enolate attacks the C=O of a second molecule.
+
+![Moving picture: aldol](./assets/anim/aldol.svg)
+
+<details><summary>📝 Text version (copy / search, clickable links)</summary>
+
+Needs an **α-H** and dilute base. β-hydroxy aldehyde (aldol); warm: $-\mathrm{H_2O}$, C=C between α and β.
+
+- **crossed** with two partners that both have α-H: four products
+- **Claisen–Schmidt:** $\mathrm{ArCHO}$ (no α-H) + ketone: one product
+
+</details>
+
+---
+
+<a id="10-cannizzaro"></a>
+## 10. Cannizzaro
+
+![10. Cannizzaro](./assets/cards/c10.webp)
+
+🎬 **Moving picture.** HO⁻ adds to one aldehyde. H jumps with both electrons to the second one.
+
+![Moving picture: cann](./assets/anim/cann.svg)
+
+<details><summary>📝 Text version (copy / search, clickable links)</summary>
+
+**No α-H**, conc. alkali: one is oxidised, one reduced.
+
+$$\boxed{\mathrm{2C_6H_5CHO\xrightarrow{conc.\ NaOH}C_6H_5COONa+C_6H_5CH_2OH}}$$
+
+Crossed with HCHO: HCHO always becomes **formate**, the other the alcohol.
+
+</details>
+
+---
+
+<a id="11-ways-to-an-acid"></a>
+## 11. Ways to an acid
+
+![11. Ways to an acid](./assets/cards/c11.webp)
+
+<details><summary>📝 Text version (copy / search, clickable links)</summary>
+
+| From | With |
+|---|---|
+| $1^\circ$ alcohol, aldehyde | $\mathrm{KMnO_4}$, $\mathrm{K_2Cr_2O_7}$, acid |
+| alkylbenzene | hot $\mathrm{KMnO_4}$: always $\mathrm{C_6H_5COOH}$ (if a benzylic H is there) |
+| RCN, amide | $\mathrm{H_3O^+}$ or $\mathrm{HO^-}$, heat |
+| RMgX | 1. $\mathrm{CO_2}$ (dry ice) 2. $\mathrm{H_3O^+}$: one C more |
+| ester, $\mathrm{RCOCl}$, anhydride | water |
+
+</details>
+
+---
+
+<a id="12-why-cooh-is-an-acid"></a>
+## 12. Why COOH is an acid
+
+![12. Why COOH is an acid](./assets/cards/c12.webp)
+
+🎬 **Moving picture.** The minus is on both oxygens at once. Drawing two pictures is only our way to write it.
+
+![Moving picture: carbox](./assets/anim/carbox.svg)
+
+<details><summary>📝 Text version (copy / search, clickable links)</summary>
+
+The minus is shared **equally** by two O: both C–O bonds $127$ pm.
+
+- pulling groups: stronger: $\mathrm{Cl_3C\gt Cl_2CH\gt ClCH_2\gt CH_3}$: $0.7$, $1.3$, $2.9$, $4.8$
+- near is better: 2-chloro before 3-chloro before 4-chlorobutanoic acid
+- $\mathrm{HCOOH}$ $3.75$, $\mathrm{C_6H_5COOH}$ $4.20$, $\mathrm{CH_3COOH}$ $4.76$
+- on the ring: $\mathrm{NO_2}$ stronger ($3.4$), $\mathrm{OCH_3}$ (p) weaker ($4.5$)
+
+$$\boxed{\mathrm{F\gt Cl\gt Br\gt I\ \text{in}\ XCH_2COOH}}$$
+
+</details>
+
+---
+
+<a id="13-what-cooh-does"></a>
+## 13. What COOH does
+
+![13. What COOH does](./assets/cards/c13.webp)
+
+<details><summary>📝 Text version (copy / search, clickable links)</summary>
+
+| With | Product |
+|---|---|
+| $\mathrm{NaHCO_3}$ | $\mathrm{CO_2}$ bubbles |
+| $\mathrm{SOCl_2}$ ($\mathrm{PCl_5}$, $\mathrm{PCl_3}$) | acid chloride |
+| ROH, $\mathrm{H^+}$ | ester, equilibrium |
+| $\mathrm{NH_3}$, heat | amide |
+| $\mathrm{P_2O_5}$ | anhydride |
+| $\mathrm{LiAlH_4}$ or $\mathrm{B_2H_6}$ | $1^\circ$ alcohol (**not** $\mathrm{NaBH_4}$) |
+| 1. $\mathrm{Br_2}$, red P 2. $\mathrm{H_2O}$ (**Hell–Volhard–Zelinsky**) | α-bromo acid |
+| Na salt, NaOH/CaO, heat | $\mathrm{RH}$: one C less |
+| Na salt, electrolysis (**Kolbe**) | $\mathrm{R{-}R}$ |
+
+On the ring COOH sends to **meta**. No Friedel–Crafts.
+
+</details>
+
+---
+
+<a id="14-the-ladder-of-acid-derivativ"></a>
+## 14. The ladder of acid derivatives
+
+![14. The ladder of acid derivatives](./assets/cards/c14.webp)
+
+🎬 **Moving picture.** Add, then eliminate: ammonia enters, chloride leaves, the C=O is back.
+
+![Moving picture: acyl](./assets/anim/acyl.svg)
+
+<details><summary>📝 Text version (copy / search, clickable links)</summary>
+
+$$\boxed{\mathrm{RCOCl\gt(RCO)_2O\gt RCOOR'\gt RCONH_2}}$$
+
+First **add**, then throw the leaving group **out**: the C=O comes back. Down the ladder is easy, up is not. The weaker the base that leaves, the faster.
+
+</details>
+
+---
+
+<a id="15-a-cap-for-c-o"></a>
+## 15. A cap for C=O
+
+![15. A cap for C=O](./assets/cards/c15.webp)
+
+<details><summary>📝 Text version (copy / search, clickable links)</summary>
+
+Ethane-1,2-diol with dry acid makes a ring **acetal**: safe against base, RMgX, $\mathrm{LiAlH_4}$. Water with acid takes the cap off.
+
+</details>
+
+---
+
+<a id="16-more-ways-to-join-carbon"></a>
+## 16. More ways to join carbon
+
+![16. More ways to join carbon](./assets/cards/c16.webp)
+
+<details><summary>📝 Text version (copy / search, clickable links)</summary>
+
+| Reaction | From | Product |
+|---|---|---|
+| ring aldol | 1,4- or 1,5-diketone, base | ring of **five or six**, enone |
+| **Perkin** | $\mathrm{ArCHO}$, $\mathrm{(CH_3CO)_2O}$, $\mathrm{CH_3COONa}$ | $\mathrm{ArCH{=}CHCOOH}$ |
+| **Claisen** | two esters, $\mathrm{NaOR}$ | β-keto ester |
+| **benzoin** | $2\ \mathrm{ArCHO}$, $\mathrm{CN^-}$ | $\mathrm{ArCH(OH)COAr}$ |
+
+</details>
+
+---
+
+<a id="17-losing-carbon-dioxide"></a>
+## 17. Losing carbon dioxide
+
+![17. Losing carbon dioxide](./assets/cards/c17.webp)
+
+<details><summary>📝 Text version (copy / search, clickable links)</summary>
+
+C=O at the **β** place: warm it, $\mathrm{CO_2}$ goes over a ring of six. β-Keto acids and malonic acid.
+
+</details>
+
+---
+
+<a id="18-two-jumps-to-oxygen-and-nitr"></a>
+## 18. Two jumps to oxygen and nitrogen
+
+![18. Two jumps to oxygen and nitrogen](./assets/cards/c18.webp)
+
+<details><summary>📝 Text version (copy / search, clickable links)</summary>
+
+**Baeyer–Villiger:** ketone + $\mathrm{RCO_3H}$: O steps in beside the group that moves better: $\mathrm{H\gt3^\circ\gt2^\circ,\ C_6H_5\gt1^\circ\gt CH_3}$.
+
+**Beckmann:** ketoxime + acid: amide. The group **anti** to OH moves to N. Cyclohexanone oxime: caprolactam (nylon-6).
+
+</details>
+
+---
+
+<a id="19-go-deeper-which-problem-trai"></a>
+## 19. 🔭 Go deeper: which problem trains which idea
+
+| Idea | Start here | Then this | Go deeper |
+|---|---|---|---|
+| Names | [B1](./02-solved-numericals.md#b1), [P1](./03-practice.md#p1), [P2](./03-practice.md#p2) | [P16](./03-practice.md#p16) |  |
+| Ways to an aldehyde | [B3](./02-solved-numericals.md#b3), [P3](./03-practice.md#p3), [P4](./03-practice.md#p4) | [P17](./03-practice.md#p17), [P18](./03-practice.md#p18) | [A12](./02-solved-numericals.md#a12) |
+| Ways to a ketone | [B4](./02-solved-numericals.md#b4), [P5](./03-practice.md#p5) | [M1](./02-solved-numericals.md#m1), [P19](./03-practice.md#p19) |  |
+| Boiling, dissolving | [B2](./02-solved-numericals.md#b2), [P6](./03-practice.md#p6) | [P20](./03-practice.md#p20) |  |
+| The nucleophile adds | [B5](./02-solved-numericals.md#b5), [P7](./03-practice.md#p7) | [P21](./03-practice.md#p21) | [A10](./02-solved-numericals.md#a10), [P31](./03-practice.md#p31) |
+| What adds | [B6](./02-solved-numericals.md#b6), [B7](./02-solved-numericals.md#b7), [P8](./03-practice.md#p8) | [M15](./02-solved-numericals.md#m15), [P22](./03-practice.md#p22) | [A14](./02-solved-numericals.md#a14), [P32](./03-practice.md#p32) |
+| Reduction | [B8](./02-solved-numericals.md#b8), [P9](./03-practice.md#p9) | [M2](./02-solved-numericals.md#m2), [P23](./03-practice.md#p23) |  |
+| Oxidation and tests | [B9](./02-solved-numericals.md#b9), [B10](./02-solved-numericals.md#b10), [P10](./03-practice.md#p10) | [M3](./02-solved-numericals.md#m3), [M4](./02-solved-numericals.md#m4), [M9](./02-solved-numericals.md#m9), [P24](./03-practice.md#p24) | [A7](./02-solved-numericals.md#a7) |
+| Aldol | [B11](./02-solved-numericals.md#b11), [P11](./03-practice.md#p11) | [M5](./02-solved-numericals.md#m5), [M6](./02-solved-numericals.md#m6), [M8](./02-solved-numericals.md#m8), [P25](./03-practice.md#p25) |  |
+| Cannizzaro | [B12](./02-solved-numericals.md#b12), [P12](./03-practice.md#p12) | [M7](./02-solved-numericals.md#m7), [P26](./03-practice.md#p26) | [A9](./02-solved-numericals.md#a9), [P33](./03-practice.md#p33) |
+| Ways to an acid | [B14](./02-solved-numericals.md#b14), [P13](./03-practice.md#p13) | [M12](./02-solved-numericals.md#m12), [P27](./03-practice.md#p27) |  |
+| Acid strength | [B13](./02-solved-numericals.md#b13), [P14](./03-practice.md#p14) | [M10](./02-solved-numericals.md#m10), [P28](./03-practice.md#p28) | [A13](./02-solved-numericals.md#a13), [P34](./03-practice.md#p34) |
+| What COOH does | [B15](./02-solved-numericals.md#b15), [P15](./03-practice.md#p15) | [M11](./02-solved-numericals.md#m11), [M13](./02-solved-numericals.md#m13), [M14](./02-solved-numericals.md#m14), [P29](./03-practice.md#p29), [P30](./03-practice.md#p30) | [A8](./02-solved-numericals.md#a8), [P35](./03-practice.md#p35) |
+| Ladder |  |  | [A15](./02-solved-numericals.md#a15), [P36](./03-practice.md#p36), [P37](./03-practice.md#p37) |
+| Cap |  |  | [A3](./02-solved-numericals.md#a3), [P38](./03-practice.md#p38) |
+| Joining carbon |  |  | [A2](./02-solved-numericals.md#a2), [A4](./02-solved-numericals.md#a4), [A11](./02-solved-numericals.md#a11), [P39](./03-practice.md#p39), [P40](./03-practice.md#p40), [P41](./03-practice.md#p41) |
+| Losing carbon dioxide |  |  | [A1](./02-solved-numericals.md#a1), [P42](./03-practice.md#p42) |
+| Baeyer–Villiger, Beckmann |  |  | [A5](./02-solved-numericals.md#a5), [A6](./02-solved-numericals.md#a6), [P43](./03-practice.md#p43), [P44](./03-practice.md#p44), [P45](./03-practice.md#p45) |
+
+---
+
+## ✅ One-line summary
+
+![The whole chapter in one box](./assets/cards/c20.webp)
+
+> C=O: carbon $\delta+$, nucleophiles add; $\mathrm{HCHO\gt RCHO\gt RCOR}$. $\mathrm{H_2N{-}Z}$ gives C=N. Zn–Hg/HCl or $\mathrm{N_2H_4}$/KOH: $\mathrm{CH_2}$. Tollens: all aldehydes; Fehling: not benzaldehyde; iodoform: $\mathrm{CH_3CO}$–. α-H and dilute base: aldol. No α-H and conc. base: Cannizzaro. Acids: pulling groups near COOH make strong. $\mathrm{SOCl_2}$: chloride, ROH: ester, $\mathrm{LiAlH_4}$: alcohol, $\mathrm{Br_2}$/P: α-Br, soda lime: $-\mathrm{CO_2}$. Ladder: $\mathrm{Cl\gt}$ anhydride $\gt$ ester $\gt$ amide.
+
+**Next:** [Solved Numericals →](./02-solved-numericals.md)
