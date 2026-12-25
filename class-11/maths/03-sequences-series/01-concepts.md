@@ -4,6 +4,8 @@
 > **Prerequisites:** linear and quadratic equations, powers, logarithms for a few questions
 > **JEE weightage:** High: one or two questions a year in JEE Main, often AP and GP mixed, special sums or telescoping.
 
+> 🌱 **New to this chapter? Start with [Learn It Step by Step](./00-learn.md).** This page is for revision.
+
 > 🖨️ **Print it in colour:** [concepts.pdf](./assets/concepts.pdf)
 
 ## 📑 Index
