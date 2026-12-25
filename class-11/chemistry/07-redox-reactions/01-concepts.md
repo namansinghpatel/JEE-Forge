@@ -4,6 +4,8 @@
 > **Prerequisites:** [Mole Concept](../01-mole-concept/01-concepts.md) and [Chemical Bonding](../04-chemical-bonding/01-concepts.md) (electronegativity)
 > **JEE weightage:** Medium as a chapter, high as a tool: oxidation numbers and n-factors are needed in mole concept, p-block, d-block and electrochemistry.
 
+> 🌱 **New to this chapter? Start with [Learn It Step by Step](./00-learn.md).** This page is for revision.
+
 > 🖨️ **Print it in colour:** [concepts.pdf](./assets/concepts.pdf)
 
 ## 📑 Index
