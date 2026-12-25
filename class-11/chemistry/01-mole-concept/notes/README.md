@@ -51,5 +51,5 @@ Sign in with the Google account these files are shared with.
 | What | Open |
 |---|---|
 | Chapter notes (PDF) | [Open in Drive](https://drive.google.com/file/d/1ZmCohGqDDYv8nu7SUsC_dg4j1U2-bizo/view) |
-| Same notes as pictures (17 pages) | [Open folder](https://drive.google.com/drive/folders/1DBnT7ygYmExQCaWpQ-t6wAu66qU3yz6R) |
+| Same notes as pictures (17 pages) | [Open PDF](https://drive.google.com/file/d/11l-cDHeKP2Chs8XRd0RW3tHf43NorD6H/view) |
 | Old formula sheet (PDF) | [Open in Drive](https://drive.google.com/file/d/1w_1SpDYxBeCoWCd-5w6Tqm3fbv1HC46u/view) |

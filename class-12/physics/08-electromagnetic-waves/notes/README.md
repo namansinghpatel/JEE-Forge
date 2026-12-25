@@ -34,4 +34,4 @@ Sign in with the Google account these files are shared with.
 
 | What | Open |
 |---|---|
-| Chapter notes (PDF, 18 pages) | your folder `Temporary/12thP(1)`: `12thP(1)L8_done.pdf` |
+| Chapter notes (PDF, 18 pages) | [Open in Drive](https://drive.google.com/file/d/1wxdXbOhZbdAkVIJrNy7Sq_pIjaarHrzv/view) |

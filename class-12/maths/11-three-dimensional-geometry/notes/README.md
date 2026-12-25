@@ -40,4 +40,4 @@ Sign in with the Google account these files are shared with.
 
 | What | Open |
 |---|---|
-| Chapter notes (PDF, 14 pages) | your folder `Temporary/Maths`: `Chapter_11_Three_Dimentional_Geometry_done.pdf` |
+| Chapter notes (PDF, 14 pages) | [Open in Drive](https://drive.google.com/file/d/1-VWuy4vX4hDjcBpYx0TlP9WR1uTvI_dE/view) |

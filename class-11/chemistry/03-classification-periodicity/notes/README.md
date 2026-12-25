@@ -50,6 +50,6 @@ Sign in with the Google account these files are shared with.
 | What | Open |
 |---|---|
 | Chapter notes (PDF) | [Open in Drive](https://drive.google.com/file/d/1TrGwGgw1Lot82MxDTOVcW_XrYjtbY6tj/view) |
-| Same notes as pictures (with page 20) | [Open folder](https://drive.google.com/drive/folders/1HUwxdndgFqvlKtxjVTaWj-3BNce1NNSi) |
+| Same notes as pictures (with page 20) | [Open folder: file `..._photos.pdf`](https://drive.google.com/drive/folders/1bv6ZRC0FxlI3vwtyq2MOIDlfOL1a5_sm) |
 | 100 pages, atomic structure and periodic table (pages 61 to 100 belong here; good and simple) | [Open folder](https://drive.google.com/drive/folders/1cbY9yj8vDqJwyNFBZ_rJgi1E7m4iCj31) |
 | Old one-page formula sheet | [Open in Drive](https://drive.google.com/file/d/1SjPVl7J7I0SgryQEgg5nxQtxzsEMLRlM/view) |

@@ -34,4 +34,4 @@ Sign in with the Google account these files are shared with.
 
 | What | Open |
 |---|---|
-| Chapter notes (PDF, 14 pages) | your folder `Temporary/Maths`: `Chapter_03_Matrix_done.pdf` |
+| Chapter notes (PDF, 14 pages) | [Open in Drive](https://drive.google.com/file/d/1gcR_rjFMNNZ79lIHbiJKPUtcwZbMVzry/view) |

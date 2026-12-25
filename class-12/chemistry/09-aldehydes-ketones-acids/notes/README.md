@@ -42,4 +42,4 @@ Sign in with the Google account these files are shared with.
 | What | Open |
 |---|---|
 | Chapter notes (PDF, 20 pages) | [Open in Drive](https://drive.google.com/file/d/13_lZl5qXQJSfMYmFL5CZ-UP97N9LUPhR/view) |
-| Album: Aldehydes, Ketones, Carboxylic Acids | [Open in Drive](https://drive.google.com/drive/folders/1XT92EndpZtdKrLI1-xB2DTZSthyTFSs6) |
+| Album: Aldehydes, Ketones, Carboxylic Acids | [Open folder: file `..._photos.pdf`](https://drive.google.com/drive/folders/1xtlE0NQFwpl61hUeB3rHHnUMEKMvXzSz) |

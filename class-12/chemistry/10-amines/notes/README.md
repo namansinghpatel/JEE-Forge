@@ -46,5 +46,5 @@ Sign in with the Google account these files are shared with.
 
 | What | Open |
 |---|---|
-| Chapter notes (PDF, 20 pages) | your folder `Temporary/12thC(2)`: `12thC(2)L4_done.pdf` |
-| The same pages as photos | your folder `Temporary/Class-12-Amines_done` |
+| Chapter notes (PDF, 20 pages) | [Open in Drive](https://drive.google.com/file/d/1it2pMeU3Z_mv--A9Wozg8FJG7N656t60/view) |
+| The same pages as photos | [Open folder: file `..._photos.pdf`](https://drive.google.com/drive/folders/1TJ7h-fwQEkQuB8asaIeDLkER0WVd49te) |

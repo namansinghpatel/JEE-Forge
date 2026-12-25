@@ -33,4 +33,4 @@ Sign in with the Google account these files are shared with.
 
 | What | Open |
 |---|---|
-| Chapter notes (PDF, 14 pages) | your folder `Temporary/Maths`: `Class12th_Probability_done.pdf` |
+| Chapter notes (PDF, 14 pages) | [Open in Drive](https://drive.google.com/file/d/1qhztLYto5o9rrPkyG1rNPX0n4Q4TcMlX/view) |

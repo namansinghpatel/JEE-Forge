@@ -33,4 +33,4 @@ Sign in with the Google account these files are shared with.
 
 | What | Open |
 |---|---|
-| Chapter notes (PDF, 13 pages) | your folder `Temporary/Maths`: `Chapter_10_Vector_Algebra_done.pdf` |
+| Chapter notes (PDF, 13 pages) | [Open in Drive](https://drive.google.com/file/d/1BYFP0Q47N7GGOO3Qx_IKjvYIp3cO0yDE/view) |

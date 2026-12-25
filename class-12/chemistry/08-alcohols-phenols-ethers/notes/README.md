@@ -46,4 +46,4 @@ Sign in with the Google account these files are shared with.
 | What | Open |
 |---|---|
 | Chapter notes (PDF, 17 pages) | [Open in Drive](https://drive.google.com/file/d/1Qra7k59P_tVgs_cpe_zXfpzq9SyGEXvb/view) |
-| Album: Alcohols, Phenols, Ethers | [Open in Drive](https://drive.google.com/drive/folders/1KYtxtyzi6JGf34vtLZxZryG0q0Rhca5z) |
+| Album: Alcohols, Phenols, Ethers | [Open PDF](https://drive.google.com/file/d/16Zs2qdBsuZiDXG7XrX_YZfyVP8VoUupn/view) |

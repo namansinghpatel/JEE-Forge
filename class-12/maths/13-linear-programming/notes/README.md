@@ -39,4 +39,4 @@ Sign in with the Google account these files are shared with.
 
 | What | Open |
 |---|---|
-| Chapter notes (PDF, 14 pages) | your folder `Temporary/Maths`: `Class12th_LinearProgrammingProblem_done.pdf` |
+| Chapter notes (PDF, 14 pages) | [Open in Drive](https://drive.google.com/file/d/1eHxpaV1MsGlHj1tYc-GILTjAbSDzxJP8/view) |

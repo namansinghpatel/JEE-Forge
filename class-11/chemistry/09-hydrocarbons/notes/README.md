@@ -53,4 +53,4 @@ Sign in with the Google account these files are shared with.
 | What | Open |
 |---|---|
 | Chapter notes (PDF, 18 pages) | [Open in Drive](https://drive.google.com/file/d/1BZB8Ac4Ga_erBazgY6RXMEk96eCnMIc_/view) |
-| Same notes as pictures (with pages 19 and 20) | [Open folder](https://drive.google.com/drive/folders/1qkx5_bRgumMtXnfx1cxP92ULyZMp43x0) |
+| Same notes as pictures (with pages 19 and 20) | [Open folder: file `..._photos.pdf`](https://drive.google.com/drive/folders/17b7v384wNm-i176jX4gf0PG15rHu8zv0) |

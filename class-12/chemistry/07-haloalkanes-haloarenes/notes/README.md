@@ -42,4 +42,4 @@ Sign in with the Google account these files are shared with.
 | What | Open |
 |---|---|
 | Chapter notes (PDF, 18 pages) | [Open in Drive](https://drive.google.com/file/d/1GYu32UGQDkNnbVuI89BaB3vzwvflnZs1/view) |
-| Album: Haloalkanes and Haloarenes (19 pictures) | [Open in Drive](https://drive.google.com/drive/folders/1q8b5YMft7qy_BGsyE8YL_wg1BIpt-l-r) |
+| Album: Haloalkanes and Haloarenes (19 pictures) | [Open PDF](https://drive.google.com/file/d/1YJajSmSVgdcQ8G5hDII1c6UtTXXL1T-G/view) |

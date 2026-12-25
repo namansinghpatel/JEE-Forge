@@ -48,4 +48,4 @@ Sign in with the Google account these files are shared with.
 | What | Open |
 |---|---|
 | Chapter notes (PDF) | [Open in Drive](https://drive.google.com/file/d/178Sc1KMNGwSFjCnU-AoUxdN0Ppv0MwCd/view) |
-| Same notes as pictures (page 4 is only in the PDF) | [Open folder](https://drive.google.com/drive/folders/1-GOLIY79aPeH9CRn3mD1QKIKfMNRAS2R) |
+| Same notes as pictures (page 4 is only in the PDF) | [Open folder: file `..._photos.pdf`](https://drive.google.com/drive/folders/1HBBTpqLltcnQdLjF9imEvNrNNWmsPadI) |
