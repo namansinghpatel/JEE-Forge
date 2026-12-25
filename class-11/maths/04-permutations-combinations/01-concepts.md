@@ -4,6 +4,8 @@
 > **Prerequisites:** multiplication, powers, subsets from Chapter 1
 > **JEE weightage:** High: one or two questions a year in JEE Main, and the basis for the binomial theorem and probability.
 
+> 🌱 **New to this chapter? Start with [Learn It Step by Step](./00-learn.md).** This page is for revision.
+
 > 🖨️ **Print it in colour:** [concepts.pdf](./assets/concepts.pdf)
 
 ## 📑 Index
