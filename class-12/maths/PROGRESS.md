@@ -9,7 +9,7 @@ Live status of every chapter. Each built chapter has `00-learn` (first learning)
 | 02 | [Inverse Trigonometric Functions](./02-inverse-trigonometry/) | ✅ built · ⭐ new standard |
 | 03 | Matrices | ⬜ planned |
 | 04 | Determinants | ⬜ planned |
-| 05 | Continuity & Differentiability | ⬜ planned |
+| 05 | [Continuity & Differentiability](./05-continuity-differentiability/) | ✅ built · ⭐ new standard |
 | 06 | Application of Derivatives | ⬜ planned |
 | 07 | Integrals | ⬜ planned |
 | 08 | Application of Integrals | ⬜ planned |
@@ -38,6 +38,14 @@ notes are linked from `notes/README.md` (Google Drive). Own handwritten pages go
 concepts (17 sections: 10 core + 6 Advanced + a **Go deeper** map:
 from principal values and the six graphs over conversions, complementary angles and sums with the $\pi$ correction to double angles, then zigzag graphs, equations, telescoping series and range questions) · **45 solved** (15/15/15) · **45 practice** (15/15/15, hints + solutions) ·
 deep dive (10 sections, including this chapter in the sky) · one-page printable formula sheet. Answers were checked with
+a program. All shown as handwritten-style colour cards with a text version under each card, plus printable PDFs in `assets/`. Source
+notes are linked from `notes/README.md` (Google Drive). Own handwritten pages go in `notes/my-pages/`.
+
+### 05 — Continuity & Differentiability ✅ (built 2026-12-25, new standard)
+**Learn It Step by Step** (15 lessons, each with three practice steps) · 8 moving pictures in the chapter ·
+concepts (18 sections: 11 core + 6 Advanced + a **Go deeper** map:
+from continuity and the kinds of breaks over corners, all rules, implicit, logarithmic and parametric differentiation to the second derivative, then functions in pieces, $|x|$ and $[x]$, substitution, $n$-fold derivatives, Rolle and Lagrange, and equations with $f'$) · **45 solved** (15/15/15) · **45 practice** (15/15/15, hints + solutions) ·
+deep dive (9 sections, including this chapter in the sky) · one-page printable formula sheet. Answers were checked with
 a program. All shown as handwritten-style colour cards with a text version under each card, plus printable PDFs in `assets/`. Source
 notes are linked from `notes/README.md` (Google Drive). Own handwritten pages go in `notes/my-pages/`.
 
