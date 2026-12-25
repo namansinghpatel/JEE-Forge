@@ -4,6 +4,8 @@
 > **Prerequisites:** $\binom nr$ from Chapter 4, powers, geometric series
 > **JEE weightage:** High: one question nearly every time in JEE Main (coefficient, constant term, sum of coefficients, remainder).
 
+> 🌱 **New to this chapter? Start with [Learn It Step by Step](./00-learn.md).** This page is for revision.
+
 > 🖨️ **Print it in colour:** [concepts.pdf](./assets/concepts.pdf)
 
 ## 📑 Index
