@@ -4,6 +4,8 @@
 > **Prerequisites:** sums ($\sum$), sets and Venn diagrams (Chapter 1), counting (Chapter 4)
 > **JEE weightage:** Very high: nearly every JEE Main paper has one question on variance and one on probability.
 
+> 🌱 **New to this chapter? Start with [Learn It Step by Step](./00-learn.md).** This page is for revision.
+
 > 🖨️ **Print it in colour:** [concepts.pdf](./assets/concepts.pdf)
 
 ## 📑 Index
