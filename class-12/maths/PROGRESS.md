@@ -7,17 +7,17 @@ Live status of every chapter. Each built chapter has `00-learn` (first learning)
 |---|---|---|
 | 01 | [Relations & Functions](./01-relations-functions/) | ✅ built · ⭐ new standard |
 | 02 | [Inverse Trigonometric Functions](./02-inverse-trigonometry/) | ✅ built · ⭐ new standard |
-| 03 | Matrices | ⬜ planned |
-| 04 | Determinants | ⬜ planned |
+| 03 | [Matrices](./03-matrices/) | ✅ built · ⭐ new standard |
+| 04 | [Determinants](./04-determinants/) | ✅ built · ⭐ new standard |
 | 05 | [Continuity & Differentiability](./05-continuity-differentiability/) | ✅ built · ⭐ new standard |
 | 06 | [Application of Derivatives](./06-application-of-derivatives/) | ✅ built · ⭐ new standard |
 | 07 | [Integrals](./07-integrals/) | ✅ built · ⭐ new standard |
 | 08 | [Application of Integrals](./08-application-of-integrals/) | ✅ built · ⭐ new standard |
-| 09 | Differential Equations | ⬜ planned |
-| 10 | Vector Algebra | ⬜ planned |
-| 11 | Three-Dimensional Geometry | ⬜ planned |
-| 12 | Probability | ⬜ planned |
-| 13 | Linear Programming | ⬜ planned |
+| 09 | [Differential Equations](./09-differential-equations/) | ✅ built · ⭐ new standard |
+| 10 | [Vector Algebra](./10-vector-algebra/) | ✅ built · ⭐ new standard |
+| 11 | [Three-Dimensional Geometry](./11-three-dimensional-geometry/) | ✅ built · ⭐ new standard |
+| 12 | [Probability](./12-probability/) | ✅ built · ⭐ new standard |
+| 13 | [Linear Programming](./13-linear-programming/) | ✅ built · ⭐ new standard |
 
 **Legend:** ✅ built · 🟨 in progress · ⬜ planned
 
@@ -38,6 +38,22 @@ notes are linked from `notes/README.md` (Google Drive). Own handwritten pages go
 concepts (17 sections: 10 core + 6 Advanced + a **Go deeper** map:
 from principal values and the six graphs over conversions, complementary angles and sums with the $\pi$ correction to double angles, then zigzag graphs, equations, telescoping series and range questions) · **45 solved** (15/15/15) · **45 practice** (15/15/15, hints + solutions) ·
 deep dive (10 sections, including this chapter in the sky) · one-page printable formula sheet. Answers were checked with
+a program. All shown as handwritten-style colour cards with a text version under each card, plus printable PDFs in `assets/`. Source
+notes are linked from `notes/README.md` (Google Drive). Own handwritten pages go in `notes/my-pages/`.
+
+### 03 — Matrices ✅ (built 2026-12-25, new standard)
+**Learn It Step by Step** (13 lessons, each with three practice steps) · 8 moving pictures in the chapter ·
+concepts (18 sections: 11 core + 6 Advanced + a **Go deeper** map:
+from order and types over sums, the row times column rule and its strange laws, powers, transpose, symmetric and skew parts and trace to the inverse and row operations, then the Cayley–Hamilton rule, special matrices, large powers with the binomial theorem, commuting, counting and matrices as maps of the plane) · **45 solved** (15/15/15) · **45 practice** (15/15/15, hints + solutions) ·
+deep dive (5 sections, including this chapter in the sky) · one-page printable formula sheet. Answers were checked with
+a program. All shown as handwritten-style colour cards with a text version under each card, plus printable PDFs in `assets/`. Source
+notes are linked from `notes/README.md` (Google Drive). Own handwritten pages go in `notes/my-pages/`.
+
+### 04 — Determinants ✅ (built 2026-12-25, new standard)
+**Learn It Step by Step** (13 lessons, each with three practice steps) · 7 moving pictures in the chapter ·
+concepts (17 sections: 10 core + 6 Advanced + a **Go deeper** map:
+from the value, minors and cofactors over the properties, fast calculation, products and area to the adjoint, the inverse and linear systems with all their cases, then standard determinants, splitting and products, skew and complex ones, derivatives and sums of determinants, adjoint chains and parameters) · **45 solved** (15/15/15) · **45 practice** (15/15/15, hints + solutions) ·
+deep dive (5 sections, including this chapter in the sky) · one-page printable formula sheet. Answers were checked with
 a program. All shown as handwritten-style colour cards with a text version under each card, plus printable PDFs in `assets/`. Source
 notes are linked from `notes/README.md` (Google Drive). Own handwritten pages go in `notes/my-pages/`.
 
@@ -70,6 +86,46 @@ notes are linked from `notes/README.md` (Google Drive). Own handwritten pages go
 concepts (16 sections: 9 core + 6 Advanced + a **Go deeper** map:
 from the area under a curve, below the axis and between two curves over horizontal strips, corners, symmetry, circle, ellipse, parabola and $|x|$ to regions given by inequalities, crossing curves, pieces, parameters, tangents, inverse functions and curves with a parameter) · **45 solved** (15/15/15) · **45 practice** (15/15/15, hints + solutions) ·
 deep dive (8 sections, including this chapter in the sky) · one-page printable formula sheet. Answers were checked with
+a program. All shown as handwritten-style colour cards with a text version under each card, plus printable PDFs in `assets/`. Source
+notes are linked from `notes/README.md` (Google Drive). Own handwritten pages go in `notes/my-pages/`.
+
+### 09 — Differential Equations ✅ (built 2026-12-25, new standard)
+**Learn It Step by Step** (13 lessons, each with three practice steps) · 8 moving pictures in the chapter ·
+concepts (17 sections: 10 core + 6 Advanced + a **Go deeper** map:
+from order, degree and families of curves over separable, $f(ax+by+c)$, homogeneous and linear equations to growth, cooling and curves with a tangent property, then slope fields, Bernoulli, exact pieces, orthogonal trajectories, tanks, logistic growth and integral equations) · **45 solved** (15/15/15) · **45 practice** (15/15/15, hints + solutions) ·
+deep dive (7 sections, including this chapter in the sky) · one-page printable formula sheet. Answers were checked with
+a program. All shown as handwritten-style colour cards with a text version under each card, plus printable PDFs in `assets/`. Source
+notes are linked from `notes/README.md` (Google Drive). Own handwritten pages go in `notes/my-pages/`.
+
+### 10 — Vector Algebra ✅ (built 2026-12-25, new standard)
+**Learn It Step by Step** (13 lessons, each with three practice steps) · 8 moving pictures in the chapter ·
+concepts (16 sections: 9 core + 6 Advanced + a **Go deeper** map:
+from arrows, sums and components over direction cosines, the section formula, dot product, projection, cross product and areas to the box product, coplanar vectors, the triple cross product, bases, vector equations and geometry with vectors) · **45 solved** (15/15/15) · **45 practice** (15/15/15, hints + solutions) ·
+deep dive (7 sections, including this chapter in the sky) · one-page printable formula sheet. Answers were checked with
+a program. All shown as handwritten-style colour cards with a text version under each card, plus printable PDFs in `assets/`. Source
+notes are linked from `notes/README.md` (Google Drive). Own handwritten pages go in `notes/my-pages/`.
+
+### 11 — Three-Dimensional Geometry ✅ (built 2026-12-25, new standard)
+**Learn It Step by Step** (13 lessons, each with three practice steps) · 8 moving pictures in the chapter ·
+concepts (17 sections: 10 core + 6 Advanced + a **Go deeper** map:
+from direction cosines and the equations of a line over angles, foot, image and skew lines to planes, their angles and distances and the meeting of line and plane, then lines from two planes, families, bisectors, the common perpendicular, three planes and reflected lines) · **45 solved** (15/15/15) · **45 practice** (15/15/15, hints + solutions) ·
+deep dive (8 sections, including this chapter in the sky) · one-page printable formula sheet. Answers were checked with
+a program. All shown as handwritten-style colour cards with a text version under each card, plus printable PDFs in `assets/`. Source
+notes are linked from `notes/README.md` (Google Drive). Own handwritten pages go in `notes/my-pages/`.
+
+### 12 — Probability ✅ (built 2026-12-25, new standard)
+**Learn It Step by Step** (13 lessons, each with three practice steps) · 8 moving pictures in the chapter ·
+concepts (16 sections: 9 core + 6 Advanced + a **Go deeper** map:
+from conditional probability over the product rule, independence, total probability and Bayes to random variables, mean, variance and the binomial distribution, then endless games, recursion, repeated evidence, geometric probability, matching and expected values by parts) · **45 solved** (15/15/15) · **45 practice** (15/15/15, hints + solutions) ·
+deep dive (5 sections, including this chapter in the sky) · one-page printable formula sheet. Answers were checked with
+a program. All shown as handwritten-style colour cards with a text version under each card, plus printable PDFs in `assets/`. Source
+notes are linked from `notes/README.md` (Google Drive). Own handwritten pages go in `notes/my-pages/`.
+
+### 13 — Linear Programming ✅ (built 2026-12-25, new standard)
+**Learn It Step by Step** (12 lessons, each with three practice steps) · 7 moving pictures in the chapter ·
+concepts (15 sections: 9 core + 5 Advanced + a **Go deeper** map:
+from words to inequalities, half-planes, the feasible region, the corner theorem and the sliding line to many solutions, unbounded and empty regions and real problems, then changing goals, whole-number solutions, circles and slopes over a region, proofs by adding, and three unknowns) · **45 solved** (15/15/15) · **45 practice** (15/15/15, hints + solutions) ·
+deep dive (5 sections, including this chapter in the sky) · one-page printable formula sheet. Answers were checked with
 a program. All shown as handwritten-style colour cards with a text version under each card, plus printable PDFs in `assets/`. Source
 notes are linked from `notes/README.md` (Google Drive). Own handwritten pages go in `notes/my-pages/`.
 
