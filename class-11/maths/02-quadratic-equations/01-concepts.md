@@ -4,6 +4,8 @@
 > **Prerequisites:** factorising and simple equations from Class 10
 > **JEE weightage:** High: one or two direct questions a year in JEE Main. The discriminant and the sign of a quadratic return in nearly every other chapter.
 
+> 🌱 **New to this chapter? Start with [Learn It Step by Step](./00-learn.md).** This page is for revision.
+
 > 🖨️ **Print it in colour:** [concepts.pdf](./assets/concepts.pdf)
 
 ## 📑 Index
