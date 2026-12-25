@@ -6,7 +6,7 @@
 
 > **Convention:** $R = 8.3\ \mathrm{J/(mol\ K)}$, $k_B = 1.38\times10^{-23}$ J/K, $N_A = 6.02\times10^{23}$. Gases are ideal. Diatomic gases do not vibrate unless stated.
 
-Related: [Concepts](./01-concepts.md) · [Solved Numericals](./02-solved-numericals.md) · [Formula Sheet](./05-formula-recap.md)
+Related: [Concepts](./01-concepts.md) · [Solved Numericals](./02-solved-numericals.md) · [Formula Sheet](./05-formula-recap.md) · [🎓 IIT-JEE Zone](./06-iit-jee.md)
 
 ---
 
@@ -1124,4 +1124,4 @@ In each stroke the gas spreads into $5$ L.
 
 ---
 
-**Next:** [Deep Dive →](./04-deep-dive.md) · [Formula Sheet →](./05-formula-recap.md)
+**Next:** [IIT-JEE Zone →](./06-iit-jee.md) · [Deep Dive →](./04-deep-dive.md) · [Formula Sheet →](./05-formula-recap.md)
