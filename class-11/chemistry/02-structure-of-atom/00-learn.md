@@ -100,7 +100,7 @@ $r=\frac{227.5}{5\cdot10^6}=4.6\cdot10^{-5}$ nm $=\mathbf{4.6\cdot10^{-14}}$ **m
 
 </details>
 
-🎯 **More of this kind:** [B1](./02-solved-numericals.md#b1) · [P1](./03-practice.md#p1) · [P12](./03-practice.md#p12) · [P26](./03-practice.md#p26) · [M14](./02-solved-numericals.md#m14)
+🎯 **More of this kind:** [B1](./02-solved-numericals.md#b1--counting-particles) · [P1](./03-practice.md#p1--particles-in-chloride) · [P12](./03-practice.md#p12--isoelectronic-with-argon) · [P26](./03-practice.md#p26--unknown-ion) · [M14](./02-solved-numericals.md#m14--a-mystery-ion)
 
 ---
 
@@ -173,7 +173,7 @@ $\lambda=\frac{1240}{2.52}=\mathbf{492}$ **nm** or shorter: blue light is enough
 
 </details>
 
-🎯 **More of this kind:** [B2](./02-solved-numericals.md#b2) · [B3](./02-solved-numericals.md#b3) · [P2](./03-practice.md#p2) · [P3](./03-practice.md#p3) · [A12](./02-solved-numericals.md#a12) · [P43](./03-practice.md#p43)
+🎯 **More of this kind:** [B2](./02-solved-numericals.md#b2--energy-of-a-photon) · [B3](./02-solved-numericals.md#b3--wavenumber) · [P2](./03-practice.md#p2--a-mole-of-photons) · [P3](./03-practice.md#p3--radio-waves) · [A12](./02-solved-numericals.md#a12--breaking-iodine) · [P43](./03-practice.md#p43--faint-light)
 
 ---
 
@@ -249,7 +249,7 @@ $W_0=3.10-1.00=\mathbf{2.10}$ **eV**. Limit: $\frac{1240}{2.10}=\mathbf{590}$ **
 
 </details>
 
-🎯 **More of this kind:** [B15](./02-solved-numericals.md#b15) · [M1](./02-solved-numericals.md#m1) · [A1](./02-solved-numericals.md#a1) · [A2](./02-solved-numericals.md#a2) · [P15](./03-practice.md#p15) · [P17](./03-practice.md#p17) · [P37](./03-practice.md#p37)
+🎯 **More of this kind:** [B15](./02-solved-numericals.md#b15--photoelectric-effect) · [M1](./02-solved-numericals.md#m1--from-threshold-to-speed) · [A1](./02-solved-numericals.md#a1--two-colours-on-one-metal) · [A2](./02-solved-numericals.md#a2--plancks-constant-from-a-graph) · [P15](./03-practice.md#p15--threshold-wavelength) · [P17](./03-practice.md#p17--speed-of-a-photoelectron) · [P37](./03-practice.md#p37--photoelectric-statements)
 
 ---
 
@@ -327,7 +327,7 @@ Hydrogen $3\to2$: $13.6\left(\frac14-\frac19\right)=1.89$ eV: $\frac{1240}{1.89}
 
 </details>
 
-🎯 **More of this kind:** [B4](./02-solved-numericals.md#b4) · [B5](./02-solved-numericals.md#b5) · [B6](./02-solved-numericals.md#b6) · [M6](./02-solved-numericals.md#m6) · [P4](./03-practice.md#p4) · [P5](./03-practice.md#p5) · [P7](./03-practice.md#p7) · [P14](./03-practice.md#p14) · [P27](./03-practice.md#p27) · [P38](./03-practice.md#p38)
+🎯 **More of this kind:** [B4](./02-solved-numericals.md#b4--energy-levels-of-hydrogen) · [B5](./02-solved-numericals.md#b5--bohr-radii) · [B6](./02-solved-numericals.md#b6--speed-in-an-orbit) · [M6](./02-solved-numericals.md#m6--kinetic-and-potential-energy) · [P4](./03-practice.md#p4--helium-ion) · [P5](./03-practice.md#p5--ratio-of-radii) · [P7](./03-practice.md#p7--inside-the-third-shell) · [P14](./03-practice.md#p14--second-ionisation-of-helium) · [P27](./03-practice.md#p27--turns-per-second) · [P38](./03-practice.md#p38--matching-bohrs-formulas)
 
 ---
 
@@ -397,7 +397,7 @@ $13.6\cdot25=340$ eV: $\frac{1240}{340}=\mathbf{3.65}$ **nm**.
 
 </details>
 
-🎯 **More of this kind:** [B7](./02-solved-numericals.md#b7) · [B8](./02-solved-numericals.md#b8) · [M3](./02-solved-numericals.md#m3) · [M5](./02-solved-numericals.md#m5) · [A3](./02-solved-numericals.md#a3) · [A4](./02-solved-numericals.md#a4) · [A15](./02-solved-numericals.md#a15) · [P6](./03-practice.md#p6) · [P16](./03-practice.md#p16) · [P18](./03-practice.md#p18) · [P34](./03-practice.md#p34)
+🎯 **More of this kind:** [B7](./02-solved-numericals.md#b7--the-red-line-of-hydrogen) · [B8](./02-solved-numericals.md#b8--how-many-lines) · [M3](./02-solved-numericals.md#m3--same-line-from-another-ion) · [M5](./02-solved-numericals.md#m5--limits-of-two-series) · [A3](./02-solved-numericals.md#a3--which-ion-and-which-level) · [A4](./02-solved-numericals.md#a4--lines-from-level-four) · [A15](./02-solved-numericals.md#a15--the-lines-that-fooled-astronomers) · [P6](./03-practice.md#p6--name-the-series) · [P16](./03-practice.md#p16--second-lyman-line) · [P18](./03-practice.md#p18--limits-compared) · [P34](./03-practice.md#p34--visible-lines)
 
 ---
 
@@ -471,7 +471,7 @@ $\lambda=2\pi\cdot0.529\cdot3=\mathbf{10}$ **Å**. In general $\lambda_n=3.32\th
 
 </details>
 
-🎯 **More of this kind:** [B9](./02-solved-numericals.md#b9) · [M4](./02-solved-numericals.md#m4) · [M7](./02-solved-numericals.md#m7) · [A13](./02-solved-numericals.md#a13) · [P11](./03-practice.md#p11) · [P20](./03-practice.md#p20) · [P21](./03-practice.md#p21) · [P36](./03-practice.md#p36) · [P39](./03-practice.md#p39)
+🎯 **More of this kind:** [B9](./02-solved-numericals.md#b9--wavelength-of-an-electron) · [M4](./02-solved-numericals.md#m4--electron-and-proton) · [M7](./02-solved-numericals.md#m7--waves-in-an-orbit) · [A13](./02-solved-numericals.md#a13--photon-and-electron-of-equal-wavelength) · [P11](./03-practice.md#p11--wavelength-of-a-ball) · [P20](./03-practice.md#p20--voltage-for-electron-waves) · [P21](./03-practice.md#p21--same-kinetic-energy) · [P36](./03-practice.md#p36--counting-waves) · [P39](./03-practice.md#p39--four-times-the-voltage)
 
 ---
 
@@ -545,7 +545,7 @@ $E=5.3\cdot10^{-21}\cdot3\cdot10^8=1.6\cdot10^{-12}$ J $=\mathbf{10}$ **million 
 
 </details>
 
-🎯 **More of this kind:** [B10](./02-solved-numericals.md#b10) · [M15](./02-solved-numericals.md#m15) · [P22](./03-practice.md#p22)
+🎯 **More of this kind:** [B10](./02-solved-numericals.md#b10--uncertainty-in-speed) · [M15](./02-solved-numericals.md#m15--how-well-is-the-position-known) · [P22](./03-practice.md#p22--uncertainty-for-a-dust-grain)
 
 ---
 
@@ -616,7 +616,7 @@ $m_l=+1$ exists for $l=1,2,3$: three orbitals: $\mathbf6$ electrons.
 
 </details>
 
-🎯 **More of this kind:** [B11](./02-solved-numericals.md#b11) · [B12](./02-solved-numericals.md#b12) · [M8](./02-solved-numericals.md#m8) · [M13](./02-solved-numericals.md#m13) · [P8](./03-practice.md#p8) · [P9](./03-practice.md#p9) · [P24](./03-practice.md#p24) · [P45](./03-practice.md#p45)
+🎯 **More of this kind:** [B11](./02-solved-numericals.md#b11--which-sets-are-allowed) · [B12](./02-solved-numericals.md#b12--orbitals-in-a-shell) · [M8](./02-solved-numericals.md#m8--counting-electrons-by-quantum-numbers) · [M13](./02-solved-numericals.md#m13--electrons-of-each-type) · [P8](./03-practice.md#p8--name-the-orbitals) · [P9](./03-practice.md#p9--orientations-of-f) · [P24](./03-practice.md#p24--zero-magnetic-quantum-number) · [P45](./03-practice.md#p45--angular-momentum-of-orbitals)
 
 ---
 
@@ -692,7 +692,7 @@ With $Z=2$ everything shrinks by $2$: $r=\frac{2a_0}2=\mathbf{0.53}$ **Å**.
 
 </details>
 
-🎯 **More of this kind:** [B13](./02-solved-numericals.md#b13) · [A6](./02-solved-numericals.md#a6) · [A7](./02-solved-numericals.md#a7) · [A8](./02-solved-numericals.md#a8) · [P13](./03-practice.md#p13) · [P35](./03-practice.md#p35)
+🎯 **More of this kind:** [B13](./02-solved-numericals.md#b13--nodes) · [A6](./02-solved-numericals.md#a6--matching-orbitals-and-nodes) · [A7](./02-solved-numericals.md#a7--where-is-the-node) · [A8](./02-solved-numericals.md#a8--most-likely-distance) · [P13](./03-practice.md#p13--nodes-of-5s) · [P35](./03-practice.md#p35--nodes-of-3s)
 
 ---
 
@@ -763,7 +763,7 @@ Two inner electrons shield nearly two charges, but not completely ($1.26$ instea
 
 </details>
 
-🎯 **More of this kind:** [M10](./02-solved-numericals.md#m10) · [P29](./03-practice.md#p29) · [P33](./03-practice.md#p33)
+🎯 **More of this kind:** [M10](./02-solved-numericals.md#m10--order-of-energies) · [P29](./03-practice.md#p29--filling-order) · [P33](./03-practice.md#p33--lithium-imitates-hydrogen)
 
 ---
 
@@ -835,7 +835,7 @@ Oxygen $2p^4$: boxes with $2,1,1$: two single electrons. Oxygen is pulled by a m
 
 </details>
 
-🎯 **More of this kind:** [B14](./02-solved-numericals.md#b14) · [M9](./02-solved-numericals.md#m9) · [P10](./03-practice.md#p10) · [P23](./03-practice.md#p23) · [P30](./03-practice.md#p30)
+🎯 **More of this kind:** [B14](./02-solved-numericals.md#b14--iron-and-its-ion) · [M9](./02-solved-numericals.md#m9--an-ion-of-manganese) · [P10](./03-practice.md#p10--copper) · [P23](./03-practice.md#p23--cobalt-ion) · [P30](./03-practice.md#p30--the-last-electron-of-potassium)
 
 ---
 
@@ -907,7 +907,7 @@ The sixth electron brings **no** new exchange pair, but it must share a box. So 
 
 </details>
 
-🎯 **More of this kind:** [A9](./02-solved-numericals.md#a9) · [P25](./03-practice.md#p25) · [P40](./03-practice.md#p40) · [P41](./03-practice.md#p41)
+🎯 **More of this kind:** [A9](./02-solved-numericals.md#a9--exchange-pairs-in-chromium) · [P25](./03-practice.md#p25--most-unpaired-electrons) · [P40](./03-practice.md#p40--exchange-pairs-in-copper) · [P41](./03-practice.md#p41--two-magnetic-moments)
 
 ---
 
@@ -989,7 +989,7 @@ $r=\frac{0.529}{207}$ Å $=\mathbf{2.6\cdot10^{-13}}$ **m**. $E=-13.6\cdot207=\m
 
 </details>
 
-🎯 **More of this kind:** [M2](./02-solved-numericals.md#m2) · [M11](./02-solved-numericals.md#m11) · [M12](./02-solved-numericals.md#m12) · [A5](./02-solved-numericals.md#a5) · [A10](./02-solved-numericals.md#a10) · [A11](./02-solved-numericals.md#a11) · [A13](./02-solved-numericals.md#a13) · [A14](./02-solved-numericals.md#a14) · [P19](./03-practice.md#p19) · [P28](./03-practice.md#p28) · [P31](./03-practice.md#p31) · [P32](./03-practice.md#p32) · [P42](./03-practice.md#p42) · [P44](./03-practice.md#p44)
+🎯 **More of this kind:** [M2](./02-solved-numericals.md#m2--absorbing-and-emitting) · [M11](./02-solved-numericals.md#m11--tearing-off-the-last-electron) · [M12](./02-solved-numericals.md#m12--ionising-sodium) · [A5](./02-solved-numericals.md#a5--a-heavy-electron) · [A10](./02-solved-numericals.md#a10--statements-on-orbitals) · [A11](./02-solved-numericals.md#a11--from-angular-momentum-to-infrared) · [A13](./02-solved-numericals.md#a13--photon-and-electron-of-equal-wavelength) · [A14](./02-solved-numericals.md#a14--a-galaxy-moving-away) · [P19](./03-practice.md#p19--excited-by-ultraviolet-light) · [P28](./03-practice.md#p28--a-mole-of-excited-atoms) · [P31](./03-practice.md#p31--from-ionisation-energy-to-x-rays) · [P32](./03-practice.md#p32--one-atom-lights-up-another) · [P42](./03-practice.md#p42--the-balmer-jump-of-a-star) · [P44](./03-practice.md#p44--x-ray-tube)
 
 ---
 

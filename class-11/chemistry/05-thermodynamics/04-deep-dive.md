@@ -245,7 +245,7 @@ $\Delta G = \Delta H-T\Delta S$ is a straight line (if $\Delta H$ and $\Delta S$
 **The Sun pays the bill.** Plants build ordered sugar from $\mathrm{CO_2}$ and water. The entropy of the plant falls. Sunlight makes this possible, and the total entropy still grows.
 
 > [!NOTE]
-> The second law gives time its direction. Films of falling and breaking glass look strange backwards, because the total entropy would fall. Try [P40](./03-practice.md#p40).
+> The second law gives time its direction. Films of falling and breaking glass look strange backwards, because the total entropy would fall. Try [P40](./03-practice.md#p40--hydrogen-on-the-sun).
 
 </details>
 

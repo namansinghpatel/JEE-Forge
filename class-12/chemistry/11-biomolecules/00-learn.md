@@ -92,7 +92,7 @@ Five CHOH groups (page 5 of the coaching notes): that would be a sugar with $7$ 
 
 </details>
 
-🎯 **More of this kind:** [B1](./02-solved-numericals.md#b1) · [B2](./02-solved-numericals.md#b2) · [B3](./02-solved-numericals.md#b3) · [M1](./02-solved-numericals.md#m1) · [M2](./02-solved-numericals.md#m2) · [P1](./03-practice.md#p1) · [P2](./03-practice.md#p2) · [P3](./03-practice.md#p3) · [P16](./03-practice.md#p16) · [A12](./02-solved-numericals.md#a12)
+🎯 **More of this kind:** [B1](./02-solved-numericals.md#b1--sort-them) · [B2](./02-solved-numericals.md#b2--six-in-a-row) · [B3](./02-solved-numericals.md#b3--five-oh) · [M1](./02-solved-numericals.md#m1--count-the-c) · [M2](./02-solved-numericals.md#m2--what-the-chain-cannot-explain) · [P1](./03-practice.md#p1--class) · [P2](./03-practice.md#p2--right-or-left) · [P3](./03-practice.md#p3--strong-acid) · [P16](./03-practice.md#p16--six-carbon) · [A12](./02-solved-numericals.md#a12--methanol-and-acid)
 
 ---
 
@@ -166,7 +166,7 @@ $\alpha$ and $\beta$ are mirror pictures. They differ only at **one** of five ch
 
 </details>
 
-🎯 **More of this kind:** [B4](./02-solved-numericals.md#b4) · [P4](./03-practice.md#p4) · [P5](./03-practice.md#p5) · [P17](./03-practice.md#p17) · [P18](./03-practice.md#p18) · [M3](./02-solved-numericals.md#m3) · [M4](./02-solved-numericals.md#m4) · [A11](./02-solved-numericals.md#a11) · [A13](./02-solved-numericals.md#a13)
+🎯 **More of this kind:** [B4](./02-solved-numericals.md#b4--two-anomers) · [P4](./03-practice.md#p4--ring-size) · [P5](./03-practice.md#p5--end-value) · [P17](./03-practice.md#p17--chiral) · [P18](./03-practice.md#p18--name-of-the-pair) · [M3](./02-solved-numericals.md#m3--down-down-up-down) · [M4](./02-solved-numericals.md#m4--how-much-alpha) · [A11](./02-solved-numericals.md#a11--how-many-sugars) · [A13](./02-solved-numericals.md#a13--why-more-beta)
 
 ---
 
@@ -235,7 +235,7 @@ Copying the rings of the coaching notes: OH groups are missing there.
 
 </details>
 
-🎯 **More of this kind:** [A5](./02-solved-numericals.md#a5) · [P35](./03-practice.md#p35) · [P36](./03-practice.md#p36) · [P37](./03-practice.md#p37) · [A8](./02-solved-numericals.md#a8)
+🎯 **More of this kind:** [A5](./02-solved-numericals.md#a5--mirror-plane) · [P35](./03-practice.md#p35--epimer) · [P36](./03-practice.md#p36--one-more) · [P37](./03-practice.md#p37--closed) · [A8](./02-solved-numericals.md#a8--down-one-step)
 
 ---
 
@@ -308,7 +308,7 @@ Sucrose joins C-1 with C-1 (drawing in the coaching notes).
 
 </details>
 
-🎯 **More of this kind:** [B5](./02-solved-numericals.md#b5) · [B6](./02-solved-numericals.md#b6) · [M5](./02-solved-numericals.md#m5) · [M6](./02-solved-numericals.md#m6) · [M15](./02-solved-numericals.md#m15) · [P6](./03-practice.md#p6) · [P7](./03-practice.md#p7) · [P19](./03-practice.md#p19) · [P20](./03-practice.md#p20) · [A4](./02-solved-numericals.md#a4)
+🎯 **More of this kind:** [B5](./02-solved-numericals.md#b5--two-sugars) · [B6](./02-solved-numericals.md#b6--who-reduces) · [M5](./02-solved-numericals.md#m5--ketone-reduces) · [M6](./02-solved-numericals.md#m6--invert-sugar) · [M15](./02-solved-numericals.md#m15--reducing-by-looking) · [P6](./03-practice.md#p6--five-ring) · [P7](./03-practice.md#p7--milk) · [P19](./03-practice.md#p19--reduce-it) · [P20](./03-practice.md#p20--four-units) · [A4](./02-solved-numericals.md#a4--milk-sugar-marked)
 
 ---
 
@@ -381,7 +381,7 @@ Cellulose is made of another sugar.
 
 </details>
 
-🎯 **More of this kind:** [B7](./02-solved-numericals.md#b7) · [M7](./02-solved-numericals.md#m7) · [P8](./03-practice.md#p8) · [P21](./03-practice.md#p21)
+🎯 **More of this kind:** [B7](./02-solved-numericals.md#b7--starch-cellulose) · [M7](./02-solved-numericals.md#m7--units-in-a-chain) · [P8](./03-practice.md#p8--animal-starch) · [P21](./03-practice.md#p21--branches)
 
 ---
 
@@ -455,7 +455,7 @@ For lysine take the mean of the first two. There the form is still $+1$.
 
 </details>
 
-🎯 **More of this kind:** [B8](./02-solved-numericals.md#b8) · [B9](./02-solved-numericals.md#b9) · [M8](./02-solved-numericals.md#m8) · [P9](./03-practice.md#p9) · [P22](./03-practice.md#p22) · [A9](./02-solved-numericals.md#a9) · [A10](./02-solved-numericals.md#a10) · [P38](./03-practice.md#p38) · [P39](./03-practice.md#p39) · [P40](./03-practice.md#p40)
+🎯 **More of this kind:** [B8](./02-solved-numericals.md#b8--salt-inside) · [B9](./02-solved-numericals.md#b9--not-chiral) · [M8](./02-solved-numericals.md#m8--which-pole) · [P9](./03-practice.md#p9--base-inside) · [P22](./03-practice.md#p22--high-ph) · [A9](./02-solved-numericals.md#a9--lysine) · [A10](./02-solved-numericals.md#a10--separate-three) · [P38](./03-practice.md#p38--aspartic-acid) · [P39](./03-practice.md#p39--least-soluble) · [P40](./03-practice.md#p40--charge)
 
 ---
 
@@ -529,7 +529,7 @@ Repeating unit $\mathrm{H_2N{-}CHR{-}CO}$. Inside the chain N has only **one** H
 
 </details>
 
-🎯 **More of this kind:** [B10](./02-solved-numericals.md#b10) · [M9](./02-solved-numericals.md#m9) · [P23](./03-practice.md#p23) · [P24](./03-practice.md#p24) · [A6](./02-solved-numericals.md#a6) · [A14](./02-solved-numericals.md#a14) · [P42](./03-practice.md#p42) · [P43](./03-practice.md#p43)
+🎯 **More of this kind:** [B10](./02-solved-numericals.md#b10--bonds-and-water) · [M9](./02-solved-numericals.md#m9--mass-of-a-dipeptide) · [P23](./03-practice.md#p23--mass) · [P24](./03-practice.md#p24--bridge) · [A6](./02-solved-numericals.md#a6--puzzle-of-a-tripeptide) · [A14](./02-solved-numericals.md#a14--peptides-from-a-bag) · [P42](./03-practice.md#p42--four-in-order) · [P43](./03-practice.md#p43--two-chains)
 
 ---
 
@@ -603,7 +603,7 @@ Cooking cuts the chain into amino acids. That is done by enzymes or by hours in 
 
 </details>
 
-🎯 **More of this kind:** [B11](./02-solved-numericals.md#b11) · [M10](./02-solved-numericals.md#m10) · [M11](./02-solved-numericals.md#m11) · [P10](./03-practice.md#p10) · [P44](./03-practice.md#p44)
+🎯 **More of this kind:** [B11](./02-solved-numericals.md#b11--boiled-egg) · [M10](./02-solved-numericals.md#m10--hold-the-levels) · [M11](./02-solved-numericals.md#m11--three-tests) · [P10](./03-practice.md#p10--four-chains) · [P44](./03-practice.md#p44--codons)
 
 ---
 
@@ -677,7 +677,7 @@ Much helps much. Too much A or D is a poison, because they are stored.
 
 </details>
 
-🎯 **More of this kind:** [B12](./02-solved-numericals.md#b12) · [B13](./02-solved-numericals.md#b13) · [P11](./03-practice.md#p11) · [P25](./03-practice.md#p25) · [M12](./02-solved-numericals.md#m12) · [P12](./03-practice.md#p12) · [P13](./03-practice.md#p13) · [P26](./03-practice.md#p26) · [P45](./03-practice.md#p45)
+🎯 **More of this kind:** [B12](./02-solved-numericals.md#b12--which-enzyme) · [B13](./02-solved-numericals.md#b13--what-is-missing) · [P11](./03-practice.md#p11--violet) · [P25](./03-practice.md#p25--how-high) · [M12](./02-solved-numericals.md#m12--fat-or-water) · [P12](./03-practice.md#p12--metal) · [P13](./03-practice.md#p13--blood) · [P26](./03-practice.md#p26--fat) · [P45](./03-practice.md#p45--iron)
 
 ---
 
@@ -751,7 +751,7 @@ $\%\mathrm A+\%\mathrm T=50$. That holds only by chance; right is $\mathrm A+\ma
 
 </details>
 
-🎯 **More of this kind:** [B14](./02-solved-numericals.md#b14) · [B15](./02-solved-numericals.md#b15) · [M13](./02-solved-numericals.md#m13) · [M14](./02-solved-numericals.md#m14) · [P14](./03-practice.md#p14) · [P15](./03-practice.md#p15) · [P27](./03-practice.md#p27) · [P28](./03-practice.md#p28) · [P29](./03-practice.md#p29) · [P30](./03-practice.md#p30) · [A7](./02-solved-numericals.md#a7)
+🎯 **More of this kind:** [B14](./02-solved-numericals.md#b14--side-or-tide) · [B15](./02-solved-numericals.md#b15--the-partner-strand) · [M13](./02-solved-numericals.md#m13--thirty-percent-a) · [M14](./02-solved-numericals.md#m14--hold-together) · [P14](./03-practice.md#p14--only-rna) · [P15](./03-practice.md#p15--two-rings) · [P27](./03-practice.md#p27--percent) · [P28](./03-practice.md#p28--rna-strand) · [P29](./03-practice.md#p29--between) · [P30](./03-practice.md#p30--turns) · [A7](./02-solved-numericals.md#a7--melts-later)
 
 ---
 
@@ -820,7 +820,7 @@ One mol of phenylhydrazine is enough. It takes **three**.
 
 </details>
 
-🎯 **More of this kind:** [A1](./02-solved-numericals.md#a1) · [P31](./03-practice.md#p31) · [P32](./03-practice.md#p32)
+🎯 **More of this kind:** [A1](./02-solved-numericals.md#a1--same-crystals) · [P31](./03-practice.md#p31--osazone) · [P32](./03-practice.md#p32--third-one)
 
 ---
 
@@ -889,7 +889,7 @@ Each OH uses one $\mathrm{HIO_4}$. It counts C–C **bonds**.
 
 </details>
 
-🎯 **More of this kind:** [A2](./02-solved-numericals.md#a2) · [A3](./02-solved-numericals.md#a3) · [A15](./02-solved-numericals.md#a15) · [P33](./03-practice.md#p33) · [P34](./03-practice.md#p34) · [P41](./03-practice.md#p41)
+🎯 **More of this kind:** [A2](./02-solved-numericals.md#a2--cut-it-up) · [A3](./02-solved-numericals.md#a3--fructose-under-the-knife) · [A15](./02-solved-numericals.md#a15--glycoside-cut) · [P33](./03-practice.md#p33--glycerol) · [P34](./03-practice.md#p34--ribose) · [P41](./03-practice.md#p41--ketohexoses)
 
 ---
 

@@ -96,7 +96,7 @@ Benzene $\mathrm{C_6H_6}$: $\frac{14-6}2=4$. One ring and three double bonds: $4
 
 </details>
 
-🎯 **More of this kind:** [B1](./02-solved-numericals.md#b1) · [B2](./02-solved-numericals.md#b2) · [M6](./02-solved-numericals.md#m6) · [P1](./03-practice.md#p1) · [P28](./03-practice.md#p28)
+🎯 **More of this kind:** [B1](./02-solved-numericals.md#b1--hybrid-carbons) · [B2](./02-solved-numericals.md#b2--how-many-rings-and-double-bonds) · [M6](./02-solved-numericals.md#m6--counting-hydrogens) · [P1](./03-practice.md#p1--unsaturation) · [P28](./03-practice.md#p28--two-double-bonds)
 
 ---
 
@@ -170,7 +170,7 @@ Go back: draw five carbons, make C-1 a CHO, put $\mathrm{CH_3}$ on C-2 and OH on
 
 </details>
 
-🎯 **More of this kind:** [B3](./02-solved-numericals.md#b3) · [B4](./02-solved-numericals.md#b4) · [B5](./02-solved-numericals.md#b5) · [M1](./02-solved-numericals.md#m1) · [M2](./02-solved-numericals.md#m2) · [M3](./02-solved-numericals.md#m3) · [P2](./03-practice.md#p2) · [P3](./03-practice.md#p3) · [P17](./03-practice.md#p17) · [A13](./02-solved-numericals.md#a13)
+🎯 **More of this kind:** [B3](./02-solved-numericals.md#b3--a-simple-name) · [B4](./02-solved-numericals.md#b4--names-with-a-functional-group) · [B5](./02-solved-numericals.md#b5--from-the-name-to-the-formula) · [M1](./02-solved-numericals.md#m1--two-groups-in-one-molecule) · [M2](./02-solved-numericals.md#m2--which-branch-gets-the-lower-number) · [M3](./02-solved-numericals.md#m3--double-and-triple-bond) · [P2](./03-practice.md#p2--two-names) · [P3](./03-practice.md#p3--structure-from-the-name) · [P17](./03-practice.md#p17--building-block-of-rubber) · [A13](./02-solved-numericals.md#a13--three-harder-names)
 
 ---
 
@@ -247,7 +247,7 @@ Together $\mathbf7$.
 
 </details>
 
-🎯 **More of this kind:** [B6](./02-solved-numericals.md#b6) · [M4](./02-solved-numericals.md#m4) · [P4](./03-practice.md#p4) · [P5](./03-practice.md#p5) · [P7](./03-practice.md#p7) · [P8](./03-practice.md#p8) · [P21](./03-practice.md#p21) · [P32](./03-practice.md#p32) · [A3](./02-solved-numericals.md#a3)
+🎯 **More of this kind:** [B6](./02-solved-numericals.md#b6--what-kind-of-isomers) · [M4](./02-solved-numericals.md#m4--counting-isomers) · [P4](./03-practice.md#p4--three-carbons) · [P5](./03-practice.md#p5--next-in-line) · [P7](./03-practice.md#p7--pentanes) · [P8](./03-practice.md#p8--same-formula) · [P21](./03-practice.md#p21--a-hidden-form) · [P32](./03-practice.md#p32--pentanols) · [A3](./02-solved-numericals.md#a3--all-isomers-of-a-formula)
 
 ---
 
@@ -329,7 +329,7 @@ Butan-2-ol: the carbon with OH carries H, OH, $\mathrm{CH_3}$, $\mathrm{C_2H_5}$
 
 </details>
 
-🎯 **More of this kind:** [B7](./02-solved-numericals.md#b7) · [M5](./02-solved-numericals.md#m5) · [P9](./03-practice.md#p9) · [P33](./03-practice.md#p33) · [P34](./03-practice.md#p34) · [P31](./03-practice.md#p31) · [A2](./02-solved-numericals.md#a2) · [P45](./03-practice.md#p45)
+🎯 **More of this kind:** [B7](./02-solved-numericals.md#b7--cis-and-trans) · [M5](./02-solved-numericals.md#m5--pentenes) · [P9](./03-practice.md#p9--four-different-groups) · [P33](./03-practice.md#p33--chiral-pentanols) · [P34](./03-practice.md#p34--who-has-cis-and-trans) · [P31](./03-practice.md#p31--chiral-without-a-chiral-carbon) · [A2](./02-solved-numericals.md#a2--counting-stereoisomers) · [P45](./03-practice.md#p45--sugar-chain)
 
 ---
 
@@ -411,7 +411,7 @@ Product: $\mathrm{CH_3{-}CH(CN){-}O^-}$. The minus is now on O. With $\mathrm{H^
 
 </details>
 
-🎯 **More of this kind:** [B8](./02-solved-numericals.md#b8) · [B9](./02-solved-numericals.md#b9) · [P10](./03-practice.md#p10) · [P12](./03-practice.md#p12)
+🎯 **More of this kind:** [B8](./02-solved-numericals.md#b8--givers-and-takers) · [B9](./02-solved-numericals.md#b9--two-ways-to-break-a-bond) · [P10](./03-practice.md#p10--pick-the-electrophile) · [P12](./03-practice.md#p12--unequal-breaking)
 
 ---
 
@@ -492,7 +492,7 @@ Chloroacetic: $K_a=1.38\cdot10^{-3}$ is too large for the short formula. $x^2+1.
 
 </details>
 
-🎯 **More of this kind:** [B11](./02-solved-numericals.md#b11) · [B12](./02-solved-numericals.md#b12) · [M8](./02-solved-numericals.md#m8) · [P23](./03-practice.md#p23) · [P24](./03-practice.md#p24) · [P16](./03-practice.md#p16)
+🎯 **More of this kind:** [B11](./02-solved-numericals.md#b11--pushing-and-pulling) · [B12](./02-solved-numericals.md#b12--the-stronger-acid) · [M8](./02-solved-numericals.md#m8--distance-matters) · [P23](./03-practice.md#p23--halogenated-acetic-acids) · [P24](./03-practice.md#p24--more-and-more-chlorine) · [P16](./03-practice.md#p16--alcohol-with-chlorine)
 
 ---
 
@@ -574,7 +574,7 @@ Nucleophiles can attack at both places.
 
 </details>
 
-🎯 **More of this kind:** [M11](./02-solved-numericals.md#m11) · [P27](./03-practice.md#p27) · [P41](./03-practice.md#p41) · [A15](./02-solved-numericals.md#a15)
+🎯 **More of this kind:** [M11](./02-solved-numericals.md#m11--which-structure-counts-most) · [P27](./03-practice.md#p27--nitrobenzene) · [P41](./03-practice.md#p41--conjugated-diene) · [A15](./02-solved-numericals.md#a15--where-is-the-charge)
 
 ---
 
@@ -655,7 +655,7 @@ $\mathbf{CH_3OCH_2^+\gt CH_3CH_2^+\gt CF_3CH_2^+}$
 
 </details>
 
-🎯 **More of this kind:** [B10](./02-solved-numericals.md#b10) · [M12](./02-solved-numericals.md#m12) · [P13](./03-practice.md#p13) · [P22](./03-practice.md#p22) · [A6](./02-solved-numericals.md#a6) · [A10](./02-solved-numericals.md#a10) · [A14](./02-solved-numericals.md#a14)
+🎯 **More of this kind:** [B10](./02-solved-numericals.md#b10--stable-cations) · [M12](./02-solved-numericals.md#m12--four-cations) · [P13](./03-practice.md#p13--radicals) · [P22](./03-practice.md#p22--hyperconjugation) · [A6](./02-solved-numericals.md#a6--matching-intermediates) · [A10](./02-solved-numericals.md#a10--heat-of-hydrogenation) · [A14](./02-solved-numericals.md#a14--negative-carbon)
 
 ---
 
@@ -734,7 +734,7 @@ Now a normal H shift: the plus goes to the carbon with the $\mathrm{CH_3}$: **1-
 
 </details>
 
-🎯 **More of this kind:** [A1](./02-solved-numericals.md#a1) · [P38](./03-practice.md#p38)
+🎯 **More of this kind:** [A1](./02-solved-numericals.md#a1--a-cation-that-cannot-wait) · [P38](./03-practice.md#p38--a-shift-again)
 
 ---
 
@@ -813,7 +813,7 @@ Naphthalene stays in the ether. Acid added to each water layer brings benzoic ac
 
 </details>
 
-🎯 **More of this kind:** [M7](./02-solved-numericals.md#m7) · [M9](./02-solved-numericals.md#m9) · [P25](./03-practice.md#p25) · [P42](./03-practice.md#p42) · [P43](./03-practice.md#p43) · [A5](./02-solved-numericals.md#a5) · [A7](./02-solved-numericals.md#a7)
+🎯 **More of this kind:** [M7](./02-solved-numericals.md#m7--three-acids) · [M9](./02-solved-numericals.md#m9--substituted-phenols) · [P25](./03-practice.md#p25--four-oh-compounds) · [P42](./03-practice.md#p42--two-dicarboxylic-acids) · [P43](./03-practice.md#p43--picric-acid) · [A5](./02-solved-numericals.md#a5--an-unusually-acidic-hydrocarbon) · [A7](./02-solved-numericals.md#a7--same-group-different-place)
 
 ---
 
@@ -886,7 +886,7 @@ Two effects in opposite directions: the best sum is in the middle, at **two** $\
 
 </details>
 
-🎯 **More of this kind:** [M10](./02-solved-numericals.md#m10) · [P26](./03-practice.md#p26) · [P36](./03-practice.md#p36) · [P37](./03-practice.md#p37) · [P39](./03-practice.md#p39) · [A8](./02-solved-numericals.md#a8)
+🎯 **More of this kind:** [M10](./02-solved-numericals.md#m10--which-nitrogen-gives-its-pair) · [P26](./03-practice.md#p26--substituted-anilines) · [P36](./03-practice.md#p36--lone-pair-in-or-out) · [P37](./03-practice.md#p37--two-nitrogen-rings) · [P39](./03-practice.md#p39--an-amine) · [A8](./02-solved-numericals.md#a8--amines-in-water)
 
 ---
 
@@ -967,7 +967,7 @@ The difference is a factor of $10^{20}$. **Aromatic beats the number of resonanc
 
 </details>
 
-🎯 **More of this kind:** [B13](./02-solved-numericals.md#b13) · [A4](./02-solved-numericals.md#a4) · [P44](./03-practice.md#p44)
+🎯 **More of this kind:** [B13](./02-solved-numericals.md#b13--aromatic-or-not) · [A4](./02-solved-numericals.md#a4--hückels-rule) · [P44](./03-practice.md#p44--a-football-in-space)
 
 ---
 
@@ -1050,7 +1050,7 @@ $\mathbf{CH_4N_2O}$ ($60$): urea.
 
 </details>
 
-🎯 **More of this kind:** [B14](./02-solved-numericals.md#b14) · [B15](./02-solved-numericals.md#b15) · [M13](./02-solved-numericals.md#m13) · [M14](./02-solved-numericals.md#m14) · [M15](./02-solved-numericals.md#m15) · [P14](./03-practice.md#p14) · [P15](./03-practice.md#p15) · [P29](./03-practice.md#p29) · [P30](./03-practice.md#p30) · [P35](./03-practice.md#p35) · [P40](./03-practice.md#p40) · [A9](./02-solved-numericals.md#a9) · [A11](./02-solved-numericals.md#a11) · [A12](./02-solved-numericals.md#a12)
+🎯 **More of this kind:** [B14](./02-solved-numericals.md#b14--choosing-a-method) · [B15](./02-solved-numericals.md#b15--burning-a-sample) · [M13](./02-solved-numericals.md#m13--nitrogen-by-dumas) · [M14](./02-solved-numericals.md#m14--nitrogen-by-kjeldahl) · [M15](./02-solved-numericals.md#m15--bromine-by-carius) · [P14](./03-practice.md#p14--choose-the-distillation) · [P15](./03-practice.md#p15--a-spot-on-the-plate) · [P29](./03-practice.md#p29--combustion) · [P30](./03-practice.md#p30--chlorine-by-carius) · [P35](./03-practice.md#p35--matching-methods) · [P40](./03-practice.md#p40--limits-of-kjeldahl) · [A9](./02-solved-numericals.md#a9--from-burning-to-structure) · [A11](./02-solved-numericals.md#a11--travelling-with-steam) · [A12](./02-solved-numericals.md#a12--the-blue-colour)
 
 ---
 
@@ -1128,7 +1128,7 @@ In the other part the neighbour H moves first: $\mathrm{(CH_3)_2C^+{-}CH_2{-}CH_
 
 </details>
 
-🎯 **More of this kind:** [P11](./03-practice.md#p11) · [P18](./03-practice.md#p18) · [P19](./03-practice.md#p19) · [P20](./03-practice.md#p20)
+🎯 **More of this kind:** [P11](./03-practice.md#p11--two-effects-of-chlorine) · [P18](./03-practice.md#p18--on-the-ring) · [P19](./03-practice.md#p19--three-carbons-and-an-oxygen) · [P20](./03-practice.md#p20--halogens-on-benzene)
 
 ---
 

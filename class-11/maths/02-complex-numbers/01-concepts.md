@@ -391,16 +391,16 @@ It says: one side of a triangle is shorter than the other two together.
 
 | Idea | Start here | Then this | Go deeper |
 |---|---|---|---|
-| Powers of $i$, calculating | [B1](./02-solved-numericals.md#b1), [B3](./02-solved-numericals.md#b3) | [M1](./02-solved-numericals.md#m1), [M2](./02-solved-numericals.md#m2) | [A14](./02-solved-numericals.md#a14) |
-| Conjugate and modulus | [B5](./02-solved-numericals.md#b5) | [M5](./02-solved-numericals.md#m5), [M6](./02-solved-numericals.md#m6) | [A4](./02-solved-numericals.md#a4), [A9](./02-solved-numericals.md#a9) |
-| Argument, polar form | [B7](./02-solved-numericals.md#b7), [B8](./02-solved-numericals.md#b8) | [M7](./02-solved-numericals.md#m7) | [A15](./02-solved-numericals.md#a15), [P21](./03-practice.md#p21) |
-| De Moivre | [B15](./02-solved-numericals.md#b15) | [M13](./02-solved-numericals.md#m13) | [A11](./02-solved-numericals.md#a11), [P39](./03-practice.md#p39) |
-| Square roots | [P17](./03-practice.md#p17) | [M3](./02-solved-numericals.md#m3) | [P18](./03-practice.md#p18) |
-| Cube roots of unity | [B12](./02-solved-numericals.md#b12) | [M8](./02-solved-numericals.md#m8), [P22](./03-practice.md#p22) | [A6](./02-solved-numericals.md#a6), [A13](./02-solved-numericals.md#a13) |
-| nth roots | [P24](./03-practice.md#p24) | [M14](./02-solved-numericals.md#m14) | [A2](./02-solved-numericals.md#a2), [P42](./03-practice.md#p42) |
-| Rotation | [P29](./03-practice.md#p29) | [M15](./02-solved-numericals.md#m15) | [A1](./02-solved-numericals.md#a1), [A12](./02-solved-numericals.md#a12) |
-| Curves | [B14](./02-solved-numericals.md#b14) | [M9](./02-solved-numericals.md#m9), [M10](./02-solved-numericals.md#m10) | [A5](./02-solved-numericals.md#a5), [A7](./02-solved-numericals.md#a7) |
-| Greatest and least | [P25](./03-practice.md#p25) | [M11](./02-solved-numericals.md#m11) | [A3](./02-solved-numericals.md#a3), [A10](./02-solved-numericals.md#a10) |
+| Powers of $i$, calculating | [B1](./02-solved-numericals.md#b1--powers-of-i), [B3](./02-solved-numericals.md#b3--divide) | [M1](./02-solved-numericals.md#m1--a-large-power), [M2](./02-solved-numericals.md#m2--smallest-exponent) | [A14](./02-solved-numericals.md#a14--sum-of-a-series-with-i) |
+| Conjugate and modulus | [B5](./02-solved-numericals.md#b5--modulus-and-conjugate) | [M5](./02-solved-numericals.md#m5--equation-with-conjugate), [M6](./02-solved-numericals.md#m6--modulus-of-a-long-fraction) | [A4](./02-solved-numericals.md#a4--statements-about-modulus-one), [A9](./02-solved-numericals.md#a9--an-equation-with-modulus) |
+| Argument, polar form | [B7](./02-solved-numericals.md#b7--four-arguments), [B8](./02-solved-numericals.md#b8--polar-form) | [M7](./02-solved-numericals.md#m7--argument-of-a-quotient) | [A15](./02-solved-numericals.md#a15--smallest-argument), [P21](./03-practice.md#p21--argument-of-a-power) |
+| De Moivre | [B15](./02-solved-numericals.md#b15--de-moivre) | [M13](./02-solved-numericals.md#m13--triple-angle) | [A11](./02-solved-numericals.md#a11--trigonometric-sum), [P39](./03-practice.md#p39--cosines-in-a-row) |
+| Square roots | [P17](./03-practice.md#p17--square-root-again) | [M3](./02-solved-numericals.md#m3--square-root) | [P18](./03-practice.md#p18--square-roots-of-i) |
+| Cube roots of unity | [B12](./02-solved-numericals.md#b12--powers-of-omega) | [M8](./02-solved-numericals.md#m8--omega-in-brackets), [P22](./03-practice.md#p22--omega-fraction) | [A6](./02-solved-numericals.md#a6--cubic-with-omega), [A13](./02-solved-numericals.md#a13--real-or-not) |
+| nth roots | [P24](./03-practice.md#p24--cube-roots) | [M14](./02-solved-numericals.md#m14--fourth-roots) | [A2](./02-solved-numericals.md#a2--sum-of-a-power-chain), [P42](./03-practice.md#p42--product-over-roots) |
+| Rotation | [P29](./03-practice.md#p29--turn-by-sixty) | [M15](./02-solved-numericals.md#m15--a-rotation) | [A1](./02-solved-numericals.md#a1--equilateral-triangle), [A12](./02-solved-numericals.md#a12--square-on-a-side) |
+| Curves | [B14](./02-solved-numericals.md#b14--which-curve) | [M9](./02-solved-numericals.md#m9--equal-distances), [M10](./02-solved-numericals.md#m10--apollonius) | [A5](./02-solved-numericals.md#a5--angle-condition), [A7](./02-solved-numericals.md#a7--matching-curves) |
+| Greatest and least | [P25](./03-practice.md#p25--nearest-and-farthest) | [M11](./02-solved-numericals.md#m11--largest-and-smallest-distance) | [A3](./02-solved-numericals.md#a3--greatest-modulus), [A10](./02-solved-numericals.md#a10--the-nearest-point) |
 
 ---
 

@@ -106,7 +106,7 @@ With three stations you find the place on the map.
 
 </details>
 
-🎯 **More of this kind:** [B1](./02-solved-numericals.md#b1) · [B15](./02-solved-numericals.md#b15) · [P1](./03-practice.md#p1) · [P2](./03-practice.md#p2) · [P5](./03-practice.md#p5) · [P6](./03-practice.md#p6) · [P7](./03-practice.md#p7) · [P14](./03-practice.md#p14)
+🎯 **More of this kind:** [B1](./02-solved-numericals.md#b1--wavelength) · [B15](./02-solved-numericals.md#b15--echo) · [P1](./03-practice.md#p1--speed) · [P2](./03-practice.md#p2--period) · [P5](./03-practice.md#p5--in-space) · [P6](./03-practice.md#p6--shortest-echo) · [P7](./03-practice.md#p7--what-we-hear) · [P14](./03-practice.md#p14--into-the-water)
 
 ---
 
@@ -182,7 +182,7 @@ Greatest when the bracket is zero: $\frac42=\mathbf2$ **cm**, at $x=3t=\mathbf6$
 
 </details>
 
-🎯 **More of this kind:** [B2](./02-solved-numericals.md#b2) · [M1](./02-solved-numericals.md#m1) · [P16](./03-practice.md#p16) · [A13](./02-solved-numericals.md#a13)
+🎯 **More of this kind:** [B2](./02-solved-numericals.md#b2--reading-a-wave) · [M1](./02-solved-numericals.md#m1--write-the-equation) · [P16](./03-practice.md#p16--another-wave) · [A13](./02-solved-numericals.md#a13--a-running-pulse)
 
 ---
 
@@ -256,7 +256,7 @@ $v_{point}=-50\cdot0.1=\mathbf{-5}$ **m/s**.
 
 </details>
 
-🎯 **More of this kind:** [B3](./02-solved-numericals.md#b3) · [B5](./02-solved-numericals.md#b5) · [P3](./03-practice.md#p3) · [P8](./03-practice.md#p8) · [P42](./03-practice.md#p42)
+🎯 **More of this kind:** [B3](./02-solved-numericals.md#b3--speed-of-a-particle) · [B5](./02-solved-numericals.md#b5--phase) · [P3](./03-practice.md#p3--twice-as-fast) · [P8](./03-practice.md#p8--half-a-wavelength) · [P42](./03-practice.md#p42--tiny-motion)
 
 ---
 
@@ -333,7 +333,7 @@ The throat is a pipe with fixed length: its own tones go up by $2.9$ (lesson 11)
 
 </details>
 
-🎯 **More of this kind:** [B4](./02-solved-numericals.md#b4) · [B6](./02-solved-numericals.md#b6) · [M3](./02-solved-numericals.md#m3) · [M4](./02-solved-numericals.md#m4) · [M14](./02-solved-numericals.md#m14) · [P17](./03-practice.md#p17) · [A2](./02-solved-numericals.md#a2)
+🎯 **More of this kind:** [B4](./02-solved-numericals.md#b4--wave-on-a-string) · [B6](./02-solved-numericals.md#b6--hot-air) · [M3](./02-solved-numericals.md#m3--hanging-rope) · [M4](./02-solved-numericals.md#m4--stretched-wire) · [M14](./02-solved-numericals.md#m14--voice-with-helium) · [P17](./03-practice.md#p17--hydrogen-and-oxygen) · [A2](./02-solved-numericals.md#a2--rope-with-a-load)
 
 ---
 
@@ -403,7 +403,7 @@ $100$ times the intensity: $10\lg100=20$: two steps. Correct.
 
 </details>
 
-🎯 **More of this kind:** [B13](./02-solved-numericals.md#b13) · [B14](./02-solved-numericals.md#b14) · [M15](./02-solved-numericals.md#m15) · [P9](./03-practice.md#p9) · [P41](./03-practice.md#p41)
+🎯 **More of this kind:** [B13](./02-solved-numericals.md#b13--three-times-as-far) · [B14](./02-solved-numericals.md#b14--decibel) · [M15](./02-solved-numericals.md#m15--levels) · [P9](./03-practice.md#p9--amplitude-and-intensity) · [P41](./03-practice.md#p41--half-the-amplitude)
 
 ---
 
@@ -479,7 +479,7 @@ They overlap until both lengths have passed: $\frac{4+4}2=\mathbf4$ **s**. In th
 
 </details>
 
-🎯 **More of this kind:** [P19](./03-practice.md#p19) · [M13](./02-solved-numericals.md#m13) · [P37](./03-practice.md#p37)
+🎯 **More of this kind:** [P19](./03-practice.md#p19--two-waves-meet) · [M13](./02-solved-numericals.md#m13--number-of-loops) · [P37](./03-practice.md#p37--three-waves)
 
 ---
 
@@ -558,7 +558,7 @@ Intensities: $16:4=\mathbf{4:1}$.
 
 </details>
 
-🎯 **More of this kind:** [M2](./02-solved-numericals.md#m2) · [M12](./02-solved-numericals.md#m12) · [A8](./02-solved-numericals.md#a8) · [P28](./03-practice.md#p28) · [P40](./03-practice.md#p40)
+🎯 **More of this kind:** [M2](./02-solved-numericals.md#m2--loud-and-soft) · [M12](./02-solved-numericals.md#m12--two-loudspeakers) · [A8](./02-solved-numericals.md#a8--walking-between-two-sources) · [P28](./03-practice.md#p28--two-ways-for-the-sound) · [P40](./03-practice.md#p40--with-end-correction)
 
 ---
 
@@ -636,7 +636,7 @@ Check at the joint: $6-2=4$. Both sides have the same height. Correct.
 
 </details>
 
-🎯 **More of this kind:** [A1](./02-solved-numericals.md#a1) · [P26](./03-practice.md#p26) · [P32](./03-practice.md#p32) · [P34](./03-practice.md#p34)
+🎯 **More of this kind:** [A1](./02-solved-numericals.md#a1--where-two-ropes-meet) · [P26](./03-practice.md#p26--pulse-on-a-rope) · [P32](./03-practice.md#p32--thin-and-thick) · [P34](./03-practice.md#p34--direct-and-reflected)
 
 ---
 
@@ -713,7 +713,7 @@ Then all energy is **kinetic**. A quarter period later all points rest and it is
 
 </details>
 
-🎯 **More of this kind:** [B9](./02-solved-numericals.md#b9) · [M5](./02-solved-numericals.md#m5) · [P4](./03-practice.md#p4) · [P15](./03-practice.md#p15) · [A6](./02-solved-numericals.md#a6) · [A14](./02-solved-numericals.md#a14)
+🎯 **More of this kind:** [B9](./02-solved-numericals.md#b9--open-pipe) · [M5](./02-solved-numericals.md#m5--standing-wave) · [P4](./03-practice.md#p4--node-and-antinode) · [P15](./03-practice.md#p15--counting-nodes) · [A6](./02-solved-numericals.md#a6--statements-about-standing-waves) · [A14](./02-solved-numericals.md#a14--energy-in-a-string)
 
 ---
 
@@ -789,7 +789,7 @@ $v=2Lf_1=1.5\cdot70=\mathbf{105}$ **m/s**.
 
 </details>
 
-🎯 **More of this kind:** [B7](./02-solved-numericals.md#b7) · [M6](./02-solved-numericals.md#m6) · [P30](./03-practice.md#p30) · [P31](./03-practice.md#p31) · [A3](./02-solved-numericals.md#a3)
+🎯 **More of this kind:** [B7](./02-solved-numericals.md#b7--guitar-string) · [M6](./02-solved-numericals.md#m6--tightening-a-string) · [P30](./03-practice.md#p30--pressing-the-string) · [P31](./03-practice.md#p31--upper-and-lower-half) · [A3](./02-solved-numericals.md#a3--two-wires-one-node)
 
 ---
 
@@ -863,7 +863,7 @@ $\frac\lambda4=17$ cm, but measured $16$: the antinode lies $\mathbf1$ **cm** ou
 
 </details>
 
-🎯 **More of this kind:** [B8](./02-solved-numericals.md#b8) · [M8](./02-solved-numericals.md#m8) · [M9](./02-solved-numericals.md#m9) · [P11](./03-practice.md#p11) · [P12](./03-practice.md#p12) · [P21](./03-practice.md#p21) · [P22](./03-practice.md#p22) · [P38](./03-practice.md#p38) · [P39](./03-practice.md#p39) · [A12](./02-solved-numericals.md#a12)
+🎯 **More of this kind:** [B8](./02-solved-numericals.md#b8--closed-pipe) · [M8](./02-solved-numericals.md#m8--resonance-tube) · [M9](./02-solved-numericals.md#m9--closed-and-open) · [P11](./03-practice.md#p11--flute) · [P12](./03-practice.md#p12--bottle) · [P21](./03-practice.md#p21--which-pipe) · [P22](./03-practice.md#p22--pipe-in-water) · [P38](./03-practice.md#p38--how-many-tones) · [P39](./03-practice.md#p39--warm-organ) · [A12](./02-solved-numericals.md#a12--string-and-pipe)
 
 ---
 
@@ -937,7 +937,7 @@ $10$ and $9$ swings in one second: difference one swing: one beat. Count it in t
 
 </details>
 
-🎯 **More of this kind:** [B10](./02-solved-numericals.md#b10) · [M7](./02-solved-numericals.md#m7) · [P10](./03-practice.md#p10) · [P20](./03-practice.md#p20) · [P23](./03-practice.md#p23) · [P29](./03-practice.md#p29)
+🎯 **More of this kind:** [B10](./02-solved-numericals.md#b10--beats) · [M7](./02-solved-numericals.md#m7--unknown-fork) · [P10](./03-practice.md#p10--piano-tuner) · [P20](./03-practice.md#p20--two-bridges) · [P23](./03-practice.md#p23--row-of-forks) · [P29](./03-practice.md#p29--time-between-beats)
 
 ---
 
@@ -1019,7 +1019,7 @@ The driver runs toward it: $680\cdot\frac{360}{340}=\mathbf{720}$ **Hz**. In one
 
 </details>
 
-🎯 **More of this kind:** [B11](./02-solved-numericals.md#b11) · [B12](./02-solved-numericals.md#b12) · [M10](./02-solved-numericals.md#m10) · [M11](./02-solved-numericals.md#m11) · [P13](./03-practice.md#p13) · [P18](./03-practice.md#p18) · [P24](./03-practice.md#p24) · [P25](./03-practice.md#p25) · [P33](./03-practice.md#p33) · [P43](./03-practice.md#p43) · [P44](./03-practice.md#p44) · [P45](./03-practice.md#p45) · [A4](./02-solved-numericals.md#a4) · [A5](./02-solved-numericals.md#a5) · [A7](./02-solved-numericals.md#a7) · [A9](./02-solved-numericals.md#a9) · [A10](./02-solved-numericals.md#a10) · [A11](./02-solved-numericals.md#a11) · [A15](./02-solved-numericals.md#a15)
+🎯 **More of this kind:** [B11](./02-solved-numericals.md#b11--coming-nearer) · [B12](./02-solved-numericals.md#b12--you-move) · [M10](./02-solved-numericals.md#m10--horn-and-wall) · [M11](./02-solved-numericals.md#m11--chasing-the-siren) · [P13](./03-practice.md#p13--same-car) · [P18](./03-practice.md#p18--twice-the-speed-of-sound) · [P24](./03-practice.md#p24--driving-away) · [P25](./03-practice.md#p25--before-and-after) · [P33](./03-practice.md#p33--bat-and-wall) · [P43](./03-practice.md#p43--shock-cone) · [P44](./03-practice.md#p44--moving-earth) · [P45](./03-practice.md#p45--finding-a-planet) · [A4](./02-solved-numericals.md#a4--wind) · [A5](./02-solved-numericals.md#a5--whistle-on-a-string) · [A7](./02-solved-numericals.md#a7--matching-wavelengths) · [A9](./02-solved-numericals.md#a9--blood-flow) · [A10](./02-solved-numericals.md#a10--faster-than-sound) · [A11](./02-solved-numericals.md#a11--passing-by-at-a-distance) · [A15](./02-solved-numericals.md#a15--running-galaxy)
 
 ---
 
@@ -1105,7 +1105,7 @@ Two lessons, one truth. If two ways give the same, you can trust your answer.
 
 </details>
 
-🎯 **More of this kind:** [M9](./02-solved-numericals.md#m9) · [P27](./03-practice.md#p27) · [P35](./03-practice.md#p35) · [P36](./03-practice.md#p36)
+🎯 **More of this kind:** [M9](./02-solved-numericals.md#m9--closed-and-open) · [P27](./03-practice.md#p27--loudspeaker) · [P35](./03-practice.md#p35--what-is-true) · [P36](./03-practice.md#p36--matching-formulas)
 
 ---
 

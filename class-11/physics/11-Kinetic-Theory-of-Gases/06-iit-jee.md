@@ -53,7 +53,7 @@ Related: [Concepts](./01-concepts.md) · [Solved Numericals](./02-solved-numeric
 ## 🟦 JEE Main
 
 <a id="jm1"></a>
-### 🟦 JM1 · Mean free path in a hotter gas
+### JM1 · Mean free path in a hotter gas
 
 `JEE Main 2023 · 13 April, Shift 2` · single correct · ★☆☆
 
@@ -95,7 +95,7 @@ At STP the mean free path in a gas is $1500\thinspace d$ ($d$ = diameter of a mo
 ---
 
 <a id="jm2"></a>
-### 🟦 JM2 · Two pistons, two masses
+### JM2 · Two pistons, two masses
 
 `IIT-JEE 1998 (today: Main level)` · single correct · ★☆☆
 
@@ -135,7 +135,7 @@ Containers $A$ and $B$ hold the **same** ideal gas at the same $T$ and the same 
 ---
 
 <a id="jm3"></a>
-### 🟦 JM3 · How much hydrogen, how much oxygen?
+### JM3 · How much hydrogen, how much oxygen?
 
 `JEE Main 2022 · 27 June, Shift 1` · single correct · ★★☆
 
@@ -177,7 +177,7 @@ A mixture of $\mathrm{H_2}$ and $\mathrm{O_2}$ has volume $2000\ \mathrm{cm^3}$,
 ---
 
 <a id="jm4"></a>
-### 🟦 JM4 · rms speed and average speed
+### JM4 · rms speed and average speed
 
 `JEE Main 2023 · 13 April, Shift 1` · single correct · ★☆☆
 
@@ -215,7 +215,7 @@ For oxygen at some temperature $v_{rms}=\left(1+\dfrac5x\right)^{1/2}v$, where $
 ---
 
 <a id="jm5"></a>
-### 🟦 JM5 · A molecule that vibrates
+### JM5 · A molecule that vibrates
 
 `JEE Main 2021 · 17 March, Shift 2` · single correct · ★☆☆
 
@@ -257,7 +257,7 @@ A gas of polyatomic molecules has **two vibrational modes**. The ratio $\beta=\d
 ---
 
 <a id="jm6"></a>
-### 🟦 JM6 · An unusual path
+### JM6 · An unusual path
 
 `JEE Main 2019 · 10 April, Shift 2` · single correct · ★★☆
 
@@ -299,7 +299,7 @@ One mole of an ideal gas follows $P=P_0\left[1-\dfrac12\left(\dfrac{V_0}V\right)
 ---
 
 <a id="jm7"></a>
-### 🟦 JM7 · Bubble in a pool
+### JM7 · Bubble in a pool
 
 `JEE Main 2026 · 23 January, Shift 2` · single correct · ★★☆
 
@@ -339,7 +339,7 @@ An air bubble of $2.9\ \mathrm{cm^3}$ starts at the bottom of a pool $5$ m deep,
 ---
 
 <a id="jm8"></a>
-### 🟦 JM8 · A gas that is not ideal
+### JM8 · A gas that is not ideal
 
 `JEE Main 2024 · 6 April, Shift 1` · single correct · ★★★
 
@@ -381,7 +381,7 @@ One mole of a real gas obeys $PV^2=RT$. Its molar specific heat at constant pres
 ---
 
 <a id="jm9"></a>
-### 🟦 JM9 · True statements
+### JM9 · True statements
 
 `JEE Main 2022 · 27 July, Shift 1` · statements, single correct · ★☆☆
 
@@ -419,7 +419,7 @@ Two vessels have the same volume, the same gas and the same temperature. The num
 ---
 
 <a id="jm10"></a>
-### 🟦 JM10 · Two gases are mixed
+### JM10 · Two gases are mixed
 
 `JEE Main 2021 · 17 March, Shift 1` · single correct · ★★☆
 
@@ -463,7 +463,7 @@ Two ideal gases with temperatures $T_1$, $T_2$, numbers of molecules $n_1$, $n_2
 ## 🟥 JEE Advanced
 
 <a id="ja1"></a>
-### 🟥 JA1 · Two gases, one vessel
+### JA1 · Two gases, one vessel
 
 `JEE Advanced 2013 · Paper 1` · single correct · ★☆☆
 
@@ -501,7 +501,7 @@ Two monatomic ideal gases that do not react share one vessel at constant tempera
 ---
 
 <a id="ja2"></a>
-### 🟥 JA2 · What more freedom does
+### JA2 · What more freedom does
 
 `JEE Advanced 2023 · Paper 2, Q 4` · single correct · ★★☆
 
@@ -543,7 +543,7 @@ A molecule of an ideal gas has $n$ degrees of freedom. $U_n$ is the internal ene
 ---
 
 <a id="ja3"></a>
-### 🟥 JA3 · Hydrogen with helium
+### JA3 · Hydrogen with helium
 
 `JEE Advanced 2015 · Paper 1` · one or more correct · ★★☆
 
@@ -585,7 +585,7 @@ A closed vessel holds $1$ mol $\mathrm{H_2}$ and $1$ mol He at temperature $T$ (
 ---
 
 <a id="ja4"></a>
-### 🟥 JA4 · Listening to one atom
+### JA4 · Listening to one atom
 
 `IIT-JEE 2002 · second round, 5 marks` · written solution, three parts · ★★☆
 
@@ -624,7 +624,7 @@ A cube of side $1$ m holds helium at $100\ \mathrm{N/m^2}$. One atom flies with 
 ---
 
 <a id="ja5"></a>
-### 🟥 JA5 · Piston held by a spring
+### JA5 · Piston held by a spring
 
 `JEE Advanced 2025 · Paper 2` · numerical value · ★★☆
 
@@ -667,7 +667,7 @@ A container of length $L$, insulated from outside, is divided by a **movable** p
 ---
 
 <a id="ja6"></a>
-### 🟥 JA6 · Squeeze a mixture
+### JA6 · Squeeze a mixture
 
 `JEE Advanced 2019 · Paper 2` · one or more correct · ★★★
 
@@ -711,7 +711,7 @@ $5$ mol of a monatomic and $1$ mol of a rigid diatomic gas are mixed: pressure $
 ---
 
 <a id="ja7"></a>
-### 🟥 JA7 · The falling partition
+### JA7 · The falling partition
 
 `JEE Advanced 2020 · Paper 2, Q 6` · numerical value · ★★★
 
@@ -752,7 +752,7 @@ A closed vertical cylinder, $8$ m high, insulated from outside, is divided in th
 ---
 
 <a id="ja8"></a>
-### 🟥 JA8 · Gas pushes a spring
+### JA8 · Gas pushes a spring
 
 `JEE Advanced 2015 · Paper 2` · one or more correct · ★★★
 
@@ -796,7 +796,7 @@ A monatomic ideal gas ($P_1$, $V_1$, $T_1$) sits in a horizontal cylinder behind
 ---
 
 <a id="ja9"></a>
-### 🟥 JA9 · One container, two stories
+### JA9 · One container, two stories
 
 `JEE Advanced 2014 · Paper 2 (paragraph)` · paragraph, two questions · ★★★
 
@@ -835,7 +835,7 @@ An insulated container has a free, insulated piston on top. A **heat-conducting*
 ---
 
 <a id="ja10"></a>
-### 🟥 JA10 · Heat leaks through the wall
+### JA10 · Heat leaks through the wall
 
 `JEE Advanced 2026 · Paper 1` · numerical value · ★★★
 
@@ -880,7 +880,7 @@ An insulated container has a **fixed**, conducting wall (conductivity $K$, area 
 ## 📚 Where the questions come from
 
 - **Official papers:** JEE Advanced: [jeeadv.ac.in](https://jeeadv.ac.in) (Archive). For example [2020 Paper 2](https://jeeadv.ac.in/past_qps/2020_2_English.pdf) has JA7 as Q 6. JEE Main: [jeemain.nta.nic.in](https://jeemain.nta.nic.in).
-- **How they were checked:** year and paper of every question were compared with published question collections. Each question was solved here and then compared with the answer published there; they agree (for JA9 part (i) we have only our own calculation). The official answer keys are not compared yet. JA7 has a remark, see its solution.
+- **How they were checked:** year and paper of every question were compared with published question collections. Each question was solved here and then compared with the answer published there; they agree (for JA9 part (i) we have only our own calculation). JA5 and JA10 were also compared with the official JEE Advanced keys of 2025 and 2026: correct. JA7 has a remark, see its solution.
 - **JM2 and JA4** are from the old IIT-JEE. Until 2012 the IITs had their own exam, the IIT-JEE. JEE Main and JEE Advanced came in 2013. JM2 has the level of today's Main, so it stands there.
 
 ---

@@ -96,7 +96,7 @@ Mean of two means: class A ($20$ pupils) $60$, class B ($30$) $70$: not $65$. $\
 
 </details>
 
-🎯 **More of this kind:** [B2](./02-solved-numericals.md#b2) · [B3](./02-solved-numericals.md#b3) · [M1](./02-solved-numericals.md#m1) · [P3](./03-practice.md#p3) · [P16](./03-practice.md#p16) · [P17](./03-practice.md#p17)
+🎯 **More of this kind:** [B2](./02-solved-numericals.md#b2--missing-number) · [B3](./02-solved-numericals.md#b3--mean-from-a-table) · [M1](./02-solved-numericals.md#m1--grouped-mean) · [P3](./03-practice.md#p3--new-mean) · [P16](./03-practice.md#p16--weighted-mean) · [P17](./03-practice.md#p17--missing-frequency)
 
 ---
 
@@ -165,7 +165,7 @@ Taking the middle of the **unordered** list. $7,1,5$: the median is $5$, not $1$
 
 </details>
 
-🎯 **More of this kind:** [B1](./02-solved-numericals.md#b1) · [M2](./02-solved-numericals.md#m2) · [P2](./03-practice.md#p2) · [P4](./03-practice.md#p4) · [P9](./03-practice.md#p9) · [P18](./03-practice.md#p18) · [P19](./03-practice.md#p19)
+🎯 **More of this kind:** [B1](./02-solved-numericals.md#b1--mean-and-median) · [M2](./02-solved-numericals.md#m2--median-of-classes) · [P2](./03-practice.md#p2--median-even-number) · [P4](./03-practice.md#p4--mode) · [P9](./03-practice.md#p9--relation) · [P18](./03-practice.md#p18--mode-of-classes) · [P19](./03-practice.md#p19--median-class)
 
 ---
 
@@ -233,7 +233,7 @@ Leaving out the bars: then you always get $0$ about the mean.
 
 </details>
 
-🎯 **More of this kind:** [B4](./02-solved-numericals.md#b4) · [M3](./02-solved-numericals.md#m3) · [P1](./03-practice.md#p1) · [P6](./03-practice.md#p6) · [P33](./03-practice.md#p33) · [P34](./03-practice.md#p34)
+🎯 **More of this kind:** [B4](./02-solved-numericals.md#b4--mean-deviation) · [M3](./02-solved-numericals.md#m3--mean-deviation-about-the-median) · [P1](./03-practice.md#p1--range) · [P6](./03-practice.md#p6--mean-deviation) · [P33](./03-practice.md#p33--least-sum-of-squares) · [P34](./03-practice.md#p34--least-sum-of-distances)
 
 ---
 
@@ -307,7 +307,7 @@ $xy=\frac{169-97}2=36$: $t^2-13t+36=0$: $\mathbf4$ and $\mathbf9$.
 
 </details>
 
-🎯 **More of this kind:** [B5](./02-solved-numericals.md#b5) · [B6](./02-solved-numericals.md#b6) · [M4](./02-solved-numericals.md#m4) · [M6](./02-solved-numericals.md#m6) · [P5](./03-practice.md#p5) · [P7](./03-practice.md#p7) · [P32](./03-practice.md#p32) · [P36](./03-practice.md#p36)
+🎯 **More of this kind:** [B5](./02-solved-numericals.md#b5--variance) · [B6](./02-solved-numericals.md#b6--short-formula) · [M4](./02-solved-numericals.md#m4--variance-from-a-table) · [M6](./02-solved-numericals.md#m6--two-unknown-values) · [P5](./03-practice.md#p5--small-variance) · [P7](./03-practice.md#p7--from-sums) · [P32](./03-practice.md#p32--unknown-value) · [P36](./03-practice.md#p36--matching-measures)
 
 ---
 
@@ -380,7 +380,7 @@ Variance of $2x+3$: $2\sigma^2+3$. No: $4\sigma^2$.
 
 </details>
 
-🎯 **More of this kind:** [B7](./02-solved-numericals.md#b7) · [M7](./02-solved-numericals.md#m7) · [M8](./02-solved-numericals.md#m8) · [A2](./02-solved-numericals.md#a2) · [A3](./02-solved-numericals.md#a3) · [P8](./03-practice.md#p8) · [P21](./03-practice.md#p21) · [P22](./03-practice.md#p22)
+🎯 **More of this kind:** [B7](./02-solved-numericals.md#b7--adding-and-multiplying) · [M7](./02-solved-numericals.md#m7--first-n-numbers) · [M8](./02-solved-numericals.md#m8--which-group-varies-more) · [A2](./02-solved-numericals.md#a2--shifted-sums) · [A3](./02-solved-numericals.md#a3--mean-and-median-of-an-ap) · [P8](./03-practice.md#p8--factor) · [P21](./03-practice.md#p21--odd-numbers) · [P22](./03-practice.md#p22--coefficient-of-variation)
 
 ---
 
@@ -451,7 +451,7 @@ Taking the mean of the two $\sigma$. The distance of the groups makes the whole 
 
 </details>
 
-🎯 **More of this kind:** [M5](./02-solved-numericals.md#m5) · [A1](./02-solved-numericals.md#a1) · [A4](./02-solved-numericals.md#a4) · [A5](./02-solved-numericals.md#a5) · [P20](./03-practice.md#p20) · [P31](./03-practice.md#p31) · [P45](./03-practice.md#p45)
+🎯 **More of this kind:** [M5](./02-solved-numericals.md#m5--two-wrong-entries) · [A1](./02-solved-numericals.md#a1--two-groups-together) · [A4](./02-solved-numericals.md#a4--statements-about-spread) · [A5](./02-solved-numericals.md#a5--leaving-out-a-value) · [P20](./03-practice.md#p20--corrected-mean) · [P31](./03-practice.md#p31--both-groups) · [P45](./03-practice.md#p45--measuring-a-star)
 
 ---
 
@@ -524,7 +524,7 @@ Two coins: "$0$, $1$ or $2$ heads, so each $\frac13$." No: HT and TH are two out
 
 </details>
 
-🎯 **More of this kind:** [B8](./02-solved-numericals.md#b8) · [B9](./02-solved-numericals.md#b9) · [B10](./02-solved-numericals.md#b10) · [B11](./02-solved-numericals.md#b11) · [M11](./02-solved-numericals.md#m11) · [M12](./02-solved-numericals.md#m12) · [P10](./03-practice.md#p10) · [P12](./03-practice.md#p12) · [P14](./03-practice.md#p14) · [P15](./03-practice.md#p15) · [P30](./03-practice.md#p30)
+🎯 **More of this kind:** [B8](./02-solved-numericals.md#b8--sample-space) · [B9](./02-solved-numericals.md#b9--one-die) · [B10](./02-solved-numericals.md#b10--two-dice) · [B11](./02-solved-numericals.md#b11--cards) · [M11](./02-solved-numericals.md#m11--numbers) · [M12](./02-solved-numericals.md#m12--odds) · [P10](./03-practice.md#p10--three-coins) · [P12](./03-practice.md#p12--face-card) · [P14](./03-practice.md#p14--leap-year) · [P15](./03-practice.md#p15--two-dice-doubles) · [P30](./03-practice.md#p30--square-number)
 
 ---
 
@@ -595,7 +595,7 @@ $\frac38+\frac1{16}=\mathbf{\frac7{16}}$.
 
 </details>
 
-🎯 **More of this kind:** [B13](./02-solved-numericals.md#b13) · [M13](./02-solved-numericals.md#m13) · [P13](./03-practice.md#p13) · [P25](./03-practice.md#p25) · [P35](./03-practice.md#p35) · [P42](./03-practice.md#p42)
+🎯 **More of this kind:** [B13](./02-solved-numericals.md#b13--addition-rule) · [M13](./02-solved-numericals.md#m13--three-events) · [P13](./03-practice.md#p13--exclusive) · [P25](./03-practice.md#p25--between-limits) · [P35](./03-practice.md#p35--which-are-true) · [P42](./03-practice.md#p42--exactly-one-event)
 
 ---
 
@@ -665,7 +665,7 @@ $n=1$: $1-(1-p)=p$. Correct.
 
 </details>
 
-🎯 **More of this kind:** [B12](./02-solved-numericals.md#b12) · [B15](./02-solved-numericals.md#b15) · [A9](./02-solved-numericals.md#a9) · [P11](./03-practice.md#p11) · [P29](./03-practice.md#p29) · [P40](./03-practice.md#p40)
+🎯 **More of this kind:** [B12](./02-solved-numericals.md#b12--complement) · [B15](./02-solved-numericals.md#b15--at-least-one) · [A9](./02-solved-numericals.md#a9--birthday) · [P11](./03-practice.md#p11--not-a-six) · [P29](./03-practice.md#p29--three-independent) · [P40](./03-practice.md#p40--hit-at-least-once)
 
 ---
 
@@ -734,7 +734,7 @@ One red and one blue, one by one: $\frac59\cdot\frac48$ is only "first red, then
 
 </details>
 
-🎯 **More of this kind:** [B14](./02-solved-numericals.md#b14) · [M9](./02-solved-numericals.md#m9) · [M10](./02-solved-numericals.md#m10) · [M14](./02-solved-numericals.md#m14) · [A6](./02-solved-numericals.md#a6) · [A8](./02-solved-numericals.md#a8) · [A13](./02-solved-numericals.md#a13) · [A14](./02-solved-numericals.md#a14) · [P23](./03-practice.md#p23) · [P24](./03-practice.md#p24) · [P26](./03-practice.md#p26) · [P27](./03-practice.md#p27) · [P37](./03-practice.md#p37) · [P38](./03-practice.md#p38) · [P39](./03-practice.md#p39) · [P43](./03-practice.md#p43)
+🎯 **More of this kind:** [B14](./02-solved-numericals.md#b14--balls) · [M9](./02-solved-numericals.md#m9--letters) · [M10](./02-solved-numericals.md#m10--committee) · [M14](./02-solved-numericals.md#m14--both-draw) · [A6](./02-solved-numericals.md#a6--dice-with-a-condition) · [A8](./02-solved-numericals.md#a8--letters-in-envelopes) · [A13](./02-solved-numericals.md#a13--quadratic-with-dice) · [A14](./02-solved-numericals.md#a14--three-corners) · [P23](./03-practice.md#p23--two-aces) · [P24](./03-practice.md#p24--different-colours) · [P26](./03-practice.md#p26--number-from-digits) · [P27](./03-practice.md#p27--in-a-row) · [P37](./03-practice.md#p37--sum-of-three-dice) · [P38](./03-practice.md#p38--chosen-numbers) · [P39](./03-practice.md#p39--arithmetic-progression) · [P43](./03-practice.md#p43--red-and-black)
 
 ---
 
@@ -807,7 +807,7 @@ Forgetting $\binom nk$: "$2$ sixes in $4$ throws: $\left(\frac16\right)^2\left(\
 
 </details>
 
-🎯 **More of this kind:** [M15](./02-solved-numericals.md#m15) · [A11](./02-solved-numericals.md#a11) · [P28](./03-practice.md#p28)
+🎯 **More of this kind:** [M15](./02-solved-numericals.md#m15--independent-shots) · [A11](./02-solved-numericals.md#a11--exactly-k-times) · [P28](./03-practice.md#p28--independent)
 
 ---
 
@@ -882,7 +882,7 @@ $1-\frac{1600}{3600}=\mathbf{\frac59}$.
 
 </details>
 
-🎯 **More of this kind:** [A7](./02-solved-numericals.md#a7) · [A10](./02-solved-numericals.md#a10) · [A12](./02-solved-numericals.md#a12) · [A15](./02-solved-numericals.md#a15) · [P41](./03-practice.md#p41) · [P44](./03-practice.md#p44)
+🎯 **More of this kind:** [A7](./02-solved-numericals.md#a7--matching-probabilities) · [A10](./02-solved-numericals.md#a10--until-the-first-success) · [A12](./02-solved-numericals.md#a12--geometric-probability) · [A15](./02-solved-numericals.md#a15--best-use-of-three-tries) · [P41](./03-practice.md#p41--point-in-a-square) · [P44](./03-practice.md#p44--dice-game)
 
 ---
 

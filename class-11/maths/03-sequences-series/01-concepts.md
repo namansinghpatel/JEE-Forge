@@ -359,17 +359,17 @@ Equality only if all are equal.
 
 | Idea | Start here | Then this | Go deeper |
 |---|---|---|---|
-| General term | [B9](./02-solved-numericals.md#b9) | [P12](./03-practice.md#p12) | [A6](./02-solved-numericals.md#a6) |
-| AP | [B1](./02-solved-numericals.md#b1), [B3](./02-solved-numericals.md#b3) | [M1](./02-solved-numericals.md#m1), [M2](./02-solved-numericals.md#m2) | [A1](./02-solved-numericals.md#a1), [A2](./02-solved-numericals.md#a2) |
-| GP | [B4](./02-solved-numericals.md#b4), [B5](./02-solved-numericals.md#b5) | [M4](./02-solved-numericals.md#m4), [M5](./02-solved-numericals.md#m5) | [A12](./02-solved-numericals.md#a12) |
-| Infinite GP | [B6](./02-solved-numericals.md#b6) | [M6](./02-solved-numericals.md#m6), [M14](./02-solved-numericals.md#m14) | [A13](./02-solved-numericals.md#a13), [A14](./02-solved-numericals.md#a14) |
-| HP and means | [B7](./02-solved-numericals.md#b7), [B8](./02-solved-numericals.md#b8), [B12](./02-solved-numericals.md#b12) | [M8](./02-solved-numericals.md#m8) | [A4](./02-solved-numericals.md#a4), [P31](./03-practice.md#p31) |
-| AP and GP mixed | [B10](./02-solved-numericals.md#b10) | [M12](./02-solved-numericals.md#m12) | [A5](./02-solved-numericals.md#a5), [A10](./02-solved-numericals.md#a10), [P41](./03-practice.md#p41) |
-| Special sums | [B13](./02-solved-numericals.md#b13), [B14](./02-solved-numericals.md#b14) | [M10](./02-solved-numericals.md#m10) | [A11](./02-solved-numericals.md#a11), [P43](./03-practice.md#p43) |
-| AGP | [P7](./03-practice.md#p7) | [M11](./02-solved-numericals.md#m11) | [A3](./02-solved-numericals.md#a3), [P32](./03-practice.md#p32) |
-| Differences | [P37](./03-practice.md#p37), [P38](./03-practice.md#p38) | [P37](./03-practice.md#p37) | [A6](./02-solved-numericals.md#a6) |
-| Telescoping | [P23](./03-practice.md#p23) | [M9](./02-solved-numericals.md#m9), [P24](./03-practice.md#p24) | [A7](./02-solved-numericals.md#a7), [A15](./02-solved-numericals.md#a15), [P44](./03-practice.md#p44) |
-| AM–GM | [P26](./03-practice.md#p26) | [M13](./02-solved-numericals.md#m13) | [A9](./02-solved-numericals.md#a9), [P39](./03-practice.md#p39) |
+| General term | [B9](./02-solved-numericals.md#b9--from-sum-to-term) | [P12](./03-practice.md#p12--sum-to-term) | [A6](./02-solved-numericals.md#a6--method-of-differences) |
+| AP | [B1](./02-solved-numericals.md#b1--nth-term-of-an-ap), [B3](./02-solved-numericals.md#b3--sum-of-an-ap) | [M1](./02-solved-numericals.md#m1--two-terms-given), [M2](./02-solved-numericals.md#m2--largest-sum) | [A1](./02-solved-numericals.md#a1--sum-of-the-first-terms-equal), [A2](./02-solved-numericals.md#a2--ratio-of-sums-to-ratio-of-terms) |
+| GP | [B4](./02-solved-numericals.md#b4--nth-term-of-a-gp), [B5](./02-solved-numericals.md#b5--sum-of-a-gp) | [M4](./02-solved-numericals.md#m4--three-numbers-in-gp), [M5](./02-solved-numericals.md#m5--ratio-of-sums) | [A12](./02-solved-numericals.md#a12--sum-of-odd-places) |
+| Infinite GP | [B6](./02-solved-numericals.md#b6--infinite-gp) | [M6](./02-solved-numericals.md#m6--repeating-decimal), [M14](./02-solved-numericals.md#m14--bouncing-ball) | [A13](./02-solved-numericals.md#a13--square-of-the-sum), [A14](./02-solved-numericals.md#a14--triangles-in-triangles) |
+| HP and means | [B7](./02-solved-numericals.md#b7--arithmetic-mean), [B8](./02-solved-numericals.md#b8--geometric-mean), [B12](./02-solved-numericals.md#b12--harmonic-progression) | [M8](./02-solved-numericals.md#m8--am-and-gm) | [A4](./02-solved-numericals.md#a4--statements-about-means), [P31](./03-practice.md#p31--ap-from-hp) |
+| AP and GP mixed | [B10](./02-solved-numericals.md#b10--ap-gp-or-neither) | [M12](./02-solved-numericals.md#m12--ap-between-three-terms) | [A5](./02-solved-numericals.md#a5--four-numbers), [A10](./02-solved-numericals.md#a10--logarithms-in-ap), [P41](./03-practice.md#p41--ap-and-gp-together) |
+| Special sums | [B13](./02-solved-numericals.md#b13--sum-of-squares), [B14](./02-solved-numericals.md#b14--sum-of-cubes) | [M10](./02-solved-numericals.md#m10--sum-of-products) | [A11](./02-solved-numericals.md#a11--rows-of-odd-numbers), [P43](./03-practice.md#p43--integers-left-out) |
+| AGP | [P7](./03-practice.md#p7--infinite) | [M11](./02-solved-numericals.md#m11--agp) | [A3](./02-solved-numericals.md#a3--infinite-agp), [P32](./03-practice.md#p32--agp-without-end) |
+| Differences | [P37](./03-practice.md#p37--differences-again), [P38](./03-practice.md#p38--differences-in-gp) | [P37](./03-practice.md#p37--differences-again) | [A6](./02-solved-numericals.md#a6--method-of-differences) |
+| Telescoping | [P23](./03-practice.md#p23--telescope-with-gap-three) | [M9](./02-solved-numericals.md#m9--telescoping), [P24](./03-practice.md#p24--roots-telescope) | [A7](./02-solved-numericals.md#a7--three-in-the-denominator), [A15](./02-solved-numericals.md#a15--ap-inside-a-condition), [P44](./03-practice.md#p44--long-telescope) |
+| AM–GM | [P26](./03-practice.md#p26--least-sum) | [M13](./02-solved-numericals.md#m13--least-value) | [A9](./02-solved-numericals.md#a9--greatest-product), [P39](./03-practice.md#p39--constrained-minimum) |
 
 ---
 

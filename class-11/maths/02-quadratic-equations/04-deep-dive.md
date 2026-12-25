@@ -102,7 +102,7 @@ Do not learn the table. Ask three questions about the picture:
 **Why all three?** Without the vertex condition both roots could be on the wrong side. Without $f(k)>0$ the border could lie between the roots.
 
 > [!TIP]
-> Is $D$ a perfect square in the parameter? Then write down the roots directly. It is faster. See [A1](./02-solved-numericals.md#a1).
+> Is $D$ a perfect square in the parameter? Then write down the roots directly. It is faster. See [A1](./02-solved-numericals.md#a1--between-two-numbers).
 
 </details>
 

@@ -316,10 +316,10 @@ Ask one question: **do the partial pressures of the reacting gases change?**
 **With numbers.** Volume changes by the factor $f$, so $Q = K_c\thinspace f^{-\Delta n_g}$ right after the change.
 
 > [!IMPORTANT]
-> After halving the volume the mixture shifts back a little, but **every** gas has a higher concentration than before. Example: [P37](./03-practice.md#p37).
+> After halving the volume the mixture shifts back a little, but **every** gas has a higher concentration than before. Example: [P37](./03-practice.md#p37--squeezing-the-brown-gas).
 
 > [!NOTE]
-> Adding a reactant at constant **pressure** can even push the reaction backward, because the other gases become thinner. See [A10](./02-solved-numericals.md#a10).
+> Adding a reactant at constant **pressure** can even push the reaction backward, because the other gases become thinner. See [A10](./02-solved-numericals.md#a10--adding-a-reactant-going-backward).
 
 </details>
 
@@ -371,7 +371,7 @@ $$p_C = p_A+p_B = \sqrt{K_1+K_2} \qquad P_{total} = 2\sqrt{K_1+K_2}$$
 **One after the other** (the second uses the product of the first): $x$ reacts first, then $y$ of it. The middle substance has $x-y$, the common product $x+y$.
 
 > [!TIP]
-> Count atoms or charges to check the table. In [A5](./02-solved-numericals.md#a5) the nitrogen must add up at the end.
+> Count atoms or charges to check the table. In [A5](./02-solved-numericals.md#a5--two-steps-one-oxygen) the nitrogen must add up at the end.
 
 </details>
 
@@ -382,17 +382,17 @@ $$p_C = p_A+p_B = \sqrt{K_1+K_2} \qquad P_{total} = 2\sqrt{K_1+K_2}$$
 
 | Idea | Start here | Then this | Go deeper |
 |---|---|---|---|
-| Writing and finding $K_c$ | [B1](./02-solved-numericals.md#b1), [B2](./02-solved-numericals.md#b2) | [P2](./03-practice.md#p2) | [P42](./03-practice.md#p42) |
-| $K_p$ and $K_c$ | [B4](./02-solved-numericals.md#b4) | [M5](./02-solved-numericals.md#m5), [P17](./03-practice.md#p17) | [A9](./02-solved-numericals.md#a9) |
-| Rules for $K$ | [B5](./02-solved-numericals.md#b5), [B6](./02-solved-numericals.md#b6) | [M6](./02-solved-numericals.md#m6) | [A14](./02-solved-numericals.md#a14) |
-| $Q$ and direction | [B7](./02-solved-numericals.md#b7) | [P26](./03-practice.md#p26) | [A7](./02-solved-numericals.md#a7), [P43](./03-practice.md#p43) |
-| ICE table | [B9](./02-solved-numericals.md#b9) | [M1](./02-solved-numericals.md#m1), [M11](./02-solved-numericals.md#m11) | [A1](./02-solved-numericals.md#a1), [A2](./02-solved-numericals.md#a2) |
-| Degree of dissociation | [B10](./02-solved-numericals.md#b10) | [M2](./02-solved-numericals.md#m2), [M3](./02-solved-numericals.md#m3) | [A15](./02-solved-numericals.md#a15), [P45](./03-practice.md#p45) |
-| Le Chatelier | [B13](./02-solved-numericals.md#b13), [B14](./02-solved-numericals.md#b14) | [M8](./02-solved-numericals.md#m8) | [A8](./02-solved-numericals.md#a8), [A10](./02-solved-numericals.md#a10) |
-| Solids | [B12](./02-solved-numericals.md#b12) | [M9](./02-solved-numericals.md#m9), [M10](./02-solved-numericals.md#m10), [M15](./02-solved-numericals.md#m15) | [A4](./02-solved-numericals.md#a4), [A6](./02-solved-numericals.md#a6) |
-| Gibbs energy and temperature | [M12](./02-solved-numericals.md#m12) | [M13](./02-solved-numericals.md#m13), [P25](./03-practice.md#p25) | [A13](./02-solved-numericals.md#a13), [P40](./03-practice.md#p40) |
-| Density | [M7](./02-solved-numericals.md#m7) | [P20](./03-practice.md#p20) | [A11](./02-solved-numericals.md#a11) |
-| Several equilibria | [B6](./02-solved-numericals.md#b6) | [P31](./03-practice.md#p31) | [A3](./02-solved-numericals.md#a3), [A5](./02-solved-numericals.md#a5) |
+| Writing and finding $K_c$ | [B1](./02-solved-numericals.md#b1--writing-the-constant), [B2](./02-solved-numericals.md#b2--finding-the-constant) | [P2](./03-practice.md#p2--hydrogen-iodide) | [P42](./03-practice.md#p42--unequal-amounts) |
+| $K_p$ and $K_c$ | [B4](./02-solved-numericals.md#b4--from-one-constant-to-the-other) | [M5](./02-solved-numericals.md#m5--big-powers-of-rt), [P17](./03-practice.md#p17--nitrosyl-chloride) | [A9](./02-solved-numericals.md#a9--matching-ratio-of-the-constants) |
+| Rules for $K$ | [B5](./02-solved-numericals.md#b5--turn-it-round-halve-it), [B6](./02-solved-numericals.md#b6--adding-reactions) | [M6](./02-solved-numericals.md#m6--other-ways-to-write-it) | [A14](./02-solved-numericals.md#a14--a-constant-from-two-others) |
+| $Q$ and direction | [B7](./02-solved-numericals.md#b7--which-way) | [P26](./03-practice.md#p26--ammonia-vessel) | [A7](./02-solved-numericals.md#a7--which-way-at-these-pressures), [P43](./03-practice.md#p43--iron-from-its-oxide) |
+| ICE table | [B9](./02-solved-numericals.md#b9--first-ice-table) | [M1](./02-solved-numericals.md#m1--breaking-phosphorus-pentachloride), [M11](./02-solved-numericals.md#m11--starting-from-the-product) | [A1](./02-solved-numericals.md#a1--doubling-the-volume), [A2](./02-solved-numericals.md#a2--more-product-is-added) |
+| Degree of dissociation | [B10](./02-solved-numericals.md#b10--degree-of-dissociation) | [M2](./02-solved-numericals.md#m2--constant-from-the-degree-of-dissociation), [M3](./02-solved-numericals.md#m3--degree-from-the-constant) | [A15](./02-solved-numericals.md#a15--lower-pressure-more-breaking), [P45](./03-practice.md#p45--breaking-ammonia) |
+| Le Chatelier | [B13](./02-solved-numericals.md#b13--pressing-the-gas), [B14](./02-solved-numericals.md#b14--heating) | [M8](./02-solved-numericals.md#m8--argon-in-the-vessel) | [A8](./02-solved-numericals.md#a8--more-ammonia), [A10](./02-solved-numericals.md#a10--adding-a-reactant-going-backward) |
+| Solids | [B12](./02-solved-numericals.md#b12--a-solid-in-the-equation) | [M9](./02-solved-numericals.md#m9--a-solid-makes-two-gases), [M10](./02-solved-numericals.md#m10--the-same-with-ammonia-already-there), [M15](./02-solved-numericals.md#m15--how-much-limestone-breaks) | [A4](./02-solved-numericals.md#a4--ammonium-carbamate), [A6](./02-solved-numericals.md#a6--when-does-blue-vitriol-lose-water) |
+| Gibbs energy and temperature | [M12](./02-solved-numericals.md#m12--constant-from-gibbs-energy) | [M13](./02-solved-numericals.md#m13--doubling-in-ten-degrees), [P25](./03-practice.md#p25--heating-an-exothermic-reaction) | [A13](./02-solved-numericals.md#a13--constant-and-temperature-on-a-line), [P40](./03-practice.md#p40--atoms-in-thin-gas) |
+| Density | [M7](./02-solved-numericals.md#m7--weighing-the-gas) | [P20](./03-practice.md#p20--vapour-density-of-phosphorus-pentachloride) | [A11](./02-solved-numericals.md#a11--density-gives-the-constant) |
+| Several equilibria | [B6](./02-solved-numericals.md#b6--adding-reactions) | [P31](./03-practice.md#p31--two-solids-again) | [A3](./02-solved-numericals.md#a3--two-solids-one-common-gas), [A5](./02-solved-numericals.md#a5--two-steps-one-oxygen) |
 
 ---
 

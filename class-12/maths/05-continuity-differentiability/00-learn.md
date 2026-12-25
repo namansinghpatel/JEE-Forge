@@ -99,7 +99,7 @@ $f(x)=x+1$ for $x\ge1$, $x^2+1$ for $x\lt1$: left $2$, right $2$, value $2$. Con
 
 </details>
 
-🎯 **More of this kind:** [B1](./02-solved-numericals.md#b1) · [P1](./03-practice.md#p1) · [P2](./03-practice.md#p2) · [P3](./03-practice.md#p3)
+🎯 **More of this kind:** [B1](./02-solved-numericals.md#b1--a-simple-joint) · [P1](./03-practice.md#p1--polynomial-joint) · [P2](./03-practice.md#p2--find-k) · [P3](./03-practice.md#p3--points-of-discontinuity)
 
 ---
 
@@ -171,7 +171,7 @@ At $\mathbf{3}$ points (holes: limit $1$, value $2$).
 
 </details>
 
-🎯 **More of this kind:** [B3](./02-solved-numericals.md#b3) · [P4](./03-practice.md#p4) · [P17](./03-practice.md#p17) · [P18](./03-practice.md#p18) · [P31](./03-practice.md#p31) · [P32](./03-practice.md#p32)
+🎯 **More of this kind:** [B3](./02-solved-numericals.md#b3--which-kind-of-break) · [P4](./03-practice.md#p4--repair) · [P17](./03-practice.md#p17--height-of-the-jump) · [P18](./03-practice.md#p18--composition-with-a-gap) · [P31](./03-practice.md#p31--continuous-where) · [P32](./03-practice.md#p32--two-breaks)
 
 ---
 
@@ -240,7 +240,7 @@ $\frac{\sin5x}{x^2+2x}=\frac{\sin5x}x\cdot\frac1{x+2}\to\frac52$. For $x=0.01$: 
 
 </details>
 
-🎯 **More of this kind:** [B2](./02-solved-numericals.md#b2) · [M1](./02-solved-numericals.md#m1) · [M2](./02-solved-numericals.md#m2) · [P16](./03-practice.md#p16) · [P33](./03-practice.md#p33) · [A1](./02-solved-numericals.md#a1)
+🎯 **More of this kind:** [B2](./02-solved-numericals.md#b2--fill-the-hole) · [M1](./02-solved-numericals.md#m1--cosine-at-the-joint) · [M2](./02-solved-numericals.md#m2--three-to-the-x) · [P16](./03-practice.md#p16--two-limits) · [P33](./03-practice.md#p33--with-an-exponent) · [A1](./02-solved-numericals.md#a1--two-constants-three-pieces)
 
 ---
 
@@ -312,7 +312,7 @@ $f(x)=x^2$, $a=3$: $\frac{(3+h)^2-9}h=6+h\to6$. The rule $2x$ gives $6$. Correct
 
 </details>
 
-🎯 **More of this kind:** [B4](./02-solved-numericals.md#b4) · [P5](./03-practice.md#p5) · [P19](./03-practice.md#p19) · [M3](./02-solved-numericals.md#m3)
+🎯 **More of this kind:** [B4](./02-solved-numericals.md#b4--from-the-definition) · [P5](./03-practice.md#p5--slope-by-definition) · [P19](./03-practice.md#p19--difference-quotient) · [M3](./02-solved-numericals.md#m3--shifted-steps)
 
 ---
 
@@ -385,7 +385,7 @@ $x^{1/3}$ at $0$: $\frac{h^{1/3}}h=h^{-2/3}\to\infty$: vertical tangent, no deri
 
 </details>
 
-🎯 **More of this kind:** [B5](./02-solved-numericals.md#b5) · [B6](./02-solved-numericals.md#b6) · [P6](./03-practice.md#p6) · [P20](./03-practice.md#p20) · [M4](./02-solved-numericals.md#m4) · [A4](./02-solved-numericals.md#a4) · [A7](./02-solved-numericals.md#a7)
+🎯 **More of this kind:** [B5](./02-solved-numericals.md#b5--the-corner) · [B6](./02-solved-numericals.md#b6--product-with-a-bar) · [P6](./03-practice.md#p6--corners) · [P20](./03-practice.md#p20--two-bars) · [M4](./02-solved-numericals.md#m4--how-many-corners) · [A4](./02-solved-numericals.md#a4--smooth-exponential) · [A7](./02-solved-numericals.md#a7--which-statements-hold)
 
 ---
 
@@ -458,7 +458,7 @@ $(x^2)^3$ by chain: $3(x^2)^2\cdot2x=6x^5$. Direct: $(x^6)'=6x^5$. Correct.
 
 </details>
 
-🎯 **More of this kind:** [B7](./02-solved-numericals.md#b7) · [B8](./02-solved-numericals.md#b8) · [P7](./03-practice.md#p7) · [P8](./03-practice.md#p8) · [P9](./03-practice.md#p9) · [P35](./03-practice.md#p35)
+🎯 **More of this kind:** [B7](./02-solved-numericals.md#b7--three-layers) · [B8](./02-solved-numericals.md#b8--root-and-logarithm) · [P7](./03-practice.md#p7--chain) · [P8](./03-practice.md#p8--two-logarithms) · [P9](./03-practice.md#p9--degrees) · [P35](./03-practice.md#p35--product-of-many)
 
 ---
 
@@ -529,7 +529,7 @@ $y=\sin^{-1}x-\sin^{-1}\sqrt x$: $\mathbf{\frac1{\sqrt{1-x^2}}-\frac1{2\sqrt{x-x
 
 </details>
 
-🎯 **More of this kind:** [B15](./02-solved-numericals.md#b15) · [P15](./03-practice.md#p15) · [P21](./03-practice.md#p21) · [P28](./03-practice.md#p28) · [P41](./03-practice.md#p41) · [M9](./02-solved-numericals.md#m9) · [M13](./02-solved-numericals.md#m13) · [M14](./02-solved-numericals.md#m14) · [A5](./02-solved-numericals.md#a5) · [A11](./02-solved-numericals.md#a11)
+🎯 **More of this kind:** [B15](./02-solved-numericals.md#b15--first-simplify) · [P15](./03-practice.md#p15--hidden-straight-line) · [P21](./03-practice.md#p21--simplify-first) · [P28](./03-practice.md#p28--arctangent-of-a-fraction) · [P41](./03-practice.md#p41--inverse-at-a-point) · [M9](./02-solved-numericals.md#m9--arctangent-against-arcsine) · [M13](./02-solved-numericals.md#m13--arcsine-beyond-one) · [M14](./02-solved-numericals.md#m14--without-the-inverse) · [A5](./02-solved-numericals.md#a5--match-the-derivative) · [A11](./02-solved-numericals.md#a11--derivative-of-the-inverse)
 
 ---
 
@@ -601,7 +601,7 @@ $y'=\mathbf{-\frac1{(1+x)^2}}$.
 
 </details>
 
-🎯 **More of this kind:** [B9](./02-solved-numericals.md#b9) · [P10](./03-practice.md#p10) · [P22](./03-practice.md#p22) · [P36](./03-practice.md#p36) · [M5](./02-solved-numericals.md#m5) · [M6](./02-solved-numericals.md#m6)
+🎯 **More of this kind:** [B9](./02-solved-numericals.md#b9--mixed-equation) · [P10](./03-practice.md#p10--circle) · [P22](./03-practice.md#p22--cube-curve) · [P36](./03-practice.md#p36--root-of-a-root) · [M5](./02-solved-numericals.md#m5--sine-and-cosine-mixed) · [M6](./02-solved-numericals.md#m6--endless-root)
 
 ---
 
@@ -672,7 +672,7 @@ $y'(0)=\mathbf{\frac{31\sqrt2}{108}}$.
 
 </details>
 
-🎯 **More of this kind:** [B10](./02-solved-numericals.md#b10) · [P11](./03-practice.md#p11) · [P23](./03-practice.md#p23) · [P37](./03-practice.md#p37) · [M7](./02-solved-numericals.md#m7) · [A9](./02-solved-numericals.md#a9)
+🎯 **More of this kind:** [B10](./02-solved-numericals.md#b10--variable-in-the-exponent) · [P11](./03-practice.md#p11--tower) · [P23](./03-practice.md#p23--long-product) · [P37](./03-practice.md#p37--endless-tower) · [M7](./02-solved-numericals.md#m7--powers-on-both-sides) · [A9](./02-solved-numericals.md#a9--sum-of-powers)
 
 ---
 
@@ -746,7 +746,7 @@ $\frac{2\sqrt2\cdot4}{a\pi}=\mathbf{\frac{8\sqrt2}{\pi a}}$.
 
 </details>
 
-🎯 **More of this kind:** [B11](./02-solved-numericals.md#b11) · [B12](./02-solved-numericals.md#b12) · [P12](./03-practice.md#p12) · [P13](./03-practice.md#p13) · [P24](./03-practice.md#p24) · [P38](./03-practice.md#p38) · [M8](./02-solved-numericals.md#m8) · [A10](./02-solved-numericals.md#a10)
+🎯 **More of this kind:** [B11](./02-solved-numericals.md#b11--parabola-with-a-parameter) · [B12](./02-solved-numericals.md#b12--one-against-the-other) · [P12](./03-practice.md#p12--ellipse) · [P13](./03-practice.md#p13--against-a-square) · [P24](./03-practice.md#p24--roots-with-a-parameter) · [P38](./03-practice.md#p38--cube-of-the-arc) · [M8](./02-solved-numericals.md#m8--cycloid) · [A10](./02-solved-numericals.md#a10--circle-with-a-parameter)
 
 ---
 
@@ -817,7 +817,7 @@ Divide by $2y_1$: $\mathbf2$.
 
 </details>
 
-🎯 **More of this kind:** [B13](./02-solved-numericals.md#b13) · [P14](./03-practice.md#p14) · [P25](./03-practice.md#p25) · [P29](./03-practice.md#p29) · [P42](./03-practice.md#p42) · [M10](./02-solved-numericals.md#m10) · [A8](./02-solved-numericals.md#a8) · [A12](./02-solved-numericals.md#a12)
+🎯 **More of this kind:** [B13](./02-solved-numericals.md#b13--a-differential-equation) · [P14](./03-practice.md#p14--twice) · [P25](./03-practice.md#p25--relation-of-derivatives) · [P29](./03-practice.md#p29--tenth-derivative) · [P42](./03-practice.md#p42--triple-zero) · [M10](./02-solved-numericals.md#m10--second-derivative-relation) · [A8](./02-solved-numericals.md#a8--implicit-twice) · [A12](./02-solved-numericals.md#a12--derivative-number-100)
 
 ---
 
@@ -890,7 +890,7 @@ $x^2$ and $2x-1$ at $1$: values $1$ and $1$, slopes $2$ and $2$. Correct: the li
 
 </details>
 
-🎯 **More of this kind:** [B14](./02-solved-numericals.md#b14) · [P26](./03-practice.md#p26) · [P39](./03-practice.md#p39) · [M11](./02-solved-numericals.md#m11)
+🎯 **More of this kind:** [B14](./02-solved-numericals.md#b14--two-constants) · [P26](./03-practice.md#p26--logarithm-and-line) · [P39](./03-practice.md#p39--smooth-parabola) · [M11](./02-solved-numericals.md#m11--smooth-joint)
 
 ---
 
@@ -966,7 +966,7 @@ $-1,0,1,\frac\pi2$: $\mathbf4$.
 
 </details>
 
-🎯 **More of this kind:** [P27](./03-practice.md#p27) · [P34](./03-practice.md#p34) · [P40](./03-practice.md#p40) · [M12](./02-solved-numericals.md#m12) · [A3](./02-solved-numericals.md#a3) · [A6](./02-solved-numericals.md#a6)
+🎯 **More of this kind:** [P27](./03-practice.md#p27--the-smaller-one) · [P34](./03-practice.md#p34--greatest-and-bars) · [P40](./03-practice.md#p40--third-power-of-a-bar) · [M12](./02-solved-numericals.md#m12--the-larger-one) · [A3](./02-solved-numericals.md#a3--where-is-it-smooth) · [A6](./02-solved-numericals.md#a6--floor-of-a-square)
 
 ---
 
@@ -1042,7 +1042,7 @@ $\mathbf2$ solutions.
 
 </details>
 
-🎯 **More of this kind:** [P30](./03-practice.md#p30) · [P43](./03-practice.md#p43) · [M15](./02-solved-numericals.md#m15) · [A13](./02-solved-numericals.md#a13) · [A14](./02-solved-numericals.md#a14)
+🎯 **More of this kind:** [P30](./03-practice.md#p30--rolles-place) · [P43](./03-practice.md#p43--at-most) · [M15](./02-solved-numericals.md#m15--parallel-to-the-chord) · [A13](./02-solved-numericals.md#a13--at-least-one) · [A14](./02-solved-numericals.md#a14--how-far-can-it-get)
 
 ---
 
@@ -1113,7 +1113,7 @@ $f(x)=1-x$: $f(2)=\mathbf{-1}$.
 
 </details>
 
-🎯 **More of this kind:** [A2](./02-solved-numericals.md#a2) · [A15](./02-solved-numericals.md#a15) · [P44](./03-practice.md#p44) · [P45](./03-practice.md#p45)
+🎯 **More of this kind:** [A2](./02-solved-numericals.md#a2--a-rule-for-sums) · [A15](./02-solved-numericals.md#a15--a-comet-near-the-sun) · [P44](./03-practice.md#p44--exponential-rule) · [P45](./03-practice.md#p45--very-flat)
 
 ---
 

@@ -208,7 +208,7 @@ Internal forces cannot change $v_{cm}$. So the first part is **locked**, and onl
 
 > [!TIP]
 > Four chapters' worth of problems, one line of working. Test it on
-> [A2](./02-solved-numericals.md#a2), [A12](./02-solved-numericals.md#a12), [M9](./02-solved-numericals.md#m9) and [P35](./03-practice.md#p35).
+> [A2](./02-solved-numericals.md#a2--two-blocks-spring-and-a-wall), [A12](./02-solved-numericals.md#a12--block-sliding-on-a-free-plank), [M9](./02-solved-numericals.md#m9--partly-elastic-collision) and [P35](./03-practice.md#p35--climbing-a-free-wedge).
 
 </details>
 
@@ -235,7 +235,7 @@ The greatest height above the lowest point is then $\ell(1+\sin\theta)+\dfrac{v^
 > After the string goes slack, the bob does **not** stop at that height. It still has the horizontal velocity $v\sin\theta$, so it never
 > rises to $u^2/2g$.
 
-Practise the chain: [A3](./02-solved-numericals.md#a3), [A6](./02-solved-numericals.md#a6), [P33](./03-practice.md#p33), [P34](./03-practice.md#p34).
+Practise the chain: [A3](./02-solved-numericals.md#a3--leaves-the-loop-lands-at-the-lowest-point), [A6](./02-solved-numericals.md#a6--slack-string-through-the-support), [P33](./03-practice.md#p33--released-from-2r), [P34](./03-practice.md#p34--sphere-with-a-push).
 
 </details>
 

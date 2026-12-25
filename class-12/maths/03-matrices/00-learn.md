@@ -94,7 +94,7 @@ $k$ multiplies only one row. (That happens with determinants, not here.)
 
 </details>
 
-🎯 **More of this kind:** [B1](./02-solved-numericals.md#b1) · [B2](./02-solved-numericals.md#b2) · [B3](./02-solved-numericals.md#b3) · [B4](./02-solved-numericals.md#b4) · [B5](./02-solved-numericals.md#b5) · [P1](./03-practice.md#p1) · [P2](./03-practice.md#p2) · [P3](./03-practice.md#p3) · [P4](./03-practice.md#p4) · [M14](./02-solved-numericals.md#m14) · [P16](./03-practice.md#p16) · [P17](./03-practice.md#p17) · [P18](./03-practice.md#p18)
+🎯 **More of this kind:** [B1](./02-solved-numericals.md#b1--orders) · [B2](./02-solved-numericals.md#b2--from-a-rule) · [B3](./02-solved-numericals.md#b3--equal) · [B4](./02-solved-numericals.md#b4--combine) · [B5](./02-solved-numericals.md#b5--two-unknown-matrices) · [P1](./03-practice.md#p1--place) · [P2](./03-practice.md#p2--name) · [P3](./03-practice.md#p3--triangle) · [P4](./03-practice.md#p4--missing) · [M14](./02-solved-numericals.md#m14--two-bonds) · [P16](./03-practice.md#p16--two-orders) · [P17](./03-practice.md#p17--rule) · [P18](./03-practice.md#p18--two-equations)
 
 ---
 
@@ -167,7 +167,7 @@ Place times place. And: "same order, so $AB$ exists" (coaching notes): only for 
 
 </details>
 
-🎯 **More of this kind:** [B6](./02-solved-numericals.md#b6) · [B7](./02-solved-numericals.md#b7) · [P5](./03-practice.md#p5) · [P6](./03-practice.md#p6) · [P19](./03-practice.md#p19) · [M12](./02-solved-numericals.md#m12)
+🎯 **More of this kind:** [B6](./02-solved-numericals.md#b6--product) · [B7](./02-solved-numericals.md#b7--does-it-go) · [P5](./03-practice.md#p5--row-times-column) · [P6](./03-practice.md#p6--the-other-way) · [P19](./03-practice.md#p19--column-picks) · [M12](./02-solved-numericals.md#m12--row-table-column)
 
 ---
 
@@ -241,7 +241,7 @@ $(AB)^2=A^2B^2$. It is $ABAB$.
 
 </details>
 
-🎯 **More of this kind:** [P7](./03-practice.md#p7) · [M4](./02-solved-numericals.md#m4) · [M5](./02-solved-numericals.md#m5) · [P20](./03-practice.md#p20)
+🎯 **More of this kind:** [P7](./03-practice.md#p7--expand) · [M4](./02-solved-numericals.md#m4--zero-product) · [M5](./02-solved-numericals.md#m5--like-numbers) · [P20](./03-practice.md#p20--cancel)
 
 ---
 
@@ -314,7 +314,7 @@ Taking the power of each element: only for diagonal matrices.
 
 </details>
 
-🎯 **More of this kind:** [B8](./02-solved-numericals.md#b8) · [P8](./03-practice.md#p8) · [P9](./03-practice.md#p9) · [M1](./02-solved-numericals.md#m1) · [M2](./02-solved-numericals.md#m2) · [M3](./02-solved-numericals.md#m3) · [P21](./03-practice.md#p21) · [P22](./03-practice.md#p22)
+🎯 **More of this kind:** [B8](./02-solved-numericals.md#b8--put-it-in) · [P8](./03-practice.md#p8--diagonal) · [P9](./03-practice.md#p9--own-square) · [M1](./02-solved-numericals.md#m1--turn-twelve-times) · [M2](./02-solved-numericals.md#m2--hundred) · [M3](./02-solved-numericals.md#m3--year-power) · [P21](./03-practice.md#p21--third-power) · [P22](./03-practice.md#p22--all-ones)
 
 ---
 
@@ -387,7 +387,7 @@ $(AB)^T=A^TB^T$.
 
 </details>
 
-🎯 **More of this kind:** [B9](./02-solved-numericals.md#b9) · [P10](./03-practice.md#p10) · [P23](./03-practice.md#p23)
+🎯 **More of this kind:** [B9](./02-solved-numericals.md#b9--turned) · [P10](./03-practice.md#p10--three-factors) · [P23](./03-practice.md#p23--turned-product)
 
 ---
 
@@ -461,7 +461,7 @@ Forgetting the $\frac12$.
 
 </details>
 
-🎯 **More of this kind:** [B10](./02-solved-numericals.md#b10) · [B11](./02-solved-numericals.md#b11) · [B15](./02-solved-numericals.md#b15) · [P11](./03-practice.md#p11) · [P12](./03-practice.md#p12) · [M7](./02-solved-numericals.md#m7) · [M15](./02-solved-numericals.md#m15) · [P24](./03-practice.md#p24) · [P25](./03-practice.md#p25) · [P26](./03-practice.md#p26)
+🎯 **More of this kind:** [B10](./02-solved-numericals.md#b10--make-it-symmetric) · [B11](./02-solved-numericals.md#b11--split) · [B15](./02-solved-numericals.md#b15--trace) · [P11](./03-practice.md#p11--both) · [P12](./03-practice.md#p12--same-trace) · [M7](./02-solved-numericals.md#m7--which-kind) · [M15](./02-solved-numericals.md#m15--sum-of-squares) · [P24](./03-practice.md#p24--skew) · [P25](./03-practice.md#p25--sum) · [P26](./03-practice.md#p26--trace-zero)
 
 ---
 
@@ -530,7 +530,7 @@ $X=BA^{-1}$ for $AX=B$. And: $(A+B)^{-1}=A^{-1}+B^{-1}$.
 
 </details>
 
-🎯 **More of this kind:** [B12](./02-solved-numericals.md#b12) · [B13](./02-solved-numericals.md#b13) · [P13](./03-practice.md#p13) · [P14](./03-practice.md#p14) · [M10](./02-solved-numericals.md#m10) · [M13](./02-solved-numericals.md#m13) · [P27](./03-practice.md#p27) · [P28](./03-practice.md#p28)
+🎯 **More of this kind:** [B12](./02-solved-numericals.md#b12--inverse) · [B13](./02-solved-numericals.md#b13--solve) · [P13](./03-practice.md#p13--no-inverse) · [P14](./03-practice.md#p14--scale) · [M10](./02-solved-numericals.md#m10--inverse-of-a-product) · [M13](./02-solved-numericals.md#m13--square-is-i) · [P27](./03-practice.md#p27--undo) · [P28](./03-practice.md#p28--from-the-equation)
 
 ---
 
@@ -603,7 +603,7 @@ Multiply back: $\begin{pmatrix}1&2\cr 3&7\end{pmatrix}\begin{pmatrix}7&-2\cr -3&
 
 </details>
 
-🎯 **More of this kind:** [B14](./02-solved-numericals.md#b14) · [P15](./03-practice.md#p15) · [P29](./03-practice.md#p29) · [P30](./03-practice.md#p30) · [A13](./02-solved-numericals.md#a13)
+🎯 **More of this kind:** [B14](./02-solved-numericals.md#b14--by-rows) · [P15](./03-practice.md#p15--step) · [P29](./03-practice.md#p29--multiply-from-the-left) · [P30](./03-practice.md#p30--dead-end) · [A13](./02-solved-numericals.md#a13--three-by-three)
 
 ---
 
@@ -673,7 +673,7 @@ $A^2-5A+7=O$ without $I$: a number cannot be added to a table.
 
 </details>
 
-🎯 **More of this kind:** [M9](./02-solved-numericals.md#m9) · [A2](./02-solved-numericals.md#a2) · [A12](./02-solved-numericals.md#a12) · [P31](./03-practice.md#p31) · [P32](./03-practice.md#p32) · [P33](./03-practice.md#p33)
+🎯 **More of this kind:** [M9](./02-solved-numericals.md#m9--own-equation) · [A2](./02-solved-numericals.md#a2--find-k) · [A12](./02-solved-numericals.md#a12--rabbits) · [P31](./03-practice.md#p31--read-off) · [P32](./03-practice.md#p32--fourth-power) · [P33](./03-practice.md#p33--trace-and-square)
 
 ---
 
@@ -746,7 +746,7 @@ $A^2=A$, so $A=O$ or $A=I$. Example: $\begin{pmatrix}1&0\cr 0&0\end{pmatrix}$.
 
 </details>
 
-🎯 **More of this kind:** [M8](./02-solved-numericals.md#m8) · [M11](./02-solved-numericals.md#m11) · [A7](./02-solved-numericals.md#a7) · [A14](./02-solved-numericals.md#a14) · [P34](./03-practice.md#p34) · [P35](./03-practice.md#p35) · [P36](./03-practice.md#p36)
+🎯 **More of this kind:** [M8](./02-solved-numericals.md#m8--idempotent) · [M11](./02-solved-numericals.md#m11--orthogonal) · [A7](./02-solved-numericals.md#a7--nilpotent) · [A14](./02-solved-numericals.md#a14--two-that-copy) · [P34](./03-practice.md#p34--mirror) · [P35](./03-practice.md#p35--length) · [P36](./03-practice.md#p36--half)
 
 ---
 
@@ -815,7 +815,7 @@ Binomial theorem for $(A+B)^n$ with $AB\ne BA$.
 
 </details>
 
-🎯 **More of this kind:** [A1](./02-solved-numericals.md#a1) · [A8](./02-solved-numericals.md#a8) · [A10](./02-solved-numericals.md#a10) · [P37](./03-practice.md#p37) · [P38](./03-practice.md#p38)
+🎯 **More of this kind:** [A1](./02-solved-numericals.md#a1--fifty-times) · [A8](./02-solved-numericals.md#a8--sandwich) · [A10](./02-solved-numericals.md#a10--sum-of-powers) · [P37](./03-practice.md#p37--binomial) · [P38](./03-practice.md#p38--conjugate)
 
 ---
 
@@ -889,7 +889,7 @@ Reading the rows as the new places.
 
 </details>
 
-🎯 **More of this kind:** [A5](./02-solved-numericals.md#a5) · [A9](./02-solved-numericals.md#a9) · [A11](./02-solved-numericals.md#a11) · [P43](./03-practice.md#p43) · [P44](./03-practice.md#p44) · [P45](./03-practice.md#p45)
+🎯 **More of this kind:** [A5](./02-solved-numericals.md#a5--square-zero-square-one) · [A9](./02-solved-numericals.md#a9--friends) · [A11](./02-solved-numericals.md#a11--round-trip) · [P43](./03-practice.md#p43--where-does-it-go) · [P44](./03-practice.md#p44--mirror-matrix) · [P45](./03-practice.md#p45--two-turns)
 
 ---
 
@@ -958,7 +958,7 @@ Counting both halves of a symmetric matrix.
 
 </details>
 
-🎯 **More of this kind:** [M6](./02-solved-numericals.md#m6) · [A3](./02-solved-numericals.md#a3) · [A4](./02-solved-numericals.md#a4) · [A6](./02-solved-numericals.md#a6) · [A15](./02-solved-numericals.md#a15) · [P39](./03-practice.md#p39) · [P40](./03-practice.md#p40) · [P41](./03-practice.md#p41) · [P42](./03-practice.md#p42)
+🎯 **More of this kind:** [M6](./02-solved-numericals.md#m6--how-many) · [A3](./02-solved-numericals.md#a3--signs) · [A4](./02-solved-numericals.md#a4--skew-or-not) · [A6](./02-solved-numericals.md#a6--sum-five) · [A15](./02-solved-numericals.md#a15--true) · [P39](./03-practice.md#p39--commute) · [P40](./03-practice.md#p40--cube-of-skew) · [P41](./03-practice.md#p41--count) · [P42](./03-practice.md#p42--count-symmetric)
 
 ---
 

@@ -98,7 +98,7 @@ Heater: $\frac{V_0^2}{2R}$ is half of the top power. The power really swings bet
 
 </details>
 
-🎯 **More of this kind:** [B1](./02-solved-numericals.md#b1) · [B2](./02-solved-numericals.md#b2) · [B3](./02-solved-numericals.md#b3) · [B14](./02-solved-numericals.md#b14) · [M10](./02-solved-numericals.md#m10) · [P1](./03-practice.md#p1) · [P2](./03-practice.md#p2) · [P13](./03-practice.md#p13) · [P14](./03-practice.md#p14) · [P16](./03-practice.md#p16) · [P17](./03-practice.md#p17)
+🎯 **More of this kind:** [B1](./02-solved-numericals.md#b1--mains) · [B2](./02-solved-numericals.md#b2--read-the-formula) · [B3](./02-solved-numericals.md#b3--bulb) · [B14](./02-solved-numericals.md#b14--mean-value) · [M10](./02-solved-numericals.md#m10--how-long) · [P1](./03-practice.md#p1--peak-to-rms) · [P2](./03-practice.md#p2--omega) · [P13](./03-practice.md#p13--changes-of-direction) · [P14](./03-practice.md#p14--meter) · [P16](./03-practice.md#p16--at-a-moment) · [P17](./03-practice.md#p17--lamp)
 
 ---
 
@@ -171,7 +171,7 @@ $f=0$: $X_L=0$: a wire. Correct.
 
 </details>
 
-🎯 **More of this kind:** [B4](./02-solved-numericals.md#b4) · [P3](./03-practice.md#p3) · [P6](./03-practice.md#p6) · [P25](./03-practice.md#p25)
+🎯 **More of this kind:** [B4](./02-solved-numericals.md#b4--coil-on-ac) · [P3](./03-practice.md#p3--reactance-of-a-coil) · [P6](./03-practice.md#p6--who-is-first) · [P25](./03-practice.md#p25--60-hz)
 
 ---
 
@@ -240,7 +240,7 @@ $\frac1{\mathrm{s^{-1}F}}=\mathrm{\frac sF=\frac{s\thinspace V}{C}=\frac VA=\Ome
 
 </details>
 
-🎯 **More of this kind:** [B5](./02-solved-numericals.md#b5) · [B6](./02-solved-numericals.md#b6) · [B15](./02-solved-numericals.md#b15) · [P4](./03-practice.md#p4) · [P5](./03-practice.md#p5)
+🎯 **More of this kind:** [B5](./02-solved-numericals.md#b5--capacitor-on-ac) · [B6](./02-solved-numericals.md#b6--double-frequency) · [B15](./02-solved-numericals.md#b15--dc-and-ac) · [P4](./03-practice.md#p4--reactance-of-a-capacitor) · [P5](./03-practice.md#p5--on-dc)
 
 ---
 
@@ -318,7 +318,7 @@ $Z=R+X_L+X_C$. That is adding steps to the north and to the east as one length.
 
 </details>
 
-🎯 **More of this kind:** [A13](./02-solved-numericals.md#a13) · [A14](./02-solved-numericals.md#a14) · [B7](./02-solved-numericals.md#b7) · [M1](./02-solved-numericals.md#m1) · [M2](./02-solved-numericals.md#m2) · [M3](./02-solved-numericals.md#m3) · [P8](./03-practice.md#p8) · [P18](./03-practice.md#p18) · [P19](./03-practice.md#p19) · [P32](./03-practice.md#p32)
+🎯 **More of this kind:** [A13](./02-solved-numericals.md#a13--turned-by-45-degrees) · [A14](./02-solved-numericals.md#a14--coil-with-resistance) · [B7](./02-solved-numericals.md#b7--series-circuit) · [M1](./02-solved-numericals.md#m1--two-tests) · [M2](./02-solved-numericals.md#m2--r-and-c) · [M3](./02-solved-numericals.md#m3--three-voltmeters) · [P8](./03-practice.md#p8--impedance) · [P18](./03-practice.md#p18--lcr) · [P19](./03-practice.md#p19--two-voltages) · [P32](./03-practice.md#p32--against-each-other)
 
 ---
 
@@ -392,7 +392,7 @@ Larger $L$ or $C$: heavier swing, softer spring: slower. Correct.
 
 </details>
 
-🎯 **More of this kind:** [A7](./02-solved-numericals.md#a7) · [B9](./02-solved-numericals.md#b9) · [B10](./02-solved-numericals.md#b10) · [M12](./02-solved-numericals.md#m12) · [P9](./03-practice.md#p9) · [P10](./03-practice.md#p10) · [P20](./03-practice.md#p20) · [P21](./03-practice.md#p21) · [P29](./03-practice.md#p29) · [P31](./03-practice.md#p31) · [P38](./03-practice.md#p38) · [P45](./03-practice.md#p45)
+🎯 **More of this kind:** [A7](./02-solved-numericals.md#a7--at-resonance) · [B9](./02-solved-numericals.md#b9--resonance) · [B10](./02-solved-numericals.md#b10--at-resonance) · [M12](./02-solved-numericals.md#m12--twice-the-same-current) · [P9](./03-practice.md#p9--tuning) · [P10](./03-practice.md#p10--smallest-z) · [P20](./03-practice.md#p20--find-c) · [P21](./03-practice.md#p21--power-at-resonance) · [P29](./03-practice.md#p29--four-times-c) · [P31](./03-practice.md#p31--below-resonance) · [P38](./03-practice.md#p38--same-current-twice) · [P45](./03-practice.md#p45--twice-the-resonance)
 
 ---
 
@@ -461,7 +461,7 @@ Using $\Delta f=\frac RL$. That is $\Delta\omega$; $\Delta f=\frac R{2\pi L}$.
 
 </details>
 
-🎯 **More of this kind:** [M6](./02-solved-numericals.md#m6) · [P22](./03-practice.md#p22) · [P23](./03-practice.md#p23) · [P43](./03-practice.md#p43)
+🎯 **More of this kind:** [M6](./02-solved-numericals.md#m6--narrow-band) · [P22](./03-practice.md#p22--quality) · [P23](./03-practice.md#p23--large-voltage) · [P43](./03-practice.md#p43--radio)
 
 ---
 
@@ -531,7 +531,7 @@ $R$ only: $\varphi=0$: $P=VI$. Correct.
 
 </details>
 
-🎯 **More of this kind:** [A5](./02-solved-numericals.md#a5) · [A6](./02-solved-numericals.md#a6) · [B8](./02-solved-numericals.md#b8) · [M4](./02-solved-numericals.md#m4) · [M5](./02-solved-numericals.md#m5) · [M11](./02-solved-numericals.md#m11) · [P7](./03-practice.md#p7) · [P15](./03-practice.md#p15) · [P24](./03-practice.md#p24) · [P34](./03-practice.md#p34) · [P40](./03-practice.md#p40) · [P44](./03-practice.md#p44)
+🎯 **More of this kind:** [A5](./02-solved-numericals.md#a5--black-box) · [A6](./02-solved-numericals.md#a6--added-capacitor) · [B8](./02-solved-numericals.md#b8--its-power) · [M4](./02-solved-numericals.md#m4--lamp-with-a-choke) · [M5](./02-solved-numericals.md#m5--off-and-at-resonance) · [M11](./02-solved-numericals.md#m11--wattless) · [P7](./03-practice.md#p7--power-factor) · [P15](./03-practice.md#p15--power) · [P24](./03-practice.md#p24--equal) · [P34](./03-practice.md#p34--best-resistor) · [P40](./03-practice.md#p40--inside-the-box) · [P44](./03-practice.md#p44--heat-in-a-coil)
 
 ---
 
@@ -605,7 +605,7 @@ Equal turns: $1:1$. Correct.
 
 </details>
 
-🎯 **More of this kind:** [A11](./02-solved-numericals.md#a11) · [B11](./02-solved-numericals.md#b11) · [B12](./02-solved-numericals.md#b12) · [M7](./02-solved-numericals.md#m7) · [M8](./02-solved-numericals.md#m8) · [P11](./03-practice.md#p11) · [P12](./03-practice.md#p12) · [P26](./03-practice.md#p26) · [P27](./03-practice.md#p27) · [P41](./03-practice.md#p41)
+🎯 **More of this kind:** [A11](./02-solved-numericals.md#a11--loudspeaker) · [B11](./02-solved-numericals.md#b11--turns) · [B12](./02-solved-numericals.md#b12--bell-transformer) · [M7](./02-solved-numericals.md#m7--why-high-voltage) · [M8](./02-solved-numericals.md#m8--real-transformer) · [P11](./03-practice.md#p11--up) · [P12](./03-practice.md#p12--battery) · [P26](./03-practice.md#p26--efficiency) · [P27](./03-practice.md#p27--ten-times) · [P41](./03-practice.md#p41--seen-from-the-primary)
 
 ---
 
@@ -679,7 +679,7 @@ $\frac12LI_0^2=\frac12L\frac{q_0^2}{LC}=\frac{q_0^2}{2C}$. Correct.
 
 </details>
 
-🎯 **More of this kind:** [A8](./02-solved-numericals.md#a8) · [A10](./02-solved-numericals.md#a10) · [B13](./02-solved-numericals.md#b13) · [M14](./02-solved-numericals.md#m14) · [P28](./03-practice.md#p28) · [P33](./03-practice.md#p33) · [P42](./03-practice.md#p42)
+🎯 **More of this kind:** [A8](./02-solved-numericals.md#a8--two-capacitors) · [A10](./02-solved-numericals.md#a10--dying-swing) · [B13](./02-solved-numericals.md#b13--lc-circuit) · [M14](./02-solved-numericals.md#m14--swinging-charge) · [P28](./03-practice.md#p28--greatest-current) · [P33](./03-practice.md#p33--half-and-half) · [P42](./03-practice.md#p42--charge-at-sharing)
 
 ---
 
@@ -749,7 +749,7 @@ $\frac1{\sqrt2}$ for every curve.
 
 </details>
 
-🎯 **More of this kind:** [A4](./02-solved-numericals.md#a4) · [A15](./02-solved-numericals.md#a15) · [M9](./02-solved-numericals.md#m9) · [M13](./02-solved-numericals.md#m13) · [P30](./03-practice.md#p30) · [P37](./03-practice.md#p37) · [P39](./03-practice.md#p39)
+🎯 **More of this kind:** [A4](./02-solved-numericals.md#a4--ac-and-dc-on-a-coil) · [A15](./02-solved-numericals.md#a15--sum-of-sines) · [M9](./02-solved-numericals.md#m9--ac-on-top-of-dc) · [M13](./02-solved-numericals.md#m13--other-shapes) · [P30](./03-practice.md#p30--dc-and-ac) · [P37](./03-practice.md#p37--rectified) · [P39](./03-practice.md#p39--triangle)
 
 ---
 
@@ -818,7 +818,7 @@ Only $R$: $I=\frac VR$. Correct.
 
 </details>
 
-🎯 **More of this kind:** [A1](./02-solved-numericals.md#a1) · [A2](./02-solved-numericals.md#a2) · [M15](./02-solved-numericals.md#m15) · [P35](./03-practice.md#p35)
+🎯 **More of this kind:** [A1](./02-solved-numericals.md#a1--three-branches) · [A2](./02-solved-numericals.md#a2--two-mixed-branches) · [M15](./02-solved-numericals.md#m15--r-and-l-in-parallel) · [P35](./03-practice.md#p35--parallel-l-and-c)
 
 ---
 
@@ -891,7 +891,7 @@ $\varphi=0$: nothing to help: $C=0$. Correct.
 
 </details>
 
-🎯 **More of this kind:** [A3](./02-solved-numericals.md#a3) · [P36](./03-practice.md#p36)
+🎯 **More of this kind:** [A3](./02-solved-numericals.md#a3--help-for-a-motor) · [P36](./03-practice.md#p36--make-it-1)
 
 ---
 
@@ -960,7 +960,7 @@ Adding $\lvert Z_1\rvert+\lvert Z_2\rvert$. First add the complex numbers, then 
 
 </details>
 
-🎯 **More of this kind:** [A9](./02-solved-numericals.md#a9) · [A12](./02-solved-numericals.md#a12)
+🎯 **More of this kind:** [A9](./02-solved-numericals.md#a9--largest-capacitor-voltage) · [A12](./02-solved-numericals.md#a12--edges-of-the-band)
 
 ---
 

@@ -1099,7 +1099,7 @@ Related: [Concepts](./01-concepts.md) · [Practice Range](./03-practice.md) · [
 ## ⭐ JEE Questions by Me
 
 > 🎓 Real exam questions live in the **[IIT-JEE Zone](./06-iit-jee.md)**, sorted into JEE Main and JEE Advanced.
-> The three questions that were here moved there, now in colour: mean free path → [JM1](./06-iit-jee.md#jm1) · two pistons → [JM2](./06-iit-jee.md#jm2) · piston with a spring → [JA5](./06-iit-jee.md#ja5).
+> The three questions that were here moved there, now in colour: mean free path → [JM1](./06-iit-jee.md#jm1--mean-free-path-in-a-hotter-gas) · two pistons → [JM2](./06-iit-jee.md#jm2--two-pistons-two-masses) · piston with a spring → [JA5](./06-iit-jee.md#ja5--piston-held-by-a-spring).
 
 > **How to use this section.** Paste your own new problems here (coaching sheets, test series). They get a full solution and, if the exam year is known, a place in the Zone.
 

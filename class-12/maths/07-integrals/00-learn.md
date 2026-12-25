@@ -98,7 +98,7 @@ $\int x\cdot x\thinspace dx=\frac{x^2}2\cdot\frac{x^2}2$. The right one is $\fra
 
 </details>
 
-🎯 **More of this kind:** [B1](./02-solved-numericals.md#b1) · [B2](./02-solved-numericals.md#b2) · [B3](./02-solved-numericals.md#b3) · [B4](./02-solved-numericals.md#b4) · [P1](./03-practice.md#p1) · [P2](./03-practice.md#p2) · [P3](./03-practice.md#p3) · [P4](./03-practice.md#p4)
+🎯 **More of this kind:** [B1](./02-solved-numericals.md#b1--powers) · [B2](./02-solved-numericals.md#b2--from-the-table) · [B3](./02-solved-numericals.md#b3--divide-first) · [B4](./02-solved-numericals.md#b4--split-a-fraction) · [P1](./03-practice.md#p1--square-of-roots) · [P2](./03-practice.md#p2--secant) · [P3](./03-practice.md#p3--shorten) · [P4](./03-practice.md#p4--find-c)
 
 ---
 
@@ -168,7 +168,7 @@ $\int\cos(x^2)dx=\frac{\sin(x^2)}{2x}$. Dividing by $2x$ is not allowed: test it
 
 </details>
 
-🎯 **More of this kind:** [B5](./02-solved-numericals.md#b5) · [B6](./02-solved-numericals.md#b6) · [P5](./03-practice.md#p5) · [P6](./03-practice.md#p6) · [P31](./03-practice.md#p31) · [M8](./02-solved-numericals.md#m8)
+🎯 **More of this kind:** [B5](./02-solved-numericals.md#b5--derivative-above) · [B6](./02-solved-numericals.md#b6--logarithm-inside) · [P5](./03-practice.md#p5--root) · [P6](./03-practice.md#p6--exponent) · [P31](./03-practice.md#p31--fourth-power-under-the-root) · [M8](./02-solved-numericals.md#m8--two-roots)
 
 ---
 
@@ -237,7 +237,7 @@ $\int\sin^2x\thinspace dx=\frac{\sin^3x}3$. For this a factor $\cos x$ must stan
 
 </details>
 
-🎯 **More of this kind:** [B7](./02-solved-numericals.md#b7) · [P7](./03-practice.md#p7) · [P8](./03-practice.md#p8) · [P16](./03-practice.md#p16) · [P17](./03-practice.md#p17) · [P18](./03-practice.md#p18) · [M1](./02-solved-numericals.md#m1)
+🎯 **More of this kind:** [B7](./02-solved-numericals.md#b7--sine-squared) · [P7](./03-practice.md#p7--odd-power) · [P8](./03-practice.md#p8--product) · [P16](./03-practice.md#p16--tangent-to-the-fourth) · [P17](./03-practice.md#p17--one-plus-tangent) · [P18](./03-practice.md#p18--wrong-in-the-album) · [M1](./02-solved-numericals.md#m1--fourth-power)
 
 ---
 
@@ -307,7 +307,7 @@ Forgetting $\frac1a$ for $\tan^{-1}$, or writing it for $\sin^{-1}$ where none b
 
 </details>
 
-🎯 **More of this kind:** [B8](./02-solved-numericals.md#b8) · [B9](./02-solved-numericals.md#b9) · [P9](./03-practice.md#p9) · [P10](./03-practice.md#p10) · [P19](./03-practice.md#p19) · [P21](./03-practice.md#p21) · [M3](./02-solved-numericals.md#m3)
+🎯 **More of this kind:** [B8](./02-solved-numericals.md#b8--difference-of-squares) · [B9](./02-solved-numericals.md#b9--inverse-sine) · [P9](./03-practice.md#p9--sum-of-squares) · [P10](./03-practice.md#p10--complete-the-square) · [P19](./03-practice.md#p19--quadratic-under-the-root) · [P21](./03-practice.md#p21--root-of-a-quadratic) · [M3](./02-solved-numericals.md#m3--linear-over-a-root)
 
 ---
 
@@ -377,7 +377,7 @@ Coaching notes, page 17: $2x+3=2(x^2+x)-2x+3$. The right side has an $x^2$ that 
 
 </details>
 
-🎯 **More of this kind:** [B10](./02-solved-numericals.md#b10) · [P11](./03-practice.md#p11) · [P20](./03-practice.md#p20) · [M2](./02-solved-numericals.md#m2)
+🎯 **More of this kind:** [B10](./02-solved-numericals.md#b10--split) · [P11](./03-practice.md#p11--cover-up) · [P20](./03-practice.md#p20--double-factor) · [M2](./02-solved-numericals.md#m2--only-squares)
 
 ---
 
@@ -451,7 +451,7 @@ $u=e^x$, $v'=x$: then $\int\frac{x^2}2e^xdx$ remains. That is harder, so change 
 
 </details>
 
-🎯 **More of this kind:** [B11](./02-solved-numericals.md#b11) · [B12](./02-solved-numericals.md#b12) · [P12](./03-practice.md#p12) · [P22](./03-practice.md#p22) · [P23](./03-practice.md#p23) · [M4](./02-solved-numericals.md#m4) · [M5](./02-solved-numericals.md#m5) · [M6](./02-solved-numericals.md#m6)
+🎯 **More of this kind:** [B11](./02-solved-numericals.md#b11--by-parts) · [B12](./02-solved-numericals.md#b12--function-and-derivative) · [P12](./03-practice.md#p12--logarithm-alone) · [P22](./03-practice.md#p22--pattern) · [P23](./03-practice.md#p23--logarithm-squared) · [M4](./02-solved-numericals.md#m4--hidden-derivative) · [M5](./02-solved-numericals.md#m5--inverse-first) · [M6](./02-solved-numericals.md#m6--twice-by-parts)
 
 ---
 
@@ -524,7 +524,7 @@ $\int_0^3x\thinspace dx=\frac92$. Triangle: $\frac12\cdot3\cdot3=\frac92$. Corre
 
 </details>
 
-🎯 **More of this kind:** [B13](./02-solved-numericals.md#b13) · [B14](./02-solved-numericals.md#b14) · [P13](./03-practice.md#p13) · [P14](./03-practice.md#p14) · [P24](./03-practice.md#p24) · [P25](./03-practice.md#p25)
+🎯 **More of this kind:** [B13](./02-solved-numericals.md#b13--with-limits) · [B14](./02-solved-numericals.md#b14--new-limits) · [P13](./03-practice.md#p13--simple-limits) · [P14](./03-practice.md#p14--cosine-squared) · [P24](./03-practice.md#p24--pattern-with-limits) · [P25](./03-practice.md#p25--double-angle)
 
 ---
 
@@ -601,7 +601,7 @@ Forgetting to halve at the end: $2I=\frac\pi2$, so $I=\frac\pi4$.
 
 </details>
 
-🎯 **More of this kind:** [B15](./02-solved-numericals.md#b15) · [P15](./03-practice.md#p15) · [P27](./03-practice.md#p27) · [P28](./03-practice.md#p28) · [P36](./03-practice.md#p36) · [P37](./03-practice.md#p37) · [M9](./02-solved-numericals.md#m9) · [M10](./02-solved-numericals.md#m10) · [A5](./02-solved-numericals.md#a5) · [A6](./02-solved-numericals.md#a6) · [A8](./02-solved-numericals.md#a8)
+🎯 **More of this kind:** [B15](./02-solved-numericals.md#b15--odd-and-even) · [P15](./03-practice.md#p15--no-work) · [P27](./03-practice.md#p27--add-to-itself) · [P28](./03-practice.md#p28--half-the-length) · [P36](./03-practice.md#p36--remove-x) · [P37](./03-practice.md#p37--known-result) · [M9](./02-solved-numericals.md#m9--add-to-itself) · [M10](./02-solved-numericals.md#m10--get-rid-of-x) · [A5](./02-solved-numericals.md#a5--logarithm-of-the-sine) · [A6](./02-solved-numericals.md#a6--tangent-substitution) · [A8](./02-solved-numericals.md#a8--exponential-below)
 
 ---
 
@@ -674,7 +674,7 @@ $\int_{-1}^1|x|dx=\left[\frac{x^2}2\right]=0$. A positive function cannot give $
 
 </details>
 
-🎯 **More of this kind:** [P26](./03-practice.md#p26) · [P38](./03-practice.md#p38) · [P39](./03-practice.md#p39) · [M11](./02-solved-numericals.md#m11) · [M12](./02-solved-numericals.md#m12) · [A7](./02-solved-numericals.md#a7)
+🎯 **More of this kind:** [P26](./03-practice.md#p26--two-triangles) · [P38](./03-practice.md#p38--sign-changes) · [P39](./03-practice.md#p39--fraction-part) · [M11](./02-solved-numericals.md#m11--absolute-value) · [M12](./02-solved-numericals.md#m12--greatest-integer) · [A7](./02-solved-numericals.md#a7--a-hundred-arches)
 
 ---
 
@@ -744,7 +744,7 @@ Looking for the integral of $e^{t^2}$. It has no formula, and you do not need it
 
 </details>
 
-🎯 **More of this kind:** [P29](./03-practice.md#p29) · [P40](./03-practice.md#p40) · [P43](./03-practice.md#p43) · [P44](./03-practice.md#p44) · [M13](./02-solved-numericals.md#m13) · [A9](./02-solved-numericals.md#a9) · [A10](./02-solved-numericals.md#a10)
+🎯 **More of this kind:** [P29](./03-practice.md#p29--upper-limit) · [P40](./03-practice.md#p40--x-and-1x) · [P43](./03-practice.md#p43--number-in-the-equation) · [P44](./03-practice.md#p44--extremum) · [M13](./02-solved-numericals.md#m13--two-moving-limits) · [A9](./02-solved-numericals.md#a9--unknown-function) · [A10](./02-solved-numericals.md#a10--limit-with-an-integral)
 
 ---
 
@@ -818,7 +818,7 @@ $\frac1n\sum\frac rn=\frac{n+1}{2n}\to\frac12=\int_0^1x\thinspace dx$. Correct.
 
 </details>
 
-🎯 **More of this kind:** [P30](./03-practice.md#p30) · [P42](./03-practice.md#p42) · [M14](./02-solved-numericals.md#m14) · [A11](./02-solved-numericals.md#a11)
+🎯 **More of this kind:** [P30](./03-practice.md#p30--cubes) · [P42](./03-practice.md#p42--roots) · [M14](./02-solved-numericals.md#m14--sum-as-an-integral) · [A11](./02-solved-numericals.md#a11--limit-of-a-product)
 
 ---
 
@@ -887,7 +887,7 @@ Using $\frac\pi2$ for odd powers in Wallis: $\int_0^{\pi/2}\sin x\thinspace dx=1
 
 </details>
 
-🎯 **More of this kind:** [P32](./03-practice.md#p32) · [P33](./03-practice.md#p33) · [P34](./03-practice.md#p34) · [P35](./03-practice.md#p35) · [P41](./03-practice.md#p41) · [M7](./02-solved-numericals.md#m7) · [M15](./02-solved-numericals.md#m15) · [A1](./02-solved-numericals.md#a1) · [A2](./02-solved-numericals.md#a2) · [A3](./02-solved-numericals.md#a3) · [A4](./02-solved-numericals.md#a4) · [A14](./02-solved-numericals.md#a14)
+🎯 **More of this kind:** [P32](./03-practice.md#p32--album-part-27) · [P33](./03-practice.md#p33--album-part-18) · [P34](./03-practice.md#p34--divide-by-the-square) · [P35](./03-practice.md#p35--half-angle) · [P41](./03-practice.md#p41--both-even) · [M7](./02-solved-numericals.md#m7--a-clever-factor) · [M15](./02-solved-numericals.md#m15--wallis) · [A1](./02-solved-numericals.md#a1--root-of-the-tangent) · [A2](./02-solved-numericals.md#a2--fourth-power-below) · [A3](./02-solved-numericals.md#a3--take-the-power-out) · [A4](./02-solved-numericals.md#a4--two-shifted-sines) · [A14](./02-solved-numericals.md#a14--powers-of-the-tangent)
 
 ---
 
@@ -960,7 +960,7 @@ $f=x^2$, $g=\sqrt y$, $b=1$: $\frac13+\frac23=1$. Correct.
 
 </details>
 
-🎯 **More of this kind:** [P45](./03-practice.md#p45) · [A12](./02-solved-numericals.md#a12) · [A13](./02-solved-numericals.md#a13) · [A15](./02-solved-numericals.md#a15)
+🎯 **More of this kind:** [P45](./03-practice.md#p45--to-infinity) · [A12](./02-solved-numericals.md#a12--without-a-formula) · [A13](./02-solved-numericals.md#a13--inverse-function) · [A15](./02-solved-numericals.md#a15--pi-and-a-fraction)
 
 ---
 

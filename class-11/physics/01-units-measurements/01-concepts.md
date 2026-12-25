@@ -422,15 +422,15 @@ All the rules of Section 7 come from this. They need $A$ and $B$ to be **indepen
 
 | Idea | Start here | Then this | Go deeper |
 |---|---|---|---|
-| Units and conversion | [B3](./02-solved-numericals.md#b3), [B13](./02-solved-numericals.md#b13) | [M11](./02-solved-numericals.md#m11) | [P21](./03-practice.md#p21) |
-| Dimensions of a quantity | [B5](./02-solved-numericals.md#b5) | [M1](./02-solved-numericals.md#m1) | [A12](./02-solved-numericals.md#a12), [A13](./02-solved-numericals.md#a13) |
-| Constants inside equations | [P14](./03-practice.md#p14) | [M2](./02-solved-numericals.md#m2), [M3](./02-solved-numericals.md#m3) | [P45](./03-practice.md#p45) |
-| Deriving a law | [M9](./02-solved-numericals.md#m9) | [M10](./02-solved-numericals.md#m10) | [A9](./02-solved-numericals.md#a9), [A10](./02-solved-numericals.md#a10) |
-| New base quantities | [P36](./03-practice.md#p36) | [P37](./03-practice.md#p37) | [A3](./02-solved-numericals.md#a3) |
-| Significant figures | [B8](./02-solved-numericals.md#b8), [B9](./02-solved-numericals.md#b9) | [P30](./03-practice.md#p30) | [A5](./02-solved-numericals.md#a5) |
-| Combining errors | [B12](./02-solved-numericals.md#b12) | [M4](./02-solved-numericals.md#m4), [M8](./02-solved-numericals.md#m8) | [A14](./02-solved-numericals.md#a14), [A15](./02-solved-numericals.md#a15) |
-| Errors by differentiation | [A1](./02-solved-numericals.md#a1) | [A2](./02-solved-numericals.md#a2), [P32](./03-practice.md#p32) | [A6](./02-solved-numericals.md#a6), [A7](./02-solved-numericals.md#a7) |
-| Vernier and screw gauge | [B14](./02-solved-numericals.md#b14), [B15](./02-solved-numericals.md#b15) | [M12](./02-solved-numericals.md#m12), [M13](./02-solved-numericals.md#m13) | [A4](./02-solved-numericals.md#a4), [P34](./03-practice.md#p34) |
+| Units and conversion | [B3](./02-solved-numericals.md#b3--converting-units), [B13](./02-solved-numericals.md#b13--newton-to-dyne) | [M11](./02-solved-numericals.md#m11--a-new-system-of-units) | [P21](./03-practice.md#p21--power-in-new-units) |
+| Dimensions of a quantity | [B5](./02-solved-numericals.md#b5--dimensions-of-g) | [M1](./02-solved-numericals.md#m1--viscosity) | [A12](./02-solved-numericals.md#a12--matching-constants), [A13](./02-solved-numericals.md#a13--a-number-hidden-in-nature) |
+| Constants inside equations | [P14](./03-practice.md#p14--what-is-wrong-here) | [M2](./02-solved-numericals.md#m2--constants-inside-an-equation), [M3](./02-solved-numericals.md#m3--a-real-gas) | [P45](./03-practice.md#p45--hidden-in-the-exponent) |
+| Deriving a law | [M9](./02-solved-numericals.md#m9--deriving-the-pendulum-law) | [M10](./02-solved-numericals.md#m10--vibrating-string) | [A9](./02-solved-numericals.md#a9--radius-of-an-explosion), [A10](./02-solved-numericals.md#a10--flow-through-a-pipe) |
+| New base quantities | [P36](./03-practice.md#p36--force-velocity-time) | [P37](./03-practice.md#p37--energy-velocity-time) | [A3](./02-solved-numericals.md#a3--units-made-from-nature) |
+| Significant figures | [B8](./02-solved-numericals.md#b8--adding-measured-values), [B9](./02-solved-numericals.md#b9--multiplying-measured-values) | [P30](./03-practice.md#p30--coins-in-a-box) | [A5](./02-solved-numericals.md#a5--surface-area-of-a-wire) |
+| Combining errors | [B12](./02-solved-numericals.md#b12--a-power-doubles-the-error) | [M4](./02-solved-numericals.md#m4--density-of-a-cube), [M8](./02-solved-numericals.md#m8--four-measured-quantities) | [A14](./02-solved-numericals.md#a14--how-many-swings-should-i-count), [A15](./02-solved-numericals.md#a15--youngs-modulus-of-a-wire) |
+| Errors by differentiation | [A1](./02-solved-numericals.md#a1--resistances-in-parallel) | [A2](./02-solved-numericals.md#a2--focal-length), [P32](./03-practice.md#p32--appears-twice) | [A6](./02-solved-numericals.md#a6--the-same-quantity-twice), [A7](./02-solved-numericals.md#a7--error-inside-an-exponential) |
+| Vernier and screw gauge | [B14](./02-solved-numericals.md#b14--reading-a-vernier), [B15](./02-solved-numericals.md#b15--reading-a-screw-gauge) | [M12](./02-solved-numericals.md#m12--vernier-with-positive-zero-error), [M13](./02-solved-numericals.md#m13--vernier-with-negative-zero-error) | [A4](./02-solved-numericals.md#a4--two-unusual-verniers), [P34](./03-practice.md#p34--strange-vernier) |
 
 ---
 

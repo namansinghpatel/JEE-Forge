@@ -98,7 +98,7 @@ $\lvert\vec a+\vec b\rvert=a+b$. Only if both point the same way.
 
 </details>
 
-🎯 **More of this kind:** [A4](./02-solved-numericals.md#a4) · [B1](./02-solved-numericals.md#b1) · [B2](./02-solved-numericals.md#b2) · [B9](./02-solved-numericals.md#b9) · [M1](./02-solved-numericals.md#m1) · [M2](./02-solved-numericals.md#m2) · [M7](./02-solved-numericals.md#m7) · [P1](./03-practice.md#p1) · [P2](./03-practice.md#p2) · [P3](./03-practice.md#p3) · [P16](./03-practice.md#p16) · [P17](./03-practice.md#p17) · [P18](./03-practice.md#p18)
+🎯 **More of this kind:** [A4](./02-solved-numericals.md#a4--largest-sum) · [B1](./02-solved-numericals.md#b1--unit-vector) · [B2](./02-solved-numericals.md#b2--add-and-scale) · [B9](./02-solved-numericals.md#b9--lengths) · [M1](./02-solved-numericals.md#m1--closed-triangle) · [M2](./02-solved-numericals.md#m2--three-units) · [M7](./02-solved-numericals.md#m7--units) · [P1](./03-practice.md#p1--parallel) · [P2](./03-practice.md#p2--opposite-unit-vector) · [P3](./03-practice.md#p3--largest-and-smallest) · [P16](./03-practice.md#p16--fourth-corner) · [P17](./03-practice.md#p17--three-lengths) · [P18](./03-practice.md#p18--rule-of-the-parallelogram)
 
 ---
 
@@ -167,7 +167,7 @@ $\alpha+\beta+\gamma=180^\circ$. No! For equal angles each is $54.7^\circ$.
 
 </details>
 
-🎯 **More of this kind:** [B3](./02-solved-numericals.md#b3) · [B4](./02-solved-numericals.md#b4) · [P4](./03-practice.md#p4) · [P5](./03-practice.md#p5) · [P19](./03-practice.md#p19)
+🎯 **More of this kind:** [B3](./02-solved-numericals.md#b3--direction-cosines) · [B4](./02-solved-numericals.md#b4--third-angle) · [P4](./03-practice.md#p4--length) · [P5](./03-practice.md#p5--equal-angles) · [P19](./03-practice.md#p19--two-planes)
 
 ---
 
@@ -240,7 +240,7 @@ $\frac{m\vec a+n\vec b}{m+n}$: then the point is on the wrong side of the middle
 
 </details>
 
-🎯 **More of this kind:** [B5](./02-solved-numericals.md#b5) · [M8](./02-solved-numericals.md#m8) · [P6](./03-practice.md#p6) · [P20](./03-practice.md#p20)
+🎯 **More of this kind:** [B5](./02-solved-numericals.md#b5--one-third) · [M8](./02-solved-numericals.md#m8--hexagon) · [P6](./03-practice.md#p6--centroid) · [P20](./03-practice.md#p20--outside)
 
 ---
 
@@ -313,7 +313,7 @@ From $\vec a\cdot\vec b=\vec a\cdot\vec c$ follows $\vec b=\vec c$. No: only $\v
 
 </details>
 
-🎯 **More of this kind:** [A9](./02-solved-numericals.md#a9) · [A12](./02-solved-numericals.md#a12) · [B6](./02-solved-numericals.md#b6) · [B7](./02-solved-numericals.md#b7) · [M3](./02-solved-numericals.md#m3) · [M6](./02-solved-numericals.md#m6) · [P7](./03-practice.md#p7) · [P8](./03-practice.md#p8) · [P21](./03-practice.md#p21) · [P22](./03-practice.md#p22)
+🎯 **More of this kind:** [A9](./02-solved-numericals.md#a9--right-angle-between-sums) · [A12](./02-solved-numericals.md#a12--always-obtuse) · [B6](./02-solved-numericals.md#b6--angle) · [B7](./02-solved-numericals.md#b7--right-angle) · [M3](./02-solved-numericals.md#m3--sum-and-difference) · [M6](./02-solved-numericals.md#m6--unit-vector-of-a-sum) · [P7](./03-practice.md#p7--dot) · [P8](./03-practice.md#p8--work) · [P21](./03-practice.md#p21--equally-inclined) · [P22](./03-practice.md#p22--acute)
 
 ---
 
@@ -385,7 +385,7 @@ $(a\cos\theta)\thinspace \vec b$ as vector projection (coaching notes). It needs
 
 </details>
 
-🎯 **More of this kind:** [A15](./02-solved-numericals.md#a15) · [B8](./02-solved-numericals.md#b8) · [M4](./02-solved-numericals.md#m4) · [P9](./03-practice.md#p9) · [P23](./03-practice.md#p23)
+🎯 **More of this kind:** [A15](./02-solved-numericals.md#a15--shortest) · [B8](./02-solved-numericals.md#b8--projection) · [M4](./02-solved-numericals.md#m4--along-and-across) · [P9](./03-practice.md#p9--on-an-axis) · [P23](./03-practice.md#p23--equal-projections)
 
 ---
 
@@ -459,7 +459,7 @@ $\vec a\times\vec b=\vec a\times\vec c$ gives $\vec b=\vec c$. Only $\vec a\para
 
 </details>
 
-🎯 **More of this kind:** [B10](./02-solved-numericals.md#b10) · [B14](./02-solved-numericals.md#b14) · [B15](./02-solved-numericals.md#b15) · [M5](./02-solved-numericals.md#m5) · [M12](./02-solved-numericals.md#m12) · [M13](./02-solved-numericals.md#m13) · [P10](./03-practice.md#p10) · [P11](./03-practice.md#p11) · [P24](./03-practice.md#p24) · [P25](./03-practice.md#p25)
+🎯 **More of this kind:** [B10](./02-solved-numericals.md#b10--cross) · [B14](./02-solved-numericals.md#b14--perpendicular-to-both) · [B15](./02-solved-numericals.md#b15--sine-from-cosine) · [M5](./02-solved-numericals.md#m5--three-conditions) · [M12](./02-solved-numericals.md#m12--moment) · [M13](./02-solved-numericals.md#m13--find-b) · [P10](./03-practice.md#p10--units) · [P11](./03-practice.md#p11--itself) · [P24](./03-practice.md#p24--sine) · [P25](./03-practice.md#p25--expand)
 
 ---
 
@@ -528,7 +528,7 @@ Forgetting the half with diagonals.
 
 </details>
 
-🎯 **More of this kind:** [B11](./02-solved-numericals.md#b11) · [B12](./02-solved-numericals.md#b12) · [B13](./02-solved-numericals.md#b13) · [M10](./02-solved-numericals.md#m10) · [M11](./02-solved-numericals.md#m11) · [P12](./03-practice.md#p12) · [P13](./03-practice.md#p13) · [P14](./03-practice.md#p14) · [P26](./03-practice.md#p26) · [P27](./03-practice.md#p27) · [P28](./03-practice.md#p28)
+🎯 **More of this kind:** [B11](./02-solved-numericals.md#b11--triangle) · [B12](./02-solved-numericals.md#b12--from-the-diagonals) · [B13](./02-solved-numericals.md#b13--on-one-line) · [M10](./02-solved-numericals.md#m10--triangle-on-the-axes) · [M11](./02-solved-numericals.md#m11--two-equations) · [P12](./03-practice.md#p12--parallelogram) · [P13](./03-practice.md#p13--square-of-sides) · [P14](./03-practice.md#p14--same-line) · [P26](./03-practice.md#p26--area) · [P27](./03-practice.md#p27--height) · [P28](./03-practice.md#p28--values)
 
 ---
 
@@ -602,7 +602,7 @@ Edges $2,3,4$ along the axes: $24$. Correct.
 
 </details>
 
-🎯 **More of this kind:** [A5](./02-solved-numericals.md#a5) · [A11](./02-solved-numericals.md#a11) · [M14](./02-solved-numericals.md#m14) · [M15](./02-solved-numericals.md#m15) · [P15](./03-practice.md#p15) · [P29](./03-practice.md#p29) · [P30](./03-practice.md#p30) · [P31](./03-practice.md#p31) · [P32](./03-practice.md#p32)
+🎯 **More of this kind:** [A5](./02-solved-numericals.md#a5--leaning-box) · [A11](./02-solved-numericals.md#a11--height) · [M14](./02-solved-numericals.md#m14--coplanar) · [M15](./02-solved-numericals.md#m15--tetrahedron) · [P15](./03-practice.md#p15--unit-cube) · [P29](./03-practice.md#p29--box) · [P30](./03-practice.md#p30--four-points) · [P31](./03-practice.md#p31--zero) · [P32](./03-practice.md#p32--largest-box)
 
 ---
 
@@ -671,7 +671,7 @@ Using the same formula for $(\vec a\times\vec b)\times\vec c$. That one lies in 
 
 </details>
 
-🎯 **More of this kind:** [A1](./02-solved-numericals.md#a1) · [A6](./02-solved-numericals.md#a6) · [P33](./03-practice.md#p33) · [P34](./03-practice.md#p34)
+🎯 **More of this kind:** [A1](./02-solved-numericals.md#a1--angles-from-the-triple-product) · [A6](./02-solved-numericals.md#a6--in-the-plane-across) · [P33](./03-practice.md#p33--three-i) · [P34](./03-practice.md#p34--sum)
 
 ---
 
@@ -740,7 +740,7 @@ One example proves an identity. It can only show that a choice is **wrong**.
 
 </details>
 
-🎯 **More of this kind:** [A2](./02-solved-numericals.md#a2) · [A10](./02-solved-numericals.md#a10) · [P35](./03-practice.md#p35) · [P36](./03-practice.md#p36) · [P37](./03-practice.md#p37)
+🎯 **More of this kind:** [A2](./02-solved-numericals.md#a2--boxes-from-boxes) · [A10](./02-solved-numericals.md#a10--true-or-false) · [P35](./03-practice.md#p35--lagrange) · [P36](./03-practice.md#p36--around) · [P37](./03-practice.md#p37--plus-and-minus)
 
 ---
 
@@ -813,7 +813,7 @@ $x=\vec r\cdot\vec a$. Only when the three are at right angles and have length $
 
 </details>
 
-🎯 **More of this kind:** [A7](./02-solved-numericals.md#a7) · [P38](./03-practice.md#p38) · [P39](./03-practice.md#p39)
+🎯 **More of this kind:** [A7](./02-solved-numericals.md#a7--new-axes) · [P38](./03-practice.md#p38--independent) · [P39](./03-practice.md#p39--in-a-plane)
 
 ---
 
@@ -886,7 +886,7 @@ Put in: $\vec r\cdot\vec a=\vec c\cdot\vec a+k-\vec a\cdot\vec c=k$. Correct.
 
 </details>
 
-🎯 **More of this kind:** [A3](./02-solved-numericals.md#a3) · [A13](./02-solved-numericals.md#a13) · [P40](./03-practice.md#p40) · [P41](./03-practice.md#p41)
+🎯 **More of this kind:** [A3](./02-solved-numericals.md#a3--line-and-plane) · [A13](./02-solved-numericals.md#a13--unknown-on-both-sides) · [P40](./03-practice.md#p40--line) · [P41](./03-practice.md#p41--both-products)
 
 ---
 
@@ -955,7 +955,7 @@ Bisector $=\vec b+\vec c$. That is the direction of the **median**.
 
 </details>
 
-🎯 **More of this kind:** [A8](./02-solved-numericals.md#a8) · [A14](./02-solved-numericals.md#a14) · [M9](./02-solved-numericals.md#m9) · [P42](./03-practice.md#p42) · [P43](./03-practice.md#p43) · [P44](./03-practice.md#p44) · [P45](./03-practice.md#p45)
+🎯 **More of this kind:** [A8](./02-solved-numericals.md#a8--foot-of-the-bisector) · [A14](./02-solved-numericals.md#a14--areas-inside) · [M9](./02-solved-numericals.md#m9--bisector) · [P42](./03-practice.md#p42--medians) · [P43](./03-practice.md#p43--circumcentre) · [P44](./03-practice.md#p44--semicircle) · [P45](./03-practice.md#p45--midpoints)
 
 ---
 

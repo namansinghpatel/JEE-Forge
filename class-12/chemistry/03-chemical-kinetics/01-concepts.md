@@ -434,24 +434,24 @@ $E_a$ of $k'=kK$: $E_a+\Delta H$ of the equilibrium. This can make a reaction **
 
 | Idea | Start here | Then this | Go deeper |
 |---|---|---|---|
-| Rate of a reaction | [B1](./02-solved-numericals.md#b1), [B2](./02-solved-numericals.md#b2), [P1](./03-practice.md#p1), [P2](./03-practice.md#p2) | [P16](./03-practice.md#p16) | [P31](./03-practice.md#p31) |
-| Rate law, order, unit | [B3](./02-solved-numericals.md#b3), [B4](./02-solved-numericals.md#b4), [P3](./03-practice.md#p3), [P4](./03-practice.md#p4) | [M1](./02-solved-numericals.md#m1), [P17](./03-practice.md#p17) | [A1](./02-solved-numericals.md#a1), [P32](./03-practice.md#p32) |
-| Start rates | [B5](./02-solved-numericals.md#b5), [P5](./03-practice.md#p5) | [M2](./02-solved-numericals.md#m2), [P18](./03-practice.md#p18) | [A2](./02-solved-numericals.md#a2) |
-| Order and molecularity | [B6](./02-solved-numericals.md#b6), [P6](./03-practice.md#p6) |  |  |
-| Zero order | [B7](./02-solved-numericals.md#b7), [P7](./03-practice.md#p7) | [M3](./02-solved-numericals.md#m3), [P19](./03-practice.md#p19) | [P33](./03-practice.md#p33) |
-| First order, half-life | [B8](./02-solved-numericals.md#b8), [B9](./02-solved-numericals.md#b9), [B10](./02-solved-numericals.md#b10), [P8](./03-practice.md#p8), [P9](./03-practice.md#p9) | [M4](./02-solved-numericals.md#m4), [M5](./02-solved-numericals.md#m5), [P20](./03-practice.md#p20), [P21](./03-practice.md#p21) | [A3](./02-solved-numericals.md#a3), [P34](./03-practice.md#p34) |
-| Second order | [B11](./02-solved-numericals.md#b11), [P10](./03-practice.md#p10) | [M6](./02-solved-numericals.md#m6), [P22](./03-practice.md#p22) | [P35](./03-practice.md#p35) |
-| Graphs | [B12](./02-solved-numericals.md#b12), [P11](./03-practice.md#p11) | [M7](./02-solved-numericals.md#m7) | [A4](./02-solved-numericals.md#a4) |
-| Gas pressure, titration |  | [M8](./02-solved-numericals.md#m8), [M9](./02-solved-numericals.md#m9), [P23](./03-practice.md#p23), [P24](./03-practice.md#p24) | [A5](./02-solved-numericals.md#a5), [A6](./02-solved-numericals.md#a6), [P36](./03-practice.md#p36), [P37](./03-practice.md#p37) |
-| Pseudo first order | [B13](./02-solved-numericals.md#b13), [P12](./03-practice.md#p12) | [P25](./03-practice.md#p25) | [A7](./02-solved-numericals.md#a7) |
-| Arrhenius | [B14](./02-solved-numericals.md#b14), [P13](./03-practice.md#p13) | [M10](./02-solved-numericals.md#m10), [M11](./02-solved-numericals.md#m11), [P26](./03-practice.md#p26), [P27](./03-practice.md#p27) | [A8](./02-solved-numericals.md#a8), [P38](./03-practice.md#p38), [P39](./03-practice.md#p39) |
-| Collisions, catalyst | [B15](./02-solved-numericals.md#b15), [P14](./03-practice.md#p14), [P15](./03-practice.md#p15) | [M12](./02-solved-numericals.md#m12), [P28](./03-practice.md#p28) | [P40](./03-practice.md#p40) |
-| Parallel |  | [M13](./02-solved-numericals.md#m13), [P29](./03-practice.md#p29) | [A9](./02-solved-numericals.md#a9), [P41](./03-practice.md#p41) |
-| Consecutive |  |  | [A10](./02-solved-numericals.md#a10), [P42](./03-practice.md#p42) |
-| Reversible |  | [M14](./02-solved-numericals.md#m14) | [A11](./02-solved-numericals.md#a11), [P43](./03-practice.md#p43) |
-| Order $n$ |  | [M15](./02-solved-numericals.md#m15), [P30](./03-practice.md#p30) | [A12](./02-solved-numericals.md#a12) |
-| Mechanism |  |  | [A13](./02-solved-numericals.md#a13), [A14](./02-solved-numericals.md#a14), [P44](./03-practice.md#p44) |
-| Surface and light |  |  | [A15](./02-solved-numericals.md#a15), [P45](./03-practice.md#p45) |
+| Rate of a reaction | [B1](./02-solved-numericals.md#b1--average-rate), [B2](./02-solved-numericals.md#b2--who-is-faster), [P1](./03-practice.md#p1--mind-the-coefficient), [P2](./03-practice.md#p2--compare) | [P16](./03-practice.md#p16--ammonia) | [P31](./03-practice.md#p31--oxygen-from-no) |
+| Rate law, order, unit | [B3](./02-solved-numericals.md#b3--read-the-order), [B4](./02-solved-numericals.md#b4--order-from-the-unit), [P3](./03-practice.md#p3--halve-and-double), [P4](./03-practice.md#p4--unit-of-third-order) | [M1](./02-solved-numericals.md#m1--make-it-bigger), [P17](./03-practice.md#p17--gas-in-half-the-volume) | [A1](./02-solved-numericals.md#a1--doubling-both), [P32](./03-practice.md#p32--constant-sum) |
+| Start rates | [B5](./02-solved-numericals.md#b5--tripled), [P5](./03-practice.md#p5--one-table-line) | [M2](./02-solved-numericals.md#m2--table-of-rates), [P18](./03-practice.md#p18--table-of-three) | [A2](./02-solved-numericals.md#a2--order-minus-one) |
+| Order and molecularity | [B6](./02-solved-numericals.md#b6--one-step), [P6](./03-practice.md#p6--true-or-false) |  |  |
+| Zero order | [B7](./02-solved-numericals.md#b7--constant-speed), [P7](./03-practice.md#p7--candle) | [M3](./02-solved-numericals.md#m3--zero-order-on-platinum), [P19](./03-practice.md#p19--until-the-end) | [P33](./03-practice.md#p33--two-orders-one-half-life) |
+| First order, half-life | [B8](./02-solved-numericals.md#b8--half-life), [B9](./02-solved-numericals.md#b9--one-sixteenth), [B10](./02-solved-numericals.md#b10--five-grams-to-three), [P8](./03-practice.md#p8--three-quarters), [P9](./03-practice.md#p9--iodine-131) | [M4](./02-solved-numericals.md#m4--ninety-and-ninety-nine), [M5](./02-solved-numericals.md#m5--thirty-percent), [P20](./03-practice.md#p20--sixty-percent), [P21](./03-practice.md#p21--old-wood) | [A3](./02-solved-numericals.md#a3--two-substances-race), [P34](./03-practice.md#p34--equal-amounts) |
+| Second order | [B11](./02-solved-numericals.md#b11--second-order), [P10](./03-practice.md#p10--second-order-by-unit) | [M6](./02-solved-numericals.md#m6--dimer), [P22](./03-practice.md#p22--second-order-time) | [P35](./03-practice.md#p35--equal-partners) |
+| Graphs | [B12](./02-solved-numericals.md#b12--straight-line), [P11](./03-practice.md#p11--slope) | [M7](./02-solved-numericals.md#m7--which-order) | [A4](./02-solved-numericals.md#a4--read-the-graphs) |
+| Gas pressure, titration |  | [M8](./02-solved-numericals.md#m8--pressure-rises), [M9](./02-solved-numericals.md#m9--titration-of-an-ester), [P23](./03-practice.md#p23--azo-compound), [P24](./03-practice.md#p24--oxygen-from-peroxide) | [A5](./02-solved-numericals.md#a5--pressure-with-coefficients), [A6](./02-solved-numericals.md#a6--gas-with-an-end-value), [P36](./03-practice.md#p36--three-from-one), [P37](./03-practice.md#p37--time-for-a-pressure) |
+| Pseudo first order | [B13](./02-solved-numericals.md#b13--water-in-excess), [P12](./03-practice.md#p12--excess) | [P25](./03-practice.md#p25--real-constant) | [A7](./02-solved-numericals.md#a7--sugar-turns-the-light) |
+| Arrhenius | [B14](./02-solved-numericals.md#b14--doubling), [P13](./03-practice.md#p13--slope-of-arrhenius) | [M10](./02-solved-numericals.md#m10--two-temperatures), [M11](./02-solved-numericals.md#m11--same-rate-lower-temperature), [P26](./03-practice.md#p26--four-times-faster), [P27](./03-practice.md#p27--constant-at-700-k) | [A8](./02-solved-numericals.md#a8--crossing-lines), [P38](./03-practice.md#p38--boiling-an-egg), [P39](./03-practice.md#p39--sum-of-two-terms) |
+| Collisions, catalyst | [B15](./02-solved-numericals.md#b15--forward-and-back), [P14](./03-practice.md#p14--catalyst-quiz), [P15](./03-practice.md#p15--why-powder) | [M12](./02-solved-numericals.md#m12--share-above-the-hill), [P28](./03-practice.md#p28--enzyme) | [P40](./03-practice.md#p40--two-hills) |
+| Parallel |  | [M13](./02-solved-numericals.md#m13--two-ways-at-once), [P29](./03-practice.md#p29--three-products) | [A9](./02-solved-numericals.md#a9--selective-by-temperature), [P41](./03-practice.md#p41--mean-barrier) |
+| Consecutive |  |  | [A10](./02-solved-numericals.md#a10--top-of-the-intermediate), [P42](./03-practice.md#p42--intermediate) |
+| Reversible |  | [M14](./02-solved-numericals.md#m14--both-directions) | [A11](./02-solved-numericals.md#a11--equilibrium-from-rates), [P43](./03-practice.md#p43--back-reaction) |
+| Order $n$ |  | [M15](./02-solved-numericals.md#m15--half-lives-and-start-pressure), [P30](./03-practice.md#p30--order-from-two-halves) | [A12](./02-solved-numericals.md#a12--order-three-halves) |
+| Mechanism |  |  | [A13](./02-solved-numericals.md#a13--fast-equilibrium-first), [A14](./02-solved-numericals.md#a14--steady-state), [P44](./03-practice.md#p44--slower-when-warm) |
+| Surface and light |  |  | [A15](./02-solved-numericals.md#a15--full-surface), [P45](./03-practice.md#p45--photons) |
 
 ---
 

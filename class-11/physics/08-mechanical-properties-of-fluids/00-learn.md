@@ -102,7 +102,7 @@ The pressures form a triangle. Its balance point is $\mathbf{\frac H3}$ above th
 
 </details>
 
-🎯 **More of this kind:** [B1](./02-solved-numericals.md#b1) · [P1](./03-practice.md#p1) · [P2](./03-practice.md#p2) · [P44](./03-practice.md#p44) · [P45](./03-practice.md#p45)
+🎯 **More of this kind:** [B1](./02-solved-numericals.md#b1--under-water) · [P1](./03-practice.md#p1--swimming-pool) · [P2](./03-practice.md#p2--mercury-column) · [P44](./03-practice.md#p44--height-of-the-air) · [P45](./03-practice.md#p45--lakes-on-titan)
 
 ---
 
@@ -178,7 +178,7 @@ One side falls as much as the other rises: $\mathbf{1.0}$ **cm**.
 
 </details>
 
-🎯 **More of this kind:** [B2](./02-solved-numericals.md#b2) · [B5](./02-solved-numericals.md#b5) · [P4](./03-practice.md#p4) · [P42](./03-practice.md#p42)
+🎯 **More of this kind:** [B2](./02-solved-numericals.md#b2--hydraulic-lift) · [B5](./02-solved-numericals.md#b5--u-tube) · [P4](./03-practice.md#p4--two-pistons) · [P42](./03-practice.md#p42--bad-barometer)
 
 ---
 
@@ -254,7 +254,7 @@ The string carries that much less.
 
 </details>
 
-🎯 **More of this kind:** [B4](./02-solved-numericals.md#b4) · [M1](./02-solved-numericals.md#m1) · [P5](./03-practice.md#p5) · [P6](./03-practice.md#p6) · [P30](./03-practice.md#p30) · [P34](./03-practice.md#p34) · [A3](./02-solved-numericals.md#a3)
+🎯 **More of this kind:** [B4](./02-solved-numericals.md#b4--weight-under-water) · [M1](./02-solved-numericals.md#m1--weighed-three-times) · [P5](./03-practice.md#p5--upthrust) · [P6](./03-practice.md#p6--lighter-in-water) · [P30](./03-practice.md#p30--stone-on-a-string) · [P34](./03-practice.md#p34--ball-jumps-out) · [A3](./02-solved-numericals.md#a3--ball-falls-into-a-lake)
 
 ---
 
@@ -325,7 +325,7 @@ Ice in water: $\frac{917}{1000}=0.92$. Only $8\thinspace\%$ of an iceberg show. 
 
 </details>
 
-🎯 **More of this kind:** [B3](./02-solved-numericals.md#b3) · [M2](./02-solved-numericals.md#m2) · [P3](./03-practice.md#p3) · [P16](./03-practice.md#p16) · [P17](./03-practice.md#p17) · [P18](./03-practice.md#p18) · [P19](./03-practice.md#p19) · [P33](./03-practice.md#p33) · [A2](./02-solved-numericals.md#a2) · [A4](./02-solved-numericals.md#a4)
+🎯 **More of this kind:** [B3](./02-solved-numericals.md#b3--iceberg) · [M2](./02-solved-numericals.md#m2--between-two-liquids) · [P3](./03-practice.md#p3--wood) · [P16](./03-practice.md#p16--melting-ice) · [P17](./03-practice.md#p17--ice-with-a-stone) · [P18](./03-practice.md#p18--stones-from-a-boat) · [P19](./03-practice.md#p19--hollow-iron-ball) · [P33](./03-practice.md#p33--period) · [A2](./02-solved-numericals.md#a2--bobbing-cylinder) · [A4](./02-solved-numericals.md#a4--leaning-plank)
 
 ---
 
@@ -400,7 +400,7 @@ $\omega^2=\frac{2g\cdot0.20}{R^2}=\frac{4}{0.0025}=1600$: $\omega=\mathbf{40}$ *
 
 </details>
 
-🎯 **More of this kind:** [M4](./02-solved-numericals.md#m4) · [M5](./02-solved-numericals.md#m5) · [P29](./03-practice.md#p29) · [P38](./03-practice.md#p38) · [A6](./02-solved-numericals.md#a6)
+🎯 **More of this kind:** [M4](./02-solved-numericals.md#m4--water-in-a-truck) · [M5](./02-solved-numericals.md#m5--spinning-glass) · [P29](./03-practice.md#p29--water-in-a-lift) · [P38](./03-practice.md#p38--dry-spot-in-the-middle) · [A6](./02-solved-numericals.md#a6--u-tube-in-motion)
 
 ---
 
@@ -473,7 +473,7 @@ A river is slow where it is wide and deep, and fast in a gorge. Correct.
 
 </details>
 
-🎯 **More of this kind:** [B6](./02-solved-numericals.md#b6) · [P7](./03-practice.md#p7) · [P8](./03-practice.md#p8)
+🎯 **More of this kind:** [B6](./02-solved-numericals.md#b6--narrow-pipe) · [P7](./03-practice.md#p7--flow) · [P8](./03-practice.md#p8--filling-a-bucket)
 
 ---
 
@@ -548,7 +548,7 @@ $Q=20\cdot10^{-4}\cdot1=\mathbf{2}$ **litres/s**.
 
 </details>
 
-🎯 **More of this kind:** [B8](./02-solved-numericals.md#b8) · [M7](./02-solved-numericals.md#m7) · [P20](./03-practice.md#p20) · [P21](./03-practice.md#p21) · [P35](./03-practice.md#p35) · [P41](./03-practice.md#p41)
+🎯 **More of this kind:** [B8](./02-solved-numericals.md#b8--bernoulli) · [M7](./02-solved-numericals.md#m7--venturi-meter) · [P20](./03-practice.md#p20--wing) · [P21](./03-practice.md#p21--speed-of-an-aircraft) · [P35](./03-practice.md#p35--what-is-true) · [P41](./03-practice.md#p41--spray-bottle)
 
 ---
 
@@ -625,7 +625,7 @@ Three quarters of the water in the first half, the last quarter in the second.
 
 </details>
 
-🎯 **More of this kind:** [B7](./02-solved-numericals.md#b7) · [M6](./02-solved-numericals.md#m6) · [M8](./02-solved-numericals.md#m8) · [P9](./03-practice.md#p9) · [P31](./03-practice.md#p31) · [P37](./03-practice.md#p37) · [A14](./02-solved-numericals.md#a14) · [A15](./02-solved-numericals.md#a15)
+🎯 **More of this kind:** [B7](./02-solved-numericals.md#b7--hole-in-a-tank) · [M6](./02-solved-numericals.md#m6--where-does-the-jet-land) · [M8](./02-solved-numericals.md#m8--emptying-a-tank) · [P9](./03-practice.md#p9--efflux) · [P31](./03-practice.md#p31--range) · [P37](./03-practice.md#p37--half-empty) · [A14](./02-solved-numericals.md#a14--siphon) · [A15](./02-solved-numericals.md#a15--water-clock)
 
 ---
 
@@ -697,7 +697,7 @@ Derivative: $(v-u)(v-3u)=0$: $u=\mathbf{\frac v3}$.
 
 </details>
 
-🎯 **More of this kind:** [M3](./02-solved-numericals.md#m3) · [P22](./03-practice.md#p22) · [P23](./03-practice.md#p23) · [P32](./03-practice.md#p32) · [A1](./02-solved-numericals.md#a1) · [A11](./02-solved-numericals.md#a11)
+🎯 **More of this kind:** [M3](./02-solved-numericals.md#m3--force-on-a-dam) · [P22](./03-practice.md#p22--jet-against-a-wall) · [P23](./03-practice.md#p23--pump) · [P32](./03-practice.md#p32--two-holes) · [A1](./02-solved-numericals.md#a1--push-from-a-jet) · [A11](./02-solved-numericals.md#a11--spraying-water)
 
 ---
 
@@ -770,7 +770,7 @@ Radius half: only $\frac1{16}$ of the flow. That is why narrow arteries are so d
 
 </details>
 
-🎯 **More of this kind:** [B10](./02-solved-numericals.md#b10) · [B15](./02-solved-numericals.md#b15) · [M14](./02-solved-numericals.md#m14) · [P10](./03-practice.md#p10) · [P15](./03-practice.md#p15) · [P25](./03-practice.md#p25) · [A8](./02-solved-numericals.md#a8)
+🎯 **More of this kind:** [B10](./02-solved-numericals.md#b10--sliding-plate) · [B15](./02-solved-numericals.md#b15--smooth-or-not) · [M14](./02-solved-numericals.md#m14--narrower-artery) · [P10](./03-practice.md#p10--unit-of-viscosity) · [P15](./03-practice.md#p15--critical-speed) · [P25](./03-practice.md#p25--two-tubes-in-a-row) · [A8](./02-solved-numericals.md#a8--statements-about-flow)
 
 ---
 
@@ -843,7 +843,7 @@ $\rho_s\lt\rho_f$: $v$ negative: it rises. An air bubble in oil does so. Correct
 
 </details>
 
-🎯 **More of this kind:** [B9](./02-solved-numericals.md#b9) · [M9](./02-solved-numericals.md#m9) · [P24](./03-practice.md#p24) · [P43](./03-practice.md#p43) · [A13](./02-solved-numericals.md#a13)
+🎯 **More of this kind:** [B9](./02-solved-numericals.md#b9--larger-ball) · [M9](./02-solved-numericals.md#m9--steel-ball-in-oil) · [P24](./03-practice.md#p24--rising-bubble) · [P43](./03-practice.md#p43--real-raindrop) · [A13](./02-solved-numericals.md#a13--how-fast-is-terminal-speed-reached)
 
 ---
 
@@ -920,7 +920,7 @@ $\mathbf{90\thinspace\%}$ is free. It warms the drop a little.
 
 </details>
 
-🎯 **More of this kind:** [B14](./02-solved-numericals.md#b14) · [M15](./02-solved-numericals.md#m15) · [M10](./02-solved-numericals.md#m10) · [P11](./03-practice.md#p11) · [P14](./03-practice.md#p14)
+🎯 **More of this kind:** [B14](./02-solved-numericals.md#b14--blowing-a-bubble) · [M15](./02-solved-numericals.md#m15--lifting-a-ring) · [M10](./02-solved-numericals.md#m10--many-drops-become-one) · [P11](./03-practice.md#p11--needle-on-water) · [P14](./03-practice.md#p14--rain)
 
 ---
 
@@ -995,7 +995,7 @@ $F=\mathbf{\frac{2TA}d}$. With $d=0.01$ mm and $100\ \mathrm{cm^2}$: $146$ N!
 
 </details>
 
-🎯 **More of this kind:** [B11](./02-solved-numericals.md#b11) · [B12](./02-solved-numericals.md#b12) · [M11](./02-solved-numericals.md#m11) · [M13](./02-solved-numericals.md#m13) · [P26](./03-practice.md#p26) · [P39](./03-practice.md#p39) · [P40](./03-practice.md#p40) · [A7](./02-solved-numericals.md#a7) · [A10](./02-solved-numericals.md#a10)
+🎯 **More of this kind:** [B11](./02-solved-numericals.md#b11--soap-bubble) · [B12](./02-solved-numericals.md#b12--water-drop) · [M11](./02-solved-numericals.md#m11--two-soap-bubbles) · [M13](./02-solved-numericals.md#m13--small-bubble-in-water) · [P26](./03-practice.md#p26--larger-bubble) · [P39](./03-practice.md#p39--measuring-surface-tension) · [P40](./03-practice.md#p40--drop-between-plates) · [A7](./02-solved-numericals.md#a7--matching-excess-pressure) · [A10](./02-solved-numericals.md#a10--plates-stick-together)
 
 ---
 
@@ -1070,7 +1070,7 @@ The centre of the column rises only by $\frac h2$: gain $\frac12mgh$. The other 
 
 </details>
 
-🎯 **More of this kind:** [B13](./02-solved-numericals.md#b13) · [M12](./02-solved-numericals.md#m12) · [P12](./03-practice.md#p12) · [P13](./03-practice.md#p13) · [P27](./03-practice.md#p27) · [P28](./03-practice.md#p28) · [A9](./02-solved-numericals.md#a9) · [A12](./02-solved-numericals.md#a12)
+🎯 **More of this kind:** [B13](./02-solved-numericals.md#b13--thin-tube) · [M12](./02-solved-numericals.md#m12--slanted-and-short-tube) · [P12](./03-practice.md#p12--half-the-radius) · [P13](./03-practice.md#p13--mercury-in-glass) · [P27](./03-practice.md#p27--thin-tube-on-the-moon) · [P28](./03-practice.md#p28--two-thin-tubes) · [A9](./02-solved-numericals.md#a9--heat-in-a-thin-tube) · [A12](./02-solved-numericals.md#a12--tube-out-of-mercury)
 
 ---
 

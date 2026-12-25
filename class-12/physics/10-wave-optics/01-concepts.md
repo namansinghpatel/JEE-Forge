@@ -365,24 +365,24 @@ $\frac da=$ whole number $k$: orders $k,2k,\ldots$ are missing. $N$ slits: maxim
 
 | Idea | Start here | Then this | Go deeper |
 |---|---|---|---|
-| Wavefronts | [B1](./02-solved-numericals.md#b1), [P1](./03-practice.md#p1) | [P16](./03-practice.md#p16) |  |
-| Bending as a wave | [P2](./03-practice.md#p2) | [P17](./03-practice.md#p17) |  |
-| Path, phase | [B2](./02-solved-numericals.md#b2), [P3](./03-practice.md#p3) | [P18](./03-practice.md#p18) |  |
-| Coherent | [B3](./02-solved-numericals.md#b3), [B6](./02-solved-numericals.md#b6), [P4](./03-practice.md#p4), [P5](./03-practice.md#p5) | [M1](./02-solved-numericals.md#m1), [M6](./02-solved-numericals.md#m6), [M15](./02-solved-numericals.md#m15), [P19](./03-practice.md#p19), [P20](./03-practice.md#p20) |  |
-| Two slits | [B4](./02-solved-numericals.md#b4), [B5](./02-solved-numericals.md#b5), [B12](./02-solved-numericals.md#b12), [P6](./03-practice.md#p6), [P7](./03-practice.md#p7) | [M2](./02-solved-numericals.md#m2), [P21](./03-practice.md#p21) |  |
-| Changes | [B7](./02-solved-numericals.md#b7), [P8](./03-practice.md#p8) | [M3](./02-solved-numericals.md#m3), [P22](./03-practice.md#p22) |  |
-| Brightness | [P9](./03-practice.md#p9) | [M7](./02-solved-numericals.md#m7), [P23](./03-practice.md#p23) | [A12](./02-solved-numericals.md#a12) |
-| One slit | [B8](./02-solved-numericals.md#b8), [B9](./02-solved-numericals.md#b9), [P10](./03-practice.md#p10), [P11](./03-practice.md#p11) | [M12](./02-solved-numericals.md#m12), [M14](./02-solved-numericals.md#m14), [P24](./03-practice.md#p24) |  |
-| Two single slits |  | [M4](./02-solved-numericals.md#m4), [P25](./03-practice.md#p25) |  |
-| Seeing detail | [B13](./02-solved-numericals.md#b13), [P12](./03-practice.md#p12) | [M9](./02-solved-numericals.md#m9), [M10](./02-solved-numericals.md#m10), [P26](./03-practice.md#p26), [P27](./03-practice.md#p27) | [A10](./02-solved-numericals.md#a10) |
-| Polarised | [B10](./02-solved-numericals.md#b10), [B14](./02-solved-numericals.md#b14), [B15](./02-solved-numericals.md#b15), [P13](./03-practice.md#p13), [P14](./03-practice.md#p14) | [M11](./02-solved-numericals.md#m11), [P28](./03-practice.md#p28) | [A11](./02-solved-numericals.md#a11) |
-| Brewster | [B11](./02-solved-numericals.md#b11), [P15](./03-practice.md#p15) | [M13](./02-solved-numericals.md#m13), [P29](./03-practice.md#p29), [P30](./03-practice.md#p30) |  |
-| Slab |  | [M5](./02-solved-numericals.md#m5) | [A1](./02-solved-numericals.md#a1), [A6](./02-solved-numericals.md#a6), [P31](./03-practice.md#p31), [P32](./03-practice.md#p32), [P33](./03-practice.md#p33) |
-| Slanted light |  |  | [A2](./02-solved-numericals.md#a2), [A9](./02-solved-numericals.md#a9), [P34](./03-practice.md#p34), [P35](./03-practice.md#p35) |
-| Two colours |  | [M8](./02-solved-numericals.md#m8) | [A15](./02-solved-numericals.md#a15), [P36](./03-practice.md#p36), [P37](./03-practice.md#p37) |
-| Thin films |  |  | [A3](./02-solved-numericals.md#a3), [A4](./02-solved-numericals.md#a4), [A13](./02-solved-numericals.md#a13), [P38](./03-practice.md#p38), [P39](./03-practice.md#p39), [P40](./03-practice.md#p40) |
-| Other sources |  |  | [A5](./02-solved-numericals.md#a5), [A14](./02-solved-numericals.md#a14), [P41](./03-practice.md#p41), [P42](./03-practice.md#p42) |
-| Missing orders |  |  | [A7](./02-solved-numericals.md#a7), [A8](./02-solved-numericals.md#a8), [P43](./03-practice.md#p43), [P44](./03-practice.md#p44), [P45](./03-practice.md#p45) |
+| Wavefronts | [B1](./02-solved-numericals.md#b1--shape-of-the-front), [P1](./03-practice.md#p1--ray-and-front) | [P16](./03-practice.md#p16--after-a-lens) |  |
+| Bending as a wave | [P2](./03-practice.md#p2--slower) | [P17](./03-practice.md#p17--tilted-front) |  |
+| Path, phase | [B2](./02-solved-numericals.md#b2--path-to-phase), [P3](./03-practice.md#p3--dark) | [P18](./03-practice.md#p18--optical-path) |  |
+| Coherent | [B3](./02-solved-numericals.md#b3--brightness), [B6](./02-solved-numericals.md#b6--unequal-sources), [P4](./03-practice.md#p4--two-lamps), [P5](./03-practice.md#p5--not-coherent) | [M1](./02-solved-numericals.md#m1--k-at-one-wavelength), [M6](./02-solved-numericals.md#m6--back-to-the-slits), [M15](./02-solved-numericals.md#m15--weak-slit), [P19](./03-practice.md#p19--amplitudes), [P20](./03-practice.md#p20--sum-of-two) |  |
+| Two slits | [B4](./02-solved-numericals.md#b4--fringe-width), [B5](./02-solved-numericals.md#b5--find-the-wavelength), [B12](./02-solved-numericals.md#b12--dark-fringes), [P6](./03-practice.md#p6--in-the-middle), [P7](./03-practice.md#p7--closer-slits) | [M2](./02-solved-numericals.md#m2--two-wavelengths), [P21](./03-practice.md#p21--ten-fringes) |  |
+| Changes | [B7](./02-solved-numericals.md#b7--under-water), [P8](./03-practice.md#p8--red-and-blue) | [M3](./02-solved-numericals.md#m3--angular-width), [P22](./03-practice.md#p22--liquid) |  |
+| Brightness | [P9](./03-practice.md#p9--between) | [M7](./02-solved-numericals.md#m7--half-as-bright), [P23](./03-practice.md#p23--phase-to-brightness) | [A12](./02-solved-numericals.md#a12--three-slits) |
+| One slit | [B8](./02-solved-numericals.md#b8--one-slit), [B9](./02-solved-numericals.md#b9--width-of-a-slit), [P10](./03-practice.md#p10--broad-or-narrow), [P11](./03-practice.md#p11--side-band) | [M12](./02-solved-numericals.md#m12--how-weak), [M14](./02-solved-numericals.md#m14--one-on-the-other), [P24](./03-practice.md#p24--second-dark) |  |
+| Two single slits |  | [M4](./02-solved-numericals.md#m4--ten-inside-one), [P25](./03-practice.md#p25--count) |  |
+| Seeing detail | [B13](./02-solved-numericals.md#b13--telescope), [P12](./03-practice.md#p12--better-telescope) | [M9](./02-solved-numericals.md#m9--good-for-rays), [M10](./02-solved-numericals.md#m10--headlights), [P26](./03-practice.md#p26--eye), [P27](./03-practice.md#p27--electron-light) | [A10](./02-solved-numericals.md#a10--oil-helps) |
+| Polarised | [B10](./02-solved-numericals.md#b10--two-polaroids), [B14](./02-solved-numericals.md#b14--proof), [B15](./02-solved-numericals.md#b15--a-third-one), [P13](./03-practice.md#p13--first-polaroid), [P14](./03-practice.md#p14--half) | [M11](./02-solved-numericals.md#m11--stack-of-polaroids), [P28](./03-practice.md#p28--three-quarters) | [A11](./02-solved-numericals.md#a11--partly-polarised) |
+| Brewster | [B11](./02-solved-numericals.md#b11--brewster), [P15](./03-practice.md#p15--right-angle) | [M13](./02-solved-numericals.md#m13--from-the-critical-angle), [P29](./03-practice.md#p29--water), [P30](./03-practice.md#p30--sunglasses) |  |
+| Slab |  | [M5](./02-solved-numericals.md#m5--glass-plate) | [A1](./02-solved-numericals.md#a1--plate-and-liquid), [A6](./02-solved-numericals.md#a6--two-plates), [P31](./03-practice.md#p31--shift), [P32](./03-practice.md#p32--same-place), [P33](./03-practice.md#p33--dark-at-o) |
+| Slanted light |  |  | [A2](./02-solved-numericals.md#a2--slanted-light), [A9](./02-solved-numericals.md#a9--moving-screen), [P34](./03-practice.md#p34--source-up), [P35](./03-practice.md#p35--screen-away) |
+| Two colours |  | [M8](./02-solved-numericals.md#m8--missing-colours) | [A15](./02-solved-numericals.md#a15--jee-advanced-type), [P36](./03-practice.md#p36--white-middle), [P37](./03-practice.md#p37--near-the-middle) |
+| Thin films |  |  | [A3](./02-solved-numericals.md#a3--soap-film), [A4](./02-solved-numericals.md#a4--no-reflection), [A13](./02-solved-numericals.md#a13--thickness-of-a-hair), [P38](./03-practice.md#p38--very-thin-film), [P39](./03-practice.md#p39--second-colour), [P40](./03-practice.md#p40--through-it) |
+| Other sources |  |  | [A5](./02-solved-numericals.md#a5--round-trip), [A14](./02-solved-numericals.md#a14--with-a-mirror), [P41](./03-practice.md#p41--rings), [P42](./03-practice.md#p42--biprism) |
+| Missing orders |  |  | [A7](./02-solved-numericals.md#a7--one-slit-narrower), [A8](./02-solved-numericals.md#a8--missing), [P43](./03-practice.md#p43--which-are-missing), [P44](./03-practice.md#p44--grating), [P45](./03-practice.md#p45--highest-order) |
 
 ---
 

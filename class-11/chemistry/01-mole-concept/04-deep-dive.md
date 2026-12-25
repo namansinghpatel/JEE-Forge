@@ -255,7 +255,7 @@ One drop of water holds about **ten billion times** as many molecules as our gal
 **Where the atoms come from:** the hydrogen in water was made in the first minutes of the universe. The oxygen was made later, inside stars.
 
 > [!NOTE]
-> Between the stars gas is so thin that $1$ g of hydrogen fills a cube about $840$ km wide. See [P42](./03-practice.md#p42).
+> Between the stars gas is so thin that $1$ g of hydrogen fills a cube about $840$ km wide. See [P42](./03-practice.md#p42--one-gram-of-space).
 
 </details>
 

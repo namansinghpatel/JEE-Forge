@@ -99,7 +99,7 @@ $\mathbf{Ag\thinspace |\thinspace AgCl\thinspace |\thinspace Cl^-\thinspace ||\t
 
 </details>
 
-🎯 **More of this kind:** [B1](./02-solved-numericals.md#b1) · [P1](./03-practice.md#p1) · [P2](./03-practice.md#p2) · [P16](./03-practice.md#p16) · [P31](./03-practice.md#p31)
+🎯 **More of this kind:** [B1](./02-solved-numericals.md#b1--who-is-who) · [P1](./03-practice.md#p1--direction) · [P2](./03-practice.md#p2--bridge) · [P16](./03-practice.md#p16--two-half-cells) · [P31](./03-practice.md#p31--wrong-bridge)
 
 ---
 
@@ -170,7 +170,7 @@ $\mathbf{E_A\lt E_B\lt E_D\lt E_C}$.
 
 </details>
 
-🎯 **More of this kind:** [B2](./02-solved-numericals.md#b2) · [B3](./02-solved-numericals.md#b3) · [P3](./03-practice.md#p3) · [P4](./03-practice.md#p4) · [P17](./03-practice.md#p17) · [M1](./02-solved-numericals.md#m1) · [A3](./02-solved-numericals.md#a3)
+🎯 **More of this kind:** [B2](./02-solved-numericals.md#b2--standard-voltage) · [B3](./02-solved-numericals.md#b3--does-it-run) · [P3](./03-practice.md#p3--voltage) · [P4](./03-practice.md#p4--with-acid) · [P17](./03-practice.md#p17--storage) · [M1](./02-solved-numericals.md#m1--sort-the-reducers) · [A3](./02-solved-numericals.md#a3--which-are-true)
 
 ---
 
@@ -243,7 +243,7 @@ Forgetting powers. For $\mathrm{Zn+2Ag^+}$: $Q=\frac{[\mathrm{Zn^{2+}}]}{[\mathr
 
 </details>
 
-🎯 **More of this kind:** [B4](./02-solved-numericals.md#b4) · [B5](./02-solved-numericals.md#b5) · [P5](./03-practice.md#p5) · [P18](./03-practice.md#p18) · [P19](./03-practice.md#p19) · [P32](./03-practice.md#p32) · [M2](./02-solved-numericals.md#m2) · [M3](./02-solved-numericals.md#m3) · [A1](./02-solved-numericals.md#a1)
+🎯 **More of this kind:** [B4](./02-solved-numericals.md#b4--diluted-copper) · [B5](./02-solved-numericals.md#b5--hydrogen-and-ph) · [P5](./03-practice.md#p5--half-as-strong) · [P18](./03-practice.md#p18--four-times) · [P19](./03-practice.md#p19--unknown-strength) · [P32](./03-practice.md#p32--oxidiser-and-ph) · [M2](./02-solved-numericals.md#m2--cell-with-dilute-silver) · [M3](./02-solved-numericals.md#m3--ph-with-a-cell) · [A1](./02-solved-numericals.md#a1--a-cell-with-four-partners)
 
 ---
 
@@ -312,7 +312,7 @@ Daniell: $\log K=\frac{2.2}{0.0591}=37$. So practically all copper falls out. Th
 
 </details>
 
-🎯 **More of this kind:** [B6](./02-solved-numericals.md#b6) · [B7](./02-solved-numericals.md#b7) · [P6](./03-practice.md#p6) · [P20](./03-practice.md#p20) · [P33](./03-practice.md#p33) · [P34](./03-practice.md#p34) · [M4](./02-solved-numericals.md#m4) · [A6](./02-solved-numericals.md#a6)
+🎯 **More of this kind:** [B6](./02-solved-numericals.md#b6--energy-of-the-daniell-cell) · [B7](./02-solved-numericals.md#b7--from-k-to-e) · [P6](./03-practice.md#p6--work) · [P20](./03-practice.md#p20--constant-from-a-cell) · [P33](./03-practice.md#p33--standard-from-two) · [P34](./03-practice.md#p34--methanol-cell) · [M4](./02-solved-numericals.md#m4--equilibrium-of-copper-and-silver) · [A6](./02-solved-numericals.md#a6--equation-written-differently)
 
 ---
 
@@ -385,7 +385,7 @@ Mixing up units. With $C$ in mol/L and $\kappa$ in S/cm the $1000$ stands **abov
 
 </details>
 
-🎯 **More of this kind:** [B8](./02-solved-numericals.md#b8) · [B9](./02-solved-numericals.md#b9) · [P7](./03-practice.md#p7) · [P8](./03-practice.md#p8) · [P21](./03-practice.md#p21) · [M5](./02-solved-numericals.md#m5) · [A8](./02-solved-numericals.md#a8)
+🎯 **More of this kind:** [B8](./02-solved-numericals.md#b8--cell-constant) · [B9](./02-solved-numericals.md#b9--molar-conductivity) · [P7](./03-practice.md#p7--resistance-to-conductivity) · [P8](./03-practice.md#p8--more-water) · [P21](./03-practice.md#p21--si-units) · [M5](./02-solved-numericals.md#m5--column-of-base) · [A8](./02-solved-numericals.md#a8--mixing-two-solutions)
 
 ---
 
@@ -458,7 +458,7 @@ $\mathrm{H^+}$ $350$ + $\mathrm{CH_3COO^-}$ $41$: $391$. With three salts: $91+4
 
 </details>
 
-🎯 **More of this kind:** [B10](./02-solved-numericals.md#b10) · [B11](./02-solved-numericals.md#b11) · [P9](./03-practice.md#p9) · [P10](./03-practice.md#p10) · [P22](./03-practice.md#p22) · [P35](./03-practice.md#p35) · [P36](./03-practice.md#p36) · [M6](./02-solved-numericals.md#m6) · [A4](./02-solved-numericals.md#a4) · [A9](./02-solved-numericals.md#a9)
+🎯 **More of this kind:** [B10](./02-solved-numericals.md#b10--three-strong-ones) · [B11](./02-solved-numericals.md#b11--degree-of-ionisation) · [P9](./03-practice.md#p9--ions) · [P10](./03-practice.md#p10--ammonia) · [P22](./03-practice.md#p22--formic-acid) · [P35](./03-practice.md#p35--which-conducts-best) · [P36](./03-practice.md#p36--slow-lithium) · [M6](./02-solved-numericals.md#m6--straight-line-of-kcl) · [A4](./02-solved-numericals.md#a4--kohlrausch-with-calcium) · [A9](./02-solved-numericals.md#a9--weak-acid-at-two-dilutions)
 
 ---
 
@@ -531,7 +531,7 @@ AgCl: $s=1.3\times10^{-5}$ M, $K_{sp}=1.7\times10^{-10}$. The tables say $1.8\ti
 
 </details>
 
-🎯 **More of this kind:** [P23](./03-practice.md#p23) · [P45](./03-practice.md#p45) · [M7](./02-solved-numericals.md#m7) · [A14](./02-solved-numericals.md#a14)
+🎯 **More of this kind:** [P23](./03-practice.md#p23--barium-sulphate) · [P45](./03-practice.md#p45--weak-acid-strong-base) · [M7](./02-solved-numericals.md#m7--silver-chloride-in-water) · [A14](./02-solved-numericals.md#a14--conductivity-curve)
 
 ---
 
@@ -605,7 +605,7 @@ $96500$ C through copper solution: $\frac12$ mol $=31.75$ g. Double charge: $63.
 
 </details>
 
-🎯 **More of this kind:** [B12](./02-solved-numericals.md#b12) · [B13](./02-solved-numericals.md#b13) · [P11](./03-practice.md#p11) · [P12](./03-practice.md#p12) · [P24](./03-practice.md#p24) · [P25](./03-practice.md#p25) · [P26](./03-practice.md#p26) · [P37](./03-practice.md#p37) · [P38](./03-practice.md#p38) · [M8](./02-solved-numericals.md#m8) · [M9](./02-solved-numericals.md#m9) · [A5](./02-solved-numericals.md#a5)
+🎯 **More of this kind:** [B12](./02-solved-numericals.md#b12--copper-plating) · [B13](./02-solved-numericals.md#b13--how-much-charge) · [P11](./03-practice.md#p11--time) · [P12](./03-practice.md#p12--silver) · [P24](./03-practice.md#p24--gas-volume) · [P25](./03-practice.md#p25--aluminium) · [P26](./03-practice.md#p26--silver-and-copper) · [P37](./03-practice.md#p37--chlorine-and-hydroxide) · [P38](./03-practice.md#p38--two-metals-together) · [M8](./02-solved-numericals.md#m8--three-cells-in-series) · [M9](./02-solved-numericals.md#m9--nickel-and-efficiency) · [A5](./02-solved-numericals.md#a5--alloy-on-the-cathode)
 
 ---
 
@@ -675,7 +675,7 @@ Litmus near the cathode of a salt solution turns blue. $\mathrm{2H_2O+2e^-\to H_
 
 </details>
 
-🎯 **More of this kind:** [B14](./02-solved-numericals.md#b14) · [P13](./03-practice.md#p13) · [P39](./03-practice.md#p39) · [M10](./02-solved-numericals.md#m10) · [A7](./02-solved-numericals.md#a7)
+🎯 **More of this kind:** [B14](./02-solved-numericals.md#b14--products) · [P13](./03-practice.md#p13--copper-electrodes) · [P39](./03-practice.md#p39--at-the-cathode) · [M10](./02-solved-numericals.md#m10--ph-after-electrolysis) · [A7](./02-solved-numericals.md#a7--matching-products)
 
 ---
 
@@ -744,7 +744,7 @@ Fuel cell: $\frac{237200}{2\cdot96500}=1.23$ V. The table: $1.23-0$. Correct.
 
 </details>
 
-🎯 **More of this kind:** [B15](./02-solved-numericals.md#b15) · [P14](./03-practice.md#p14) · [P27](./03-practice.md#p27) · [P40](./03-practice.md#p40) · [M11](./02-solved-numericals.md#m11) · [A15](./02-solved-numericals.md#a15)
+🎯 **More of this kind:** [B15](./02-solved-numericals.md#b15--car-battery) · [P14](./03-practice.md#p14--constant-voltage) · [P27](./03-practice.md#p27--lead-battery) · [P40](./03-practice.md#p40--energy-of-a-car-battery) · [M11](./02-solved-numericals.md#m11--hydrogen-fuel-cell) · [A15](./02-solved-numericals.md#a15--breathing-on-the-space-station)
 
 ---
 
@@ -817,7 +817,7 @@ Ships carry zinc blocks. After some years the blocks are gone, the steel is not.
 
 </details>
 
-🎯 **More of this kind:** [P15](./03-practice.md#p15) · [P28](./03-practice.md#p28) · [A10](./02-solved-numericals.md#a10)
+🎯 **More of this kind:** [P15](./03-practice.md#p15--protection) · [P28](./03-practice.md#p28--tin-or-zinc) · [A10](./02-solved-numericals.md#a10--rust)
 
 ---
 
@@ -890,7 +890,7 @@ $10^{-10}$ is $10$ steps of $0.059$: $0.8-0.59=0.21$ V. The table: $0.22$ V. Cor
 
 </details>
 
-🎯 **More of this kind:** [P29](./03-practice.md#p29) · [P41](./03-practice.md#p41) · [P42](./03-practice.md#p42) · [M12](./02-solved-numericals.md#m12) · [M13](./02-solved-numericals.md#m13) · [A2](./02-solved-numericals.md#a2) · [A11](./02-solved-numericals.md#a11)
+🎯 **More of this kind:** [P29](./03-practice.md#p29--hydrogen-on-both-sides) · [P41](./03-practice.md#p41--pressure-cell) · [P42](./03-practice.md#p42--silver-chloride-electrode) · [M12](./02-solved-numericals.md#m12--only-the-concentration-differs) · [M13](./02-solved-numericals.md#m13--solubility-from-a-cell) · [A2](./02-solved-numericals.md#a2--two-acids-against-each-other) · [A11](./02-solved-numericals.md#a11--silver-complex)
 
 ---
 
@@ -959,7 +959,7 @@ $\mathrm{Fe^{3+}\to Fe}$: $\frac{1\cdot0.77+2\cdot(-0.44)}3=-0.037$ V. The table
 
 </details>
 
-🎯 **More of this kind:** [P30](./03-practice.md#p30) · [P43](./03-practice.md#p43) · [P44](./03-practice.md#p44) · [M14](./02-solved-numericals.md#m14) · [M15](./02-solved-numericals.md#m15) · [A12](./02-solved-numericals.md#a12) · [A13](./02-solved-numericals.md#a13)
+🎯 **More of this kind:** [P30](./03-practice.md#p30--iron-three-to-zero) · [P43](./03-practice.md#p43--chlorine-steps) · [P44](./03-practice.md#p44--zero-entropy) · [M14](./02-solved-numericals.md#m14--copper-in-two-steps) · [M15](./02-solved-numericals.md#m15--warmer-cell) · [A12](./02-solved-numericals.md#a12--manganese-steps) · [A13](./02-solved-numericals.md#a13--cell-and-temperature)
 
 ---
 

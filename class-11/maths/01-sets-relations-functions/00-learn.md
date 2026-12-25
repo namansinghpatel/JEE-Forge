@@ -92,7 +92,7 @@ $\{1,2\}$: $\varnothing$, $\{1\}$, $\{2\}$, $\{1,2\}$: $4=2^2$. Correct.
 
 </details>
 
-🎯 **More of this kind:** [B1](./02-solved-numericals.md#b1) · [B2](./02-solved-numericals.md#b2) · [B5](./02-solved-numericals.md#b5) · [P1](./03-practice.md#p1) · [P2](./03-practice.md#p2) · [P30](./03-practice.md#p30) · [P37](./03-practice.md#p37) · [M3](./02-solved-numericals.md#m3) · [A12](./02-solved-numericals.md#a12)
+🎯 **More of this kind:** [B1](./02-solved-numericals.md#b1--writing-a-set) · [B2](./02-solved-numericals.md#b2--element-or-subset) · [B5](./02-solved-numericals.md#b5--intervals) · [P1](./03-practice.md#p1--natural-numbers) · [P2](./03-practice.md#p2--all-subsets) · [P30](./03-practice.md#p30--inside-the-bars) · [P37](./03-practice.md#p37--subset-pairs) · [M3](./02-solved-numericals.md#m3--two-power-sets) · [A12](./02-solved-numericals.md#a12--two-disjoint-subsets)
 
 ---
 
@@ -167,7 +167,7 @@ Only the first: **no** ($B=\varnothing$, $C=A$).
 
 </details>
 
-🎯 **More of this kind:** [B3](./02-solved-numericals.md#b3) · [P3](./03-practice.md#p3) · [P5](./03-practice.md#p5)
+🎯 **More of this kind:** [B3](./02-solved-numericals.md#b3--four-operations) · [P3](./03-practice.md#p3--in-exactly-one) · [P5](./03-practice.md#p5--de-morgan)
 
 ---
 
@@ -240,7 +240,7 @@ Only pairs: $15$, $10$, $5$. Exactly one: $100-10-30=\mathbf{60}$.
 
 </details>
 
-🎯 **More of this kind:** [B4](./02-solved-numericals.md#b4) · [M1](./02-solved-numericals.md#m1) · [M2](./02-solved-numericals.md#m2) · [P4](./03-practice.md#p4) · [P16](./03-practice.md#p16) · [P17](./03-practice.md#p17) · [P31](./03-practice.md#p31) · [P44](./03-practice.md#p44) · [A1](./02-solved-numericals.md#a1)
+🎯 **More of this kind:** [B4](./02-solved-numericals.md#b4--two-sports) · [M1](./02-solved-numericals.md#m1--three-subjects) · [M2](./02-solved-numericals.md#m2--smallest-and-largest-overlap) · [P4](./03-practice.md#p4--find-the-overlap) · [P16](./03-practice.md#p16--two-languages) · [P17](./03-practice.md#p17--at-least) · [P31](./03-practice.md#p31--three-or-seven-not-both) · [P44](./03-practice.md#p44--galaxies) · [A1](./02-solved-numericals.md#a1--numbers-that-escape)
 
 ---
 
@@ -311,7 +311,7 @@ Symmetric as well: $1$, $2$, $3$ all related: add $\mathbf{(1,3),(2,1),(3,2),(3,
 
 </details>
 
-🎯 **More of this kind:** [B6](./02-solved-numericals.md#b6) · [B7](./02-solved-numericals.md#b7) · [P6](./03-practice.md#p6) · [P7](./03-practice.md#p7) · [P8](./03-practice.md#p8) · [P15](./03-practice.md#p15) · [M10](./02-solved-numericals.md#m10)
+🎯 **More of this kind:** [B6](./02-solved-numericals.md#b6--counting-relations) · [B7](./02-solved-numericals.md#b7--equal-pairs) · [P6](./03-practice.md#p6--order-matters) · [P7](./03-practice.md#p7--how-many-relations) · [P8](./03-practice.md#p8--turn-it-round) · [P15](./03-practice.md#p15--brothers) · [M10](./02-solved-numericals.md#m10--a-relation-with-no-luck)
 
 ---
 
@@ -384,7 +384,7 @@ Three elements: all together $1$, two and one $3$, all alone $1$: $5$. Correct.
 
 </details>
 
-🎯 **More of this kind:** [B8](./02-solved-numericals.md#b8) · [M9](./02-solved-numericals.md#m9) · [P25](./03-practice.md#p25) · [P26](./03-practice.md#p26) · [P32](./03-practice.md#p32) · [A2](./02-solved-numericals.md#a2) · [A13](./02-solved-numericals.md#a13)
+🎯 **More of this kind:** [B8](./02-solved-numericals.md#b8--checking-a-relation) · [M9](./02-solved-numericals.md#m9--remainders) · [P25](./03-practice.md#p25--divides) · [P26](./03-practice.md#p26--same-sign) · [P32](./03-practice.md#p32--one-pair-is-given) · [A2](./02-solved-numericals.md#a2--how-many-equivalence-relations) · [A13](./02-solved-numericals.md#a13--counting-special-relations)
 
 ---
 
@@ -459,7 +459,7 @@ First minus twice the second: $-3f(2)=3$: $f(2)=\mathbf{-1}$.
 
 </details>
 
-🎯 **More of this kind:** [B9](./02-solved-numericals.md#b9) · [B10](./02-solved-numericals.md#b10) · [P42](./03-practice.md#p42) · [A6](./02-solved-numericals.md#a6)
+🎯 **More of this kind:** [B9](./02-solved-numericals.md#b9--function-or-not) · [B10](./02-solved-numericals.md#b10--using-a-formula) · [P42](./03-practice.md#p42--additive-function) · [A6](./02-solved-numericals.md#a6--a-function-hidden-in-an-equation)
 
 ---
 
@@ -534,7 +534,7 @@ $x=\mathbf0$ or $x=1+\frac23=\mathbf{\frac53}$.
 
 </details>
 
-🎯 **More of this kind:** [B13](./02-solved-numericals.md#b13) · [P14](./03-practice.md#p14) · [P27](./03-practice.md#p27) · [P41](./03-practice.md#p41) · [A5](./02-solved-numericals.md#a5) · [A10](./02-solved-numericals.md#a10)
+🎯 **More of this kind:** [B13](./02-solved-numericals.md#b13--greatest-integer) · [P14](./03-practice.md#p14--floor-values) · [P27](./03-practice.md#p27--squeezed-line) · [P41](./03-practice.md#p41--square-of-the-floor) · [A5](./02-solved-numericals.md#a5--fractional-parts) · [A10](./02-solved-numericals.md#a10--integer-and-fraction-in-one-equation)
 
 ---
 
@@ -605,7 +605,7 @@ $\mathbf{(1,2]}$.
 
 </details>
 
-🎯 **More of this kind:** [B11](./02-solved-numericals.md#b11) · [M4](./02-solved-numericals.md#m4) · [M5](./02-solved-numericals.md#m5) · [P9](./03-practice.md#p9) · [P18](./03-practice.md#p18) · [P19](./03-practice.md#p19) · [P33](./03-practice.md#p33) · [A4](./02-solved-numericals.md#a4)
+🎯 **More of this kind:** [B11](./02-solved-numericals.md#b11--two-domains) · [M4](./02-solved-numericals.md#m4--root-and-fraction-together) · [M5](./02-solved-numericals.md#m5--logarithm-and-root) · [P9](./03-practice.md#p9--two-roots) · [P18](./03-practice.md#p18--bars-under-the-root) · [P19](./03-practice.md#p19--half-circle-with-a-gap) · [P33](./03-practice.md#p33--a-base-with-x) · [A4](./02-solved-numericals.md#a4--base-below-one)
 
 ---
 
@@ -677,7 +677,7 @@ $\mathbf{\left[\frac17,7\right]}$ ($y=1$ comes from $x=0$).
 
 </details>
 
-🎯 **More of this kind:** [B12](./02-solved-numericals.md#b12) · [M6](./02-solved-numericals.md#m6) · [M7](./02-solved-numericals.md#m7) · [M8](./02-solved-numericals.md#m8) · [P10](./03-practice.md#p10) · [P20](./03-practice.md#p20) · [P21](./03-practice.md#p21) · [P22](./03-practice.md#p22) · [P34](./03-practice.md#p34) · [P45](./03-practice.md#p45) · [A8](./02-solved-numericals.md#a8) · [A14](./02-solved-numericals.md#a14)
+🎯 **More of this kind:** [B12](./02-solved-numericals.md#b12--two-ranges) · [M6](./02-solved-numericals.md#m6--range-by-the-discriminant) · [M7](./02-solved-numericals.md#m7--quadratic-over-quadratic) · [M8](./02-solved-numericals.md#m8--cosine-in-the-denominator) · [P10](./03-practice.md#p10--upside-down) · [P20](./03-practice.md#p20--complete-the-square) · [P21](./03-practice.md#p21--two-distances) · [P22](./03-practice.md#p22--one-value-is-missing) · [P34](./03-practice.md#p34--fourth-power) · [P45](./03-practice.md#p45--integers-in-a-range) · [A8](./02-solved-numericals.md#a8--matching-ranges) · [A14](./02-solved-numericals.md#a14--every-real-value)
 
 ---
 
@@ -750,7 +750,7 @@ $m=n=3$, onto: $27-3\cdot8+3=6=3!$: here onto and one-one are the same. Correct.
 
 </details>
 
-🎯 **More of this kind:** [M11](./02-solved-numericals.md#m11) · [M13](./02-solved-numericals.md#m13) · [P23](./03-practice.md#p23) · [P24](./03-practice.md#p24) · [P38](./03-practice.md#p38) · [A3](./02-solved-numericals.md#a3) · [A7](./02-solved-numericals.md#a7)
+🎯 **More of this kind:** [M11](./02-solved-numericals.md#m11--one-one-and-onto) · [M13](./02-solved-numericals.md#m13--counting-functions) · [P23](./03-practice.md#p23--onto-two) · [P24](./03-practice.md#p24--no-two-alike) · [P38](./03-practice.md#p38--which-are-one-one) · [A3](./02-solved-numericals.md#a3--onto-functions) · [A7](./02-solved-numericals.md#a7--statements-about-one-function)
 
 ---
 
@@ -826,7 +826,7 @@ $100=99+1$: $f(3)=\mathbf{-\frac12}$.
 
 </details>
 
-🎯 **More of this kind:** [B14](./02-solved-numericals.md#b14) · [M12](./02-solved-numericals.md#m12) · [P11](./03-practice.md#p11) · [P12](./03-practice.md#p12) · [P28](./03-practice.md#p28) · [P36](./03-practice.md#p36) · [P40](./03-practice.md#p40) · [P43](./03-practice.md#p43) · [A9](./02-solved-numericals.md#a9)
+🎯 **More of this kind:** [B14](./02-solved-numericals.md#b14--which-comes-first) · [M12](./02-solved-numericals.md#m12--a-function-that-undoes-itself) · [P11](./03-practice.md#p11--undo-it) · [P12](./03-practice.md#p12--one-after-the-other) · [P28](./03-practice.md#p28--find-the-outer-function) · [P36](./03-practice.md#p36--a-new-variable) · [P40](./03-practice.md#p40--four-steps-and-back) · [P43](./03-practice.md#p43--neighbours-change-places) · [A9](./02-solved-numericals.md#a9--a-hundred-times)
 
 ---
 
@@ -897,7 +897,7 @@ Four pairs and the middle $f(\frac12)=\frac12$: $\mathbf{4.5}$.
 
 </details>
 
-🎯 **More of this kind:** [B15](./02-solved-numericals.md#b15) · [M14](./02-solved-numericals.md#m14) · [M15](./02-solved-numericals.md#m15) · [P13](./03-practice.md#p13) · [P29](./03-practice.md#p29) · [P35](./03-practice.md#p35) · [P39](./03-practice.md#p39) · [A11](./02-solved-numericals.md#a11) · [A15](./02-solved-numericals.md#a15)
+🎯 **More of this kind:** [B15](./02-solved-numericals.md#b15--even-or-odd) · [M14](./02-solved-numericals.md#m14--brackets-that-are-not-brackets) · [M15](./02-solved-numericals.md#m15--periods) · [P13](./03-practice.md#p13--symmetry-check) · [P29](./03-practice.md#p29--three-periods) · [P35](./03-practice.md#p35--many-pairs) · [P39](./03-practice.md#p39--matching-periods) · [A11](./02-solved-numericals.md#a11--pairs-that-add-to-one) · [A15](./02-solved-numericals.md#a15--folding-twice)
 
 ---
 

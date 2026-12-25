@@ -97,7 +97,7 @@ Starting to integrate without a sketch. Most wrong answers in this chapter come 
 
 </details>
 
-🎯 **More of this kind:** [B1](./02-solved-numericals.md#b1) · [B3](./02-solved-numericals.md#b3) · [B14](./02-solved-numericals.md#b14) · [P1](./03-practice.md#p1) · [P2](./03-practice.md#p2) · [P4](./03-practice.md#p4) · [P13](./03-practice.md#p13) · [P24](./03-practice.md#p24) · [P25](./03-practice.md#p25)
+🎯 **More of this kind:** [B1](./02-solved-numericals.md#b1--under-a-parabola) · [B3](./02-solved-numericals.md#b3--root-curve) · [B14](./02-solved-numericals.md#b14--two-exponentials) · [P1](./03-practice.md#p1--triangle) · [P2](./03-practice.md#p2--root) · [P4](./03-practice.md#p4--hyperbola) · [P13](./03-practice.md#p13--cosine-arch) · [P24](./03-practice.md#p24--logarithm) · [P25](./03-practice.md#p25--product)
 
 ---
 
@@ -169,7 +169,7 @@ $\left|\int_a^bf\right|$ for the whole way. The bars must stand around each piec
 
 </details>
 
-🎯 **More of this kind:** [B5](./02-solved-numericals.md#b5) · [B11](./02-solved-numericals.md#b11) · [P8](./03-practice.md#p8) · [P9](./03-practice.md#p9) · [P30](./03-practice.md#p30) · [P44](./03-practice.md#p44) · [M13](./02-solved-numericals.md#m13)
+🎯 **More of this kind:** [B5](./02-solved-numericals.md#b5--cosine) · [B11](./02-solved-numericals.md#b11--both-sides) · [P8](./03-practice.md#p8--one-arch) · [P9](./03-practice.md#p9--below) · [P30](./03-practice.md#p30--three-zeros) · [P44](./03-practice.md#p44--two-dips) · [M13](./02-solved-numericals.md#m13--sign-inside)
 
 ---
 
@@ -242,7 +242,7 @@ Coaching notes, page 7: between $y=4$ and $y=x^2$ they get $16$. But the whole r
 
 </details>
 
-🎯 **More of this kind:** [B6](./02-solved-numericals.md#b6) · [P3](./03-practice.md#p3) · [P11](./03-practice.md#p11) · [P15](./03-practice.md#p15) · [P17](./03-practice.md#p17) · [P28](./03-practice.md#p28) · [M2](./02-solved-numericals.md#m2) · [M10](./02-solved-numericals.md#m10) · [A11](./02-solved-numericals.md#a11)
+🎯 **More of this kind:** [B6](./02-solved-numericals.md#b6--parabola-and-line) · [P3](./03-practice.md#p3--curve-and-line) · [P11](./03-practice.md#p11--cubic-and-line) · [P15](./03-practice.md#p15--two-lines) · [P17](./03-practice.md#p17--two-arches) · [P28](./03-practice.md#p28--power-of-two) · [M2](./02-solved-numericals.md#m2--parabola-and-chord) · [M10](./02-solved-numericals.md#m10--chord-above-the-axis) · [A11](./02-solved-numericals.md#a11--bell-and-parabola)
 
 ---
 
@@ -314,7 +314,7 @@ Using $x$-values as limits together with $dy$. After $dy$ everything belongs to 
 
 </details>
 
-🎯 **More of this kind:** [B9](./02-solved-numericals.md#b9) · [P7](./03-practice.md#p7) · [P14](./03-practice.md#p14) · [P22](./03-practice.md#p22) · [P26](./03-practice.md#p26) · [P42](./03-practice.md#p42) · [M11](./02-solved-numericals.md#m11) · [M14](./02-solved-numericals.md#m14)
+🎯 **More of this kind:** [B9](./02-solved-numericals.md#b9--along-the-y-axis) · [P7](./03-practice.md#p7--against-the-y-axis) · [P14](./03-practice.md#p14--up-to-a-height) · [P22](./03-practice.md#p22--lying-parabola) · [P26](./03-practice.md#p26--between-two-bowls) · [P42](./03-practice.md#p42--turn-it) · [M11](./02-solved-numericals.md#m11--lying-parabola) · [M14](./02-solved-numericals.md#m14--root-line-axis)
 
 ---
 
@@ -384,7 +384,7 @@ Forgetting the lower branch of $y^2=4x$. Then the answer is exactly half.
 
 </details>
 
-🎯 **More of this kind:** [B7](./02-solved-numericals.md#b7) · [B8](./02-solved-numericals.md#b8) · [B13](./02-solved-numericals.md#b13) · [P12](./03-practice.md#p12) · [P23](./03-practice.md#p23) · [P27](./03-practice.md#p27) · [A15](./02-solved-numericals.md#a15)
+🎯 **More of this kind:** [B7](./02-solved-numericals.md#b7--two-branches) · [B8](./02-solved-numericals.md#b8--arch) · [B13](./02-solved-numericals.md#b13--triangle) · [P12](./03-practice.md#p12--line-and-axes) · [P23](./03-practice.md#p23--up-to-the-crossing) · [P27](./03-practice.md#p27--bowl-in-a-circle) · [A15](./02-solved-numericals.md#a15--two-loops)
 
 ---
 
@@ -458,7 +458,7 @@ Using degrees for $\theta$ or $\sin^{-1}$. Areas need radians.
 
 </details>
 
-🎯 **More of this kind:** [B2](./02-solved-numericals.md#b2) · [B4](./02-solved-numericals.md#b4) · [P5](./03-practice.md#p5) · [P18](./03-practice.md#p18) · [P21](./03-practice.md#p21) · [M3](./02-solved-numericals.md#m3) · [M4](./02-solved-numericals.md#m4) · [M5](./02-solved-numericals.md#m5) · [M12](./02-solved-numericals.md#m12)
+🎯 **More of this kind:** [B2](./02-solved-numericals.md#b2--quarter-circle) · [B4](./02-solved-numericals.md#b4--ellipse) · [P5](./03-practice.md#p5--standing-ellipse) · [P18](./03-practice.md#p18--circle-and-parabola) · [P21](./03-practice.md#p21--slice-of-cake) · [M3](./02-solved-numericals.md#m3--small-part-of-a-circle) · [M4](./02-solved-numericals.md#m4--sector) · [M5](./02-solved-numericals.md#m5--two-circles) · [M12](./02-solved-numericals.md#m12--ellipse-and-line)
 
 ---
 
@@ -527,7 +527,7 @@ Coaching notes, page 10: $\frac{8a^2}{3m^2}$. Test with $a=1$, $m=2$: the integr
 
 </details>
 
-🎯 **More of this kind:** [B12](./02-solved-numericals.md#b12) · [B15](./02-solved-numericals.md#b15) · [P6](./03-practice.md#p6) · [P16](./03-practice.md#p16) · [P29](./03-practice.md#p29) · [P39](./03-practice.md#p39) · [M1](./02-solved-numericals.md#m1)
+🎯 **More of this kind:** [B12](./02-solved-numericals.md#b12--cut-off-by-the-axis) · [B15](./02-solved-numericals.md#b15--latus-rectum) · [P6](./03-practice.md#p6--between-two-lines) · [P16](./03-practice.md#p16--parabola-and-line) · [P29](./03-practice.md#p29--ratio) · [P39](./03-practice.md#p39--two-lying-parabolas) · [M1](./02-solved-numericals.md#m1--two-parabolas)
 
 ---
 
@@ -596,7 +596,7 @@ $a=1$: four triangles with $\frac12$: $2$. Correct.
 
 </details>
 
-🎯 **More of this kind:** [B10](./02-solved-numericals.md#b10) · [P10](./03-practice.md#p10) · [P19](./03-practice.md#p19) · [P20](./03-practice.md#p20) · [P31](./03-practice.md#p31) · [P36](./03-practice.md#p36) · [M7](./02-solved-numericals.md#m7)
+🎯 **More of this kind:** [B10](./02-solved-numericals.md#b10--bars) · [P10](./03-practice.md#p10--v-and-line) · [P19](./03-practice.md#p19--diamond) · [P20](./03-practice.md#p20--folded-parabola) · [P31](./03-practice.md#p31--roof-on-a-bowl) · [P36](./03-practice.md#p36--stairs-and-line) · [M7](./02-solved-numericals.md#m7--two-bars)
 
 ---
 
@@ -669,7 +669,7 @@ Adding the areas of both conditions. "And" means common part, not sum.
 
 </details>
 
-🎯 **More of this kind:** [P37](./03-practice.md#p37) · [P45](./03-practice.md#p45) · [M6](./02-solved-numericals.md#m6) · [M9](./02-solved-numericals.md#m9) · [A2](./02-solved-numericals.md#a2)
+🎯 **More of this kind:** [P37](./03-practice.md#p37--circle-without-square) · [P45](./03-practice.md#p45--three-conditions) · [M6](./02-solved-numericals.md#m6--parabola-in-a-circle) · [M9](./02-solved-numericals.md#m9--between-parabola-and-v) · [A2](./02-solved-numericals.md#a2--below-both)
 
 ---
 
@@ -743,7 +743,7 @@ $\int_0^{2\pi}(\sin x-\cos x)dx=0$, "so no area". The area is $4\sqrt2$.
 
 </details>
 
-🎯 **More of this kind:** [M8](./02-solved-numericals.md#m8) · [A9](./02-solved-numericals.md#a9) · [A12](./02-solved-numericals.md#a12)
+🎯 **More of this kind:** [M8](./02-solved-numericals.md#m8--sine-and-cosine) · [A9](./02-solved-numericals.md#a9--bars-of-sine-and-cosine) · [A12](./02-solved-numericals.md#a12--estimate-the-area)
 
 ---
 
@@ -816,7 +816,7 @@ $y=x^2$, $y=mx$: $D=m^2$, $A=\frac{m^3}6$. $m=1$: $\frac16$. Correct.
 
 </details>
 
-🎯 **More of this kind:** [P35](./03-practice.md#p35) · [P38](./03-practice.md#p38) · [P43](./03-practice.md#p43) · [M15](./02-solved-numericals.md#m15) · [A4](./02-solved-numericals.md#a4) · [A5](./02-solved-numericals.md#a5) · [A10](./02-solved-numericals.md#a10)
+🎯 **More of this kind:** [P35](./03-practice.md#p35--given-area) · [P38](./03-practice.md#p38--halving-line) · [P43](./03-practice.md#p43--steep-enough) · [M15](./02-solved-numericals.md#m15--equal-halves) · [A4](./02-solved-numericals.md#a4--slope-wanted) · [A5](./02-solved-numericals.md#a5--smallest-chord-area) · [A10](./02-solved-numericals.md#a10--best-parameter)
 
 ---
 
@@ -885,7 +885,7 @@ Taking the triangle from $0$ to the contact point. It begins where the **tangent
 
 </details>
 
-🎯 **More of this kind:** [P32](./03-practice.md#p32) · [P33](./03-practice.md#p33) · [A1](./02-solved-numericals.md#a1) · [A3](./02-solved-numericals.md#a3) · [A7](./02-solved-numericals.md#a7) · [A14](./02-solved-numericals.md#a14)
+🎯 **More of this kind:** [P32](./03-practice.md#p32--tangent-and-axis) · [P33](./03-practice.md#p33--tangent-through-the-origin) · [A1](./02-solved-numericals.md#a1--tangent-of-a-lying-parabola) · [A3](./02-solved-numericals.md#a3--logarithm-and-its-square) · [A7](./02-solved-numericals.md#a7--area-of-the-inverse) · [A14](./02-solved-numericals.md#a14--normal-of-a-parabola)
 
 ---
 
@@ -959,7 +959,7 @@ $\int y\thinspace dt$. The width of the strip is $dx$, not $dt$.
 
 </details>
 
-🎯 **More of this kind:** [P34](./03-practice.md#p34) · [P40](./03-practice.md#p40) · [P41](./03-practice.md#p41) · [A6](./02-solved-numericals.md#a6) · [A8](./02-solved-numericals.md#a8) · [A13](./02-solved-numericals.md#a13)
+🎯 **More of this kind:** [P34](./03-practice.md#p34--cycloid) · [P40](./03-practice.md#p40--find-the-curve) · [P41](./03-practice.md#p41--endless-region) · [A6](./02-solved-numericals.md#a6--function-from-an-area) · [A8](./02-solved-numericals.md#a8--astroid) · [A13](./02-solved-numericals.md#a13--areas-of-tangent-powers)
 
 ---
 

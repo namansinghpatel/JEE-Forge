@@ -94,7 +94,7 @@ Unit: $\mathrm{C\cdot\frac ms\cdot\frac{N}{A\thinspace m}}=\mathrm N$. Correct.
 
 </details>
 
-🎯 **More of this kind:** [B1](./02-solved-numericals.md#b1) · [P1](./03-practice.md#p1) · [P2](./03-practice.md#p2) · [P3](./03-practice.md#p3) · [P4](./03-practice.md#p4) · [P14](./03-practice.md#p14) · [A9](./02-solved-numericals.md#a9)
+🎯 **More of this kind:** [B1](./02-solved-numericals.md#b1--cross-product) · [P1](./03-practice.md#p1--along-the-field) · [P2](./03-practice.md#p2--unit) · [P3](./03-practice.md#p3--alpha) · [P4](./03-practice.md#p4--work) · [P14](./03-practice.md#p14--direction) · [A9](./02-solved-numericals.md#a9--constant-velocity)
 
 ---
 
@@ -167,7 +167,7 @@ Heavier: harder to bend, larger circle. Stronger field: smaller circle. The form
 
 </details>
 
-🎯 **More of this kind:** [B8](./02-solved-numericals.md#b8) · [B9](./02-solved-numericals.md#b9) · [P5](./03-practice.md#p5) · [P12](./03-practice.md#p12) · [P16](./03-practice.md#p16) · [P17](./03-practice.md#p17) · [P18](./03-practice.md#p18) · [P45](./03-practice.md#p45) · [M1](./02-solved-numericals.md#m1)
+🎯 **More of this kind:** [B8](./02-solved-numericals.md#b8--electron-in-a-circle) · [B9](./02-solved-numericals.md#b9--how-often) · [P5](./03-practice.md#p5--twice-the-speed) · [P12](./03-practice.md#p12--true-or-false) · [P16](./03-practice.md#p16--same-speed) · [P17](./03-practice.md#p17--same-momentum) · [P18](./03-practice.md#p18--same-voltage) · [P45](./03-practice.md#p45--weigh-the-electron) · [M1](./02-solved-numericals.md#m1--three-nuclei)
 
 ---
 
@@ -240,7 +240,7 @@ $T=\frac{2\pi m}{qB\sin\theta}$. The time does not depend on the angle at all.
 
 </details>
 
-🎯 **More of this kind:** [P34](./03-practice.md#p34) · [M2](./02-solved-numericals.md#m2)
+🎯 **More of this kind:** [P34](./03-practice.md#p34--shape-of-a-helix) · [M2](./02-solved-numericals.md#m2--helix)
 
 ---
 
@@ -318,7 +318,7 @@ Unit of $\frac EB$: $\frac{\mathrm{V/m}}{\mathrm{T}}=\frac{\mathrm{N/C}}{\mathrm
 
 </details>
 
-🎯 **More of this kind:** [B12](./02-solved-numericals.md#b12) · [P15](./03-practice.md#p15) · [P30](./03-practice.md#p30) · [M3](./02-solved-numericals.md#m3)
+🎯 **More of this kind:** [B12](./02-solved-numericals.md#b12--straight-through) · [P15](./03-practice.md#p15--not-in-the-cyclotron) · [P30](./03-practice.md#p30--selector-and-circle) · [M3](./02-solved-numericals.md#m3--cyclotron)
 
 ---
 
@@ -387,7 +387,7 @@ Using the length of the curve for a bent wire. For a half circle it is $2R$, not
 
 </details>
 
-🎯 **More of this kind:** [B2](./02-solved-numericals.md#b2) · [P8](./03-practice.md#p8) · [P24](./03-practice.md#p24) · [P38](./03-practice.md#p38) · [M4](./02-solved-numericals.md#m4) · [M13](./02-solved-numericals.md#m13)
+🎯 **More of this kind:** [B2](./02-solved-numericals.md#b2--wire-at-an-angle) · [P8](./03-practice.md#p8--wire-along-the-field) · [P24](./03-practice.md#p24--rod-on-a-slope) · [P38](./03-practice.md#p38--wave-of-wire) · [M4](./02-solved-numericals.md#m4--floating-wire) · [M13](./02-solved-numericals.md#m13--curved-wire)
 
 ---
 
@@ -460,7 +460,7 @@ Very long: $\alpha=\beta=90°$: $\frac{\mu_0I}{4\pi d}\cdot2$. Correct.
 
 </details>
 
-🎯 **More of this kind:** [B3](./02-solved-numericals.md#b3) · [B5](./02-solved-numericals.md#b5) · [P6](./03-practice.md#p6) · [P19](./03-practice.md#p19) · [P20](./03-practice.md#p20) · [P31](./03-practice.md#p31) · [M6](./02-solved-numericals.md#m6) · [A7](./02-solved-numericals.md#a7)
+🎯 **More of this kind:** [B3](./02-solved-numericals.md#b3--long-wire) · [B5](./02-solved-numericals.md#b5--power-line) · [P6](./03-practice.md#p6--near-a-cable) · [P19](./03-practice.md#p19--half-way) · [P20](./03-practice.md#p20--half-way-opposite) · [P31](./03-practice.md#p31--hexagon) · [M6](./02-solved-numericals.md#m6--square-loop) · [A7](./02-solved-numericals.md#a7--triangle)
 
 ---
 
@@ -530,7 +530,7 @@ Mixing up $\frac{\mu_0I}{2R}$ (ring) and $\frac{\mu_0I}{2\pi R}$ (wire). The rin
 
 </details>
 
-🎯 **More of this kind:** [B4](./02-solved-numericals.md#b4) · [P7](./03-practice.md#p7) · [P21](./03-practice.md#p21) · [P22](./03-practice.md#p22) · [P23](./03-practice.md#p23) · [P35](./03-practice.md#p35) · [M5](./02-solved-numericals.md#m5) · [M7](./02-solved-numericals.md#m7) · [M12](./02-solved-numericals.md#m12) · [A10](./02-solved-numericals.md#a10)
+🎯 **More of this kind:** [B4](./02-solved-numericals.md#b4--coil) · [P7](./03-practice.md#p7--small-loop) · [P21](./03-practice.md#p21--quarter-circle) · [P22](./03-practice.md#p22--two-turns) · [P23](./03-practice.md#p23--far-on-the-axis) · [P35](./03-practice.md#p35--crossed-loops) · [M5](./02-solved-numericals.md#m5--half-a-circle) · [M7](./02-solved-numericals.md#m7--on-the-axis) · [M12](./02-solved-numericals.md#m12--hairpin) · [A10](./02-solved-numericals.md#a10--two-arcs)
 
 ---
 
@@ -600,7 +600,7 @@ Coaching notes: "so the magnetic field is conservative". A conservative field gi
 
 </details>
 
-🎯 **More of this kind:** [B7](./02-solved-numericals.md#b7) · [B11](./02-solved-numericals.md#b11) · [P10](./03-practice.md#p10) · [P32](./03-practice.md#p32) · [P40](./03-practice.md#p40) · [P41](./03-practice.md#p41) · [M8](./02-solved-numericals.md#m8) · [A12](./02-solved-numericals.md#a12)
+🎯 **More of this kind:** [B7](./02-solved-numericals.md#b7--solenoid) · [B11](./02-solved-numericals.md#b11--toroid) · [P10](./03-practice.md#p10--turns-and-current) · [P32](./03-practice.md#p32--thick-pipe) · [P40](./03-practice.md#p40--at-the-end) · [P41](./03-practice.md#p41--coaxial-cable) · [M8](./02-solved-numericals.md#m8--inside-a-thick-wire) · [A12](./02-solved-numericals.md#a12--short-solenoid)
 
 ---
 
@@ -673,7 +673,7 @@ Symmetric in $I_1,I_2$: Newton's third law. Correct.
 
 </details>
 
-🎯 **More of this kind:** [B6](./02-solved-numericals.md#b6) · [P9](./03-practice.md#p9) · [P27](./03-practice.md#p27) · [P44](./03-practice.md#p44) · [M9](./02-solved-numericals.md#m9)
+🎯 **More of this kind:** [B6](./02-solved-numericals.md#b6--two-wires) · [P9](./03-practice.md#p9--there-and-back) · [P27](./03-practice.md#p27--floating-above) · [P44](./03-practice.md#p44--three-wires) · [M9](./02-solved-numericals.md#m9--where-is-it-zero)
 
 ---
 
@@ -746,7 +746,7 @@ Loop flat in the field lines: $\theta=90°$, greatest torque. Loop across the li
 
 </details>
 
-🎯 **More of this kind:** [B10](./02-solved-numericals.md#b10) · [B15](./02-solved-numericals.md#b15) · [P11](./03-practice.md#p11) · [P28](./03-practice.md#p28) · [P42](./03-practice.md#p42) · [P43](./03-practice.md#p43) · [M10](./02-solved-numericals.md#m10) · [A8](./02-solved-numericals.md#a8)
+🎯 **More of this kind:** [B10](./02-solved-numericals.md#b10--torque) · [B15](./02-solved-numericals.md#b15--magnetic-moment) · [P11](./03-practice.md#p11--largest-torque) · [P28](./03-practice.md#p28--turn-it-over) · [P42](./03-practice.md#p42--folded-loop) · [P43](./03-practice.md#p43--swinging-coil) · [M10](./02-solved-numericals.md#m10--same-wire-two-shapes) · [A8](./02-solved-numericals.md#a8--swinging-frame)
 
 ---
 
@@ -815,7 +815,7 @@ Joining a voltmeter in series or an ammeter in parallel. The second one makes a 
 
 </details>
 
-🎯 **More of this kind:** [B13](./02-solved-numericals.md#b13) · [B14](./02-solved-numericals.md#b14) · [P13](./03-practice.md#p13) · [P25](./03-practice.md#p25) · [P26](./03-practice.md#p26) · [P29](./03-practice.md#p29) · [M11](./02-solved-numericals.md#m11)
+🎯 **More of this kind:** [B13](./02-solved-numericals.md#b13--make-a-voltmeter) · [B14](./02-solved-numericals.md#b14--make-an-ammeter) · [P13](./03-practice.md#p13--ten-times-the-range) · [P25](./03-practice.md#p25--voltmeter) · [P26](./03-practice.md#p26--ammeter) · [P29](./03-practice.md#p29--more-turns) · [M11](./02-solved-numericals.md#m11--less-deflection)
 
 ---
 
@@ -889,7 +889,7 @@ At the top of the cycloid $qE=qvB$? There $v=\frac{2E}B$: the magnetic force is 
 
 </details>
 
-🎯 **More of this kind:** [P36](./03-practice.md#p36) · [P37](./03-practice.md#p37) · [A1](./02-solved-numericals.md#a1) · [A2](./02-solved-numericals.md#a2) · [A6](./02-solved-numericals.md#a6) · [A13](./02-solved-numericals.md#a13)
+🎯 **More of this kind:** [P36](./03-practice.md#p36--next-cusp) · [P37](./03-practice.md#p37--turned-back) · [A1](./02-solved-numericals.md#a1--edge-of-a-field) · [A2](./02-solved-numericals.md#a2--from-rest-in-crossed-fields) · [A6](./02-solved-numericals.md#a6--twice-as-fast) · [A13](./02-solved-numericals.md#a13--electrons-kept-away)
 
 ---
 
@@ -959,7 +959,7 @@ Cavity in the middle: $a=0$: $B=0$, as in a pipe. Correct.
 
 </details>
 
-🎯 **More of this kind:** [P33](./03-practice.md#p33) · [P39](./03-practice.md#p39) · [M14](./02-solved-numericals.md#m14) · [M15](./02-solved-numericals.md#m15) · [A3](./02-solved-numericals.md#a3) · [A4](./02-solved-numericals.md#a4) · [A5](./02-solved-numericals.md#a5) · [A11](./02-solved-numericals.md#a11) · [A14](./02-solved-numericals.md#a14) · [A15](./02-solved-numericals.md#a15)
+🎯 **More of this kind:** [P33](./03-practice.md#p33--spinning-ring) · [P39](./03-practice.md#p39--square-near-a-wire) · [M14](./02-solved-numericals.md#m14--electron-in-the-atom) · [M15](./02-solved-numericals.md#m15--loop-beside-a-wire) · [A3](./02-solved-numericals.md#a3--spinning-disc) · [A4](./02-solved-numericals.md#a4--cavity) · [A5](./02-solved-numericals.md#a5--two-sheets) · [A11](./02-solved-numericals.md#a11--spinning-ball) · [A14](./02-solved-numericals.md#a14--rod-across-the-field) · [A15](./02-solved-numericals.md#a15--field-that-grows)
 
 ---
 

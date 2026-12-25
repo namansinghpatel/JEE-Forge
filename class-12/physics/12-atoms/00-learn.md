@@ -99,7 +99,7 @@ Gold, $7.7$ MeV: $30$ fm. The nucleus is even smaller ($7$ fm). The $\alpha$ doe
 
 </details>
 
-🎯 **More of this kind:** [B4](./02-solved-numericals.md#b4) · [M9](./02-solved-numericals.md#m9) · [M10](./02-solved-numericals.md#m10) · [M14](./02-solved-numericals.md#m14) · [A14](./02-solved-numericals.md#a14) · [P24](./03-practice.md#p24) · [P44](./03-practice.md#p44) · [P45](./03-practice.md#p45)
+🎯 **More of this kind:** [B4](./02-solved-numericals.md#b4--how-close) · [M9](./02-solved-numericals.md#m9--proton-in-place-of-alpha) · [M10](./02-solved-numericals.md#m10--counting-alphas) · [M14](./02-solved-numericals.md#m14--aimed-beside) · [A14](./02-solved-numericals.md#a14--free-target) · [P24](./03-practice.md#p24--tin) · [P44](./03-practice.md#p44--straight-back) · [P45](./03-practice.md#p45--again-counting)
 
 ---
 
@@ -172,7 +172,7 @@ The electron shines while it circles.
 
 </details>
 
-🎯 **More of this kind:** [B11](./02-solved-numericals.md#b11) · [P6](./03-practice.md#p6)
+🎯 **More of this kind:** [B11](./02-solved-numericals.md#b11--angular-momentum) · [P6](./03-practice.md#p6--rule-two)
 
 ---
 
@@ -245,7 +245,7 @@ Outer electrons are faster because they have more energy. They are slower.
 
 </details>
 
-🎯 **More of this kind:** [B1](./02-solved-numericals.md#b1) · [B2](./02-solved-numericals.md#b2) · [B15](./02-solved-numericals.md#b15) · [M7](./02-solved-numericals.md#m7) · [P1](./03-practice.md#p1) · [P5](./03-practice.md#p5) · [P12](./03-practice.md#p12) · [P16](./03-practice.md#p16) · [P23](./03-practice.md#p23) · [P28](./03-practice.md#p28) · [P29](./03-practice.md#p29)
+🎯 **More of this kind:** [B1](./02-solved-numericals.md#b1--second-orbit) · [B2](./02-solved-numericals.md#b2--speeds) · [B15](./02-solved-numericals.md#b15--turns-per-second) · [M7](./02-solved-numericals.md#m7--round-times) · [P1](./03-practice.md#p1--third-orbit) · [P5](./03-practice.md#p5--slower) · [P12](./03-practice.md#p12--small-ion) · [P16](./03-practice.md#p16--equal-speeds) · [P23](./03-practice.md#p23--area) · [P28](./03-practice.md#p28--frequency) · [P29](./03-practice.md#p29--acceleration)
 
 ---
 
@@ -314,7 +314,7 @@ Larger $n$, larger $K$. No: only $U$ and $E$ grow.
 
 </details>
 
-🎯 **More of this kind:** [B3](./02-solved-numericals.md#b3) · [B10](./02-solved-numericals.md#b10) · [P2](./03-practice.md#p2) · [P3](./03-practice.md#p3) · [P4](./03-practice.md#p4) · [P11](./03-practice.md#p11) · [M12](./02-solved-numericals.md#m12)
+🎯 **More of this kind:** [B3](./02-solved-numericals.md#b3--three-energies) · [B10](./02-solved-numericals.md#b10--he) · [P2](./03-practice.md#p2--fourth-level) · [P3](./03-practice.md#p3--moving-energy) · [P4](./03-practice.md#p4--potential-energy) · [P11](./03-practice.md#p11--same-as-h) · [M12](./02-solved-numericals.md#m12--another-zero)
 
 ---
 
@@ -388,7 +388,7 @@ $3\to2$: $656$ nm: red. Hydrogen lamps and nebulae are red. Correct.
 
 </details>
 
-🎯 **More of this kind:** [B5](./02-solved-numericals.md#b5) · [B12](./02-solved-numericals.md#b12) · [M1](./02-solved-numericals.md#m1) · [M6](./02-solved-numericals.md#m6) · [P9](./03-practice.md#p9) · [P10](./03-practice.md#p10) · [P19](./03-practice.md#p19) · [P26](./03-practice.md#p26)
+🎯 **More of this kind:** [B5](./02-solved-numericals.md#b5--first-lyman-line) · [B12](./02-solved-numericals.md#b12--from-the-second) · [M1](./02-solved-numericals.md#m1--swallowed-photon) · [M6](./02-solved-numericals.md#m6--li) · [P9](./03-practice.md#p9--smallest-lift) · [P10](./03-practice.md#p10--helium-ion) · [P19](./03-practice.md#p19--nearly-free) · [P26](./03-practice.md#p26--lithium-ion)
 
 ---
 
@@ -457,7 +457,7 @@ The whole Balmer series is visible. Its end is ultraviolet.
 
 </details>
 
-🎯 **More of this kind:** [B6](./02-solved-numericals.md#b6) · [B7](./02-solved-numericals.md#b7) · [M2](./02-solved-numericals.md#m2) · [M4](./02-solved-numericals.md#m4) · [M13](./02-solved-numericals.md#m13) · [P7](./03-practice.md#p7) · [P13](./03-practice.md#p13) · [P17](./03-practice.md#p17) · [P18](./03-practice.md#p18)
+🎯 **More of this kind:** [B6](./02-solved-numericals.md#b6--the-red-line) · [B7](./02-solved-numericals.md#b7--end-of-a-series) · [M2](./02-solved-numericals.md#m2--longest-waves) · [M4](./02-solved-numericals.md#m4--limits) · [M13](./02-solved-numericals.md#m13--second-line) · [P7](./03-practice.md#p7--to-see) · [P13](./03-practice.md#p13--lyman-limit) · [P17](./03-practice.md#p17--blue-green) · [P18](./03-practice.md#p18--infrared)
 
 ---
 
@@ -526,7 +526,7 @@ Using $\frac{n(n-1)}2$ for one single atom.
 
 </details>
 
-🎯 **More of this kind:** [B8](./02-solved-numericals.md#b8) · [M3](./02-solved-numericals.md#m3) · [M5](./02-solved-numericals.md#m5) · [M8](./02-solved-numericals.md#m8) · [P8](./03-practice.md#p8) · [P25](./03-practice.md#p25) · [P30](./03-practice.md#p30) · [A7](./02-solved-numericals.md#a7) · [A15](./02-solved-numericals.md#a15)
+🎯 **More of this kind:** [B8](./02-solved-numericals.md#b8--count) · [M3](./02-solved-numericals.md#m3--ion-with-a-hydrogen-line) · [M5](./02-solved-numericals.md#m5--ten-lines) · [M8](./02-solved-numericals.md#m8--which-ion) · [P8](./03-practice.md#p8--from-five) · [P25](./03-practice.md#p25--one-atom) · [P30](./03-practice.md#p30--same-line) · [A7](./02-solved-numericals.md#a7--two-clues) · [A15](./02-solved-numericals.md#a15--six-lines)
 
 ---
 
@@ -599,7 +599,7 @@ The electron flies up and down on a wavy path. No: the wave **is** the electron,
 
 </details>
 
-🎯 **More of this kind:** [B13](./02-solved-numericals.md#b13) · [P14](./03-practice.md#p14)
+🎯 **More of this kind:** [B13](./02-solved-numericals.md#b13--wave-on-the-orbit) · [P14](./03-practice.md#p14--waves)
 
 ---
 
@@ -672,7 +672,7 @@ A photon of $10.5$ eV lifts hydrogen to $n=2$ and keeps $0.3$ eV.
 
 </details>
 
-🎯 **More of this kind:** [B9](./02-solved-numericals.md#b9) · [M11](./02-solved-numericals.md#m11) · [A2](./02-solved-numericals.md#a2) · [A11](./02-solved-numericals.md#a11) · [P20](./03-practice.md#p20) · [P21](./03-practice.md#p21) · [P22](./03-practice.md#p22) · [P39](./03-practice.md#p39) · [P41](./03-practice.md#p41)
+🎯 **More of this kind:** [B9](./02-solved-numericals.md#b9--electron-gun) · [M11](./02-solved-numericals.md#m11--one-lights-the-other) · [A2](./02-solved-numericals.md#a2--neutron-hits-hydrogen) · [A11](./02-solved-numericals.md#a11--caught) · [P20](./03-practice.md#p20--too-much) · [P21](./03-practice.md#p21--does-it-fit) · [P22](./03-practice.md#p22--change) · [P39](./03-practice.md#p39--usable) · [P41](./03-practice.md#p41--into-helium)
 
 ---
 
@@ -746,7 +746,7 @@ In positronium the distance is $a_0$ because the charges are the same.
 
 </details>
 
-🎯 **More of this kind:** [A1](./02-solved-numericals.md#a1) · [A3](./02-solved-numericals.md#a3) · [A4](./02-solved-numericals.md#a4) · [A13](./02-solved-numericals.md#a13) · [P31](./03-practice.md#p31) · [P40](./03-practice.md#p40) · [P42](./03-practice.md#p42)
+🎯 **More of this kind:** [A1](./02-solved-numericals.md#a1--recoil) · [A3](./02-solved-numericals.md#a3--positronium) · [A4](./02-solved-numericals.md#a4--muonic-hydrogen) · [A13](./02-solved-numericals.md#a13--heavy-hydrogen) · [P31](./03-practice.md#p31--light-partner) · [P40](./03-practice.md#p40--kick) · [P42](./03-practice.md#p42--heavy-nucleus)
 
 ---
 
@@ -815,7 +815,7 @@ $E=-K$ for every force. Only for $U\propto\frac1r$.
 
 </details>
 
-🎯 **More of this kind:** [A5](./02-solved-numericals.md#a5) · [A6](./02-solved-numericals.md#a6) · [P35](./03-practice.md#p35) · [P43](./03-practice.md#p43)
+🎯 **More of this kind:** [A5](./02-solved-numericals.md#a5--spring-atom) · [A6](./02-solved-numericals.md#a6--logarithm) · [P35](./03-practice.md#p35--constant-force) · [P43](./03-practice.md#p43--spring)
 
 ---
 
@@ -889,7 +889,7 @@ Wien's law for X-rays (poster). They do not come from heat.
 
 </details>
 
-🎯 **More of this kind:** [B14](./02-solved-numericals.md#b14) · [M15](./02-solved-numericals.md#m15) · [A8](./02-solved-numericals.md#a8) · [A12](./02-solved-numericals.md#a12) · [P15](./03-practice.md#p15) · [P27](./03-practice.md#p27) · [P36](./03-practice.md#p36) · [P37](./03-practice.md#p37) · [P38](./03-practice.md#p38)
+🎯 **More of this kind:** [B14](./02-solved-numericals.md#b14--x-ray-tube) · [M15](./02-solved-numericals.md#m15--molybdenum) · [A8](./02-solved-numericals.md#a8--moseley) · [A12](./02-solved-numericals.md#a12--two-voltages) · [P15](./03-practice.md#p15--tube) · [P27](./03-practice.md#p27--copper) · [P36](./03-practice.md#p36--two-metals) · [P37](./03-practice.md#p37--beta-and-alpha) · [P38](./03-practice.md#p38--hard-rays)
 
 ---
 
@@ -958,7 +958,7 @@ Taking the field of a long wire $\frac{\mu_0i}{2\pi r}$.
 
 </details>
 
-🎯 **More of this kind:** [A9](./02-solved-numericals.md#a9) · [A10](./02-solved-numericals.md#a10) · [P32](./03-practice.md#p32) · [P33](./03-practice.md#p33) · [P34](./03-practice.md#p34)
+🎯 **More of this kind:** [A9](./02-solved-numericals.md#a9--magnetic-field-inside) · [A10](./02-solved-numericals.md#a10--magnetic-moment) · [P32](./03-practice.md#p32--ring-current) · [P33](./03-practice.md#p33--field-ratio) · [P34](./03-practice.md#p34--two-magnetons)
 
 ---
 

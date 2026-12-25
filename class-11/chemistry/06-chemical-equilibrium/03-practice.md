@@ -1119,7 +1119,7 @@ From $1$ mol: $0.5$, $0.25$, $0.75$ mol. Total $1.5$.
 | | | | | |
 
 > [!TIP]
-> Any problem you got wrong, copy into **[⭐ JEE Questions by Me](./02-solved-numericals.md#jee-questions-by-me)**
+> Any problem you got wrong, copy into **[⭐ JEE Questions by Me](./02-solved-numericals.md#-jee-questions-by-me)**
 > and I'll write out the full strategy + solution so you master that exact type.
 
 ---

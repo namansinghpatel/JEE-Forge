@@ -92,7 +92,7 @@ $n=1$: $a_1=a$. Correct.
 
 </details>
 
-🎯 **More of this kind:** [B1](./02-solved-numericals.md#b1) · [B2](./02-solved-numericals.md#b2) · [P1](./03-practice.md#p1) · [P2](./03-practice.md#p2) · [P16](./03-practice.md#p16) · [M1](./02-solved-numericals.md#m1) · [M15](./02-solved-numericals.md#m15)
+🎯 **More of this kind:** [B1](./02-solved-numericals.md#b1--nth-term-of-an-ap) · [B2](./02-solved-numericals.md#b2--which-term) · [P1](./03-practice.md#p1--term) · [P2](./03-practice.md#p2--falling-ap) · [P16](./03-practice.md#p16--three-digit-numbers) · [M1](./02-solved-numericals.md#m1--two-terms-given) · [M15](./02-solved-numericals.md#m15--common-terms)
 
 ---
 
@@ -165,7 +165,7 @@ Multiplying "number × last term". The mean counts, not the last.
 
 </details>
 
-🎯 **More of this kind:** [B3](./02-solved-numericals.md#b3) · [M2](./02-solved-numericals.md#m2) · [M3](./02-solved-numericals.md#m3) · [M5](./02-solved-numericals.md#m5) · [P3](./03-practice.md#p3) · [P4](./03-practice.md#p4) · [P17](./03-practice.md#p17) · [P27](./03-practice.md#p27) · [P40](./03-practice.md#p40) · [P43](./03-practice.md#p43) · [A1](./02-solved-numericals.md#a1) · [A2](./02-solved-numericals.md#a2)
+🎯 **More of this kind:** [B3](./02-solved-numericals.md#b3--sum-of-an-ap) · [M2](./02-solved-numericals.md#m2--largest-sum) · [M3](./02-solved-numericals.md#m3--equal-sums) · [M5](./02-solved-numericals.md#m5--ratio-of-sums) · [P3](./03-practice.md#p3--first-numbers) · [P4](./03-practice.md#p4--odd-numbers) · [P17](./03-practice.md#p17--two-sums) · [P27](./03-practice.md#p27--savings) · [P40](./03-practice.md#p40--middle-term-of-ap) · [P43](./03-practice.md#p43--integers-left-out) · [A1](./02-solved-numericals.md#a1--sum-of-the-first-terms-equal) · [A2](./02-solved-numericals.md#a2--ratio-of-sums-to-ratio-of-terms)
 
 ---
 
@@ -233,7 +233,7 @@ Using the formula for $a_1$, too. $S_n=n^2+1$: $a_1=2$, but $2\cdot1-1=1$. This 
 
 </details>
 
-🎯 **More of this kind:** [B9](./02-solved-numericals.md#b9) · [B10](./02-solved-numericals.md#b10) · [P12](./03-practice.md#p12) · [P35](./03-practice.md#p35)
+🎯 **More of this kind:** [B9](./02-solved-numericals.md#b9--from-sum-to-term) · [B10](./02-solved-numericals.md#b10--ap-gp-or-neither) · [P12](./03-practice.md#p12--sum-to-term) · [P35](./03-practice.md#p35--which-are-true)
 
 ---
 
@@ -303,7 +303,7 @@ $\mathbf{3,7,11}$ (GP $3,6,12$) or $\mathbf{12,7,2}$ (GP $12,6,3$).
 
 </details>
 
-🎯 **More of this kind:** [B11](./02-solved-numericals.md#b11) · [M4](./02-solved-numericals.md#m4) · [M12](./02-solved-numericals.md#m12) · [P10](./03-practice.md#p10) · [P11](./03-practice.md#p11) · [P25](./03-practice.md#p25) · [P41](./03-practice.md#p41) · [A5](./02-solved-numericals.md#a5)
+🎯 **More of this kind:** [B11](./02-solved-numericals.md#b11--three-terms) · [M4](./02-solved-numericals.md#m4--three-numbers-in-gp) · [M12](./02-solved-numericals.md#m12--ap-between-three-terms) · [P10](./03-practice.md#p10--middle-term) · [P11](./03-practice.md#p11--gp-middle) · [P25](./03-practice.md#p25--product-of-terms) · [P41](./03-practice.md#p41--ap-and-gp-together) · [A5](./02-solved-numericals.md#a5--four-numbers)
 
 ---
 
@@ -376,7 +376,7 @@ $2\cdot3^4$ is not $6^4$. First the power, then times $2$.
 
 </details>
 
-🎯 **More of this kind:** [B4](./02-solved-numericals.md#b4) · [B5](./02-solved-numericals.md#b5) · [M7](./02-solved-numericals.md#m7) · [P5](./03-practice.md#p5) · [P6](./03-practice.md#p6) · [P18](./03-practice.md#p18) · [P19](./03-practice.md#p19) · [P28](./03-practice.md#p28) · [P45](./03-practice.md#p45) · [A12](./02-solved-numericals.md#a12)
+🎯 **More of this kind:** [B4](./02-solved-numericals.md#b4--nth-term-of-a-gp) · [B5](./02-solved-numericals.md#b5--sum-of-a-gp) · [M7](./02-solved-numericals.md#m7--sum-of-nines) · [P5](./03-practice.md#p5--ratio) · [P6](./03-practice.md#p6--small-sum) · [P18](./03-practice.md#p18--sevens) · [P19](./03-practice.md#p19--how-many-terms) · [P28](./03-practice.md#p28--bacteria) · [P45](./03-practice.md#p45--brightness-of-stars) · [A12](./02-solved-numericals.md#a12--sum-of-odd-places)
 
 ---
 
@@ -449,7 +449,7 @@ $\frac12+\frac14+\frac18+\ldots=\frac{1/2}{1/2}=1$. Correct.
 
 </details>
 
-🎯 **More of this kind:** [B6](./02-solved-numericals.md#b6) · [M6](./02-solved-numericals.md#m6) · [M14](./02-solved-numericals.md#m14) · [P7](./03-practice.md#p7) · [P8](./03-practice.md#p8) · [P20](./03-practice.md#p20) · [A14](./02-solved-numericals.md#a14)
+🎯 **More of this kind:** [B6](./02-solved-numericals.md#b6--infinite-gp) · [M6](./02-solved-numericals.md#m6--repeating-decimal) · [M14](./02-solved-numericals.md#m14--bouncing-ball) · [P7](./03-practice.md#p7--infinite) · [P8](./03-practice.md#p8--does-it-have-a-sum) · [P20](./03-practice.md#p20--decimal) · [A14](./02-solved-numericals.md#a14--triangles-in-triangles)
 
 ---
 
@@ -524,7 +524,7 @@ There with $30$, back with $60$ km/h: mean speed $45$? No: HM: $\frac{2\cdot1800
 
 </details>
 
-🎯 **More of this kind:** [B7](./02-solved-numericals.md#b7) · [B8](./02-solved-numericals.md#b8) · [B12](./02-solved-numericals.md#b12) · [B15](./02-solved-numericals.md#b15) · [P9](./03-practice.md#p9) · [P14](./03-practice.md#p14) · [P15](./03-practice.md#p15) · [P21](./03-practice.md#p21) · [P31](./03-practice.md#p31) · [A4](./02-solved-numericals.md#a4) · [A10](./02-solved-numericals.md#a10) · [A15](./02-solved-numericals.md#a15)
+🎯 **More of this kind:** [B7](./02-solved-numericals.md#b7--arithmetic-mean) · [B8](./02-solved-numericals.md#b8--geometric-mean) · [B12](./02-solved-numericals.md#b12--harmonic-progression) · [B15](./02-solved-numericals.md#b15--means-between-two-numbers) · [P9](./03-practice.md#p9--means) · [P14](./03-practice.md#p14--harmonic) · [P15](./03-practice.md#p15--geometric-means) · [P21](./03-practice.md#p21--sum-of-the-means) · [P31](./03-practice.md#p31--ap-from-hp) · [A4](./02-solved-numericals.md#a4--statements-about-means) · [A10](./02-solved-numericals.md#a10--logarithms-in-ap) · [A15](./02-solved-numericals.md#a15--ap-inside-a-condition)
 
 ---
 
@@ -597,7 +597,7 @@ $1+4+9=14=\frac{3\cdot4\cdot7}6$. Correct.
 
 </details>
 
-🎯 **More of this kind:** [B13](./02-solved-numericals.md#b13) · [B14](./02-solved-numericals.md#b14) · [M10](./02-solved-numericals.md#m10) · [P13](./03-practice.md#p13) · [P22](./03-practice.md#p22) · [P29](./03-practice.md#p29) · [P30](./03-practice.md#p30) · [P36](./03-practice.md#p36) · [A8](./02-solved-numericals.md#a8) · [A11](./02-solved-numericals.md#a11) · [A13](./02-solved-numericals.md#a13)
+🎯 **More of this kind:** [B13](./02-solved-numericals.md#b13--sum-of-squares) · [B14](./02-solved-numericals.md#b14--sum-of-cubes) · [M10](./02-solved-numericals.md#m10--sum-of-products) · [P13](./03-practice.md#p13--squares) · [P22](./03-practice.md#p22--odd-squares) · [P29](./03-practice.md#p29--products-in-pairs) · [P30](./03-practice.md#p30--alternating-squares) · [P36](./03-practice.md#p36--matching-sums) · [A8](./02-solved-numericals.md#a8--matching-sums) · [A11](./02-solved-numericals.md#a11--rows-of-odd-numbers) · [A13](./02-solved-numericals.md#a13--square-of-the-sum)
 
 ---
 
@@ -672,7 +672,7 @@ The second is the next first one: $\frac12\left(1-\frac1{n^2+n+1}\right)=\mathbf
 
 </details>
 
-🎯 **More of this kind:** [M9](./02-solved-numericals.md#m9) · [P23](./03-practice.md#p23) · [P24](./03-practice.md#p24) · [P33](./03-practice.md#p33) · [P42](./03-practice.md#p42) · [P44](./03-practice.md#p44) · [A7](./02-solved-numericals.md#a7)
+🎯 **More of this kind:** [M9](./02-solved-numericals.md#m9--telescoping) · [P23](./03-practice.md#p23--telescope-with-gap-three) · [P24](./03-practice.md#p24--roots-telescope) · [P33](./03-practice.md#p33--product-of-three) · [P42](./03-practice.md#p42--factorials) · [P44](./03-practice.md#p44--long-telescope) · [A7](./02-solved-numericals.md#a7--three-in-the-denominator)
 
 ---
 
@@ -740,7 +740,7 @@ Adding $n$ differences instead of $n-1$. Between $n$ posts are $n-1$ gaps.
 
 </details>
 
-🎯 **More of this kind:** [P37](./03-practice.md#p37) · [P38](./03-practice.md#p38) · [A6](./02-solved-numericals.md#a6)
+🎯 **More of this kind:** [P37](./03-practice.md#p37--differences-again) · [P38](./03-practice.md#p38--differences-in-gp) · [A6](./02-solved-numericals.md#a6--method-of-differences)
 
 ---
 
@@ -810,7 +810,7 @@ $S=\mathbf{(n-1)2^{n+1}+2}$. Test $n=2$: $8+2=10=2+8$. Correct.
 
 </details>
 
-🎯 **More of this kind:** [M11](./02-solved-numericals.md#m11) · [P32](./03-practice.md#p32) · [A3](./02-solved-numericals.md#a3)
+🎯 **More of this kind:** [M11](./02-solved-numericals.md#m11--agp) · [P32](./03-practice.md#p32--agp-without-end) · [A3](./02-solved-numericals.md#a3--infinite-agp)
 
 ---
 
@@ -883,7 +883,7 @@ Using it twice with different conditions for equality: $\left(x+\frac1x\right)\l
 
 </details>
 
-🎯 **More of this kind:** [M8](./02-solved-numericals.md#m8) · [M13](./02-solved-numericals.md#m13) · [P26](./03-practice.md#p26) · [P34](./03-practice.md#p34) · [P39](./03-practice.md#p39) · [A9](./02-solved-numericals.md#a9)
+🎯 **More of this kind:** [M8](./02-solved-numericals.md#m8--am-and-gm) · [M13](./02-solved-numericals.md#m13--least-value) · [P26](./03-practice.md#p26--least-sum) · [P34](./03-practice.md#p34--three-variables) · [P39](./03-practice.md#p39--constrained-minimum) · [A9](./02-solved-numericals.md#a9--greatest-product)
 
 ---
 

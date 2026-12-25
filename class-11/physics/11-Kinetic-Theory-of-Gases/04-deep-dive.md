@@ -270,7 +270,7 @@ Jupiter is cold and heavy, with an escape speed near $60$ km/s. It has kept even
 > Astronomers measure the temperature of gas clouds from the speeds of their atoms. Faster atoms make the lines in the light **wider** (Doppler effect).
 
 > [!TIP]
-> Try [A14](./02-solved-numericals.md#a14), [A8](./02-solved-numericals.md#a8) and [P44](./03-practice.md#p44).
+> Try [A14](./02-solved-numericals.md#a14--why-is-there-no-hydrogen-in-our-air), [A8](./02-solved-numericals.md#a8--how-high-for-half-the-pressure) and [P44](./03-practice.md#p44--pressure-inside-the-sun).
 
 </details>
 

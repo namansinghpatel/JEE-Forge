@@ -100,7 +100,7 @@ $25$ groups: $\mathbf{50-50i}$.
 
 </details>
 
-🎯 **More of this kind:** [B1](./02-solved-numericals.md#b1) · [B6](./02-solved-numericals.md#b6) · [M1](./02-solved-numericals.md#m1) · [M2](./02-solved-numericals.md#m2) · [P1](./03-practice.md#p1) · [P10](./03-practice.md#p10) · [A2](./02-solved-numericals.md#a2) · [A14](./02-solved-numericals.md#a14)
+🎯 **More of this kind:** [B1](./02-solved-numericals.md#b1--powers-of-i) · [B6](./02-solved-numericals.md#b6--negative-under-the-root) · [M1](./02-solved-numericals.md#m1--a-large-power) · [M2](./02-solved-numericals.md#m2--smallest-exponent) · [P1](./03-practice.md#p1--two-powers) · [P10](./03-practice.md#p10--two-solutions) · [A2](./02-solved-numericals.md#a2--sum-of-a-power-chain) · [A14](./02-solved-numericals.md#a14--sum-of-a-series-with-i)
 
 ---
 
@@ -169,7 +169,7 @@ The imaginary part of $3-4i$ is $-4$, not $-4i$. It is a real number.
 
 </details>
 
-🎯 **More of this kind:** [B2](./02-solved-numericals.md#b2) · [B3](./02-solved-numericals.md#b3) · [B4](./02-solved-numericals.md#b4) · [M4](./02-solved-numericals.md#m4) · [P2](./03-practice.md#p2) · [P3](./03-practice.md#p3) · [P4](./03-practice.md#p4) · [P6](./03-practice.md#p6) · [P19](./03-practice.md#p19)
+🎯 **More of this kind:** [B2](./02-solved-numericals.md#b2--add-and-multiply) · [B3](./02-solved-numericals.md#b3--divide) · [B4](./02-solved-numericals.md#b4--equal-complex-numbers) · [M4](./02-solved-numericals.md#m4--purely-imaginary) · [P2](./03-practice.md#p2--square-of-a-difference) · [P3](./03-practice.md#p3--reciprocal) · [P4](./03-practice.md#p4--compare-parts) · [P6](./03-practice.md#p6--real-part) · [P19](./03-practice.md#p19--purely-real)
 
 ---
 
@@ -239,7 +239,7 @@ $z=3+4i$: $z\bar z=25=5^2$. Correct.
 
 </details>
 
-🎯 **More of this kind:** [B5](./02-solved-numericals.md#b5) · [M5](./02-solved-numericals.md#m5) · [M6](./02-solved-numericals.md#m6) · [P5](./03-practice.md#p5) · [P9](./03-practice.md#p9) · [P15](./03-practice.md#p15) · [P20](./03-practice.md#p20) · [A4](./02-solved-numericals.md#a4) · [A13](./02-solved-numericals.md#a13) · [P34](./03-practice.md#p34)
+🎯 **More of this kind:** [B5](./02-solved-numericals.md#b5--modulus-and-conjugate) · [M5](./02-solved-numericals.md#m5--equation-with-conjugate) · [M6](./02-solved-numericals.md#m6--modulus-of-a-long-fraction) · [P5](./03-practice.md#p5--modulus) · [P9](./03-practice.md#p9--conjugate-of-a-product) · [P15](./03-practice.md#p15--real-sum) · [P20](./03-practice.md#p20--conjugate-equation) · [A4](./02-solved-numericals.md#a4--statements-about-modulus-one) · [A13](./02-solved-numericals.md#a13--real-or-not) · [P34](./03-practice.md#p34--which-are-true)
 
 ---
 
@@ -307,7 +307,7 @@ $z=3$, $w=4i$: $|z-w|=5$: the triangle $3$, $4$, $5$. $25+25=2(9+16)$. Correct.
 
 </details>
 
-🎯 **More of this kind:** [B13](./02-solved-numericals.md#b13) · [P44](./03-practice.md#p44)
+🎯 **More of this kind:** [B13](./02-solved-numericals.md#b13--distance) · [P44](./03-practice.md#p44--sum-of-squares)
 
 ---
 
@@ -377,7 +377,7 @@ Modulus $\mathbf{2\cos\frac\theta2}$, argument $\mathbf{\frac\theta2}$.
 
 </details>
 
-🎯 **More of this kind:** [B7](./02-solved-numericals.md#b7) · [B8](./02-solved-numericals.md#b8) · [B9](./02-solved-numericals.md#b9) · [P7](./03-practice.md#p7) · [P8](./03-practice.md#p8)
+🎯 **More of this kind:** [B7](./02-solved-numericals.md#b7--four-arguments) · [B8](./02-solved-numericals.md#b8--polar-form) · [B9](./02-solved-numericals.md#b9--back-from-polar-form) · [P7](./03-practice.md#p7--argument-on-the-axis) · [P8](./03-practice.md#p8--second-quadrant)
 
 ---
 
@@ -452,7 +452,7 @@ Times $z_2^2$: $z_3^2-z_2z_3+z_2^2=0$. That is it.
 
 </details>
 
-🎯 **More of this kind:** [B10](./02-solved-numericals.md#b10) · [M7](./02-solved-numericals.md#m7) · [M15](./02-solved-numericals.md#m15) · [P29](./03-practice.md#p29) · [P37](./03-practice.md#p37) · [P41](./03-practice.md#p41) · [P45](./03-practice.md#p45) · [A1](./02-solved-numericals.md#a1) · [A12](./02-solved-numericals.md#a12)
+🎯 **More of this kind:** [B10](./02-solved-numericals.md#b10--product-in-polar-form) · [M7](./02-solved-numericals.md#m7--argument-of-a-quotient) · [M15](./02-solved-numericals.md#m15--a-rotation) · [P29](./03-practice.md#p29--turn-by-sixty) · [P37](./03-practice.md#p37--third-corner) · [P41](./03-practice.md#p41--area) · [P45](./03-practice.md#p45--radio-waves) · [A1](./02-solved-numericals.md#a1--equilateral-triangle) · [A12](./02-solved-numericals.md#a12--square-on-a-side)
 
 ---
 
@@ -521,7 +521,7 @@ Using it for $\sin\theta+i\cos\theta$. This is **not** the polar form. First wri
 
 </details>
 
-🎯 **More of this kind:** [B15](./02-solved-numericals.md#b15) · [M13](./02-solved-numericals.md#m13) · [P14](./03-practice.md#p14) · [P16](./03-practice.md#p16) · [P21](./03-practice.md#p21) · [P27](./03-practice.md#p27) · [P28](./03-practice.md#p28) · [P35](./03-practice.md#p35)
+🎯 **More of this kind:** [B15](./02-solved-numericals.md#b15--de-moivre) · [M13](./02-solved-numericals.md#m13--triple-angle) · [P14](./03-practice.md#p14--power-by-angle) · [P16](./03-practice.md#p16--eighth-power) · [P21](./03-practice.md#p21--argument-of-a-power) · [P27](./03-practice.md#p27--sine-of-three-angles) · [P28](./03-practice.md#p28--sixth-power) · [P35](./03-practice.md#p35--matching-values)
 
 ---
 
@@ -592,7 +592,7 @@ Giving all four sign combinations. $(2-i)^2=3-4i$ is something else.
 
 </details>
 
-🎯 **More of this kind:** [M3](./02-solved-numericals.md#m3) · [P17](./03-practice.md#p17) · [P18](./03-practice.md#p18)
+🎯 **More of this kind:** [M3](./02-solved-numericals.md#m3--square-root) · [P17](./03-practice.md#p17--square-root-again) · [P18](./03-practice.md#p18--square-roots-of-i)
 
 ---
 
@@ -661,7 +661,7 @@ Using the pair rule for $z^2=i$. The roots are $\pm\frac{1+i}{\sqrt2}$: opposite
 
 </details>
 
-🎯 **More of this kind:** [B11](./02-solved-numericals.md#b11) · [M12](./02-solved-numericals.md#m12) · [P11](./03-practice.md#p11) · [P26](./03-practice.md#p26) · [P38](./03-practice.md#p38)
+🎯 **More of this kind:** [B11](./02-solved-numericals.md#b11--a-quadratic-without-real-roots) · [M12](./02-solved-numericals.md#m12--one-complex-root-is-given) · [P11](./03-practice.md#p11--complete-the-square) · [P26](./03-practice.md#p26--given-root) · [P38](./03-practice.md#p38--real-coefficients)
 
 ---
 
@@ -732,7 +732,7 @@ The last two together are $a^2+b^2+c^2-ab-bc-ca$. So $0$ if $a+b+c=0$ **or** $a=
 
 </details>
 
-🎯 **More of this kind:** [B12](./02-solved-numericals.md#b12) · [M8](./02-solved-numericals.md#m8) · [P12](./03-practice.md#p12) · [P22](./03-practice.md#p22) · [A6](./02-solved-numericals.md#a6)
+🎯 **More of this kind:** [B12](./02-solved-numericals.md#b12--powers-of-omega) · [M8](./02-solved-numericals.md#m8--omega-in-brackets) · [P12](./03-practice.md#p12--omega-once) · [P22](./03-practice.md#p22--omega-fraction) · [A6](./02-solved-numericals.md#a6--cubic-with-omega)
 
 ---
 
@@ -804,7 +804,7 @@ Forgetting roots: "$z^3=8i$ gives $z=-2i$". True, but there are two more, turned
 
 </details>
 
-🎯 **More of this kind:** [M14](./02-solved-numericals.md#m14) · [P24](./03-practice.md#p24) · [P31](./03-practice.md#p31) · [P39](./03-practice.md#p39) · [P40](./03-practice.md#p40) · [P42](./03-practice.md#p42) · [A11](./02-solved-numericals.md#a11)
+🎯 **More of this kind:** [M14](./02-solved-numericals.md#m14--fourth-roots) · [P24](./03-practice.md#p24--cube-roots) · [P31](./03-practice.md#p31--sum-of-roots-of-unity) · [P39](./03-practice.md#p39--cosines-in-a-row) · [P40](./03-practice.md#p40--how-many-solutions) · [P42](./03-practice.md#p42--product-over-roots) · [A11](./02-solved-numericals.md#a11--trigonometric-sum)
 
 ---
 
@@ -879,7 +879,7 @@ Taking the **whole** circle for $\arg\frac{z-a}{z-b}=\frac\pi2$. On the other ha
 
 </details>
 
-🎯 **More of this kind:** [B14](./02-solved-numericals.md#b14) · [M9](./02-solved-numericals.md#m9) · [M10](./02-solved-numericals.md#m10) · [P13](./03-practice.md#p13) · [P23](./03-practice.md#p23) · [P30](./03-practice.md#p30) · [P36](./03-practice.md#p36) · [P43](./03-practice.md#p43) · [A5](./02-solved-numericals.md#a5) · [A7](./02-solved-numericals.md#a7) · [A8](./02-solved-numericals.md#a8)
+🎯 **More of this kind:** [B14](./02-solved-numericals.md#b14--which-curve) · [M9](./02-solved-numericals.md#m9--equal-distances) · [M10](./02-solved-numericals.md#m10--apollonius) · [P13](./03-practice.md#p13--a-circle) · [P23](./03-practice.md#p23--bisector) · [P30](./03-practice.md#p30--modulus-and-value) · [P36](./03-practice.md#p36--half-circle) · [P43](./03-practice.md#p43--ratio-of-distances) · [A5](./02-solved-numericals.md#a5--angle-condition) · [A7](./02-solved-numericals.md#a7--matching-curves) · [A8](./02-solved-numericals.md#a8--two-conditions)
 
 ---
 
@@ -954,7 +954,7 @@ $\sin\beta=\frac35$: the tangent leans by $\beta$ from the axis $90°$: $\mathbf
 
 </details>
 
-🎯 **More of this kind:** [M11](./02-solved-numericals.md#m11) · [P25](./03-practice.md#p25) · [P32](./03-practice.md#p32) · [P33](./03-practice.md#p33) · [A3](./02-solved-numericals.md#a3) · [A9](./02-solved-numericals.md#a9) · [A10](./02-solved-numericals.md#a10) · [A15](./02-solved-numericals.md#a15)
+🎯 **More of this kind:** [M11](./02-solved-numericals.md#m11--largest-and-smallest-distance) · [P25](./03-practice.md#p25--nearest-and-farthest) · [P32](./03-practice.md#p32--least-value) · [P33](./03-practice.md#p33--greatest-modulus) · [A3](./02-solved-numericals.md#a3--greatest-modulus) · [A9](./02-solved-numericals.md#a9--an-equation-with-modulus) · [A10](./02-solved-numericals.md#a10--the-nearest-point) · [A15](./02-solved-numericals.md#a15--smallest-argument)
 
 ---
 

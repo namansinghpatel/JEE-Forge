@@ -98,7 +98,7 @@ Putting a sign on the unknown. Only the known numbers get signs; the answer tell
 
 </details>
 
-🎯 **More of this kind:** [B1](./02-solved-numericals.md#b1) · [B2](./02-solved-numericals.md#b2) · [B3](./02-solved-numericals.md#b3) · [M1](./02-solved-numericals.md#m1) · [P1](./03-practice.md#p1) · [P2](./03-practice.md#p2) · [P3](./03-practice.md#p3) · [P16](./03-practice.md#p16) · [P17](./03-practice.md#p17)
+🎯 **More of this kind:** [B1](./02-solved-numericals.md#b1--two-plane-mirrors) · [B2](./02-solved-numericals.md#b2--concave-mirror) · [B3](./02-solved-numericals.md#b3--convex-mirror) · [M1](./02-solved-numericals.md#m1--three-times-as-large) · [P1](./03-practice.md#p1--turn-the-mirror) · [P2](./03-practice.md#p2--your-mirror) · [P3](./03-practice.md#p3--at-c) · [P16](./03-practice.md#p16--size-of-the-image) · [P17](./03-practice.md#p17--driving-mirror)
 
 ---
 
@@ -171,7 +171,7 @@ $n_1=n_2$: $r=i$: no bending. Correct.
 
 </details>
 
-🎯 **More of this kind:** [B4](./02-solved-numericals.md#b4) · [M2](./02-solved-numericals.md#m2) · [P18](./03-practice.md#p18) · [P4](./03-practice.md#p4)
+🎯 **More of this kind:** [B4](./02-solved-numericals.md#b4--bend) · [M2](./02-solved-numericals.md#m2--through-a-slab) · [P18](./03-practice.md#p18--total-bending) · [P4](./03-practice.md#p4--speed)
 
 ---
 
@@ -241,7 +241,7 @@ $h'=\frac hn$ also for the bird seen by the fish.
 
 </details>
 
-🎯 **More of this kind:** [A13](./02-solved-numericals.md#a13) · [B5](./02-solved-numericals.md#b5) · [M15](./02-solved-numericals.md#m15) · [P19](./03-practice.md#p19) · [P5](./03-practice.md#p5)
+🎯 **More of this kind:** [A13](./02-solved-numericals.md#a13--bird-and-fish) · [B5](./02-solved-numericals.md#b5--coin-in-water) · [M15](./02-solved-numericals.md#m15--lifted) · [P19](./03-practice.md#p19--rate) · [P5](./03-practice.md#p5--two-liquids)
 
 ---
 
@@ -319,7 +319,7 @@ Water: $\sin C=\frac34$: $48.6^\circ$. Correct.
 
 </details>
 
-🎯 **More of this kind:** [B6](./02-solved-numericals.md#b6) · [M13](./02-solved-numericals.md#m13) · [M3](./02-solved-numericals.md#m3) · [M4](./02-solved-numericals.md#m4) · [P20](./03-practice.md#p20) · [P21](./03-practice.md#p21) · [P6](./03-practice.md#p6)
+🎯 **More of this kind:** [B6](./02-solved-numericals.md#b6--critical-angle) · [M13](./02-solved-numericals.md#m13--prism-as-mirror) · [M3](./02-solved-numericals.md#m3--circle-of-light) · [M4](./02-solved-numericals.md#m4--fibre) · [P20](./03-practice.md#p20--from-the-bottom) · [P21](./03-practice.md#p21--critical-and-speed) · [P6](./03-practice.md#p6--diamond)
 
 ---
 
@@ -388,7 +388,7 @@ Object in the centre of a glass ball: $u=-R$, $R\to-R$: $\frac1v=-\frac{1.5}R+\f
 
 </details>
 
-🎯 **More of this kind:** [A14](./02-solved-numericals.md#a14) · [B7](./02-solved-numericals.md#b7) · [M11](./02-solved-numericals.md#m11) · [M12](./02-solved-numericals.md#m12) · [P22](./03-practice.md#p22)
+🎯 **More of this kind:** [A14](./02-solved-numericals.md#a14--straight-back) · [B7](./02-solved-numericals.md#b7--one-surface) · [M11](./02-solved-numericals.md#m11--crystal-ball) · [M12](./02-solved-numericals.md#m12--bubble) · [P22](./03-practice.md#p22--flat-and-curved)
 
 ---
 
@@ -462,7 +462,7 @@ $u=-2f$: $\frac1v=\frac1f-\frac1{2f}=\frac1{2f}$: $v=2f$, $m=-1$. Correct.
 
 </details>
 
-🎯 **More of this kind:** [B11](./02-solved-numericals.md#b11) · [B8](./02-solved-numericals.md#b8) · [B9](./02-solved-numericals.md#b9) · [M14](./02-solved-numericals.md#m14) · [P23](./03-practice.md#p23) · [P24](./03-practice.md#p24) · [P7](./03-practice.md#p7) · [P8](./03-practice.md#p8) · [P9](./03-practice.md#p9)
+🎯 **More of this kind:** [B11](./02-solved-numericals.md#b11--concave-lens) · [B8](./02-solved-numericals.md#b8--lens-maker) · [B9](./02-solved-numericals.md#b9--convex-lens) · [M14](./02-solved-numericals.md#m14--picture-of-the-sun) · [P23](./03-practice.md#p23--virtual-object) · [P24](./03-practice.md#p24--half-as-large) · [P7](./03-practice.md#p7--equal-size) · [P8](./03-practice.md#p8--covered) · [P9](./03-practice.md#p9--plano-convex)
 
 ---
 
@@ -532,7 +532,7 @@ $f=f_1+f_2$.
 
 </details>
 
-🎯 **More of this kind:** [B10](./02-solved-numericals.md#b10) · [M5](./02-solved-numericals.md#m5) · [M6](./02-solved-numericals.md#m6) · [P10](./03-practice.md#p10) · [P25](./03-practice.md#p25)
+🎯 **More of this kind:** [B10](./02-solved-numericals.md#b10--powers) · [M5](./02-solved-numericals.md#m5--under-water) · [M6](./02-solved-numericals.md#m6--three-lenses) · [P10](./03-practice.md#p10--opticians) · [P25](./03-practice.md#p25--apart)
 
 ---
 
@@ -606,7 +606,7 @@ Using $\delta=(n-1)A$ for $A=60^\circ$.
 
 </details>
 
-🎯 **More of this kind:** [A11](./02-solved-numericals.md#a11) · [A4](./02-solved-numericals.md#a4) · [B12](./02-solved-numericals.md#b12) · [M7](./02-solved-numericals.md#m7) · [P11](./03-practice.md#p11) · [P26](./03-practice.md#p26) · [P41](./03-practice.md#p41) · [P42](./03-practice.md#p42)
+🎯 **More of this kind:** [A11](./02-solved-numericals.md#a11--at-the-smallest-deviation) · [A4](./02-solved-numericals.md#a4--no-way-out) · [B12](./02-solved-numericals.md#b12--prism) · [M7](./02-solved-numericals.md#m7--smallest-deviation) · [P11](./03-practice.md#p11--sum) · [P26](./03-practice.md#p26--e-from-i) · [P41](./03-practice.md#p41--grazing) · [P42](./03-practice.md#p42--right-angled-prism)
 
 ---
 
@@ -676,7 +676,7 @@ $\omega=\frac{\mu_v-\mu_r}{\mu_r}$ (coaching notes). Below stands $\mu_y-1$.
 
 </details>
 
-🎯 **More of this kind:** [A7](./02-solved-numericals.md#a7) · [A8](./02-solved-numericals.md#a8) · [B13](./02-solved-numericals.md#b13) · [P12](./03-practice.md#p12) · [P13](./03-practice.md#p13) · [P27](./03-practice.md#p27) · [P43](./03-practice.md#p43) · [P44](./03-practice.md#p44) · [P45](./03-practice.md#p45)
+🎯 **More of this kind:** [A7](./02-solved-numericals.md#a7--no-colour-error) · [A8](./02-solved-numericals.md#a8--bent-but-white) · [B13](./02-solved-numericals.md#b13--thin-prism) · [P12](./03-practice.md#p12--which-colour) · [P13](./03-practice.md#p13--blue-sky) · [P27](./03-practice.md#p27--dispersive-power) · [P43](./03-practice.md#p43--colours-only) · [P44](./03-practice.md#p44--colour-error) · [P45](./03-practice.md#p45--two-lenses-of-one-glass)
 
 ---
 
@@ -745,7 +745,7 @@ Magnifying power = size of the image. It is the ratio of **angles**.
 
 </details>
 
-🎯 **More of this kind:** [B14](./02-solved-numericals.md#b14) · [M10](./02-solved-numericals.md#m10) · [M8](./02-solved-numericals.md#m8) · [P14](./03-practice.md#p14) · [P28](./03-practice.md#p28) · [P29](./03-practice.md#p29)
+🎯 **More of this kind:** [B14](./02-solved-numericals.md#b14--magnifier) · [M10](./02-solved-numericals.md#m10--glasses) · [M8](./02-solved-numericals.md#m8--microscope) · [P14](./03-practice.md#p14--jeweller) · [P28](./03-practice.md#p28--reading-glasses) · [P29](./03-practice.md#p29--rough-formula)
 
 ---
 
@@ -819,7 +819,7 @@ Turn it round: $M=\frac{f_e}{f_o}$: everything looks small. Correct (try it).
 
 </details>
 
-🎯 **More of this kind:** [B15](./02-solved-numericals.md#b15) · [M9](./02-solved-numericals.md#m9) · [P15](./03-practice.md#p15) · [P30](./03-practice.md#p30)
+🎯 **More of this kind:** [B15](./02-solved-numericals.md#b15--telescope) · [M9](./02-solved-numericals.md#m9--telescope-at-the-near-point) · [P15](./03-practice.md#p15--large-objective) · [P30](./03-practice.md#p30--moon)
 
 ---
 
@@ -888,7 +888,7 @@ Counting the lens once. The light passes it **twice**.
 
 </details>
 
-🎯 **More of this kind:** [A1](./02-solved-numericals.md#a1) · [A10](./02-solved-numericals.md#a10) · [A12](./02-solved-numericals.md#a12) · [A15](./02-solved-numericals.md#a15) · [A3](./02-solved-numericals.md#a3) · [P31](./03-practice.md#p31) · [P32](./03-practice.md#p32) · [P33](./03-practice.md#p33) · [P34](./03-practice.md#p34)
+🎯 **More of this kind:** [A1](./02-solved-numericals.md#a1--silvered) · [A10](./02-solved-numericals.md#a10--air-here-water-there) · [A12](./02-solved-numericals.md#a12--back-to-itself) · [A15](./02-solved-numericals.md#a15--water-in-the-mirror) · [A3](./02-solved-numericals.md#a3--saw) · [P31](./03-practice.md#p31--same-as-liquid) · [P32](./03-practice.md#p32--mirror-in-water) · [P33](./03-practice.md#p33--silver-behind) · [P34](./03-practice.md#p34--drop)
 
 ---
 
@@ -962,7 +962,7 @@ Image speed $=m\thinspace v$ along the axis. That is only for motion **across** 
 
 </details>
 
-🎯 **More of this kind:** [A2](./02-solved-numericals.md#a2) · [A5](./02-solved-numericals.md#a5) · [A6](./02-solved-numericals.md#a6) · [A9](./02-solved-numericals.md#a9) · [P35](./03-practice.md#p35) · [P36](./03-practice.md#p36) · [P37](./03-practice.md#p37) · [P38](./03-practice.md#p38) · [P39](./03-practice.md#p39) · [P40](./03-practice.md#p40)
+🎯 **More of this kind:** [A2](./02-solved-numericals.md#a2--two-sharp-pictures) · [A5](./02-solved-numericals.md#a5--fast-image) · [A6](./02-solved-numericals.md#a6--from-the-focal-points) · [A9](./02-solved-numericals.md#a9--turning-back) · [P35](./03-practice.md#p35--moving-lens) · [P36](./03-practice.md#p36--up-and-down) · [P37](./03-practice.md#p37--smallest-distance) · [P38](./03-practice.md#p38--once-only) · [P39](./03-practice.md#p39--star-at-the-horizon) · [P40](./03-practice.md#p40--mirage)
 
 ---
 

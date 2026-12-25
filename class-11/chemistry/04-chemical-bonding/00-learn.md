@@ -101,7 +101,7 @@ Deeper valley: stronger bond, harder to break. N≡N has $945$ kJ/mol. That is w
 
 </details>
 
-🎯 **More of this kind:** [B1](./02-solved-numericals.md#b1) · [B9](./02-solved-numericals.md#b9) · [P6](./03-practice.md#p6)
+🎯 **More of this kind:** [B1](./02-solved-numericals.md#b1--kinds-of-bonds) · [B9](./02-solved-numericals.md#b9--length-and-strength) · [P6](./03-practice.md#p6--ethyne-and-benzene)
 
 ---
 
@@ -177,7 +177,7 @@ And why not $\mathrm{Mg^{3+}}$? The third electron comes from an inner shell and
 
 </details>
 
-🎯 **More of this kind:** [B13](./02-solved-numericals.md#b13) · [P9](./03-practice.md#p9) · [P27](./03-practice.md#p27) · [P37](./03-practice.md#p37) · [A9](./02-solved-numericals.md#a9)
+🎯 **More of this kind:** [B13](./02-solved-numericals.md#b13--lattice-enthalpy) · [P9](./03-practice.md#p9--stronger-lattice) · [P27](./03-practice.md#p27--sodium-halides) · [P37](./03-practice.md#p37--lattice-of-sodium-fluoride) · [A9](./02-solved-numericals.md#a9--from-salt-to-magnesia)
 
 ---
 
@@ -254,7 +254,7 @@ Both have the same size of charges. But in the first the minus sits on O, the mo
 
 </details>
 
-🎯 **More of this kind:** [B2](./02-solved-numericals.md#b2) · [B3](./02-solved-numericals.md#b3) · [M2](./02-solved-numericals.md#m2) · [P2](./03-practice.md#p2) · [P4](./03-practice.md#p4) · [P17](./03-practice.md#p17)
+🎯 **More of this kind:** [B2](./02-solved-numericals.md#b2--counting-outer-electrons) · [B3](./02-solved-numericals.md#b3--formal-charges-in-ozone) · [M2](./02-solved-numericals.md#m2--the-best-structure) · [P2](./03-practice.md#p2--charge-on-sulphur) · [P4](./03-practice.md#p4--lone-pairs-in-the-middle) · [P17](./03-practice.md#p17--cyanate)
 
 ---
 
@@ -327,7 +327,7 @@ Higher bond order, shorter bond: C–O in $\mathrm{CO_2}$ (order $2$) $116$ pm, 
 
 </details>
 
-🎯 **More of this kind:** [M10](./02-solved-numericals.md#m10) · [P24](./03-practice.md#p24)
+🎯 **More of this kind:** [M10](./02-solved-numericals.md#m10--shared-double-bond) · [P24](./03-practice.md#p24--equal-bonds)
 
 ---
 
@@ -406,7 +406,7 @@ The axial pairs are pushed more: the **axial** bonds are longer ($214$ against $
 
 </details>
 
-🎯 **More of this kind:** [B5](./02-solved-numericals.md#b5) · [P16](./03-practice.md#p16) · [M5](./02-solved-numericals.md#m5)
+🎯 **More of this kind:** [B5](./02-solved-numericals.md#b5--three-shapes) · [P16](./03-practice.md#p16--more-shapes) · [M5](./02-solved-numericals.md#m5--losing-an-electron)
 
 ---
 
@@ -494,7 +494,7 @@ One lone–lone contact at $90^\circ$ is the worst: the second is out. Then $4$ 
 
 </details>
 
-🎯 **More of this kind:** [M1](./02-solved-numericals.md#m1) · [M3](./02-solved-numericals.md#m3) · [M4](./02-solved-numericals.md#m4) · [P20](./03-practice.md#p20) · [A5](./02-solved-numericals.md#a5) · [A13](./02-solved-numericals.md#a13) · [A14](./02-solved-numericals.md#a14)
+🎯 **More of this kind:** [M1](./02-solved-numericals.md#m1--three-fluorides) · [M3](./02-solved-numericals.md#m3--five-molecules-five-angles) · [M4](./02-solved-numericals.md#m4--ammonia-and-its-relatives) · [P20](./03-practice.md#p20--four-look-alikes) · [A5](./02-solved-numericals.md#a5--matching-shapes-with-lone-pairs) · [A13](./02-solved-numericals.md#a13--counting-right-angles) · [A14](./02-solved-numericals.md#a14--which-molecules-are-flat)
 
 ---
 
@@ -576,7 +576,7 @@ Each $\mathrm{CH_2}$ lies at right angles to its own $\pi$ bond. So the two $\ma
 
 </details>
 
-🎯 **More of this kind:** [B7](./02-solved-numericals.md#b7) · [P6](./03-practice.md#p6) · [P25](./03-practice.md#p25)
+🎯 **More of this kind:** [B7](./02-solved-numericals.md#b7--sigma-and-pi) · [P6](./03-practice.md#p6--ethyne-and-benzene) · [P25](./03-practice.md#p25--propyne)
 
 ---
 
@@ -660,7 +660,7 @@ The $sp$ carbon also pulls the electron pair harder. So the H loses its electron
 
 </details>
 
-🎯 **More of this kind:** [B6](./02-solved-numericals.md#b6) · [M11](./02-solved-numericals.md#m11) · [M12](./02-solved-numericals.md#m12) · [P18](./03-practice.md#p18) · [P19](./03-practice.md#p19)
+🎯 **More of this kind:** [B6](./02-solved-numericals.md#b6--hybridisation-of-carbon) · [M11](./02-solved-numericals.md#m11--finding-hybridisation-fast) · [M12](./02-solved-numericals.md#m12--a-longer-molecule) · [P18](./03-practice.md#p18--one-electron-makes-the-difference) · [P19](./03-practice.md#p19--three-light-molecules)
 
 ---
 
@@ -741,7 +741,7 @@ $\dfrac{1.03}{6.1}=\mathbf{17\%}$ ionic. "Covalent" and "ionic" are the two ends
 
 </details>
 
-🎯 **More of this kind:** [B10](./02-solved-numericals.md#b10) · [M7](./02-solved-numericals.md#m7) · [M8](./02-solved-numericals.md#m8) · [M13](./02-solved-numericals.md#m13) · [P8](./03-practice.md#p8) · [P21](./03-practice.md#p21) · [P45](./03-practice.md#p45) · [A2](./02-solved-numericals.md#a2)
+🎯 **More of this kind:** [B10](./02-solved-numericals.md#b10--polar-or-not) · [M7](./02-solved-numericals.md#m7--why-is-ammonia-more-polar) · [M8](./02-solved-numericals.md#m8--adding-two-arrows) · [M13](./02-solved-numericals.md#m13--three-dichlorobenzenes) · [P8](./03-practice.md#p8--find-the-polar-ones) · [P21](./03-practice.md#p21--water-and-hydrogen-sulphide) · [P45](./03-practice.md#p45--a-polar-element) · [A2](./02-solved-numericals.md#a2--angle-from-the-dipole-moment)
 
 ---
 
@@ -823,7 +823,7 @@ NO gladly loses the single **antibonding** electron: the bond gets stronger.
 
 </details>
 
-🎯 **More of this kind:** [B8](./02-solved-numericals.md#b8) · [M5](./02-solved-numericals.md#m5) · [P7](./03-practice.md#p7) · [P12](./03-practice.md#p12) · [P30](./03-practice.md#p30) · [P34](./03-practice.md#p34) · [A4](./02-solved-numericals.md#a4) · [A11](./02-solved-numericals.md#a11)
+🎯 **More of this kind:** [B8](./02-solved-numericals.md#b8--oxygen-is-attracted-by-a-magnet) · [M5](./02-solved-numericals.md#m5--losing-an-electron) · [P7](./03-practice.md#p7--the-simplest-molecules) · [P12](./03-practice.md#p12--not-attracted) · [P30](./03-practice.md#p30--antibonding-electrons) · [P34](./03-practice.md#p34--matching-bond-orders) · [A4](./02-solved-numericals.md#a4--molecular-orbital-statements) · [A11](./02-solved-numericals.md#a11--easier-or-harder-to-ionise)
 
 ---
 
@@ -901,7 +901,7 @@ $\dfrac{51}2\approx\mathbf{25}$ **kJ/mol**. The trap is to divide by four.
 
 </details>
 
-🎯 **More of this kind:** [B12](./02-solved-numericals.md#b12) · [M6](./02-solved-numericals.md#m6) · [M9](./02-solved-numericals.md#m9) · [P10](./03-practice.md#p10) · [P14](./03-practice.md#p14) · [P26](./03-practice.md#p26) · [A10](./02-solved-numericals.md#a10)
+🎯 **More of this kind:** [B12](./02-solved-numericals.md#b12--hydrogen-bonds) · [M6](./02-solved-numericals.md#m6--the-oxygen-family) · [M9](./02-solved-numericals.md#m9--two-nitrophenols) · [P10](./03-practice.md#p10--inside-or-outside) · [P14](./03-practice.md#p14--floating-ice) · [P26](./03-practice.md#p26--water-beats-hydrogen-fluoride) · [A10](./02-solved-numericals.md#a10--how-strong-is-a-hydrogen-bond-in-ice)
 
 ---
 
@@ -979,7 +979,7 @@ Water must pay the lattice enthalpy: it is largest for the two smallest ions. **
 
 </details>
 
-🎯 **More of this kind:** [B14](./02-solved-numericals.md#b14) · [M15](./02-solved-numericals.md#m15) · [P15](./03-practice.md#p15) · [P39](./03-practice.md#p39) · [P41](./03-practice.md#p41) · [A1](./02-solved-numericals.md#a1)
+🎯 **More of this kind:** [B14](./02-solved-numericals.md#b14--which-is-more-covalent) · [M15](./02-solved-numericals.md#m15--melting-points-and-fajans) · [P15](./03-practice.md#p15--growing-covalent-character) · [P39](./03-practice.md#p39--lithium-fluoride) · [P41](./03-practice.md#p41--aluminium-chloride-vapour) · [A1](./02-solved-numericals.md#a1--two-ways-to-the-ionic-character)
 
 ---
 
@@ -1058,7 +1058,7 @@ The whole $s$ part of all four orbitals is $1$. Two bonds take $0.4$, so each lo
 
 </details>
 
-🎯 **More of this kind:** [M14](./02-solved-numericals.md#m14) · [A3](./02-solved-numericals.md#a3) · [A6](./02-solved-numericals.md#a6) · [A12](./02-solved-numericals.md#a12) · [A15](./02-solved-numericals.md#a15) · [P35](./03-practice.md#p35) · [P42](./03-practice.md#p42)
+🎯 **More of this kind:** [M14](./02-solved-numericals.md#m14--five-chlorines) · [A3](./02-solved-numericals.md#a3--how-much-s-is-in-the-bond) · [A6](./02-solved-numericals.md#a6--flat-or-pyramid) · [A12](./02-solved-numericals.md#a12--xenon-and-oxygen) · [A15](./02-solved-numericals.md#a15--where-does-fluorine-sit) · [P35](./03-practice.md#p35--a-rare-shape) · [P42](./03-practice.md#p42--bents-rule)
 
 ---
 

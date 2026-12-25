@@ -93,7 +93,7 @@ $\theta=0$: $BA$, all. $\theta=90°$: $0$. Correct.
 
 </details>
 
-🎯 **More of this kind:** [B1](./02-solved-numericals.md#b1) · [P1](./03-practice.md#p1) · [P2](./03-practice.md#p2)
+🎯 **More of this kind:** [B1](./02-solved-numericals.md#b1--flux) · [P1](./03-practice.md#p1--flux-zero) · [P2](./03-practice.md#p2--weber)
 
 ---
 
@@ -162,7 +162,7 @@ $\mathrm{\frac{T\thinspace m^2}s=\frac{N}{A\thinspace m}\cdot\frac{m^2}s=\frac J
 
 </details>
 
-🎯 **More of this kind:** [B2](./02-solved-numericals.md#b2) · [B3](./02-solved-numericals.md#b3) · [B15](./02-solved-numericals.md#b15) · [M3](./02-solved-numericals.md#m3) · [M12](./02-solved-numericals.md#m12) · [P3](./03-practice.md#p3) · [P13](./03-practice.md#p13) · [P16](./03-practice.md#p16) · [P17](./03-practice.md#p17) · [P21](./03-practice.md#p21)
+🎯 **More of this kind:** [B2](./02-solved-numericals.md#b2--growing-field) · [B3](./02-solved-numericals.md#b3--flux-as-a-function) · [B15](./02-solved-numericals.md#b15--charge) · [M3](./02-solved-numericals.md#m3--turned-over) · [M12](./02-solved-numericals.md#m12--read-the-graph) · [P3](./03-practice.md#p3--field-off) · [P13](./03-practice.md#p13--at-rest) · [P16](./03-practice.md#p16--derivative) · [P17](./03-practice.md#p17--quarter-turn) · [P21](./03-practice.md#p21--how-much-charge)
 
 ---
 
@@ -235,7 +235,7 @@ N pole comes: loop shows N: pushes away. You need force. Energy is right. Correc
 
 </details>
 
-🎯 **More of this kind:** [B4](./02-solved-numericals.md#b4) · [P12](./03-practice.md#p12)
+🎯 **More of this kind:** [B4](./02-solved-numericals.md#b4--north-pole-comes) · [P12](./03-practice.md#p12--south-pole-leaves)
 
 ---
 
@@ -309,7 +309,7 @@ Drawing the plus end by the motion of the electrons. They go to the **minus** en
 
 </details>
 
-🎯 **More of this kind:** [B5](./02-solved-numericals.md#b5) · [B6](./02-solved-numericals.md#b6) · [M2](./02-solved-numericals.md#m2) · [P4](./03-practice.md#p4) · [P5](./03-practice.md#p5) · [P18](./03-practice.md#p18) · [P35](./03-practice.md#p35) · [P42](./03-practice.md#p42)
+🎯 **More of this kind:** [B5](./02-solved-numericals.md#b5--moving-rod) · [B6](./02-solved-numericals.md#b6--aeroplane) · [M2](./02-solved-numericals.md#m2--loop-leaves-the-field) · [P4](./03-practice.md#p4--small-rod) · [P5](./03-practice.md#p5--which-end) · [P18](./03-practice.md#p18--slanted-rod) · [P35](./03-practice.md#p35--half-ring) · [P42](./03-practice.md#p42--away-from-a-wire)
 
 ---
 
@@ -382,7 +382,7 @@ $R=\infty$ (circuit open): $F=0$. No current, no brake. Correct.
 
 </details>
 
-🎯 **More of this kind:** [M1](./02-solved-numericals.md#m1) · [M11](./02-solved-numericals.md#m11) · [P20](./03-practice.md#p20) · [P43](./03-practice.md#p43)
+🎯 **More of this kind:** [M1](./02-solved-numericals.md#m1--pulled-rod) · [M11](./02-solved-numericals.md#m11--pull-a-loop-out) · [P20](./03-practice.md#p20--force) · [P43](./03-practice.md#p43--two-moving-rods)
 
 ---
 
@@ -452,7 +452,7 @@ Longer blade: more speed **and** more length: $l^2$. Correct.
 
 </details>
 
-🎯 **More of this kind:** [B7](./02-solved-numericals.md#b7) · [M4](./02-solved-numericals.md#m4) · [A10](./02-solved-numericals.md#a10) · [A12](./02-solved-numericals.md#a12) · [P19](./03-practice.md#p19) · [P36](./03-practice.md#p36)
+🎯 **More of this kind:** [B7](./02-solved-numericals.md#b7--turning-rod) · [M4](./02-solved-numericals.md#m4--copper-disc) · [A10](./02-solved-numericals.md#a10--turning-rod-on-a-ring) · [A12](./02-solved-numericals.md#a12--half-a-disc-of-wire) · [P19](./03-practice.md#p19--blade-of-a-fan) · [P36](./03-practice.md#p36--turned-in-the-middle)
 
 ---
 
@@ -525,7 +525,7 @@ Double speed: slope twice as steep: $\mathcal E_0$ double. Correct.
 
 </details>
 
-🎯 **More of this kind:** [B8](./02-solved-numericals.md#b8) · [M14](./02-solved-numericals.md#m14) · [P14](./03-practice.md#p14) · [P28](./03-practice.md#p28) · [P29](./03-practice.md#p29) · [P44](./03-practice.md#p44)
+🎯 **More of this kind:** [B8](./02-solved-numericals.md#b8--generator) · [M14](./02-solved-numericals.md#m14--what-the-generator-costs) · [P14](./03-practice.md#p14--faster) · [P28](./03-practice.md#p28--motor) · [P29](./03-practice.md#p29--flux-at-the-top) · [P44](./03-practice.md#p44--half-of-the-greatest)
 
 ---
 
@@ -599,7 +599,7 @@ Slit along the whole pipe: big rings are cut: it falls much faster. Correct.
 
 </details>
 
-🎯 **More of this kind:** [B14](./02-solved-numericals.md#b14) · [P15](./03-practice.md#p15) · [A15](./02-solved-numericals.md#a15)
+🎯 **More of this kind:** [B14](./02-solved-numericals.md#b14--thin-sheets) · [P15](./03-practice.md#p15--tubes) · [A15](./02-solved-numericals.md#a15--falling-magnets)
 
 ---
 
@@ -668,7 +668,7 @@ $\frac12LI^2$ looks like $\frac12mv^2$: inertia. Correct.
 
 </details>
 
-🎯 **More of this kind:** [B9](./02-solved-numericals.md#b9) · [B10](./02-solved-numericals.md#b10) · [B12](./02-solved-numericals.md#b12) · [M8](./02-solved-numericals.md#m8) · [M9](./02-solved-numericals.md#m9) · [M15](./02-solved-numericals.md#m15) · [P6](./03-practice.md#p6) · [P7](./03-practice.md#p7) · [P10](./03-practice.md#p10) · [P11](./03-practice.md#p11) · [P23](./03-practice.md#p23) · [P24](./03-practice.md#p24) · [P25](./03-practice.md#p25) · [P45](./03-practice.md#p45)
+🎯 **More of this kind:** [B9](./02-solved-numericals.md#b9--self-induction) · [B10](./02-solved-numericals.md#b10--energy-in-a-coil) · [B12](./02-solved-numericals.md#b12--solenoid) · [M8](./02-solved-numericals.md#m8--energy-of-two-fields) · [M9](./02-solved-numericals.md#m9--joined-inductors) · [M15](./02-solved-numericals.md#m15--switched-off) · [P6](./03-practice.md#p6--find-l) · [P7](./03-practice.md#p7--stored) · [P10](./03-practice.md#p10--twice-the-turns) · [P11](./03-practice.md#p11--steady) · [P23](./03-practice.md#p23--parallel) · [P24](./03-practice.md#p24--toroid) · [P25](./03-practice.md#p25--density) · [P45](./03-practice.md#p45--volume)
 
 ---
 
@@ -737,7 +737,7 @@ Taking the area of the larger coil around a solenoid. Outside the solenoid there
 
 </details>
 
-🎯 **More of this kind:** [B11](./02-solved-numericals.md#b11) · [A11](./02-solved-numericals.md#a11) · [M5](./02-solved-numericals.md#m5) · [M6](./02-solved-numericals.md#m6) · [M10](./02-solved-numericals.md#m10) · [P8](./03-practice.md#p8) · [P26](./03-practice.md#p26) · [P27](./03-practice.md#p27)
+🎯 **More of this kind:** [B11](./02-solved-numericals.md#b11--two-coils) · [A11](./02-solved-numericals.md#a11--small-loop-in-a-large-one) · [M5](./02-solved-numericals.md#m5--loop-in-a-solenoid) · [M6](./02-solved-numericals.md#m6--frame-beside-a-wire) · [M10](./02-solved-numericals.md#m10--find-m) · [P8](./03-practice.md#p8--neighbour) · [P26](./03-practice.md#p26--coil-on-a-solenoid) · [P27](./03-practice.md#p27--coupling)
 
 ---
 
@@ -811,7 +811,7 @@ $\mathrm{\frac H\Omega}=\mathrm{\frac{V\thinspace s/A}{V/A}=s}$. Correct.
 
 </details>
 
-🎯 **More of this kind:** [A8](./02-solved-numericals.md#a8) · [A13](./02-solved-numericals.md#a13) · [B13](./02-solved-numericals.md#b13) · [M7](./02-solved-numericals.md#m7) · [M13](./02-solved-numericals.md#m13) · [P9](./03-practice.md#p9) · [P22](./03-practice.md#p22) · [P30](./03-practice.md#p30) · [P38](./03-practice.md#p38) · [P39](./03-practice.md#p39)
+🎯 **More of this kind:** [A8](./02-solved-numericals.md#a8--fastest-storing) · [A13](./02-solved-numericals.md#a13--shared-heat) · [B13](./02-solved-numericals.md#b13--time-constant) · [M7](./02-solved-numericals.md#m7--half-the-current) · [M13](./02-solved-numericals.md#m13--first-and-last-moment) · [P9](./03-practice.md#p9--tau) · [P22](./03-practice.md#p22--after-two-tau) · [P30](./03-practice.md#p30--half-the-energy) · [P38](./03-practice.md#p38--how-fast) · [P39](./03-practice.md#p39--a-quarter-of-the-energy)
 
 ---
 
@@ -885,7 +885,7 @@ Speaking of the "potential" of a point here. Once around you gain energy: a pote
 
 </details>
 
-🎯 **More of this kind:** [A4](./02-solved-numericals.md#a4) · [A5](./02-solved-numericals.md#a5) · [A6](./02-solved-numericals.md#a6) · [A14](./02-solved-numericals.md#a14) · [P33](./03-practice.md#p33) · [P34](./03-practice.md#p34)
+🎯 **More of this kind:** [A4](./02-solved-numericals.md#a4--field-in-rings) · [A5](./02-solved-numericals.md#a5--rod-in-a-growing-field) · [A6](./02-solved-numericals.md#a6--ring-that-starts-to-turn) · [A14](./02-solved-numericals.md#a14--two-reasons-at-once) · [P33](./03-practice.md#p33--outside) · [P34](./03-practice.md#p34--dying-field)
 
 ---
 
@@ -959,7 +959,7 @@ $B=0$: $a=g$, no greatest speed. Correct.
 
 </details>
 
-🎯 **More of this kind:** [A1](./02-solved-numericals.md#a1) · [A2](./02-solved-numericals.md#a2) · [A3](./02-solved-numericals.md#a3) · [A7](./02-solved-numericals.md#a7) · [A9](./02-solved-numericals.md#a9) · [P31](./03-practice.md#p31) · [P32](./03-practice.md#p32) · [P37](./03-practice.md#p37) · [P40](./03-practice.md#p40) · [P41](./03-practice.md#p41)
+🎯 **More of this kind:** [A1](./02-solved-numericals.md#a1--falling-rod) · [A2](./02-solved-numericals.md#a2--one-push) · [A3](./02-solved-numericals.md#a3--rod-with-a-capacitor) · [A7](./02-solved-numericals.md#a7--two-rods) · [A9](./02-solved-numericals.md#a9--core-pulled-out) · [P31](./03-practice.md#p31--stronger-field) · [P32](./03-practice.md#p32--halfway) · [P37](./03-practice.md#p37--two-ideal-coils) · [P40](./03-practice.md#p40--superconducting-ring) · [P41](./03-practice.md#p41--pulled-with-a-capacitor)
 
 ---
 

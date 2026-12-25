@@ -403,18 +403,18 @@ $$\text{molarity} = \frac{\text{volume strength}}{11.2} \qquad \%\thinspace \tex
 
 | Idea | Start here | Then this | Go deeper |
 |---|---|---|---|
-| Counting particles | [B1](./02-solved-numericals.md#b1), [B5](./02-solved-numericals.md#b5) | [P4](./03-practice.md#p4), [P6](./03-practice.md#p6) | [A7](./02-solved-numericals.md#a7), [A8](./02-solved-numericals.md#a8) |
-| Size of $N_A$ | [B2](./02-solved-numericals.md#b2) | [P30](./03-practice.md#p30) | [A14](./02-solved-numericals.md#a14), [P42](./03-practice.md#p42) |
-| Isotopes | [B4](./02-solved-numericals.md#b4) | [M10](./02-solved-numericals.md#m10) | [P28](./03-practice.md#p28) |
-| Finding formulae | [B7](./02-solved-numericals.md#b7) | [M1](./02-solved-numericals.md#m1), [M6](./02-solved-numericals.md#m6) | [M15](./02-solved-numericals.md#m15), [P45](./03-practice.md#p45) |
-| Limiting reagent, yield | [B9](./02-solved-numericals.md#b9) | [M5](./02-solved-numericals.md#m5), [M11](./02-solved-numericals.md#m11) | [A11](./02-solved-numericals.md#a11) |
-| Purity | [M4](./02-solved-numericals.md#m4) | [P29](./03-practice.md#p29) | [A13](./02-solved-numericals.md#a13), [P41](./03-practice.md#p41) |
-| Changing units | [B10](./02-solved-numericals.md#b10), [B12](./02-solved-numericals.md#b12) | [M2](./02-solved-numericals.md#m2), [M3](./02-solved-numericals.md#m3) | [A12](./02-solved-numericals.md#a12), [P44](./03-practice.md#p44) |
-| Mixing solutions | [B11](./02-solved-numericals.md#b11) | [M7](./02-solved-numericals.md#m7), [M8](./02-solved-numericals.md#m8) | [P25](./03-practice.md#p25) |
-| Conservation of atoms | [M9](./02-solved-numericals.md#m9) | [A2](./02-solved-numericals.md#a2), [P35](./03-practice.md#p35) | [A3](./02-solved-numericals.md#a3), [A15](./02-solved-numericals.md#a15) |
-| Mixtures of two solids | [M12](./02-solved-numericals.md#m12) | [A9](./02-solved-numericals.md#a9), [P32](./03-practice.md#p32) | [A10](./02-solved-numericals.md#a10) |
-| Titration | [P24](./03-practice.md#p24) | [A4](./02-solved-numericals.md#a4), [P40](./03-practice.md#p40) | [P37](./03-practice.md#p37) |
-| Gases, oleum, peroxide | [M14](./02-solved-numericals.md#m14), [P26](./03-practice.md#p26) | [P31](./03-practice.md#p31), [P36](./03-practice.md#p36) | [A1](./02-solved-numericals.md#a1), [A5](./02-solved-numericals.md#a5), [A6](./02-solved-numericals.md#a6) |
+| Counting particles | [B1](./02-solved-numericals.md#b1--molecules-and-atoms), [B5](./02-solved-numericals.md#b5--counting-ions) | [P4](./03-practice.md#p4--electrons-in-water), [P6](./03-practice.md#p6--most-atoms-in-one-gram) | [A7](./02-solved-numericals.md#a7--statements-about-methane), [A8](./02-solved-numericals.md#a8--matching-numbers-of-atoms) |
+| Size of $N_A$ | [B2](./02-solved-numericals.md#b2--mass-of-one-molecule) | [P30](./03-practice.md#p30--a-drop-of-water) | [A14](./02-solved-numericals.md#a14--measuring-avogadros-number), [P42](./03-practice.md#p42--one-gram-of-space) |
+| Isotopes | [B4](./02-solved-numericals.md#b4--average-atomic-mass) | [M10](./02-solved-numericals.md#m10--isotope-percentages) | [P28](./03-practice.md#p28--isotopes-of-copper) |
+| Finding formulae | [B7](./02-solved-numericals.md#b7--empirical-and-molecular-formula) | [M1](./02-solved-numericals.md#m1--formula-from-burning), [M6](./02-solved-numericals.md#m6--water-of-crystallisation) | [M15](./02-solved-numericals.md#m15--iron-in-haemoglobin), [P45](./03-practice.md#p45--a-metal-and-its-two-oxides) |
+| Limiting reagent, yield | [B9](./02-solved-numericals.md#b9--which-one-runs-out) | [M5](./02-solved-numericals.md#m5--percentage-yield), [M11](./02-solved-numericals.md#m11--ions-after-a-precipitate) | [A11](./02-solved-numericals.md#a11--not-enough-oxygen) |
+| Purity | [M4](./02-solved-numericals.md#m4--purity-of-limestone) | [P29](./03-practice.md#p29--weighing-a-precipitate) | [A13](./02-solved-numericals.md#a13--purity-of-iron-wire), [P41](./03-practice.md#p41--silver-in-a-coin) |
+| Changing units | [B10](./02-solved-numericals.md#b10--molarity), [B12](./02-solved-numericals.md#b12--molality) | [M2](./02-solved-numericals.md#m2--concentrated-acid), [M3](./02-solved-numericals.md#m3--molarity-to-molality) | [A12](./02-solved-numericals.md#a12--one-solution-four-statements), [P44](./03-practice.md#p44--alcohol-and-water) |
+| Mixing solutions | [B11](./02-solved-numericals.md#b11--dilution) | [M7](./02-solved-numericals.md#m7--mixing-and-diluting), [M8](./02-solved-numericals.md#m8--acid-or-base-left) | [P25](./03-practice.md#p25--total-chloride) |
+| Conservation of atoms | [M9](./02-solved-numericals.md#m9--a-chain-of-two-reactions) | [A2](./02-solved-numericals.md#a2--from-ore-to-acid), [P35](./03-practice.md#p35--iron-from-ore) | [A3](./02-solved-numericals.md#a3--skipping-five-reactions), [A15](./02-solved-numericals.md#a15--carbon-dioxide-in-alkali) |
+| Mixtures of two solids | [M12](./02-solved-numericals.md#m12--mixture-of-two-carbonates) | [A9](./02-solved-numericals.md#a9--composition-of-an-alloy), [P32](./03-practice.md#p32--two-chlorides) | [A10](./02-solved-numericals.md#a10--heating-washing-and-baking-soda) |
+| Titration | [P24](./03-practice.md#p24--neutralising) | [A4](./02-solved-numericals.md#a4--back-titration), [P40](./03-practice.md#p40--dichromate-titration) | [P37](./03-practice.md#p37--ammonium-chloride) |
+| Gases, oleum, peroxide | [M14](./02-solved-numericals.md#m14--air-for-burning-propane), [P26](./03-practice.md#p26--volumes-of-gases) | [P31](./03-practice.md#p31--hot-charcoal), [P36](./03-practice.md#p36--mixture-of-two-fuels) | [A1](./02-solved-numericals.md#a1--burning-a-gas-in-a-tube), [A5](./02-solved-numericals.md#a5--oleum), [A6](./02-solved-numericals.md#a6--volume-strength-of-hydrogen-peroxide) |
 
 ---
 

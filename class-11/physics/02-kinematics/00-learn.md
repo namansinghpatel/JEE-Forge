@@ -100,7 +100,7 @@ $\sqrt{10^2+10^2}=\mathbf{14.1}$ **m**, exactly **north-east**. The path was $17
 
 </details>
 
-🎯 **More of this kind:** [B2](./02-solved-numericals.md#b2) · [P2](./03-practice.md#p2) · [P3](./03-practice.md#p3) · [M2](./02-solved-numericals.md#m2)
+🎯 **More of this kind:** [B2](./02-solved-numericals.md#b2--half-a-circle) · [P2](./03-practice.md#p2--sum-and-difference) · [P3](./03-practice.md#p3--two-and-a-half-laps) · [M2](./02-solved-numericals.md#m2--distance-is-not-displacement)
 
 ---
 
@@ -183,7 +183,7 @@ Average velocity: $\frac{8-0}4=\mathbf2$ m/s. Path: $9+1=10$ m, average speed $\
 
 </details>
 
-🎯 **More of this kind:** [B3](./02-solved-numericals.md#b3) · [B4](./02-solved-numericals.md#b4) · [P16](./03-practice.md#p16)
+🎯 **More of this kind:** [B3](./02-solved-numericals.md#b3--average-speed) · [B4](./02-solved-numericals.md#b4--velocity-from-position) · [P16](./03-practice.md#p16--half-the-distance-half-the-time)
 
 ---
 
@@ -261,7 +261,7 @@ $|\vec a|^2=5$, so the part across is $\sqrt{5-0.16}=\mathbf{2.2}\ \mathrm{m/s^2
 
 </details>
 
-🎯 **More of this kind:** [P15](./03-practice.md#p15) · [P43](./03-practice.md#p43) · [P30](./03-practice.md#p30)
+🎯 **More of this kind:** [P15](./03-practice.md#p15--faster-or-slower) · [P43](./03-practice.md#p43--true-statements) · [P30](./03-practice.md#p30--average-acceleration-on-a-circle)
 
 ---
 
@@ -337,7 +337,7 @@ Time: $6+4=\mathbf{10}$ **s**.
 
 </details>
 
-🎯 **More of this kind:** [B5](./02-solved-numericals.md#b5) · [M1](./02-solved-numericals.md#m1) · [P4](./03-practice.md#p4) · [A13](./02-solved-numericals.md#a13)
+🎯 **More of this kind:** [B5](./02-solved-numericals.md#b5--area-under-vt) · [M1](./02-solved-numericals.md#m1--start-and-stop) · [P4](./03-practice.md#p4--turning-back) · [A13](./02-solved-numericals.md#a13--reading-xt)
 
 ---
 
@@ -408,7 +408,7 @@ $a=\frac{20-12}2=\mathbf4\ \mathrm{m/s^2}$. $u=12-4\cdot1.5=\mathbf6$ **m/s**.
 
 </details>
 
-🎯 **More of this kind:** [B6](./02-solved-numericals.md#b6) · [B7](./02-solved-numericals.md#b7) · [M3](./02-solved-numericals.md#m3) · [P5](./03-practice.md#p5) · [P6](./03-practice.md#p6) · [P7](./03-practice.md#p7) · [P17](./03-practice.md#p17)
+🎯 **More of this kind:** [B6](./02-solved-numericals.md#b6--stopping-a-car) · [B7](./02-solved-numericals.md#b7--distance-in-the-5th-second) · [M3](./02-solved-numericals.md#m3--slowing-in-water) · [P5](./03-practice.md#p5--braking) · [P6](./03-practice.md#p6--three-stages) · [P7](./03-practice.md#p7--galileos-odd-numbers) · [P17](./03-practice.md#p17--speed-at-the-middle)
 
 ---
 
@@ -487,7 +487,7 @@ The first has fallen $5\cdot4=20$ m: they meet at $\mathbf{60}$ **m**. Without t
 
 </details>
 
-🎯 **More of this kind:** [B8](./02-solved-numericals.md#b8) · [B9](./02-solved-numericals.md#b9) · [M5](./02-solved-numericals.md#m5) · [M6](./02-solved-numericals.md#m6) · [M7](./02-solved-numericals.md#m7) · [M8](./02-solved-numericals.md#m8) · [P8](./03-practice.md#p8) · [P20](./03-practice.md#p20) · [P22](./03-practice.md#p22) · [P29](./03-practice.md#p29)
+🎯 **More of this kind:** [B8](./02-solved-numericals.md#b8--ball-thrown-up) · [B9](./02-solved-numericals.md#b9--the-last-second) · [M5](./02-solved-numericals.md#m5--drops-from-a-tap) · [M6](./02-solved-numericals.md#m6--stone-from-a-rising-balloon) · [M7](./02-solved-numericals.md#m7--two-balls-2-s-apart) · [M8](./02-solved-numericals.md#m8--same-height-twice) · [P8](./03-practice.md#p8--back-in-8-seconds) · [P20](./03-practice.md#p20--second-stone-catches-up) · [P22](./03-practice.md#p22--two-flight-times) · [P29](./03-practice.md#p29--one-up-one-down)
 
 ---
 
@@ -563,7 +563,7 @@ The plane is **exactly above** the packet the whole time: both have $80$ m/s sid
 
 </details>
 
-🎯 **More of this kind:** [B1](./02-solved-numericals.md#b1) · [B11](./02-solved-numericals.md#b11) · [P1](./03-practice.md#p1) · [P9](./03-practice.md#p9)
+🎯 **More of this kind:** [B1](./02-solved-numericals.md#b1--adding-two-vectors) · [B11](./02-solved-numericals.md#b11--thrown-horizontally) · [P1](./03-practice.md#p1--size-of-a-sum) · [P9](./03-practice.md#p9--fired-and-dropped)
 
 ---
 
@@ -639,7 +639,7 @@ $u\sin\theta=\frac{gT}2=20$, so $u=\mathbf{25}$ **m/s**. Check: $H=20$, $R=15\cd
 
 </details>
 
-🎯 **More of this kind:** [B10](./02-solved-numericals.md#b10) · [B12](./02-solved-numericals.md#b12) · [M9](./02-solved-numericals.md#m9) · [M10](./02-solved-numericals.md#m10) · [P10](./03-practice.md#p10) · [P11](./03-practice.md#p11) · [P12](./03-practice.md#p12) · [P24](./03-practice.md#p24) · [A4](./02-solved-numericals.md#a4)
+🎯 **More of this kind:** [B10](./02-solved-numericals.md#b10--basic-projectile) · [B12](./02-solved-numericals.md#b12--same-range-two-angles) · [M9](./02-solved-numericals.md#m9--over-the-wall) · [M10](./02-solved-numericals.md#m10--thrown-up-from-a-tower) · [P10](./03-practice.md#p10--range-and-height) · [P11](./03-practice.md#p11--longest-throw) · [P12](./03-practice.md#p12--half-speed-at-the-top) · [P24](./03-practice.md#p24--ball-against-a-wall) · [A4](./02-solved-numericals.md#a4--everything-about-one-projectile)
 
 ---
 
@@ -715,7 +715,7 @@ $a=\frac{20^2}{2\cdot100}=\mathbf2\ \mathrm{m/s^2}$. The trap: it need not stop,
 
 </details>
 
-🎯 **More of this kind:** [B13](./02-solved-numericals.md#b13) · [M15](./02-solved-numericals.md#m15) · [P13](./03-practice.md#p13) · [P14](./03-practice.md#p14) · [P21](./03-practice.md#p21) · [A1](./02-solved-numericals.md#a1) · [A5](./02-solved-numericals.md#a5)
+🎯 **More of this kind:** [B13](./02-solved-numericals.md#b13--two-trains) · [M15](./02-solved-numericals.md#m15--on-the-escalator) · [P13](./03-practice.md#p13--head-on-cars) · [P14](./03-practice.md#p14--drifting-log) · [P21](./03-practice.md#p21--bolt-in-a-lift) · [A1](./02-solved-numericals.md#a1--catching-a-bus) · [A5](./02-solved-numericals.md#a5--two-balls-meet-in-the-air)
 
 ---
 
@@ -799,7 +799,7 @@ Across: $1.5\cos49^\circ=0.99$ m/s: $60.5$ s. Along the bank: $2-1.5\cdot0.75=0.
 
 </details>
 
-🎯 **More of this kind:** [B14](./02-solved-numericals.md#b14) · [B15](./02-solved-numericals.md#b15) · [M12](./02-solved-numericals.md#m12) · [M13](./02-solved-numericals.md#m13) · [P26](./03-practice.md#p26) · [P27](./03-practice.md#p27) · [P45](./03-practice.md#p45) · [A7](./02-solved-numericals.md#a7) · [P37](./03-practice.md#p37) · [A15](./02-solved-numericals.md#a15)
+🎯 **More of this kind:** [B14](./02-solved-numericals.md#b14--umbrella) · [B15](./02-solved-numericals.md#b15--straight-across-the-river) · [M12](./02-solved-numericals.md#m12--two-ways-to-cross) · [M13](./02-solved-numericals.md#m13--rain-that-changes-direction) · [P26](./03-practice.md#p26--finding-the-river-speed) · [P27](./03-practice.md#p27--rain-with-wind) · [P45](./03-practice.md#p45--quickest-trip) · [A7](./02-solved-numericals.md#a7--river-faster-than-the-swimmer) · [P37](./03-practice.md#p37--least-drift) · [A15](./02-solved-numericals.md#a15--aeroplane-in-a-wind)
 
 ---
 
@@ -879,7 +879,7 @@ Time form: $\frac{dv}v=-0.2\thinspace dt$: $v=10e^{-0.2t}$. After $10$ s: $10e^{
 
 </details>
 
-🎯 **More of this kind:** [M4](./02-solved-numericals.md#m4) · [A2](./02-solved-numericals.md#a2) · [A9](./02-solved-numericals.md#a9) · [P19](./03-practice.md#p19) · [P32](./03-practice.md#p32)
+🎯 **More of this kind:** [M4](./02-solved-numericals.md#m4--acceleration-depends-on-position) · [A2](./02-solved-numericals.md#a2--thrown-up-against-air-drag) · [A9](./02-solved-numericals.md#a9--when-do-the-two-accelerations-become-equal) · [P19](./03-practice.md#p19--approaching-a-limit) · [P32](./03-practice.md#p32--drag-that-depends-on-v)
 
 ---
 
@@ -958,7 +958,7 @@ $t=-\frac{\vec r\cdot\vec v}{v^2}=\frac{12000}{625}=\mathbf{19.2}$ **s**.
 
 </details>
 
-🎯 **More of this kind:** [M14](./02-solved-numericals.md#m14) · [P28](./03-practice.md#p28) · [P34](./03-practice.md#p34) · [P36](./03-practice.md#p36) · [P38](./03-practice.md#p38) · [A6](./02-solved-numericals.md#a6) · [A8](./02-solved-numericals.md#a8)
+🎯 **More of this kind:** [M14](./02-solved-numericals.md#m14--closest-approach-of-two-ships) · [P28](./03-practice.md#p28--will-they-collide) · [P34](./03-practice.md#p34--perpendicular-velocities) · [P36](./03-practice.md#p36--six-in-a-chase) · [P38](./03-practice.md#p38--sliding-ladder) · [A6](./02-solved-numericals.md#a6--chasing-each-other) · [A8](./02-solved-numericals.md#a8--boat-pulled-by-a-rope)
 
 ---
 
@@ -1038,7 +1038,7 @@ Above the horizontal: $30^\circ+40.9^\circ=\mathbf{70.9^\circ}$.
 
 </details>
 
-🎯 **More of this kind:** [M11](./02-solved-numericals.md#m11) · [P25](./03-practice.md#p25) · [P33](./03-practice.md#p33) · [P35](./03-practice.md#p35) · [P39](./03-practice.md#p39) · [P40](./03-practice.md#p40) · [P41](./03-practice.md#p41) · [P42](./03-practice.md#p42) · [A3](./02-solved-numericals.md#a3) · [A10](./02-solved-numericals.md#a10) · [A11](./02-solved-numericals.md#a11) · [A12](./02-solved-numericals.md#a12)
+🎯 **More of this kind:** [M11](./02-solved-numericals.md#m11--throwing-down-a-slope) · [P25](./03-practice.md#p25--up-a-37-slope) · [P33](./03-practice.md#p33--hitting-a-slope-at-right-angles) · [P35](./03-practice.md#p35--falling-target) · [P39](./03-practice.md#p39--radius-of-curvature) · [P40](./03-practice.md#p40--least-speed-again) · [P41](./03-practice.md#p41--bounce-on-a-45-slope) · [P42](./03-practice.md#p42--blown-back) · [A3](./02-solved-numericals.md#a3--longest-throw-on-a-slope) · [A10](./02-solved-numericals.md#a10--projectile-in-a-wind) · [A11](./02-solved-numericals.md#a11--bouncing-down-a-slope) · [A12](./02-solved-numericals.md#a12--least-speed-to-hit-a-target)
 
 ---
 

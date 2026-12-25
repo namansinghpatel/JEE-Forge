@@ -415,17 +415,17 @@ With kJ/mol, Mulliken becomes $\chi\approx\dfrac{IE+EA}{540}$. Here $EA = -\Delt
 
 | Idea | Start here | Then this | Go deeper |
 |---|---|---|---|
-| Place in the table | [B1](./02-solved-numericals.md#b1), [B2](./02-solved-numericals.md#b2) | [M10](./02-solved-numericals.md#m10) | [A4](./02-solved-numericals.md#a4), [P42](./03-practice.md#p42) |
-| Moseley | [P3](./03-practice.md#p3) | [P31](./03-practice.md#p31) | [A1](./02-solved-numericals.md#a1) |
-| Size of atoms | [B6](./02-solved-numericals.md#b6) | [M9](./02-solved-numericals.md#m9) | [A5](./02-solved-numericals.md#a5) |
-| Size of ions | [B7](./02-solved-numericals.md#b7) | [M3](./02-solved-numericals.md#m3) | [A14](./02-solved-numericals.md#a14), [P40](./03-practice.md#p40) |
-| Ionisation order | [B9](./02-solved-numericals.md#b9) | [M4](./02-solved-numericals.md#m4), [M7](./02-solved-numericals.md#m7) | [A8](./02-solved-numericals.md#a8) |
-| Successive values | [B10](./02-solved-numericals.md#b10) | [P19](./03-practice.md#p19), [P20](./03-practice.md#p20) | [A3](./02-solved-numericals.md#a3) |
-| Energy sums | [P21](./03-practice.md#p21) | [M5](./02-solved-numericals.md#m5), [M6](./02-solved-numericals.md#m6) | [A2](./02-solved-numericals.md#a2), [A10](./02-solved-numericals.md#a10) |
-| Electron gain | [B11](./02-solved-numericals.md#b11) | [M8](./02-solved-numericals.md#m8) | [A7](./02-solved-numericals.md#a7) |
-| Slater's rules | [P16](./03-practice.md#p16) | [M1](./02-solved-numericals.md#m1), [M2](./02-solved-numericals.md#m2) | [A12](./02-solved-numericals.md#a12), [P35](./03-practice.md#p35) |
-| Electronegativity scales | [P8](./03-practice.md#p8) | [M12](./02-solved-numericals.md#m12), [M13](./02-solved-numericals.md#m13) | [A9](./02-solved-numericals.md#a9), [A11](./02-solved-numericals.md#a11) |
-| Oxides, diagonal, inert pair | [B12](./02-solved-numericals.md#b12) | [M11](./02-solved-numericals.md#m11), [M14](./02-solved-numericals.md#m14) | [A15](./02-solved-numericals.md#a15) |
+| Place in the table | [B1](./02-solved-numericals.md#b1--finding-the-place), [B2](./02-solved-numericals.md#b2--from-the-atomic-number) | [M10](./02-solved-numericals.md#m10--a-superheavy-element) | [A4](./02-solved-numericals.md#a4--if-an-orbital-could-hold-three), [P42](./03-practice.md#p42--the-next-period) |
+| Moseley | [P3](./03-practice.md#p3--early-tables) | [P31](./03-practice.md#p31--two-x-ray-lines) | [A1](./02-solved-numericals.md#a1--reading-x-rays) |
+| Size of atoms | [B6](./02-solved-numericals.md#b6--sizes-in-a-period) | [M9](./02-solved-numericals.md#m9--aluminium-and-gallium) | [A5](./02-solved-numericals.md#a5--twins-in-the-table) |
+| Size of ions | [B7](./02-solved-numericals.md#b7--same-number-of-electrons) | [M3](./02-solved-numericals.md#m3--eighteen-electrons-each) | [A14](./02-solved-numericals.md#a14--paulings-ionic-radii), [P40](./03-practice.md#p40--radii-in-potassium-chloride) |
+| Ionisation order | [B9](./02-solved-numericals.md#b9--the-first-dip) | [M4](./02-solved-numericals.md#m4--two-dips), [M7](./02-solved-numericals.md#m7--second-electrons) | [A8](./02-solved-numericals.md#a8--group-13-zigzag) |
+| Successive values | [B10](./02-solved-numericals.md#b10--counting-outer-electrons) | [P19](./03-practice.md#p19--second-electron), [P20](./03-practice.md#p20--formula-of-the-oxide) | [A3](./02-solved-numericals.md#a3--steps-of-a-staircase) |
+| Energy sums | [P21](./03-practice.md#p21--sodium-vapour) | [M5](./02-solved-numericals.md#m5--ionising-magnesium-vapour), [M6](./02-solved-numericals.md#m6--is-sodium-chloride-made-of-ions-in-the-gas) | [A2](./02-solved-numericals.md#a2--half-ionised), [A10](./02-solved-numericals.md#a10--why-oxides-exist) |
+| Electron gain | [B11](./02-solved-numericals.md#b11--fluorine-or-chlorine) | [M8](./02-solved-numericals.md#m8--four-strong-attractors) | [A7](./02-solved-numericals.md#a7--matching-configuration-and-character) |
+| Slater's rules | [P16](./03-practice.md#p16--pull-in-fluorine) | [M1](./02-solved-numericals.md#m1--why-does-potassium-start-a-new-shell), [M2](./02-solved-numericals.md#m2--which-electrons-leave-zinc) | [A12](./02-solved-numericals.md#a12--ionisation-enthalpy-from-slater), [P35](./03-practice.md#p35--iron-with-slater) |
+| Electronegativity scales | [P8](./03-practice.md#p8--pulling-a-pair) | [M12](./02-solved-numericals.md#m12--paulings-scale), [M13](./02-solved-numericals.md#m13--mullikens-scale) | [A9](./02-solved-numericals.md#a9--electronegativity-from-size-and-charge), [A11](./02-solved-numericals.md#a11--acid-or-base) |
+| Oxides, diagonal, inert pair | [B12](./02-solved-numericals.md#b12--kinds-of-oxide) | [M11](./02-solved-numericals.md#m11--lithium-behaves-like-magnesium), [M14](./02-solved-numericals.md#m14--oxides-across-period-3) | [A15](./02-solved-numericals.md#a15--oxidation-state-1-or-3) |
 
 ---
 

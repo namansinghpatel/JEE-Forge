@@ -159,7 +159,7 @@ $y=\dfrac{ax^2+bx+c}{px^2+qx+r}$ → multiply out → quadratic in $x$ → $D\ge
 **Example:** $\dfrac{x^2-3x+2}{x^2-1} = \dfrac{(x-1)(x-2)}{(x-1)(x+1)} = \dfrac{x-2}{x+1}$ with $x\ne1$. It misses $y=1$ and also $y=-\frac12$, the value it would have at $x=1$.
 
 > [!IMPORTANT]
-> First step always: **factorise** and look for common factors. See [A14](./02-solved-numericals.md#a14).
+> First step always: **factorise** and look for common factors. See [A14](./02-solved-numericals.md#a14--every-real-value).
 
 </details>
 

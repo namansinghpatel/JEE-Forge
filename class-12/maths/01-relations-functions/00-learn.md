@@ -93,7 +93,7 @@ One element: one cell, two relations: with and without tick. $2^1=2$. Correct.
 
 </details>
 
-🎯 **More of this kind:** [B1](./02-solved-numericals.md#b1) · [P1](./03-practice.md#p1)
+🎯 **More of this kind:** [B1](./02-solved-numericals.md#b1--how-many-relations) · [P1](./03-practice.md#p1--smaller-than)
 
 ---
 
@@ -166,7 +166,7 @@ $a=\sqrt3$, $b=1$, $c=2\sqrt3$: $2\sqrt3-1$ yes; $1-\sqrt3$ yes; $\sqrt3-2\sqrt3
 
 </details>
 
-🎯 **More of this kind:** [B2](./02-solved-numericals.md#b2) · [B4](./02-solved-numericals.md#b4) · [P1](./03-practice.md#p1) · [P2](./03-practice.md#p2) · [P3](./03-practice.md#p3) · [P16](./03-practice.md#p16) · [M1](./02-solved-numericals.md#m1) · [A6](./02-solved-numericals.md#a6)
+🎯 **More of this kind:** [B2](./02-solved-numericals.md#b2--three-tests) · [B4](./02-solved-numericals.md#b4--perpendicular-lines) · [P1](./03-practice.md#p1--smaller-than) · [P2](./03-practice.md#p2--one-pair) · [P3](./03-practice.md#p3--brothers) · [P16](./03-practice.md#p16--difference-at-most-2) · [M1](./02-solved-numericals.md#m1--nearly-an-equivalence) · [A6](./02-solved-numericals.md#a6--matching-relations)
 
 ---
 
@@ -241,7 +241,7 @@ A class is **one fraction** with all its ways of writing: $\frac12,\frac24,\frac
 
 </details>
 
-🎯 **More of this kind:** [B3](./02-solved-numericals.md#b3) · [P4](./03-practice.md#p4) · [P17](./03-practice.md#p17) · [M2](./02-solved-numericals.md#m2) · [P31](./03-practice.md#p31)
+🎯 **More of this kind:** [B3](./02-solved-numericals.md#b3--remainders) · [P4](./03-practice.md#p4--class-of-4) · [P17](./03-practice.md#p17--size-of-the-relation) · [M2](./02-solved-numericals.md#m2--smallest-equivalence) · [P31](./03-practice.md#p31--true-statements)
 
 ---
 
@@ -316,7 +316,7 @@ Reflexive ones among them: $2^2=4$. $32-4=\mathbf{28}$.
 
 </details>
 
-🎯 **More of this kind:** [P5](./03-practice.md#p5) · [P18](./03-practice.md#p18) · [M3](./02-solved-numericals.md#m3) · [A13](./02-solved-numericals.md#a13) · [P32](./03-practice.md#p32)
+🎯 **More of this kind:** [P5](./03-practice.md#p5--reflexive-ones) · [P18](./03-practice.md#p18--symmetric-ones) · [M3](./02-solved-numericals.md#m3--counting-boxes) · [A13](./02-solved-numericals.md#a13--not-quite) · [P32](./03-practice.md#p32--neither-the-one-nor-the-other)
 
 ---
 
@@ -390,7 +390,7 @@ $x|x|$: right $x^2$, left $-x^2$: rises everywhere: one-one, although $x^2$ is n
 
 </details>
 
-🎯 **More of this kind:** [B6](./02-solved-numericals.md#b6) · [P6](./03-practice.md#p6) · [P7](./03-practice.md#p7) · [P19](./03-practice.md#p19) · [M5](./02-solved-numericals.md#m5) · [A5](./02-solved-numericals.md#a5) · [A14](./02-solved-numericals.md#a14) · [P33](./03-practice.md#p33)
+🎯 **More of this kind:** [B6](./02-solved-numericals.md#b6--next-number) · [P6](./03-practice.md#p6--square-function) · [P7](./03-practice.md#p7--third-power) · [P19](./03-practice.md#p19--fraction) · [M5](./02-solved-numericals.md#m5--cubic-without-a-turn) · [A5](./02-solved-numericals.md#a5--bent-line) · [A14](./02-solved-numericals.md#a14--line-with-waves) · [P33](./03-practice.md#p33--rising-cubic)
 
 ---
 
@@ -463,7 +463,7 @@ $f:\mathbb N\to\mathbb N$, $f(n)=2n$: is $3$ reached? No. Not onto. As $f:\mathb
 
 </details>
 
-🎯 **More of this kind:** [B5](./02-solved-numericals.md#b5) · [P8](./03-practice.md#p8) · [P20](./03-practice.md#p20) · [M4](./02-solved-numericals.md#m4) · [P38](./03-practice.md#p38)
+🎯 **More of this kind:** [B5](./02-solved-numericals.md#b5--straight-line) · [P8](./03-practice.md#p8--make-it-onto) · [P20](./03-practice.md#p20--even-and-odd-numbers) · [M4](./02-solved-numericals.md#m4--squeezed-line) · [P38](./03-practice.md#p38--which-must-hold)
 
 ---
 
@@ -532,7 +532,7 @@ $m=3$, $n=2$, onto: $8-2=6$. By hand: one locker gets two of three pupils ($3$ w
 
 </details>
 
-🎯 **More of this kind:** [B9](./02-solved-numericals.md#b9) · [B10](./02-solved-numericals.md#b10) · [P9](./03-practice.md#p9) · [P10](./03-practice.md#p10) · [P21](./03-practice.md#p21) · [P34](./03-practice.md#p34) · [P35](./03-practice.md#p35) · [M6](./02-solved-numericals.md#m6) · [M15](./02-solved-numericals.md#m15) · [A4](./02-solved-numericals.md#a4)
+🎯 **More of this kind:** [B9](./02-solved-numericals.md#b9--counting-functions) · [B10](./02-solved-numericals.md#b10--onto-two) · [P9](./03-practice.md#p9--two-to-four) · [P10](./03-practice.md#p10--same-size) · [P21](./03-practice.md#p21--onto-from-six) · [P34](./03-practice.md#p34--rising-values) · [P35](./03-practice.md#p35--sum-of-values) · [M6](./02-solved-numericals.md#m6--onto-three) · [M15](./02-solved-numericals.md#m15--nobody-at-home) · [A4](./02-solved-numericals.md#a4--twice-gives-back)
 
 ---
 
@@ -606,7 +606,7 @@ $f(x)=\sqrt x$, $g(x)=x^2$: $g(f(x))=x$, but only for $x\ge0$. The first door is
 
 </details>
 
-🎯 **More of this kind:** [B7](./02-solved-numericals.md#b7) · [B13](./02-solved-numericals.md#b13) · [P11](./03-practice.md#p11) · [P12](./03-practice.md#p12) · [P22](./03-practice.md#p22) · [M7](./02-solved-numericals.md#m7) · [M13](./02-solved-numericals.md#m13) · [P36](./03-practice.md#p36)
+🎯 **More of this kind:** [B7](./02-solved-numericals.md#b7--order-matters) · [B13](./02-solved-numericals.md#b13--domain) · [P11](./03-practice.md#p11--inside-out) · [P12](./03-practice.md#p12--with-itself) · [P22](./03-practice.md#p22--domain-of-a-chain) · [M7](./02-solved-numericals.md#m7--domain-of-a-double-root) · [M13](./02-solved-numericals.md#m13--find-the-outer-function) · [P36](./03-practice.md#p36--absolute-twice)
 
 ---
 
@@ -681,7 +681,7 @@ $\mathbf4$ solutions.
 
 </details>
 
-🎯 **More of this kind:** [B14](./02-solved-numericals.md#b14) · [A7](./02-solved-numericals.md#a7) · [A9](./02-solved-numericals.md#a9) · [P39](./03-practice.md#p39) · [P45](./03-practice.md#p45)
+🎯 **More of this kind:** [B14](./02-solved-numericals.md#b14--three-times) · [A7](./02-solved-numericals.md#a7--pieces-inside-pieces) · [A9](./02-solved-numericals.md#a9--two-thousand-times) · [P39](./03-practice.md#p39--growing-steps) · [P45](./03-practice.md#p45--keplers-equation)
 
 ---
 
@@ -754,7 +754,7 @@ $f(x)=\frac{2x+1}{x-3}$, $f^{-1}(x)=\frac{3x+1}{x-2}$. $f(4)=9$. Back: $\frac{28
 
 </details>
 
-🎯 **More of this kind:** [B8](./02-solved-numericals.md#b8) · [P13](./03-practice.md#p13) · [P23](./03-practice.md#p23) · [P24](./03-practice.md#p24) · [P25](./03-practice.md#p25) · [M8](./02-solved-numericals.md#m8) · [A1](./02-solved-numericals.md#a1) · [A15](./02-solved-numericals.md#a15) · [P37](./03-practice.md#p37)
+🎯 **More of this kind:** [B8](./02-solved-numericals.md#b8--inverse-of-a-fraction) · [P13](./03-practice.md#p13--root-and-square) · [P23](./03-practice.md#p23--its-own-partner) · [P24](./03-practice.md#p24--exponential) · [P25](./03-practice.md#p25--value-of-the-inverse) · [M8](./02-solved-numericals.md#m8--inverse-with-a-logarithm) · [A1](./02-solved-numericals.md#a1--meeting-its-inverse) · [A15](./02-solved-numericals.md#a15--how-bright-is-the-sun) · [P37](./03-practice.md#p37--falling-and-its-inverse)
 
 ---
 
@@ -829,7 +829,7 @@ $2f(2)=3-\frac32+0$: $f(2)=\mathbf{\frac34}$.
 
 </details>
 
-🎯 **More of this kind:** [P14](./03-practice.md#p14) · [P26](./03-practice.md#p26) · [P27](./03-practice.md#p27) · [M9](./02-solved-numericals.md#m9) · [M10](./02-solved-numericals.md#m10) · [A2](./02-solved-numericals.md#a2) · [A3](./02-solved-numericals.md#a3) · [A8](./02-solved-numericals.md#a8) · [P40](./03-practice.md#p40)
+🎯 **More of this kind:** [P14](./03-practice.md#p14--one-value) · [P26](./03-practice.md#p26--minus-x) · [P27](./03-practice.md#p27--product-rule) · [M9](./02-solved-numericals.md#m9--swap-x-and-1x) · [M10](./02-solved-numericals.md#m10--adding-up) · [A2](./02-solved-numericals.md#a2--pairs-that-add-to-one) · [A3](./02-solved-numericals.md#a3--polynomial-with-a-mirror) · [A8](./02-solved-numericals.md#a8--two-shifted-arguments) · [P40](./03-practice.md#p40--two-variables)
 
 ---
 
@@ -905,7 +905,7 @@ $50=48+2$: $f(49)+f(50)=\mathbf5$.
 
 </details>
 
-🎯 **More of this kind:** [B11](./02-solved-numericals.md#b11) · [B12](./02-solved-numericals.md#b12) · [P15](./03-practice.md#p15) · [P28](./03-practice.md#p28) · [P41](./03-practice.md#p41) · [P42](./03-practice.md#p42) · [M12](./02-solved-numericals.md#m12) · [A12](./02-solved-numericals.md#a12)
+🎯 **More of this kind:** [B11](./02-solved-numericals.md#b11--even-or-odd) · [B12](./02-solved-numericals.md#b12--common-period) · [P15](./03-practice.md#p15--odd-at-zero) · [P28](./03-practice.md#p28--period-of-a-cosine-square) · [P41](./03-practice.md#p41--quotient-rule) · [P42](./03-practice.md#p42--line-and-centre) · [M12](./02-solved-numericals.md#m12--hidden-periods) · [A12](./02-solved-numericals.md#a12--between-two-mirrors)
 
 ---
 
@@ -976,7 +976,7 @@ $I=1$: $x^2=1$: $x=1$. $I=2$: $x^2=4$: $x=2$. **Solutions** $\mathbf{1}$ **and**
 
 </details>
 
-🎯 **More of this kind:** [B15](./02-solved-numericals.md#b15) · [P29](./03-practice.md#p29) · [P30](./03-practice.md#p30) · [P43](./03-practice.md#p43) · [P44](./03-practice.md#p44) · [M11](./02-solved-numericals.md#m11) · [M14](./02-solved-numericals.md#m14) · [A10](./02-solved-numericals.md#a10) · [A11](./02-solved-numericals.md#a11)
+🎯 **More of this kind:** [B15](./02-solved-numericals.md#b15--range-of-a-parabola) · [P29](./03-practice.md#p29--range-of-a-fraction) · [P30](./03-practice.md#p30--whole-part) · [P43](./03-practice.md#p43--three-roots) · [P44](./03-practice.md#p44--three-quantities) · [M11](./02-solved-numericals.md#m11--range-with-d) · [M14](./02-solved-numericals.md#m14--quadratic-with-x) · [A10](./02-solved-numericals.md#a10--line-plus-half-circle) · [A11](./02-solved-numericals.md#a11--whole-and-rest)
 
 ---
 

@@ -131,7 +131,7 @@ For A ⇌ B + C with start $a$: $x = a\alpha$.
 For **2HI** ⇌ $\mathrm{H_2+I_2}$ with start $a$: if $x$ mol $\mathrm{H_2}$ form, then $2x$ HI are broken, so $\alpha = \dfrac{2x}a$.
 
 > [!WARNING]
-> Read the last line of the question twice. "What percentage is dissociated" asks for $\alpha$, not $x$. See [M11](./02-solved-numericals.md#m11).
+> Read the last line of the question twice. "What percentage is dissociated" asks for $\alpha$, not $x$. See [M11](./02-solved-numericals.md#m11--starting-from-the-product).
 
 </details>
 
@@ -168,7 +168,7 @@ $$\boxed{\text{Larger volume} \Rightarrow \text{more gas moles} \qquad \text{sma
 
 <details><summary>📝 Text version (copy / search, clickable links)</summary>
 
-**1. A reactant added at constant pressure.** Usually it goes forward. But in the ammonia mixture, if more than half of the gas is $\mathrm{N_2}$, more $\mathrm{N_2}$ sends it **backward** ([A10](./02-solved-numericals.md#a10)).
+**1. A reactant added at constant pressure.** Usually it goes forward. But in the ammonia mixture, if more than half of the gas is $\mathrm{N_2}$, more $\mathrm{N_2}$ sends it **backward** ([A10](./02-solved-numericals.md#a10--adding-a-reactant-going-backward)).
 
 **2. Is it darker or lighter?** Halve the volume of $\mathrm{N_2O_4}$ and $\mathrm{NO_2}$. At once it gets darker, because the gas is squeezed. Then it gets a little lighter by the shift. In the end it is still **darker** than before.
 
@@ -216,7 +216,7 @@ $\ln K$ against $\dfrac1T$ is a straight line. Its slope is $-\dfrac{\Delta H^\c
 **The air of Venus.** The surface is at $740$ K under $92$ bar, and the air is almost pure $\mathrm{CO_2}$. One idea is that this pressure is set by an equilibrium between the air and carbonate rocks, as in a lime kiln. On Earth the oceans and rocks hold most of the $\mathrm{CO_2}$ as limestone.
 
 > [!NOTE]
-> Try [P40](./03-practice.md#p40) for hydrogen in a star.
+> Try [P40](./03-practice.md#p40--atoms-in-thin-gas) for hydrogen in a star.
 
 </details>
 

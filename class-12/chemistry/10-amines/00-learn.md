@@ -94,7 +94,7 @@ tert-butylamine is tertiary. It is **primary**.
 
 </details>
 
-🎯 **More of this kind:** [B1](./02-solved-numericals.md#b1) · [B2](./02-solved-numericals.md#b2) · [B3](./02-solved-numericals.md#b3) · [B15](./02-solved-numericals.md#b15) · [M4](./02-solved-numericals.md#m4) · [M14](./02-solved-numericals.md#m14) · [P1](./03-practice.md#p1) · [P2](./03-practice.md#p2) · [P6](./03-practice.md#p6) · [P18](./03-practice.md#p18)
+🎯 **More of this kind:** [B1](./02-solved-numericals.md#b1--four-names) · [B2](./02-solved-numericals.md#b2--isomers) · [B3](./02-solved-numericals.md#b3--which-class) · [B15](./02-solved-numericals.md#b15--boiling-order) · [M4](./02-solved-numericals.md#m4--five-aromatic-isomers) · [M14](./02-solved-numericals.md#m14--separate-them) · [P1](./03-practice.md#p1--side-group) · [P2](./03-practice.md#p2--class) · [P6](./03-practice.md#p6--no-h-bond) · [P18](./03-practice.md#p18--into-water)
 
 ---
 
@@ -164,7 +164,7 @@ $\mathrm{CH_3Br\to CH_3CN\to CH_3CH_2NH_2}$: $1\to2$ C. Correct.
 
 </details>
 
-🎯 **More of this kind:** [B4](./02-solved-numericals.md#b4) · [B13](./02-solved-numericals.md#b13) · [M13](./02-solved-numericals.md#m13) · [A13](./02-solved-numericals.md#a13) · [P3](./03-practice.md#p3) · [P4](./03-practice.md#p4) · [P16](./03-practice.md#p16) · [P17](./03-practice.md#p17)
+🎯 **More of this kind:** [B4](./02-solved-numericals.md#b4--two-ways-with-an-amide) · [B13](./02-solved-numericals.md#b13--not-with-gabriel) · [M13](./02-solved-numericals.md#m13--up-and-down) · [A13](./02-solved-numericals.md#a13--from-co-to-cn) · [P3](./03-practice.md#p3--nitro) · [P4](./03-practice.md#p4--from-nitrile) · [P16](./03-practice.md#p16--pure-primary) · [P17](./03-practice.md#p17--alcohol-to-amine)
 
 ---
 
@@ -239,7 +239,7 @@ Acids with $\mathrm{Br_2}$/NaOH give amines (three times in the coaching notes).
 
 </details>
 
-🎯 **More of this kind:** [P5](./03-practice.md#p5) · [M1](./02-solved-numericals.md#m1) · [M5](./02-solved-numericals.md#m5) · [A1](./02-solved-numericals.md#a1) · [A14](./02-solved-numericals.md#a14) · [P35](./03-practice.md#p35) · [P36](./03-practice.md#p36)
+🎯 **More of this kind:** [P5](./03-practice.md#p5--one-less) · [M1](./02-solved-numericals.md#m1--hofmann-with-numbers) · [M5](./02-solved-numericals.md#m5--a-b-c) · [A1](./02-solved-numericals.md#a1--the-jump-keeps-its-shape) · [A14](./02-solved-numericals.md#a14--curtius) · [P35](./03-practice.md#p35--in-between) · [P36](./03-practice.md#p36--schmidt)
 
 ---
 
@@ -313,7 +313,7 @@ $3.27$, $3.38$, $4.22$ and $3.00$, $3.25$, $3.29$. Correct.
 
 </details>
 
-🎯 **More of this kind:** [B5](./02-solved-numericals.md#b5) · [B6](./02-solved-numericals.md#b6) · [P7](./03-practice.md#p7) · [M15](./02-solved-numericals.md#m15) · [P19](./03-practice.md#p19) · [P20](./03-practice.md#p20)
+🎯 **More of this kind:** [B5](./02-solved-numericals.md#b5--methylamines-in-water) · [B6](./02-solved-numericals.md#b6--ethylamines-in-water) · [P7](./03-practice.md#p7--small-number) · [M15](./02-solved-numericals.md#m15--ph-of-an-amine) · [P19](./03-practice.md#p19--gas) · [P20](./03-practice.md#p20--factor)
 
 ---
 
@@ -387,7 +387,7 @@ Benzylamine is a weak base because of its ring.
 
 </details>
 
-🎯 **More of this kind:** [B7](./02-solved-numericals.md#b7) · [P8](./03-practice.md#p8) · [M6](./02-solved-numericals.md#m6) · [P21](./03-practice.md#p21) · [A15](./02-solved-numericals.md#a15)
+🎯 **More of this kind:** [B7](./02-solved-numericals.md#b7--why-so-weak) · [P8](./03-practice.md#p8--pull) · [M6](./02-solved-numericals.md#m6--rank-them) · [P21](./03-practice.md#p21--ortho) · [A15](./02-solved-numericals.md#a15--too-narrow)
 
 ---
 
@@ -456,7 +456,7 @@ $1^\circ$, $2^\circ$ **and $3^\circ$** amines give amides (three pages of the co
 
 </details>
 
-🎯 **More of this kind:** [B8](./02-solved-numericals.md#b8) · [P9](./03-practice.md#p9) · [M9](./02-solved-numericals.md#m9) · [M11](./02-solved-numericals.md#m11) · [P22](./03-practice.md#p22) · [P23](./03-practice.md#p23)
+🎯 **More of this kind:** [B8](./02-solved-numericals.md#b8--terrible-smell) · [P9](./03-practice.md#p9--no-amide) · [M9](./02-solved-numericals.md#m9--count-the-amino-groups) · [M11](./02-solved-numericals.md#m11--until-it-stops) · [P22](./03-practice.md#p22--count) · [P23](./03-practice.md#p23--isocyanide)
 
 ---
 
@@ -527,7 +527,7 @@ Benzylamine gives a stable diazonium salt because it has a ring. The $\mathrm{NH
 
 </details>
 
-🎯 **More of this kind:** [B10](./02-solved-numericals.md#b10) · [P10](./03-practice.md#p10) · [M8](./02-solved-numericals.md#m8) · [P24](./03-practice.md#p24) · [A7](./02-solved-numericals.md#a7)
+🎯 **More of this kind:** [B10](./02-solved-numericals.md#b10--cold-nitrous-acid) · [P10](./03-practice.md#p10--yellow-oil) · [M8](./02-solved-numericals.md#m8--measure-the-gas) · [P24](./03-practice.md#p24--on-the-ring) · [A7](./02-solved-numericals.md#a7--find-a-and-b)
 
 ---
 
@@ -600,7 +600,7 @@ $2^\circ$ gives nothing. It reacts, but the product does not dissolve.
 
 </details>
 
-🎯 **More of this kind:** [B9](./02-solved-numericals.md#b9) · [P11](./03-practice.md#p11) · [M10](./02-solved-numericals.md#m10) · [P25](./03-practice.md#p25)
+🎯 **More of this kind:** [B9](./02-solved-numericals.md#b9--hinsberg) · [P11](./03-practice.md#p11--clear-in-alkali) · [M10](./02-solved-numericals.md#m10--tell-them-apart) · [P25](./03-practice.md#p25--hinsberg-reagent)
 
 ---
 
@@ -674,7 +674,7 @@ $\mathrm{NH_2}$ directs to meta. Not $\mathrm{NH_2}$, but $\mathrm{NH_3^+}$.
 
 </details>
 
-🎯 **More of this kind:** [B11](./02-solved-numericals.md#b11) · [B12](./02-solved-numericals.md#b12) · [P12](./03-practice.md#p12) · [P13](./03-practice.md#p13) · [M7](./02-solved-numericals.md#m7) · [P26](./03-practice.md#p26) · [A8](./02-solved-numericals.md#a8)
+🎯 **More of this kind:** [B11](./02-solved-numericals.md#b11--bromine-water) · [B12](./02-solved-numericals.md#b12--only-one-bromine) · [P12](./03-practice.md#p12--white-solid) · [P13](./03-practice.md#p13--no-friedelcrafts) · [M7](./02-solved-numericals.md#m7--surprise-in-nitration) · [P26](./03-practice.md#p26--mass) · [A8](./02-solved-numericals.md#a8--sulphanilic-acid)
 
 ---
 
@@ -748,7 +748,7 @@ Aniline + HCl + Cu gives chlorobenzene (coaching notes). First the salt!
 
 </details>
 
-🎯 **More of this kind:** [B14](./02-solved-numericals.md#b14) · [P14](./03-practice.md#p14) · [M2](./02-solved-numericals.md#m2) · [M3](./02-solved-numericals.md#m3) · [M12](./02-solved-numericals.md#m12) · [P27](./03-practice.md#p27) · [P28](./03-practice.md#p28) · [P29](./03-practice.md#p29) · [A11](./02-solved-numericals.md#a11)
+🎯 **More of this kind:** [B14](./02-solved-numericals.md#b14--five-partners) · [P14](./03-practice.md#p14--cold) · [M2](./02-solved-numericals.md#m2--three-bromines-no-nitrogen) · [M3](./02-solved-numericals.md#m3--meta-place) · [M12](./02-solved-numericals.md#m12--aniline-to-benzoic-acid) · [P27](./03-practice.md#p27--fluorine) · [P28](./03-practice.md#p28--take-it-off) · [P29](./03-practice.md#p29--gas-again) · [A11](./02-solved-numericals.md#a11--meta-to-methyl)
 
 ---
 
@@ -822,7 +822,7 @@ Azo coupling with aniline in strong alkali. There $\mathrm{ArN_2^+}$ is destroye
 
 </details>
 
-🎯 **More of this kind:** [P15](./03-practice.md#p15) · [P30](./03-practice.md#p30) · [A9](./02-solved-numericals.md#a9) · [A10](./02-solved-numericals.md#a10) · [P31](./03-practice.md#p31)
+🎯 **More of this kind:** [P15](./03-practice.md#p15--orange) · [P30](./03-practice.md#p30--naphthol) · [A9](./02-solved-numericals.md#a9--which-ph) · [A10](./02-solved-numericals.md#a10--para-is-taken) · [P31](./03-practice.md#p31--dye)
 
 ---
 
@@ -891,7 +891,7 @@ Pyrrole has N–H like piperidine, so it is a base.
 
 </details>
 
-🎯 **More of this kind:** [A6](./02-solved-numericals.md#a6) · [P37](./03-practice.md#p37) · [P38](./03-practice.md#p38) · [P39](./03-practice.md#p39)
+🎯 **More of this kind:** [A6](./02-solved-numericals.md#a6--nitrogen-in-many-coats) · [P37](./03-practice.md#p37--pyridine-or-aniline) · [P38](./03-practice.md#p38--six-electrons) · [P39](./03-practice.md#p39--sp)
 
 ---
 
@@ -964,7 +964,7 @@ Saytzeff always.
 
 </details>
 
-🎯 **More of this kind:** [A4](./02-solved-numericals.md#a4) · [A5](./02-solved-numericals.md#a5) · [P32](./03-practice.md#p32) · [P33](./03-practice.md#p33) · [P34](./03-practice.md#p34) · [A2](./02-solved-numericals.md#a2) · [A3](./02-solved-numericals.md#a3) · [P40](./03-practice.md#p40) · [P41](./03-practice.md#p41) · [A12](./02-solved-numericals.md#a12) · [P42](./03-practice.md#p42) · [P43](./03-practice.md#p43) · [P44](./03-practice.md#p44) · [P45](./03-practice.md#p45)
+🎯 **More of this kind:** [A4](./02-solved-numericals.md#a4--against-saytzeff) · [A5](./02-solved-numericals.md#a5--open-the-ring) · [P32](./03-practice.md#p32--elimination) · [P33](./03-practice.md#p33--no-beta-h) · [P34](./03-practice.md#p34--rounds) · [A2](./02-solved-numericals.md#a2--the-ring-grows) · [A3](./02-solved-numericals.md#a3--it-moves) · [P40](./03-practice.md#p40--grow) · [P41](./03-practice.md#p41--neopentyl) · [A12](./02-solved-numericals.md#a12--the-medium-decides) · [P42](./03-practice.md#p42--hydrogen) · [P43](./03-practice.md#p43--neutral) · [P44](./03-practice.md#p44--half-of-them) · [P45](./03-practice.md#p45--oxidation-number)
 
 ---
 

@@ -380,25 +380,25 @@ Flat layers: $n\sin\theta$ is the same everywhere. The ray turns back where $n=n
 
 | Idea | Start here | Then this | Go deeper |
 |---|---|---|---|
-| Mirrors | [B1](./02-solved-numericals.md#b1), [B2](./02-solved-numericals.md#b2), [B3](./02-solved-numericals.md#b3), [P1](./03-practice.md#p1), [P2](./03-practice.md#p2), [P3](./03-practice.md#p3) | [M1](./02-solved-numericals.md#m1), [P16](./03-practice.md#p16), [P17](./03-practice.md#p17) |  |
-| Bending | [B4](./02-solved-numericals.md#b4), [P4](./03-practice.md#p4) | [P18](./03-practice.md#p18) |  |
-| Slab, depth | [B5](./02-solved-numericals.md#b5), [P5](./03-practice.md#p5) | [M2](./02-solved-numericals.md#m2), [M15](./02-solved-numericals.md#m15), [P19](./03-practice.md#p19) | [A13](./02-solved-numericals.md#a13) |
-| Total reflection | [B6](./02-solved-numericals.md#b6), [P6](./03-practice.md#p6) | [M3](./02-solved-numericals.md#m3), [M4](./02-solved-numericals.md#m4), [M13](./02-solved-numericals.md#m13), [P20](./03-practice.md#p20), [P21](./03-practice.md#p21) |  |
-| Curved surface | [B7](./02-solved-numericals.md#b7) | [M11](./02-solved-numericals.md#m11), [M12](./02-solved-numericals.md#m12), [P22](./03-practice.md#p22) | [A14](./02-solved-numericals.md#a14) |
-| Lenses | [B8](./02-solved-numericals.md#b8), [B9](./02-solved-numericals.md#b9), [B11](./02-solved-numericals.md#b11), [P7](./03-practice.md#p7), [P8](./03-practice.md#p8), [P9](./03-practice.md#p9) | [M14](./02-solved-numericals.md#m14), [P23](./03-practice.md#p23), [P24](./03-practice.md#p24) |  |
-| Power, several | [B10](./02-solved-numericals.md#b10), [P10](./03-practice.md#p10) | [M6](./02-solved-numericals.md#m6), [P25](./03-practice.md#p25) |  |
-| Prism | [B12](./02-solved-numericals.md#b12), [P11](./03-practice.md#p11) | [M7](./02-solved-numericals.md#m7), [P26](./03-practice.md#p26) | [A11](./02-solved-numericals.md#a11) |
-| Colours | [B13](./02-solved-numericals.md#b13), [P12](./03-practice.md#p12), [P13](./03-practice.md#p13) | [P27](./03-practice.md#p27) |  |
-| Eye, magnifier | [B14](./02-solved-numericals.md#b14), [P14](./03-practice.md#p14) | [M10](./02-solved-numericals.md#m10), [P28](./03-practice.md#p28) |  |
-| Microscope |  | [M8](./02-solved-numericals.md#m8), [P29](./03-practice.md#p29) |  |
-| Telescope | [B15](./02-solved-numericals.md#b15), [P15](./03-practice.md#p15) | [M9](./02-solved-numericals.md#m9), [P30](./03-practice.md#p30) |  |
-| Changed lenses |  | [M5](./02-solved-numericals.md#m5) | [A1](./02-solved-numericals.md#a1), [A3](./02-solved-numericals.md#a3), [A12](./02-solved-numericals.md#a12), [A15](./02-solved-numericals.md#a15), [P31](./03-practice.md#p31), [P32](./03-practice.md#p32), [P33](./03-practice.md#p33) |
-| Two media |  |  | [A10](./02-solved-numericals.md#a10), [P34](./03-practice.md#p34) |
-| Moving |  |  | [A5](./02-solved-numericals.md#a5), [A6](./02-solved-numericals.md#a6), [P35](./03-practice.md#p35), [P36](./03-practice.md#p36) |
-| Twice sharp |  |  | [A2](./02-solved-numericals.md#a2), [P37](./03-practice.md#p37), [P38](./03-practice.md#p38) |
-| Layers |  |  | [A9](./02-solved-numericals.md#a9), [P39](./03-practice.md#p39), [P40](./03-practice.md#p40) |
-| Prism limit |  |  | [A4](./02-solved-numericals.md#a4), [P41](./03-practice.md#p41), [P42](./03-practice.md#p42) |
-| Pairs |  |  | [A7](./02-solved-numericals.md#a7), [A8](./02-solved-numericals.md#a8), [P43](./03-practice.md#p43), [P44](./03-practice.md#p44), [P45](./03-practice.md#p45) |
+| Mirrors | [B1](./02-solved-numericals.md#b1--two-plane-mirrors), [B2](./02-solved-numericals.md#b2--concave-mirror), [B3](./02-solved-numericals.md#b3--convex-mirror), [P1](./03-practice.md#p1--turn-the-mirror), [P2](./03-practice.md#p2--your-mirror), [P3](./03-practice.md#p3--at-c) | [M1](./02-solved-numericals.md#m1--three-times-as-large), [P16](./03-practice.md#p16--size-of-the-image), [P17](./03-practice.md#p17--driving-mirror) |  |
+| Bending | [B4](./02-solved-numericals.md#b4--bend), [P4](./03-practice.md#p4--speed) | [P18](./03-practice.md#p18--total-bending) |  |
+| Slab, depth | [B5](./02-solved-numericals.md#b5--coin-in-water), [P5](./03-practice.md#p5--two-liquids) | [M2](./02-solved-numericals.md#m2--through-a-slab), [M15](./02-solved-numericals.md#m15--lifted), [P19](./03-practice.md#p19--rate) | [A13](./02-solved-numericals.md#a13--bird-and-fish) |
+| Total reflection | [B6](./02-solved-numericals.md#b6--critical-angle), [P6](./03-practice.md#p6--diamond) | [M3](./02-solved-numericals.md#m3--circle-of-light), [M4](./02-solved-numericals.md#m4--fibre), [M13](./02-solved-numericals.md#m13--prism-as-mirror), [P20](./03-practice.md#p20--from-the-bottom), [P21](./03-practice.md#p21--critical-and-speed) |  |
+| Curved surface | [B7](./02-solved-numericals.md#b7--one-surface) | [M11](./02-solved-numericals.md#m11--crystal-ball), [M12](./02-solved-numericals.md#m12--bubble), [P22](./03-practice.md#p22--flat-and-curved) | [A14](./02-solved-numericals.md#a14--straight-back) |
+| Lenses | [B8](./02-solved-numericals.md#b8--lens-maker), [B9](./02-solved-numericals.md#b9--convex-lens), [B11](./02-solved-numericals.md#b11--concave-lens), [P7](./03-practice.md#p7--equal-size), [P8](./03-practice.md#p8--covered), [P9](./03-practice.md#p9--plano-convex) | [M14](./02-solved-numericals.md#m14--picture-of-the-sun), [P23](./03-practice.md#p23--virtual-object), [P24](./03-practice.md#p24--half-as-large) |  |
+| Power, several | [B10](./02-solved-numericals.md#b10--powers), [P10](./03-practice.md#p10--opticians) | [M6](./02-solved-numericals.md#m6--three-lenses), [P25](./03-practice.md#p25--apart) |  |
+| Prism | [B12](./02-solved-numericals.md#b12--prism), [P11](./03-practice.md#p11--sum) | [M7](./02-solved-numericals.md#m7--smallest-deviation), [P26](./03-practice.md#p26--e-from-i) | [A11](./02-solved-numericals.md#a11--at-the-smallest-deviation) |
+| Colours | [B13](./02-solved-numericals.md#b13--thin-prism), [P12](./03-practice.md#p12--which-colour), [P13](./03-practice.md#p13--blue-sky) | [P27](./03-practice.md#p27--dispersive-power) |  |
+| Eye, magnifier | [B14](./02-solved-numericals.md#b14--magnifier), [P14](./03-practice.md#p14--jeweller) | [M10](./02-solved-numericals.md#m10--glasses), [P28](./03-practice.md#p28--reading-glasses) |  |
+| Microscope |  | [M8](./02-solved-numericals.md#m8--microscope), [P29](./03-practice.md#p29--rough-formula) |  |
+| Telescope | [B15](./02-solved-numericals.md#b15--telescope), [P15](./03-practice.md#p15--large-objective) | [M9](./02-solved-numericals.md#m9--telescope-at-the-near-point), [P30](./03-practice.md#p30--moon) |  |
+| Changed lenses |  | [M5](./02-solved-numericals.md#m5--under-water) | [A1](./02-solved-numericals.md#a1--silvered), [A3](./02-solved-numericals.md#a3--saw), [A12](./02-solved-numericals.md#a12--back-to-itself), [A15](./02-solved-numericals.md#a15--water-in-the-mirror), [P31](./03-practice.md#p31--same-as-liquid), [P32](./03-practice.md#p32--mirror-in-water), [P33](./03-practice.md#p33--silver-behind) |
+| Two media |  |  | [A10](./02-solved-numericals.md#a10--air-here-water-there), [P34](./03-practice.md#p34--drop) |
+| Moving |  |  | [A5](./02-solved-numericals.md#a5--fast-image), [A6](./02-solved-numericals.md#a6--from-the-focal-points), [P35](./03-practice.md#p35--moving-lens), [P36](./03-practice.md#p36--up-and-down) |
+| Twice sharp |  |  | [A2](./02-solved-numericals.md#a2--two-sharp-pictures), [P37](./03-practice.md#p37--smallest-distance), [P38](./03-practice.md#p38--once-only) |
+| Layers |  |  | [A9](./02-solved-numericals.md#a9--turning-back), [P39](./03-practice.md#p39--star-at-the-horizon), [P40](./03-practice.md#p40--mirage) |
+| Prism limit |  |  | [A4](./02-solved-numericals.md#a4--no-way-out), [P41](./03-practice.md#p41--grazing), [P42](./03-practice.md#p42--right-angled-prism) |
+| Pairs |  |  | [A7](./02-solved-numericals.md#a7--no-colour-error), [A8](./02-solved-numericals.md#a8--bent-but-white), [P43](./03-practice.md#p43--colours-only), [P44](./03-practice.md#p44--colour-error), [P45](./03-practice.md#p45--two-lenses-of-one-glass) |
 
 ---
 

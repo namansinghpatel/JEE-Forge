@@ -433,16 +433,16 @@ $$r = \frac{v^2}{g\cos\phi}$$
 
 | Idea | Start here | Then this | Go deeper |
 |---|---|---|---|
-| Distance, displacement, turning back | [B4](./02-solved-numericals.md#b4) | [M2](./02-solved-numericals.md#m2) | [A13](./02-solved-numericals.md#a13) |
-| Graphs | [B5](./02-solved-numericals.md#b5) | [M1](./02-solved-numericals.md#m1) | [A14](./02-solved-numericals.md#a14), [P45](./03-practice.md#p45) |
-| Gravity, two bodies | [B8](./02-solved-numericals.md#b8) | [M6](./02-solved-numericals.md#m6), [M7](./02-solved-numericals.md#m7) | [P21](./03-practice.md#p21), [P29](./03-practice.md#p29) |
-| Varying acceleration, drag | [P19](./03-practice.md#p19) | [M3](./02-solved-numericals.md#m3), [M4](./02-solved-numericals.md#m4) | [A2](./02-solved-numericals.md#a2), [P32](./03-practice.md#p32) |
-| Projectile basics | [B10](./02-solved-numericals.md#b10) | [M8](./02-solved-numericals.md#m8), [M9](./02-solved-numericals.md#m9) | [A4](./02-solved-numericals.md#a4), [A12](./02-solved-numericals.md#a12) |
-| Slopes and bounces | [M11](./02-solved-numericals.md#m11) | [P25](./03-practice.md#p25) | [A3](./02-solved-numericals.md#a3), [A11](./02-solved-numericals.md#a11) |
-| River, rain, wind | [B14](./02-solved-numericals.md#b14), [B15](./02-solved-numericals.md#b15) | [M12](./02-solved-numericals.md#m12), [M13](./02-solved-numericals.md#m13) | [A7](./02-solved-numericals.md#a7), [A15](./02-solved-numericals.md#a15) |
-| Closest approach, collisions | [B13](./02-solved-numericals.md#b13) | [M14](./02-solved-numericals.md#m14) | [A5](./02-solved-numericals.md#a5), [P28](./03-practice.md#p28) |
-| Chases and linked motion | [P31](./03-practice.md#p31) | [A6](./02-solved-numericals.md#a6) | [A8](./02-solved-numericals.md#a8), [P38](./03-practice.md#p38) |
-| Curved paths | [P15](./03-practice.md#p15) | [P30](./03-practice.md#p30) | [A9](./02-solved-numericals.md#a9), [P39](./03-practice.md#p39) |
+| Distance, displacement, turning back | [B4](./02-solved-numericals.md#b4--velocity-from-position) | [M2](./02-solved-numericals.md#m2--distance-is-not-displacement) | [A13](./02-solved-numericals.md#a13--reading-xt) |
+| Graphs | [B5](./02-solved-numericals.md#b5--area-under-vt) | [M1](./02-solved-numericals.md#m1--start-and-stop) | [A14](./02-solved-numericals.md#a14--matching-find-the-acceleration), [P45](./03-practice.md#p45--quickest-trip) |
+| Gravity, two bodies | [B8](./02-solved-numericals.md#b8--ball-thrown-up) | [M6](./02-solved-numericals.md#m6--stone-from-a-rising-balloon), [M7](./02-solved-numericals.md#m7--two-balls-2-s-apart) | [P21](./03-practice.md#p21--bolt-in-a-lift), [P29](./03-practice.md#p29--one-up-one-down) |
+| Varying acceleration, drag | [P19](./03-practice.md#p19--approaching-a-limit) | [M3](./02-solved-numericals.md#m3--slowing-in-water), [M4](./02-solved-numericals.md#m4--acceleration-depends-on-position) | [A2](./02-solved-numericals.md#a2--thrown-up-against-air-drag), [P32](./03-practice.md#p32--drag-that-depends-on-v) |
+| Projectile basics | [B10](./02-solved-numericals.md#b10--basic-projectile) | [M8](./02-solved-numericals.md#m8--same-height-twice), [M9](./02-solved-numericals.md#m9--over-the-wall) | [A4](./02-solved-numericals.md#a4--everything-about-one-projectile), [A12](./02-solved-numericals.md#a12--least-speed-to-hit-a-target) |
+| Slopes and bounces | [M11](./02-solved-numericals.md#m11--throwing-down-a-slope) | [P25](./03-practice.md#p25--up-a-37-slope) | [A3](./02-solved-numericals.md#a3--longest-throw-on-a-slope), [A11](./02-solved-numericals.md#a11--bouncing-down-a-slope) |
+| River, rain, wind | [B14](./02-solved-numericals.md#b14--umbrella), [B15](./02-solved-numericals.md#b15--straight-across-the-river) | [M12](./02-solved-numericals.md#m12--two-ways-to-cross), [M13](./02-solved-numericals.md#m13--rain-that-changes-direction) | [A7](./02-solved-numericals.md#a7--river-faster-than-the-swimmer), [A15](./02-solved-numericals.md#a15--aeroplane-in-a-wind) |
+| Closest approach, collisions | [B13](./02-solved-numericals.md#b13--two-trains) | [M14](./02-solved-numericals.md#m14--closest-approach-of-two-ships) | [A5](./02-solved-numericals.md#a5--two-balls-meet-in-the-air), [P28](./03-practice.md#p28--will-they-collide) |
+| Chases and linked motion | [P31](./03-practice.md#p31--just-catch-it) | [A6](./02-solved-numericals.md#a6--chasing-each-other) | [A8](./02-solved-numericals.md#a8--boat-pulled-by-a-rope), [P38](./03-practice.md#p38--sliding-ladder) |
+| Curved paths | [P15](./03-practice.md#p15--faster-or-slower) | [P30](./03-practice.md#p30--average-acceleration-on-a-circle) | [A9](./02-solved-numericals.md#a9--when-do-the-two-accelerations-become-equal), [P39](./03-practice.md#p39--radius-of-curvature) |
 
 ---
 

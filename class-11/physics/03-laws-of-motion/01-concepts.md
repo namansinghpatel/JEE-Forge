@@ -359,14 +359,14 @@ Rocket rising vertically from rest with constant $g$: $\;v = u\ln\dfrac{m_0}{m}-
 
 | Idea | Start here | Then this | Go deeper |
 |---|---|---|---|
-| Impulse and F–t graphs | [B4](./02-solved-numericals.md#b4) | [M7](./02-solved-numericals.md#m7) | [P45](./03-practice.md#p45) |
-| Friction limits | [B6](./02-solved-numericals.md#b6) | [M1](./02-solved-numericals.md#m1), [M2](./02-solved-numericals.md#m2) | [A12](./02-solved-numericals.md#a12), [A14](./02-solved-numericals.md#a14) |
-| Block on block | [B10](./02-solved-numericals.md#b10) | [M4](./02-solved-numericals.md#m4) | [A2](./02-solved-numericals.md#a2), [P32](./03-practice.md#p32) |
-| Pulleys and constraints | [B11](./02-solved-numericals.md#b11) | [M5](./02-solved-numericals.md#m5) | [A3](./02-solved-numericals.md#a3), [A11](./02-solved-numericals.md#a11), [P33](./03-practice.md#p33) |
-| Wedges and pseudo force | [B5](./02-solved-numericals.md#b5) | [M9](./02-solved-numericals.md#m9), [M10](./02-solved-numericals.md#m10) | [A1](./02-solved-numericals.md#a1), [A10](./02-solved-numericals.md#a10) |
-| Banking, cones, rotors | [B13](./02-solved-numericals.md#b13) | [M11](./02-solved-numericals.md#m11), [M13](./02-solved-numericals.md#m13) | [A4](./02-solved-numericals.md#a4), [A15](./02-solved-numericals.md#a15) |
-| Turntables and strings | [B15](./02-solved-numericals.md#b15) | [P26](./03-practice.md#p26) | [A5](./02-solved-numericals.md#a5), [P35](./03-practice.md#p35) |
-| Variable mass | [P12](./03-practice.md#p12) | [M14](./02-solved-numericals.md#m14) | [A8](./02-solved-numericals.md#a8), [A9](./02-solved-numericals.md#a9) |
+| Impulse and F–t graphs | [B4](./02-solved-numericals.md#b4--area-under-ft) | [M7](./02-solved-numericals.md#m7--force-that-grows-with-time) | [P45](./03-practice.md#p45--lifted-off-the-floor) |
+| Friction limits | [B6](./02-solved-numericals.md#b6--friction-adjusts-itself) | [M1](./02-solved-numericals.md#m1--the-best-angle-to-pull), [M2](./02-solved-numericals.md#m2--range-of-the-hanging-mass) | [A12](./02-solved-numericals.md#a12--pushing-sideways-on-a-slope), [A14](./02-solved-numericals.md#a14--matching-friction-on-one-block) |
+| Block on block | [B10](./02-solved-numericals.md#b10--contact-force-depends-on-the-side) | [M4](./02-solved-numericals.md#m4--block-on-block) | [A2](./02-solved-numericals.md#a2--two-rough-surfaces), [P32](./03-practice.md#p32--pulling-the-lower-of-two-blocks) |
+| Pulleys and constraints | [B11](./02-solved-numericals.md#b11--atwood-machine) | [M5](./02-solved-numericals.md#m5--movable-pulley) | [A3](./02-solved-numericals.md#a3--double-atwood-machine), [A11](./02-solved-numericals.md#a11--rod-joining-two-rings), [P33](./03-practice.md#p33--double-atwood-moving) |
+| Wedges and pseudo force | [B5](./02-solved-numericals.md#b5--weighing-in-a-lift) | [M9](./02-solved-numericals.md#m9--wedge-that-holds-the-block), [M10](./02-solved-numericals.md#m10--stuck-to-a-moving-cart) | [A1](./02-solved-numericals.md#a1--block-on-a-free-wedge), [A10](./02-solved-numericals.md#a10--accelerating-wedge-with-friction) |
+| Banking, cones, rotors | [B13](./02-solved-numericals.md#b13--flat-curve) | [M11](./02-solved-numericals.md#m11--banked-road-with-friction), [M13](./02-solved-numericals.md#m13--conical-pendulum) | [A4](./02-solved-numericals.md#a4--bead-on-a-spinning-hoop), [A15](./02-solved-numericals.md#a15--speeding-up-on-a-curve) |
+| Turntables and strings | [B15](./02-solved-numericals.md#b15--will-the-string-break) | [P26](./03-practice.md#p26--coin-on-a-record) | [A5](./02-solved-numericals.md#a5--two-blocks-on-a-turntable), [P35](./03-practice.md#p35--blocks-on-opposite-sides) |
+| Variable mass | [P12](./03-practice.md#p12--water-on-a-wall) | [M14](./02-solved-numericals.md#m14--machine-gun) | [A8](./02-solved-numericals.md#a8--rocket), [A9](./02-solved-numericals.md#a9--filling-cart-and-leaking-cart) |
 
 ---
 

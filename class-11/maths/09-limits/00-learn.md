@@ -100,7 +100,7 @@ This is the real meaning of "as close as you like": for every wish there is an a
 
 </details>
 
-🎯 **More of this kind:** [B1](./02-solved-numericals.md#b1) · [B11](./02-solved-numericals.md#b11) · [P1](./03-practice.md#p1)
+🎯 **More of this kind:** [B1](./02-solved-numericals.md#b1--just-put-it-in) · [B11](./02-solved-numericals.md#b11--a-limit-without-the-value) · [P1](./03-practice.md#p1--direct)
 
 ---
 
@@ -175,7 +175,7 @@ Left: $\frac1x\to-\infty$, $2^{1/x}\to0$: $\mathbf1$. No limit.
 
 </details>
 
-🎯 **More of this kind:** [B4](./02-solved-numericals.md#b4) · [M9](./02-solved-numericals.md#m9) · [M10](./02-solved-numericals.md#m10) · [P10](./03-practice.md#p10) · [P35](./03-practice.md#p35) · [A4](./02-solved-numericals.md#a4) · [A10](./02-solved-numericals.md#a10)
+🎯 **More of this kind:** [B4](./02-solved-numericals.md#b4--left-and-right) · [M9](./02-solved-numericals.md#m9--piecewise-function) · [M10](./02-solved-numericals.md#m10--greatest-integer) · [P10](./03-practice.md#p10--sides) · [P35](./03-practice.md#p35--which-are-true) · [A4](./02-solved-numericals.md#a4--statements-about-one-sided-limits) · [A10](./02-solved-numericals.md#a10--fractional-part)
 
 ---
 
@@ -247,7 +247,7 @@ Two conjugates: $\frac{x-2}{x-2}\cdot\frac{\sqrt{x+2}+2}{\sqrt{x+7}+3}\to\frac46
 
 </details>
 
-🎯 **More of this kind:** [B2](./02-solved-numericals.md#b2) · [B3](./02-solved-numericals.md#b3) · [B7](./02-solved-numericals.md#b7) · [M8](./02-solved-numericals.md#m8) · [P2](./03-practice.md#p2) · [P3](./03-practice.md#p3) · [P4](./03-practice.md#p4) · [P8](./03-practice.md#p8) · [P18](./03-practice.md#p18) · [P22](./03-practice.md#p22) · [P23](./03-practice.md#p23) · [P43](./03-practice.md#p43)
+🎯 **More of this kind:** [B2](./02-solved-numericals.md#b2--factorise) · [B3](./02-solved-numericals.md#b3--conjugate) · [B7](./02-solved-numericals.md#b7--power-form) · [M8](./02-solved-numericals.md#m8--find-the-constants) · [P2](./03-practice.md#p2--cancel) · [P3](./03-practice.md#p3--both-quadratic) · [P4](./03-practice.md#p4--powers) · [P8](./03-practice.md#p8--root) · [P18](./03-practice.md#p18--two-roots) · [P22](./03-practice.md#p22--constants) · [P23](./03-practice.md#p23--unknown-exponent) · [P43](./03-practice.md#p43--nested-roots)
 
 ---
 
@@ -324,7 +324,7 @@ $x=\frac\pi2-h$: $\sin x=\cos h$: $\frac{1-\cos h}{h^2}\to\mathbf{\frac12}$.
 
 </details>
 
-🎯 **More of this kind:** [B5](./02-solved-numericals.md#b5) · [B6](./02-solved-numericals.md#b6) · [M1](./02-solved-numericals.md#m1) · [M2](./02-solved-numericals.md#m2) · [M3](./02-solved-numericals.md#m3) · [M4](./02-solved-numericals.md#m4) · [P5](./03-practice.md#p5) · [P6](./03-practice.md#p6) · [P16](./03-practice.md#p16) · [P17](./03-practice.md#p17) · [P19](./03-practice.md#p19) · [P33](./03-practice.md#p33) · [A1](./02-solved-numericals.md#a1) · [A8](./02-solved-numericals.md#a8) · [A11](./02-solved-numericals.md#a11)
+🎯 **More of this kind:** [B5](./02-solved-numericals.md#b5--standard-sine) · [B6](./02-solved-numericals.md#b6--sine-over-sine) · [M1](./02-solved-numericals.md#m1--one-minus-cosine) · [M2](./02-solved-numericals.md#m2--tangent-minus-sine) · [M3](./02-solved-numericals.md#m3--move-to-zero) · [M4](./02-solved-numericals.md#m4--degrees) · [P5](./03-practice.md#p5--tangent) · [P6](./03-practice.md#p6--sine-squared) · [P16](./03-practice.md#p16--cosines) · [P17](./03-practice.md#p17--difference-of-cosines) · [P19](./03-practice.md#p19--near-pi) · [P33](./03-practice.md#p33--cotangent) · [A1](./02-solved-numericals.md#a1--cosine-of-a-cosine) · [A8](./02-solved-numericals.md#a8--triangle-in-a-circle) · [A11](./02-solved-numericals.md#a11--product-of-cosines)
 
 ---
 
@@ -395,7 +395,7 @@ $x=e+h$: $\ln\frac{e+h}e=\ln\left(1+\frac he\right)$: divided by $h$: $\mathbf{\
 
 </details>
 
-🎯 **More of this kind:** [B9](./02-solved-numericals.md#b9) · [B10](./02-solved-numericals.md#b10) · [M11](./02-solved-numericals.md#m11) · [P9](./03-practice.md#p9) · [P20](./03-practice.md#p20) · [P38](./03-practice.md#p38)
+🎯 **More of this kind:** [B9](./02-solved-numericals.md#b9--exponential) · [B10](./02-solved-numericals.md#b10--logarithm) · [M11](./02-solved-numericals.md#m11--exponentials-with-different-bases) · [P9](./03-practice.md#p9--base-two) · [P20](./03-practice.md#p20--quotient) · [P38](./03-practice.md#p38--logarithm)
 
 ---
 
@@ -470,7 +470,7 @@ Divide by $3^n$: $\frac{3+(2/3)^n}{1-(2/3)^n}\to\mathbf3$.
 
 </details>
 
-🎯 **More of this kind:** [B8](./02-solved-numericals.md#b8) · [M5](./02-solved-numericals.md#m5) · [P7](./03-practice.md#p7) · [P24](./03-practice.md#p24) · [P34](./03-practice.md#p34) · [P41](./03-practice.md#p41) · [A12](./02-solved-numericals.md#a12)
+🎯 **More of this kind:** [B8](./02-solved-numericals.md#b8--infinity) · [M5](./02-solved-numericals.md#m5--difference-of-roots-at-infinity) · [P7](./03-practice.md#p7--at-infinity) · [P24](./03-practice.md#p24--difference-of-roots) · [P34](./03-practice.md#p34--large-powers) · [P41](./03-practice.md#p41--left-minus-infinity) · [A12](./02-solved-numericals.md#a12--root-at-infinity-with-a-sign)
 
 ---
 
@@ -545,7 +545,7 @@ $\frac n{\sqrt{n^2+n}}\le\text{sum}\le\frac n{\sqrt{n^2+1}}$. Both go to $1$: $\
 
 </details>
 
-🎯 **More of this kind:** [B15](./02-solved-numericals.md#b15) · [A14](./02-solved-numericals.md#a14)
+🎯 **More of this kind:** [B15](./02-solved-numericals.md#b15--zero-times-bounded) · [A14](./02-solved-numericals.md#a14--squeeze-with-the-greatest-integer)
 
 ---
 
@@ -620,7 +620,7 @@ $xf(2)-2f(2)+2f(2)-2f(x)$: $f(2)-2f'(2)=4-6=\mathbf{-2}$.
 
 </details>
 
-🎯 **More of this kind:** [B12](./02-solved-numericals.md#b12) · [M13](./02-solved-numericals.md#m13) · [M14](./02-solved-numericals.md#m14) · [P39](./03-practice.md#p39) · [P40](./03-practice.md#p40) · [A9](./02-solved-numericals.md#a9)
+🎯 **More of this kind:** [B12](./02-solved-numericals.md#b12--first-principle) · [M13](./02-solved-numericals.md#m13--derivative-of-sine) · [M14](./02-solved-numericals.md#m14--limit-as-a-derivative) · [P39](./03-practice.md#p39--hidden-derivative) · [P40](./03-practice.md#p40--product-at-one) · [A9](./02-solved-numericals.md#a9--hidden-derivative)
 
 ---
 
@@ -693,7 +693,7 @@ $f'(-1)=1-1+1-1\dots=\mathbf0$.
 
 </details>
 
-🎯 **More of this kind:** [B13](./02-solved-numericals.md#b13) · [M12](./02-solved-numericals.md#m12) · [P11](./03-practice.md#p11) · [P12](./03-practice.md#p12) · [P13](./03-practice.md#p13) · [P15](./03-practice.md#p15) · [P25](./03-practice.md#p25) · [P26](./03-practice.md#p26) · [P27](./03-practice.md#p27) · [P36](./03-practice.md#p36)
+🎯 **More of this kind:** [B13](./02-solved-numericals.md#b13--differentiate-a-polynomial) · [M12](./02-solved-numericals.md#m12--product-rule) · [P11](./03-practice.md#p11--derivative) · [P12](./03-practice.md#p12--negative-power) · [P13](./03-practice.md#p13--root-function) · [P15](./03-practice.md#p15--sum) · [P25](./03-practice.md#p25--product-rule) · [P26](./03-practice.md#p26--quotient-rule) · [P27](./03-practice.md#p27--tangent-function) · [P36](./03-practice.md#p36--matching-derivatives)
 
 ---
 
@@ -768,7 +768,7 @@ $\mathbf{y=6x-9}$ and $\mathbf{y=-2x-1}$.
 
 </details>
 
-🎯 **More of this kind:** [B14](./02-solved-numericals.md#b14) · [P14](./03-practice.md#p14) · [P30](./03-practice.md#p30) · [P44](./03-practice.md#p44) · [A15](./02-solved-numericals.md#a15)
+🎯 **More of this kind:** [B14](./02-solved-numericals.md#b14--tangent) · [P14](./03-practice.md#p14--horizontal-tangent) · [P30](./03-practice.md#p30--velocity) · [P44](./03-practice.md#p44--tangent-through-a-point) · [A15](./02-solved-numericals.md#a15--speed-at-one-moment)
 
 ---
 
@@ -843,7 +843,7 @@ $\frac{(2^x-1)+(8^x-1)}{2x}\to\frac{\ln2+\ln8}2=\ln4$: $e^{\ln4}=\mathbf4$: the 
 
 </details>
 
-🎯 **More of this kind:** [M6](./02-solved-numericals.md#m6) · [M7](./02-solved-numericals.md#m7) · [P21](./03-practice.md#p21) · [P37](./03-practice.md#p37) · [A5](./02-solved-numericals.md#a5) · [A6](./02-solved-numericals.md#a6)
+🎯 **More of this kind:** [M6](./02-solved-numericals.md#m6--one-to-the-infinity) · [M7](./02-solved-numericals.md#m7--fraction-to-the-power) · [P21](./03-practice.md#p21--power-of-a-sum) · [P37](./03-practice.md#p37--one-to-infinity) · [A5](./02-solved-numericals.md#a5--mean-of-powers) · [A6](./02-solved-numericals.md#a6--factorial-ratio)
 
 ---
 
@@ -920,7 +920,7 @@ $x^5$: $\frac a{120}=\mathbf{\frac1{20}}$.
 
 </details>
 
-🎯 **More of this kind:** [P31](./03-practice.md#p31) · [P32](./03-practice.md#p32) · [A2](./02-solved-numericals.md#a2) · [A3](./02-solved-numericals.md#a3)
+🎯 **More of this kind:** [P31](./03-practice.md#p31--third-order) · [P32](./03-practice.md#p32--second-order) · [A2](./02-solved-numericals.md#a2--series-needed) · [A3](./02-solved-numericals.md#a3--three-constants)
 
 ---
 
@@ -993,7 +993,7 @@ Using the quotient rule. Above and below are differentiated **separately**. And:
 
 </details>
 
-🎯 **More of this kind:** [A7](./02-solved-numericals.md#a7)
+🎯 **More of this kind:** [A7](./02-solved-numericals.md#a7--matching-forms)
 
 ---
 
@@ -1076,7 +1076,7 @@ $2^n\sin\frac x{2^n}\to x$: $\mathbf{\frac{\sin x}x}$.
 
 </details>
 
-🎯 **More of this kind:** [M15](./02-solved-numericals.md#m15) · [P28](./03-practice.md#p28) · [P29](./03-practice.md#p29) · [P42](./03-practice.md#p42) · [A11](./02-solved-numericals.md#a11) · [A13](./02-solved-numericals.md#a13)
+🎯 **More of this kind:** [M15](./02-solved-numericals.md#m15--sum-in-the-numerator) · [P28](./03-practice.md#p28--geometric-sum) · [P29](./03-practice.md#p29--sum-over-square) · [P42](./03-practice.md#p42--sum-of-fractions) · [A11](./02-solved-numericals.md#a11--product-of-cosines) · [A13](./02-solved-numericals.md#a13--function-from-its-limit)
 
 ---
 

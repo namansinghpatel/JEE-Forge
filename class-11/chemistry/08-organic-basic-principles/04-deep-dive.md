@@ -227,7 +227,7 @@ Each time a carbocation appears:
 - **Titan**, the moon of Saturn, has lakes of methane and ethane.
 
 > [!NOTE]
-> Try [P44](./03-practice.md#p44): the degree of unsaturation of $\mathrm{C_{60}}$.
+> Try [P44](./03-practice.md#p44--a-football-in-space): the degree of unsaturation of $\mathrm{C_{60}}$.
 
 </details>
 

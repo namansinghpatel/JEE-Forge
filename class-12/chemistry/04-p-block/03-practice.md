@@ -1119,7 +1119,7 @@ $\mathrm{Ca_3P_2+6H_2O\to3Ca(OH)_2+2PH_3}$.
 | | | | | |
 
 > [!TIP]
-> Any problem you got wrong, copy into **[⭐ JEE Questions by Me](./02-solved-numericals.md#jee-questions-by-me)**
+> Any problem you got wrong, copy into **[⭐ JEE Questions by Me](./02-solved-numericals.md#-jee-questions-by-me)**
 > and I'll write out the full strategy + solution so you master that exact type.
 
 ---

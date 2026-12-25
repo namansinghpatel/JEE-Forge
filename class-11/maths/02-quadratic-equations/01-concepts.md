@@ -370,17 +370,17 @@ The signs change: $-,+,-$.
 
 | Idea | Start here | Then this | Go deeper |
 |---|---|---|---|
-| Solving | [B1](./02-solved-numericals.md#b1), [B3](./02-solved-numericals.md#b3), [B4](./02-solved-numericals.md#b4) | [M10](./02-solved-numericals.md#m10), [M11](./02-solved-numericals.md#m11) | [A6](./02-solved-numericals.md#a6), [A13](./02-solved-numericals.md#a13) |
-| Discriminant | [B5](./02-solved-numericals.md#b5), [B9](./02-solved-numericals.md#b9) | [M6](./02-solved-numericals.md#m6), [P20](./03-practice.md#p20) | [A10](./02-solved-numericals.md#a10) |
-| Sum and product | [B6](./02-solved-numericals.md#b6), [B8](./02-solved-numericals.md#b8) | [M1](./02-solved-numericals.md#m1), [M3](./02-solved-numericals.md#m3), [M4](./02-solved-numericals.md#m4) | [A5](./02-solved-numericals.md#a5), [A15](./02-solved-numericals.md#a15) |
-| New roots | [B7](./02-solved-numericals.md#b7) | [M2](./02-solved-numericals.md#m2), [P17](./03-practice.md#p17) | [P41](./03-practice.md#p41) |
-| Parabola and vertex | [B10](./02-solved-numericals.md#b10), [B11](./02-solved-numericals.md#b11) | [M13](./02-solved-numericals.md#m13) | [A3](./02-solved-numericals.md#a3), [P44](./03-practice.md#p44) |
-| Sign and inequalities | [B12](./02-solved-numericals.md#b12), [B14](./02-solved-numericals.md#b14) | [M9](./02-solved-numericals.md#m9), [P22](./03-practice.md#p22) | [A10](./02-solved-numericals.md#a10), [P43](./03-practice.md#p43) |
-| Position of the roots | [P31](./03-practice.md#p31) | [M7](./02-solved-numericals.md#m7), [M8](./02-solved-numericals.md#m8) | [A1](./02-solved-numericals.md#a1), [A2](./02-solved-numericals.md#a2), [A11](./02-solved-numericals.md#a11) |
-| Common roots | [B1](./02-solved-numericals.md#b1) | [M5](./02-solved-numericals.md#m5) | [A12](./02-solved-numericals.md#a12) |
-| Range | [P33](./03-practice.md#p33) | [A4](./02-solved-numericals.md#a4) | [A8](./02-solved-numericals.md#a8) |
-| Cubic | [B6](./02-solved-numericals.md#b6) | [P27](./03-practice.md#p27) | [M15](./02-solved-numericals.md#m15) |
-| Hidden quadratics | [B15](./02-solved-numericals.md#b15) | [M12](./02-solved-numericals.md#m12) | [A8](./02-solved-numericals.md#a8), [A14](./02-solved-numericals.md#a14), [P40](./03-practice.md#p40) |
+| Solving | [B1](./02-solved-numericals.md#b1--factorising), [B3](./02-solved-numericals.md#b3--completing-the-square), [B4](./02-solved-numericals.md#b4--the-formula) | [M10](./02-solved-numericals.md#m10--root-equation), [M11](./02-solved-numericals.md#m11--exponential-in-disguise) | [A6](./02-solved-numericals.md#a6--equation-with-modulus), [A13](./02-solved-numericals.md#a13--nested-roots) |
+| Discriminant | [B5](./02-solved-numericals.md#b5--nature-of-the-roots), [B9](./02-solved-numericals.md#b9--equal-roots) | [M6](./02-solved-numericals.md#m6--real-for-all), [P20](./03-practice.md#p20--real-roots) | [A10](./02-solved-numericals.md#a10--two-conditions-on-a-parameter) |
+| Sum and product | [B6](./02-solved-numericals.md#b6--sum-and-product), [B8](./02-solved-numericals.md#b8--sum-of-squares) | [M1](./02-solved-numericals.md#m1--cubes-and-reciprocals), [M3](./02-solved-numericals.md#m3--ratio-of-roots), [M4](./02-solved-numericals.md#m4--difference-of-roots) | [A5](./02-solved-numericals.md#a5--newtons-trick), [A15](./02-solved-numericals.md#a15--smallest-sum-of-squares) |
+| New roots | [B7](./02-solved-numericals.md#b7--equation-from-roots) | [M2](./02-solved-numericals.md#m2--new-roots), [P17](./03-practice.md#p17--reciprocal-roots) | [P41](./03-practice.md#p41--integer-roots) |
+| Parabola and vertex | [B10](./02-solved-numericals.md#b10--vertex), [B11](./02-solved-numericals.md#b11--smallest-value) | [M13](./02-solved-numericals.md#m13--largest-area) | [A3](./02-solved-numericals.md#a3--statements-from-a-graph), [P44](./03-practice.md#p44--least-value-in-an-interval) |
+| Sign and inequalities | [B12](./02-solved-numericals.md#b12--inequality), [B14](./02-solved-numericals.md#b14--always-positive) | [M9](./02-solved-numericals.md#m9--rational-inequality), [P22](./03-practice.md#p22--double-inequality) | [A10](./02-solved-numericals.md#a10--two-conditions-on-a-parameter), [P43](./03-practice.md#p43--both-conditions) |
+| Position of the roots | [P31](./03-practice.md#p31--between-the-roots) | [M7](./02-solved-numericals.md#m7--both-roots-positive), [M8](./02-solved-numericals.md#m8--opposite-signs) | [A1](./02-solved-numericals.md#a1--between-two-numbers), [A2](./02-solved-numericals.md#a2--three-between-two), [A11](./02-solved-numericals.md#a11--roots-larger-than-a-number) |
+| Common roots | [B1](./02-solved-numericals.md#b1--factorising) | [M5](./02-solved-numericals.md#m5--common-root) | [A12](./02-solved-numericals.md#a12--common-root-in-general) |
+| Range | [P33](./03-practice.md#p33--range) | [A4](./02-solved-numericals.md#a4--range-of-a-quotient) | [A8](./02-solved-numericals.md#a8--greatest-of-a-product) |
+| Cubic | [B6](./02-solved-numericals.md#b6--sum-and-product) | [P27](./03-practice.md#p27--cubic-relations) | [M15](./02-solved-numericals.md#m15--three-relations) |
+| Hidden quadratics | [B15](./02-solved-numericals.md#b15--hidden-quadratic) | [M12](./02-solved-numericals.md#m12--reciprocal-equation) | [A8](./02-solved-numericals.md#a8--greatest-of-a-product), [A14](./02-solved-numericals.md#a14--how-many-solutions), [P40](./03-practice.md#p40--product-of-four) |
 
 ---
 

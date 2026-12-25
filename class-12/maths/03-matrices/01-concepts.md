@@ -341,23 +341,23 @@ The columns show where $(1,0)$ and $(0,1)$ go. $AB$: **first** $B$, then $A$.
 
 | Idea | Start here | Then this | Go deeper |
 |---|---|---|---|
-| Table and order | [B1](./02-solved-numericals.md#b1), [B2](./02-solved-numericals.md#b2), [P1](./03-practice.md#p1) | [M6](./02-solved-numericals.md#m6), [P16](./03-practice.md#p16) |  |
-| Types | [P2](./03-practice.md#p2), [P3](./03-practice.md#p3) | [P17](./03-practice.md#p17) |  |
-| Equal, sum | [B3](./02-solved-numericals.md#b3), [B4](./02-solved-numericals.md#b4), [B5](./02-solved-numericals.md#b5), [P4](./03-practice.md#p4) | [M14](./02-solved-numericals.md#m14), [P18](./03-practice.md#p18) |  |
-| Row times column | [B6](./02-solved-numericals.md#b6), [B7](./02-solved-numericals.md#b7), [P5](./03-practice.md#p5), [P6](./03-practice.md#p6) | [M12](./02-solved-numericals.md#m12), [P19](./03-practice.md#p19) |  |
-| Strange laws | [P7](./03-practice.md#p7) | [M4](./02-solved-numericals.md#m4), [M5](./02-solved-numericals.md#m5), [P20](./03-practice.md#p20) |  |
-| Powers | [B8](./02-solved-numericals.md#b8), [P8](./03-practice.md#p8), [P9](./03-practice.md#p9) | [M1](./02-solved-numericals.md#m1), [M2](./02-solved-numericals.md#m2), [M3](./02-solved-numericals.md#m3), [P21](./03-practice.md#p21), [P22](./03-practice.md#p22) |  |
-| Transpose | [B9](./02-solved-numericals.md#b9), [P10](./03-practice.md#p10) | [P23](./03-practice.md#p23) |  |
-| Symmetric and skew | [B10](./02-solved-numericals.md#b10), [B11](./02-solved-numericals.md#b11), [P11](./03-practice.md#p11) | [M7](./02-solved-numericals.md#m7), [P24](./03-practice.md#p24), [P25](./03-practice.md#p25) |  |
-| Trace | [B15](./02-solved-numericals.md#b15), [P12](./03-practice.md#p12) | [M15](./02-solved-numericals.md#m15), [P26](./03-practice.md#p26) |  |
-| Inverse | [B12](./02-solved-numericals.md#b12), [B13](./02-solved-numericals.md#b13), [P13](./03-practice.md#p13), [P14](./03-practice.md#p14) | [M10](./02-solved-numericals.md#m10), [M13](./02-solved-numericals.md#m13), [P27](./03-practice.md#p27), [P28](./03-practice.md#p28) |  |
-| Row operations | [B14](./02-solved-numericals.md#b14), [P15](./03-practice.md#p15) | [P29](./03-practice.md#p29), [P30](./03-practice.md#p30) | [A13](./02-solved-numericals.md#a13) |
-| Own equation |  | [M9](./02-solved-numericals.md#m9) | [A2](./02-solved-numericals.md#a2), [A12](./02-solved-numericals.md#a12), [P31](./03-practice.md#p31), [P32](./03-practice.md#p32), [P33](./03-practice.md#p33) |
-| Special matrices |  | [M8](./02-solved-numericals.md#m8), [M11](./02-solved-numericals.md#m11) | [A7](./02-solved-numericals.md#a7), [A14](./02-solved-numericals.md#a14), [P34](./03-practice.md#p34), [P35](./03-practice.md#p35), [P36](./03-practice.md#p36) |
-| Large powers |  |  | [A1](./02-solved-numericals.md#a1), [A8](./02-solved-numericals.md#a8), [A10](./02-solved-numericals.md#a10), [P37](./03-practice.md#p37), [P38](./03-practice.md#p38) |
-| Products of symmetric |  |  | [A3](./02-solved-numericals.md#a3), [A4](./02-solved-numericals.md#a4), [A15](./02-solved-numericals.md#a15), [P39](./03-practice.md#p39), [P40](./03-practice.md#p40) |
-| Counting |  |  | [A6](./02-solved-numericals.md#a6), [P41](./03-practice.md#p41), [P42](./03-practice.md#p42) |
-| Maps |  |  | [A5](./02-solved-numericals.md#a5), [A9](./02-solved-numericals.md#a9), [A11](./02-solved-numericals.md#a11), [P43](./03-practice.md#p43), [P44](./03-practice.md#p44), [P45](./03-practice.md#p45) |
+| Table and order | [B1](./02-solved-numericals.md#b1--orders), [B2](./02-solved-numericals.md#b2--from-a-rule), [P1](./03-practice.md#p1--place) | [M6](./02-solved-numericals.md#m6--how-many), [P16](./03-practice.md#p16--two-orders) |  |
+| Types | [P2](./03-practice.md#p2--name), [P3](./03-practice.md#p3--triangle) | [P17](./03-practice.md#p17--rule) |  |
+| Equal, sum | [B3](./02-solved-numericals.md#b3--equal), [B4](./02-solved-numericals.md#b4--combine), [B5](./02-solved-numericals.md#b5--two-unknown-matrices), [P4](./03-practice.md#p4--missing) | [M14](./02-solved-numericals.md#m14--two-bonds), [P18](./03-practice.md#p18--two-equations) |  |
+| Row times column | [B6](./02-solved-numericals.md#b6--product), [B7](./02-solved-numericals.md#b7--does-it-go), [P5](./03-practice.md#p5--row-times-column), [P6](./03-practice.md#p6--the-other-way) | [M12](./02-solved-numericals.md#m12--row-table-column), [P19](./03-practice.md#p19--column-picks) |  |
+| Strange laws | [P7](./03-practice.md#p7--expand) | [M4](./02-solved-numericals.md#m4--zero-product), [M5](./02-solved-numericals.md#m5--like-numbers), [P20](./03-practice.md#p20--cancel) |  |
+| Powers | [B8](./02-solved-numericals.md#b8--put-it-in), [P8](./03-practice.md#p8--diagonal), [P9](./03-practice.md#p9--own-square) | [M1](./02-solved-numericals.md#m1--turn-twelve-times), [M2](./02-solved-numericals.md#m2--hundred), [M3](./02-solved-numericals.md#m3--year-power), [P21](./03-practice.md#p21--third-power), [P22](./03-practice.md#p22--all-ones) |  |
+| Transpose | [B9](./02-solved-numericals.md#b9--turned), [P10](./03-practice.md#p10--three-factors) | [P23](./03-practice.md#p23--turned-product) |  |
+| Symmetric and skew | [B10](./02-solved-numericals.md#b10--make-it-symmetric), [B11](./02-solved-numericals.md#b11--split), [P11](./03-practice.md#p11--both) | [M7](./02-solved-numericals.md#m7--which-kind), [P24](./03-practice.md#p24--skew), [P25](./03-practice.md#p25--sum) |  |
+| Trace | [B15](./02-solved-numericals.md#b15--trace), [P12](./03-practice.md#p12--same-trace) | [M15](./02-solved-numericals.md#m15--sum-of-squares), [P26](./03-practice.md#p26--trace-zero) |  |
+| Inverse | [B12](./02-solved-numericals.md#b12--inverse), [B13](./02-solved-numericals.md#b13--solve), [P13](./03-practice.md#p13--no-inverse), [P14](./03-practice.md#p14--scale) | [M10](./02-solved-numericals.md#m10--inverse-of-a-product), [M13](./02-solved-numericals.md#m13--square-is-i), [P27](./03-practice.md#p27--undo), [P28](./03-practice.md#p28--from-the-equation) |  |
+| Row operations | [B14](./02-solved-numericals.md#b14--by-rows), [P15](./03-practice.md#p15--step) | [P29](./03-practice.md#p29--multiply-from-the-left), [P30](./03-practice.md#p30--dead-end) | [A13](./02-solved-numericals.md#a13--three-by-three) |
+| Own equation |  | [M9](./02-solved-numericals.md#m9--own-equation) | [A2](./02-solved-numericals.md#a2--find-k), [A12](./02-solved-numericals.md#a12--rabbits), [P31](./03-practice.md#p31--read-off), [P32](./03-practice.md#p32--fourth-power), [P33](./03-practice.md#p33--trace-and-square) |
+| Special matrices |  | [M8](./02-solved-numericals.md#m8--idempotent), [M11](./02-solved-numericals.md#m11--orthogonal) | [A7](./02-solved-numericals.md#a7--nilpotent), [A14](./02-solved-numericals.md#a14--two-that-copy), [P34](./03-practice.md#p34--mirror), [P35](./03-practice.md#p35--length), [P36](./03-practice.md#p36--half) |
+| Large powers |  |  | [A1](./02-solved-numericals.md#a1--fifty-times), [A8](./02-solved-numericals.md#a8--sandwich), [A10](./02-solved-numericals.md#a10--sum-of-powers), [P37](./03-practice.md#p37--binomial), [P38](./03-practice.md#p38--conjugate) |
+| Products of symmetric |  |  | [A3](./02-solved-numericals.md#a3--signs), [A4](./02-solved-numericals.md#a4--skew-or-not), [A15](./02-solved-numericals.md#a15--true), [P39](./03-practice.md#p39--commute), [P40](./03-practice.md#p40--cube-of-skew) |
+| Counting |  |  | [A6](./02-solved-numericals.md#a6--sum-five), [P41](./03-practice.md#p41--count), [P42](./03-practice.md#p42--count-symmetric) |
+| Maps |  |  | [A5](./02-solved-numericals.md#a5--square-zero-square-one), [A9](./02-solved-numericals.md#a9--friends), [A11](./02-solved-numericals.md#a11--round-trip), [P43](./03-practice.md#p43--where-does-it-go), [P44](./03-practice.md#p44--mirror-matrix), [P45](./03-practice.md#p45--two-turns) |
 
 ---
 

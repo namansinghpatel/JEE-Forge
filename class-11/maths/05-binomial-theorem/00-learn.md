@@ -96,7 +96,7 @@ $a=b=1$: $2^4=16=1+4+6+4+1$. Correct.
 
 </details>
 
-🎯 **More of this kind:** [B1](./02-solved-numericals.md#b1) · [B2](./02-solved-numericals.md#b2) · [P1](./03-practice.md#p1) · [P2](./03-practice.md#p2)
+🎯 **More of this kind:** [B1](./02-solved-numericals.md#b1--expand) · [B2](./02-solved-numericals.md#b2--with-a-minus) · [P1](./03-practice.md#p1--short-expansion) · [P2](./03-practice.md#p2--pascal)
 
 ---
 
@@ -169,7 +169,7 @@ $n=2$: $\binom20,\binom21,\binom22=1,2,1$. Correct.
 
 </details>
 
-🎯 **More of this kind:** [B3](./02-solved-numericals.md#b3) · [B4](./02-solved-numericals.md#b4) · [P3](./03-practice.md#p3) · [P6](./03-practice.md#p6) · [M5](./02-solved-numericals.md#m5)
+🎯 **More of this kind:** [B3](./02-solved-numericals.md#b3--number-of-terms) · [B4](./02-solved-numericals.md#b4--a-general-term) · [P3](./03-practice.md#p3--third-term) · [P6](./03-practice.md#p6--term-from-the-end) · [M5](./02-solved-numericals.md#m5--three-terms-known)
 
 ---
 
@@ -238,7 +238,7 @@ Only giving $\binom nr$ and forgetting the numbers inside: in $(1+2x)^7$ the coe
 
 </details>
 
-🎯 **More of this kind:** [B5](./02-solved-numericals.md#b5) · [B8](./02-solved-numericals.md#b8) · [P4](./03-practice.md#p4) · [P5](./03-practice.md#p5) · [P7](./03-practice.md#p7) · [P8](./03-practice.md#p8) · [P16](./03-practice.md#p16) · [P17](./03-practice.md#p17) · [M1](./02-solved-numericals.md#m1)
+🎯 **More of this kind:** [B5](./02-solved-numericals.md#b5--coefficient) · [B8](./02-solved-numericals.md#b8--constant-term) · [P4](./03-practice.md#p4--coefficient) · [P5](./03-practice.md#p5--negative-sign) · [P7](./03-practice.md#p7--constant) · [P8](./03-practice.md#p8--no-constant) · [P16](./03-practice.md#p16--with-x-squared) · [P17](./03-practice.md#p17--term-without-x) · [M1](./02-solved-numericals.md#m1--coefficient-with-a-negative-power)
 
 ---
 
@@ -306,7 +306,7 @@ Mixing "coefficient" and "binomial coefficient". In $(1+2x)^n$ they are differen
 
 </details>
 
-🎯 **More of this kind:** [B6](./02-solved-numericals.md#b6) · [B7](./02-solved-numericals.md#b7) · [B13](./02-solved-numericals.md#b13) · [M4](./02-solved-numericals.md#m4) · [M12](./02-solved-numericals.md#m12) · [P12](./03-practice.md#p12) · [P15](./03-practice.md#p15) · [P18](./03-practice.md#p18) · [P20](./03-practice.md#p20) · [A13](./02-solved-numericals.md#a13)
+🎯 **More of this kind:** [B6](./02-solved-numericals.md#b6--middle-term) · [B7](./02-solved-numericals.md#b7--two-middle-terms) · [B13](./02-solved-numericals.md#b13--unknown-exponent) · [M4](./02-solved-numericals.md#m4--three-coefficients-in-ap) · [M12](./02-solved-numericals.md#m12--two-unknowns) · [P12](./03-practice.md#p12--equal-coefficients) · [P15](./03-practice.md#p15--middle-coefficient) · [P18](./03-practice.md#p18--unknown-number) · [P20](./03-practice.md#p20--ratio) · [A13](./02-solved-numericals.md#a13--condition-on-the-exponent)
 
 ---
 
@@ -376,7 +376,7 @@ Sum of the coefficients of $(3x-2y)^5$ is not $2^5$. Put $x=y=1$: $1$.
 
 </details>
 
-🎯 **More of this kind:** [B9](./02-solved-numericals.md#b9) · [B10](./02-solved-numericals.md#b10) · [P9](./03-practice.md#p9) · [P11](./03-practice.md#p11) · [P30](./03-practice.md#p30) · [P35](./03-practice.md#p35) · [P36](./03-practice.md#p36) · [P38](./03-practice.md#p38) · [M11](./02-solved-numericals.md#m11) · [A4](./02-solved-numericals.md#a4) · [A7](./02-solved-numericals.md#a7)
+🎯 **More of this kind:** [B9](./02-solved-numericals.md#b9--sum-of-the-coefficients) · [B10](./02-solved-numericals.md#b10--sum-of-binomial-numbers) · [P9](./03-practice.md#p9--put-one) · [P11](./03-practice.md#p11--halves) · [P30](./03-practice.md#p30--alternate-sum) · [P35](./03-practice.md#p35--which-are-true) · [P36](./03-practice.md#p36--matching-coefficients) · [P38](./03-practice.md#p38--sum-with-sign) · [M11](./02-solved-numericals.md#m11--coefficients-with-alternating-signs) · [A4](./02-solved-numericals.md#a4--statements-about-coefficients) · [A7](./02-solved-numericals.md#a7--matching-values)
 
 ---
 
@@ -445,7 +445,7 @@ Counting terms of $(1+x+x^2)^n$ with $\binom{n+2}2$. Here many fall together: on
 
 </details>
 
-🎯 **More of this kind:** [M3](./02-solved-numericals.md#m3) · [M15](./02-solved-numericals.md#m15) · [P19](./03-practice.md#p19) · [P31](./03-practice.md#p31) · [P29](./03-practice.md#p29) · [P39](./03-practice.md#p39) · [P40](./03-practice.md#p40) · [A3](./02-solved-numericals.md#a3)
+🎯 **More of this kind:** [M3](./02-solved-numericals.md#m3--product-of-two-brackets) · [M15](./02-solved-numericals.md#m15--constant-in-a-product) · [P19](./03-practice.md#p19--two-brackets) · [P31](./03-practice.md#p31--fraction-bracket) · [P29](./03-practice.md#p29--number-of-terms) · [P39](./03-practice.md#p39--three-factors) · [P40](./03-practice.md#p40--with-numbers-in-it) · [A3](./02-solved-numericals.md#a3--trinomial)
 
 ---
 
@@ -516,7 +516,7 @@ $Rf=(125-121)^{2n+1}=\mathbf{4^{2n+1}}$.
 
 </details>
 
-🎯 **More of this kind:** [B12](./02-solved-numericals.md#b12) · [P13](./03-practice.md#p13) · [P37](./03-practice.md#p37) · [A1](./02-solved-numericals.md#a1)
+🎯 **More of this kind:** [B12](./02-solved-numericals.md#b12--sum-and-difference) · [P13](./03-practice.md#p13--roots-cancel) · [P37](./03-practice.md#p37--integer-part) · [A1](./02-solved-numericals.md#a1--integer-and-fractional-part)
 
 ---
 
@@ -592,7 +592,7 @@ Minus $8n+9$: only the multiples of $64$ remain.
 
 </details>
 
-🎯 **More of this kind:** [B11](./02-solved-numericals.md#b11) · [B14](./02-solved-numericals.md#b14) · [B15](./02-solved-numericals.md#b15) · [M7](./02-solved-numericals.md#m7) · [M8](./02-solved-numericals.md#m8) · [M9](./02-solved-numericals.md#m9) · [P10](./03-practice.md#p10) · [P14](./03-practice.md#p14) · [P22](./03-practice.md#p22) · [P23](./03-practice.md#p23) · [P24](./03-practice.md#p24) · [P25](./03-practice.md#p25) · [P43](./03-practice.md#p43) · [P44](./03-practice.md#p44) · [A10](./02-solved-numericals.md#a10) · [A15](./02-solved-numericals.md#a15)
+🎯 **More of this kind:** [B11](./02-solved-numericals.md#b11--a-power-by-hand) · [B14](./02-solved-numericals.md#b14--remainder) · [B15](./02-solved-numericals.md#b15--which-is-larger) · [M7](./02-solved-numericals.md#m7--divisibility) · [M8](./02-solved-numericals.md#m8--last-digits) · [M9](./02-solved-numericals.md#m9--remainder-with-small-numbers) · [P10](./03-practice.md#p10--almost-a-hundred) · [P14](./03-practice.md#p14--small-remainder) · [P22](./03-practice.md#p22--divisible) · [P23](./03-practice.md#p23--remainder-seven) · [P24](./03-practice.md#p24--remainder-seventeen) · [P25](./03-practice.md#p25--last-digit) · [P43](./03-practice.md#p43--remainder-nine) · [P44](./03-practice.md#p44--two-digits) · [A10](./02-solved-numericals.md#a10--remainder-of-a-large-power) · [A15](./02-solved-numericals.md#a15--digits-at-the-end)
 
 ---
 
@@ -661,7 +661,7 @@ Forgetting $r=0$. Zero is divisible by everything.
 
 </details>
 
-🎯 **More of this kind:** [M2](./02-solved-numericals.md#m2) · [P21](./03-practice.md#p21) · [A11](./02-solved-numericals.md#a11)
+🎯 **More of this kind:** [M2](./02-solved-numericals.md#m2--terms-with-integers) · [P21](./03-practice.md#p21--rational-terms) · [A11](./02-solved-numericals.md#a11--irrational-terms)
 
 ---
 
@@ -734,7 +734,7 @@ Confusing the greatest binomial coefficient (always the middle) with the greates
 
 </details>
 
-🎯 **More of this kind:** [M6](./02-solved-numericals.md#m6) · [P41](./03-practice.md#p41) · [A6](./02-solved-numericals.md#a6)
+🎯 **More of this kind:** [M6](./02-solved-numericals.md#m6--greatest-term) · [P41](./03-practice.md#p41--largest-term) · [A6](./02-solved-numericals.md#a6--greatest-coefficient)
 
 ---
 
@@ -803,7 +803,7 @@ $n=3$: $0+3+6+3=12=3\cdot4$. $1+9+9+1=20=\binom63$. Correct.
 
 </details>
 
-🎯 **More of this kind:** [M10](./02-solved-numericals.md#m10) · [P32](./03-practice.md#p32) · [P33](./03-practice.md#p33) · [P34](./03-practice.md#p34) · [P42](./03-practice.md#p42) · [A2](./02-solved-numericals.md#a2) · [A5](./02-solved-numericals.md#a5) · [A8](./02-solved-numericals.md#a8) · [A12](./02-solved-numericals.md#a12) · [A14](./02-solved-numericals.md#a14)
+🎯 **More of this kind:** [M10](./02-solved-numericals.md#m10--weighted-sum) · [P32](./03-practice.md#p32--squares) · [P33](./03-practice.md#p33--weighted) · [P34](./03-practice.md#p34--odd-weights) · [P42](./03-practice.md#p42--hockey-stick) · [A2](./02-solved-numericals.md#a2--sum-of-products) · [A5](./02-solved-numericals.md#a5--fractions-of-coefficients) · [A8](./02-solved-numericals.md#a8--a-telescoping-of-powers) · [A12](./02-solved-numericals.md#a12--differentiated-sum) · [A14](./02-solved-numericals.md#a14--sum-with-powers-of-two)
 
 ---
 
@@ -876,7 +876,7 @@ Using $\binom nr$ with factorials for $n=\frac12$. $\left(\frac12\right)!$ is no
 
 </details>
 
-🎯 **More of this kind:** [M13](./02-solved-numericals.md#m13) · [M14](./02-solved-numericals.md#m14) · [P26](./03-practice.md#p26) · [P27](./03-practice.md#p27) · [P28](./03-practice.md#p28) · [P45](./03-practice.md#p45) · [A9](./02-solved-numericals.md#a9)
+🎯 **More of this kind:** [M13](./02-solved-numericals.md#m13--any-power) · [M14](./02-solved-numericals.md#m14--approximation) · [P26](./03-practice.md#p26--approximate) · [P27](./03-practice.md#p27--negative-power) · [P28](./03-practice.md#p28--root) · [P45](./03-practice.md#p45--small-redshift) · [A9](./02-solved-numericals.md#a9--series-of-geometric-type)
 
 ---
 

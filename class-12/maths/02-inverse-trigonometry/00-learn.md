@@ -96,7 +96,7 @@ $\sin^{-1}1$: which angle in the strip has the sine $1$? $\frac\pi2$. Correct, a
 
 </details>
 
-🎯 **More of this kind:** [B1](./02-solved-numericals.md#b1) · [P1](./03-practice.md#p1) · [P2](./03-practice.md#p2)
+🎯 **More of this kind:** [B1](./02-solved-numericals.md#b1--first-values) · [P1](./03-practice.md#p1--arccosine) · [P2](./03-practice.md#p2--three-at-once)
 
 ---
 
@@ -167,7 +167,7 @@ $\mathbf{[-2,-1]\cup[1,2]}$.
 
 </details>
 
-🎯 **More of this kind:** [B3](./02-solved-numericals.md#b3) · [B4](./02-solved-numericals.md#b4) · [P4](./03-practice.md#p4) · [P17](./03-practice.md#p17) · [P18](./03-practice.md#p18) · [P32](./03-practice.md#p32) · [M1](./02-solved-numericals.md#m1) · [A9](./02-solved-numericals.md#a9)
+🎯 **More of this kind:** [B3](./02-solved-numericals.md#b3--less-common-ones) · [B4](./02-solved-numericals.md#b4--domain) · [P4](./03-practice.md#p4--allowed-inputs) · [P17](./03-practice.md#p17--quadratic-inside) · [P18](./03-practice.md#p18--range-of-a-multiple) · [P32](./03-practice.md#p32--range-of-a-quadratic) · [M1](./02-solved-numericals.md#m1--domain-of-a-quotient) · [A9](./02-solved-numericals.md#a9--range-of-a-sum)
 
 ---
 
@@ -237,7 +237,7 @@ $\frac{3\pi}5-\frac\pi{10}=\mathbf{\frac\pi2}$ (of course: partners, lesson 5).
 
 </details>
 
-🎯 **More of this kind:** [B2](./02-solved-numericals.md#b2) · [P3](./03-practice.md#p3) · [P8](./03-practice.md#p8) · [P16](./03-practice.md#p16) · [A2](./02-solved-numericals.md#a2)
+🎯 **More of this kind:** [B2](./02-solved-numericals.md#b2--negative-inputs) · [P3](./03-practice.md#p3--difference) · [P8](./03-practice.md#p8--opposite-numbers) · [P16](./03-practice.md#p16--inside-an-arcsine) · [A2](./02-solved-numericals.md#a2--which-are-true)
 
 ---
 
@@ -312,7 +312,7 @@ Sum $\mathbf0$.
 
 </details>
 
-🎯 **More of this kind:** [B5](./02-solved-numericals.md#b5) · [B6](./02-solved-numericals.md#b6) · [P5](./03-practice.md#p5) · [P6](./03-practice.md#p6) · [P19](./03-practice.md#p19) · [P20](./03-practice.md#p20) · [M2](./02-solved-numericals.md#m2) · [M3](./02-solved-numericals.md#m3) · [A1](./02-solved-numericals.md#a1) · [A6](./02-solved-numericals.md#a6) · [P33](./03-practice.md#p33)
+🎯 **More of this kind:** [B5](./02-solved-numericals.md#b5--back-into-the-range) · [B6](./02-solved-numericals.md#b6--three-times-outside) · [P5](./03-practice.md#p5--back-to-the-range) · [P6](./03-practice.md#p6--cosine-of-13π6) · [P19](./03-practice.md#p19--radians) · [P20](./03-practice.md#p20--tangent-of-4) · [M2](./02-solved-numericals.md#m2--radians-without-pi) · [M3](./02-solved-numericals.md#m3--mixed-inside) · [A1](./02-solved-numericals.md#a1--a-zigzag-equation) · [A6](./02-solved-numericals.md#a6--matching-values) · [P33](./03-practice.md#p33--number-of-solutions)
 
 ---
 
@@ -383,7 +383,7 @@ Ends: $u=\frac\pi2$: $0$; $u=-\frac\pi2$: $\mathbf{-\frac{\pi^2}2}$.
 
 </details>
 
-🎯 **More of this kind:** [B7](./02-solved-numericals.md#b7) · [B15](./02-solved-numericals.md#b15) · [P7](./03-practice.md#p7) · [P13](./03-practice.md#p13) · [P21](./03-practice.md#p21) · [P34](./03-practice.md#p34) · [M4](./02-solved-numericals.md#m4) · [A4](./02-solved-numericals.md#a4) · [A5](./02-solved-numericals.md#a5) · [A10](./02-solved-numericals.md#a10)
+🎯 **More of this kind:** [B7](./02-solved-numericals.md#b7--partners) · [B15](./02-solved-numericals.md#b15--short-equation) · [P7](./03-practice.md#p7--the-other-partner) · [P13](./03-practice.md#p13--reciprocal) · [P21](./03-practice.md#p21--mixed-sum) · [P34](./03-practice.md#p34--inequality) · [M4](./02-solved-numericals.md#m4--ratio-of-sums) · [A4](./02-solved-numericals.md#a4--squares-of-angles) · [A5](./02-solved-numericals.md#a5--squares-and-a-sum) · [A10](./02-solved-numericals.md#a10--discriminant)
 
 ---
 
@@ -456,7 +456,7 @@ $x=1$: $\tan^{-1}1=45^\circ$, sine $\frac1{\sqrt2}$. Formula: $\frac1{\sqrt{1+1}
 
 </details>
 
-🎯 **More of this kind:** [B8](./02-solved-numericals.md#b8) · [B9](./02-solved-numericals.md#b9) · [P9](./03-practice.md#p9) · [P10](./03-practice.md#p10) · [P11](./03-practice.md#p11) · [P22](./03-practice.md#p22) · [P28](./03-practice.md#p28) · [M5](./02-solved-numericals.md#m5) · [M6](./02-solved-numericals.md#m6)
+🎯 **More of this kind:** [B8](./02-solved-numericals.md#b8--with-a-triangle) · [B9](./02-solved-numericals.md#b9--sine-of-an-arctangent) · [P9](./03-practice.md#p9--small-triangle) · [P10](./03-practice.md#p10--cotangent) · [P11](./03-practice.md#p11--without-trigonometry) · [P22](./03-practice.md#p22--two-triangles) · [P28](./03-practice.md#p28--tangent-and-cosine) · [M5](./02-solved-numericals.md#m5--two-triangles) · [M6](./02-solved-numericals.md#m6--nested)
 
 ---
 
@@ -530,7 +530,7 @@ $\tan^{-1}2=63.4^\circ$, $\tan^{-1}3=71.6^\circ$: sum $135^\circ$. Formula: $\ta
 
 </details>
 
-🎯 **More of this kind:** [B11](./02-solved-numericals.md#b11) · [B12](./02-solved-numericals.md#b12) · [P12](./03-practice.md#p12) · [P24](./03-practice.md#p24) · [P36](./03-practice.md#p36) · [P37](./03-practice.md#p37) · [M7](./02-solved-numericals.md#m7) · [M8](./02-solved-numericals.md#m8) · [P41](./03-practice.md#p41)
+🎯 **More of this kind:** [B11](./02-solved-numericals.md#b11--two-arctangents) · [B12](./02-solved-numericals.md#b12--with-correction) · [P12](./03-practice.md#p12--sum) · [P24](./03-practice.md#p24--four-fractions) · [P36](./03-practice.md#p36--machin) · [P37](./03-practice.md#p37--right-triangle) · [M7](./02-solved-numericals.md#m7--three-angles-make-180) · [M8](./02-solved-numericals.md#m8--fractions) · [P41](./03-practice.md#p41--integers)
 
 ---
 
@@ -605,7 +605,7 @@ $x\gt1$: $(\pi-2\tan^{-1}x)+(2\tan^{-1}x-\pi)=0$. Never $\frac{2\pi}3$.
 
 </details>
 
-🎯 **More of this kind:** [B10](./02-solved-numericals.md#b10) · [P23](./03-practice.md#p23) · [P35](./03-practice.md#p35) · [P38](./03-practice.md#p38) · [P39](./03-practice.md#p39) · [A3](./02-solved-numericals.md#a3) · [A11](./02-solved-numericals.md#a11) · [P26](./03-practice.md#p26)
+🎯 **More of this kind:** [B10](./02-solved-numericals.md#b10--double-angle) · [P23](./03-practice.md#p23--half-of-an-angle) · [P35](./03-practice.md#p35--chain) · [P38](./03-practice.md#p38--true-for-which-x) · [P39](./03-practice.md#p39--with-a-minus) · [A3](./02-solved-numericals.md#a3--the-same-angle) · [A11](./02-solved-numericals.md#a11--half-and-half) · [P26](./03-practice.md#p26--triple-angle)
 
 ---
 
@@ -677,7 +677,7 @@ $\mathbf{\frac\pi4-\frac12\cos^{-1}x}$.
 
 </details>
 
-🎯 **More of this kind:** [B13](./02-solved-numericals.md#b13) · [B14](./02-solved-numericals.md#b14) · [P14](./03-practice.md#p14) · [P25](./03-practice.md#p25) · [M9](./02-solved-numericals.md#m9) · [M10](./02-solved-numericals.md#m10)
+🎯 **More of this kind:** [B13](./02-solved-numericals.md#b13--simplify) · [B14](./02-solved-numericals.md#b14--half-angle) · [P14](./03-practice.md#p14--sine-and-cosine) · [P25](./03-practice.md#p25--root-with-a) · [M9](./02-solved-numericals.md#m9--square-roots) · [M10](./02-solved-numericals.md#m10--roots-of-sine)
 
 ---
 
@@ -748,7 +748,7 @@ Test: $x=0$: $0+\frac\pi2=\frac\pi2$ yes. $x=\frac12$: $\frac\pi6+\frac\pi6=\fra
 
 </details>
 
-🎯 **More of this kind:** [P15](./03-practice.md#p15) · [P27](./03-practice.md#p27) · [P40](./03-practice.md#p40) · [M11](./02-solved-numericals.md#m11) · [M12](./02-solved-numericals.md#m12) · [A13](./02-solved-numericals.md#a13)
+🎯 **More of this kind:** [P15](./03-practice.md#p15--easy-equation) · [P27](./03-practice.md#p27--sum-45) · [P40](./03-practice.md#p40--product-equation) · [M11](./02-solved-numericals.md#m11--equation-with-a-false-solution) · [M12](./02-solved-numericals.md#m12--neighbours) · [A13](./02-solved-numericals.md#a13--three-false-friends)
 
 ---
 
@@ -819,7 +819,7 @@ $\tan^{-1}\frac1z+\tan^{-1}z=\mathbf{\frac\pi2}$.
 
 </details>
 
-🎯 **More of this kind:** [P29](./03-practice.md#p29) · [P31](./03-practice.md#p31) · [P42](./03-practice.md#p42) · [M13](./02-solved-numericals.md#m13) · [M14](./02-solved-numericals.md#m14) · [A7](./02-solved-numericals.md#a7) · [A8](./02-solved-numericals.md#a8) · [A12](./02-solved-numericals.md#a12)
+🎯 **More of this kind:** [P29](./03-practice.md#p29--above-90) · [P31](./03-practice.md#p31--two-roots) · [P42](./03-practice.md#p42--three-arccosines) · [M13](./02-solved-numericals.md#m13--two-arcsines) · [M14](./02-solved-numericals.md#m14--everything-at-its-maximum) · [A7](./02-solved-numericals.md#a7--sum-with-a-letter) · [A8](./02-solved-numericals.md#a8--difference-of-arccosines) · [A12](./02-solved-numericals.md#a12--side-of-a-triangle)
 
 ---
 
@@ -894,7 +894,7 @@ $\frac\pi2-\tan^{-1}\frac12=\mathbf{\tan^{-1}2}$.
 
 </details>
 
-🎯 **More of this kind:** [P30](./03-practice.md#p30) · [P43](./03-practice.md#p43) · [P44](./03-practice.md#p44) · [P45](./03-practice.md#p45) · [M15](./02-solved-numericals.md#m15) · [A14](./02-solved-numericals.md#a14) · [A15](./02-solved-numericals.md#a15)
+🎯 **More of this kind:** [P30](./03-practice.md#p30--finite-telescope) · [P43](./03-practice.md#p43--powers-of-two) · [P44](./03-practice.md#p44--cotangent-series) · [P45](./03-practice.md#p45--half-as-wide) · [M15](./02-solved-numericals.md#m15--first-telescope) · [A14](./02-solved-numericals.md#a14--sum-with-squares) · [A15](./02-solved-numericals.md#a15--how-large-is-the-moon)
 
 ---
 

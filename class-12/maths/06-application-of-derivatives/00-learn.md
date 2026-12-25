@@ -97,7 +97,7 @@ Putting in $r=10$ **before** differentiating. Then $V$ is a fixed number and its
 
 </details>
 
-🎯 **More of this kind:** [B1](./02-solved-numericals.md#b1) · [B2](./02-solved-numericals.md#b2) · [B4](./02-solved-numericals.md#b4) · [P1](./03-practice.md#p1) · [P2](./03-practice.md#p2) · [P3](./03-practice.md#p3) · [P16](./03-practice.md#p16) · [M1](./02-solved-numericals.md#m1) · [P31](./03-practice.md#p31)
+🎯 **More of this kind:** [B1](./02-solved-numericals.md#b1--circle-grows) · [B2](./02-solved-numericals.md#b2--stop-and-turn) · [B4](./02-solved-numericals.md#b4--balloon) · [P1](./03-practice.md#p1--cube) · [P2](./03-practice.md#p2--marginal-cost) · [P3](./03-practice.md#p3--wave) · [P16](./03-practice.md#p16--distance-and-speed) · [M1](./02-solved-numericals.md#m1--water-in-a-cone) · [P31](./03-practice.md#p31--sand)
 
 ---
 
@@ -170,7 +170,7 @@ At $45°$ is $x=y$: both speeds are equal. By symmetry it must be so. Correct.
 
 </details>
 
-🎯 **More of this kind:** [B3](./02-solved-numericals.md#b3) · [M2](./02-solved-numericals.md#m2) · [A1](./02-solved-numericals.md#a1) · [P17](./03-practice.md#p17) · [P32](./03-practice.md#p32)
+🎯 **More of this kind:** [B3](./02-solved-numericals.md#b3--ladder) · [M2](./02-solved-numericals.md#m2--shadow) · [A1](./02-solved-numericals.md#a1--angle-that-changes) · [P17](./03-practice.md#p17--falling-ladder) · [P32](./03-practice.md#p32--two-ships)
 
 ---
 
@@ -239,7 +239,7 @@ $y=x^2$ at $x=1$: $y=2x-1$. Common points with the curve: $x^2-2x+1=0$: only $x=
 
 </details>
 
-🎯 **More of this kind:** [B5](./02-solved-numericals.md#b5) · [B6](./02-solved-numericals.md#b6) · [B7](./02-solved-numericals.md#b7) · [P4](./03-practice.md#p4) · [P5](./03-practice.md#p5) · [P18](./03-practice.md#p18) · [P19](./03-practice.md#p19) · [P33](./03-practice.md#p33) · [M3](./02-solved-numericals.md#m3) · [M4](./02-solved-numericals.md#m4) · [A2](./02-solved-numericals.md#a2) · [A3](./02-solved-numericals.md#a3)
+🎯 **More of this kind:** [B5](./02-solved-numericals.md#b5--tangent) · [B6](./02-solved-numericals.md#b6--parallel-to-a-line) · [B7](./02-solved-numericals.md#b7--two-curves) · [P4](./03-practice.md#p4--horizontal-tangents) · [P5](./03-practice.md#p5--normal) · [P18](./03-practice.md#p18--tangent-through-zero) · [P19](./03-practice.md#p19--right-angle) · [P33](./03-practice.md#p33--common-tangent) · [M3](./02-solved-numericals.md#m3--tangents-from-outside) · [M4](./02-solved-numericals.md#m4--right-angles) · [A2](./02-solved-numericals.md#a2--triangle-with-the-axes) · [A3](./02-solved-numericals.md#a3--touch-and-cut)
 
 ---
 
@@ -308,7 +308,7 @@ Big steps: $\sqrt{36}\approx5+\frac{11}{10}=6.1$ instead of $6$. The curve has a
 
 </details>
 
-🎯 **More of this kind:** [B8](./02-solved-numericals.md#b8) · [P6](./03-practice.md#p6) · [P20](./03-practice.md#p20)
+🎯 **More of this kind:** [B8](./02-solved-numericals.md#b8--root-without-calculator) · [P6](./03-practice.md#p6--error-of-a-ball) · [P20](./03-practice.md#p20--fourth-root)
 
 ---
 
@@ -381,7 +381,7 @@ $f=x^2$: $f'=2x$. Falling left of $0$, rising right. The picture says the same. 
 
 </details>
 
-🎯 **More of this kind:** [B9](./02-solved-numericals.md#b9) · [B10](./02-solved-numericals.md#b10) · [P7](./03-practice.md#p7) · [P8](./03-practice.md#p8) · [P21](./03-practice.md#p21) · [P34](./03-practice.md#p34) · [M5](./02-solved-numericals.md#m5)
+🎯 **More of this kind:** [B9](./02-solved-numericals.md#b9--rising-and-falling) · [B10](./02-solved-numericals.md#b10--cubic) · [P7](./03-practice.md#p7--always-rising) · [P8](./03-practice.md#p8--falling-with-an-exponential) · [P21](./03-practice.md#p21--rising-logarithm) · [P34](./03-practice.md#p34--rising-where) · [M5](./02-solved-numericals.md#m5--with-a-sine)
 
 ---
 
@@ -450,7 +450,7 @@ $|x|$: slope $-1$, then $+1$: minimum at the corner. No derivative there, and st
 
 </details>
 
-🎯 **More of this kind:** [B11](./02-solved-numericals.md#b11) · [P9](./03-practice.md#p9) · [P10](./03-practice.md#p10) · [P15](./03-practice.md#p15) · [P22](./03-practice.md#p22) · [M6](./02-solved-numericals.md#m6) · [A4](./02-solved-numericals.md#a4)
+🎯 **More of this kind:** [B11](./02-solved-numericals.md#b11--local-extrema) · [P9](./03-practice.md#p9--extrema) · [P10](./03-practice.md#p10--bars) · [P15](./03-practice.md#p15--true-or-false) · [P22](./03-practice.md#p22--powers) · [M6](./02-solved-numericals.md#m6--product-with-powers) · [A4](./02-solved-numericals.md#a4--higher-derivatives-decide)
 
 ---
 
@@ -522,7 +522,7 @@ The coaching notes say that $x^4$ has a point of inflection at $0$. $f''=12x^2$ 
 
 </details>
 
-🎯 **More of this kind:** [B12](./02-solved-numericals.md#b12) · [B15](./02-solved-numericals.md#b15) · [P14](./03-practice.md#p14) · [P26](./03-practice.md#p26) · [P38](./03-practice.md#p38)
+🎯 **More of this kind:** [B12](./02-solved-numericals.md#b12--second-test-silent) · [B15](./02-solved-numericals.md#b15--inflection) · [P14](./03-practice.md#p14--bending) · [P26](./03-practice.md#p26--three-conditions) · [P38](./03-practice.md#p38--inflection-of-a-bell)
 
 ---
 
@@ -590,7 +590,7 @@ Stopping at the local maximum. The ends win surprisingly often.
 
 </details>
 
-🎯 **More of this kind:** [B13](./02-solved-numericals.md#b13) · [P11](./03-practice.md#p11) · [P23](./03-practice.md#p23) · [P35](./03-practice.md#p35) · [M7](./02-solved-numericals.md#m7)
+🎯 **More of this kind:** [B13](./02-solved-numericals.md#b13--on-an-interval) · [P11](./03-practice.md#p11--interval) · [P23](./03-practice.md#p23--sine-on-an-interval) · [P35](./03-practice.md#p35--tangent-segment) · [M7](./02-solved-numericals.md#m7--corner-on-the-interval)
 
 ---
 
@@ -664,7 +664,7 @@ Coaching notes, box from $12\times8$ cm: they factorise wrongly and get $x=\frac
 
 </details>
 
-🎯 **More of this kind:** [B14](./02-solved-numericals.md#b14) · [P12](./03-practice.md#p12) · [P13](./03-practice.md#p13) · [P24](./03-practice.md#p24) · [P25](./03-practice.md#p25) · [P36](./03-practice.md#p36) · [P37](./03-practice.md#p37) · [P43](./03-practice.md#p43) · [M8](./02-solved-numericals.md#m8) · [M9](./02-solved-numericals.md#m9) · [A5](./02-solved-numericals.md#a5) · [A6](./02-solved-numericals.md#a6)
+🎯 **More of this kind:** [B14](./02-solved-numericals.md#b14--sum-fixed) · [P12](./03-practice.md#p12--fence-at-a-wall) · [P13](./03-practice.md#p13--two-numbers) · [P24](./03-practice.md#p24--box) · [P25](./03-practice.md#p25--cylinder-in-a-ball) · [P36](./03-practice.md#p36--cone-with-least-volume) · [P37](./03-practice.md#p37--way-over-the-river) · [P43](./03-practice.md#p43--tin) · [M8](./02-solved-numericals.md#m8--window) · [M9](./02-solved-numericals.md#m9--cone-in-a-ball) · [A5](./02-solved-numericals.md#a5--largest-rectangle-under-a-curve) · [A6](./02-solved-numericals.md#a6--two-pieces-of-wire)
 
 ---
 
@@ -737,7 +737,7 @@ $x^3-3x=0$: $k=0$ lies between $-2$ and $2$: three roots: $0,\pm\sqrt3$. Correct
 
 </details>
 
-🎯 **More of this kind:** [M10](./02-solved-numericals.md#m10) · [P27](./03-practice.md#p27) · [P39](./03-practice.md#p39) · [A7](./02-solved-numericals.md#a7)
+🎯 **More of this kind:** [M10](./02-solved-numericals.md#m10--count-the-roots) · [P27](./03-practice.md#p27--cubic-roots) · [P39](./03-practice.md#p39--roots-with-logarithm) · [A7](./02-solved-numericals.md#a7--exponential-and-line)
 
 ---
 
@@ -807,7 +807,7 @@ $e^x\gt1+x$: $h(0)=0$, $h'=e^x-1\gt0$. At $x=1$: $2.718\gt2$. Correct.
 
 </details>
 
-🎯 **More of this kind:** [M11](./02-solved-numericals.md#m11) · [M12](./02-solved-numericals.md#m12) · [P28](./03-practice.md#p28) · [P29](./03-practice.md#p29) · [P40](./03-practice.md#p40) · [P41](./03-practice.md#p41) · [A8](./02-solved-numericals.md#a8) · [A9](./02-solved-numericals.md#a9) · [A10](./02-solved-numericals.md#a10)
+🎯 **More of this kind:** [M11](./02-solved-numericals.md#m11--logarithm-below-a-line) · [M12](./02-solved-numericals.md#m12--rising-everywhere) · [P28](./03-practice.md#p28--tangent-bound) · [P29](./03-practice.md#p29--no-extremum) · [P40](./03-practice.md#p40--between-sine-and-line) · [P41](./03-practice.md#p41--maximum-before-minimum) · [A8](./02-solved-numericals.md#a8--rising-on-a-piece) · [A9](./02-solved-numericals.md#a9--which-is-larger) · [A10](./02-solved-numericals.md#a10--extremum-in-a-given-place)
 
 ---
 
@@ -879,7 +879,7 @@ Taking the point straight below $P$. That is the shortest **vertical** way only.
 
 </details>
 
-🎯 **More of this kind:** [M13](./02-solved-numericals.md#m13) · [A11](./02-solved-numericals.md#a11) · [P42](./03-practice.md#p42)
+🎯 **More of this kind:** [M13](./02-solved-numericals.md#m13--nearest-point) · [A11](./02-solved-numericals.md#a11--line-and-parabola) · [P42](./03-practice.md#p42--from-a-point-to-a-line-like-curve)
 
 ---
 
@@ -949,7 +949,7 @@ Rolle for $|x|$ on $[-1,1]$: equal ends, but no level tangent. The corner destro
 
 </details>
 
-🎯 **More of this kind:** [M14](./02-solved-numericals.md#m14) · [M15](./02-solved-numericals.md#m15) · [P30](./03-practice.md#p30) · [P44](./03-practice.md#p44) · [P45](./03-practice.md#p45) · [A12](./02-solved-numericals.md#a12) · [A13](./02-solved-numericals.md#a13) · [A14](./02-solved-numericals.md#a14) · [A15](./02-solved-numericals.md#a15)
+🎯 **More of this kind:** [M14](./02-solved-numericals.md#m14--fraction) · [M15](./02-solved-numericals.md#m15--between-two-zeros) · [P30](./03-practice.md#p30--sum-of-squares) · [P44](./03-practice.md#p44--bound-of-a-function) · [P45](./03-practice.md#p45--read-the-function) · [A12](./02-solved-numericals.md#a12--three-factors) · [A13](./02-solved-numericals.md#a13--largest-absolute-value) · [A14](./02-solved-numericals.md#a14--rolle-with-a-factor) · [A15](./02-solved-numericals.md#a15--read-a-curve)
 
 ---
 

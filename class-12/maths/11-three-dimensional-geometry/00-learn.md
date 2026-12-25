@@ -93,7 +93,7 @@ Using dr in place of dc in a formula with dc.
 
 </details>
 
-🎯 **More of this kind:** [A8](./02-solved-numericals.md#a8) · [B1](./02-solved-numericals.md#b1) · [B2](./02-solved-numericals.md#b2) · [M1](./02-solved-numericals.md#m1) · [P1](./03-practice.md#p1) · [P2](./03-practice.md#p2) · [P3](./03-practice.md#p3) · [P16](./03-practice.md#p16) · [P17](./03-practice.md#p17)
+🎯 **More of this kind:** [A8](./02-solved-numericals.md#a8--four-diagonals) · [B1](./02-solved-numericals.md#b1--distance) · [B2](./02-solved-numericals.md#b2--direction-cosines) · [M1](./02-solved-numericals.md#m1--two-hidden-lines) · [P1](./03-practice.md#p1--from-an-axis) · [P2](./03-practice.md#p2--from-a-plane) · [P3](./03-practice.md#p3--possible) · [P16](./03-practice.md#p16--ratio) · [P17](./03-practice.md#p17--equal-angles)
 
 ---
 
@@ -166,7 +166,7 @@ $\lambda=0$ gives $A$, $\lambda=1$ gives $A+\vec d$. Correct.
 
 </details>
 
-🎯 **More of this kind:** [B4](./02-solved-numericals.md#b4) · [B5](./02-solved-numericals.md#b5) · [M2](./02-solved-numericals.md#m2) · [P4](./03-practice.md#p4) · [P5](./03-practice.md#p5) · [P18](./03-practice.md#p18)
+🎯 **More of this kind:** [B4](./02-solved-numericals.md#b4--write-it) · [B5](./02-solved-numericals.md#b5--read-it) · [M2](./02-solved-numericals.md#m2--points-at-a-distance) · [P4](./03-practice.md#p4--two-points) · [P5](./03-practice.md#p5--on-the-line) · [P18](./03-practice.md#p18--hidden-point)
 
 ---
 
@@ -235,7 +235,7 @@ Reading $(3,\ldots)$ from $\frac{1-x}3$. It is $-3$.
 
 </details>
 
-🎯 **More of this kind:** [A9](./02-solved-numericals.md#a9) · [B3](./02-solved-numericals.md#b3) · [B6](./02-solved-numericals.md#b6) · [P6](./03-practice.md#p6) · [P19](./03-practice.md#p19)
+🎯 **More of this kind:** [A9](./02-solved-numericals.md#a9--in-space) · [B3](./02-solved-numericals.md#b3--angle) · [B6](./02-solved-numericals.md#b6--find-p) · [P6](./03-practice.md#p6--right-angle) · [P19](./03-practice.md#p19--angle-of-lines)
 
 ---
 
@@ -308,7 +308,7 @@ Giving $F$ as the image.
 
 </details>
 
-🎯 **More of this kind:** [B7](./02-solved-numericals.md#b7) · [M3](./02-solved-numericals.md#m3) · [P7](./03-practice.md#p7) · [P20](./03-practice.md#p20) · [P21](./03-practice.md#p21)
+🎯 **More of this kind:** [B7](./02-solved-numericals.md#b7--foot) · [M3](./02-solved-numericals.md#m3--mirror-in-a-line) · [P7](./03-practice.md#p7--distance-from-a-line) · [P20](./03-practice.md#p20--foot-again) · [P21](./03-practice.md#p21--its-image)
 
 ---
 
@@ -381,7 +381,7 @@ x-axis, and $y$-direction at height $3$: $(0,0,3)\cdot(0,0,1)=3$. Correct.
 
 </details>
 
-🎯 **More of this kind:** [A11](./02-solved-numericals.md#a11) · [A15](./02-solved-numericals.md#a15) · [B8](./02-solved-numericals.md#b8) · [B9](./02-solved-numericals.md#b9) · [M4](./02-solved-numericals.md#m4) · [M5](./02-solved-numericals.md#m5) · [M12](./02-solved-numericals.md#m12) · [P8](./03-practice.md#p8) · [P22](./03-practice.md#p22) · [P23](./03-practice.md#p23)
+🎯 **More of this kind:** [A11](./02-solved-numericals.md#a11--diagonal-and-edge) · [A15](./02-solved-numericals.md#a15--through-the-origin) · [B8](./02-solved-numericals.md#b8--shortest-distance) · [B9](./02-solved-numericals.md#b9--parallel-lines) · [M4](./02-solved-numericals.md#m4--do-they-meet) · [M5](./02-solved-numericals.md#m5--make-them-meet) · [M12](./02-solved-numericals.md#m12--in-one-plane) · [P8](./03-practice.md#p8--axes) · [P22](./03-practice.md#p22--sd) · [P23](./03-practice.md#p23--meet)
 
 ---
 
@@ -451,7 +451,7 @@ Taking the direction of a line **in** the plane as normal.
 
 </details>
 
-🎯 **More of this kind:** [A6](./02-solved-numericals.md#a6) · [A12](./02-solved-numericals.md#a12) · [A14](./02-solved-numericals.md#a14) · [B10](./02-solved-numericals.md#b10) · [B11](./02-solved-numericals.md#b11) · [M6](./02-solved-numericals.md#m6) · [M11](./02-solved-numericals.md#m11) · [M14](./02-solved-numericals.md#m14) · [M15](./02-solved-numericals.md#m15) · [P9](./03-practice.md#p9) · [P10](./03-practice.md#p10) · [P11](./03-practice.md#p11) · [P24](./03-practice.md#p24)
+🎯 **More of this kind:** [A6](./02-solved-numericals.md#a6--smallest-volume) · [A12](./02-solved-numericals.md#a12--farthest-plane) · [A14](./02-solved-numericals.md#a14--cut-triangle) · [B10](./02-solved-numericals.md#b10--plane) · [B11](./02-solved-numericals.md#b11--intercepts) · [M6](./02-solved-numericals.md#m6--three-points) · [M11](./02-solved-numericals.md#m11--right-angles-to-two-planes) · [M14](./02-solved-numericals.md#m14--centroid-given) · [M15](./02-solved-numericals.md#m15--halving-plane) · [P9](./03-practice.md#p9--normal) · [P10](./03-practice.md#p10--intercepts) · [P11](./03-practice.md#p11--parallel-plane) · [P24](./03-practice.md#p24--with-a-line)
 
 ---
 
@@ -523,7 +523,7 @@ Cosine for line and plane.
 
 </details>
 
-🎯 **More of this kind:** [B12](./02-solved-numericals.md#b12) · [B13](./02-solved-numericals.md#b13) · [P12](./03-practice.md#p12) · [P13](./03-practice.md#p13) · [P25](./03-practice.md#p25)
+🎯 **More of this kind:** [B12](./02-solved-numericals.md#b12--two-planes) · [B13](./02-solved-numericals.md#b13--line-and-plane) · [P12](./03-practice.md#p12--perpendicular-planes) · [P13](./03-practice.md#p13--line-on-plane) · [P25](./03-practice.md#p25--angle)
 
 ---
 
@@ -596,7 +596,7 @@ $x+y+z=1$ and $2x+2y+2z=5$: distance $\frac4{\ldots}$. First divide: $\frac{\lve
 
 </details>
 
-🎯 **More of this kind:** [B14](./02-solved-numericals.md#b14) · [B15](./02-solved-numericals.md#b15) · [M9](./02-solved-numericals.md#m9) · [P14](./03-practice.md#p14) · [P26](./03-practice.md#p26) · [P27](./03-practice.md#p27) · [P29](./03-practice.md#p29)
+🎯 **More of this kind:** [B14](./02-solved-numericals.md#b14--point-and-plane) · [B15](./02-solved-numericals.md#b15--parallel-planes) · [M9](./02-solved-numericals.md#m9--mirror-in-a-plane) · [P14](./03-practice.md#p14--origin) · [P26](./03-practice.md#p26--same-side) · [P27](./03-practice.md#p27--two-values) · [P29](./03-practice.md#p29--contact-point)
 
 ---
 
@@ -668,7 +668,7 @@ Giving $\lambda$ as the answer.
 
 </details>
 
-🎯 **More of this kind:** [M7](./02-solved-numericals.md#m7) · [M8](./02-solved-numericals.md#m8) · [M10](./02-solved-numericals.md#m10) · [M13](./02-solved-numericals.md#m13) · [P15](./03-practice.md#p15) · [P28](./03-practice.md#p28)
+🎯 **More of this kind:** [M7](./02-solved-numericals.md#m7--through-the-plane) · [M8](./02-solved-numericals.md#m8--then-the-distance) · [M10](./02-solved-numericals.md#m10--line-in-a-plane) · [M13](./02-solved-numericals.md#m13--slanted-distance) · [P15](./03-practice.md#p15--hit) · [P28](./03-practice.md#p28--in-it)
 
 ---
 
@@ -741,7 +741,7 @@ Adding the equations gives the line. It gives only **one** plane through the lin
 
 </details>
 
-🎯 **More of this kind:** [A1](./02-solved-numericals.md#a1) · [A2](./02-solved-numericals.md#a2) · [A7](./02-solved-numericals.md#a7) · [P30](./03-practice.md#p30) · [P31](./03-practice.md#p31) · [P32](./03-practice.md#p32) · [P33](./03-practice.md#p33) · [P34](./03-practice.md#p34)
+🎯 **More of this kind:** [A1](./02-solved-numericals.md#a1--line-from-two-planes) · [A2](./02-solved-numericals.md#a2--family) · [A7](./02-solved-numericals.md#a7--jee-classic) · [P30](./03-practice.md#p30--direction) · [P31](./03-practice.md#p31--angle-with-an-axis) · [P32](./03-practice.md#p32--three-points-in-two-planes) · [P33](./03-practice.md#p33--through-the-origin) · [P34](./03-practice.md#p34--parallel-to-an-axis)
 
 ---
 
@@ -810,7 +810,7 @@ Leaving out the lengths $n_1,n_2$.
 
 </details>
 
-🎯 **More of this kind:** [A3](./02-solved-numericals.md#a3) · [A5](./02-solved-numericals.md#a5) · [P35](./03-practice.md#p35) · [P36](./03-practice.md#p36) · [P37](./03-practice.md#p37) · [P38](./03-practice.md#p38)
+🎯 **More of this kind:** [A3](./02-solved-numericals.md#a3--feet-of-the-common-perpendicular) · [A5](./02-solved-numericals.md#a5--acute-or-obtuse) · [P35](./03-practice.md#p35--bisectors) · [P36](./03-practice.md#p36--between-parallels) · [P37](./03-practice.md#p37--common-perpendicular) · [P38](./03-practice.md#p38--its-direction)
 
 ---
 
@@ -884,7 +884,7 @@ $x+y=1$, $y+z=1$, $x-z=0$: first minus second is the third: a line. With $x-z=5$
 
 </details>
 
-🎯 **More of this kind:** [A10](./02-solved-numericals.md#a10) · [P39](./03-practice.md#p39) · [P40](./03-practice.md#p40)
+🎯 **More of this kind:** [A10](./02-solved-numericals.md#a10--three-planes) · [P39](./03-practice.md#p39--one-point) · [P40](./03-practice.md#p40--prism)
 
 ---
 
@@ -954,7 +954,7 @@ Mirroring only one point and keeping $\vec d$. That works only if the line is pa
 
 </details>
 
-🎯 **More of this kind:** [A4](./02-solved-numericals.md#a4) · [A13](./02-solved-numericals.md#a13) · [P41](./03-practice.md#p41) · [P42](./03-practice.md#p42) · [P43](./03-practice.md#p43) · [P44](./03-practice.md#p44) · [P45](./03-practice.md#p45)
+🎯 **More of this kind:** [A4](./02-solved-numericals.md#a4--mirrored-line) · [A13](./02-solved-numericals.md#a13--shadow) · [P41](./03-practice.md#p41--mirror) · [P42](./03-practice.md#p42--light) · [P43](./03-practice.md#p43--shadow-length) · [P44](./03-practice.md#p44--on-a-line) · [P45](./03-practice.md#p45--ball)
 
 ---
 

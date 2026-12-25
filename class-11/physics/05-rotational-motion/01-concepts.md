@@ -427,17 +427,17 @@ A person climbing higher makes $N_{wall}$ grow, so the ladder is most likely to 
 
 | Idea | Start here | Then this | Go deeper |
 |---|---|---|---|
-| Finding the centre of mass | [B1](./02-solved-numericals.md#b1), [B2](./02-solved-numericals.md#b2) | [M1](./02-solved-numericals.md#m1) | [P18](./03-practice.md#p18) |
-| Motion of the centre of mass | [B3](./02-solved-numericals.md#b3) | [M2](./02-solved-numericals.md#m2), [M3](./02-solved-numericals.md#m3) | [P37](./03-practice.md#p37) |
-| Moment of inertia | [B8](./02-solved-numericals.md#b8), [B10](./02-solved-numericals.md#b10) | [P39](./03-practice.md#p39) | [A13](./02-solved-numericals.md#a13) |
-| Pulleys with mass | [B11](./02-solved-numericals.md#b11) | [M4](./02-solved-numericals.md#m4), [M5](./02-solved-numericals.md#m5) | [A8](./02-solved-numericals.md#a8) |
-| Equilibrium, toppling | [P11](./03-practice.md#p11) | [M13](./02-solved-numericals.md#m13), [M15](./02-solved-numericals.md#m15) | [A9](./02-solved-numericals.md#a9), [A14](./02-solved-numericals.md#a14) |
-| Conserving $L$ | [B13](./02-solved-numericals.md#b13) | [M9](./02-solved-numericals.md#m9), [M10](./02-solved-numericals.md#m10) | [A15](./02-solved-numericals.md#a15), [P43](./03-practice.md#p43) |
-| Rolling on a slope | [B15](./02-solved-numericals.md#b15) | [M6](./02-solved-numericals.md#m6), [M8](./02-solved-numericals.md#m8) | [A7](./02-solved-numericals.md#a7), [P44](./03-practice.md#p44) |
-| Rolling with forces | [P34](./03-practice.md#p34) | [A3](./02-solved-numericals.md#a3) | [P33](./03-practice.md#p33), [P45](./03-practice.md#p45) |
-| Sliding to rolling | [M12](./02-solved-numericals.md#m12) | [P36](./03-practice.md#p36) | [A4](./02-solved-numericals.md#a4), [P35](./03-practice.md#p35) |
-| Hinged rods | [M7](./02-solved-numericals.md#m7) | [A1](./02-solved-numericals.md#a1) | [P38](./03-practice.md#p38) |
-| Collisions with rods | [P31](./03-practice.md#p31) | [A5](./02-solved-numericals.md#a5) | [A2](./02-solved-numericals.md#a2), [A6](./02-solved-numericals.md#a6) |
+| Finding the centre of mass | [B1](./02-solved-numericals.md#b1--two-masses-on-a-line), [B2](./02-solved-numericals.md#b2--three-masses-on-a-triangle) | [M1](./02-solved-numericals.md#m1--disc-with-a-hole) | [P18](./03-practice.md#p18--uneven-rod) |
+| Motion of the centre of mass | [B3](./02-solved-numericals.md#b3--velocity-of-the-centre-of-mass) | [M2](./02-solved-numericals.md#m2--walking-on-a-boat), [M3](./02-solved-numericals.md#m3--shell-bursts-at-the-top) | [P37](./03-practice.md#p37--a-pole-falls-on-ice) |
+| Moment of inertia | [B8](./02-solved-numericals.md#b8--four-masses-on-a-square), [B10](./02-solved-numericals.md#b10--two-tangents-to-a-disc) | [P39](./03-practice.md#p39--wire-square) | [A13](./02-solved-numericals.md#a13--moment-of-inertia-with-a-hole) |
+| Pulleys with mass | [B11](./02-solved-numericals.md#b11--torque-on-a-flywheel) | [M4](./02-solved-numericals.md#m4--block-on-a-heavy-pulley), [M5](./02-solved-numericals.md#m5--atwood-machine-real-pulley) | [A8](./02-solved-numericals.md#a8--cylinder-pulled-by-a-falling-block) |
+| Equilibrium, toppling | [P11](./03-practice.md#p11--see-saw) | [M13](./02-solved-numericals.md#m13--ladder-on-a-smooth-wall), [M15](./02-solved-numericals.md#m15--beam-on-two-supports) | [A9](./02-solved-numericals.md#a9--slide-or-topple), [A14](./02-solved-numericals.md#a14--ladder-that-loses-the-wall) |
+| Conserving $L$ | [B13](./02-solved-numericals.md#b13--skater) | [M9](./02-solved-numericals.md#m9--ring-dropped-on-a-disc), [M10](./02-solved-numericals.md#m10--walking-to-the-centre) | [A15](./02-solved-numericals.md#a15--two-discs-rub-at-their-rims), [P43](./03-practice.md#p43--skaters-on-a-rope) |
+| Rolling on a slope | [B15](./02-solved-numericals.md#b15--rolling-sphere) | [M6](./02-solved-numericals.md#m6--rolling-down-a-slope), [M8](./02-solved-numericals.md#m8--the-race-down-the-slope) | [A7](./02-solved-numericals.md#a7--sphere-on-a-loop), [P44](./03-practice.md#p44--rolling-off-a-globe) |
+| Rolling with forces | [P34](./03-practice.md#p34--pull-at-the-centre) | [A3](./02-solved-numericals.md#a3--pulling-a-spool) | [P33](./03-practice.md#p33--cylinder-on-a-moving-plank), [P45](./03-practice.md#p45--plank-on-rollers) |
+| Sliding to rolling | [M12](./02-solved-numericals.md#m12--from-sliding-to-rolling) | [P36](./03-practice.md#p36--spinning-disc-put-down) | [A4](./02-solved-numericals.md#a4--ball-with-backspin), [P35](./03-practice.md#p35--where-to-hit-a-billiard-ball) |
+| Hinged rods | [M7](./02-solved-numericals.md#m7--a-rod-swings-down) | [A1](./02-solved-numericals.md#a1--hinged-rod-force-at-the-hinge) | [P38](./03-practice.md#p38--falling-mast) |
+| Collisions with rods | [P31](./03-practice.md#p31--elastic-hit-on-a-hinged-rod) | [A5](./02-solved-numericals.md#a5--clay-on-a-hanging-rod) | [A2](./02-solved-numericals.md#a2--particle-sticks-to-a-free-rod), [A6](./02-solved-numericals.md#a6--the-sweet-spot) |
 
 ---
 

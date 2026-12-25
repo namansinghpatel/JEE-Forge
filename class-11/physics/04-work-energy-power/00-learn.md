@@ -103,7 +103,7 @@ Total: $\mathbf{+40}$ **J**.
 
 </details>
 
-🎯 **More of this kind:** [B1](./02-solved-numericals.md#b1) · [P1](./03-practice.md#p1) · [B2](./02-solved-numericals.md#b2)
+🎯 **More of this kind:** [B1](./02-solved-numericals.md#b1--work-from-vectors) · [P1](./03-practice.md#p1--dot-product) · [B2](./02-solved-numericals.md#b2--lifting-with-acceleration)
 
 ---
 
@@ -179,7 +179,7 @@ After one: $0.9^2=0.81$ of $K$. So one plank takes $0.19$. $\frac1{0.19}=5.3$: i
 
 </details>
 
-🎯 **More of this kind:** [B3](./02-solved-numericals.md#b3) · [B4](./02-solved-numericals.md#b4) · [B6](./02-solved-numericals.md#b6) · [P2](./03-practice.md#p2) · [P3](./03-practice.md#p3) · [P5](./03-practice.md#p5) · [P15](./03-practice.md#p15)
+🎯 **More of this kind:** [B3](./02-solved-numericals.md#b3--same-ke-different-mass) · [B4](./02-solved-numericals.md#b4--percentage-change) · [B6](./02-solved-numericals.md#b6--stopping-distance) · [P2](./03-practice.md#p2--same-momentum) · [P3](./03-practice.md#p3--percentage) · [P5](./03-practice.md#p5--bullet-in-a-plank) · [P15](./03-practice.md#p15--same-ke-same-brakes)
 
 ---
 
@@ -257,7 +257,7 @@ With equal **stretch** it would be the stiffer one. First ask: what is equal?
 
 </details>
 
-🎯 **More of this kind:** [B5](./02-solved-numericals.md#b5) · [B7](./02-solved-numericals.md#b7) · [P4](./03-practice.md#p4) · [P6](./03-practice.md#p6) · [P28](./03-practice.md#p28) · [M15](./02-solved-numericals.md#m15)
+🎯 **More of this kind:** [B5](./02-solved-numericals.md#b5--spring-not-from-zero) · [B7](./02-solved-numericals.md#b7--area-under-fx) · [P4](./03-practice.md#p4--next-2-cm) · [P6](./03-practice.md#p6--triangle-graph) · [P28](./03-practice.md#p28--force-that-fades) · [M15](./02-solved-numericals.md#m15--friction-that-grows-with-distance)
 
 ---
 
@@ -333,7 +333,7 @@ $W=2\cdot10\cdot0.5=\mathbf{10}$ **J**. The trap is to take $1$ m.
 
 </details>
 
-🎯 **More of this kind:** [P18](./03-practice.md#p18) · [P38](./03-practice.md#p38) · [M5](./02-solved-numericals.md#m5) · [A15](./02-solved-numericals.md#a15) · [P44](./03-practice.md#p44)
+🎯 **More of this kind:** [P18](./03-practice.md#p18--pulling-up-a-chain) · [P38](./03-practice.md#p38--lifting-a-chain-at-steady-speed) · [M5](./02-solved-numericals.md#m5--chain-on-a-table) · [A15](./02-solved-numericals.md#a15--is-the-force-conservative) · [P44](./03-practice.md#p44--two-paths-agree-yet)
 
 ---
 
@@ -411,7 +411,7 @@ Fastest where the forces are equal, $kx=mg$: $x=\mathbf{0.05}$ **m**. Not when i
 
 </details>
 
-🎯 **More of this kind:** [B11](./02-solved-numericals.md#b11) · [P10](./03-practice.md#p10) · [P14](./03-practice.md#p14) · [P19](./03-practice.md#p19) · [M6](./02-solved-numericals.md#m6) · [A13](./02-solved-numericals.md#a13)
+🎯 **More of this kind:** [B11](./02-solved-numericals.md#b11--pendulum-from-60) · [P10](./03-practice.md#p10--pendulum-from-horizontal) · [P14](./03-practice.md#p14--block-meets-spring) · [P19](./03-practice.md#p19--drop-on-a-spring) · [M6](./02-solved-numericals.md#m6--spring-at-the-foot-of-an-incline) · [A13](./02-solved-numericals.md#a13--spring-pulley-and-hanging-mass)
 
 ---
 
@@ -487,7 +487,7 @@ $7.5=3+3+1.5$: it crosses twice and stops in the **middle** of the flat part.
 
 </details>
 
-🎯 **More of this kind:** [B15](./02-solved-numericals.md#b15) · [M7](./02-solved-numericals.md#m7) · [P20](./03-practice.md#p20) · [P31](./03-practice.md#p31) · [A1](./02-solved-numericals.md#a1)
+🎯 **More of this kind:** [B15](./02-solved-numericals.md#b15--heat-by-friction) · [M7](./02-solved-numericals.md#m7--up-and-back-on-a-rough-incline) · [P20](./03-practice.md#p20--returns-with-half-the-speed) · [P31](./03-practice.md#p31--the-last-movement-is-different) · [A1](./02-solved-numericals.md#a1--spring-on-a-rough-floor-total-path)
 
 ---
 
@@ -559,7 +559,7 @@ $v=\sqrt{\frac{2P}mt}$ grows like $\sqrt t$. Integrate: $s=\frac23vt=\frac23\cdo
 
 </details>
 
-🎯 **More of this kind:** [B9](./02-solved-numericals.md#b9) · [B10](./02-solved-numericals.md#b10) · [P8](./03-practice.md#p8) · [P9](./03-practice.md#p9) · [P16](./03-practice.md#p16) · [P30](./03-practice.md#p30) · [M1](./02-solved-numericals.md#m1) · [M3](./02-solved-numericals.md#m3) · [M4](./02-solved-numericals.md#m4) · [A9](./02-solved-numericals.md#a9)
+🎯 **More of this kind:** [B9](./02-solved-numericals.md#b9--pump-that-also-gives-speed) · [B10](./02-solved-numericals.md#b10--top-speed) · [P8](./03-practice.md#p8--lift-motor) · [P9](./03-practice.md#p9--water-jet) · [P16](./03-practice.md#p16--speed-against-distance-at-constant-power) · [P30](./03-practice.md#p30--same-engine-up-and-down) · [M1](./02-solved-numericals.md#m1--constant-power-against-drag) · [M3](./02-solved-numericals.md#m3--constant-power-from-rest) · [M4](./02-solved-numericals.md#m4--power-in-circular-motion) · [A9](./02-solved-numericals.md#a9--sand-on-a-moving-belt)
 
 ---
 
@@ -635,7 +635,7 @@ It must get over the hill: $2-(-2)=4$ J: $\frac12\cdot2\cdot v^2=4$, $v=\mathbf2
 
 </details>
 
-🎯 **More of this kind:** [B8](./02-solved-numericals.md#b8) · [M2](./02-solved-numericals.md#m2) · [P7](./03-practice.md#p7) · [P17](./03-practice.md#p17) · [P40](./03-practice.md#p40) · [A10](./02-solved-numericals.md#a10)
+🎯 **More of this kind:** [B8](./02-solved-numericals.md#b8--force-from-ux) · [M2](./02-solved-numericals.md#m2--reading-a-potential-energy-curve) · [P7](./03-practice.md#p7--slope-of-u) · [P17](./03-practice.md#p17--double-well) · [P40](./03-practice.md#p40--potential-energy-in-a-plane) · [A10](./02-solved-numericals.md#a10--potential-well-with-escape)
 
 ---
 
@@ -720,7 +720,7 @@ $10y=30-20y$: $y=1$ m: $\mathbf3$ **m** above the lowest point. Then it flies on
 
 </details>
 
-🎯 **More of this kind:** [M13](./02-solved-numericals.md#m13) · [P24](./03-practice.md#p24) · [P25](./03-practice.md#p25) · [P27](./03-practice.md#p27) · [P33](./03-practice.md#p33) · [P36](./03-practice.md#p36) · [A3](./02-solved-numericals.md#a3) · [A5](./02-solved-numericals.md#a5) · [A6](./02-solved-numericals.md#a6) · [A11](./02-solved-numericals.md#a11) · [A14](./02-solved-numericals.md#a14)
+🎯 **More of this kind:** [M13](./02-solved-numericals.md#m13--tension-ratio-in-a-vertical-circle) · [P24](./03-practice.md#p24--angle-changes-from-30-to-60) · [P25](./03-practice.md#p25--k-grows-with-distance-on-a-circle) · [P27](./03-practice.md#p27--tension-at-the-side) · [P33](./03-practice.md#p33--released-from-2r) · [P36](./03-practice.md#p36--peg-released-from-horizontal) · [A3](./02-solved-numericals.md#a3--leaves-the-loop-lands-at-the-lowest-point) · [A5](./02-solved-numericals.md#a5--pendulum-and-a-peg) · [A6](./02-solved-numericals.md#a6--slack-string-through-the-support) · [A11](./02-solved-numericals.md#a11--largest-deflection) · [A14](./02-solved-numericals.md#a14--matching-string-or-rod)
 
 ---
 
@@ -798,7 +798,7 @@ $K$: before $200+75=275$ kJ, after $125$ kJ. Lost: $\mathbf{150}$ **kJ**.
 
 </details>
 
-🎯 **More of this kind:** [B13](./02-solved-numericals.md#b13) · [M8](./02-solved-numericals.md#m8) · [P12](./03-practice.md#p12) · [P21](./03-practice.md#p21)
+🎯 **More of this kind:** [B13](./02-solved-numericals.md#b13--they-stick) · [M8](./02-solved-numericals.md#m8--bullet-passes-through) · [P12](./03-practice.md#p12--sticking) · [P21](./03-practice.md#p21--ballistic-pendulum)
 
 ---
 
@@ -877,7 +877,7 @@ $K$ after: $18$ J. Lost: $\mathbf{18}$ **J**. (Seen from the centre of mass ther
 
 </details>
 
-🎯 **More of this kind:** [B12](./02-solved-numericals.md#b12) · [B14](./02-solved-numericals.md#b14) · [M9](./02-solved-numericals.md#m9) · [M10](./02-solved-numericals.md#m10) · [M11](./02-solved-numericals.md#m11) · [P11](./03-practice.md#p11) · [P13](./03-practice.md#p13) · [P22](./03-practice.md#p22) · [P23](./03-practice.md#p23) · [P37](./03-practice.md#p37) · [P43](./03-practice.md#p43) · [A7](./02-solved-numericals.md#a7)
+🎯 **More of this kind:** [B12](./02-solved-numericals.md#b12--two-bounces) · [B14](./02-solved-numericals.md#b14--light-hits-heavy) · [M9](./02-solved-numericals.md#m9--partly-elastic-collision) · [M10](./02-solved-numericals.md#m10--infinite-bounces) · [M11](./02-solved-numericals.md#m11--oblique-impact-on-a-floor) · [P11](./03-practice.md#p11--bounce) · [P13](./03-practice.md#p13--heavy-hits-light) · [P22](./03-practice.md#p22--head-on-with-restitution) · [P23](./03-practice.md#p23--until-it-stops-bouncing) · [P37](./03-practice.md#p37--slowing-neutrons) · [P43](./03-practice.md#p43--two-balls-dropped-together) · [A7](./02-solved-numericals.md#a7--best-middle-ball)
 
 ---
 
@@ -955,7 +955,7 @@ Heat = energy against each other: $\frac12\cdot\frac23\cdot36=12$ J. Friction $4
 
 </details>
 
-🎯 **More of this kind:** [M12](./02-solved-numericals.md#m12) · [M14](./02-solved-numericals.md#m14) · [P26](./03-practice.md#p26) · [P32](./03-practice.md#p32) · [P39](./03-practice.md#p39) · [A2](./02-solved-numericals.md#a2) · [A12](./02-solved-numericals.md#a12)
+🎯 **More of this kind:** [M12](./02-solved-numericals.md#m12--spring-between-two-moving-blocks) · [M14](./02-solved-numericals.md#m14--work-depends-on-the-frame) · [P26](./03-practice.md#p26--spring-bumper) · [P32](./03-practice.md#p32--swap-the-blocks) · [P39](./03-practice.md#p39--shortest-plank) · [A2](./02-solved-numericals.md#a2--two-blocks-spring-and-a-wall) · [A12](./02-solved-numericals.md#a12--block-sliding-on-a-free-plank)
 
 ---
 
@@ -1037,7 +1037,7 @@ With a fixed wedge it would be $\sqrt{48}=6.9$ m/s. The wedge has taken a part.
 
 </details>
 
-🎯 **More of this kind:** [A4](./02-solved-numericals.md#a4) · [A8](./02-solved-numericals.md#a8) · [P29](./03-practice.md#p29) · [P34](./03-practice.md#p34) · [P35](./03-practice.md#p35) · [P41](./03-practice.md#p41) · [P42](./03-practice.md#p42) · [P45](./03-practice.md#p45)
+🎯 **More of this kind:** [A4](./02-solved-numericals.md#a4--block-on-a-movable-wedge) · [A8](./02-solved-numericals.md#a8--chain-falling-on-a-scale) · [P29](./03-practice.md#p29--throw-inside-a-train) · [P34](./03-practice.md#p34--sphere-with-a-push) · [P35](./03-practice.md#p35--climbing-a-free-wedge) · [P41](./03-practice.md#p41--mass-ratio-from-the-largest-deflection) · [P42](./03-practice.md#p42--make-the-lower-block-jump) · [P45](./03-practice.md#p45--matching-how-k-grows)
 
 ---
 

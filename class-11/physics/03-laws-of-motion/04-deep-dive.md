@@ -80,7 +80,7 @@ For three blocks pulled by $F$, the string just behind the first block pulls onl
 **Finding the direction:** imagine the friction switched off. Which way would the body slide on the surface? Friction acts the other way.
 
 > [!TIP]
-> "Find the **range** of $F$ (or $m$, $a$, $v$, $\omega$)" means two limits. At one limit friction acts one way, at the other limit it has turned round. Test yourself on [M2](./02-solved-numericals.md#m2), [M6](./02-solved-numericals.md#m6) and [A10](./02-solved-numericals.md#a10).
+> "Find the **range** of $F$ (or $m$, $a$, $v$, $\omega$)" means two limits. At one limit friction acts one way, at the other limit it has turned round. Test yourself on [M2](./02-solved-numericals.md#m2--range-of-the-hanging-mass), [M6](./02-solved-numericals.md#m6--pressed-against-a-wall-at-an-angle) and [A10](./02-solved-numericals.md#a10--accelerating-wedge-with-friction).
 
 </details>
 
@@ -174,7 +174,7 @@ Questions that say "**just after** the string is cut" test this one idea.
 **Method:** find all forces before the cut. Keep the spring forces. Recalculate tensions using the new constraint.
 
 > [!TIP]
-> A bob released from rest, or freed by cutting a side string, has $v = 0$ at that instant. So there is no acceleration **along** the remaining string, and $T = mg\cos\theta$. See [A13](./02-solved-numericals.md#a13) and [P41](./03-practice.md#p41).
+> A bob released from rest, or freed by cutting a side string, has $v = 0$ at that instant. So there is no acceleration **along** the remaining string, and $T = mg\cos\theta$. See [A13](./02-solved-numericals.md#a13--cut-the-string) and [P41](./03-practice.md#p41--two-strings-one-cut).
 
 </details>
 
@@ -192,7 +192,7 @@ $$m_{eq} = \frac{4m_1m_2}{m_1+m_2}$$
 
 **Why:** let the pulley accelerate up at $a$. In its frame gravity is $(g+a)$, so $T = \dfrac{2m_1m_2}{m_1+m_2}(g+a)$. The upper string pulls with $2T = m_{eq}(g+a)$, exactly like a mass $m_{eq}$.
 
-$m_{eq}$ is less than $m_1+m_2$ unless the masses are equal. That is why $3$ kg can balance a pair of $1$ kg and $3$ kg ([A3](./02-solved-numericals.md#a3)).
+$m_{eq}$ is less than $m_1+m_2$ unless the masses are equal. That is why $3$ kg can balance a pair of $1$ kg and $3$ kg ([A3](./02-solved-numericals.md#a3--double-atwood-machine)).
 
 > [!NOTE]
 > This works only if the pulley and strings are light and the pulley is smooth.

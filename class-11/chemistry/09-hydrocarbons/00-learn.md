@@ -95,7 +95,7 @@ $\mathrm{C_6H_6}$: $\frac{14-6}2=4$: one ring and three double bonds. Correct.
 
 </details>
 
-🎯 **More of this kind:** [B1](./02-solved-numericals.md#b1) · [P1](./03-practice.md#p1) · [P2](./03-practice.md#p2) · [P4](./03-practice.md#p4) · [P10](./03-practice.md#p10) · [P11](./03-practice.md#p11)
+🎯 **More of this kind:** [B1](./02-solved-numericals.md#b1--four-families) · [P1](./03-practice.md#p1--eight-carbons) · [P2](./03-practice.md#p2--hybrids-in-propyne) · [P4](./03-practice.md#p4--smallest-one) · [P10](./03-practice.md#p10--bonds-in-benzene) · [P11](./03-practice.md#p11--smallest-alkene)
 
 ---
 
@@ -167,7 +167,7 @@ Check with the loss: water is liquid, $110-80=30=10(1+\frac84)$. Correct.
 
 </details>
 
-🎯 **More of this kind:** [B5](./02-solved-numericals.md#b5) · [B6](./02-solved-numericals.md#b6) · [P6](./03-practice.md#p6) · [P7](./03-practice.md#p7) · [A11](./02-solved-numericals.md#a11) · [P30](./03-practice.md#p30)
+🎯 **More of this kind:** [B5](./02-solved-numericals.md#b5--burning-butane) · [B6](./02-solved-numericals.md#b6--boiling-points) · [P6](./03-practice.md#p6--swamp-gas) · [P7](./03-practice.md#p7--which-boils-higher) · [A11](./02-solved-numericals.md#a11--gas-volumes) · [P30](./03-practice.md#p30--weighing-carbide)
 
 ---
 
@@ -245,7 +245,7 @@ Anti: $\frac1{1.43}=\mathbf{70\thinspace\%}$.
 
 </details>
 
-🎯 **More of this kind:** [B7](./02-solved-numericals.md#b7) · [P44](./03-practice.md#p44)
+🎯 **More of this kind:** [B7](./02-solved-numericals.md#b7--turning-ethane) · [P44](./03-practice.md#p44--butane-turns)
 
 ---
 
@@ -323,7 +323,7 @@ Hexane has three kinds of H. **2,3-dimethylbutane** has two ($12$ and $2$). Hali
 
 </details>
 
-🎯 **More of this kind:** [B2](./02-solved-numericals.md#b2) · [B3](./02-solved-numericals.md#b3) · [B4](./02-solved-numericals.md#b4) · [P3](./03-practice.md#p3)
+🎯 **More of this kind:** [B2](./02-solved-numericals.md#b2--wurtz) · [B3](./02-solved-numericals.md#b3--one-carbon-less) · [B4](./02-solved-numericals.md#b4--electrolysis) · [P3](./03-practice.md#p3--not-with-wurtz)
 
 ---
 
@@ -400,7 +400,7 @@ Bromine: $9$ against $1600$: $\mathbf{99.4\thinspace\%}$. For a clean product ta
 
 </details>
 
-🎯 **More of this kind:** [B8](./02-solved-numericals.md#b8) · [M3](./02-solved-numericals.md#m3) · [M4](./02-solved-numericals.md#m4) · [P16](./03-practice.md#p16) · [P17](./03-practice.md#p17) · [P18](./03-practice.md#p18) · [P35](./03-practice.md#p35) · [A12](./02-solved-numericals.md#a12)
+🎯 **More of this kind:** [B8](./02-solved-numericals.md#b8--chlorine-in-light) · [M3](./02-solved-numericals.md#m3--chlorine-chooses-little) · [M4](./02-solved-numericals.md#m4--counting-monochlorides) · [P16](./03-practice.md#p16--only-one-monochloride) · [P17](./03-practice.md#p17--kinds-of-hydrogen) · [P18](./03-practice.md#p18--two-halides-at-once) · [P35](./03-practice.md#p35--propane-and-chlorine) · [A12](./02-solved-numericals.md#a12--bromine-chooses-well)
 
 ---
 
@@ -475,7 +475,7 @@ All butenes give the same butane with $\mathrm{H_2}$. But-1-ene gives $127$ kJ/m
 
 </details>
 
-🎯 **More of this kind:** [B9](./02-solved-numericals.md#b9) · [M1](./02-solved-numericals.md#m1) · [M2](./02-solved-numericals.md#m2) · [P5](./03-practice.md#p5) · [P27](./03-practice.md#p27) · [P29](./03-practice.md#p29) · [P31](./03-practice.md#p31) · [A4](./02-solved-numericals.md#a4) · [A13](./02-solved-numericals.md#a13)
+🎯 **More of this kind:** [B9](./02-solved-numericals.md#b9--taking-water-away) · [M1](./02-solved-numericals.md#m1--which-alkene-wins) · [M2](./02-solved-numericals.md#m2--heat-of-hydrogenation) · [P5](./03-practice.md#p5--a-name) · [P27](./03-practice.md#p27--zinc-takes-both) · [P29](./03-practice.md#p29--fast-and-slow) · [P31](./03-practice.md#p31--hexenes) · [A4](./02-solved-numericals.md#a4--only-one-product) · [A13](./02-solved-numericals.md#a13--all-alkenes)
 
 ---
 
@@ -552,7 +552,7 @@ Water with acid does the same: OH goes to the +.
 
 </details>
 
-🎯 **More of this kind:** [B10](./02-solved-numericals.md#b10) · [P8](./03-practice.md#p8) · [P13](./03-practice.md#p13) · [P20](./03-practice.md#p20) · [P22](./03-practice.md#p22) · [P33](./03-practice.md#p33)
+🎯 **More of this kind:** [B10](./02-solved-numericals.md#b10--two-ways-for-hbr) · [P8](./03-practice.md#p8--bromine-vanishes) · [P13](./03-practice.md#p13--alcohol-from-propene) · [P20](./03-practice.md#p20--tertiary-alcohol) · [P22](./03-practice.md#p22--on-a-ring) · [P33](./03-practice.md#p33--hydrogen-moves)
 
 ---
 
@@ -630,7 +630,7 @@ Only for **HBr** both steps go downhill.
 
 </details>
 
-🎯 **More of this kind:** [P21](./03-practice.md#p21) · [A8](./02-solved-numericals.md#a8)
+🎯 **More of this kind:** [P21](./03-practice.md#p21--kharasch) · [A8](./02-solved-numericals.md#a8--hbr-and-peroxide)
 
 ---
 
@@ -708,7 +708,7 @@ Two changes (trans instead of cis, syn instead of anti) give racemic again. In t
 
 </details>
 
-🎯 **More of this kind:** [B12](./02-solved-numericals.md#b12) · [P9](./03-practice.md#p9) · [P36](./03-practice.md#p36) · [A2](./02-solved-numericals.md#a2) · [A3](./02-solved-numericals.md#a3)
+🎯 **More of this kind:** [B12](./02-solved-numericals.md#b12--test-for-double-bonds) · [P9](./03-practice.md#p9--baeyer) · [P36](./03-practice.md#p36--bromine-on-a-ring) · [A2](./02-solved-numericals.md#a2--bromine-from-both-sides) · [A3](./02-solved-numericals.md#a3--diols)
 
 ---
 
@@ -787,7 +787,7 @@ Join the two C=O carbons: a ring of $6$ C, a $\mathrm{CH_3}$ at the C=C: **1-met
 
 </details>
 
-🎯 **More of this kind:** [B11](./02-solved-numericals.md#b11) · [M5](./02-solved-numericals.md#m5) · [M6](./02-solved-numericals.md#m6) · [P23](./03-practice.md#p23) · [A5](./02-solved-numericals.md#a5)
+🎯 **More of this kind:** [B11](./02-solved-numericals.md#b11--cutting-with-ozone) · [M5](./02-solved-numericals.md#m5--ozone-backwards) · [M6](./02-solved-numericals.md#m6--hot-permanganate) · [P23](./03-practice.md#p23--two-small-pieces) · [A5](./02-solved-numericals.md#a5--rings-with-ozone)
 
 ---
 
@@ -858,7 +858,7 @@ $\mathrm pK_a$: ethyne $25$, ammonia about $38$, water $15.7$. So $\mathrm{NH_2^
 
 </details>
 
-🎯 **More of this kind:** [B13](./02-solved-numericals.md#b13) · [B14](./02-solved-numericals.md#b14) · [M7](./02-solved-numericals.md#m7) · [M8](./02-solved-numericals.md#m8) · [M9](./02-solved-numericals.md#m9) · [M10](./02-solved-numericals.md#m10) · [M11](./02-solved-numericals.md#m11) · [M12](./02-solved-numericals.md#m12) · [P24](./03-practice.md#p24) · [P25](./03-practice.md#p25) · [P26](./03-practice.md#p26) · [P43](./03-practice.md#p43)
+🎯 **More of this kind:** [B13](./02-solved-numericals.md#b13--gas-for-welding) · [B14](./02-solved-numericals.md#b14--water-and-ethyne) · [M7](./02-solved-numericals.md#m7--telling-alkynes-apart) · [M8](./02-solved-numericals.md#m8--how-acidic) · [M9](./02-solved-numericals.md#m9--cis-or-trans) · [M10](./02-solved-numericals.md#m10--propyne-with-water-and-hbr) · [M11](./02-solved-numericals.md#m11--making-a-chain-longer) · [M12](./02-solved-numericals.md#m12--three-become-one) · [P24](./03-practice.md#p24--white-precipitate) · [P25](./03-practice.md#p25--three-propynes) · [P26](./03-practice.md#p26--sodium-in-ammonia) · [P43](./03-practice.md#p43--silver-salt)
 
 ---
 
@@ -934,7 +934,7 @@ Take $\mathrm{CH_3CH_2COCl}$ with $\mathrm{AlCl_3}$: $\mathrm{RCO^+}$ does not r
 
 </details>
 
-🎯 **More of this kind:** [B15](./02-solved-numericals.md#b15) · [P14](./03-practice.md#p14) · [P15](./03-practice.md#p15) · [P37](./03-practice.md#p37) · [P42](./03-practice.md#p42) · [M14](./02-solved-numericals.md#m14) · [A14](./02-solved-numericals.md#a14)
+🎯 **More of this kind:** [B15](./02-solved-numericals.md#b15--who-attacks-benzene) · [P14](./03-practice.md#p14--sulphonation) · [P15](./03-practice.md#p15--benzene-in-sunlight) · [P37](./03-practice.md#p37--who-takes-the-colour) · [P42](./03-practice.md#p42--contraction) · [M14](./02-solved-numericals.md#m14--aromatic-or-not) · [A14](./02-solved-numericals.md#a14--how-stable-is-benzene)
 
 ---
 
@@ -1013,7 +1013,7 @@ Phenol gives with bromine water at once tribromophenol, without a catalyst. Nitr
 
 </details>
 
-🎯 **More of this kind:** [M13](./02-solved-numericals.md#m13) · [M15](./02-solved-numericals.md#m15) · [P28](./03-practice.md#p28) · [P38](./03-practice.md#p38) · [P39](./03-practice.md#p39) · [P40](./03-practice.md#p40) · [A6](./02-solved-numericals.md#a6) · [A10](./02-solved-numericals.md#a10) · [A15](./02-solved-numericals.md#a15)
+🎯 **More of this kind:** [M13](./02-solved-numericals.md#m13--where-does-the-next-group-go) · [M15](./02-solved-numericals.md#m15--alkylation-with-a-surprise) · [P28](./03-practice.md#p28--toluene-and-permanganate) · [P38](./03-practice.md#p38--matching-tests) · [P39](./03-practice.md#p39--meta-acid) · [P40](./03-practice.md#p40--para-acid) · [A6](./02-solved-numericals.md#a6--one-or-four) · [A10](./02-solved-numericals.md#a10--the-order-decides) · [A15](./02-solved-numericals.md#a15--the-side-chain)
 
 ---
 
@@ -1097,7 +1097,7 @@ Kinds of free ring places: ortho $2$, meta $3$, para $1$: **para-xylene** (1,4-d
 
 </details>
 
-🎯 **More of this kind:** [P12](./03-practice.md#p12) · [P19](./03-practice.md#p19) · [P32](./03-practice.md#p32) · [P34](./03-practice.md#p34) · [P41](./03-practice.md#p41) · [P45](./03-practice.md#p45) · [A1](./02-solved-numericals.md#a1) · [A7](./02-solved-numericals.md#a7) · [A9](./02-solved-numericals.md#a9)
+🎯 **More of this kind:** [P12](./03-practice.md#p12--plastic) · [P19](./03-practice.md#p19--stable-alkenes) · [P32](./03-practice.md#p32--a-diene) · [P34](./03-practice.md#p34--a-little-resonance) · [P41](./03-practice.md#p41--diels-and-alder) · [P45](./03-practice.md#p45--reading-the-product) · [A1](./02-solved-numericals.md#a1--a-methyl-group-moves) · [A7](./02-solved-numericals.md#a7--three-ways-to-an-alcohol) · [A9](./02-solved-numericals.md#a9--matching-but-1-ene)
 
 ---
 

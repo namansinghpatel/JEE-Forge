@@ -96,7 +96,7 @@ $5$ letters into $3$ boxes: $5^3$ or $3^5$? Each **letter** chooses a box: $3^5$
 
 </details>
 
-🎯 **More of this kind:** [B1](./02-solved-numericals.md#b1) · [B2](./02-solved-numericals.md#b2) · [B5](./02-solved-numericals.md#b5) · [B13](./02-solved-numericals.md#b13) · [P1](./03-practice.md#p1) · [P5](./03-practice.md#p5) · [P7](./03-practice.md#p7) · [P11](./03-practice.md#p11) · [P25](./03-practice.md#p25)
+🎯 **More of this kind:** [B1](./02-solved-numericals.md#b1--two-steps) · [B2](./02-solved-numericals.md#b2--or) · [B5](./02-solved-numericals.md#b5--repetition-allowed) · [B13](./02-solved-numericals.md#b13--subsets) · [P1](./03-practice.md#p1--multiply) · [P5](./03-practice.md#p5--flags) · [P7](./03-practice.md#p7--coins) · [P11](./03-practice.md#p11--two-or-more) · [P25](./03-practice.md#p25--letters-into-boxes)
 
 ---
 
@@ -164,7 +164,7 @@ Starting with the free places. Then you do not know at the end how many digits a
 
 </details>
 
-🎯 **More of this kind:** [B3](./02-solved-numericals.md#b3) · [B4](./02-solved-numericals.md#b4) · [B6](./02-solved-numericals.md#b6) · [B7](./02-solved-numericals.md#b7) · [M1](./02-solved-numericals.md#m1) · [P2](./03-practice.md#p2) · [P3](./03-practice.md#p3) · [P14](./03-practice.md#p14) · [P15](./03-practice.md#p15) · [P19](./03-practice.md#p19) · [P20](./03-practice.md#p20) · [P30](./03-practice.md#p30)
+🎯 **More of this kind:** [B3](./02-solved-numericals.md#b3--factorials) · [B4](./02-solved-numericals.md#b4--three-digit-numbers) · [B6](./02-solved-numericals.md#b6--arranging-in-a-row) · [B7](./02-solved-numericals.md#b7--arranging-some-of-them) · [M1](./02-solved-numericals.md#m1--even-numbers-with-zero) · [P2](./03-practice.md#p2--factorial-equation) · [P3](./03-practice.md#p3--permutations) · [P14](./03-practice.md#p14--odd-numbers) · [P15](./03-practice.md#p15--solve) · [P19](./03-practice.md#p19--digits-with-zero) · [P20](./03-practice.md#p20--zero-twice) · [P30](./03-practice.md#p30--two-rows)
 
 ---
 
@@ -236,7 +236,7 @@ $\binom nx=\binom ny$ gives "$x=y$". Or $x+y=n$! Both must be checked.
 
 </details>
 
-🎯 **More of this kind:** [B8](./02-solved-numericals.md#b8) · [B11](./02-solved-numericals.md#b11) · [B14](./02-solved-numericals.md#b14) · [B15](./02-solved-numericals.md#b15) · [P4](./03-practice.md#p4) · [P8](./03-practice.md#p8) · [P9](./03-practice.md#p9) · [P12](./03-practice.md#p12) · [P13](./03-practice.md#p13) · [P35](./03-practice.md#p35) · [P44](./03-practice.md#p44) · [A4](./02-solved-numericals.md#a4)
+🎯 **More of this kind:** [B8](./02-solved-numericals.md#b8--choosing) · [B11](./02-solved-numericals.md#b11--handshakes) · [B14](./02-solved-numericals.md#b14--symmetry) · [B15](./02-solved-numericals.md#b15--committee) · [P4](./03-practice.md#p4--combinations) · [P8](./03-practice.md#p8--cards) · [P9](./03-practice.md#p9--teams) · [P12](./03-practice.md#p12--must-be-there) · [P13](./03-practice.md#p13--must-not-be-there) · [P35](./03-practice.md#p35--which-are-true) · [P44](./03-practice.md#p44--hockey-stick) · [A4](./02-solved-numericals.md#a4--statements-about-binomial-coefficients)
 
 ---
 
@@ -306,7 +306,7 @@ $\mathbf{176}$.
 
 </details>
 
-🎯 **More of this kind:** [B9](./02-solved-numericals.md#b9) · [M5](./02-solved-numericals.md#m5) · [M15](./02-solved-numericals.md#m15) · [P6](./03-practice.md#p6) · [P18](./03-practice.md#p18) · [P26](./03-practice.md#p26)
+🎯 **More of this kind:** [B9](./02-solved-numericals.md#b9--word-with-equal-letters) · [M5](./02-solved-numericals.md#m5--rank-of-a-word) · [M15](./02-solved-numericals.md#m15--choosing-from-equal-letters) · [P6](./03-practice.md#p6--word) · [P18](./03-practice.md#p18--mathematics) · [P26](./03-practice.md#p26--rank)
 
 ---
 
@@ -381,7 +381,7 @@ $24\cdot12\cdot60=\mathbf{17\thinspace280}$.
 
 </details>
 
-🎯 **More of this kind:** [M2](./02-solved-numericals.md#m2) · [M3](./02-solved-numericals.md#m3) · [M11](./02-solved-numericals.md#m11) · [P16](./03-practice.md#p16) · [P17](./03-practice.md#p17) · [P27](./03-practice.md#p27) · [P31](./03-practice.md#p31) · [P33](./03-practice.md#p33) · [P41](./03-practice.md#p41) · [A12](./02-solved-numericals.md#a12)
+🎯 **More of this kind:** [M2](./02-solved-numericals.md#m2--never-together) · [M3](./02-solved-numericals.md#m3--always-together) · [M11](./02-solved-numericals.md#m11--alternating) · [P16](./03-practice.md#p16--two-people-apart) · [P17](./03-practice.md#p17--books-on-a-shelf) · [P27](./03-practice.md#p27--vowels-at-odd-places) · [P31](./03-practice.md#p31--no-two-together) · [P33](./03-practice.md#p33--tails-apart) · [P41](./03-practice.md#p41--exactly-two-together) · [A12](./02-solved-numericals.md#a12--selecting-without-neighbours)
 
 ---
 
@@ -455,7 +455,7 @@ $120-3\cdot48+3\cdot24-16=\mathbf{32}$.
 
 </details>
 
-🎯 **More of this kind:** [B10](./02-solved-numericals.md#b10) · [P10](./03-practice.md#p10) · [A6](./02-solved-numericals.md#a6) · [A7](./02-solved-numericals.md#a7)
+🎯 **More of this kind:** [B10](./02-solved-numericals.md#b10--round-table) · [P10](./03-practice.md#p10--circle) · [A6](./02-solved-numericals.md#a6--couples-at-a-round-table) · [A7](./02-solved-numericals.md#a7--necklace)
 
 ---
 
@@ -523,7 +523,7 @@ $2$ men, $2$ women, choose $2$: $1+4+1=6=\binom42$. Correct.
 
 </details>
 
-🎯 **More of this kind:** [M4](./02-solved-numericals.md#m4) · [M6](./02-solved-numericals.md#m6) · [P28](./03-practice.md#p28) · [P43](./03-practice.md#p43) · [P45](./03-practice.md#p45)
+🎯 **More of this kind:** [M4](./02-solved-numericals.md#m4--at-least-two-women) · [M6](./02-solved-numericals.md#m6--committee-with-conditions) · [P28](./03-practice.md#p28--committee-with-a-chair) · [P43](./03-practice.md#p43--same-number-of-men) · [P45](./03-practice.md#p45--telescope-pairs)
 
 ---
 
@@ -597,7 +597,7 @@ Forgetting the $+1$ for lines: the $k$ points on one line still give **one** lin
 
 </details>
 
-🎯 **More of this kind:** [B12](./02-solved-numericals.md#b12) · [M7](./02-solved-numericals.md#m7) · [P21](./03-practice.md#p21) · [P22](./03-practice.md#p22) · [P42](./03-practice.md#p42) · [A2](./02-solved-numericals.md#a2) · [A9](./02-solved-numericals.md#a9) · [A10](./02-solved-numericals.md#a10)
+🎯 **More of this kind:** [B12](./02-solved-numericals.md#b12--diagonals) · [M7](./02-solved-numericals.md#m7--points-and-lines) · [P21](./03-practice.md#p21--quadrilaterals) · [P22](./03-practice.md#p22--parallelograms) · [P42](./03-practice.md#p42--regions-of-triangles) · [A2](./02-solved-numericals.md#a2--paths-on-a-grid) · [A9](./02-solved-numericals.md#a9--grid-rectangles) · [A10](./02-solved-numericals.md#a10--greatest-number-of-crossings)
 
 ---
 
@@ -672,7 +672,7 @@ $91-84+3=\mathbf{10}$.
 
 </details>
 
-🎯 **More of this kind:** [M8](./02-solved-numericals.md#m8) · [P23](./03-practice.md#p23) · [P24](./03-practice.md#p24) · [P32](./03-practice.md#p32) · [A3](./02-solved-numericals.md#a3)
+🎯 **More of this kind:** [M8](./02-solved-numericals.md#m8--identical-balls) · [P23](./03-practice.md#p23--non-negative-solutions) · [P24](./03-practice.md#p24--positive-solutions) · [P32](./03-practice.md#p32--at-most) · [A3](./02-solved-numericals.md#a3--equation-with-limits)
 
 ---
 
@@ -740,7 +740,7 @@ Dividing by $m!$ also for sizes $1,2,3$. Nothing can be swapped there.
 
 </details>
 
-🎯 **More of this kind:** [M9](./02-solved-numericals.md#m9) · [M10](./02-solved-numericals.md#m10) · [P37](./03-practice.md#p37) · [P38](./03-practice.md#p38) · [A8](./02-solved-numericals.md#a8) · [A14](./02-solved-numericals.md#a14)
+🎯 **More of this kind:** [M9](./02-solved-numericals.md#m9--different-prizes) · [M10](./02-solved-numericals.md#m10--groups) · [P37](./03-practice.md#p37--teams-of-two) · [P38](./03-practice.md#p38--different-prizes) · [A8](./02-solved-numericals.md#a8--matching-distributions) · [A14](./02-solved-numericals.md#a14--onto-functions)
 
 ---
 
@@ -813,7 +813,7 @@ $D_3$: from ABC: BCA and CAB: $2$. Formula: $6(1-1+\frac12-\frac16)=2$. Correct.
 
 </details>
 
-🎯 **More of this kind:** [P36](./03-practice.md#p36) · [A1](./02-solved-numericals.md#a1)
+🎯 **More of this kind:** [P36](./03-practice.md#p36--matching-counting) · [A1](./02-solved-numericals.md#a1--nobody-gets-the-right-one)
 
 ---
 
@@ -883,7 +883,7 @@ Zeros of $100!$: "$\frac{100}{10}=10$". Fives come also from $5,15,25,\ldots$, a
 
 </details>
 
-🎯 **More of this kind:** [M12](./02-solved-numericals.md#m12) · [M13](./02-solved-numericals.md#m13) · [M14](./02-solved-numericals.md#m14) · [P29](./03-practice.md#p29) · [P34](./03-practice.md#p34) · [P39](./03-practice.md#p39) · [P40](./03-practice.md#p40) · [A5](./02-solved-numericals.md#a5) · [A11](./02-solved-numericals.md#a11) · [A13](./02-solved-numericals.md#a13) · [A15](./02-solved-numericals.md#a15)
+🎯 **More of this kind:** [M12](./02-solved-numericals.md#m12--divisors) · [M13](./02-solved-numericals.md#m13--zeros-at-the-end) · [M14](./02-solved-numericals.md#m14--sum-of-all-numbers) · [P29](./03-practice.md#p29--perfect-squares) · [P34](./03-practice.md#p34--sum-of-numbers) · [P39](./03-practice.md#p39--digits-in-rising-order) · [P40](./03-practice.md#p40--number-of-zeros) · [A5](./02-solved-numericals.md#a5--numbers-divisible-by-three) · [A11](./02-solved-numericals.md#a11--mind-the-borders) · [A13](./02-solved-numericals.md#a13--highest-power) · [A15](./02-solved-numericals.md#a15--sum-of-products)
 
 ---
 

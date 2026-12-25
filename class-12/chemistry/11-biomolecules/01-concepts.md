@@ -398,23 +398,23 @@ DNA: $\%\mathrm A=\%\mathrm T$, $\%\mathrm G=\%\mathrm C$. $0.34$ nm per pair, $
 
 | Idea | Start here | Then this | Go deeper |
 |---|---|---|---|
-| The family | [B1](./02-solved-numericals.md#b1), [P1](./03-practice.md#p1) | [M1](./02-solved-numericals.md#m1) |  |
-| Glucose, proofs | [B2](./02-solved-numericals.md#b2), [B3](./02-solved-numericals.md#b3), [P2](./03-practice.md#p2), [P3](./03-practice.md#p3) | [M2](./02-solved-numericals.md#m2), [P16](./03-practice.md#p16) | [A12](./02-solved-numericals.md#a12) |
-| The ring | [B4](./02-solved-numericals.md#b4), [P4](./03-practice.md#p4) | [M3](./02-solved-numericals.md#m3), [P17](./03-practice.md#p17) | [A13](./02-solved-numericals.md#a13) |
-| Mutarotation | [P5](./03-practice.md#p5) | [M4](./02-solved-numericals.md#m4), [P18](./03-practice.md#p18) |  |
-| Fructose | [B5](./02-solved-numericals.md#b5), [P6](./03-practice.md#p6) | [M5](./02-solved-numericals.md#m5), [P19](./03-practice.md#p19) |  |
-| Disaccharides | [B6](./02-solved-numericals.md#b6), [P7](./03-practice.md#p7) | [M6](./02-solved-numericals.md#m6), [M15](./02-solved-numericals.md#m15), [P20](./03-practice.md#p20) | [A4](./02-solved-numericals.md#a4) |
-| Polysaccharides | [B7](./02-solved-numericals.md#b7), [P8](./03-practice.md#p8) | [M7](./02-solved-numericals.md#m7), [P21](./03-practice.md#p21) |  |
-| Amino acids | [B8](./02-solved-numericals.md#b8), [B9](./02-solved-numericals.md#b9), [P9](./03-practice.md#p9) | [M8](./02-solved-numericals.md#m8), [P22](./03-practice.md#p22) |  |
-| Peptides, proteins | [B10](./02-solved-numericals.md#b10), [B11](./02-solved-numericals.md#b11), [P10](./03-practice.md#p10) | [M9](./02-solved-numericals.md#m9), [M10](./02-solved-numericals.md#m10), [P23](./03-practice.md#p23), [P24](./03-practice.md#p24) | [A6](./02-solved-numericals.md#a6) |
-| Enzymes, tests | [B12](./02-solved-numericals.md#b12), [P11](./03-practice.md#p11) | [M11](./02-solved-numericals.md#m11), [P25](./03-practice.md#p25) |  |
-| Vitamins | [B13](./02-solved-numericals.md#b13), [P12](./03-practice.md#p12), [P13](./03-practice.md#p13) | [M12](./02-solved-numericals.md#m12), [P26](./03-practice.md#p26) |  |
-| Nucleic acids | [B14](./02-solved-numericals.md#b14), [B15](./02-solved-numericals.md#b15), [P14](./03-practice.md#p14), [P15](./03-practice.md#p15) | [M13](./02-solved-numericals.md#m13), [M14](./02-solved-numericals.md#m14), [P27](./03-practice.md#p27), [P28](./03-practice.md#p28), [P29](./03-practice.md#p29), [P30](./03-practice.md#p30) | [A7](./02-solved-numericals.md#a7) |
-| Osazones |  |  | [A1](./02-solved-numericals.md#a1), [P31](./03-practice.md#p31), [P32](./03-practice.md#p32) |
-| Periodic acid |  |  | [A2](./02-solved-numericals.md#a2), [A3](./02-solved-numericals.md#a3), [A15](./02-solved-numericals.md#a15), [P33](./03-practice.md#p33), [P34](./03-practice.md#p34) |
-| Epimers, chains |  |  | [A5](./02-solved-numericals.md#a5), [A8](./02-solved-numericals.md#a8), [P35](./03-practice.md#p35), [P36](./03-practice.md#p36), [P37](./03-practice.md#p37) |
-| Isoelectric point |  |  | [A9](./02-solved-numericals.md#a9), [A10](./02-solved-numericals.md#a10), [P38](./03-practice.md#p38), [P39](./03-practice.md#p39), [P40](./03-practice.md#p40) |
-| Counting |  |  | [A11](./02-solved-numericals.md#a11), [A14](./02-solved-numericals.md#a14), [P41](./03-practice.md#p41), [P42](./03-practice.md#p42), [P43](./03-practice.md#p43), [P44](./03-practice.md#p44), [P45](./03-practice.md#p45) |
+| The family | [B1](./02-solved-numericals.md#b1--sort-them), [P1](./03-practice.md#p1--class) | [M1](./02-solved-numericals.md#m1--count-the-c) |  |
+| Glucose, proofs | [B2](./02-solved-numericals.md#b2--six-in-a-row), [B3](./02-solved-numericals.md#b3--five-oh), [P2](./03-practice.md#p2--right-or-left), [P3](./03-practice.md#p3--strong-acid) | [M2](./02-solved-numericals.md#m2--what-the-chain-cannot-explain), [P16](./03-practice.md#p16--six-carbon) | [A12](./02-solved-numericals.md#a12--methanol-and-acid) |
+| The ring | [B4](./02-solved-numericals.md#b4--two-anomers), [P4](./03-practice.md#p4--ring-size) | [M3](./02-solved-numericals.md#m3--down-down-up-down), [P17](./03-practice.md#p17--chiral) | [A13](./02-solved-numericals.md#a13--why-more-beta) |
+| Mutarotation | [P5](./03-practice.md#p5--end-value) | [M4](./02-solved-numericals.md#m4--how-much-alpha), [P18](./03-practice.md#p18--name-of-the-pair) |  |
+| Fructose | [B5](./02-solved-numericals.md#b5--two-sugars), [P6](./03-practice.md#p6--five-ring) | [M5](./02-solved-numericals.md#m5--ketone-reduces), [P19](./03-practice.md#p19--reduce-it) |  |
+| Disaccharides | [B6](./02-solved-numericals.md#b6--who-reduces), [P7](./03-practice.md#p7--milk) | [M6](./02-solved-numericals.md#m6--invert-sugar), [M15](./02-solved-numericals.md#m15--reducing-by-looking), [P20](./03-practice.md#p20--four-units) | [A4](./02-solved-numericals.md#a4--milk-sugar-marked) |
+| Polysaccharides | [B7](./02-solved-numericals.md#b7--starch-cellulose), [P8](./03-practice.md#p8--animal-starch) | [M7](./02-solved-numericals.md#m7--units-in-a-chain), [P21](./03-practice.md#p21--branches) |  |
+| Amino acids | [B8](./02-solved-numericals.md#b8--salt-inside), [B9](./02-solved-numericals.md#b9--not-chiral), [P9](./03-practice.md#p9--base-inside) | [M8](./02-solved-numericals.md#m8--which-pole), [P22](./03-practice.md#p22--high-ph) |  |
+| Peptides, proteins | [B10](./02-solved-numericals.md#b10--bonds-and-water), [B11](./02-solved-numericals.md#b11--boiled-egg), [P10](./03-practice.md#p10--four-chains) | [M9](./02-solved-numericals.md#m9--mass-of-a-dipeptide), [M10](./02-solved-numericals.md#m10--hold-the-levels), [P23](./03-practice.md#p23--mass), [P24](./03-practice.md#p24--bridge) | [A6](./02-solved-numericals.md#a6--puzzle-of-a-tripeptide) |
+| Enzymes, tests | [B12](./02-solved-numericals.md#b12--which-enzyme), [P11](./03-practice.md#p11--violet) | [M11](./02-solved-numericals.md#m11--three-tests), [P25](./03-practice.md#p25--how-high) |  |
+| Vitamins | [B13](./02-solved-numericals.md#b13--what-is-missing), [P12](./03-practice.md#p12--metal), [P13](./03-practice.md#p13--blood) | [M12](./02-solved-numericals.md#m12--fat-or-water), [P26](./03-practice.md#p26--fat) |  |
+| Nucleic acids | [B14](./02-solved-numericals.md#b14--side-or-tide), [B15](./02-solved-numericals.md#b15--the-partner-strand), [P14](./03-practice.md#p14--only-rna), [P15](./03-practice.md#p15--two-rings) | [M13](./02-solved-numericals.md#m13--thirty-percent-a), [M14](./02-solved-numericals.md#m14--hold-together), [P27](./03-practice.md#p27--percent), [P28](./03-practice.md#p28--rna-strand), [P29](./03-practice.md#p29--between), [P30](./03-practice.md#p30--turns) | [A7](./02-solved-numericals.md#a7--melts-later) |
+| Osazones |  |  | [A1](./02-solved-numericals.md#a1--same-crystals), [P31](./03-practice.md#p31--osazone), [P32](./03-practice.md#p32--third-one) |
+| Periodic acid |  |  | [A2](./02-solved-numericals.md#a2--cut-it-up), [A3](./02-solved-numericals.md#a3--fructose-under-the-knife), [A15](./02-solved-numericals.md#a15--glycoside-cut), [P33](./03-practice.md#p33--glycerol), [P34](./03-practice.md#p34--ribose) |
+| Epimers, chains |  |  | [A5](./02-solved-numericals.md#a5--mirror-plane), [A8](./02-solved-numericals.md#a8--down-one-step), [P35](./03-practice.md#p35--epimer), [P36](./03-practice.md#p36--one-more), [P37](./03-practice.md#p37--closed) |
+| Isoelectric point |  |  | [A9](./02-solved-numericals.md#a9--lysine), [A10](./02-solved-numericals.md#a10--separate-three), [P38](./03-practice.md#p38--aspartic-acid), [P39](./03-practice.md#p39--least-soluble), [P40](./03-practice.md#p40--charge) |
+| Counting |  |  | [A11](./02-solved-numericals.md#a11--how-many-sugars), [A14](./02-solved-numericals.md#a14--peptides-from-a-bag), [P41](./03-practice.md#p41--ketohexoses), [P42](./03-practice.md#p42--four-in-order), [P43](./03-practice.md#p43--two-chains), [P44](./03-practice.md#p44--codons), [P45](./03-practice.md#p45--iron) |
 
 ---
 

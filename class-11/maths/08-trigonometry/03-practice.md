@@ -1119,7 +1119,7 @@ Small angle: $d=\dfrac{1\ \text{AU}}p$.
 | | | | | |
 
 > [!TIP]
-> Any problem you got wrong, copy into **[⭐ JEE Questions by Me](./02-solved-numericals.md#jee-questions-by-me)**
+> Any problem you got wrong, copy into **[⭐ JEE Questions by Me](./02-solved-numericals.md#-jee-questions-by-me)**
 > and I'll write out the full strategy + solution so you master that exact type.
 
 ---

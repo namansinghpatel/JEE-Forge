@@ -102,7 +102,7 @@ Difference $\mathbf{10^\circ}=\mathbf{\frac\pi{18}}$. The trap: the hour hand do
 
 </details>
 
-🎯 **More of this kind:** [B1](./02-solved-numericals.md#b1) · [B2](./02-solved-numericals.md#b2) · [P1](./03-practice.md#p1) · [P2](./03-practice.md#p2) · [P44](./03-practice.md#p44) · [P45](./03-practice.md#p45)
+🎯 **More of this kind:** [B1](./02-solved-numericals.md#b1--degrees-and-radians) · [B2](./02-solved-numericals.md#b2--arc-and-sector) · [P1](./03-practice.md#p1--radians) · [P2](./03-practice.md#p2--wheel) · [P44](./03-practice.md#p44--clock) · [P45](./03-practice.md#p45--distance-to-a-star)
 
 ---
 
@@ -179,7 +179,7 @@ $\mathbf{\sin4\lt\sin3\lt\sin1\lt\sin2}$.
 
 </details>
 
-🎯 **More of this kind:** [B3](./02-solved-numericals.md#b3) · [B4](./02-solved-numericals.md#b4) · [P3](./03-practice.md#p3) · [P4](./03-practice.md#p4) · [P34](./03-practice.md#p34)
+🎯 **More of this kind:** [B3](./02-solved-numericals.md#b3--other-ratios) · [B4](./02-solved-numericals.md#b4--large-angles) · [P3](./03-practice.md#p3--third-quadrant) · [P4](./03-practice.md#p4--exact-value) · [P34](./03-practice.md#p34--which-are-true)
 
 ---
 
@@ -256,7 +256,7 @@ $s=1$: $-2$. $s=-1$: $6$. Range $\mathbf{[-2,6]}$.
 
 </details>
 
-🎯 **More of this kind:** [B14](./02-solved-numericals.md#b14) · [P24](./03-practice.md#p24)
+🎯 **More of this kind:** [B14](./02-solved-numericals.md#b14--period) · [P24](./03-practice.md#p24--range-of-a-square)
 
 ---
 
@@ -331,7 +331,7 @@ $s^3+c^3=(s+c)^3-3sc(s+c)=\frac18+\frac9{16}=\mathbf{\frac{11}{16}}$.
 
 </details>
 
-🎯 **More of this kind:** [B6](./02-solved-numericals.md#b6) · [B7](./02-solved-numericals.md#b7) · [M3](./02-solved-numericals.md#m3) · [M15](./02-solved-numericals.md#m15) · [P6](./03-practice.md#p6) · [P20](./03-practice.md#p20)
+🎯 **More of this kind:** [B6](./02-solved-numericals.md#b6--simplify) · [B7](./02-solved-numericals.md#b7--an-identity) · [M3](./02-solved-numericals.md#m3--secant-and-tangent) · [M15](./02-solved-numericals.md#m15--fourth-powers) · [P6](./03-practice.md#p6--simplify) · [P20](./03-practice.md#p20--sixth-powers)
 
 ---
 
@@ -407,7 +407,7 @@ $\sin^25^\circ+\sin^285^\circ=1$: $8$ pairs ($5$ to $40$), plus $\sin^245^\circ=
 
 </details>
 
-🎯 **More of this kind:** [B5](./02-solved-numericals.md#b5) · [P5](./03-practice.md#p5)
+🎯 **More of this kind:** [B5](./02-solved-numericals.md#b5--allied-angles) · [P5](./03-practice.md#p5--negative-angle)
 
 ---
 
@@ -484,7 +484,7 @@ Pairs $1+44$, $2+43$, …: $22$ pairs, and $1+\tan45^\circ=2$: $2^{22}\cdot2=\ma
 
 </details>
 
-🎯 **More of this kind:** [B8](./02-solved-numericals.md#b8) · [B10](./02-solved-numericals.md#b10) · [M1](./02-solved-numericals.md#m1) · [P7](./03-practice.md#p7) · [P8](./03-practice.md#p8) · [P16](./03-practice.md#p16) · [P17](./03-practice.md#p17)
+🎯 **More of this kind:** [B8](./02-solved-numericals.md#b8--fifteen-degrees) · [B10](./02-solved-numericals.md#b10--tangent-of-a-sum) · [M1](./02-solved-numericals.md#m1--compound-angle) · [P7](./03-practice.md#p7--difference) · [P8](./03-practice.md#p8--one-expression) · [P16](./03-practice.md#p16--tangent-of-a-difference) · [P17](./03-practice.md#p17--product-with-one)
 
 ---
 
@@ -557,7 +557,7 @@ Divide by $c\ne0$: $2s=4(1-s^2)-3$: $4s^2+2s-1=0$. Positive root: $s=\mathbf{\fr
 
 </details>
 
-🎯 **More of this kind:** [B9](./02-solved-numericals.md#b9) · [M6](./02-solved-numericals.md#m6) · [P9](./03-practice.md#p9) · [P10](./03-practice.md#p10) · [P18](./03-practice.md#p18) · [P30](./03-practice.md#p30) · [A2](./02-solved-numericals.md#a2)
+🎯 **More of this kind:** [B9](./02-solved-numericals.md#b9--double-angle) · [M6](./02-solved-numericals.md#m6--half-angle) · [P9](./03-practice.md#p9--double-sine) · [P10](./03-practice.md#p10--double-tangent) · [P18](./03-practice.md#p18--triple-angle) · [P30](./03-practice.md#p30--cotangent) · [A2](./02-solved-numericals.md#a2--eighteen-degrees)
 
 ---
 
@@ -633,7 +633,7 @@ Below: $\frac12\sin20^\circ$. Result $\mathbf4$.
 
 </details>
 
-🎯 **More of this kind:** [B11](./02-solved-numericals.md#b11) · [M2](./02-solved-numericals.md#m2) · [M5](./02-solved-numericals.md#m5) · [P11](./03-practice.md#p11) · [P19](./03-practice.md#p19) · [P33](./03-practice.md#p33)
+🎯 **More of this kind:** [B11](./02-solved-numericals.md#b11--sum-into-product) · [M2](./02-solved-numericals.md#m2--known-sum) · [M5](./02-solved-numericals.md#m5--sum-of-three) · [P11](./03-practice.md#p11--product-to-sum) · [P19](./03-practice.md#p19--difference-of-cosines) · [P33](./03-practice.md#p33--cosec-and-sec)
 
 ---
 
@@ -708,7 +708,7 @@ Draw the line $y=\frac x{10}$: it leaves the band at $x=10$. For $x\gt0$ it cuts
 
 </details>
 
-🎯 **More of this kind:** [B13](./02-solved-numericals.md#b13) · [M7](./02-solved-numericals.md#m7) · [M8](./02-solved-numericals.md#m8) · [P13](./03-practice.md#p13) · [P14](./03-practice.md#p14) · [P21](./03-practice.md#p21) · [P22](./03-practice.md#p22) · [P23](./03-practice.md#p23) · [P36](./03-practice.md#p36) · [A3](./02-solved-numericals.md#a3) · [A7](./02-solved-numericals.md#a7) · [A8](./02-solved-numericals.md#a8)
+🎯 **More of this kind:** [B13](./02-solved-numericals.md#b13--simple-equation) · [M7](./02-solved-numericals.md#m7--quadratic-equation) · [M8](./02-solved-numericals.md#m8--do-not-divide) · [P13](./03-practice.md#p13--all-solutions) · [P14](./03-practice.md#p14--two-solutions) · [P21](./03-practice.md#p21--quadratic) · [P22](./03-practice.md#p22--sum-equation) · [P23](./03-practice.md#p23--equal-sines) · [P36](./03-practice.md#p36--number-of-solutions) · [A3](./02-solved-numericals.md#a3--number-of-solutions) · [A7](./02-solved-numericals.md#a7--matching-general-solutions) · [A8](./02-solved-numericals.md#a8--system-on-a-circle)
 
 ---
 
@@ -786,7 +786,7 @@ $R=\sqrt{10}$: $\mathbf{[4-\sqrt{10},\ 4+\sqrt{10}]}$.
 
 </details>
 
-🎯 **More of this kind:** [B12](./02-solved-numericals.md#b12) · [M9](./02-solved-numericals.md#m9) · [M10](./02-solved-numericals.md#m10) · [P12](./03-practice.md#p12) · [P41](./03-practice.md#p41) · [P43](./03-practice.md#p43) · [A5](./02-solved-numericals.md#a5) · [A9](./02-solved-numericals.md#a9) · [A15](./02-solved-numericals.md#a15)
+🎯 **More of this kind:** [B12](./02-solved-numericals.md#b12--greatest-value) · [M9](./02-solved-numericals.md#m9--linear-equation) · [M10](./02-solved-numericals.md#m10--range) · [P12](./03-practice.md#p12--largest-value) · [P41](./03-practice.md#p41--least-of-a-sum) · [P43](./03-practice.md#p43--parameter) · [A5](./02-solved-numericals.md#a5--extreme-of-a-fraction) · [A9](./02-solved-numericals.md#a9--when-has-it-a-solution) · [A15](./02-solved-numericals.md#a15--least-value-with-tangents)
 
 ---
 
@@ -863,7 +863,7 @@ $25=64+c^2-8\sqrt3c$: $c^2-13.86c+39=0$: $c=6.93\pm3$: $\mathbf{9.93}$ or $\math
 
 </details>
 
-🎯 **More of this kind:** [M11](./02-solved-numericals.md#m11) · [M12](./02-solved-numericals.md#m12) · [P25](./03-practice.md#p25) · [P26](./03-practice.md#p26) · [P27](./03-practice.md#p27) · [P39](./03-practice.md#p39) · [P40](./03-practice.md#p40) · [A10](./02-solved-numericals.md#a10) · [A11](./02-solved-numericals.md#a11)
+🎯 **More of this kind:** [M11](./02-solved-numericals.md#m11--sides-and-angles) · [M12](./02-solved-numericals.md#m12--two-triangles) · [P25](./03-practice.md#p25--cosine-rule) · [P26](./03-practice.md#p26--sine-rule) · [P27](./03-practice.md#p27--ratio-of-angles) · [P39](./03-practice.md#p39--expression-in-a-triangle) · [P40](./03-practice.md#p40--inradius) · [A10](./02-solved-numericals.md#a10--area-and-circumradius) · [A11](./02-solved-numericals.md#a11--which-triangle)
 
 ---
 
@@ -934,7 +934,7 @@ $h=\frac{40}{\sqrt2}=\mathbf{28.3}$ **m**.
 
 </details>
 
-🎯 **More of this kind:** [B15](./02-solved-numericals.md#b15) · [M13](./02-solved-numericals.md#m13) · [P15](./03-practice.md#p15) · [P28](./03-practice.md#p28) · [P29](./03-practice.md#p29) · [P42](./03-practice.md#p42) · [A12](./02-solved-numericals.md#a12)
+🎯 **More of this kind:** [B15](./02-solved-numericals.md#b15--height-of-a-tower) · [M13](./02-solved-numericals.md#m13--two-angles-of-elevation) · [P15](./03-practice.md#p15--shadow) · [P28](./03-practice.md#p28--river) · [P29](./03-practice.md#p29--bearing) · [P42](./03-practice.md#p42--two-buildings) · [A12](./02-solved-numericals.md#a12--tower-on-a-hill)
 
 ---
 
@@ -1009,7 +1009,7 @@ With $u=\sin\frac C2$: $\frac32-2\left(u-\frac12\right)^2$. The greatest value $
 
 </details>
 
-🎯 **More of this kind:** [M14](./02-solved-numericals.md#m14) · [P37](./03-practice.md#p37) · [A4](./02-solved-numericals.md#a4)
+🎯 **More of this kind:** [M14](./02-solved-numericals.md#m14--tangent-sum-in-a-triangle) · [P37](./03-practice.md#p37--three-angles) · [A4](./02-solved-numericals.md#a4--statements-about-a-triangle)
 
 ---
 
@@ -1089,7 +1089,7 @@ So the sum is $\mathbf{-\frac12}$.
 
 </details>
 
-🎯 **More of this kind:** [M4](./02-solved-numericals.md#m4) · [P31](./03-practice.md#p31) · [P32](./03-practice.md#p32) · [P38](./03-practice.md#p38) · [A1](./02-solved-numericals.md#a1) · [A6](./02-solved-numericals.md#a6) · [A13](./02-solved-numericals.md#a13) · [A14](./02-solved-numericals.md#a14)
+🎯 **More of this kind:** [M4](./02-solved-numericals.md#m4--product-of-cosines) · [P31](./03-practice.md#p31--four-cosines) · [P32](./03-practice.md#p32--product-of-sines) · [P38](./03-practice.md#p38--sum-of-sines) · [A1](./02-solved-numericals.md#a1--sine-product) · [A6](./02-solved-numericals.md#a6--telescoping-tangent) · [A13](./02-solved-numericals.md#a13--cosines-in-a-row) · [A14](./02-solved-numericals.md#a14--power-sum)
 
 ---
 

@@ -1119,7 +1119,7 @@ $(1+\beta)^{1/2}(1-\beta)^{-1/2}\approx1+\beta+\frac{\beta^2}2$.
 | | | | | |
 
 > [!TIP]
-> Any problem you got wrong, copy into **[⭐ JEE Questions by Me](./02-solved-numericals.md#jee-questions-by-me)**
+> Any problem you got wrong, copy into **[⭐ JEE Questions by Me](./02-solved-numericals.md#-jee-questions-by-me)**
 > and I'll write out the full strategy + solution so you master that exact type.
 
 ---

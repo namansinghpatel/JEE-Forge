@@ -97,7 +97,7 @@ $q=CV$: $\frac{dq}{dt}=C\frac{dV}{dt}$. Correct.
 
 </details>
 
-🎯 **More of this kind:** [A7](./02-solved-numericals.md#a7) · [B1](./02-solved-numericals.md#b1) · [B2](./02-solved-numericals.md#b2) · [M13](./02-solved-numericals.md#m13) · [P1](./03-practice.md#p1) · [P2](./03-practice.md#p2) · [P16](./03-practice.md#p16)
+🎯 **More of this kind:** [A7](./02-solved-numericals.md#a7--while-it-is-charged) · [B1](./02-solved-numericals.md#b1--between-the-plates) · [B2](./02-solved-numericals.md#b2--from-the-field) · [M13](./02-solved-numericals.md#m13--charging-over-a-resistor) · [P1](./03-practice.md#p1--fully-charged) · [P2](./03-practice.md#p2--unit) · [P16](./03-practice.md#p16--voltage-rate)
 
 ---
 
@@ -166,7 +166,7 @@ Using all of $i_d$ for a small circle.
 
 </details>
 
-🎯 **More of this kind:** [A14](./02-solved-numericals.md#a14) · [M1](./02-solved-numericals.md#m1) · [M2](./02-solved-numericals.md#m2) · [P3](./03-practice.md#p3) · [P17](./03-practice.md#p17)
+🎯 **More of this kind:** [A14](./02-solved-numericals.md#a14--a-part-of-it) · [M1](./02-solved-numericals.md#m1--field-between-the-plates) · [M2](./02-solved-numericals.md#m2--on-ac) · [P3](./03-practice.md#p3--on-the-axis) · [P17](./03-practice.md#p17--outside)
 
 ---
 
@@ -239,7 +239,7 @@ Hertz made such waves in 1887 with sparks, and found the speed of light. Correct
 
 </details>
 
-🎯 **More of this kind:** [P4](./03-practice.md#p4) · [P18](./03-practice.md#p18) · [P19](./03-practice.md#p19)
+🎯 **More of this kind:** [P4](./03-practice.md#p4--no-single-poles) · [P18](./03-practice.md#p18--symmetry) · [P19](./03-practice.md#p19--who-radiates)
 
 ---
 
@@ -312,7 +312,7 @@ $\vec E$ along $y$, $\vec B$ along $z$: $\hat j\times\hat k=\hat i$: to $+x$. Co
 
 </details>
 
-🎯 **More of this kind:** [A8](./02-solved-numericals.md#a8) · [A9](./02-solved-numericals.md#a9) · [B5](./02-solved-numericals.md#b5) · [B6](./02-solved-numericals.md#b6) · [M5](./02-solved-numericals.md#m5) · [P5](./03-practice.md#p5) · [P6](./03-practice.md#p6) · [P20](./03-practice.md#p20)
+🎯 **More of this kind:** [A8](./02-solved-numericals.md#a8--slanted-e) · [A9](./02-solved-numericals.md#a9--speed-of-light-in-the-kitchen) · [B5](./02-solved-numericals.md#b5--e-from-b) · [B6](./02-solved-numericals.md#b6--size-and-direction-of-b) · [M5](./02-solved-numericals.md#m5--everything-from-e) · [P5](./03-practice.md#p5--angle) · [P6](./03-practice.md#p6--direction) · [P20](./03-practice.md#p20--b-vector)
 
 ---
 
@@ -385,7 +385,7 @@ $\frac1{\sqrt{4\pi\times10^{-7}\cdot8.85\times10^{-12}}}=3.0\times10^8$. Correct
 
 </details>
 
-🎯 **More of this kind:** [B3](./02-solved-numericals.md#b3) · [B4](./02-solved-numericals.md#b4) · [B7](./02-solved-numericals.md#b7) · [B8](./02-solved-numericals.md#b8) · [M10](./02-solved-numericals.md#m10) · [M12](./02-solved-numericals.md#m12) · [M6](./02-solved-numericals.md#m6) · [P21](./03-practice.md#p21) · [P22](./03-practice.md#p22) · [P7](./03-practice.md#p7) · [P8](./03-practice.md#p8)
+🎯 **More of this kind:** [B3](./02-solved-numericals.md#b3--wavelength) · [B4](./02-solved-numericals.md#b4--a-radio-band) · [B7](./02-solved-numericals.md#b7--into-glass) · [B8](./02-solved-numericals.md#b8--from-epsilon) · [M10](./02-solved-numericals.md#m10--under-water) · [M12](./02-solved-numericals.md#m12--over-the-satellite) · [M6](./02-solved-numericals.md#m6--which-medium) · [P21](./03-practice.md#p21--n-from-the-wave) · [P22](./03-practice.md#p22--magnetic-too) · [P7](./03-practice.md#p7--vacuum) · [P8](./03-practice.md#p8--into-water)
 
 ---
 
@@ -454,7 +454,7 @@ Crest: $kx-\omega t=\frac\pi2$: $x$ grows with $t$. Correct.
 
 </details>
 
-🎯 **More of this kind:** [B14](./02-solved-numericals.md#b14) · [P23](./03-practice.md#p23) · [P24](./03-practice.md#p24) · [P9](./03-practice.md#p9)
+🎯 **More of this kind:** [B14](./02-solved-numericals.md#b14--read-it) · [P23](./03-practice.md#p23--from-the-bracket) · [P24](./03-practice.md#p24--frequency) · [P9](./03-practice.md#p9--speed-from-numbers)
 
 ---
 
@@ -527,7 +527,7 @@ Unit: $\frac{\text J}{\text m^3}\cdot\frac{\text m}{\text s}=\frac{\text W}{\tex
 
 </details>
 
-🎯 **More of this kind:** [B10](./02-solved-numericals.md#b10) · [B9](./02-solved-numericals.md#b9) · [M11](./02-solved-numericals.md#m11) · [M7](./02-solved-numericals.md#m7) · [P10](./03-practice.md#p10) · [P25](./03-practice.md#p25) · [P26](./03-practice.md#p26)
+🎯 **More of this kind:** [B10](./02-solved-numericals.md#b10--energy-density) · [B9](./02-solved-numericals.md#b9--intensity) · [M11](./02-solved-numericals.md#m11--energy-in-a-beam) · [M7](./02-solved-numericals.md#m7--laser) · [P10](./03-practice.md#p10--shares) · [P25](./03-practice.md#p25--twice-e) · [P26](./03-practice.md#p26--peak-and-rms)
 
 ---
 
@@ -599,7 +599,7 @@ Sunlight $1400\text{ W/m}^2$: $5\times10^{-6}$ Pa: twenty thousand million times
 
 </details>
 
-🎯 **More of this kind:** [B11](./02-solved-numericals.md#b11) · [M4](./02-solved-numericals.md#m4) · [M9](./02-solved-numericals.md#m9) · [P11](./03-practice.md#p11) · [P27](./03-practice.md#p27)
+🎯 **More of this kind:** [B11](./02-solved-numericals.md#b11--light-pressure) · [M4](./02-solved-numericals.md#m4--half-an-hour-of-light) · [M9](./02-solved-numericals.md#m9--spotlight) · [P11](./03-practice.md#p11--black-or-bright) · [P27](./03-practice.md#p27--force-of-a-lamp)
 
 ---
 
@@ -672,7 +672,7 @@ Red $700$ nm: $1.8$ eV. Violet $400$ nm: $3.1$ eV. Correct.
 
 </details>
 
-🎯 **More of this kind:** [A11](./02-solved-numericals.md#a11) · [A15](./02-solved-numericals.md#a15) · [B12](./02-solved-numericals.md#b12) · [B13](./02-solved-numericals.md#b13) · [B15](./02-solved-numericals.md#b15) · [M14](./02-solved-numericals.md#m14) · [M8](./02-solved-numericals.md#m8) · [P12](./03-practice.md#p12) · [P13](./03-practice.md#p13) · [P14](./03-practice.md#p14) · [P15](./03-practice.md#p15) · [P28](./03-practice.md#p28) · [P29](./03-practice.md#p29) · [P30](./03-practice.md#p30)
+🎯 **More of this kind:** [A11](./02-solved-numericals.md#a11--match) · [A15](./02-solved-numericals.md#a15--radio-photons) · [B12](./02-solved-numericals.md#b12--in-order) · [B13](./02-solved-numericals.md#b13--photon) · [B15](./02-solved-numericals.md#b15--who-does-what) · [M14](./02-solved-numericals.md#m14--you-shine) · [M8](./02-solved-numericals.md#m8--count-photons) · [P12](./03-practice.md#p12--longest) · [P13](./03-practice.md#p13--photon-energy) · [P14](./03-practice.md#p14--warm) · [P15](./03-practice.md#p15--layer) · [P28](./03-practice.md#p28--which-band) · [P29](./03-practice.md#p29--smallest-wavelength) · [P30](./03-practice.md#p30--greenhouse)
 
 ---
 
@@ -746,7 +746,7 @@ Taking $\pi r^2$ in place of $4\pi r^2$.
 
 </details>
 
-🎯 **More of this kind:** [A13](./02-solved-numericals.md#a13) · [M15](./02-solved-numericals.md#m15) · [M3](./02-solved-numericals.md#m3) · [P31](./03-practice.md#p31) · [P32](./03-practice.md#p32) · [P33](./03-practice.md#p33)
+🎯 **More of this kind:** [A13](./02-solved-numericals.md#a13--two-antennas) · [M15](./02-solved-numericals.md#m15--power-of-the-sun) · [M3](./02-solved-numericals.md#m3--a-lamp) · [P31](./03-practice.md#p31--farther) · [P32](./03-practice.md#p32--field-of-a-bulb) · [P33](./03-practice.md#p33--power-of-a-star)
 
 ---
 
@@ -815,7 +815,7 @@ Taking the surface $4\pi R^2$ of the ball.
 
 </details>
 
-🎯 **More of this kind:** [A1](./02-solved-numericals.md#a1) · [A3](./02-solved-numericals.md#a3) · [A4](./02-solved-numericals.md#a4) · [A5](./02-solved-numericals.md#a5) · [A6](./02-solved-numericals.md#a6) · [P36](./03-practice.md#p36) · [P37](./03-practice.md#p37) · [P38](./03-practice.md#p38) · [P39](./03-practice.md#p39)
+🎯 **More of this kind:** [A1](./02-solved-numericals.md#a1--floating-dust) · [A3](./02-solved-numericals.md#a3--half-a-mirror) · [A4](./02-solved-numericals.md#a4--slanted-mirror) · [A5](./02-solved-numericals.md#a5--ball-in-the-light) · [A6](./02-solved-numericals.md#a6--solar-sail) · [P36](./03-practice.md#p36--third) · [P37](./03-practice.md#p37--flat) · [P38](./03-practice.md#p38--two-balls) · [P39](./03-practice.md#p39--push-on-the-earth)
 
 ---
 
@@ -884,7 +884,7 @@ $n=1$: the old formula. Correct.
 
 </details>
 
-🎯 **More of this kind:** [A10](./02-solved-numericals.md#a10) · [A2](./02-solved-numericals.md#a2) · [P34](./03-practice.md#p34) · [P35](./03-practice.md#p35) · [P40](./03-practice.md#p40) · [P41](./03-practice.md#p41)
+🎯 **More of this kind:** [A10](./02-solved-numericals.md#a10--weaker-or-stronger) · [A2](./02-solved-numericals.md#a2--electric-and-magnetic-push) · [P34](./03-practice.md#p34--small-force) · [P35](./03-practice.md#p35--at-rest) · [P40](./03-practice.md#p40--in-glass) · [P41](./03-practice.md#p41--same-e)
 
 ---
 
@@ -953,7 +953,7 @@ Wave: $\frac{E\cdot\frac Ec}{\mu_0}=\varepsilon_0cE^2$: at a moment twice the me
 
 </details>
 
-🎯 **More of this kind:** [A12](./02-solved-numericals.md#a12) · [P42](./03-practice.md#p42) · [P43](./03-practice.md#p43) · [P44](./03-practice.md#p44) · [P45](./03-practice.md#p45)
+🎯 **More of this kind:** [A12](./02-solved-numericals.md#a12--heat-of-a-wire) · [P42](./03-practice.md#p42--flow) · [P43](./03-practice.md#p43--numbers) · [P44](./03-practice.md#p44--resistance-of-space) · [P45](./03-practice.md#p45--around-a-battery-wire)
 
 ---
 

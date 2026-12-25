@@ -102,7 +102,7 @@ $A+B-C=\mathbf{(-1,-2)}$, $A+C-B=\mathbf{(3,6)}$, $B+C-A=\mathbf{(9,8)}$. Three 
 
 </details>
 
-🎯 **More of this kind:** [B1](./02-solved-numericals.md#b1) · [B2](./02-solved-numericals.md#b2) · [B14](./02-solved-numericals.md#b14) · [P1](./03-practice.md#p1) · [P2](./03-practice.md#p2) · [P3](./03-practice.md#p3) · [P9](./03-practice.md#p9) · [P12](./03-practice.md#p12) · [M14](./02-solved-numericals.md#m14)
+🎯 **More of this kind:** [B1](./02-solved-numericals.md#b1--distance-and-midpoint) · [B2](./02-solved-numericals.md#b2--dividing-a-segment) · [B14](./02-solved-numericals.md#b14--centroid) · [P1](./03-practice.md#p1--distance) · [P2](./03-practice.md#p2--unknown-coordinate) · [P3](./03-practice.md#p3--external-division) · [P9](./03-practice.md#p9--third-corner) · [P12](./03-practice.md#p12--midpoint-given) · [M14](./02-solved-numericals.md#m14--parallelogram)
 
 ---
 
@@ -177,7 +177,7 @@ $x=0$: $\mathbf{(0,3)}$. $x=-12$: $\mathbf{(-12,-9)}$. One on each side of $AB$.
 
 </details>
 
-🎯 **More of this kind:** [B3](./02-solved-numericals.md#b3) · [B12](./02-solved-numericals.md#b12) · [P21](./03-practice.md#p21) · [P44](./03-practice.md#p44) · [A14](./02-solved-numericals.md#a14)
+🎯 **More of this kind:** [B3](./02-solved-numericals.md#b3--area-of-a-triangle) · [B12](./02-solved-numericals.md#b12--on-one-line) · [P21](./03-practice.md#p21--collinear) · [P44](./03-practice.md#p44--area-by-coordinates) · [A14](./02-solved-numericals.md#a14--integer-coordinates)
 
 ---
 
@@ -252,7 +252,7 @@ $p=5\pm\sqrt6$: $\mathbf{(7.45,0)}$ and $\mathbf{(2.55,0)}$.
 
 </details>
 
-🎯 **More of this kind:** [B4](./02-solved-numericals.md#b4) · [P4](./03-practice.md#p4) · [P5](./03-practice.md#p5) · [P13](./03-practice.md#p13) · [P14](./03-practice.md#p14) · [P36](./03-practice.md#p36)
+🎯 **More of this kind:** [B4](./02-solved-numericals.md#b4--slope) · [P4](./03-practice.md#p4--slope-from-the-equation) · [P5](./03-practice.md#p5--perpendicular-slope) · [P13](./03-practice.md#p13--angle-of-a-line) · [P14](./03-practice.md#p14--right-angle) · [P36](./03-practice.md#p36--matching-slopes)
 
 ---
 
@@ -327,7 +327,7 @@ $\frac x4+\frac y6=1$: $\mathbf{3x+2y=12}$. Area $\frac12\cdot4\cdot6=\mathbf{12
 
 </details>
 
-🎯 **More of this kind:** [B5](./02-solved-numericals.md#b5) · [B6](./02-solved-numericals.md#b6) · [B7](./02-solved-numericals.md#b7) · [B15](./02-solved-numericals.md#b15) · [M3](./02-solved-numericals.md#m3) · [P6](./03-practice.md#p6) · [P7](./03-practice.md#p7) · [P8](./03-practice.md#p8) · [P15](./03-practice.md#p15) · [P17](./03-practice.md#p17)
+🎯 **More of this kind:** [B5](./02-solved-numericals.md#b5--point-and-slope) · [B6](./02-solved-numericals.md#b6--two-points) · [B7](./02-solved-numericals.md#b7--intercepts) · [B15](./02-solved-numericals.md#b15--lines-parallel-to-the-axes) · [M3](./02-solved-numericals.md#m3--equal-intercepts) · [P6](./03-practice.md#p6--from-intercepts) · [P7](./03-practice.md#p7--horizontal) · [P8](./03-practice.md#p8--is-it-on-the-line) · [P15](./03-practice.md#p15--through-the-origin) · [P17](./03-practice.md#p17--perpendicular-bisector)
 
 ---
 
@@ -400,7 +400,7 @@ $\mathbf{x=0}$ and $\mathbf{y=\frac x{\sqrt3}}$. The formula alone would have sh
 
 </details>
 
-🎯 **More of this kind:** [M1](./02-solved-numericals.md#m1) · [P16](./03-practice.md#p16)
+🎯 **More of this kind:** [M1](./02-solved-numericals.md#m1--angle-between-lines) · [P16](./03-practice.md#p16--angle-of-45-degrees)
 
 ---
 
@@ -475,7 +475,7 @@ $\sqrt2\cos(\theta-45^\circ)=\frac{\sqrt6}2$: $\cos=\frac{\sqrt3}2$: $\theta=45^
 
 </details>
 
-🎯 **More of this kind:** [M13](./02-solved-numericals.md#m13) · [P11](./03-practice.md#p11) · [A11](./02-solved-numericals.md#a11)
+🎯 **More of this kind:** [M13](./02-solved-numericals.md#m13--points-on-a-line-at-a-distance) · [P11](./03-practice.md#p11--normal-form) · [A11](./02-solved-numericals.md#a11--fixed-distance)
 
 ---
 
@@ -550,7 +550,7 @@ Parallels $3x+4y=5$ and $6x+8y=30$ with $30-5$. First make the coefficients **eq
 
 </details>
 
-🎯 **More of this kind:** [B8](./02-solved-numericals.md#b8) · [B9](./02-solved-numericals.md#b9) · [B10](./02-solved-numericals.md#b10) · [B11](./02-solved-numericals.md#b11) · [M11](./02-solved-numericals.md#m11) · [P10](./03-practice.md#p10) · [P25](./03-practice.md#p25) · [P26](./03-practice.md#p26) · [P43](./03-practice.md#p43) · [A15](./02-solved-numericals.md#a15)
+🎯 **More of this kind:** [B8](./02-solved-numericals.md#b8--parallel-line) · [B9](./02-solved-numericals.md#b9--perpendicular-line) · [B10](./02-solved-numericals.md#b10--distance-from-a-point) · [B11](./02-solved-numericals.md#b11--parallel-lines) · [M11](./02-solved-numericals.md#m11--same-side) · [P10](./03-practice.md#p10--distance-from-the-origin) · [P25](./03-practice.md#p25--parallels-at-a-distance) · [P26](./03-practice.md#p26--rectangle) · [P43](./03-practice.md#p43--greatest-distance) · [A15](./02-solved-numericals.md#a15--square-from-the-origin)
 
 ---
 
@@ -627,7 +627,7 @@ Line to $(4,2)$: $y=\frac{x+2}3$. With $x+y=1$: $4x+2=3$: $\mathbf{\left(\frac14
 
 </details>
 
-🎯 **More of this kind:** [M2](./02-solved-numericals.md#m2) · [P18](./03-practice.md#p18) · [P19](./03-practice.md#p19) · [P32](./03-practice.md#p32) · [P33](./03-practice.md#p33) · [A1](./02-solved-numericals.md#a1) · [A10](./02-solved-numericals.md#a10)
+🎯 **More of this kind:** [M2](./02-solved-numericals.md#m2--foot-of-the-perpendicular) · [P18](./03-practice.md#p18--image-in-a-line) · [P19](./03-practice.md#p19--image-again) · [P32](./03-practice.md#p32--reflected-ray) · [P33](./03-practice.md#p33--shortest-path) · [A1](./02-solved-numericals.md#a1--shortest-way-with-a-mirror) · [A10](./02-solved-numericals.md#a10--greatest-difference)
 
 ---
 
@@ -704,7 +704,7 @@ Normal $(3,2)$: $\mathbf{3x+2y=13}$.
 
 </details>
 
-🎯 **More of this kind:** [B13](./02-solved-numericals.md#b13) · [M5](./02-solved-numericals.md#m5) · [M6](./02-solved-numericals.md#m6) · [P22](./03-practice.md#p22) · [P23](./03-practice.md#p23) · [P31](./03-practice.md#p31) · [P34](./03-practice.md#p34) · [A3](./02-solved-numericals.md#a3)
+🎯 **More of this kind:** [B13](./02-solved-numericals.md#b13--intersection) · [M5](./02-solved-numericals.md#m5--family-of-lines) · [M6](./02-solved-numericals.md#m6--concurrent-lines) · [P22](./03-practice.md#p22--family-with-a-point) · [P23](./03-practice.md#p23--family-perpendicular) · [P31](./03-practice.md#p31--fixed-point) · [P34](./03-practice.md#p34--three-lines) · [A3](./02-solved-numericals.md#a3--always-through-one-point)
 
 ---
 
@@ -783,7 +783,7 @@ $H=3G-2O=A+B+C=\mathbf{(4,7)}$.
 
 </details>
 
-🎯 **More of this kind:** [M7](./02-solved-numericals.md#m7) · [M8](./02-solved-numericals.md#m8) · [M9](./02-solved-numericals.md#m9) · [P28](./03-practice.md#p28) · [P42](./03-practice.md#p42) · [A7](./02-solved-numericals.md#a7) · [A8](./02-solved-numericals.md#a8)
+🎯 **More of this kind:** [M7](./02-solved-numericals.md#m7--median-altitude) · [M8](./02-solved-numericals.md#m8--orthocentre) · [M9](./02-solved-numericals.md#m9--circumcentre) · [P28](./03-practice.md#p28--incentre) · [P42](./03-practice.md#p42--euler-line) · [A7](./02-solved-numericals.md#a7--matching-centres) · [A8](./02-solved-numericals.md#a8--triangle-from-two-altitudes)
 
 ---
 
@@ -854,7 +854,7 @@ Under $45^\circ$: the **acute** angle.
 
 </details>
 
-🎯 **More of this kind:** [M10](./02-solved-numericals.md#m10) · [A6](./02-solved-numericals.md#a6)
+🎯 **More of this kind:** [M10](./02-solved-numericals.md#m10--bisectors) · [A6](./02-solved-numericals.md#a6--which-bisector)
 
 ---
 
@@ -925,7 +925,7 @@ $(1-k)x^2-2kxy+(1-k)y^2=0$. Perpendicular: $2(1-k)=0$: $k=\mathbf1$.
 
 </details>
 
-🎯 **More of this kind:** [P37](./03-practice.md#p37) · [P38](./03-practice.md#p38) · [P39](./03-practice.md#p39) · [A5](./02-solved-numericals.md#a5) · [A9](./02-solved-numericals.md#a9)
+🎯 **More of this kind:** [P37](./03-practice.md#p37--pair-of-lines-angle) · [P38](./03-practice.md#p38--pair-of-lines-equal) · [P39](./03-practice.md#p39--two-parallel-lines) · [A5](./02-solved-numericals.md#a5--pair-of-lines) · [A9](./02-solved-numericals.md#a9--joint-equation)
 
 ---
 
@@ -1002,7 +1002,7 @@ Giving the whole circle as answer. The ladder is only in the first quadrant: a *
 
 </details>
 
-🎯 **More of this kind:** [M12](./02-solved-numericals.md#m12) · [M15](./02-solved-numericals.md#m15) · [P20](./03-practice.md#p20) · [P29](./03-practice.md#p29) · [P40](./03-practice.md#p40) · [P41](./03-practice.md#p41) · [A12](./02-solved-numericals.md#a12) · [A13](./02-solved-numericals.md#a13)
+🎯 **More of this kind:** [M12](./02-solved-numericals.md#m12--locus) · [M15](./02-solved-numericals.md#m15--shifted-origin) · [P20](./03-practice.md#p20--equal-distance) · [P29](./03-practice.md#p29--shifting) · [P40](./03-practice.md#p40--moving-ladder) · [P41](./03-practice.md#p41--moving-point) · [A12](./02-solved-numericals.md#a12--sum-of-the-squares-of-distances) · [A13](./02-solved-numericals.md#a13--rotated-line)
 
 ---
 
@@ -1086,7 +1086,7 @@ Least $\mathbf{7+4\sqrt3}\approx13.9$. (Another line than for the area.)
 
 </details>
 
-🎯 **More of this kind:** [M4](./02-solved-numericals.md#m4) · [P24](./03-practice.md#p24) · [P27](./03-practice.md#p27) · [P30](./03-practice.md#p30) · [P35](./03-practice.md#p35) · [P45](./03-practice.md#p45) · [A2](./02-solved-numericals.md#a2) · [A4](./02-solved-numericals.md#a4)
+🎯 **More of this kind:** [M4](./02-solved-numericals.md#m4--triangle-with-the-axes) · [P24](./03-practice.md#p24--area-with-the-axes) · [P27](./03-practice.md#p27--intercept-halved) · [P30](./03-practice.md#p30--line-cuts-a-segment) · [P35](./03-practice.md#p35--which-are-true) · [P45](./03-practice.md#p45--three-stars) · [A2](./02-solved-numericals.md#a2--least-area) · [A4](./02-solved-numericals.md#a4--statements-about-four-lines)
 
 ---
 

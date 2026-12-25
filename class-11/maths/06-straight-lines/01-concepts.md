@@ -352,17 +352,17 @@ $$abc+2fgh-af^2-bg^2-ch^2=0$$
 
 | Idea | Start here | Then this | Go deeper |
 |---|---|---|---|
-| Points and area | [B1](./02-solved-numericals.md#b1), [B2](./02-solved-numericals.md#b2), [B3](./02-solved-numericals.md#b3) | [M14](./02-solved-numericals.md#m14) | [A14](./02-solved-numericals.md#a14), [P44](./03-practice.md#p44) |
-| Slope and forms | [B4](./02-solved-numericals.md#b4), [B5](./02-solved-numericals.md#b5), [B7](./02-solved-numericals.md#b7) | [M3](./02-solved-numericals.md#m3), [M4](./02-solved-numericals.md#m4) | [A2](./02-solved-numericals.md#a2), [A11](./02-solved-numericals.md#a11) |
-| Angle | [P13](./03-practice.md#p13) | [M1](./02-solved-numericals.md#m1), [P16](./03-practice.md#p16) | [A13](./02-solved-numericals.md#a13) |
-| Distance | [B10](./02-solved-numericals.md#b10), [B11](./02-solved-numericals.md#b11) | [M13](./02-solved-numericals.md#m13), [P25](./03-practice.md#p25) | [A15](./02-solved-numericals.md#a15) |
-| Foot and image | [P18](./03-practice.md#p18) | [M2](./02-solved-numericals.md#m2), [P19](./03-practice.md#p19) | [A1](./02-solved-numericals.md#a1), [A10](./02-solved-numericals.md#a10) |
-| Families | [B13](./02-solved-numericals.md#b13) | [M5](./02-solved-numericals.md#m5), [M6](./02-solved-numericals.md#m6) | [A3](./02-solved-numericals.md#a3), [P31](./03-practice.md#p31) |
-| Centres | [B14](./02-solved-numericals.md#b14) | [M7](./02-solved-numericals.md#m7), [M8](./02-solved-numericals.md#m8), [M9](./02-solved-numericals.md#m9) | [A7](./02-solved-numericals.md#a7), [A8](./02-solved-numericals.md#a8), [P42](./03-practice.md#p42) |
-| Bisectors | [P28](./03-practice.md#p28) | [M10](./02-solved-numericals.md#m10) | [A6](./02-solved-numericals.md#a6) |
-| Pair of lines | [P37](./03-practice.md#p37), [P38](./03-practice.md#p38) | [P39](./03-practice.md#p39) | [A5](./02-solved-numericals.md#a5), [A9](./02-solved-numericals.md#a9) |
-| Locus | [P20](./03-practice.md#p20) | [M12](./02-solved-numericals.md#m12), [P40](./03-practice.md#p40) | [A12](./02-solved-numericals.md#a12) |
-| Moved axes | [P29](./03-practice.md#p29) | [M15](./02-solved-numericals.md#m15) | [A13](./02-solved-numericals.md#a13) |
+| Points and area | [B1](./02-solved-numericals.md#b1--distance-and-midpoint), [B2](./02-solved-numericals.md#b2--dividing-a-segment), [B3](./02-solved-numericals.md#b3--area-of-a-triangle) | [M14](./02-solved-numericals.md#m14--parallelogram) | [A14](./02-solved-numericals.md#a14--integer-coordinates), [P44](./03-practice.md#p44--area-by-coordinates) |
+| Slope and forms | [B4](./02-solved-numericals.md#b4--slope), [B5](./02-solved-numericals.md#b5--point-and-slope), [B7](./02-solved-numericals.md#b7--intercepts) | [M3](./02-solved-numericals.md#m3--equal-intercepts), [M4](./02-solved-numericals.md#m4--triangle-with-the-axes) | [A2](./02-solved-numericals.md#a2--least-area), [A11](./02-solved-numericals.md#a11--fixed-distance) |
+| Angle | [P13](./03-practice.md#p13--angle-of-a-line) | [M1](./02-solved-numericals.md#m1--angle-between-lines), [P16](./03-practice.md#p16--angle-of-45-degrees) | [A13](./02-solved-numericals.md#a13--rotated-line) |
+| Distance | [B10](./02-solved-numericals.md#b10--distance-from-a-point), [B11](./02-solved-numericals.md#b11--parallel-lines) | [M13](./02-solved-numericals.md#m13--points-on-a-line-at-a-distance), [P25](./03-practice.md#p25--parallels-at-a-distance) | [A15](./02-solved-numericals.md#a15--square-from-the-origin) |
+| Foot and image | [P18](./03-practice.md#p18--image-in-a-line) | [M2](./02-solved-numericals.md#m2--foot-of-the-perpendicular), [P19](./03-practice.md#p19--image-again) | [A1](./02-solved-numericals.md#a1--shortest-way-with-a-mirror), [A10](./02-solved-numericals.md#a10--greatest-difference) |
+| Families | [B13](./02-solved-numericals.md#b13--intersection) | [M5](./02-solved-numericals.md#m5--family-of-lines), [M6](./02-solved-numericals.md#m6--concurrent-lines) | [A3](./02-solved-numericals.md#a3--always-through-one-point), [P31](./03-practice.md#p31--fixed-point) |
+| Centres | [B14](./02-solved-numericals.md#b14--centroid) | [M7](./02-solved-numericals.md#m7--median-altitude), [M8](./02-solved-numericals.md#m8--orthocentre), [M9](./02-solved-numericals.md#m9--circumcentre) | [A7](./02-solved-numericals.md#a7--matching-centres), [A8](./02-solved-numericals.md#a8--triangle-from-two-altitudes), [P42](./03-practice.md#p42--euler-line) |
+| Bisectors | [P28](./03-practice.md#p28--incentre) | [M10](./02-solved-numericals.md#m10--bisectors) | [A6](./02-solved-numericals.md#a6--which-bisector) |
+| Pair of lines | [P37](./03-practice.md#p37--pair-of-lines-angle), [P38](./03-practice.md#p38--pair-of-lines-equal) | [P39](./03-practice.md#p39--two-parallel-lines) | [A5](./02-solved-numericals.md#a5--pair-of-lines), [A9](./02-solved-numericals.md#a9--joint-equation) |
+| Locus | [P20](./03-practice.md#p20--equal-distance) | [M12](./02-solved-numericals.md#m12--locus), [P40](./03-practice.md#p40--moving-ladder) | [A12](./02-solved-numericals.md#a12--sum-of-the-squares-of-distances) |
+| Moved axes | [P29](./03-practice.md#p29--shifting) | [M15](./02-solved-numericals.md#m15--shifted-origin) | [A13](./02-solved-numericals.md#a13--rotated-line) |
 
 ---
 

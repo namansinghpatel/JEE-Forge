@@ -94,7 +94,7 @@ $1$ A: $\frac1{1.6\cdot10^{-19}}=6\cdot10^{18}$ electrons per second. A huge num
 
 </details>
 
-🎯 **More of this kind:** [B1](./02-solved-numericals.md#b1) · [B15](./02-solved-numericals.md#b15) · [P1](./03-practice.md#p1) · [P22](./03-practice.md#p22) · [P33](./03-practice.md#p33) · [P43](./03-practice.md#p43) · [M11](./02-solved-numericals.md#m11)
+🎯 **More of this kind:** [B1](./02-solved-numericals.md#b1--counting-electrons) · [B15](./02-solved-numericals.md#b15--current-density) · [P1](./03-practice.md#p1--one-minute) · [P22](./03-practice.md#p22--field-in-the-wire) · [P33](./03-practice.md#p33--density-with-r-squared) · [P43](./03-practice.md#p43--falling-current) · [M11](./02-solved-numericals.md#m11--more-at-the-edge)
 
 ---
 
@@ -167,7 +167,7 @@ Thinner wire, same $I$: $v_d$ must be larger. Water does the same in a narrow ri
 
 </details>
 
-🎯 **More of this kind:** [B2](./02-solved-numericals.md#b2) · [P10](./03-practice.md#p10) · [P11](./03-practice.md#p11) · [A13](./02-solved-numericals.md#a13)
+🎯 **More of this kind:** [B2](./02-solved-numericals.md#b2--slow-electrons) · [P10](./03-practice.md#p10--double-voltage) · [P11](./03-practice.md#p11--double-length) · [A13](./02-solved-numericals.md#a13--thick-and-thin)
 
 ---
 
@@ -240,7 +240,7 @@ Two equal wires in a row are one wire of double length: $2R$. Correct.
 
 </details>
 
-🎯 **More of this kind:** [B3](./02-solved-numericals.md#b3) · [B4](./02-solved-numericals.md#b4) · [P3](./03-practice.md#p3) · [P13](./03-practice.md#p13) · [P16](./03-practice.md#p16) · [P21](./03-practice.md#p21) · [P34](./03-practice.md#p34) · [M1](./02-solved-numericals.md#m1) · [A3](./02-solved-numericals.md#a3) · [A4](./02-solved-numericals.md#a4)
+🎯 **More of this kind:** [B3](./02-solved-numericals.md#b3--copper-wire) · [B4](./02-solved-numericals.md#b4--stretched) · [P3](./03-practice.md#p3--shorter-and-thicker) · [P13](./03-practice.md#p13--five-from-tens) · [P16](./03-practice.md#p16--wire-triangle) · [P21](./03-practice.md#p21--heat-in-two-wires) · [P34](./03-practice.md#p34--tube) · [M1](./02-solved-numericals.md#m1--ten-per-cent-longer) · [A3](./02-solved-numericals.md#a3--cone) · [A4](./02-solved-numericals.md#a4--from-inside-to-outside)
 
 ---
 
@@ -313,7 +313,7 @@ $\alpha=\mathbf{\frac{R_1\alpha_1+R_2\alpha_2}{R_1+R_2}}$.
 
 </details>
 
-🎯 **More of this kind:** [B9](./02-solved-numericals.md#b9) · [P4](./03-practice.md#p4) · [P15](./03-practice.md#p15) · [P28](./03-practice.md#p28) · [P41](./03-practice.md#p41) · [M12](./02-solved-numericals.md#m12) · [A10](./02-solved-numericals.md#a10) · [A14](./02-solved-numericals.md#a14)
+🎯 **More of this kind:** [B9](./02-solved-numericals.md#b9--warm-wire) · [P4](./03-practice.md#p4--two-lines) · [P15](./03-practice.md#p15--hot-semiconductor) · [P28](./03-practice.md#p28--double-resistance) · [P41](./03-practice.md#p41--curved-line) · [M12](./02-solved-numericals.md#m12--independent-of-temperature) · [A10](./02-solved-numericals.md#a10--not-ohm) · [A14](./02-solved-numericals.md#a14--temperature-of-a-wire)
 
 ---
 
@@ -386,7 +386,7 @@ Parallel with a very large $R_2$: $R\approx R_1$. As if it were not there. Corre
 
 </details>
 
-🎯 **More of this kind:** [B5](./02-solved-numericals.md#b5) · [B14](./02-solved-numericals.md#b14) · [P2](./03-practice.md#p2) · [P9](./03-practice.md#p9) · [P17](./03-practice.md#p17)
+🎯 **More of this kind:** [B5](./02-solved-numericals.md#b5--mixed-circuit) · [B14](./02-solved-numericals.md#b14--voltage-divider) · [P2](./03-practice.md#p2--three-resistors) · [P9](./03-practice.md#p9--series-to-parallel) · [P17](./03-practice.md#p17--dividing-the-current)
 
 ---
 
@@ -461,7 +461,7 @@ Half the voltage: half the current, a **quarter** of the power. Correct.
 
 </details>
 
-🎯 **More of this kind:** [B6](./02-solved-numericals.md#b6) · [B7](./02-solved-numericals.md#b7) · [P5](./03-practice.md#p5) · [P6](./03-practice.md#p6) · [P20](./03-practice.md#p20) · [P29](./03-practice.md#p29) · [P45](./03-practice.md#p45) · [M2](./02-solved-numericals.md#m2) · [M10](./02-solved-numericals.md#m10) · [A7](./02-solved-numericals.md#a7) · [A15](./02-solved-numericals.md#a15)
+🎯 **More of this kind:** [B6](./02-solved-numericals.md#b6--light-bulb) · [B7](./02-solved-numericals.md#b7--electricity-bill) · [P5](./03-practice.md#p5--half-the-voltage) · [P6](./03-practice.md#p6--kilowatt-hour) · [P20](./03-practice.md#p20--which-one-burns) · [P29](./03-practice.md#p29--high-voltage-line) · [P45](./03-practice.md#p45--jupiter-and-io) · [M2](./02-solved-numericals.md#m2--two-bulbs) · [M10](./02-solved-numericals.md#m10--kettle-with-two-coils) · [A7](./02-solved-numericals.md#a7--fuse-wire) · [A15](./02-solved-numericals.md#a15--cables-of-the-space-station)
 
 ---
 
@@ -535,7 +535,7 @@ No current: $V=\varepsilon$. A voltmeter without load shows the emf. Correct.
 
 </details>
 
-🎯 **More of this kind:** [B8](./02-solved-numericals.md#b8) · [P7](./03-practice.md#p7) · [P8](./03-practice.md#p8) · [P19](./03-practice.md#p19) · [P37](./03-practice.md#p37) · [P42](./03-practice.md#p42) · [M3](./02-solved-numericals.md#m3) · [M7](./02-solved-numericals.md#m7)
+🎯 **More of this kind:** [B8](./02-solved-numericals.md#b8--real-cell) · [P7](./03-practice.md#p7--short-circuit) · [P8](./03-practice.md#p8--charging) · [P19](./03-practice.md#p19--equal-power) · [P37](./03-practice.md#p37--what-is-true) · [P42](./03-practice.md#p42--half-of-r) · [M3](./02-solved-numericals.md#m3--two-measurements) · [M7](./02-solved-numericals.md#m7--greatest-power)
 
 ---
 
@@ -606,7 +606,7 @@ $n=m=1$: one cell. Correct.
 
 </details>
 
-🎯 **More of this kind:** [B13](./02-solved-numericals.md#b13) · [P18](./03-practice.md#p18) · [P30](./03-practice.md#p30) · [M6](./02-solved-numericals.md#m6)
+🎯 **More of this kind:** [B13](./02-solved-numericals.md#b13--series-or-parallel) · [P18](./03-practice.md#p18--one-turned-round) · [P30](./03-practice.md#p30--two-different-cells) · [M6](./02-solved-numericals.md#m6--best-grouping)
 
 ---
 
@@ -681,7 +681,7 @@ $y=3x-18$ put into the second: $6x=60$: $x=\mathbf{10}$ **V**, $y=\mathbf{12}$ *
 
 </details>
 
-🎯 **More of this kind:** [B10](./02-solved-numericals.md#b10) · [P25](./03-practice.md#p25) · [M4](./02-solved-numericals.md#m4) · [M15](./02-solved-numericals.md#m15) · [A2](./02-solved-numericals.md#a2)
+🎯 **More of this kind:** [B10](./02-solved-numericals.md#b10--at-a-branch-point) · [P25](./03-practice.md#p25--against-each-other) · [M4](./02-solved-numericals.md#m4--who-feeds-whom) · [M15](./02-solved-numericals.md#m15--three-branches) · [A2](./02-solved-numericals.md#a2--bridge-out-of-balance)
 
 ---
 
@@ -754,7 +754,7 @@ Looking for a bridge only when it is drawn as a diamond. It often hides in anoth
 
 </details>
 
-🎯 **More of this kind:** [B11](./02-solved-numericals.md#b11) · [B12](./02-solved-numericals.md#b12) · [P14](./03-practice.md#p14) · [P26](./03-practice.md#p26) · [P35](./03-practice.md#p35) · [M9](./02-solved-numericals.md#m9)
+🎯 **More of this kind:** [B11](./02-solved-numericals.md#b11--bridge) · [B12](./02-solved-numericals.md#b12--metre-bridge) · [P14](./03-practice.md#p14--exchange) · [P26](./03-practice.md#p26--moving-balance) · [P35](./03-practice.md#p35--square-with-a-diagonal) · [M9](./02-solved-numericals.md#m9--shifted-balance)
 
 ---
 
@@ -822,7 +822,7 @@ Joining an ammeter **across** a battery. Its resistance is nearly zero: short ci
 
 </details>
 
-🎯 **More of this kind:** [P12](./03-practice.md#p12) · [P23](./03-practice.md#p23) · [P38](./03-practice.md#p38) · [P39](./03-practice.md#p39) · [M8](./02-solved-numericals.md#m8) · [M14](./02-solved-numericals.md#m14) · [A11](./02-solved-numericals.md#a11)
+🎯 **More of this kind:** [P12](./03-practice.md#p12--ideal-meters) · [P23](./03-practice.md#p23--wider-range) · [P38](./03-practice.md#p38--matching-units) · [P39](./03-practice.md#p39--sum-and-difference) · [M8](./02-solved-numericals.md#m8--new-meters-from-an-old-one) · [M14](./02-solved-numericals.md#m14--the-meter-disturbs) · [A11](./02-solved-numericals.md#a11--small-voltages)
 
 ---
 
@@ -894,7 +894,7 @@ $V=\frac I2R$: $\mathbf{\frac R2}$.
 
 </details>
 
-🎯 **More of this kind:** [P24](./03-practice.md#p24) · [P36](./03-practice.md#p36) · [P44](./03-practice.md#p44) · [M5](./02-solved-numericals.md#m5) · [A5](./02-solved-numericals.md#a5) · [A6](./02-solved-numericals.md#a6) · [A12](./02-solved-numericals.md#a12)
+🎯 **More of this kind:** [P24](./03-practice.md#p24--ladder-of-equal-ones) · [P36](./03-practice.md#p36--edge-of-a-cube) · [P44](./03-practice.md#p44--triangle-to-star) · [M5](./02-solved-numericals.md#m5--endless-ladder) · [A5](./02-solved-numericals.md#a5--wire-circle) · [A6](./02-solved-numericals.md#a6--matching-cube) · [A12](./02-solved-numericals.md#a12--replacement-source)
 
 ---
 
@@ -967,7 +967,7 @@ Unit: $1$ Ω $\cdot1$ F $=\frac{\mathrm V}{\mathrm A}\cdot\frac{\mathrm{As}}{\ma
 
 </details>
 
-🎯 **More of this kind:** [P27](./03-practice.md#p27) · [P31](./03-practice.md#p31) · [P32](./03-practice.md#p32) · [P40](./03-practice.md#p40) · [M13](./02-solved-numericals.md#m13) · [A1](./02-solved-numericals.md#a1) · [A8](./02-solved-numericals.md#a8) · [A9](./02-solved-numericals.md#a9)
+🎯 **More of this kind:** [P27](./03-practice.md#p27--blocked) · [P31](./03-practice.md#p31--time-constant) · [P32](./03-practice.md#p32--heat-of-charging) · [P40](./03-practice.md#p40--discharging) · [M13](./02-solved-numericals.md#m13--capacitor-at-rest) · [A1](./02-solved-numericals.md#a1--filling-up) · [A8](./02-solved-numericals.md#a8--after-the-switch) · [A9](./02-solved-numericals.md#a9--rc-with-two-resistors)
 
 ---
 

@@ -103,7 +103,7 @@ Take a solvent that takes protons less gladly, like pure acetic acid. There $\ma
 
 </details>
 
-🎯 **More of this kind:** [B1](./02-solved-numericals.md#b1) · [B2](./02-solved-numericals.md#b2) · [P2](./03-practice.md#p2) · [P4](./03-practice.md#p4) · [P11](./03-practice.md#p11)
+🎯 **More of this kind:** [B1](./02-solved-numericals.md#b1--partners) · [B2](./02-solved-numericals.md#b2--lewis) · [P2](./03-practice.md#p2--one-more-proton) · [P4](./03-practice.md#p4--weak-acid-strong-partner) · [P11](./03-practice.md#p11--boron-again)
 
 ---
 
@@ -176,7 +176,7 @@ pH $=\mathbf{3.30}$: nearly all comes from the stronger one, and the volume is d
 
 </details>
 
-🎯 **More of this kind:** [B5](./02-solved-numericals.md#b5) · [B6](./02-solved-numericals.md#b6) · [P3](./03-practice.md#p3) · [P5](./03-practice.md#p5) · [P7](./03-practice.md#p7) · [P26](./03-practice.md#p26)
+🎯 **More of this kind:** [B5](./02-solved-numericals.md#b5--backwards) · [B6](./02-solved-numericals.md#b6--hot-water) · [P3](./03-practice.md#p3--the-other-scale) · [P5](./03-practice.md#p5--how-many-times) · [P7](./03-practice.md#p7--reading-the-constant) · [P26](./03-practice.md#p26--body-temperature)
 
 ---
 
@@ -246,7 +246,7 @@ $h^2-10^{-8}h-10^{-14}=0$: $h=1.05\cdot10^{-7}$: pH $=\mathbf{6.98}$. A tiny bit
 
 </details>
 
-🎯 **More of this kind:** [B3](./02-solved-numericals.md#b3) · [B4](./02-solved-numericals.md#b4) · [M1](./02-solved-numericals.md#m1) · [M2](./02-solved-numericals.md#m2) · [P1](./03-practice.md#p1) · [P6](./03-practice.md#p6) · [P16](./03-practice.md#p16) · [P27](./03-practice.md#p27) · [P31](./03-practice.md#p31)
+🎯 **More of this kind:** [B3](./02-solved-numericals.md#b3--strong-acid) · [B4](./02-solved-numericals.md#b4--two-hydroxides) · [M1](./02-solved-numericals.md#m1--acid-and-base-mixed) · [M2](./02-solved-numericals.md#m2--very-dilute-acid) · [P1](./03-practice.md#p1--nitric-acid) · [P6](./03-practice.md#p6--lye) · [P16](./03-practice.md#p16--two-acids-mixed) · [P27](./03-practice.md#p27--lime-water) · [P31](./03-practice.md#p31--very-dilute-base)
 
 ---
 
@@ -324,7 +324,7 @@ Exact: $x^2+1.4\cdot10^{-3}x-1.4\cdot10^{-4}=0$: $x=0.0112$: pH $=\mathbf{1.95}$
 
 </details>
 
-🎯 **More of this kind:** [B7](./02-solved-numericals.md#b7) · [M3](./02-solved-numericals.md#m3) · [P18](./03-practice.md#p18) · [P20](./03-practice.md#p20) · [P40](./03-practice.md#p40)
+🎯 **More of this kind:** [B7](./02-solved-numericals.md#b7--vinegar) · [M3](./02-solved-numericals.md#m3--dilution) · [P18](./03-practice.md#p18--from-alpha-to-k) · [P20](./03-practice.md#p20--hydrocyanic-acid) · [P40](./03-practice.md#p40--two-weak-acids-compared)
 
 ---
 
@@ -392,7 +392,7 @@ Acetic acid $4.74$: acetate $9.26$: a very weak base. HCN $9.21$: cyanide $4.79$
 
 </details>
 
-🎯 **More of this kind:** [B8](./02-solved-numericals.md#b8) · [B9](./02-solved-numericals.md#b9) · [P19](./03-practice.md#p19)
+🎯 **More of this kind:** [B8](./02-solved-numericals.md#b8--ammonia) · [B9](./02-solved-numericals.md#b9--from-the-base-to-the-acid) · [P19](./03-practice.md#p19--cyanide-ion)
 
 ---
 
@@ -462,7 +462,7 @@ $\mathrm{[H^+]}=0.0102$: pH $=\mathbf{1.99}$. The strong acid decides, although 
 
 </details>
 
-🎯 **More of this kind:** [B10](./02-solved-numericals.md#b10) · [M4](./02-solved-numericals.md#m4) · [P28](./03-practice.md#p28)
+🎯 **More of this kind:** [B10](./02-solved-numericals.md#b10--common-ion) · [M4](./02-solved-numericals.md#m4--with-a-strong-acid) · [P28](./03-practice.md#p28--ammonia-pushed-back)
 
 ---
 
@@ -535,7 +535,7 @@ $\mathrm{CN^-}$ pulls protons with $K_b=1.6\cdot10^{-5}$. $\mathrm{NH_4^+}$ give
 
 </details>
 
-🎯 **More of this kind:** [B11](./02-solved-numericals.md#b11) · [M5](./02-solved-numericals.md#m5) · [M6](./02-solved-numericals.md#m6) · [M7](./02-solved-numericals.md#m7) · [P8](./03-practice.md#p8) · [P9](./03-practice.md#p9) · [P10](./03-practice.md#p10) · [P22](./03-practice.md#p22) · [P30](./03-practice.md#p30) · [A7](./02-solved-numericals.md#a7)
+🎯 **More of this kind:** [B11](./02-solved-numericals.md#b11--salts-in-water) · [M5](./02-solved-numericals.md#m5--sodium-acetate) · [M6](./02-solved-numericals.md#m6--ammonium-chloride) · [M7](./02-solved-numericals.md#m7--both-partners-weak) · [P8](./03-practice.md#p8--iron-salt) · [P9](./03-practice.md#p9--potash) · [P10](./03-practice.md#p10--saltpetre) · [P22](./03-practice.md#p22--fluoride) · [P30](./03-practice.md#p30--ammonia-and-acid) · [A7](./02-solved-numericals.md#a7--true-or-false-in-water)
 
 ---
 
@@ -612,7 +612,7 @@ So $\frac23$ of the acid must be turned into acetate: $\frac23\cdot0.2=\mathbf{0
 
 </details>
 
-🎯 **More of this kind:** [B12](./02-solved-numericals.md#b12) · [B13](./02-solved-numericals.md#b13) · [M9](./02-solved-numericals.md#m9) · [M10](./02-solved-numericals.md#m10) · [P14](./03-practice.md#p14) · [P21](./03-practice.md#p21) · [P34](./03-practice.md#p34) · [P38](./03-practice.md#p38) · [P43](./03-practice.md#p43) · [P45](./03-practice.md#p45) · [A6](./02-solved-numericals.md#a6)
+🎯 **More of this kind:** [B12](./02-solved-numericals.md#b12--is-it-a-buffer) · [B13](./02-solved-numericals.md#b13--equal-amounts) · [M9](./02-solved-numericals.md#m9--a-buffer-at-work) · [M10](./02-solved-numericals.md#m10--basic-buffer) · [P14](./03-practice.md#p14--blood) · [P21](./03-practice.md#p21--three-to-one) · [P34](./03-practice.md#p34--half-way-with-ammonia) · [P38](./03-practice.md#p38--which-are-buffers) · [P43](./03-practice.md#p43--base-into-a-buffer) · [P45](./03-practice.md#p45--breathing) · [A6](./02-solved-numericals.md#a6--making-a-buffer)
 
 ---
 
@@ -697,7 +697,7 @@ Six steps within $10$ mL. In the first $45$ mL it was not even three.
 
 </details>
 
-🎯 **More of this kind:** [M8](./02-solved-numericals.md#m8) · [M15](./02-solved-numericals.md#m15) · [P15](./03-practice.md#p15) · [P25](./03-practice.md#p25) · [P35](./03-practice.md#p35) · [A5](./02-solved-numericals.md#a5) · [A14](./02-solved-numericals.md#a14) · [A15](./02-solved-numericals.md#a15)
+🎯 **More of this kind:** [M8](./02-solved-numericals.md#m8--half-neutralised) · [M15](./02-solved-numericals.md#m15--the-right-indicator) · [P15](./03-practice.md#p15--colour) · [P25](./03-practice.md#p25--mixing-halves) · [P35](./03-practice.md#p35--end-point-with-ammonia) · [A5](./02-solved-numericals.md#a5--along-the-titration-curve) · [A14](./02-solved-numericals.md#a14--twice-as-far-apart) · [A15](./02-solved-numericals.md#a15--inside-an-indicator)
 
 ---
 
@@ -771,7 +771,7 @@ At pH $10$: $Q=0.01\cdot(10^{-4})^2=10^{-10}\gt1.8\cdot10^{-11}$: **yes**.
 
 </details>
 
-🎯 **More of this kind:** [B14](./02-solved-numericals.md#b14) · [B15](./02-solved-numericals.md#b15) · [M11](./02-solved-numericals.md#m11) · [M13](./02-solved-numericals.md#m13) · [P12](./03-practice.md#p12) · [P13](./03-practice.md#p13) · [P23](./03-practice.md#p23) · [P29](./03-practice.md#p29) · [P39](./03-practice.md#p39)
+🎯 **More of this kind:** [B14](./02-solved-numericals.md#b14--silver-chloride) · [B15](./02-solved-numericals.md#b15--will-it-fall-out) · [M11](./02-solved-numericals.md#m11--two-silver-ions) · [M13](./02-solved-numericals.md#m13--which-dissolves-better) · [P12](./03-practice.md#p12--a-longer-formula) · [P13](./03-practice.md#p13--x-ray-meal) · [P23](./03-practice.md#p23--lead-iodide) · [P29](./03-practice.md#p29--weighing-the-salt) · [P39](./03-practice.md#p39--matching-solubility)
 
 ---
 
@@ -850,7 +850,7 @@ So $\mathrm{Al(OH)_3}$ and $\mathrm{Fe(OH)_3}$ can be taken out, and magnesium s
 
 </details>
 
-🎯 **More of this kind:** [M12](./02-solved-numericals.md#m12) · [M14](./02-solved-numericals.md#m14) · [P24](./03-practice.md#p24) · [P36](./03-practice.md#p36) · [A2](./02-solved-numericals.md#a2) · [A9](./02-solved-numericals.md#a9) · [A10](./02-solved-numericals.md#a10) · [A12](./02-solved-numericals.md#a12)
+🎯 **More of this kind:** [M12](./02-solved-numericals.md#m12--salt-water) · [M14](./02-solved-numericals.md#m14--milk-of-magnesia) · [P24](./03-practice.md#p24--fluoride-in-the-water) · [P36](./03-practice.md#p36--rust-in-water) · [A2](./02-solved-numericals.md#a2--separating-metals) · [A9](./02-solved-numericals.md#a9--bromide-first) · [A10](./02-solved-numericals.md#a10--two-salts-in-one-glass) · [A12](./02-solved-numericals.md#a12--why-add-ammonium-chloride)
 
 ---
 
@@ -925,7 +925,7 @@ $\mathrm{[OH^-]}\approx\sqrt{1.8\cdot10^{-5}}=4.2\cdot10^{-3}$: pH $=\mathbf{11.
 
 </details>
 
-🎯 **More of this kind:** [A1](./02-solved-numericals.md#a1) · [A13](./02-solved-numericals.md#a13) · [P32](./03-practice.md#p32) · [P33](./03-practice.md#p33)
+🎯 **More of this kind:** [A1](./02-solved-numericals.md#a1--baking-soda) · [A13](./02-solved-numericals.md#a13--sulphuric-acid-second-step) · [P32](./03-practice.md#p32--the-second-ion) · [P33](./03-practice.md#p33--phosphate)
 
 ---
 
@@ -1003,7 +1003,7 @@ $s\cdot(0.064\cdot2s)^2=3.2\cdot10^{-11}$: $s^3=1.97\cdot10^{-9}$: $s=\mathbf{1.
 
 </details>
 
-🎯 **More of this kind:** [A11](./02-solved-numericals.md#a11) · [P37](./03-practice.md#p37) · [P41](./03-practice.md#p41)
+🎯 **More of this kind:** [A11](./02-solved-numericals.md#a11--dissolving-in-ammonia) · [P37](./03-practice.md#p37--silver-in-excess) · [P41](./03-practice.md#p41--dissolving-in-a-buffer)
 
 ---
 
@@ -1086,7 +1086,7 @@ One ladder, three rungs, no long calculation.
 
 </details>
 
-🎯 **More of this kind:** [A3](./02-solved-numericals.md#a3) · [A4](./02-solved-numericals.md#a4) · [A8](./02-solved-numericals.md#a8) · [P17](./03-practice.md#p17) · [P42](./03-practice.md#p42) · [P44](./03-practice.md#p44)
+🎯 **More of this kind:** [A3](./02-solved-numericals.md#a3--two-weak-acids) · [A4](./02-solved-numericals.md#a4--strong-and-weak) · [A8](./02-solved-numericals.md#a8--matching-which-ph) · [P17](./03-practice.md#p17--ten-times-water) · [P42](./03-practice.md#p42--three-types) · [P44](./03-practice.md#p44--nearly-all)
 
 ---
 

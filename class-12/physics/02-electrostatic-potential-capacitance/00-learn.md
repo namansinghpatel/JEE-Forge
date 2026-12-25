@@ -96,7 +96,7 @@ Near a negative charge $V$ is negative: a hole. A positive charge falls in by it
 
 </details>
 
-🎯 **More of this kind:** [B1](./02-solved-numericals.md#b1) · [B2](./02-solved-numericals.md#b2) · [P1](./03-practice.md#p1) · [P2](./03-practice.md#p2) · [P3](./03-practice.md#p3) · [P15](./03-practice.md#p15)
+🎯 **More of this kind:** [B1](./02-solved-numericals.md#b1--potential-of-a-charge) · [B2](./02-solved-numericals.md#b2--moving-a-charge) · [P1](./03-practice.md#p1--at-one-metre) · [P2](./03-practice.md#p2--electron-volts) · [P3](./03-practice.md#p3--where-is-it-100-v) · [P15](./03-practice.md#p15--which-way)
 
 ---
 
@@ -173,7 +173,7 @@ $\frac12mv^2-2\cdot\frac12m\frac{v^2}4=\frac14mv^2=\frac{kq^2}r$: $r=\mathbf{\fr
 
 </details>
 
-🎯 **More of this kind:** [B3](./02-solved-numericals.md#b3) · [P29](./03-practice.md#p29) · [M2](./02-solved-numericals.md#m2) · [M5](./02-solved-numericals.md#m5) · [P31](./03-practice.md#p31)
+🎯 **More of this kind:** [B3](./02-solved-numericals.md#b3--electron-gun) · [P29](./03-practice.md#p29--stopping-voltage) · [M2](./02-solved-numericals.md#m2--head-on-to-the-nucleus) · [M5](./02-solved-numericals.md#m5--through-the-ring) · [P31](./03-practice.md#p31--two-protons)
 
 ---
 
@@ -241,7 +241,7 @@ Centre of a square with $+q,-q,+q,-q$: $0$. By symmetry this must be so. Correct
 
 </details>
 
-🎯 **More of this kind:** [B4](./02-solved-numericals.md#b4) · [P4](./03-practice.md#p4) · [M1](./02-solved-numericals.md#m1) · [A9](./02-solved-numericals.md#a9) · [P18](./03-practice.md#p18) · [P32](./03-practice.md#p32) · [P33](./03-practice.md#p33)
+🎯 **More of this kind:** [B4](./02-solved-numericals.md#b4--in-the-middle) · [P4](./03-practice.md#p4--centre-of-a-square) · [M1](./02-solved-numericals.md#m1--two-places-with-zero) · [A9](./02-solved-numericals.md#a9--surface-with-zero-potential) · [P18](./03-practice.md#p18--to-the-centre) · [P32](./03-practice.md#p32--half-ring) · [P33](./03-practice.md#p33--disc)
 
 ---
 
@@ -314,7 +314,7 @@ $V=\frac{kq}r$: slope $-\frac{kq}{r^2}$, so $E=+\frac{kq}{r^2}$. Correct.
 
 </details>
 
-🎯 **More of this kind:** [B6](./02-solved-numericals.md#b6) · [P5](./03-practice.md#p5) · [P12](./03-practice.md#p12) · [P19](./03-practice.md#p19) · [M3](./02-solved-numericals.md#m3) · [P39](./03-practice.md#p39)
+🎯 **More of this kind:** [B6](./02-solved-numericals.md#b6--between-plates) · [P5](./03-practice.md#p5--from-v-and-e) · [P12](./03-practice.md#p12--constant-potential) · [P19](./03-practice.md#p19--falling-potential) · [M3](./02-solved-numericals.md#m3--field-from-the-potential) · [P39](./03-practice.md#p39--true-or-not)
 
 ---
 
@@ -387,7 +387,7 @@ Point charge: balls. The field runs along the radius, at right angles to them. C
 
 </details>
 
-🎯 **More of this kind:** [B14](./02-solved-numericals.md#b14) · [A12](./02-solved-numericals.md#a12)
+🎯 **More of this kind:** [B14](./02-solved-numericals.md#b14--once-around) · [A12](./02-solved-numericals.md#a12--what-is-true-for-metals)
 
 ---
 
@@ -457,7 +457,7 @@ $\theta=90^\circ$: $V=0$ on the whole middle plane. Correct.
 
 </details>
 
-🎯 **More of this kind:** [B12](./02-solved-numericals.md#b12) · [B13](./02-solved-numericals.md#b13) · [P11](./03-practice.md#p11) · [P38](./03-practice.md#p38) · [P44](./03-practice.md#p44)
+🎯 **More of this kind:** [B12](./02-solved-numericals.md#b12--potential-of-a-dipole) · [B13](./02-solved-numericals.md#b13--turning-a-dipole) · [P11](./03-practice.md#p11--sixty-degrees) · [P38](./03-practice.md#p38--matching-potential) · [P44](./03-practice.md#p44--ion-and-water)
 
 ---
 
@@ -532,7 +532,7 @@ $4$ charges: $6$ pairs: $4$ sides and $2$ diagonals of a square. Correct.
 
 </details>
 
-🎯 **More of this kind:** [B5](./02-solved-numericals.md#b5) · [M4](./02-solved-numericals.md#m4) · [P17](./03-practice.md#p17) · [A6](./02-solved-numericals.md#a6) · [P43](./03-practice.md#p43)
+🎯 **More of this kind:** [B5](./02-solved-numericals.md#b5--energy-of-a-pair) · [M4](./02-solved-numericals.md#m4--building-a-square) · [P17](./03-practice.md#p17--triangle) · [A6](./02-solved-numericals.md#a6--three-balls-let-loose) · [P43](./03-practice.md#p43--two-different-balls)
 
 ---
 
@@ -603,7 +603,7 @@ Two equal balls: equal charges. As in Chapter 1. Correct.
 
 </details>
 
-🎯 **More of this kind:** [B11](./02-solved-numericals.md#b11) · [P10](./03-practice.md#p10) · [P16](./03-practice.md#p16) · [P22](./03-practice.md#p22) · [P25](./03-practice.md#p25) · [P34](./03-practice.md#p34) · [P36](./03-practice.md#p36) · [P45](./03-practice.md#p45) · [M6](./02-solved-numericals.md#m6) · [M7](./02-solved-numericals.md#m7) · [M14](./02-solved-numericals.md#m14) · [A1](./02-solved-numericals.md#a1) · [A2](./02-solved-numericals.md#a2) · [A7](./02-solved-numericals.md#a7)
+🎯 **More of this kind:** [B11](./02-solved-numericals.md#b11--metal-ball) · [P10](./03-practice.md#p10--inside-a-hollow-ball) · [P16](./03-practice.md#p16--between-two-shells) · [P22](./03-practice.md#p22--sixty-four-drops) · [P25](./03-practice.md#p25--joined-balls) · [P34](./03-practice.md#p34--ball-with-a-hole) · [P36](./03-practice.md#p36--joining-the-shells) · [P45](./03-practice.md#p45--the-charged-sun) · [M6](./02-solved-numericals.md#m6--many-drops) · [M7](./02-solved-numericals.md#m7--two-balls-and-a-wire) · [M14](./02-solved-numericals.md#m14--spark-in-air) · [A1](./02-solved-numericals.md#a1--tunnel-through-a-charged-ball) · [A2](./02-solved-numericals.md#a2--earthing-the-inner-shell) · [A7](./02-solved-numericals.md#a7--where-is-the-energy)
 
 ---
 
@@ -679,7 +679,7 @@ Only these make the field between: $V=\frac42=\mathbf2$ **V**.
 
 </details>
 
-🎯 **More of this kind:** [B7](./02-solved-numericals.md#b7) · [B8](./02-solved-numericals.md#b8) · [B15](./02-solved-numericals.md#b15) · [P6](./03-practice.md#p6) · [P8](./03-practice.md#p8) · [P13](./03-practice.md#p13) · [P35](./03-practice.md#p35) · [P41](./03-practice.md#p41) · [A3](./02-solved-numericals.md#a3) · [A11](./02-solved-numericals.md#a11)
+🎯 **More of this kind:** [B7](./02-solved-numericals.md#b7--plate-capacitor) · [B8](./02-solved-numericals.md#b8--charge-and-energy) · [B15](./02-solved-numericals.md#b15--the-earth-as-a-capacitor) · [P6](./03-practice.md#p6--larger-and-nearer) · [P8](./03-practice.md#p8--voltage) · [P13](./03-practice.md#p13--small-ball) · [P35](./03-practice.md#p35--five-plates) · [P41](./03-practice.md#p41--cable) · [A3](./02-solved-numericals.md#a3--two-thick-plates) · [A11](./02-solved-numericals.md#a11--ball-in-a-ball)
 
 ---
 
@@ -752,7 +752,7 @@ Using the resistor rules. Capacitors are the **other way round**.
 
 </details>
 
-🎯 **More of this kind:** [B9](./02-solved-numericals.md#b9) · [P7](./03-practice.md#p7) · [P14](./03-practice.md#p14) · [P20](./03-practice.md#p20) · [P21](./03-practice.md#p21) · [P42](./03-practice.md#p42) · [M13](./02-solved-numericals.md#m13) · [A5](./02-solved-numericals.md#a5) · [A14](./02-solved-numericals.md#a14)
+🎯 **More of this kind:** [B9](./02-solved-numericals.md#b9--two-capacitors) · [P7](./03-practice.md#p7--three-equal-ones) · [P14](./03-practice.md#p14--building-five) · [P20](./03-practice.md#p20--dividing-100-v) · [P21](./03-practice.md#p21--bank-of-capacitors) · [P42](./03-practice.md#p42--square-of-capacitors) · [M13](./02-solved-numericals.md#m13--bridge) · [A5](./02-solved-numericals.md#a5--endless-ladder) · [A14](./02-solved-numericals.md#a14--cube)
 
 ---
 
@@ -823,7 +823,7 @@ $U=QV$. This is what the **battery** gives. Half of it becomes heat in the wires
 
 </details>
 
-🎯 **More of this kind:** [P9](./03-practice.md#p9) · [P23](./03-practice.md#p23) · [P24](./03-practice.md#p24) · [M15](./02-solved-numericals.md#m15) · [A15](./02-solved-numericals.md#a15)
+🎯 **More of this kind:** [P9](./03-practice.md#p9--three-times-the-voltage) · [P23](./03-practice.md#p23--pull-of-the-plates) · [P24](./03-practice.md#p24--energy-in-the-air) · [M15](./02-solved-numericals.md#m15--battery-account) · [A15](./02-solved-numericals.md#a15--thundercloud)
 
 ---
 
@@ -896,7 +896,7 @@ $t=0$: $C_0$. $t=d$: $KC_0$. Metal ($K\to\infty$): gap $d-t$. Correct.
 
 </details>
 
-🎯 **More of this kind:** [B10](./02-solved-numericals.md#b10) · [P27](./03-practice.md#p27) · [P28](./03-practice.md#p28) · [P30](./03-practice.md#p30) · [P40](./03-practice.md#p40) · [M10](./02-solved-numericals.md#m10) · [M11](./02-solved-numericals.md#m11) · [M12](./02-solved-numericals.md#m12) · [A13](./02-solved-numericals.md#a13)
+🎯 **More of this kind:** [B10](./02-solved-numericals.md#b10--filled-with-plastic) · [P27](./03-practice.md#p27--half-the-area) · [P28](./03-practice.md#p28--thin-foil) · [P30](./03-practice.md#p30--millikan) · [P40](./03-practice.md#p40--slab-that-changes) · [M10](./02-solved-numericals.md#m10--half-filled) · [M11](./02-solved-numericals.md#m11--with-and-without-battery) · [M12](./02-solved-numericals.md#m12--metal-plate-in-the-gap) · [A13](./02-solved-numericals.md#a13--matching-slab-goes-in)
 
 ---
 
@@ -969,7 +969,7 @@ Starting with "energy before = energy after". The energy is **not** kept here, e
 
 </details>
 
-🎯 **More of this kind:** [P26](./03-practice.md#p26) · [M8](./02-solved-numericals.md#m8) · [M9](./02-solved-numericals.md#m9) · [A8](./02-solved-numericals.md#a8)
+🎯 **More of this kind:** [P26](./03-practice.md#p26--with-an-equal-one) · [M8](./02-solved-numericals.md#m8--one-gives-one-takes) · [M9](./02-solved-numericals.md#m9--joined-the-wrong-way) · [A8](./02-solved-numericals.md#a8--from-series-to-parallel)
 
 ---
 
@@ -1044,7 +1044,7 @@ Slab in, battery on, slowly: $V\Delta Q=V^2\Delta C$, $\Delta U=\frac12V^2\Delta
 
 </details>
 
-🎯 **More of this kind:** [A4](./02-solved-numericals.md#a4) · [A10](./02-solved-numericals.md#a10) · [P37](./03-practice.md#p37)
+🎯 **More of this kind:** [A4](./02-solved-numericals.md#a4--slab-in-the-pull) · [A10](./02-solved-numericals.md#a10--pulling-the-plates-apart) · [P37](./03-practice.md#p37--battery-turned-round)
 
 ---
 

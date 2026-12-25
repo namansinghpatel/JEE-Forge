@@ -418,24 +418,24 @@ Glycerol with $2\thinspace \mathrm{HIO_4}$: $\mathrm{2HCHO+HCOOH}$. trans-diols 
 
 | Idea | Start here | Then this | Go deeper |
 |---|---|---|---|
-| Classes, names | [B1](./02-solved-numericals.md#b1), [B2](./02-solved-numericals.md#b2), [P1](./03-practice.md#p1), [P2](./03-practice.md#p2) | [P16](./03-practice.md#p16) |  |
-| Making alcohols | [B3](./02-solved-numericals.md#b3), [B4](./02-solved-numericals.md#b4), [P3](./03-practice.md#p3), [P4](./03-practice.md#p4) | [M1](./02-solved-numericals.md#m1), [M2](./02-solved-numericals.md#m2), [M3](./02-solved-numericals.md#m3), [P17](./03-practice.md#p17), [P18](./03-practice.md#p18) | [A9](./02-solved-numericals.md#a9), [P31](./03-practice.md#p31), [P32](./03-practice.md#p32) |
-| Making phenol | [B5](./02-solved-numericals.md#b5), [P5](./03-practice.md#p5) | [P19](./03-practice.md#p19) |  |
-| Boiling, dissolving | [B6](./02-solved-numericals.md#b6), [P6](./03-practice.md#p6) | [M4](./02-solved-numericals.md#m4), [P20](./03-practice.md#p20) |  |
-| Acidity | [B7](./02-solved-numericals.md#b7), [P7](./03-practice.md#p7), [P8](./03-practice.md#p8) | [M5](./02-solved-numericals.md#m5), [P21](./03-practice.md#p21) |  |
-| O–H breaks | [B8](./02-solved-numericals.md#b8), [P9](./03-practice.md#p9) | [M6](./02-solved-numericals.md#m6) |  |
-| C–O breaks | [B9](./02-solved-numericals.md#b9), [P10](./03-practice.md#p10) | [M7](./02-solved-numericals.md#m7), [P22](./03-practice.md#p22) | [A1](./02-solved-numericals.md#a1), [P33](./03-practice.md#p33), [P34](./03-practice.md#p34) |
-| Oxidation | [B10](./02-solved-numericals.md#b10), [P11](./03-practice.md#p11) | [M8](./02-solved-numericals.md#m8), [P23](./03-practice.md#p23) | [A8](./02-solved-numericals.md#a8) |
-| Telling them apart | [B11](./02-solved-numericals.md#b11), [B12](./02-solved-numericals.md#b12), [P12](./03-practice.md#p12) | [M9](./02-solved-numericals.md#m9), [P24](./03-practice.md#p24) | [A12](./02-solved-numericals.md#a12) |
-| Phenol ring | [B13](./02-solved-numericals.md#b13), [P13](./03-practice.md#p13) | [M10](./02-solved-numericals.md#m10), [M11](./02-solved-numericals.md#m11), [P25](./03-practice.md#p25), [P26](./03-practice.md#p26) | [A7](./02-solved-numericals.md#a7), [A13](./02-solved-numericals.md#a13), [P35](./03-practice.md#p35), [P36](./03-practice.md#p36) |
-| Making ethers | [B14](./02-solved-numericals.md#b14), [P14](./03-practice.md#p14) | [M12](./02-solved-numericals.md#m12), [P27](./03-practice.md#p27) |  |
-| Splitting ethers | [B15](./02-solved-numericals.md#b15), [P15](./03-practice.md#p15) | [M13](./02-solved-numericals.md#m13), [M14](./02-solved-numericals.md#m14), [P28](./03-practice.md#p28), [P29](./03-practice.md#p29) | [A10](./02-solved-numericals.md#a10), [P37](./03-practice.md#p37) |
-| Industry |  | [M15](./02-solved-numericals.md#m15), [P30](./03-practice.md#p30) |  |
-| Pinacol |  |  | [A2](./02-solved-numericals.md#a2), [A3](./02-solved-numericals.md#a3), [P38](./03-practice.md#p38), [P39](./03-practice.md#p39) |
-| Epoxides |  |  | [A4](./02-solved-numericals.md#a4), [A5](./02-solved-numericals.md#a5), [P40](./03-practice.md#p40), [P41](./03-practice.md#p41) |
-| Cutting diols |  |  | [A6](./02-solved-numericals.md#a6), [P42](./03-practice.md#p42), [P43](./03-practice.md#p43) |
-| Fries, Claisen |  |  | [A11](./02-solved-numericals.md#a11), [A14](./02-solved-numericals.md#a14), [P44](./03-practice.md#p44) |
-| Fine points |  |  | [A15](./02-solved-numericals.md#a15), [P45](./03-practice.md#p45) |
+| Classes, names | [B1](./02-solved-numericals.md#b1--class), [B2](./02-solved-numericals.md#b2--isomers), [P1](./03-practice.md#p1--name), [P2](./03-practice.md#p2--ring-names) | [P16](./03-practice.md#p16--how-many) |  |
+| Making alcohols | [B3](./02-solved-numericals.md#b3--two-ways), [B4](./02-solved-numericals.md#b4--grignard), [P3](./03-practice.md#p3--alcohol-from-acid), [P4](./03-practice.md#p4--one-more) | [M1](./02-solved-numericals.md#m1--third-way), [M2](./02-solved-numericals.md#m2--choose-the-hydride), [M3](./02-solved-numericals.md#m3--find-the-partners), [P17](./03-practice.md#p17--hydrate), [P18](./03-practice.md#p18--ester-and-grignard) | [A9](./02-solved-numericals.md#a9--optical), [P31](./03-practice.md#p31--same-side), [P32](./03-practice.md#p32--without-shift) |
+| Making phenol | [B5](./02-solved-numericals.md#b5--from-cumene), [P5](./03-practice.md#p5--phenol-from-aniline) | [P19](./03-practice.md#p19--by-product) |  |
+| Boiling, dissolving | [B6](./02-solved-numericals.md#b6--boiling-points), [P6](./03-practice.md#p6--which-dissolves-better) | [M4](./02-solved-numericals.md#m4--steam), [P20](./03-practice.md#p20--highest) |  |
+| Acidity | [B7](./02-solved-numericals.md#b7--acids), [P7](./03-practice.md#p7--soda), [P8](./03-practice.md#p8--weaker) | [M5](./02-solved-numericals.md#m5--order-of-phenols), [P21](./03-practice.md#p21--strongest) |  |
+| O–H breaks | [B8](./02-solved-numericals.md#b8--sodium), [P9](./03-practice.md#p9--fastest-ester) | [M6](./02-solved-numericals.md#m6--aspirin) |  |
+| C–O breaks | [B9](./02-solved-numericals.md#b9--two-temperatures), [P10](./03-practice.md#p10--fastest-with-hbr) | [M7](./02-solved-numericals.md#m7--main-alkene), [P22](./03-practice.md#p22--cyclohexanol) | [A1](./02-solved-numericals.md#a1--ring-grows), [P33](./03-practice.md#p33--mark), [P34](./03-practice.md#p34--order) |
+| Oxidation | [B10](./02-solved-numericals.md#b10--oxidise), [P11](./03-practice.md#p11--mild) | [M8](./02-solved-numericals.md#m8--over-copper), [P23](./03-practice.md#p23--purple-goes) | [A8](./02-solved-numericals.md#a8--only-one-kind) |
+| Telling them apart | [B11](./02-solved-numericals.md#b11--lucas), [B12](./02-solved-numericals.md#b12--iodoform), [P12](./03-practice.md#p12--violet) | [M9](./02-solved-numericals.md#m9--unknown), [P24](./03-practice.md#p24--victor-meyer) | [A12](./02-solved-numericals.md#a12--tell-apart) |
+| Phenol ring | [B13](./02-solved-numericals.md#b13--bromine-and-phenol), [P13](./03-practice.md#p13--white) | [M10](./02-solved-numericals.md#m10--ortho-aldehyde), [M11](./02-solved-numericals.md#m11--better-way), [P25](./03-practice.md#p25--two-isomers), [P26](./03-practice.md#p26--back-to-benzene) | [A7](./02-solved-numericals.md#a7--acid-and-aldehyde), [A13](./02-solved-numericals.md#a13--route), [P35](./03-practice.md#p35--dye), [P36](./03-practice.md#p36--two-active-places) |
+| Making ethers | [B14](./02-solved-numericals.md#b14--right-partners), [P14](./03-practice.md#p14--williamson) | [M12](./02-solved-numericals.md#m12--three-ethers), [P27](./03-practice.md#p27--not-this-way) |  |
+| Splitting ethers | [B15](./02-solved-numericals.md#b15--anisole), [P15](./03-practice.md#p15--hot-hi) | [M13](./02-solved-numericals.md#m13--three-splits), [M14](./02-solved-numericals.md#m14--count-the-methoxy-groups), [P28](./03-practice.md#p28--benzyl-phenyl-ether), [P29](./03-practice.md#p29--bromine-and-anisole) | [A10](./02-solved-numericals.md#a10--unsymmetrical), [P37](./03-practice.md#p37--which-bond) |
+| Industry |  | [M15](./02-solved-numericals.md#m15--fermentation), [P30](./03-practice.md#p30--enzyme) |  |
+| Pinacol |  |  | [A2](./02-solved-numericals.md#a2--pinacol), [A3](./02-solved-numericals.md#a3--which-oh-which-group), [P38](./03-practice.md#p38--aldehyde), [P39](./03-practice.md#p39--benzopinacol) |
+| Epoxides |  |  | [A4](./02-solved-numericals.md#a4--two-openings), [A5](./02-solved-numericals.md#a5--two-carbons-more), [P40](./03-practice.md#p40--ammonia), [P41](./03-practice.md#p41--back-side) |
+| Cutting diols |  |  | [A6](./02-solved-numericals.md#a6--periodic-acid), [P42](./03-practice.md#p42--glycerol), [P43](./03-practice.md#p43--no-cut) |
+| Fries, Claisen |  |  | [A11](./02-solved-numericals.md#a11--turned-round), [A14](./02-solved-numericals.md#a14--where-does-the-acyl-go), [P44](./03-practice.md#p44--allyl) |
+| Fine points |  |  | [A15](./02-solved-numericals.md#a15--close-call), [P45](./03-practice.md#p45--too-crowded) |
 
 ---
 

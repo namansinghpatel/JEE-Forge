@@ -388,25 +388,25 @@ Free metal ion in excess ligand: $[\mathrm M]=\dfrac{[\mathrm{ML}_n]}{\beta_n[\m
 
 | Idea | Start here | Then this | Go deeper |
 |---|---|---|---|
-| Werner | [B1](./02-solved-numericals.md#b1), [P1](./03-practice.md#p1) | [M1](./02-solved-numericals.md#m1), [P16](./03-practice.md#p16) | [A1](./02-solved-numericals.md#a1), [A2](./02-solved-numericals.md#a2) |
-| Ligands | [B2](./02-solved-numericals.md#b2), [B3](./02-solved-numericals.md#b3), [P2](./03-practice.md#p2), [P3](./03-practice.md#p3) | [P17](./03-practice.md#p17) |  |
-| Names | [B4](./02-solved-numericals.md#b4), [B5](./02-solved-numericals.md#b5), [P4](./03-practice.md#p4) | [M2](./02-solved-numericals.md#m2), [P18](./03-practice.md#p18) |  |
-| Structural isomers | [B6](./02-solved-numericals.md#b6), [P5](./03-practice.md#p5) | [M3](./02-solved-numericals.md#m3), [P19](./03-practice.md#p19) |  |
-| Cis, trans | [B7](./02-solved-numericals.md#b7), [P6](./03-practice.md#p6) | [M4](./02-solved-numericals.md#m4), [P20](./03-practice.md#p20) |  |
-| Mirror images | [B8](./02-solved-numericals.md#b8), [P7](./03-practice.md#p7) | [M5](./02-solved-numericals.md#m5), [P21](./03-practice.md#p21) |  |
-| Valence bonds | [B9](./02-solved-numericals.md#b9), [P8](./03-practice.md#p8) | [M6](./02-solved-numericals.md#m6), [P22](./03-practice.md#p22) |  |
-| Splitting | [B10](./02-solved-numericals.md#b10), [P9](./03-practice.md#p9) | [M7](./02-solved-numericals.md#m7), [P23](./03-practice.md#p23) |  |
-| Spin | [B11](./02-solved-numericals.md#b11), [P10](./03-practice.md#p10) | [M8](./02-solved-numericals.md#m8), [M9](./02-solved-numericals.md#m9), [P24](./03-practice.md#p24) |  |
-| Four ligands | [B12](./02-solved-numericals.md#b12), [P11](./03-practice.md#p11) | [M10](./02-solved-numericals.md#m10), [P25](./03-practice.md#p25) |  |
-| Colour, magnet | [B13](./02-solved-numericals.md#b13), [P12](./03-practice.md#p12) | [M11](./02-solved-numericals.md#m11), [M12](./02-solved-numericals.md#m12), [P26](./03-practice.md#p26), [P27](./03-practice.md#p27) |  |
-| Carbonyls | [B14](./02-solved-numericals.md#b14), [P13](./03-practice.md#p13) | [M13](./02-solved-numericals.md#m13), [P28](./03-practice.md#p28) |  |
-| Stability | [B15](./02-solved-numericals.md#b15), [P14](./03-practice.md#p14), [P15](./03-practice.md#p15) | [M14](./02-solved-numericals.md#m14), [M15](./02-solved-numericals.md#m15), [P29](./03-practice.md#p29), [P30](./03-practice.md#p30) |  |
-| Counting isomers |  |  | [A3](./02-solved-numericals.md#a3), [A4](./02-solved-numericals.md#a4), [A5](./02-solved-numericals.md#a5), [P31](./03-practice.md#p31), [P32](./03-practice.md#p32), [P33](./03-practice.md#p33) |
-| Energy, pairing |  |  | [A6](./02-solved-numericals.md#a6), [A7](./02-solved-numericals.md#a7), [P34](./03-practice.md#p34), [P35](./03-practice.md#p35) |
-| Jahn–Teller |  |  | [A8](./02-solved-numericals.md#a8), [P36](./03-practice.md#p36), [P37](./03-practice.md#p37) |
-| Eighteen |  |  | [A9](./02-solved-numericals.md#a9), [A10](./02-solved-numericals.md#a10), [P38](./03-practice.md#p38), [P39](./03-practice.md#p39), [P40](./03-practice.md#p40) |
-| Solid into complex |  |  | [A11](./02-solved-numericals.md#a11), [A12](./02-solved-numericals.md#a12), [P41](./03-practice.md#p41), [P42](./03-practice.md#p42) |
-| Mixed |  |  | [A13](./02-solved-numericals.md#a13), [A14](./02-solved-numericals.md#a14), [A15](./02-solved-numericals.md#a15), [P43](./03-practice.md#p43), [P44](./03-practice.md#p44), [P45](./03-practice.md#p45) |
+| Werner | [B1](./02-solved-numericals.md#b1--silver-chloride), [P1](./03-practice.md#p1--ions) | [M1](./02-solved-numericals.md#m1--conductivity), [P16](./03-practice.md#p16--alum) | [A1](./02-solved-numericals.md#a1--freezing-point), [A2](./02-solved-numericals.md#a2--ion-exchanger) |
+| Ligands | [B2](./02-solved-numericals.md#b2--on-and-cn), [B3](./02-solved-numericals.md#b3--teeth), [P2](./03-practice.md#p2--donor), [P3](./03-practice.md#p3--how-many-teeth-at-work) | [P17](./03-practice.md#p17--glycine) |  |
+| Names | [B4](./02-solved-numericals.md#b4--name-it), [B5](./02-solved-numericals.md#b5--write-it), [P4](./03-practice.md#p4--iron) | [M2](./02-solved-numericals.md#m2--both-complex), [P18](./03-practice.md#p18--aluminate) |  |
+| Structural isomers | [B6](./02-solved-numericals.md#b6--which-kind), [P5](./03-practice.md#p5--two-reds) | [M3](./02-solved-numericals.md#m3--chromium-chloride), [P19](./03-practice.md#p19--partner) |  |
+| Cis, trans | [B7](./02-solved-numericals.md#b7--cis-and-trans), [P6](./03-practice.md#p6--cancer-drug) | [M4](./02-solved-numericals.md#m4--three-in-a-square), [P20](./03-practice.md#p20--faces) |  |
+| Mirror images | [B8](./02-solved-numericals.md#b8--active), [P7](./03-practice.md#p7--propeller) | [M5](./02-solved-numericals.md#m5--all-of-them), [P21](./03-practice.md#p21--square-and-active) |  |
+| Valence bonds | [B9](./02-solved-numericals.md#b9--hybrids), [P8](./03-practice.md#p8--silver) | [M6](./02-solved-numericals.md#m6--inner-outer), [P22](./03-practice.md#p22--which-d-boxes) |  |
+| Splitting | [B10](./02-solved-numericals.md#b10--which-go-up), [P9](./03-practice.md#p9--strongest) | [M7](./02-solved-numericals.md#m7--order-the-gaps), [P23](./03-practice.md#p23--charge) |  |
+| Spin | [B11](./02-solved-numericals.md#b11--fill-the-boxes), [P10](./03-practice.md#p10--no-choice) | [M8](./02-solved-numericals.md#m8--energies), [M9](./02-solved-numericals.md#m9--which-spin), [P24](./03-practice.md#p24--cobalt-fluoride) |  |
+| Four ligands | [B12](./02-solved-numericals.md#b12--smaller-gap), [P11](./03-practice.md#p11--upside-down) | [M10](./02-solved-numericals.md#m10--nickel-four-ways), [P25](./03-practice.md#p25--tetrahedral-energy) |  |
+| Colour, magnet | [B13](./02-solved-numericals.md#b13--moments), [P12](./03-practice.md#p12--colourless) | [M11](./02-solved-numericals.md#m11--wavelength), [M12](./02-solved-numericals.md#m12--which-wave), [P26](./03-practice.md#p26--light), [P27](./03-practice.md#p27--copper) |  |
+| Carbonyls | [B14](./02-solved-numericals.md#b14--back-bond), [P13](./03-practice.md#p13--liquid-nickel) | [M13](./02-solved-numericals.md#m13--co-bond), [P28](./03-practice.md#p28--double-bond) |  |
+| Stability | [B15](./02-solved-numericals.md#b15--which-holds-better), [P14](./03-practice.md#p14--in-the-blood), [P15](./03-practice.md#p15--hard-water) | [M14](./02-solved-numericals.md#m14--free-copper), [M15](./02-solved-numericals.md#m15--overall-constant), [P29](./03-practice.md#p29--step-by-step), [P30](./03-practice.md#p30--ring-size) |  |
+| Counting isomers |  |  | [A3](./02-solved-numericals.md#a3--three-pairs), [A4](./02-solved-numericals.md#a4--one-ring), [A5](./02-solved-numericals.md#a5--count-for-the-exam), [P31](./03-practice.md#p31--pair-of-pairs), [P32](./03-practice.md#p32--six-different), [P33](./03-practice.md#p33--two-rings-two-different) |
+| Energy, pairing |  |  | [A6](./02-solved-numericals.md#a6--pairing-counted), [A7](./02-solved-numericals.md#a7--two-metals), [P34](./03-practice.md#p34--low-spin-d), [P35](./03-practice.md#p35--when-equal) |
+| Jahn–Teller |  |  | [A8](./02-solved-numericals.md#a8--uneven), [P36](./03-practice.md#p36--long-bonds), [P37](./03-practice.md#p37--even) |
+| Eighteen |  |  | [A9](./02-solved-numericals.md#a9--find-x), [A10](./02-solved-numericals.md#a10--two-metals-joined), [P38](./03-practice.md#p38--ean), [P39](./03-practice.md#p39--ean-again), [P40](./03-practice.md#p40--vanadium) |
+| Solid into complex |  |  | [A11](./02-solved-numericals.md#a11--silver-chloride-in-ammonia), [A12](./02-solved-numericals.md#a12--two-cells), [P41](./03-practice.md#p41--dissolve-agbr), [P42](./03-practice.md#p42--cyanide-wins) |
+| Mixed |  |  | [A13](./02-solved-numericals.md#a13--brown-ring), [A14](./02-solved-numericals.md#a14--cobalt-changes-its-mind), [A15](./02-solved-numericals.md#a15--violet-green), [P43](./03-practice.md#p43--gold), [P44](./03-practice.md#p44--purest-nickel), [P45](./03-practice.md#p45--hydrogen-on-cc) |
 
 ---
 

@@ -94,7 +94,7 @@ Ar has $Z=18$, K has $19$: with $Z$ the order is right without any exception. Co
 
 </details>
 
-🎯 **More of this kind:** [B3](./02-solved-numericals.md#b3) · [P3](./03-practice.md#p3) · [A1](./02-solved-numericals.md#a1) · [P31](./03-practice.md#p31)
+🎯 **More of this kind:** [B3](./02-solved-numericals.md#b3--a-triad) · [P3](./03-practice.md#p3--early-tables) · [A1](./02-solved-numericals.md#a1--reading-x-rays) · [P31](./03-practice.md#p31--two-x-ray-lines)
 
 ---
 
@@ -169,7 +169,7 @@ $Z=14$: $1s^32s^32p^8$: $\mathbf p$ **block**.
 
 </details>
 
-🎯 **More of this kind:** [B4](./02-solved-numericals.md#b4) · [P4](./03-practice.md#p4) · [P42](./03-practice.md#p42) · [P33](./03-practice.md#p33) · [A4](./02-solved-numericals.md#a4)
+🎯 **More of this kind:** [B4](./02-solved-numericals.md#b4--how-long-is-a-period) · [P4](./03-practice.md#p4--the-seventh-period) · [P42](./03-practice.md#p42--the-next-period) · [P33](./03-practice.md#p33--only-one-electron-per-orbital) · [A4](./02-solved-numericals.md#a4--if-an-orbital-could-hold-three)
 
 ---
 
@@ -238,7 +238,7 @@ Chlorine $3s^23p^5$: $10+7=17$. Two ways: $18-1=17$. Correct.
 
 </details>
 
-🎯 **More of this kind:** [B1](./02-solved-numericals.md#b1) · [B2](./02-solved-numericals.md#b2) · [B10](./02-solved-numericals.md#b10) · [B13](./02-solved-numericals.md#b13) · [B15](./02-solved-numericals.md#b15) · [M10](./02-solved-numericals.md#m10) · [P1](./03-practice.md#p1) · [P2](./03-practice.md#p2) · [P9](./03-practice.md#p9) · [P25](./03-practice.md#p25)
+🎯 **More of this kind:** [B1](./02-solved-numericals.md#b1--finding-the-place) · [B2](./02-solved-numericals.md#b2--from-the-atomic-number) · [B10](./02-solved-numericals.md#b10--counting-outer-electrons) · [B13](./02-solved-numericals.md#b13--naming-a-new-element) · [B15](./02-solved-numericals.md#b15--formula-from-the-group) · [M10](./02-solved-numericals.md#m10--a-superheavy-element) · [P1](./03-practice.md#p1--a-heavy-halogen) · [P2](./03-practice.md#p2--iron) · [P9](./03-practice.md#p9--names-from-numbers) · [P25](./03-practice.md#p25--place-from-the-pattern)
 
 ---
 
@@ -311,7 +311,7 @@ Sodium: $11$ protons, $10$ inner electrons: the last one feels about $1$ to $2$,
 
 </details>
 
-🎯 **More of this kind:** [P16](./03-practice.md#p16)
+🎯 **More of this kind:** [P16](./03-practice.md#p16--pull-in-fluorine)
 
 ---
 
@@ -384,7 +384,7 @@ Largest: lower left (Cs). Smallest: upper right (F, He). Cs reacts by losing, F 
 
 </details>
 
-🎯 **More of this kind:** [B6](./02-solved-numericals.md#b6) · [B8](./02-solved-numericals.md#b8) · [P15](./03-practice.md#p15)
+🎯 **More of this kind:** [B6](./02-solved-numericals.md#b6--sizes-in-a-period) · [B8](./02-solved-numericals.md#b8--down-a-group) · [P15](./03-practice.md#p15--a-big-noble-gas)
 
 ---
 
@@ -456,7 +456,7 @@ Protons: $7,8,9,11,12,13$: growing. So the size falls. Correct.
 
 </details>
 
-🎯 **More of this kind:** [B5](./02-solved-numericals.md#b5) · [B7](./02-solved-numericals.md#b7) · [M3](./02-solved-numericals.md#m3) · [P5](./03-practice.md#p5) · [P17](./03-practice.md#p17) · [P27](./03-practice.md#p27) · [A14](./02-solved-numericals.md#a14) · [P40](./03-practice.md#p40)
+🎯 **More of this kind:** [B5](./02-solved-numericals.md#b5--atom-and-ion) · [B7](./02-solved-numericals.md#b7--same-number-of-electrons) · [M3](./02-solved-numericals.md#m3--eighteen-electrons-each) · [P5](./03-practice.md#p5--larger-one) · [P17](./03-practice.md#p17--ten-electrons-each) · [P27](./03-practice.md#p27--one-nucleus-three-sizes) · [A14](./02-solved-numericals.md#a14--paulings-ionic-radii) · [P40](./03-practice.md#p40--radii-in-potassium-chloride)
 
 ---
 
@@ -533,7 +533,7 @@ $IE_1$ of He is much less than $5248$: there the second electron shields and pus
 
 </details>
 
-🎯 **More of this kind:** [B9](./02-solved-numericals.md#b9) · [M4](./02-solved-numericals.md#m4) · [P6](./03-practice.md#p6) · [P18](./03-practice.md#p18) · [P24](./03-practice.md#p24) · [P26](./03-practice.md#p26) · [P44](./03-practice.md#p44)
+🎯 **More of this kind:** [B9](./02-solved-numericals.md#b9--the-first-dip) · [M4](./02-solved-numericals.md#m4--two-dips) · [P6](./03-practice.md#p6--second-dip) · [P18](./03-practice.md#p18--period-3-order) · [P24](./03-practice.md#p24--copper-and-zinc) · [P26](./03-practice.md#p26--two-electrons-only) · [P44](./03-practice.md#p44--the-last-electron-of-helium)
 
 ---
 
@@ -610,7 +610,7 @@ $\mathbf{18\thinspace\%}$ $\mathrm{Mg^{2+}}$, $\mathbf{82\thinspace\%}$ $\mathrm
 
 </details>
 
-🎯 **More of this kind:** [M1](./02-solved-numericals.md#m1) · [M2](./02-solved-numericals.md#m2) · [M5](./02-solved-numericals.md#m5) · [M7](./02-solved-numericals.md#m7) · [P19](./03-practice.md#p19) · [P20](./03-practice.md#p20) · [P21](./03-practice.md#p21) · [P32](./03-practice.md#p32) · [P38](./03-practice.md#p38) · [P45](./03-practice.md#p45) · [A2](./02-solved-numericals.md#a2) · [A3](./02-solved-numericals.md#a3)
+🎯 **More of this kind:** [M1](./02-solved-numericals.md#m1--why-does-potassium-start-a-new-shell) · [M2](./02-solved-numericals.md#m2--which-electrons-leave-zinc) · [M5](./02-solved-numericals.md#m5--ionising-magnesium-vapour) · [M7](./02-solved-numericals.md#m7--second-electrons) · [P19](./03-practice.md#p19--second-electron) · [P20](./03-practice.md#p20--formula-of-the-oxide) · [P21](./03-practice.md#p21--sodium-vapour) · [P32](./03-practice.md#p32--aluminium-vapour) · [P38](./03-practice.md#p38--hardest-second-step) · [P45](./03-practice.md#p45--three-in-a-row) · [A2](./02-solved-numericals.md#a2--half-ionised) · [A3](./02-solved-numericals.md#a3--steps-of-a-staircase)
 
 ---
 
@@ -683,7 +683,7 @@ In the crystal charges $2+$ and $2-$ attract each other, **four** times as stron
 
 </details>
 
-🎯 **More of this kind:** [B11](./02-solved-numericals.md#b11) · [M6](./02-solved-numericals.md#m6) · [M8](./02-solved-numericals.md#m8) · [P7](./03-practice.md#p7) · [P22](./03-practice.md#p22) · [P23](./03-practice.md#p23) · [P41](./03-practice.md#p41) · [A7](./02-solved-numericals.md#a7) · [A10](./02-solved-numericals.md#a10)
+🎯 **More of this kind:** [B11](./02-solved-numericals.md#b11--fluorine-or-chlorine) · [M6](./02-solved-numericals.md#m6--is-sodium-chloride-made-of-ions-in-the-gas) · [M8](./02-solved-numericals.md#m8--four-strong-attractors) · [P7](./03-practice.md#p7--oxygen-or-sulphur) · [P22](./03-practice.md#p22--all-halogens) · [P23](./03-practice.md#p23--potassium-and-fluorine) · [P41](./03-practice.md#p41--making-magnesium-oxide-ions) · [A7](./02-solved-numericals.md#a7--matching-configuration-and-character) · [A10](./02-solved-numericals.md#a10--why-oxides-exist)
 
 ---
 
@@ -756,7 +756,7 @@ Mixing up with electron gain enthalpy. That one is for a **lone** atom, in kJ/mo
 
 </details>
 
-🎯 **More of this kind:** [M12](./02-solved-numericals.md#m12) · [M13](./02-solved-numericals.md#m13) · [P8](./03-practice.md#p8) · [P30](./03-practice.md#p30) · [P34](./03-practice.md#p34) · [P39](./03-practice.md#p39) · [A9](./02-solved-numericals.md#a9) · [A11](./02-solved-numericals.md#a11)
+🎯 **More of this kind:** [M12](./02-solved-numericals.md#m12--paulings-scale) · [M13](./02-solved-numericals.md#m13--mullikens-scale) · [P8](./03-practice.md#p8--pulling-a-pair) · [P30](./03-practice.md#p30--mulliken-for-chlorine) · [P34](./03-practice.md#p34--bromine-on-paulings-scale) · [P39](./03-practice.md#p39--oxygen-by-allred-and-rochow) · [A9](./02-solved-numericals.md#a9--electronegativity-from-size-and-charge) · [A11](./02-solved-numericals.md#a11--acid-or-base)
 
 ---
 
@@ -832,7 +832,7 @@ $+6$ pulls the electrons of O much more than $+2$. So O–H gets loose, and Cr�
 
 </details>
 
-🎯 **More of this kind:** [B12](./02-solved-numericals.md#b12) · [B14](./02-solved-numericals.md#b14) · [M14](./02-solved-numericals.md#m14) · [M15](./02-solved-numericals.md#m15) · [P10](./03-practice.md#p10) · [P11](./03-practice.md#p11) · [P12](./03-practice.md#p12) · [P13](./03-practice.md#p13) · [P14](./03-practice.md#p14) · [P28](./03-practice.md#p28) · [P36](./03-practice.md#p36) · [P37](./03-practice.md#p37)
+🎯 **More of this kind:** [B12](./02-solved-numericals.md#b12--kinds-of-oxide) · [B14](./02-solved-numericals.md#b14--metallic-character) · [M14](./02-solved-numericals.md#m14--oxides-across-period-3) · [M15](./02-solved-numericals.md#m15--which-element-is-it) · [P10](./03-practice.md#p10--sort-the-oxides) · [P11](./03-practice.md#p11--two-formulas) · [P12](./03-practice.md#p12--most-reactive) · [P13](./03-practice.md#p13--highest-oxidation-state) · [P14](./03-practice.md#p14--not-a-metalloid) · [P28](./03-practice.md#p28--hydrides-as-acids) · [P36](./03-practice.md#p36--pick-the-true-ones) · [P37](./03-practice.md#p37--matching-oxides)
 
 ---
 
@@ -903,7 +903,7 @@ Difference: $\mathbf{24.2}$ **eV**. Only $2\thinspace\%$ off.
 
 </details>
 
-🎯 **More of this kind:** [A12](./02-solved-numericals.md#a12) · [P35](./03-practice.md#p35)
+🎯 **More of this kind:** [A12](./02-solved-numericals.md#a12--ionisation-enthalpy-from-slater) · [P35](./03-practice.md#p35--iron-with-slater)
 
 ---
 
@@ -975,7 +975,7 @@ $\mathrm{Li^+}$ ($76$ pm) and $\mathrm{Mg^{2+}}$ ($72$ pm) are nearly equally **
 
 </details>
 
-🎯 **More of this kind:** [A5](./02-solved-numericals.md#a5) · [A6](./02-solved-numericals.md#a6) · [A8](./02-solved-numericals.md#a8) · [A13](./02-solved-numericals.md#a13) · [A15](./02-solved-numericals.md#a15) · [M9](./02-solved-numericals.md#m9) · [M11](./02-solved-numericals.md#m11) · [P29](./03-practice.md#p29) · [P43](./03-practice.md#p43)
+🎯 **More of this kind:** [A5](./02-solved-numericals.md#a5--twins-in-the-table) · [A6](./02-solved-numericals.md#a6--four-statements) · [A8](./02-solved-numericals.md#a8--group-13-zigzag) · [A13](./02-solved-numericals.md#a13--two-neighbours-in-a-group) · [A15](./02-solved-numericals.md#a15--oxidation-state-1-or-3) · [M9](./02-solved-numericals.md#m9--aluminium-and-gallium) · [M11](./02-solved-numericals.md#m11--lithium-behaves-like-magnesium) · [P29](./03-practice.md#p29--beryllium-like-aluminium) · [P43](./03-practice.md#p43--tantalum-from-niobium)
 
 ---
 

@@ -94,7 +94,7 @@ Double $A$, double $R$. Only $2^{1/3}=1.26$ times.
 
 </details>
 
-🎯 **More of this kind:** [B1](./02-solved-numericals.md#b1) · [B2](./02-solved-numericals.md#b2) · [P1](./03-practice.md#p1) · [P2](./03-practice.md#p2) · [P3](./03-practice.md#p3) · [P14](./03-practice.md#p14) · [M12](./02-solved-numericals.md#m12) · [P28](./03-practice.md#p28) · [P29](./03-practice.md#p29) · [P41](./03-practice.md#p41)
+🎯 **More of this kind:** [B1](./02-solved-numericals.md#b1--two-radii) · [B2](./02-solved-numericals.md#b2--compare) · [P1](./03-practice.md#p1--neutrons) · [P2](./03-practice.md#p2--radius) · [P3](./03-practice.md#p3--volumes) · [P14](./03-practice.md#p14--name) · [M12](./02-solved-numericals.md#m12--star-of-neutrons) · [P28](./03-practice.md#p28--same-n) · [P29](./03-practice.md#p29--touching) · [P41](./03-practice.md#p41--two-protons)
 
 ---
 
@@ -167,7 +167,7 @@ Bare proton $1.0073$ with the atomic mass of helium (coaching notes): gives $6.8
 
 </details>
 
-🎯 **More of this kind:** [B3](./02-solved-numericals.md#b3) · [B4](./02-solved-numericals.md#b4) · [B5](./02-solved-numericals.md#b5) · [B6](./02-solved-numericals.md#b6) · [P4](./03-practice.md#p4) · [P5](./03-practice.md#p5) · [M9](./02-solved-numericals.md#m9) · [M13](./02-solved-numericals.md#m13) · [P25](./03-practice.md#p25) · [P26](./03-practice.md#p26)
+🎯 **More of this kind:** [B3](./02-solved-numericals.md#b3--one-gram) · [B4](./02-solved-numericals.md#b4--deuteron) · [B5](./02-solved-numericals.md#b5--helium) · [B6](./02-solved-numericals.md#b6--iron) · [P4](./03-practice.md#p4--a-little-mass) · [P5](./03-practice.md#p5--all-together) · [M9](./02-solved-numericals.md#m9--take-one-neutron) · [M13](./02-solved-numericals.md#m13--nothing-left) · [P25](./03-practice.md#p25--pair) · [P26](./03-practice.md#p26--one-kilogram-of-mass)
 
 ---
 
@@ -241,7 +241,7 @@ $236\cdot(8.45-7.6)=200$ MeV: measured for uranium. Correct.
 
 </details>
 
-🎯 **More of this kind:** [P11](./03-practice.md#p11) · [M1](./02-solved-numericals.md#m1) · [M14](./02-solved-numericals.md#m14) · [P22](./03-practice.md#p22)
+🎯 **More of this kind:** [P11](./03-practice.md#p11--top) · [M1](./02-solved-numericals.md#m1--splitting-from-the-curve) · [M14](./02-solved-numericals.md#m14--per-nucleon) · [P22](./03-practice.md#p22--halves)
 
 ---
 
@@ -310,7 +310,7 @@ $Q=(\Delta m_R-\Delta m_P)c^2$ with defects (coaching notes): wrong sign.
 
 </details>
 
-🎯 **More of this kind:** [B7](./02-solved-numericals.md#b7) · [B8](./02-solved-numericals.md#b8) · [B14](./02-solved-numericals.md#b14) · [M10](./02-solved-numericals.md#m10) · [P21](./03-practice.md#p21) · [A14](./02-solved-numericals.md#a14)
+🎯 **More of this kind:** [B7](./02-solved-numericals.md#b7--uranium-sends-alpha) · [B8](./02-solved-numericals.md#b8--d-and-t) · [B14](./02-solved-numericals.md#b14--from-the-table) · [M10](./02-solved-numericals.md#m10--positron) · [P21](./03-practice.md#p21--from-binding) · [A14](./02-solved-numericals.md#a14--free-neutron)
 
 ---
 
@@ -383,7 +383,7 @@ $k\gt1$ is needed for a steady reactor (mind map). $k=1$.
 
 </details>
 
-🎯 **More of this kind:** [P12](./03-practice.md#p12) · [P13](./03-practice.md#p13) · [M2](./02-solved-numericals.md#m2) · [M3](./02-solved-numericals.md#m3) · [A11](./02-solved-numericals.md#a11) · [P39](./03-practice.md#p39)
+🎯 **More of this kind:** [P12](./03-practice.md#p12--big-number) · [P13](./03-practice.md#p13--missing) · [M2](./02-solved-numericals.md#m2--one-kilogram) · [M3](./02-solved-numericals.md#m3--power-station) · [A11](./02-solved-numericals.md#a11--slowing-down) · [P39](./03-practice.md#p39--heavy-water)
 
 ---
 
@@ -453,7 +453,7 @@ $r=4$ fm: $1.4\times10^9$ K. Real fusion starts at $10^8$: fast ones and tunnell
 
 </details>
 
-🎯 **More of this kind:** [P30](./03-practice.md#p30) · [A10](./02-solved-numericals.md#a10) · [A13](./02-solved-numericals.md#a13)
+🎯 **More of this kind:** [P30](./03-practice.md#p30--one-mole) · [A10](./02-solved-numericals.md#a10--how-hot) · [A13](./02-solved-numericals.md#a13--the-sun-gets-lighter)
 
 ---
 
@@ -527,7 +527,7 @@ $$\boxed{n_\alpha=\frac{\Delta A}4,\qquad n_\beta=2n_\alpha-\Delta Z}$$
 
 </details>
 
-🎯 **More of this kind:** [B9](./02-solved-numericals.md#b9) · [B15](./02-solved-numericals.md#b15) · [P6](./03-practice.md#p6) · [P7](./03-practice.md#p7) · [P15](./03-practice.md#p15) · [P20](./03-practice.md#p20)
+🎯 **More of this kind:** [B9](./02-solved-numericals.md#b9--write-them) · [B15](./02-solved-numericals.md#b15--long-way) · [P6](./03-practice.md#p6--alpha-step) · [P7](./03-practice.md#p7--beta-step) · [P15](./03-practice.md#p15--magnet) · [P20](./03-practice.md#p20--thorium)
 
 ---
 
@@ -601,7 +601,7 @@ After $2T$ everything is gone. And: $\frac1{16}$ is **four** steps ($16$ days fo
 
 </details>
 
-🎯 **More of this kind:** [B10](./02-solved-numericals.md#b10) · [B12](./02-solved-numericals.md#b12) · [P8](./03-practice.md#p8) · [P9](./03-practice.md#p9) · [M4](./02-solved-numericals.md#m4) · [M8](./02-solved-numericals.md#m8) · [M15](./02-solved-numericals.md#m15) · [P16](./03-practice.md#p16) · [P17](./03-practice.md#p17) · [P18](./03-practice.md#p18) · [P24](./03-practice.md#p24) · [A15](./02-solved-numericals.md#a15) · [P44](./03-practice.md#p44)
+🎯 **More of this kind:** [B10](./02-solved-numericals.md#b10--twenty-years) · [B12](./02-solved-numericals.md#b12--three-names) · [P8](./03-practice.md#p8--decayed) · [P9](./03-practice.md#p9--constant) · [M4](./02-solved-numericals.md#m4--after-one-mean-life) · [M8](./02-solved-numericals.md#m8--chance) · [M15](./02-solved-numericals.md#m15--they-meet) · [P16](./03-practice.md#p16--eight-to-one) · [P17](./03-practice.md#p17--one-day) · [P18](./03-practice.md#p18--mean-life) · [P24](./03-practice.md#p24--one-percent) · [A15](./02-solved-numericals.md#a15--from-one-third-to-two-thirds) · [P44](./03-practice.md#p44--long-life)
 
 ---
 
@@ -671,7 +671,7 @@ Large $T$ is more dangerous. Per gram it is the opposite.
 
 </details>
 
-🎯 **More of this kind:** [B11](./02-solved-numericals.md#b11) · [B13](./02-solved-numericals.md#b13) · [P10](./03-practice.md#p10) · [M5](./02-solved-numericals.md#m5) · [M11](./02-solved-numericals.md#m11) · [P19](./03-practice.md#p19) · [P27](./03-practice.md#p27) · [A7](./02-solved-numericals.md#a7) · [A9](./02-solved-numericals.md#a9) · [A12](./02-solved-numericals.md#a12) · [P45](./03-practice.md#p45)
+🎯 **More of this kind:** [B11](./02-solved-numericals.md#b11--falling-activity) · [B13](./02-solved-numericals.md#b13--one-gram-of-radium) · [P10](./03-practice.md#p10--curie) · [M5](./02-solved-numericals.md#m5--two-samples) · [M11](./02-solved-numericals.md#m11--counter) · [P19](./03-practice.md#p19--count) · [P27](./03-practice.md#p27--again-half) · [A7](./02-solved-numericals.md#a7--how-much-blood) · [A9](./02-solved-numericals.md#a9--two-kinds-of-phosphorus) · [A12](./02-solved-numericals.md#a12--hot-metal) · [P45](./03-practice.md#p45--heater)
 
 ---
 
@@ -745,7 +745,7 @@ $K_\alpha=Q$.
 
 </details>
 
-🎯 **More of this kind:** [M7](./02-solved-numericals.md#m7) · [P23](./03-practice.md#p23) · [A5](./02-solved-numericals.md#a5) · [A8](./02-solved-numericals.md#a8) · [P36](./03-practice.md#p36) · [P40](./03-practice.md#p40) · [P42](./03-practice.md#p42)
+🎯 **More of this kind:** [M7](./02-solved-numericals.md#m7--energy-of-alpha) · [P23](./03-practice.md#p23--alpha-energy) · [A5](./02-solved-numericals.md#a5--threshold) · [A8](./02-solved-numericals.md#a8--two-alphas) · [P36](./03-practice.md#p36--more-than-q) · [P40](./03-practice.md#p40--who-gets-it) · [P42](./03-practice.md#p42--gamma)
 
 ---
 
@@ -818,7 +818,7 @@ Mean of the two half-lives.
 
 </details>
 
-🎯 **More of this kind:** [A1](./02-solved-numericals.md#a1) · [A4](./02-solved-numericals.md#a4) · [P31](./03-practice.md#p31) · [P32](./03-practice.md#p32) · [P35](./03-practice.md#p35) · [P43](./03-practice.md#p43)
+🎯 **More of this kind:** [A1](./02-solved-numericals.md#a1--two-doors) · [A4](./02-solved-numericals.md#a4--the-one-in-the-middle) · [P31](./03-practice.md#p31--two-ways) · [P32](./03-practice.md#p32--share) · [P35](./03-practice.md#p35--balance) · [P43](./03-practice.md#p43--peak)
 
 ---
 
@@ -891,7 +891,7 @@ The number grows without end.
 
 </details>
 
-🎯 **More of this kind:** [A3](./02-solved-numericals.md#a3) · [P33](./03-practice.md#p33) · [P34](./03-practice.md#p34)
+🎯 **More of this kind:** [A3](./02-solved-numericals.md#a3--factory) · [P33](./03-practice.md#p33--full) · [P34](./03-practice.md#p34--two-half-lives)
 
 ---
 
@@ -960,7 +960,7 @@ $\frac DN=\frac{t}{T}$.
 
 </details>
 
-🎯 **More of this kind:** [M6](./02-solved-numericals.md#m6) · [A2](./02-solved-numericals.md#a2) · [P37](./03-practice.md#p37) · [P38](./03-practice.md#p38) · [A6](./02-solved-numericals.md#a6)
+🎯 **More of this kind:** [M6](./02-solved-numericals.md#m6--old-wood) · [A2](./02-solved-numericals.md#a2--age-of-a-rock) · [P37](./03-practice.md#p37--equal) · [P38](./03-practice.md#p38--seven-to-one) · [A6](./02-solved-numericals.md#a6--mirror-pair)
 
 ---
 

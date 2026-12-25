@@ -93,7 +93,7 @@ $\mathrm{Fe^{2+}}=3d^44s^2$: last in, first out does **not** hold here.
 
 </details>
 
-🎯 **More of this kind:** [B1](./02-solved-numericals.md#b1) · [B2](./02-solved-numericals.md#b2) · [P1](./03-practice.md#p1) · [P2](./03-practice.md#p2) · [P16](./03-practice.md#p16)
+🎯 **More of this kind:** [B1](./02-solved-numericals.md#b1--configurations) · [B2](./02-solved-numericals.md#b2--transition-or-not) · [P1](./03-practice.md#p1--not-a-transition-metal) · [P2](./03-practice.md#p2--first-off) · [P16](./03-practice.md#p16--unpaired-in-the-atom)
 
 ---
 
@@ -167,7 +167,7 @@ Pd $137$, Pt $139$ pm: second and third row alike. Correct.
 
 </details>
 
-🎯 **More of this kind:** [B3](./02-solved-numericals.md#b3) · [M1](./02-solved-numericals.md#m1) · [P3](./03-practice.md#p3) · [P17](./03-practice.md#p17)
+🎯 **More of this kind:** [B3](./02-solved-numericals.md#b3--radii) · [M1](./02-solved-numericals.md#m1--twins) · [P3](./03-practice.md#p3--dense) · [P17](./03-practice.md#p17--silver-and-gold)
 
 ---
 
@@ -236,7 +236,7 @@ Atomisation: V $515$, Zn $126$ kJ/mol. Correct.
 
 </details>
 
-🎯 **More of this kind:** [B4](./02-solved-numericals.md#b4) · [P4](./03-practice.md#p4) · [P18](./03-practice.md#p18) · [P19](./03-practice.md#p19)
+🎯 **More of this kind:** [B4](./02-solved-numericals.md#b4--melting) · [P4](./03-practice.md#p4--liquid) · [P18](./03-practice.md#p18--in-the-gaps) · [P19](./03-practice.md#p19--hydrogenation)
 
 ---
 
@@ -305,7 +305,7 @@ Using only the ionisation enthalpy.
 
 </details>
 
-🎯 **More of this kind:** [B5](./02-solved-numericals.md#b5) · [M2](./02-solved-numericals.md#m2) · [M3](./02-solved-numericals.md#m3) · [P5](./03-practice.md#p5) · [P20](./03-practice.md#p20) · [A1](./02-solved-numericals.md#a1)
+🎯 **More of this kind:** [B5](./02-solved-numericals.md#b5--no-hydrogen) · [M2](./02-solved-numericals.md#m2--potentials) · [M3](./02-solved-numericals.md#m3--third-ionisation) · [P5](./03-practice.md#p5--can-it) · [P20](./03-practice.md#p20--which-one-gives-hydrogen) · [A1](./02-solved-numericals.md#a1--copper-again)
 
 ---
 
@@ -374,7 +374,7 @@ $\mathrm{CrO_3}$ with water: chromic acid. Correct.
 
 </details>
 
-🎯 **More of this kind:** [B6](./02-solved-numericals.md#b6) · [B7](./02-solved-numericals.md#b7) · [M4](./02-solved-numericals.md#m4) · [P6](./03-practice.md#p6) · [P21](./03-practice.md#p21)
+🎯 **More of this kind:** [B6](./02-solved-numericals.md#b6--most-states) · [B7](./02-solved-numericals.md#b7--acid-or-base) · [M4](./02-solved-numericals.md#m4--fluoride-or-oxide) · [P6](./03-practice.md#p6--only-one) · [P21](./03-practice.md#p21--amphoteric)
 
 ---
 
@@ -447,7 +447,7 @@ $n=3$: $\sqrt{15}=3.87$. Correct.
 
 </details>
 
-🎯 **More of this kind:** [B8](./02-solved-numericals.md#b8) · [M5](./02-solved-numericals.md#m5) · [M6](./02-solved-numericals.md#m6) · [P7](./03-practice.md#p7) · [P22](./03-practice.md#p22) · [A2](./02-solved-numericals.md#a2)
+🎯 **More of this kind:** [B8](./02-solved-numericals.md#b8--magnetic-moment) · [M5](./02-solved-numericals.md#m5--find-the-ion) · [M6](./02-solved-numericals.md#m6--charge-from-the-moment) · [P7](./03-practice.md#p7--largest-moment) · [P22](./03-practice.md#p22--read-the-digit) · [A2](./02-solved-numericals.md#a2--same-moment)
 
 ---
 
@@ -521,7 +521,7 @@ Anhydrous $\mathrm{CuSO_4}$ is white: without water around the ion the gap is el
 
 </details>
 
-🎯 **More of this kind:** [B9](./02-solved-numericals.md#b9) · [M7](./02-solved-numericals.md#m7) · [P8](./03-practice.md#p8) · [P23](./03-practice.md#p23)
+🎯 **More of this kind:** [B9](./02-solved-numericals.md#b9--colourless) · [M7](./02-solved-numericals.md#m7--three-colours) · [P8](./03-practice.md#p8--purple) · [P23](./03-practice.md#p23--pale)
 
 ---
 
@@ -594,7 +594,7 @@ Charge: $-2+14-6=+6$; right: $+6$. Correct.
 
 </details>
 
-🎯 **More of this kind:** [B10](./02-solved-numericals.md#b10) · [M8](./02-solved-numericals.md#m8) · [M9](./02-solved-numericals.md#m9) · [P9](./03-practice.md#p9) · [P24](./03-practice.md#p24)
+🎯 **More of this kind:** [B10](./02-solved-numericals.md#b10--orange-and-yellow) · [M8](./02-solved-numericals.md#m8--dichromate-equations) · [M9](./02-solved-numericals.md#m9--bridge) · [P9](./03-practice.md#p9--which-acid) · [P24](./03-practice.md#p24--which-ph)
 
 ---
 
@@ -667,7 +667,7 @@ Always $5$ electrons.
 
 </details>
 
-🎯 **More of this kind:** [B11](./02-solved-numericals.md#b11) · [B12](./02-solved-numericals.md#b12) · [M10](./02-solved-numericals.md#m10) · [M11](./02-solved-numericals.md#m11) · [P10](./03-practice.md#p10) · [P11](./03-practice.md#p11) · [P25](./03-practice.md#p25) · [P26](./03-practice.md#p26)
+🎯 **More of this kind:** [B11](./02-solved-numericals.md#b11--permanganate-and-iron) · [B12](./02-solved-numericals.md#b12--three-media) · [M10](./02-solved-numericals.md#m10--from-the-ore) · [M11](./02-solved-numericals.md#m11--neutral) · [P10](./03-practice.md#p10--own-indicator) · [P11](./03-practice.md#p11--shape) · [P25](./03-practice.md#p25--oxalate) · [P26](./03-practice.md#p26--stored-brown)
 
 ---
 
@@ -741,7 +741,7 @@ Using moles without $f$.
 
 </details>
 
-🎯 **More of this kind:** [M15](./02-solved-numericals.md#m15) · [A4](./02-solved-numericals.md#a4) · [A5](./02-solved-numericals.md#a5) · [A6](./02-solved-numericals.md#a6) · [A7](./02-solved-numericals.md#a7) · [P33](./03-practice.md#p33) · [P34](./03-practice.md#p34) · [P35](./03-practice.md#p35) · [P36](./03-practice.md#p36)
+🎯 **More of this kind:** [M15](./02-solved-numericals.md#m15--first-titration) · [A4](./02-solved-numericals.md#a4--iron-oxalate) · [A5](./02-solved-numericals.md#a5--mixed-iron) · [A6](./02-solved-numericals.md#a6--hydrogen-peroxide) · [A7](./02-solved-numericals.md#a7--copper-by-iodine) · [P33](./03-practice.md#p33--equivalent-mass) · [P34](./03-practice.md#p34--dichromate-and-iron) · [P35](./03-practice.md#p35--nitrite) · [P36](./03-practice.md#p36--peroxide)
 
 ---
 
@@ -815,7 +815,7 @@ Zr $160$, Hf $159$ pm. Correct.
 
 </details>
 
-🎯 **More of this kind:** [B13](./02-solved-numericals.md#b13) · [B14](./02-solved-numericals.md#b14) · [B15](./02-solved-numericals.md#b15) · [M12](./02-solved-numericals.md#m12) · [M13](./02-solved-numericals.md#m13) · [M14](./02-solved-numericals.md#m14) · [P12](./03-practice.md#p12) · [P13](./03-practice.md#p13) · [P27](./03-practice.md#p27) · [P28](./03-practice.md#p28) · [P14](./03-practice.md#p14) · [P15](./03-practice.md#p15) · [P29](./03-practice.md#p29)
+🎯 **More of this kind:** [B13](./02-solved-numericals.md#b13--lanthanoid-contraction) · [B14](./02-solved-numericals.md#b14--odd-states) · [B15](./02-solved-numericals.md#b15--actinoids) · [M12](./02-solved-numericals.md#m12--hydroxides) · [M13](./02-solved-numericals.md#m13--oxidiser-and-reducer) · [M14](./02-solved-numericals.md#m14--highest-actinoid) · [P12](./03-practice.md#p12--lighter-flints) · [P13](./03-practice.md#p13--common-state) · [P27](./03-practice.md#p27--unpaired-f) · [P28](./03-practice.md#p28--colourless-f-ions) · [P14](./03-practice.md#p14--radioactive) · [P15](./03-practice.md#p15--last-one) · [P29](./03-practice.md#p29--uranium)
 
 ---
 
@@ -889,7 +889,7 @@ Same method for $\mathrm{Fe^{2+}}$: $-0.44-0.77\lt0$: $\mathrm{Fe^{2+}}$ does no
 
 </details>
 
-🎯 **More of this kind:** [A3](./02-solved-numericals.md#a3) · [P30](./03-practice.md#p30) · [P31](./03-practice.md#p31) · [P32](./03-practice.md#p32) · [A10](./02-solved-numericals.md#a10) · [A11](./02-solved-numericals.md#a11) · [A12](./02-solved-numericals.md#a12) · [P39](./03-practice.md#p39) · [P40](./03-practice.md#p40) · [P41](./03-practice.md#p41) · [P42](./03-practice.md#p42)
+🎯 **More of this kind:** [A3](./02-solved-numericals.md#a3--copperi-in-water) · [P30](./03-practice.md#p30--stable-copperi) · [P31](./03-practice.md#p31--into-copper) · [P32](./03-practice.md#p32--green-to-purple) · [A10](./02-solved-numericals.md#a10--silver-halides) · [A11](./02-solved-numericals.md#a11--cyanide) · [A12](./02-solved-numericals.md#a12--drop-by-drop) · [P39](./03-practice.md#p39--deep-blue) · [P40](./03-practice.md#p40--fixing) · [P41](./03-practice.md#p41--blood-red) · [P42](./03-practice.md#p42--no-such-salt)
 
 ---
 
@@ -958,7 +958,7 @@ Bromides give the same: no, they are oxidised to $\mathrm{Br_2}$.
 
 </details>
 
-🎯 **More of this kind:** [A8](./02-solved-numericals.md#a8) · [A9](./02-solved-numericals.md#a9) · [P37](./03-practice.md#p37) · [P38](./03-practice.md#p38) · [A13](./02-solved-numericals.md#a13) · [A14](./02-solved-numericals.md#a14) · [A15](./02-solved-numericals.md#a15) · [P43](./03-practice.md#p43) · [P44](./03-practice.md#p44) · [P45](./03-practice.md#p45)
+🎯 **More of this kind:** [A8](./02-solved-numericals.md#a8--chromyl-chloride) · [A9](./02-solved-numericals.md#a9--blue-in-ether) · [P37](./03-practice.md#p37--which-salt-fails) · [P38](./03-practice.md#p38--yellow-solid) · [A13](./02-solved-numericals.md#a13--chain-with-chromium) · [A14](./02-solved-numericals.md#a14--green-then-purple) · [A15](./02-solved-numericals.md#a15--green-vitriol) · [P43](./03-practice.md#p43--black-spots) · [P44](./03-practice.md#p44--purple-solid-heated) · [P45](./03-practice.md#p45--white-copper-sulphate)
 
 ---
 

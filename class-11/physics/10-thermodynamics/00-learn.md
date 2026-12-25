@@ -98,7 +98,7 @@ Back: $\Delta U=-50$: $Q=-50-20=\mathbf{-70}$ **J**: heat leaves.
 
 </details>
 
-🎯 **More of this kind:** [B1](./02-solved-numericals.md#b1) · [B2](./02-solved-numericals.md#b2) · [P1](./03-practice.md#p1) · [P13](./03-practice.md#p13) · [P16](./03-practice.md#p16)
+🎯 **More of this kind:** [B1](./02-solved-numericals.md#b1--first-law) · [B2](./02-solved-numericals.md#b2--signs) · [P1](./03-practice.md#p1--signs-again) · [P13](./03-practice.md#p13--isothermal) · [P16](./03-practice.md#p16--other-way)
 
 ---
 
@@ -173,7 +173,7 @@ $Q=300+600=\mathbf{900}$ **J**. You never needed $n$ or $T$.
 
 </details>
 
-🎯 **More of this kind:** [B3](./02-solved-numericals.md#b3) · [B8](./02-solved-numericals.md#b8) · [B14](./02-solved-numericals.md#b14) · [M1](./02-solved-numericals.md#m1) · [P14](./03-practice.md#p14) · [P31](./03-practice.md#p31)
+🎯 **More of this kind:** [B3](./02-solved-numericals.md#b3--constant-pressure) · [B8](./02-solved-numericals.md#b8--work-from-inside) · [B14](./02-solved-numericals.md#b14--rectangle) · [M1](./02-solved-numericals.md#m1--two-ways) · [P14](./03-practice.md#p14--slanted-line) · [P31](./03-practice.md#p31--ellipse)
 
 ---
 
@@ -249,7 +249,7 @@ $\gamma=1.5$: neither $\frac53$ nor $\frac75$: a **mixture** (equal moles of a g
 
 </details>
 
-🎯 **More of this kind:** [B5](./02-solved-numericals.md#b5) · [B6](./02-solved-numericals.md#b6) · [M3](./02-solved-numericals.md#m3) · [M12](./02-solved-numericals.md#m12) · [P3](./03-practice.md#p3) · [P4](./03-practice.md#p4) · [P7](./03-practice.md#p7) · [P17](./03-practice.md#p17)
+🎯 **More of this kind:** [B5](./02-solved-numericals.md#b5--heating-in-a-closed-vessel) · [B6](./02-solved-numericals.md#b6--heating-with-a-free-piston) · [M3](./02-solved-numericals.md#m3--which-way-gives-most-work) · [M12](./02-solved-numericals.md#m12--where-does-the-heat-go) · [P3](./03-practice.md#p3--closed-bottle) · [P4](./03-practice.md#p4--twice-the-volume) · [P7](./03-practice.md#p7--gamma) · [P17](./03-practice.md#p17--700-joules)
 
 ---
 
@@ -319,7 +319,7 @@ It does work on the water, and the water gives it back as heat.
 
 </details>
 
-🎯 **More of this kind:** [B4](./02-solved-numericals.md#b4) · [P5](./03-practice.md#p5) · [P23](./03-practice.md#p23)
+🎯 **More of this kind:** [B4](./02-solved-numericals.md#b4--constant-temperature) · [P5](./03-practice.md#p5--pressing-slowly) · [P23](./03-practice.md#p23--rising-bubble)
 
 ---
 
@@ -394,7 +394,7 @@ Waiting at constant volume: pressure falls with $T$ to a half: $\mathbf4p$. As $
 
 </details>
 
-🎯 **More of this kind:** [B7](./02-solved-numericals.md#b7) · [M2](./02-solved-numericals.md#m2) · [M13](./02-solved-numericals.md#m13) · [P6](./03-practice.md#p6) · [P11](./03-practice.md#p11) · [P18](./03-practice.md#p18) · [P30](./03-practice.md#p30) · [P44](./03-practice.md#p44) · [P45](./03-practice.md#p45) · [A8](./02-solved-numericals.md#a8) · [A12](./02-solved-numericals.md#a12)
+🎯 **More of this kind:** [B7](./02-solved-numericals.md#b7--adiabatic-expansion) · [M2](./02-solved-numericals.md#m2--strong-compression) · [M13](./02-solved-numericals.md#m13--burst-tyre) · [P6](./03-practice.md#p6--fast-pump) · [P11](./03-practice.md#p11--warmer-or-colder) · [P18](./03-practice.md#p18--falling-pressure) · [P30](./03-practice.md#p30--diesel-engine) · [P44](./03-practice.md#p44--mountain-air) · [P45](./03-practice.md#p45--cooling-universe) · [A8](./02-solved-numericals.md#a8--air-gets-colder-with-height) · [A12](./02-solved-numericals.md#a12--measuring-gamma)
 
 ---
 
@@ -469,7 +469,7 @@ The way back lies above the way out: total work of the gas **negative**.
 
 </details>
 
-🎯 **More of this kind:** [B15](./02-solved-numericals.md#b15) · [M7](./02-solved-numericals.md#m7) · [P21](./03-practice.md#p21) · [P25](./03-practice.md#p25) · [P40](./03-practice.md#p40)
+🎯 **More of this kind:** [B15](./02-solved-numericals.md#b15--steeper) · [M7](./02-solved-numericals.md#m7--two-steps) · [P21](./03-practice.md#p21--isotherm-and-adiabat) · [P25](./03-practice.md#p25--slope-of-an-adiabat) · [P40](./03-practice.md#p40--out-and-back)
 
 ---
 
@@ -544,7 +544,7 @@ B→C cools (out), C→A cools (out). Efficiency $\frac{200}{1600}=\mathbf{12.5\
 
 </details>
 
-🎯 **More of this kind:** [M4](./02-solved-numericals.md#m4) · [P15](./03-practice.md#p15) · [P32](./03-practice.md#p32) · [A4](./02-solved-numericals.md#a4) · [A10](./02-solved-numericals.md#a10) · [A15](./02-solved-numericals.md#a15)
+🎯 **More of this kind:** [M4](./02-solved-numericals.md#m4--triangle) · [P15](./03-practice.md#p15--heat-in-heat-out) · [P32](./03-practice.md#p32--square-cycle) · [A4](./02-solved-numericals.md#a4--statements-about-cycles) · [A10](./02-solved-numericals.md#a10--two-isotherms-two-volumes) · [A15](./02-solved-numericals.md#a15--three-steps)
 
 ---
 
@@ -619,7 +619,7 @@ Using °C. Between $127$ °C and $27$ °C: not $1-\frac{27}{127}$, but $1-\frac{
 
 </details>
 
-🎯 **More of this kind:** [B9](./02-solved-numericals.md#b9) · [B10](./02-solved-numericals.md#b10) · [M8](./02-solved-numericals.md#m8) · [M9](./02-solved-numericals.md#m9) · [P8](./03-practice.md#p8) · [P9](./03-practice.md#p9) · [P12](./03-practice.md#p12) · [P19](./03-practice.md#p19) · [P29](./03-practice.md#p29) · [P39](./03-practice.md#p39) · [P42](./03-practice.md#p42) · [A2](./02-solved-numericals.md#a2) · [A6](./02-solved-numericals.md#a6) · [A7](./02-solved-numericals.md#a7)
+🎯 **More of this kind:** [B9](./02-solved-numericals.md#b9--engine) · [B10](./02-solved-numericals.md#b10--best-possible-engine) · [M8](./02-solved-numericals.md#m8--colder-sink) · [M9](./02-solved-numericals.md#m9--engines-in-a-row) · [P8](./03-practice.md#p8--quarter) · [P9](./03-practice.md#p9--greatest-efficiency) · [P12](./03-practice.md#p12--hundred-per-cent) · [P19](./03-practice.md#p19--better-engine) · [P29](./03-practice.md#p29--power-from-the-sea) · [P39](./03-practice.md#p39--three-engines) · [P42](./03-practice.md#p42--work-from-sunlight) · [A2](./02-solved-numericals.md#a2--petrol-engine) · [A6](./02-solved-numericals.md#a6--work-from-two-bodies) · [A7](./02-solved-numericals.md#a7--engine-in-space)
 
 ---
 
@@ -689,7 +689,7 @@ $\frac{60^2/240}{30^2/270}=\frac{15}{3.33}=\mathbf{4.5}$. The square makes very 
 
 </details>
 
-🎯 **More of this kind:** [B11](./02-solved-numericals.md#b11) · [B12](./02-solved-numericals.md#b12) · [M11](./02-solved-numericals.md#m11) · [P10](./03-practice.md#p10) · [P20](./03-practice.md#p20) · [P27](./03-practice.md#p27) · [P28](./03-practice.md#p28) · [P43](./03-practice.md#p43) · [A11](./02-solved-numericals.md#a11)
+🎯 **More of this kind:** [B11](./02-solved-numericals.md#b11--refrigerator) · [B12](./02-solved-numericals.md#b12--best-possible-refrigerator) · [M11](./02-solved-numericals.md#m11--making-ice) · [P10](./03-practice.md#p10--refrigerator-and-pump) · [P20](./03-practice.md#p20--engine-turned-round) · [P27](./03-practice.md#p27--cooling-power) · [P28](./03-practice.md#p28--open-the-door) · [P43](./03-practice.md#p43--colder-freezer) · [A11](./02-solved-numericals.md#a11--heating-a-house-cleverly)
 
 ---
 
@@ -766,7 +766,7 @@ $TV^{n-1}=$ const.: $V\propto\mathbf{T^{-2}}$. (Hotter, and smaller.)
 
 </details>
 
-🎯 **More of this kind:** [M5](./02-solved-numericals.md#m5) · [M6](./02-solved-numericals.md#m6) · [M14](./02-solved-numericals.md#m14) · [P22](./03-practice.md#p22) · [P24](./03-practice.md#p24) · [P26](./03-practice.md#p26) · [P37](./03-practice.md#p37) · [P41](./03-practice.md#p41) · [A5](./02-solved-numericals.md#a5) · [A13](./02-solved-numericals.md#a13)
+🎯 **More of this kind:** [M5](./02-solved-numericals.md#m5--line-through-the-origin) · [M6](./02-solved-numericals.md#m6--pv-squared) · [M14](./02-solved-numericals.md#m14--volume-like-t-squared) · [P22](./03-practice.md#p22--three-quarters) · [P24](./03-practice.md#p24--pv-cubed) · [P26](./03-practice.md#p26--work-with-p--kv) · [P37](./03-practice.md#p37--t-like-v-squared) · [P41](./03-practice.md#p41--mixture) · [A5](./02-solved-numericals.md#a5--matching-molar-heat) · [A13](./02-solved-numericals.md#a13--from-heat-capacity-to-process)
 
 ---
 
@@ -843,7 +843,7 @@ From $2.5$ to $3$: $5-2(9-6.25)=-0.5$: out $\mathbf{50}$ **J**. Net $400$. Corre
 
 </details>
 
-🎯 **More of this kind:** [A1](./02-solved-numericals.md#a1) · [P33](./03-practice.md#p33)
+🎯 **More of this kind:** [A1](./02-solved-numericals.md#a1--cycle-with-a-hidden-turn) · [P33](./03-practice.md#p33--hottest-point)
 
 ---
 
@@ -920,7 +920,7 @@ $W=C\left(T_1+T_2-2\sqrt{T_1T_2}\right)=\mathbf{C\left(\sqrt{T_1}-\sqrt{T_2}\rig
 
 </details>
 
-🎯 **More of this kind:** [B13](./02-solved-numericals.md#b13) · [M10](./02-solved-numericals.md#m10) · [M15](./02-solved-numericals.md#m15) · [P2](./03-practice.md#p2) · [P34](./03-practice.md#p34) · [P38](./03-practice.md#p38) · [A3](./02-solved-numericals.md#a3) · [A9](./02-solved-numericals.md#a9) · [A14](./02-solved-numericals.md#a14)
+🎯 **More of this kind:** [B13](./02-solved-numericals.md#b13--into-empty-space) · [M10](./02-solved-numericals.md#m10--boiling-one-gram) · [M15](./02-solved-numericals.md#m15--entropy-of-melting) · [P2](./03-practice.md#p2--nothing-to-push) · [P34](./03-practice.md#p34--one-body-and-the-air) · [P38](./03-practice.md#p38--lost-chance) · [A3](./02-solved-numericals.md#a3--piston-between-two-gases) · [A9](./02-solved-numericals.md#a9--suddenly-doubled-pressure) · [A14](./02-solved-numericals.md#a14--entropy-grows)
 
 ---
 

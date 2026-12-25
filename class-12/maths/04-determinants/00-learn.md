@@ -97,7 +97,7 @@ Sarrus for $4\times4$. There are $24$ products, not $8$.
 
 </details>
 
-🎯 **More of this kind:** [B1](./02-solved-numericals.md#b1) · [B2](./02-solved-numericals.md#b2) · [B3](./02-solved-numericals.md#b3) · [P1](./03-practice.md#p1) · [P2](./03-practice.md#p2) · [P16](./03-practice.md#p16)
+🎯 **More of this kind:** [B1](./02-solved-numericals.md#b1--two-by-two) · [B2](./02-solved-numericals.md#b2--three-by-three) · [B3](./02-solved-numericals.md#b3--equal-values) · [P1](./03-practice.md#p1--quick) · [P2](./03-practice.md#p2--triangular) · [P16](./03-practice.md#p16--with-x)
 
 ---
 
@@ -169,7 +169,7 @@ Forgetting the sign of the **place**; the element has its own sign besides.
 
 </details>
 
-🎯 **More of this kind:** [B4](./02-solved-numericals.md#b4) · [B5](./02-solved-numericals.md#b5) · [P3](./03-practice.md#p3) · [P17](./03-practice.md#p17)
+🎯 **More of this kind:** [B4](./02-solved-numericals.md#b4--one-cofactor) · [B5](./02-solved-numericals.md#b5--by-the-second-row) · [P3](./03-practice.md#p3--sign) · [P17](./03-practice.md#p17--foreign-cofactors)
 
 ---
 
@@ -244,7 +244,7 @@ $\lvert kA\rvert=k\lvert A\rvert$: every row has the factor: $k^n$.
 
 </details>
 
-🎯 **More of this kind:** [B14](./02-solved-numericals.md#b14) · [B15](./02-solved-numericals.md#b15) · [P4](./03-practice.md#p4) · [P5](./03-practice.md#p5) · [P18](./03-practice.md#p18) · [P19](./03-practice.md#p19) · [M1](./02-solved-numericals.md#m1)
+🎯 **More of this kind:** [B14](./02-solved-numericals.md#b14--without-expanding) · [B15](./02-solved-numericals.md#b15--look-first) · [P4](./03-practice.md#p4--swap-twice) · [P5](./03-practice.md#p5--double) · [P18](./03-practice.md#p18--three-numbers) · [P19](./03-practice.md#p19--split) · [M1](./02-solved-numericals.md#m1--common-sum)
 
 ---
 
@@ -317,7 +317,7 @@ $\lvert A+B\rvert=\lvert A\rvert+\lvert B\rvert$: with $A=B=I$: $4$ and $2$.
 
 </details>
 
-🎯 **More of this kind:** [B6](./02-solved-numericals.md#b6) · [P7](./03-practice.md#p7) · [P21](./03-practice.md#p21)
+🎯 **More of this kind:** [B6](./02-solved-numericals.md#b6--from-four) · [P7](./03-practice.md#p7--product) · [P21](./03-practice.md#p21--power)
 
 ---
 
@@ -386,7 +386,7 @@ Expanding at once.
 
 </details>
 
-🎯 **More of this kind:** [M2](./02-solved-numericals.md#m2) · [M3](./02-solved-numericals.md#m3) · [P6](./03-practice.md#p6) · [P20](./03-practice.md#p20)
+🎯 **More of this kind:** [M2](./02-solved-numericals.md#m2--three-differences) · [M3](./02-solved-numericals.md#m3--hidden-twin) · [P6](./03-practice.md#p6--same-line) · [P20](./03-practice.md#p20--fast)
 
 ---
 
@@ -459,7 +459,7 @@ A negative area. Take the absolute value.
 
 </details>
 
-🎯 **More of this kind:** [B7](./02-solved-numericals.md#b7) · [B8](./02-solved-numericals.md#b8) · [B9](./02-solved-numericals.md#b9) · [P8](./03-practice.md#p8) · [P9](./03-practice.md#p9) · [P22](./03-practice.md#p22) · [A11](./02-solved-numericals.md#a11)
+🎯 **More of this kind:** [B7](./02-solved-numericals.md#b7--triangle) · [B8](./02-solved-numericals.md#b8--given-area) · [B9](./02-solved-numericals.md#b9--line) · [P8](./03-practice.md#p8--on-a-line) · [P9](./03-practice.md#p9--area) · [P22](./03-practice.md#p22--vertex) · [A11](./02-solved-numericals.md#a11--meet-in-one-point)
 
 ---
 
@@ -529,7 +529,7 @@ Forgetting to turn over.
 
 </details>
 
-🎯 **More of this kind:** [B10](./02-solved-numericals.md#b10) · [B11](./02-solved-numericals.md#b11) · [P10](./03-practice.md#p10) · [P11](./03-practice.md#p11) · [M9](./02-solved-numericals.md#m9) · [P23](./03-practice.md#p23)
+🎯 **More of this kind:** [B10](./02-solved-numericals.md#b10--adjoint) · [B11](./02-solved-numericals.md#b11--inverse) · [P10](./03-practice.md#p10--singular) · [P11](./03-practice.md#p11--times-adjoint) · [M9](./02-solved-numericals.md#m9--given-product) · [P23](./03-practice.md#p23--undo)
 
 ---
 
@@ -599,7 +599,7 @@ Using the square also for order $2$ or $4$.
 
 </details>
 
-🎯 **More of this kind:** [P12](./03-practice.md#p12) · [M4](./02-solved-numericals.md#m4) · [M13](./02-solved-numericals.md#m13) · [P24](./03-practice.md#p24) · [P25](./03-practice.md#p25) · [A3](./02-solved-numericals.md#a3) · [A10](./02-solved-numericals.md#a10) · [P40](./03-practice.md#p40) · [P41](./03-practice.md#p41)
+🎯 **More of this kind:** [P12](./03-practice.md#p12--order-two) · [M4](./02-solved-numericals.md#m4--adjoint-numbers) · [M13](./02-solved-numericals.md#m13--back-to-a) · [P24](./03-practice.md#p24--scale-inside) · [P25](./03-practice.md#p25--from-the-adjoint) · [A3](./02-solved-numericals.md#a3--long-chain) · [A10](./02-solved-numericals.md#a10--two-matrices) · [P40](./03-practice.md#p40--twice-adjoint) · [P41](./03-practice.md#p41--factor-in-the-chain)
 
 ---
 
@@ -672,7 +672,7 @@ $x+y=3$, $x-y=1$: $\Delta=-2$, $\Delta_1=-4$, $\Delta_2=-2$: $(2,1)$. Correct.
 
 </details>
 
-🎯 **More of this kind:** [B12](./02-solved-numericals.md#b12) · [B13](./02-solved-numericals.md#b13) · [P13](./03-practice.md#p13) · [P14](./03-practice.md#p14) · [M14](./02-solved-numericals.md#m14) · [P26](./03-practice.md#p26) · [P27](./03-practice.md#p27)
+🎯 **More of this kind:** [B12](./02-solved-numericals.md#b12--cramer) · [B13](./02-solved-numericals.md#b13--three-equations) · [P13](./03-practice.md#p13--one-solution) · [P14](./03-practice.md#p14--how-many) · [M14](./02-solved-numericals.md#m14--at-the-market) · [P26](./03-practice.md#p26--which-is-z) · [P27](./03-practice.md#p27--curve)
 
 ---
 
@@ -741,7 +741,7 @@ Using $\Delta=0$ alone for "infinitely many".
 
 </details>
 
-🎯 **More of this kind:** [P15](./03-practice.md#p15) · [P28](./03-practice.md#p28) · [M5](./02-solved-numericals.md#m5) · [M6](./02-solved-numericals.md#m6) · [A6](./02-solved-numericals.md#a6) · [A13](./02-solved-numericals.md#a13) · [A14](./02-solved-numericals.md#a14) · [P42](./03-practice.md#p42) · [P44](./03-practice.md#p44) · [P45](./03-practice.md#p45)
+🎯 **More of this kind:** [P15](./03-practice.md#p15--only-zero) · [P28](./03-practice.md#p28--condition) · [M5](./02-solved-numericals.md#m5--all-cases) · [M6](./02-solved-numericals.md#m6--more-than-zero) · [A6](./02-solved-numericals.md#a6--angles) · [A13](./02-solved-numericals.md#a13--infinitely-many) · [A14](./02-solved-numericals.md#a14--one-letter) · [P42](./03-practice.md#p42--condition-for-one) · [P44](./03-practice.md#p44--never-zero) · [P45](./03-practice.md#p45--lambda)
 
 ---
 
@@ -814,7 +814,7 @@ Forgetting the number in front.
 
 </details>
 
-🎯 **More of this kind:** [M7](./02-solved-numericals.md#m7) · [M10](./02-solved-numericals.md#m10) · [M11](./02-solved-numericals.md#m11) · [P29](./03-practice.md#p29) · [P31](./03-practice.md#p31) · [P32](./03-practice.md#p32) · [A8](./02-solved-numericals.md#a8)
+🎯 **More of this kind:** [M7](./02-solved-numericals.md#m7--one-root-is-known) · [M10](./02-solved-numericals.md#m10--sign) · [M11](./02-solved-numericals.md#m11--ones-and-more) · [P29](./03-practice.md#p29--with-cubes) · [P31](./03-practice.md#p31--same-letters) · [P32](./03-practice.md#p32--reciprocals) · [A8](./02-solved-numericals.md#a8--perfect-cube)
 
 ---
 
@@ -883,7 +883,7 @@ Expanding twelve cosines.
 
 </details>
 
-🎯 **More of this kind:** [A2](./02-solved-numericals.md#a2) · [A12](./02-solved-numericals.md#a12) · [P33](./03-practice.md#p33) · [P34](./03-practice.md#p34) · [A5](./02-solved-numericals.md#a5) · [A9](./02-solved-numericals.md#a9) · [P35](./03-practice.md#p35) · [P36](./03-practice.md#p36)
+🎯 **More of this kind:** [A2](./02-solved-numericals.md#a2--powers-of-roots) · [A12](./02-solved-numericals.md#a12--cosines) · [P33](./03-practice.md#p33--square) · [P34](./03-practice.md#p34--sines) · [A5](./02-solved-numericals.md#a5--omega) · [A9](./02-solved-numericals.md#a9--skew) · [P35](./03-practice.md#p35--order-four) · [P36](./03-practice.md#p36--cube-roots)
 
 ---
 
@@ -953,7 +953,7 @@ Differentiating all elements at once: gives $1$, not $2x$.
 
 </details>
 
-🎯 **More of this kind:** [M8](./02-solved-numericals.md#m8) · [M12](./02-solved-numericals.md#m12) · [M15](./02-solved-numericals.md#m15) · [P30](./03-practice.md#p30) · [A1](./02-solved-numericals.md#a1) · [A4](./02-solved-numericals.md#a4) · [A7](./02-solved-numericals.md#a7) · [A15](./02-solved-numericals.md#a15) · [P37](./03-practice.md#p37) · [P38](./03-practice.md#p38) · [P39](./03-practice.md#p39) · [P43](./03-practice.md#p43)
+🎯 **More of this kind:** [M8](./02-solved-numericals.md#m8--between) · [M12](./02-solved-numericals.md#m12--geometric) · [M15](./02-solved-numericals.md#m15--sum-of-determinants) · [P30](./03-practice.md#p30--maximum) · [A1](./02-solved-numericals.md#a1--limit) · [A4](./02-solved-numericals.md#a4--largest) · [A7](./02-solved-numericals.md#a7--third-derivative) · [A15](./02-solved-numericals.md#a15--true) · [P37](./03-practice.md#p37--slope-of-a-determinant) · [P38](./03-practice.md#p38--integral) · [P39](./03-practice.md#p39--factor) · [P43](./03-practice.md#p43--whole-numbers)
 
 ---
 

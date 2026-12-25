@@ -429,7 +429,7 @@ Tartaric acid: $n=2$: $2+1=3$.
 > **Meso** = has chiral carbons, but also a mirror plane inside. It does not turn polarised light.
 
 > [!NOTE]
-> A chiral molecule can also exist without a chiral carbon: allenes with two different groups at each end ([P31](./03-practice.md#p31)).
+> A chiral molecule can also exist without a chiral carbon: allenes with two different groups at each end ([P31](./03-practice.md#p31--chiral-without-a-chiral-carbon)).
 
 </details>
 
@@ -440,18 +440,18 @@ Tartaric acid: $n=2$: $2+1=3$.
 
 | Idea | Start here | Then this | Go deeper |
 |---|---|---|---|
-| Degree of unsaturation | [B2](./02-solved-numericals.md#b2) | [P1](./03-practice.md#p1) | [P44](./03-practice.md#p44) |
-| Names | [B3](./02-solved-numericals.md#b3), [B4](./02-solved-numericals.md#b4) | [M1](./02-solved-numericals.md#m1), [M2](./02-solved-numericals.md#m2), [M3](./02-solved-numericals.md#m3) | [A13](./02-solved-numericals.md#a13) |
-| Counting isomers | [B6](./02-solved-numericals.md#b6), [P7](./03-practice.md#p7) | [M4](./02-solved-numericals.md#m4), [M5](./02-solved-numericals.md#m5) | [A3](./02-solved-numericals.md#a3), [P32](./03-practice.md#p32) |
-| Stereoisomers | [B7](./02-solved-numericals.md#b7) | [P28](./03-practice.md#p28) | [A2](./02-solved-numericals.md#a2), [P45](./03-practice.md#p45) |
-| Intermediates | [B9](./02-solved-numericals.md#b9), [B10](./02-solved-numericals.md#b10) | [M12](./02-solved-numericals.md#m12) | [A6](./02-solved-numericals.md#a6), [A14](./02-solved-numericals.md#a14) |
-| Hyperconjugation | [P13](./03-practice.md#p13) | [M6](./02-solved-numericals.md#m6) | [A1](./02-solved-numericals.md#a1), [A10](./02-solved-numericals.md#a10) |
-| Resonance | [M11](./02-solved-numericals.md#m11) | [P27](./03-practice.md#p27) | [A15](./02-solved-numericals.md#a15), [P41](./03-practice.md#p41) |
-| Aromaticity | [B13](./02-solved-numericals.md#b13) | [P36](./03-practice.md#p36) | [A4](./02-solved-numericals.md#a4), [A5](./02-solved-numericals.md#a5) |
-| Acids | [B12](./02-solved-numericals.md#b12) | [M7](./02-solved-numericals.md#m7), [M8](./02-solved-numericals.md#m8), [M9](./02-solved-numericals.md#m9) | [A7](./02-solved-numericals.md#a7), [P42](./03-practice.md#p42) |
-| Bases | [M10](./02-solved-numericals.md#m10) | [P26](./03-practice.md#p26) | [A8](./02-solved-numericals.md#a8), [P37](./03-practice.md#p37) |
-| Purification | [B14](./02-solved-numericals.md#b14) | [P14](./03-practice.md#p14) | [A11](./02-solved-numericals.md#a11) |
-| Analysis | [B15](./02-solved-numericals.md#b15) | [M13](./02-solved-numericals.md#m13), [M14](./02-solved-numericals.md#m14), [M15](./02-solved-numericals.md#m15) | [A9](./02-solved-numericals.md#a9), [A12](./02-solved-numericals.md#a12) |
+| Degree of unsaturation | [B2](./02-solved-numericals.md#b2--how-many-rings-and-double-bonds) | [P1](./03-practice.md#p1--unsaturation) | [P44](./03-practice.md#p44--a-football-in-space) |
+| Names | [B3](./02-solved-numericals.md#b3--a-simple-name), [B4](./02-solved-numericals.md#b4--names-with-a-functional-group) | [M1](./02-solved-numericals.md#m1--two-groups-in-one-molecule), [M2](./02-solved-numericals.md#m2--which-branch-gets-the-lower-number), [M3](./02-solved-numericals.md#m3--double-and-triple-bond) | [A13](./02-solved-numericals.md#a13--three-harder-names) |
+| Counting isomers | [B6](./02-solved-numericals.md#b6--what-kind-of-isomers), [P7](./03-practice.md#p7--pentanes) | [M4](./02-solved-numericals.md#m4--counting-isomers), [M5](./02-solved-numericals.md#m5--pentenes) | [A3](./02-solved-numericals.md#a3--all-isomers-of-a-formula), [P32](./03-practice.md#p32--pentanols) |
+| Stereoisomers | [B7](./02-solved-numericals.md#b7--cis-and-trans) | [P28](./03-practice.md#p28--two-double-bonds) | [A2](./02-solved-numericals.md#a2--counting-stereoisomers), [P45](./03-practice.md#p45--sugar-chain) |
+| Intermediates | [B9](./02-solved-numericals.md#b9--two-ways-to-break-a-bond), [B10](./02-solved-numericals.md#b10--stable-cations) | [M12](./02-solved-numericals.md#m12--four-cations) | [A6](./02-solved-numericals.md#a6--matching-intermediates), [A14](./02-solved-numericals.md#a14--negative-carbon) |
+| Hyperconjugation | [P13](./03-practice.md#p13--radicals) | [M6](./02-solved-numericals.md#m6--counting-hydrogens) | [A1](./02-solved-numericals.md#a1--a-cation-that-cannot-wait), [A10](./02-solved-numericals.md#a10--heat-of-hydrogenation) |
+| Resonance | [M11](./02-solved-numericals.md#m11--which-structure-counts-most) | [P27](./03-practice.md#p27--nitrobenzene) | [A15](./02-solved-numericals.md#a15--where-is-the-charge), [P41](./03-practice.md#p41--conjugated-diene) |
+| Aromaticity | [B13](./02-solved-numericals.md#b13--aromatic-or-not) | [P36](./03-practice.md#p36--lone-pair-in-or-out) | [A4](./02-solved-numericals.md#a4--hückels-rule), [A5](./02-solved-numericals.md#a5--an-unusually-acidic-hydrocarbon) |
+| Acids | [B12](./02-solved-numericals.md#b12--the-stronger-acid) | [M7](./02-solved-numericals.md#m7--three-acids), [M8](./02-solved-numericals.md#m8--distance-matters), [M9](./02-solved-numericals.md#m9--substituted-phenols) | [A7](./02-solved-numericals.md#a7--same-group-different-place), [P42](./03-practice.md#p42--two-dicarboxylic-acids) |
+| Bases | [M10](./02-solved-numericals.md#m10--which-nitrogen-gives-its-pair) | [P26](./03-practice.md#p26--substituted-anilines) | [A8](./02-solved-numericals.md#a8--amines-in-water), [P37](./03-practice.md#p37--two-nitrogen-rings) |
+| Purification | [B14](./02-solved-numericals.md#b14--choosing-a-method) | [P14](./03-practice.md#p14--choose-the-distillation) | [A11](./02-solved-numericals.md#a11--travelling-with-steam) |
+| Analysis | [B15](./02-solved-numericals.md#b15--burning-a-sample) | [M13](./02-solved-numericals.md#m13--nitrogen-by-dumas), [M14](./02-solved-numericals.md#m14--nitrogen-by-kjeldahl), [M15](./02-solved-numericals.md#m15--bromine-by-carius) | [A9](./02-solved-numericals.md#a9--from-burning-to-structure), [A12](./02-solved-numericals.md#a12--the-blue-colour) |
 
 ---
 

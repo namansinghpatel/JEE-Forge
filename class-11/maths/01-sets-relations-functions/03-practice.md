@@ -800,7 +800,7 @@ Count the ways to form groups.
 ---
 
 <a id="p33"></a>
-### P33 · A base with $x$
+### P33 · A base with x
 
 ![P33 A base with $x$](./assets/cards/p33.webp)
 
@@ -1119,7 +1119,7 @@ Discriminant: $y^2+y-20\le0$.
 | | | | | |
 
 > [!TIP]
-> Any problem you got wrong, copy into **[⭐ JEE Questions by Me](./02-solved-numericals.md#jee-questions-by-me)**
+> Any problem you got wrong, copy into **[⭐ JEE Questions by Me](./02-solved-numericals.md#-jee-questions-by-me)**
 > and I'll write out the full strategy + solution so you master that exact type.
 
 ---

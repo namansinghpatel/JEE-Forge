@@ -97,7 +97,7 @@ $A=B$: $1$. Exclusive: $0$. Correct.
 
 </details>
 
-🎯 **More of this kind:** [B1](./02-solved-numericals.md#b1) · [B2](./02-solved-numericals.md#b2) · [B3](./02-solved-numericals.md#b3) · [P1](./03-practice.md#p1) · [P2](./03-practice.md#p2) · [P16](./03-practice.md#p16) · [A14](./02-solved-numericals.md#a14)
+🎯 **More of this kind:** [B1](./02-solved-numericals.md#b1--both-ways) · [B2](./02-solved-numericals.md#b2--two-children) · [B3](./02-solved-numericals.md#b3--red-and-black-die) · [P1](./03-practice.md#p1--smaller-world) · [P2](./03-practice.md#p2--rest) · [P16](./03-practice.md#p16--sum-and-one) · [A14](./02-solved-numericals.md#a14--three-numbers)
 
 ---
 
@@ -170,7 +170,7 @@ Adding along a way.
 
 </details>
 
-🎯 **More of this kind:** [B4](./02-solved-numericals.md#b4) · [B8](./02-solved-numericals.md#b8) · [P3](./03-practice.md#p3) · [P6](./03-practice.md#p6) · [P17](./03-practice.md#p17) · [P20](./03-practice.md#p20) · [M9](./02-solved-numericals.md#m9)
+🎯 **More of this kind:** [B4](./02-solved-numericals.md#b4--cards) · [B8](./02-solved-numericals.md#b8--two-bags) · [P3](./03-practice.md#p3--two-reds) · [P6](./03-practice.md#p6--two-ways) · [P17](./03-practice.md#p17--good-pack) · [P20](./03-practice.md#p20--two-boxes) · [M9](./02-solved-numericals.md#m9--two-more)
 
 ---
 
@@ -240,7 +240,7 @@ Exclusive = independent. If $A$ makes $B$ impossible, it tells **a lot** about $
 
 </details>
 
-🎯 **More of this kind:** [B5](./02-solved-numericals.md#b5) · [B6](./02-solved-numericals.md#b6) · [B7](./02-solved-numericals.md#b7) · [P4](./03-practice.md#p4) · [P5](./03-practice.md#p5) · [P18](./03-practice.md#p18) · [P19](./03-practice.md#p19) · [M8](./02-solved-numericals.md#m8) · [M13](./02-solved-numericals.md#m13) · [M14](./02-solved-numericals.md#m14) · [A1](./02-solved-numericals.md#a1) · [A13](./02-solved-numericals.md#a13)
+🎯 **More of this kind:** [B5](./02-solved-numericals.md#b5--one-die) · [B6](./02-solved-numericals.md#b6--find-p) · [B7](./02-solved-numericals.md#b7--two-try) · [P4](./03-practice.md#p4--independent) · [P5](./03-practice.md#p5--neither) · [P18](./03-practice.md#p18--both) · [P19](./03-practice.md#p19--three-shots) · [M8](./02-solved-numericals.md#m8--two-unknowns) · [M13](./02-solved-numericals.md#m13--three-independent) · [M14](./02-solved-numericals.md#m14--pairs-only) · [A1](./02-solved-numericals.md#a1--four-solvers) · [A13](./02-solved-numericals.md#a13--true)
 
 ---
 
@@ -313,7 +313,7 @@ Test $90\%$ right, so $90\%$ sick. For a rare disease most alarms are false.
 
 </details>
 
-🎯 **More of this kind:** [B9](./02-solved-numericals.md#b9) · [P7](./03-practice.md#p7) · [P8](./03-practice.md#p8) · [P21](./03-practice.md#p21) · [P22](./03-practice.md#p22) · [P23](./03-practice.md#p23) · [M1](./02-solved-numericals.md#m1) · [M2](./02-solved-numericals.md#m2) · [M3](./02-solved-numericals.md#m3)
+🎯 **More of this kind:** [B9](./02-solved-numericals.md#b9--three-machines) · [P7](./03-practice.md#p7--back) · [P8](./03-practice.md#p8--which-factory) · [P21](./03-practice.md#p21--three-coins-in-a-box) · [P22](./03-practice.md#p22--drivers) · [P23](./03-practice.md#p23--know-or-guess) · [M1](./02-solved-numericals.md#m1--rare-disease) · [M2](./02-solved-numericals.md#m2--the-truth) · [M3](./02-solved-numericals.md#m3--lost-card)
 
 ---
 
@@ -385,7 +385,7 @@ Eleven sums, so $\frac1{11}$ each.
 
 </details>
 
-🎯 **More of this kind:** [B10](./02-solved-numericals.md#b10) · [B11](./02-solved-numericals.md#b11) · [P9](./03-practice.md#p9) · [P24](./03-practice.md#p24)
+🎯 **More of this kind:** [B10](./02-solved-numericals.md#b10--find-k) · [B11](./02-solved-numericals.md#b11--three-coins) · [P9](./03-practice.md#p9--missing-value) · [P24](./03-practice.md#p24--difference)
 
 ---
 
@@ -458,7 +458,7 @@ The mean must be a possible value: $3.5$ is on no die. And: "$E(X+Y)$ needs inde
 
 </details>
 
-🎯 **More of this kind:** [P10](./03-practice.md#p10) · [P11](./03-practice.md#p11) · [P25](./03-practice.md#p25) · [M7](./02-solved-numericals.md#m7)
+🎯 **More of this kind:** [P10](./03-practice.md#p10--fair-game) · [P11](./03-practice.md#p11--shift) · [P25](./03-practice.md#p25--two-balls) · [M7](./02-solved-numericals.md#m7--the-larger-one)
 
 ---
 
@@ -527,7 +527,7 @@ $\sigma$ of one die $0.96$ (coaching notes): $\sqrt{2.917}=1.71$.
 
 </details>
 
-🎯 **More of this kind:** [B12](./02-solved-numericals.md#b12) · [P12](./03-practice.md#p12) · [P26](./03-practice.md#p26) · [P27](./03-practice.md#p27) · [M12](./02-solved-numericals.md#m12)
+🎯 **More of this kind:** [B12](./02-solved-numericals.md#b12--one-die-again) · [P12](./03-practice.md#p12--stretch) · [P26](./03-practice.md#p26--two-values) · [P27](./03-practice.md#p27--two-dice) · [M12](./02-solved-numericals.md#m12--squares)
 
 ---
 
@@ -601,7 +601,7 @@ One question, four options: $\frac14$. Not $\frac{27}{64}$ (coaching notes): tha
 
 </details>
 
-🎯 **More of this kind:** [B13](./02-solved-numericals.md#b13) · [B14](./02-solved-numericals.md#b14) · [B15](./02-solved-numericals.md#b15) · [P13](./03-practice.md#p13) · [P14](./03-practice.md#p14) · [P15](./03-practice.md#p15) · [P28](./03-practice.md#p28) · [P29](./03-practice.md#p29) · [P30](./03-practice.md#p30) · [M4](./02-solved-numericals.md#m4) · [M6](./02-solved-numericals.md#m6) · [M10](./02-solved-numericals.md#m10) · [M11](./02-solved-numericals.md#m11) · [M15](./02-solved-numericals.md#m15)
+🎯 **More of this kind:** [B13](./02-solved-numericals.md#b13--six-throws) · [B14](./02-solved-numericals.md#b14--back-to-n-and-p) · [B15](./02-solved-numericals.md#b15--at-least-one-six) · [P13](./03-practice.md#p13--three-heads) · [P14](./03-practice.md#p14--mean-and-spread) · [P15](./03-practice.md#p15--one-question) · [P28](./03-practice.md#p28--equal-neighbours) · [P29](./03-practice.md#p29--possible) · [P30](./03-practice.md#p30--odd-number) · [M4](./02-solved-numericals.md#m4--how-often) · [M6](./02-solved-numericals.md#m6--hits) · [M10](./02-solved-numericals.md#m10--most-likely) · [M11](./02-solved-numericals.md#m11--bulbs) · [M15](./02-solved-numericals.md#m15--given-one-head)
 
 ---
 
@@ -674,7 +674,7 @@ Coin: $\frac1{1+\frac12}=\frac23$. $\frac12+\frac18+\frac1{32}\ldots=\frac23$. C
 
 </details>
 
-🎯 **More of this kind:** [M5](./02-solved-numericals.md#m5) · [A12](./02-solved-numericals.md#a12) · [P31](./03-practice.md#p31) · [P32](./03-practice.md#p32)
+🎯 **More of this kind:** [M5](./02-solved-numericals.md#m5--in-turn) · [A12](./02-solved-numericals.md#a12--six-before-seven) · [P31](./03-practice.md#p31--three-players) · [P32](./03-practice.md#p32--second-one)
 
 ---
 
@@ -744,7 +744,7 @@ Trying to write down all ways.
 
 </details>
 
-🎯 **More of this kind:** [A3](./02-solved-numericals.md#a3) · [A4](./02-solved-numericals.md#a4) · [A11](./02-solved-numericals.md#a11) · [P33](./03-practice.md#p33) · [P34](./03-practice.md#p34)
+🎯 **More of this kind:** [A3](./02-solved-numericals.md#a3--three-friends) · [A4](./02-solved-numericals.md#a4--no-two-heads) · [A11](./02-solved-numericals.md#a11--waiting-for-a-pattern) · [P33](./03-practice.md#p33--long-run) · [P34](./03-practice.md#p34--weather)
 
 ---
 
@@ -813,7 +813,7 @@ Starting each time with $50:50$.
 
 </details>
 
-🎯 **More of this kind:** [A2](./02-solved-numericals.md#a2) · [A8](./02-solved-numericals.md#a8) · [A15](./02-solved-numericals.md#a15) · [P35](./03-practice.md#p35) · [P36](./03-practice.md#p36)
+🎯 **More of this kind:** [A2](./02-solved-numericals.md#a2--two-urns) · [A8](./02-solved-numericals.md#a8--which-bag) · [A15](./02-solved-numericals.md#a15--which-coin) · [P35](./03-practice.md#p35--twice-positive) · [P36](./03-practice.md#p36--two-witnesses)
 
 ---
 
@@ -886,7 +886,7 @@ $15$ of $60$ minutes, so $\frac14$.
 
 </details>
 
-🎯 **More of this kind:** [A5](./02-solved-numericals.md#a5) · [A6](./02-solved-numericals.md#a6) · [P37](./03-practice.md#p37) · [P38](./03-practice.md#p38) · [P39](./03-practice.md#p39)
+🎯 **More of this kind:** [A5](./02-solved-numericals.md#a5--meeting) · [A6](./02-solved-numericals.md#a6--broken-stick) · [P37](./03-practice.md#p37--point-in-a-circle) · [P38](./03-practice.md#p38--sum-below) · [P39](./03-practice.md#p39--real-roots)
 
 ---
 
@@ -955,7 +955,7 @@ First finding the whole distribution.
 
 </details>
 
-🎯 **More of this kind:** [A7](./02-solved-numericals.md#a7) · [A9](./02-solved-numericals.md#a9) · [A10](./02-solved-numericals.md#a10) · [P40](./03-practice.md#p40) · [P41](./03-practice.md#p41) · [P42](./03-practice.md#p42) · [P43](./03-practice.md#p43) · [P44](./03-practice.md#p44) · [P45](./03-practice.md#p45)
+🎯 **More of this kind:** [A7](./02-solved-numericals.md#a7--wrong-envelopes) · [A9](./02-solved-numericals.md#a9--two-matches) · [A10](./02-solved-numericals.md#a10--different-faces) · [P40](./03-practice.md#p40--three-hats) · [P41](./03-practice.md#p41--two-aces) · [P42](./03-practice.md#p42--same-birthday) · [P43](./03-practice.md#p43--waiting) · [P44](./03-practice.md#p44--right-hats) · [P45](./03-practice.md#p45--runs)
 
 ---
 

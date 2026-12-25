@@ -108,7 +108,7 @@ Different signs: $\mathbf{k\lt4}$ or $\mathbf{k\gt9}$: **hyperbola**.
 
 </details>
 
-🎯 **More of this kind:** [B10](./02-solved-numericals.md#b10) · [P34](./03-practice.md#p34) · [P35](./03-practice.md#p35) · [A9](./02-solved-numericals.md#a9)
+🎯 **More of this kind:** [B10](./02-solved-numericals.md#b10--which-conic) · [P34](./03-practice.md#p34--which-are-true) · [P35](./03-practice.md#p35--matching-foci) · [A9](./02-solved-numericals.md#a9--matching-equations)
 
 ---
 
@@ -181,7 +181,7 @@ $\mathbf{(x-1)^2+(y-1)^2=1}$ and $\mathbf{(x-5)^2+(y-5)^2=25}$.
 
 </details>
 
-🎯 **More of this kind:** [B1](./02-solved-numericals.md#b1) · [B2](./02-solved-numericals.md#b2) · [B3](./02-solved-numericals.md#b3) · [B4](./02-solved-numericals.md#b4) · [M1](./02-solved-numericals.md#m1) · [M13](./02-solved-numericals.md#m13) · [P1](./03-practice.md#p1) · [P2](./03-practice.md#p2) · [P3](./03-practice.md#p3) · [P4](./03-practice.md#p4) · [P30](./03-practice.md#p30)
+🎯 **More of this kind:** [B1](./02-solved-numericals.md#b1--centre-and-radius) · [B2](./02-solved-numericals.md#b2--circle-from-centre) · [B3](./02-solved-numericals.md#b3--diameter-given) · [B4](./02-solved-numericals.md#b4--inside-or-outside) · [M1](./02-solved-numericals.md#m1--circle-through-three-points) · [M13](./02-solved-numericals.md#m13--circle-touching-the-axes) · [P1](./03-practice.md#p1--read-off) · [P2](./03-practice.md#p2--is-it-a-circle) · [P3](./03-practice.md#p3--touching-an-axis) · [P4](./03-practice.md#p4--same-centre) · [P30](./03-practice.md#p30--circle-and-origin)
 
 ---
 
@@ -258,7 +258,7 @@ $\mathbf{4x-3y=25}$, $\mathbf{3x+4y=25}$. Length $\sqrt{49+1-25}=\mathbf5$.
 
 </details>
 
-🎯 **More of this kind:** [B11](./02-solved-numericals.md#b11) · [B12](./02-solved-numericals.md#b12) · [B15](./02-solved-numericals.md#b15) · [M2](./02-solved-numericals.md#m2) · [M3](./02-solved-numericals.md#m3) · [P16](./03-practice.md#p16) · [P17](./03-practice.md#p17) · [P19](./03-practice.md#p19) · [P31](./03-practice.md#p31) · [A1](./02-solved-numericals.md#a1)
+🎯 **More of this kind:** [B11](./02-solved-numericals.md#b11--tangent-at-a-point) · [B12](./02-solved-numericals.md#b12--does-the-line-touch) · [B15](./02-solved-numericals.md#b15--length-of-the-tangent) · [M2](./02-solved-numericals.md#m2--chord-length) · [M3](./02-solved-numericals.md#m3--tangents-from-a-point) · [P16](./03-practice.md#p16--tangent-circle) · [P17](./03-practice.md#p17--tangent-length) · [P19](./03-practice.md#p19--line-and-circle) · [P31](./03-practice.md#p31--greatest-distance) · [A1](./02-solved-numericals.md#a1--circle-and-its-tangents)
 
 ---
 
@@ -342,7 +342,7 @@ $10\sqrt r=12$: $r=\mathbf{1.44}$.
 
 </details>
 
-🎯 **More of this kind:** [M4](./02-solved-numericals.md#m4) · [P18](./03-practice.md#p18) · [P32](./03-practice.md#p32)
+🎯 **More of this kind:** [M4](./02-solved-numericals.md#m4--two-circles) · [P18](./03-practice.md#p18--position-of-circles) · [P32](./03-practice.md#p32--common-tangent-length)
 
 ---
 
@@ -420,7 +420,7 @@ $20^2=100y$: $y=4$. Above the road: $\mathbf9$ **m**.
 
 </details>
 
-🎯 **More of this kind:** [B5](./02-solved-numericals.md#b5) · [B6](./02-solved-numericals.md#b6) · [B13](./02-solved-numericals.md#b13) · [M5](./02-solved-numericals.md#m5) · [P5](./03-practice.md#p5) · [P6](./03-practice.md#p6) · [P7](./03-practice.md#p7) · [P20](./03-practice.md#p20) · [P21](./03-practice.md#p21) · [P29](./03-practice.md#p29) · [P44](./03-practice.md#p44)
+🎯 **More of this kind:** [B5](./02-solved-numericals.md#b5--parabola-parts) · [B6](./02-solved-numericals.md#b6--parabola-from-the-focus) · [B13](./02-solved-numericals.md#b13--point-on-the-parabola) · [M5](./02-solved-numericals.md#m5--moved-parabola) · [P5](./03-practice.md#p5--focus-of-a-parabola) · [P6](./03-practice.md#p6--opens-to-the-left) · [P7](./03-practice.md#p7--latus-rectum) · [P20](./03-practice.md#p20--moved-parabola) · [P21](./03-practice.md#p21--double-the-ordinate) · [P29](./03-practice.md#p29--bridge) · [P44](./03-practice.md#p44--equilateral-in-a-parabola)
 
 ---
 
@@ -493,7 +493,7 @@ Feet $(t^2,2t)$: $\mathbf{(0,0)}$, $\mathbf{(3,\pm2\sqrt3)}$. (Only for $h\gt2a=
 
 </details>
 
-🎯 **More of this kind:** [M6](./02-solved-numericals.md#m6) · [P15](./03-practice.md#p15) · [A3](./02-solved-numericals.md#a3) · [A5](./02-solved-numericals.md#a5)
+🎯 **More of this kind:** [M6](./02-solved-numericals.md#m6--tangent-with-a-given-slope) · [P15](./03-practice.md#p15--tangent) · [A3](./02-solved-numericals.md#a3--least-distance-to-a-parabola) · [A5](./02-solved-numericals.md#a5--normals-from-a-point)
 
 ---
 
@@ -571,7 +571,7 @@ $b^2=(a-c)(a+c)=15.75$: $b=\mathbf{3.97}$: a very thin ellipse.
 
 </details>
 
-🎯 **More of this kind:** [B7](./02-solved-numericals.md#b7) · [B8](./02-solved-numericals.md#b8) · [B14](./02-solved-numericals.md#b14) · [M8](./02-solved-numericals.md#m8) · [M15](./02-solved-numericals.md#m15) · [P8](./03-practice.md#p8) · [P9](./03-practice.md#p9) · [P10](./03-practice.md#p10) · [P22](./03-practice.md#p22) · [P23](./03-practice.md#p23) · [P28](./03-practice.md#p28) · [P45](./03-practice.md#p45)
+🎯 **More of this kind:** [B7](./02-solved-numericals.md#b7--ellipse-parts) · [B8](./02-solved-numericals.md#b8--sum-of-distances) · [B14](./02-solved-numericals.md#b14--ellipse-from-data) · [M8](./02-solved-numericals.md#m8--upright-ellipse) · [M15](./02-solved-numericals.md#m15--eccentricity-from-the-latus-rectum) · [P8](./03-practice.md#p8--axes-of-an-ellipse) · [P9](./03-practice.md#p9--eccentricity) · [P10](./03-practice.md#p10--ellipse-from-vertices) · [P22](./03-practice.md#p22--moved-ellipse) · [P23](./03-practice.md#p23--ellipse-through-two-points) · [P28](./03-practice.md#p28--focal-distance) · [P45](./03-practice.md#p45--halleys-comet)
 
 ---
 
@@ -648,7 +648,7 @@ Area $\frac{6}{\sin\theta\cos\theta}=\frac{12}{\sin2\theta}\ge\mathbf{12}$ (that
 
 </details>
 
-🎯 **More of this kind:** [M9](./02-solved-numericals.md#m9) · [M12](./02-solved-numericals.md#m12) · [A6](./02-solved-numericals.md#a6) · [P24](./03-practice.md#p24) · [P37](./03-practice.md#p37) · [P40](./03-practice.md#p40) · [P43](./03-practice.md#p43)
+🎯 **More of this kind:** [M9](./02-solved-numericals.md#m9--tangent-to-an-ellipse) · [M12](./02-solved-numericals.md#m12--director-circle) · [A6](./02-solved-numericals.md#a6--rectangle-in-an-ellipse) · [P24](./03-practice.md#p24--tangent-slope) · [P37](./03-practice.md#p37--perpendicular-tangents) · [P40](./03-practice.md#p40--product-of-perpendiculars) · [P43](./03-practice.md#p43--normal-of-an-ellipse)
 
 ---
 
@@ -725,7 +725,7 @@ $\tan60^\circ$: $e^2=1+3$: $e=\mathbf2$.
 
 </details>
 
-🎯 **More of this kind:** [B9](./02-solved-numericals.md#b9) · [M10](./02-solved-numericals.md#m10) · [P11](./03-practice.md#p11) · [P12](./03-practice.md#p12) · [P13](./03-practice.md#p13) · [P14](./03-practice.md#p14) · [P26](./03-practice.md#p26) · [P42](./03-practice.md#p42) · [A7](./02-solved-numericals.md#a7) · [A14](./02-solved-numericals.md#a14)
+🎯 **More of this kind:** [B9](./02-solved-numericals.md#b9--hyperbola-parts) · [M10](./02-solved-numericals.md#m10--hyperbola-from-data) · [P11](./03-practice.md#p11--hyperbola-foci) · [P12](./03-practice.md#p12--upright-hyperbola) · [P13](./03-practice.md#p13--hyperbola-latus-rectum) · [P14](./03-practice.md#p14--difference-of-distances) · [P26](./03-practice.md#p26--asymptotes) · [P42](./03-practice.md#p42--same-foci) · [A7](./02-solved-numericals.md#a7--triangle-with-the-foci) · [A14](./02-solved-numericals.md#a14--hyperbola-and-foci)
 
 ---
 
@@ -800,7 +800,7 @@ $(x_1+y_1)^2=43$, $(x_1-y_1)^2=7$: $\mathbf{\left(\frac{\sqrt{43}\pm\sqrt7}2,\fr
 
 </details>
 
-🎯 **More of this kind:** [M11](./02-solved-numericals.md#m11) · [P25](./03-practice.md#p25) · [A8](./02-solved-numericals.md#a8)
+🎯 **More of this kind:** [M11](./02-solved-numericals.md#m11--tangent-to-a-hyperbola) · [P25](./03-practice.md#p25--tangent-to-a-hyperbola) · [A8](./02-solved-numericals.md#a8--rectangular-hyperbola)
 
 ---
 
@@ -871,7 +871,7 @@ $\mathbf{y^2=2a(x-a)}$: again a parabola.
 
 </details>
 
-🎯 **More of this kind:** [M14](./02-solved-numericals.md#m14) · [P39](./03-practice.md#p39) · [A12](./02-solved-numericals.md#a12) · [A15](./02-solved-numericals.md#a15)
+🎯 **More of this kind:** [M14](./02-solved-numericals.md#m14--midpoint-of-a-chord) · [P39](./03-practice.md#p39--midpoint-chord-of-a-parabola) · [A12](./02-solved-numericals.md#a12--two-points-and-a-tangent-line) · [A15](./02-solved-numericals.md#a15--midpoints-of-parallel-chords)
 
 ---
 
@@ -948,7 +948,7 @@ $\mathbf{x^2+y^2-x-y-3=0}$.
 
 </details>
 
-🎯 **More of this kind:** [A2](./02-solved-numericals.md#a2) · [A11](./02-solved-numericals.md#a11) · [P27](./03-practice.md#p27) · [P36](./03-practice.md#p36)
+🎯 **More of this kind:** [A2](./02-solved-numericals.md#a2--common-chord) · [A11](./02-solved-numericals.md#a11--circle-that-cuts-at-right-angles) · [P27](./03-practice.md#p27--radical-axis) · [P36](./03-practice.md#p36--right-angle-circle)
 
 ---
 
@@ -1023,7 +1023,7 @@ The product of the distances is always $b^2=\mathbf{16}$. Test with the tangent 
 
 </details>
 
-🎯 **More of this kind:** [M7](./02-solved-numericals.md#m7) · [P33](./03-practice.md#p33) · [P38](./03-practice.md#p38) · [P41](./03-practice.md#p41) · [A4](./02-solved-numericals.md#a4)
+🎯 **More of this kind:** [M7](./02-solved-numericals.md#m7--focal-chord) · [P33](./03-practice.md#p33--focal-chord-length) · [P38](./03-practice.md#p38--perpendicular-tangents-again) · [P41](./03-practice.md#p41--perpendicular-chord-at-the-vertex) · [A4](./02-solved-numericals.md#a4--statements-about-a-focal-chord)
 
 ---
 
@@ -1105,7 +1105,7 @@ $p=\mathbf{\frac{ab}{\sqrt{a^2+b^2}}}$: no $\alpha$ in it. All these chords touc
 
 </details>
 
-🎯 **More of this kind:** [A10](./02-solved-numericals.md#a10) · [A13](./02-solved-numericals.md#a13) · [M3](./02-solved-numericals.md#m3) · [P31](./03-practice.md#p31)
+🎯 **More of this kind:** [A10](./02-solved-numericals.md#a10--right-angle-at-the-centre) · [A13](./02-solved-numericals.md#a13--common-tangent) · [M3](./02-solved-numericals.md#m3--tangents-from-a-point) · [P31](./03-practice.md#p31--greatest-distance)
 
 ---
 

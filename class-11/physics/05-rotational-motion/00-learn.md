@@ -104,7 +104,7 @@ Average: $x=y=\dfrac{\frac12+\frac32+\frac12}3a=\mathbf{\dfrac{5a}6}$. The same 
 
 </details>
 
-🎯 **More of this kind:** [B1](./02-solved-numericals.md#b1) · [B2](./02-solved-numericals.md#b2) · [M1](./02-solved-numericals.md#m1) · [P18](./03-practice.md#p18)
+🎯 **More of this kind:** [B1](./02-solved-numericals.md#b1--two-masses-on-a-line) · [B2](./02-solved-numericals.md#b2--three-masses-on-a-triangle) · [M1](./02-solved-numericals.md#m1--disc-with-a-hole) · [P18](./03-practice.md#p18--uneven-rod)
 
 ---
 
@@ -184,7 +184,7 @@ $\dfrac{50+x}2=100$, so $x=\mathbf{150}$ **m**.
 
 </details>
 
-🎯 **More of this kind:** [B3](./02-solved-numericals.md#b3) · [M2](./02-solved-numericals.md#m2) · [M3](./02-solved-numericals.md#m3) · [P37](./03-practice.md#p37)
+🎯 **More of this kind:** [B3](./02-solved-numericals.md#b3--velocity-of-the-centre-of-mass) · [M2](./02-solved-numericals.md#m2--walking-on-a-boat) · [M3](./02-solved-numericals.md#m3--shell-bursts-at-the-top) · [P37](./03-practice.md#p37--a-pole-falls-on-ice)
 
 ---
 
@@ -269,7 +269,7 @@ Each is $1$ m/s², at right angles: total $\mathbf{1.41}$ **m/s²**.
 
 </details>
 
-🎯 **More of this kind:** [B4](./02-solved-numericals.md#b4) · [B5](./02-solved-numericals.md#b5) · [P2](./03-practice.md#p2) · [A10](./02-solved-numericals.md#a10)
+🎯 **More of this kind:** [B4](./02-solved-numericals.md#b4--stopping-a-wheel) · [B5](./02-solved-numericals.md#b5--point-on-the-rim) · [P2](./03-practice.md#p2--an-l-of-two-rods) · [A10](./02-solved-numericals.md#a10--points-on-a-rolling-disc)
 
 ---
 
@@ -345,7 +345,7 @@ About a corner: two forces pass through it (zero), two have the arm $a$: again $
 
 </details>
 
-🎯 **More of this kind:** [B6](./02-solved-numericals.md#b6) · [B7](./02-solved-numericals.md#b7) · [P3](./03-practice.md#p3)
+🎯 **More of this kind:** [B6](./02-solved-numericals.md#b6--pushing-a-door) · [B7](./02-solved-numericals.md#b7--torque-as-a-cross-product) · [P3](./03-practice.md#p3--bomb-at-rest)
 
 ---
 
@@ -425,7 +425,7 @@ Sideways: friction $=N=\frac{Mg}2$. Up: floor $=Mg$. So $\mu\ge\mathbf{0.5}$.
 
 </details>
 
-🎯 **More of this kind:** [P11](./03-practice.md#p11) · [M13](./02-solved-numericals.md#m13) · [M15](./02-solved-numericals.md#m15) · [A9](./02-solved-numericals.md#a9) · [A14](./02-solved-numericals.md#a14)
+🎯 **More of this kind:** [P11](./03-practice.md#p11--see-saw) · [M13](./02-solved-numericals.md#m13--ladder-on-a-smooth-wall) · [M15](./02-solved-numericals.md#m15--beam-on-two-supports) · [A9](./02-solved-numericals.md#a9--slide-or-topple) · [A14](./02-solved-numericals.md#a14--ladder-that-loses-the-wall)
 
 ---
 
@@ -503,7 +503,7 @@ $r$ is the distance from the **axis**.
 
 </details>
 
-🎯 **More of this kind:** [B8](./02-solved-numericals.md#b8) · [P4](./03-practice.md#p4) · [P16](./03-practice.md#p16)
+🎯 **More of this kind:** [B8](./02-solved-numericals.md#b8--four-masses-on-a-square) · [P4](./03-practice.md#p4--speed-at-the-equator) · [P16](./03-practice.md#p16--plate-with-a-missing-quarter)
 
 ---
 
@@ -587,7 +587,7 @@ Rest: $\frac12-\frac3{32}=\frac{13}{32}$. So $I=\mathbf{\frac{13}{32}MR^2}$. "Wh
 
 </details>
 
-🎯 **More of this kind:** [B9](./02-solved-numericals.md#b9) · [B10](./02-solved-numericals.md#b10) · [P39](./03-practice.md#p39) · [A13](./02-solved-numericals.md#a13)
+🎯 **More of this kind:** [B9](./02-solved-numericals.md#b9--parallel-axis-for-a-rod) · [B10](./02-solved-numericals.md#b10--two-tangents-to-a-disc) · [P39](./03-practice.md#p39--wire-square) · [A13](./02-solved-numericals.md#a13--moment-of-inertia-with-a-hole)
 
 ---
 
@@ -669,7 +669,7 @@ Check: $T_1-T_2=6.7$ N $=\frac42\cdot3.33$. Correct.
 
 </details>
 
-🎯 **More of this kind:** [B11](./02-solved-numericals.md#b11) · [M4](./02-solved-numericals.md#m4) · [M5](./02-solved-numericals.md#m5) · [M11](./02-solved-numericals.md#m11) · [A8](./02-solved-numericals.md#a8)
+🎯 **More of this kind:** [B11](./02-solved-numericals.md#b11--torque-on-a-flywheel) · [M4](./02-solved-numericals.md#m4--block-on-a-heavy-pulley) · [M5](./02-solved-numericals.md#m5--atwood-machine-real-pulley) · [M11](./02-solved-numericals.md#m11--unwinding-cylinder) · [A8](./02-solved-numericals.md#a8--cylinder-pulled-by-a-falling-block)
 
 ---
 
@@ -744,7 +744,7 @@ With $a=5$: $v^2=2\cdot5\cdot5=50$. The same. Energy is shorter when nobody asks
 
 </details>
 
-🎯 **More of this kind:** [B12](./02-solved-numericals.md#b12) · [M7](./02-solved-numericals.md#m7) · [P5](./03-practice.md#p5)
+🎯 **More of this kind:** [B12](./02-solved-numericals.md#b12--power-of-a-motor) · [M7](./02-solved-numericals.md#m7--a-rod-swings-down) · [P5](./03-practice.md#p5--angle-as-a-function-of-time)
 
 ---
 
@@ -821,7 +821,7 @@ Top: distance $2R$, speed $2R\omega=2v$. Centre: distance $R$, speed $v$. Correc
 
 </details>
 
-🎯 **More of this kind:** [P34](./03-practice.md#p34) · [A10](./02-solved-numericals.md#a10) · [B15](./02-solved-numericals.md#b15)
+🎯 **More of this kind:** [P34](./03-practice.md#p34--pull-at-the-centre) · [A10](./02-solved-numericals.md#a10--points-on-a-rolling-disc) · [B15](./02-solved-numericals.md#b15--rolling-sphere)
 
 ---
 
@@ -905,7 +905,7 @@ On the smooth slope nothing can stop the turning. It goes on spinning and keeps 
 
 </details>
 
-🎯 **More of this kind:** [M6](./02-solved-numericals.md#m6) · [M8](./02-solved-numericals.md#m8) · [A7](./02-solved-numericals.md#a7) · [A12](./02-solved-numericals.md#a12) · [P44](./03-practice.md#p44)
+🎯 **More of this kind:** [M6](./02-solved-numericals.md#m6--rolling-down-a-slope) · [M8](./02-solved-numericals.md#m8--the-race-down-the-slope) · [A7](./02-solved-numericals.md#a7--sphere-on-a-loop) · [A12](./02-solved-numericals.md#a12--matching-the-race) · [P44](./03-practice.md#p44--rolling-off-a-globe)
 
 ---
 
@@ -986,7 +986,7 @@ Before: $1\cdot6\cdot2=12$. After: $I=\frac13\cdot3\cdot4+1\cdot4=8$. $\omega=\m
 
 </details>
 
-🎯 **More of this kind:** [B13](./02-solved-numericals.md#b13) · [B14](./02-solved-numericals.md#b14) · [M9](./02-solved-numericals.md#m9) · [M10](./02-solved-numericals.md#m10) · [A11](./02-solved-numericals.md#a11) · [A15](./02-solved-numericals.md#a15) · [P43](./03-practice.md#p43)
+🎯 **More of this kind:** [B13](./02-solved-numericals.md#b13--skater) · [B14](./02-solved-numericals.md#b14--moving-in-a-straight-line) · [M9](./02-solved-numericals.md#m9--ring-dropped-on-a-disc) · [M10](./02-solved-numericals.md#m10--walking-to-the-centre) · [A11](./02-solved-numericals.md#a11--what-is-conserved) · [A15](./02-solved-numericals.md#a15--two-discs-rub-at-their-rims) · [P43](./03-practice.md#p43--skaters-on-a-rope)
 
 ---
 
@@ -1072,7 +1072,7 @@ $L$ about it: $1\cdot8\cdot0.375=3$. $\omega=\dfrac3{0.4375}=\mathbf{6.9}$ **rad
 
 </details>
 
-🎯 **More of this kind:** [A1](./02-solved-numericals.md#a1) · [A5](./02-solved-numericals.md#a5) · [A2](./02-solved-numericals.md#a2) · [A6](./02-solved-numericals.md#a6) · [A3](./02-solved-numericals.md#a3) · [A4](./02-solved-numericals.md#a4)
+🎯 **More of this kind:** [A1](./02-solved-numericals.md#a1--hinged-rod-force-at-the-hinge) · [A5](./02-solved-numericals.md#a5--clay-on-a-hanging-rod) · [A2](./02-solved-numericals.md#a2--particle-sticks-to-a-free-rod) · [A6](./02-solved-numericals.md#a6--the-sweet-spot) · [A3](./02-solved-numericals.md#a3--pulling-a-spool) · [A4](./02-solved-numericals.md#a4--ball-with-backspin)
 
 ---
 

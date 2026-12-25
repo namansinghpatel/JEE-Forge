@@ -95,7 +95,7 @@ Intensive: $\mathbf{T}$ and $\mathbf{\frac Um}$ (amount divided by amount).
 
 </details>
 
-🎯 **More of this kind:** [B1](./02-solved-numericals.md#b1) · [B4](./02-solved-numericals.md#b4) · [B5](./02-solved-numericals.md#b5) · [P1](./03-practice.md#p1) · [P3](./03-practice.md#p3) · [P14](./03-practice.md#p14)
+🎯 **More of this kind:** [B1](./02-solved-numericals.md#b1--first-law) · [B4](./02-solved-numericals.md#b4--state-or-path) · [B5](./02-solved-numericals.md#b5--extensive-or-intensive) · [P1](./03-practice.md#p1--squeezing-a-gas) · [P3](./03-practice.md#p3--three-systems) · [P14](./03-practice.md#p14--left-alone)
 
 ---
 
@@ -164,7 +164,7 @@ Using the pressure of the gas **inside**. A gas of $10$ atm that bursts into air
 
 </details>
 
-🎯 **More of this kind:** [B2](./02-solved-numericals.md#b2) · [B3](./02-solved-numericals.md#b3) · [P2](./03-practice.md#p2)
+🎯 **More of this kind:** [B2](./02-solved-numericals.md#b2--work-of-expansion) · [B3](./02-solved-numericals.md#b3--into-empty-space) · [P2](./03-practice.md#p2--units-of-work)
 
 ---
 
@@ -239,7 +239,7 @@ One: $-\frac34RT=\mathbf{-1871}$. Two: $-\left(\frac12+\frac12\right)RT=\mathbf{
 
 </details>
 
-🎯 **More of this kind:** [M1](./02-solved-numericals.md#m1) · [M2](./02-solved-numericals.md#m2) · [P16](./03-practice.md#p16) · [P42](./03-practice.md#p42) · [A1](./02-solved-numericals.md#a1) · [A8](./02-solved-numericals.md#a8)
+🎯 **More of this kind:** [M1](./02-solved-numericals.md#m1--slow-expansion-at-constant-temperature) · [M2](./02-solved-numericals.md#m2--fast-or-slow) · [P16](./03-practice.md#p16--larger-expansion) · [P42](./03-practice.md#p42--pushing-hard) · [A1](./02-solved-numericals.md#a1--one-step-two-steps-many-steps) · [A8](./02-solved-numericals.md#a8--slow-expansion-what-is-true)
 
 ---
 
@@ -313,7 +313,7 @@ Counting liquids and solids in $\Delta n_g$, or taking $R=8.314$ with kJ. $RT$ a
 
 </details>
 
-🎯 **More of this kind:** [B7](./02-solved-numericals.md#b7) · [M4](./02-solved-numericals.md#m4) · [M13](./02-solved-numericals.md#m13) · [P6](./03-practice.md#p6) · [P15](./03-practice.md#p15) · [P17](./03-practice.md#p17) · [P30](./03-practice.md#p30)
+🎯 **More of this kind:** [B7](./02-solved-numericals.md#b7--enthalpy-and-internal-energy) · [M4](./02-solved-numericals.md#m4--from-internal-energy-to-enthalpy) · [M13](./02-solved-numericals.md#m13--energy-of-evaporation) · [P6](./03-practice.md#p6--counting-gas-moles) · [P15](./03-practice.md#p15--heating-at-constant-volume) · [P17](./03-practice.md#p17--methane-at-constant-volume) · [P30](./03-practice.md#p30--heating-at-constant-pressure)
 
 ---
 
@@ -384,7 +384,7 @@ $\mathrm{C_2H_5OH(l)+3O_2\to2CO_2+3H_2O(l)}$: $\Delta n_g=-1$: $\Delta H=\mathbf
 
 </details>
 
-🎯 **More of this kind:** [B6](./02-solved-numericals.md#b6) · [B9](./02-solved-numericals.md#b9) · [B12](./02-solved-numericals.md#b12) · [M3](./02-solved-numericals.md#m3) · [M12](./02-solved-numericals.md#m12) · [M14](./02-solved-numericals.md#m14) · [P4](./03-practice.md#p4) · [P5](./03-practice.md#p5) · [P9](./03-practice.md#p9) · [P20](./03-practice.md#p20) · [P26](./03-practice.md#p26) · [P34](./03-practice.md#p34) · [A12](./02-solved-numericals.md#a12)
+🎯 **More of this kind:** [B6](./02-solved-numericals.md#b6--warming-a-metal) · [B9](./02-solved-numericals.md#b9--heat-from-a-given-mass) · [B12](./02-solved-numericals.md#b12--neutralisation) · [M3](./02-solved-numericals.md#m3--bomb-calorimeter) · [M12](./02-solved-numericals.md#m12--mixing-hot-and-cold-water) · [M14](./02-solved-numericals.md#m14--weak-acid) · [P4](./03-practice.md#p4--cooling-salt) · [P5](./03-practice.md#p5--heating-water) · [P9](./03-practice.md#p9--spirit-lamp) · [P20](./03-practice.md#p20--hot-copper-in-water) · [P26](./03-practice.md#p26--warm-neutralisation) · [P34](./03-practice.md#p34--best-fuel-by-mass) · [A12](./02-solved-numericals.md#a12--fuel-for-a-climber)
 
 ---
 
@@ -459,7 +459,7 @@ It lies **above** its elements. This stored energy comes out in addition.
 
 </details>
 
-🎯 **More of this kind:** [B8](./02-solved-numericals.md#b8) · [B10](./02-solved-numericals.md#b10) · [M5](./02-solved-numericals.md#m5) · [M15](./02-solved-numericals.md#m15) · [P7](./03-practice.md#p7) · [P8](./03-practice.md#p8) · [P18](./03-practice.md#p18) · [P19](./03-practice.md#p19) · [P25](./03-practice.md#p25)
+🎯 **More of this kind:** [B8](./02-solved-numericals.md#b8--burning-methane) · [B10](./02-solved-numericals.md#b10--hesss-law) · [M5](./02-solved-numericals.md#m5--formation-from-combustion) · [M15](./02-solved-numericals.md#m15--thermite) · [P7](./03-practice.md#p7--zero-by-definition) · [P8](./03-practice.md#p8--reverse-and-halve) · [P18](./03-practice.md#p18--water-gas) · [P19](./03-practice.md#p19--formation-of-ethanol) · [P25](./03-practice.md#p25--diamond-into-graphite)
 
 ---
 
@@ -532,7 +532,7 @@ $\mathrm{H_2+Cl_2\to2HCl}$: $436+242-2\cdot431=-184$ kJ. Measured $-184.6$. Corr
 
 </details>
 
-🎯 **More of this kind:** [B11](./02-solved-numericals.md#b11) · [M6](./02-solved-numericals.md#m6) · [M7](./02-solved-numericals.md#m7) · [P13](./03-practice.md#p13) · [P23](./03-practice.md#p23) · [P45](./03-practice.md#p45)
+🎯 **More of this kind:** [B11](./02-solved-numericals.md#b11--bond-enthalpies) · [M6](./02-solved-numericals.md#m6--adding-hydrogen-to-ethene) · [M7](./02-solved-numericals.md#m7--average-ch-bond) · [P13](./03-practice.md#p13--ammonia-from-bonds) · [P23](./03-practice.md#p23--the-oh-bond) · [P45](./03-practice.md#p45--the-cc-bond-in-ethane)
 
 ---
 
@@ -605,7 +605,7 @@ $\mathbf{151}$ **kJ/mol** lower than drawn.
 
 </details>
 
-🎯 **More of this kind:** [A5](./02-solved-numericals.md#a5) · [A6](./02-solved-numericals.md#a6) · [A10](./02-solved-numericals.md#a10) · [A14](./02-solved-numericals.md#a14) · [P31](./03-practice.md#p31) · [P35](./03-practice.md#p35)
+🎯 **More of this kind:** [A5](./02-solved-numericals.md#a5--bornhaber-cycle) · [A6](./02-solved-numericals.md#a6--resonance-energy-of-benzene) · [A10](./02-solved-numericals.md#a10--reaction-enthalpy-when-it-is-hot) · [A14](./02-solved-numericals.md#a14--water-in-a-crystal) · [P31](./03-practice.md#p31--two-electrons-for-oxygen) · [P35](./03-practice.md#p35--dissolving-common-salt)
 
 ---
 
@@ -680,7 +680,7 @@ Reverse: $-0.83$: forbidden.
 
 </details>
 
-🎯 **More of this kind:** [B13](./02-solved-numericals.md#b13) · [B15](./02-solved-numericals.md#b15) · [M8](./02-solved-numericals.md#m8) · [P10](./03-practice.md#p10) · [P12](./03-practice.md#p12) · [P24](./03-practice.md#p24) · [P44](./03-practice.md#p44)
+🎯 **More of this kind:** [B13](./02-solved-numericals.md#b13--entropy-of-melting) · [B15](./02-solved-numericals.md#b15--sign-of-the-entropy-change) · [M8](./02-solved-numericals.md#m8--from-ice-to-steam) · [P10](./03-practice.md#p10--more-entropy) · [P12](./03-practice.md#p12--boiling-benzene) · [P24](./03-practice.md#p24--entropy-of-a-reaction) · [P44](./03-practice.md#p44--heat-flows-down)
 
 ---
 
@@ -757,7 +757,7 @@ $\frac{55\thinspace000}{150}=\mathbf{367}$ **K**.
 
 </details>
 
-🎯 **More of this kind:** [B14](./02-solved-numericals.md#b14) · [M9](./02-solved-numericals.md#m9) · [M10](./02-solved-numericals.md#m10) · [P11](./03-practice.md#p11) · [P21](./03-practice.md#p21) · [P27](./03-practice.md#p27) · [P28](./03-practice.md#p28) · [P29](./03-practice.md#p29) · [P37](./03-practice.md#p37) · [P40](./03-practice.md#p40)
+🎯 **More of this kind:** [B14](./02-solved-numericals.md#b14--gibbs-energy-of-ammonia) · [M9](./02-solved-numericals.md#m9--when-does-limestone-break-up) · [M10](./02-solved-numericals.md#m10--boiling-water) · [P11](./03-practice.md#p11--always-spontaneous) · [P21](./03-practice.md#p21--change-over-temperature) · [P27](./03-practice.md#p27--too-hot) · [P28](./03-practice.md#p28--limestone-at-1000-k) · [P29](./03-practice.md#p29--boiling-point-of-mercury) · [P37](./03-practice.md#p37--matching-signs) · [P40](./03-practice.md#p40--hydrogen-on-the-sun)
 
 ---
 
@@ -830,7 +830,7 @@ $K=1$: $\Delta G^\circ=0$: valley in the middle. $Q\lt K$: $\Delta G\lt0$: forwa
 
 </details>
 
-🎯 **More of this kind:** [M11](./02-solved-numericals.md#m11) · [P22](./03-practice.md#p22) · [P41](./03-practice.md#p41) · [P43](./03-practice.md#p43) · [A11](./02-solved-numericals.md#a11)
+🎯 **More of this kind:** [M11](./02-solved-numericals.md#m11--from-gibbs-energy-to-k) · [P22](./03-practice.md#p22--from-k-to-gibbs-energy) · [P41](./03-practice.md#p41--coupled-reactions-in-the-body) · [P43](./03-practice.md#p43--equilibrium-at-another-temperature) · [A11](./02-solved-numericals.md#a11--brown-gas)
 
 ---
 
@@ -902,7 +902,7 @@ $1.5T_2-450=-T_2+37.5$: $T_2=\mathbf{195}$ **K**.
 
 </details>
 
-🎯 **More of this kind:** [A2](./02-solved-numericals.md#a2) · [A3](./02-solved-numericals.md#a3) · [A4](./02-solved-numericals.md#a4) · [A9](./02-solved-numericals.md#a9) · [A15](./02-solved-numericals.md#a15) · [P32](./03-practice.md#p32) · [P33](./03-practice.md#p33) · [P36](./03-practice.md#p36)
+🎯 **More of this kind:** [A2](./02-solved-numericals.md#a2--round-trip-on-a-pv-diagram) · [A3](./02-solved-numericals.md#a3--slow-expansion-without-heat) · [A4](./02-solved-numericals.md#a4--fast-expansion-without-heat) · [A9](./02-solved-numericals.md#a9--matching-four-processes) · [A15](./02-solved-numericals.md#a15--a-straight-line-on-the-diagram) · [P32](./03-practice.md#p32--fire-by-pressure) · [P33](./03-practice.md#p33--triangle-on-the-diagram) · [P36](./03-practice.md#p36--adiabatic-statements)
 
 ---
 
@@ -971,7 +971,7 @@ Slow without heat: $TV^{\gamma-1}=$ const. put in gives $0$. Correct.
 
 </details>
 
-🎯 **More of this kind:** [A7](./02-solved-numericals.md#a7) · [A13](./02-solved-numericals.md#a13) · [P38](./03-practice.md#p38) · [P39](./03-practice.md#p39)
+🎯 **More of this kind:** [A7](./02-solved-numericals.md#a7--freezing-below-zero) · [A13](./02-solved-numericals.md#a13--same-change-different-surroundings) · [P38](./03-practice.md#p38--warming-and-entropy) · [P39](./03-practice.md#p39--hotter-and-larger)
 
 ---
 

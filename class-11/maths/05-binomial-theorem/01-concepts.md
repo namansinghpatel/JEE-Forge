@@ -342,18 +342,18 @@ If $n$ is not a natural number, the series never ends.
 
 | Idea | Start here | Then this | Go deeper |
 |---|---|---|---|
-| Expanding | [B1](./02-solved-numericals.md#b1), [B2](./02-solved-numericals.md#b2), [B11](./02-solved-numericals.md#b11) | [P19](./03-practice.md#p19) | [P31](./03-practice.md#p31) |
-| General term | [B4](./02-solved-numericals.md#b4), [B5](./02-solved-numericals.md#b5), [P6](./03-practice.md#p6) | [M1](./02-solved-numericals.md#m1), [M3](./02-solved-numericals.md#m3) | [A13](./02-solved-numericals.md#a13) |
-| Constant term | [B8](./02-solved-numericals.md#b8), [P7](./03-practice.md#p7) | [P17](./03-practice.md#p17) | [M15](./02-solved-numericals.md#m15) |
-| Middle and greatest | [B6](./02-solved-numericals.md#b6), [B7](./02-solved-numericals.md#b7) | [M6](./02-solved-numericals.md#m6) | [A6](./02-solved-numericals.md#a6), [P41](./03-practice.md#p41) |
-| Neighbours | [B13](./02-solved-numericals.md#b13) | [M4](./02-solved-numericals.md#m4), [M5](./02-solved-numericals.md#m5), [P20](./03-practice.md#p20) | [A8](./02-solved-numericals.md#a8) |
-| Sums by values | [B9](./02-solved-numericals.md#b9), [B10](./02-solved-numericals.md#b10) | [M11](./02-solved-numericals.md#m11), [P30](./03-practice.md#p30) | [A4](./02-solved-numericals.md#a4), [A14](./02-solved-numericals.md#a14) |
-| Two expansions | [B12](./02-solved-numericals.md#b12), [P13](./03-practice.md#p13) | [P37](./03-practice.md#p37) | [A1](./02-solved-numericals.md#a1) |
-| Remainders | [B14](./02-solved-numericals.md#b14), [P14](./03-practice.md#p14) | [M7](./02-solved-numericals.md#m7), [M8](./02-solved-numericals.md#m8), [M9](./02-solved-numericals.md#m9) | [A10](./02-solved-numericals.md#a10), [A15](./02-solved-numericals.md#a15), [P43](./03-practice.md#p43) |
-| Rational terms | [P21](./03-practice.md#p21) | [M2](./02-solved-numericals.md#m2) | [A11](./02-solved-numericals.md#a11) |
-| Weighted sums | [P33](./03-practice.md#p33) | [M10](./02-solved-numericals.md#m10) | [A2](./02-solved-numericals.md#a2), [A5](./02-solved-numericals.md#a5), [A12](./02-solved-numericals.md#a12) |
-| More terms | [P29](./03-practice.md#p29) | [P39](./03-practice.md#p39) | [A3](./02-solved-numericals.md#a3), [P40](./03-practice.md#p40) |
-| Any exponent | [P27](./03-practice.md#p27) | [M13](./02-solved-numericals.md#m13), [M14](./02-solved-numericals.md#m14) | [P45](./03-practice.md#p45) |
+| Expanding | [B1](./02-solved-numericals.md#b1--expand), [B2](./02-solved-numericals.md#b2--with-a-minus), [B11](./02-solved-numericals.md#b11--a-power-by-hand) | [P19](./03-practice.md#p19--two-brackets) | [P31](./03-practice.md#p31--fraction-bracket) |
+| General term | [B4](./02-solved-numericals.md#b4--a-general-term), [B5](./02-solved-numericals.md#b5--coefficient), [P6](./03-practice.md#p6--term-from-the-end) | [M1](./02-solved-numericals.md#m1--coefficient-with-a-negative-power), [M3](./02-solved-numericals.md#m3--product-of-two-brackets) | [A13](./02-solved-numericals.md#a13--condition-on-the-exponent) |
+| Constant term | [B8](./02-solved-numericals.md#b8--constant-term), [P7](./03-practice.md#p7--constant) | [P17](./03-practice.md#p17--term-without-x) | [M15](./02-solved-numericals.md#m15--constant-in-a-product) |
+| Middle and greatest | [B6](./02-solved-numericals.md#b6--middle-term), [B7](./02-solved-numericals.md#b7--two-middle-terms) | [M6](./02-solved-numericals.md#m6--greatest-term) | [A6](./02-solved-numericals.md#a6--greatest-coefficient), [P41](./03-practice.md#p41--largest-term) |
+| Neighbours | [B13](./02-solved-numericals.md#b13--unknown-exponent) | [M4](./02-solved-numericals.md#m4--three-coefficients-in-ap), [M5](./02-solved-numericals.md#m5--three-terms-known), [P20](./03-practice.md#p20--ratio) | [A8](./02-solved-numericals.md#a8--a-telescoping-of-powers) |
+| Sums by values | [B9](./02-solved-numericals.md#b9--sum-of-the-coefficients), [B10](./02-solved-numericals.md#b10--sum-of-binomial-numbers) | [M11](./02-solved-numericals.md#m11--coefficients-with-alternating-signs), [P30](./03-practice.md#p30--alternate-sum) | [A4](./02-solved-numericals.md#a4--statements-about-coefficients), [A14](./02-solved-numericals.md#a14--sum-with-powers-of-two) |
+| Two expansions | [B12](./02-solved-numericals.md#b12--sum-and-difference), [P13](./03-practice.md#p13--roots-cancel) | [P37](./03-practice.md#p37--integer-part) | [A1](./02-solved-numericals.md#a1--integer-and-fractional-part) |
+| Remainders | [B14](./02-solved-numericals.md#b14--remainder), [P14](./03-practice.md#p14--small-remainder) | [M7](./02-solved-numericals.md#m7--divisibility), [M8](./02-solved-numericals.md#m8--last-digits), [M9](./02-solved-numericals.md#m9--remainder-with-small-numbers) | [A10](./02-solved-numericals.md#a10--remainder-of-a-large-power), [A15](./02-solved-numericals.md#a15--digits-at-the-end), [P43](./03-practice.md#p43--remainder-nine) |
+| Rational terms | [P21](./03-practice.md#p21--rational-terms) | [M2](./02-solved-numericals.md#m2--terms-with-integers) | [A11](./02-solved-numericals.md#a11--irrational-terms) |
+| Weighted sums | [P33](./03-practice.md#p33--weighted) | [M10](./02-solved-numericals.md#m10--weighted-sum) | [A2](./02-solved-numericals.md#a2--sum-of-products), [A5](./02-solved-numericals.md#a5--fractions-of-coefficients), [A12](./02-solved-numericals.md#a12--differentiated-sum) |
+| More terms | [P29](./03-practice.md#p29--number-of-terms) | [P39](./03-practice.md#p39--three-factors) | [A3](./02-solved-numericals.md#a3--trinomial), [P40](./03-practice.md#p40--with-numbers-in-it) |
+| Any exponent | [P27](./03-practice.md#p27--negative-power) | [M13](./02-solved-numericals.md#m13--any-power), [M14](./02-solved-numericals.md#m14--approximation) | [P45](./03-practice.md#p45--small-redshift) |
 
 ---
 

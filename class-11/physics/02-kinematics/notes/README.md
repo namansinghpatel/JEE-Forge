@@ -28,7 +28,7 @@ These sheets are useful, but please correct these points on your copy:
 | Projectile poster (black), "From height h" | $T = \sqrt{\dfrac{2h}{g}}+\dfrac{u\sin\theta}{g}$ | $T = \dfrac{u\sin\theta+\sqrt{u^2\sin^2\theta+2gh}}{g}$. The range beside it is correct |
 | Rectilinear Motion sheet, no. 23 | up positive: $v^2 = u^2+2g(y-y_0)$ | $v^2 = u^2-2g(y-y_0)$ |
 | Vectors sheet, no. 41 | $\vec A\cdot(\vec B\times\vec C)$ is called a **vector** triple product | it is the **scalar** triple product |
-| Straight-line PDF, page 9 | $a>0$: velocity increases. $a<0$ is "retardation" | $a<0$ slows a body only if $v>0$. See [Concepts, section 2](../01-concepts.md#2-speed-velocity-acceleration) |
+| Straight-line PDF, page 9 | $a>0$: velocity increases. $a<0$ is "retardation" | $a<0$ slows a body only if $v>0$. See [Concepts, section 2](../01-concepts.md#2-speed-velocity-and-acceleration) |
 | Straight-line PDF, page 17 | A moves away from B if $v_A>v_B$, towards B if $v_A<v_B$ | in that picture A is **behind** B, so it is the other way round |
 | Straight-line PDF, page 17, example 1 | A moves away from B, and B moves towards A | impossible: the gap either grows or shrinks for both |
 | Plane-motion PDF, "Velocity in two dimensions" | $\tan\theta = \sqrt{v_y/v_x}$ | $\tan\theta = v_y/v_x$ |

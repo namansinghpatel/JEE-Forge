@@ -97,7 +97,7 @@ $\mathrm{N_2}$ falls with $1$, $\mathrm{H_2}$ with $3$, $\mathrm{NH_3}$ grows wi
 
 </details>
 
-🎯 **More of this kind:** [B1](./02-solved-numericals.md#b1) · [B2](./02-solved-numericals.md#b2) · [P1](./03-practice.md#p1) · [P2](./03-practice.md#p2) · [P16](./03-practice.md#p16) · [P31](./03-practice.md#p31)
+🎯 **More of this kind:** [B1](./02-solved-numericals.md#b1--average-rate) · [B2](./02-solved-numericals.md#b2--who-is-faster) · [P1](./03-practice.md#p1--mind-the-coefficient) · [P2](./03-practice.md#p2--compare) · [P16](./03-practice.md#p16--ammonia) · [P31](./03-practice.md#p31--oxygen-from-no)
 
 ---
 
@@ -166,7 +166,7 @@ $\mathrm{NO_2+CO\to NO+CO_2}$ (below $500$ K): measured $r=k[\mathrm{NO_2}]^2$. 
 
 </details>
 
-🎯 **More of this kind:** [B3](./02-solved-numericals.md#b3) · [B4](./02-solved-numericals.md#b4) · [B5](./02-solved-numericals.md#b5) · [B6](./02-solved-numericals.md#b6) · [P3](./03-practice.md#p3) · [P4](./03-practice.md#p4) · [P5](./03-practice.md#p5) · [P6](./03-practice.md#p6) · [M1](./02-solved-numericals.md#m1) · [M2](./02-solved-numericals.md#m2) · [P17](./03-practice.md#p17) · [P18](./03-practice.md#p18) · [P32](./03-practice.md#p32) · [A1](./02-solved-numericals.md#a1) · [A2](./02-solved-numericals.md#a2)
+🎯 **More of this kind:** [B3](./02-solved-numericals.md#b3--read-the-order) · [B4](./02-solved-numericals.md#b4--order-from-the-unit) · [B5](./02-solved-numericals.md#b5--tripled) · [B6](./02-solved-numericals.md#b6--one-step) · [P3](./03-practice.md#p3--halve-and-double) · [P4](./03-practice.md#p4--unit-of-third-order) · [P5](./03-practice.md#p5--one-table-line) · [P6](./03-practice.md#p6--true-or-false) · [M1](./02-solved-numericals.md#m1--make-it-bigger) · [M2](./02-solved-numericals.md#m2--table-of-rates) · [P17](./03-practice.md#p17--gas-in-half-the-volume) · [P18](./03-practice.md#p18--table-of-three) · [P32](./03-practice.md#p32--constant-sum) · [A1](./02-solved-numericals.md#a1--doubling-both) · [A2](./02-solved-numericals.md#a2--order-minus-one)
 
 ---
 
@@ -238,7 +238,7 @@ Start $1$ M, $k=0.1$ M/min: after $5$ min $0.5$ M, after $10$ min $0$. The secon
 
 </details>
 
-🎯 **More of this kind:** [B7](./02-solved-numericals.md#b7) · [P7](./03-practice.md#p7) · [P19](./03-practice.md#p19) · [M3](./02-solved-numericals.md#m3) · [P33](./03-practice.md#p33)
+🎯 **More of this kind:** [B7](./02-solved-numericals.md#b7--constant-speed) · [P7](./03-practice.md#p7--candle) · [P19](./03-practice.md#p19--until-the-end) · [M3](./02-solved-numericals.md#m3--zero-order-on-platinum) · [P33](./03-practice.md#p33--two-orders-one-half-life)
 
 ---
 
@@ -312,7 +312,7 @@ $90\%$ gone: $\ln10=2.303$, that is $3.3$ half-lives. Between $3$ ($87.5\%$) and
 
 </details>
 
-🎯 **More of this kind:** [B8](./02-solved-numericals.md#b8) · [B9](./02-solved-numericals.md#b9) · [B10](./02-solved-numericals.md#b10) · [P8](./03-practice.md#p8) · [P9](./03-practice.md#p9) · [P20](./03-practice.md#p20) · [P21](./03-practice.md#p21) · [M4](./02-solved-numericals.md#m4) · [M5](./02-solved-numericals.md#m5) · [A3](./02-solved-numericals.md#a3) · [P34](./03-practice.md#p34)
+🎯 **More of this kind:** [B8](./02-solved-numericals.md#b8--half-life) · [B9](./02-solved-numericals.md#b9--one-sixteenth) · [B10](./02-solved-numericals.md#b10--five-grams-to-three) · [P8](./03-practice.md#p8--three-quarters) · [P9](./03-practice.md#p9--iodine-131) · [P20](./03-practice.md#p20--sixty-percent) · [P21](./03-practice.md#p21--old-wood) · [M4](./02-solved-numericals.md#m4--ninety-and-ninety-nine) · [M5](./02-solved-numericals.md#m5--thirty-percent) · [A3](./02-solved-numericals.md#a3--two-substances-race) · [P34](./03-practice.md#p34--equal-amounts)
 
 ---
 
@@ -381,7 +381,7 @@ Start $1$ M, $k=1$: after $1$ s $0.5$, after $3$ s $0.25$, after $7$ s $0.125$. 
 
 </details>
 
-🎯 **More of this kind:** [B11](./02-solved-numericals.md#b11) · [B12](./02-solved-numericals.md#b12) · [P10](./03-practice.md#p10) · [P11](./03-practice.md#p11) · [P22](./03-practice.md#p22) · [P35](./03-practice.md#p35) · [M6](./02-solved-numericals.md#m6) · [M7](./02-solved-numericals.md#m7) · [A4](./02-solved-numericals.md#a4)
+🎯 **More of this kind:** [B11](./02-solved-numericals.md#b11--second-order) · [B12](./02-solved-numericals.md#b12--straight-line) · [P10](./03-practice.md#p10--second-order-by-unit) · [P11](./03-practice.md#p11--slope) · [P22](./03-practice.md#p22--second-order-time) · [P35](./03-practice.md#p35--equal-partners) · [M6](./02-solved-numericals.md#m6--dimer) · [M7](./02-solved-numericals.md#m7--which-order) · [A4](./02-solved-numericals.md#a4--read-the-graphs)
 
 ---
 
@@ -450,7 +450,7 @@ Using $2p_0-p_t$ for every gas reaction. It holds only for one particle to **two
 
 </details>
 
-🎯 **More of this kind:** [M8](./02-solved-numericals.md#m8) · [M9](./02-solved-numericals.md#m9) · [P23](./03-practice.md#p23) · [P24](./03-practice.md#p24) · [A5](./02-solved-numericals.md#a5) · [A6](./02-solved-numericals.md#a6) · [P36](./03-practice.md#p36) · [P37](./03-practice.md#p37)
+🎯 **More of this kind:** [M8](./02-solved-numericals.md#m8--pressure-rises) · [M9](./02-solved-numericals.md#m9--titration-of-an-ester) · [P23](./03-practice.md#p23--azo-compound) · [P24](./03-practice.md#p24--oxygen-from-peroxide) · [A5](./02-solved-numericals.md#a5--pressure-with-coefficients) · [A6](./02-solved-numericals.md#a6--gas-with-an-end-value) · [P36](./03-practice.md#p36--three-from-one) · [P37](./03-practice.md#p37--time-for-a-pressure)
 
 ---
 
@@ -519,7 +519,7 @@ Take twice the excess of $\mathrm{OH^-}$: $k'$ doubles. That is measured, and sh
 
 </details>
 
-🎯 **More of this kind:** [B13](./02-solved-numericals.md#b13) · [P12](./03-practice.md#p12) · [P25](./03-practice.md#p25) · [A7](./02-solved-numericals.md#a7)
+🎯 **More of this kind:** [B13](./02-solved-numericals.md#b13--water-in-excess) · [P12](./03-practice.md#p12--excess) · [P25](./03-practice.md#p25--real-constant) · [A7](./02-solved-numericals.md#a7--sugar-turns-the-light)
 
 ---
 
@@ -593,7 +593,7 @@ Leaving out $R$ (the coaching notes do, and get $6.66$ kJ/mol instead of $55.3$)
 
 </details>
 
-🎯 **More of this kind:** [B14](./02-solved-numericals.md#b14) · [P13](./03-practice.md#p13) · [P26](./03-practice.md#p26) · [P27](./03-practice.md#p27) · [M10](./02-solved-numericals.md#m10) · [M11](./02-solved-numericals.md#m11) · [A8](./02-solved-numericals.md#a8) · [P38](./03-practice.md#p38) · [P39](./03-practice.md#p39)
+🎯 **More of this kind:** [B14](./02-solved-numericals.md#b14--doubling) · [P13](./03-practice.md#p13--slope-of-arrhenius) · [P26](./03-practice.md#p26--four-times-faster) · [P27](./03-practice.md#p27--constant-at-700-k) · [M10](./02-solved-numericals.md#m10--two-temperatures) · [M11](./02-solved-numericals.md#m11--same-rate-lower-temperature) · [A8](./02-solved-numericals.md#a8--crossing-lines) · [P38](./03-practice.md#p38--boiling-an-egg) · [P39](./03-practice.md#p39--sum-of-two-terms)
 
 ---
 
@@ -666,7 +666,7 @@ $\mathrm{H_2O_2}$: $E_a$ about $75$ kJ/mol, with the enzyme catalase about $23$.
 
 </details>
 
-🎯 **More of this kind:** [B15](./02-solved-numericals.md#b15) · [P14](./03-practice.md#p14) · [P15](./03-practice.md#p15) · [P28](./03-practice.md#p28) · [P40](./03-practice.md#p40) · [M12](./02-solved-numericals.md#m12)
+🎯 **More of this kind:** [B15](./02-solved-numericals.md#b15--forward-and-back) · [P14](./03-practice.md#p14--catalyst-quiz) · [P15](./03-practice.md#p15--why-powder) · [P28](./03-practice.md#p28--enzyme) · [P40](./03-practice.md#p40--two-hills) · [M12](./02-solved-numericals.md#m12--share-above-the-hill)
 
 ---
 
@@ -735,7 +735,7 @@ $k_b=0$: $x_e=[A]_0$, and the formula becomes the normal first order law. Correc
 
 </details>
 
-🎯 **More of this kind:** [P29](./03-practice.md#p29) · [P30](./03-practice.md#p30) · [P41](./03-practice.md#p41) · [P43](./03-practice.md#p43) · [M13](./02-solved-numericals.md#m13) · [M14](./02-solved-numericals.md#m14) · [A9](./02-solved-numericals.md#a9) · [A11](./02-solved-numericals.md#a11)
+🎯 **More of this kind:** [P29](./03-practice.md#p29--three-products) · [P30](./03-practice.md#p30--order-from-two-halves) · [P41](./03-practice.md#p41--mean-barrier) · [P43](./03-practice.md#p43--back-reaction) · [M13](./02-solved-numericals.md#m13--two-ways-at-once) · [M14](./02-solved-numericals.md#m14--both-directions) · [A9](./02-solved-numericals.md#a9--selective-by-temperature) · [A11](./02-solved-numericals.md#a11--equilibrium-from-rates)
 
 ---
 
@@ -809,7 +809,7 @@ $k_1=0.6$, $k_2=0.3$: $t=2.31$. $[A]=e^{-1.386}=0.25$, so $[B]=0.50$. From the f
 
 </details>
 
-🎯 **More of this kind:** [A10](./02-solved-numericals.md#a10) · [P42](./03-practice.md#p42)
+🎯 **More of this kind:** [A10](./02-solved-numericals.md#a10--top-of-the-intermediate) · [P42](./03-practice.md#p42--intermediate)
 
 ---
 
@@ -883,7 +883,7 @@ $\mathrm{2NO+O_2\to2NO_2}$: $r=kK[\mathrm{NO}]^2[\mathrm{O_2}]$: third order, as
 
 </details>
 
-🎯 **More of this kind:** [A13](./02-solved-numericals.md#a13) · [A14](./02-solved-numericals.md#a14) · [P44](./03-practice.md#p44)
+🎯 **More of this kind:** [A13](./02-solved-numericals.md#a13--fast-equilibrium-first) · [A14](./02-solved-numericals.md#a14--steady-state) · [P44](./03-practice.md#p44--slower-when-warm)
 
 ---
 
@@ -957,7 +957,7 @@ $bp\ll1$: $r=kbp$, first order. $bp\gg1$: $r=k$, zero order. As in the car park.
 
 </details>
 
-🎯 **More of this kind:** [M15](./02-solved-numericals.md#m15) · [A12](./02-solved-numericals.md#a12) · [A15](./02-solved-numericals.md#a15) · [P45](./03-practice.md#p45)
+🎯 **More of this kind:** [M15](./02-solved-numericals.md#m15--half-lives-and-start-pressure) · [A12](./02-solved-numericals.md#a12--order-three-halves) · [A15](./02-solved-numericals.md#a15--full-surface) · [P45](./03-practice.md#p45--photons)
 
 ---
 

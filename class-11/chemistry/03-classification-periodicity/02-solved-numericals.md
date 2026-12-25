@@ -1037,7 +1037,7 @@ Related: [Concepts](./01-concepts.md) · [Practice Range](./03-practice.md) · [
 ---
 
 <a id="a15"></a>
-### A15 · Oxidation state $+1$ or $+3$?
+### A15 · Oxidation state +1 or +3?
 
 ![A15 Oxidation state $+1$ or $+3$?](./assets/cards/a15.webp)
 

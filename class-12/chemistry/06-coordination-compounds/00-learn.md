@@ -97,7 +97,7 @@ $\mathrm{[Co(NH_3)_3Cl_3]}$: no AgCl, no ions, hardly conducts. Correct.
 
 </details>
 
-🎯 **More of this kind:** [B1](./02-solved-numericals.md#b1) · [M1](./02-solved-numericals.md#m1) · [M3](./02-solved-numericals.md#m3) · [P1](./03-practice.md#p1) · [P16](./03-practice.md#p16) · [A1](./02-solved-numericals.md#a1) · [A2](./02-solved-numericals.md#a2)
+🎯 **More of this kind:** [B1](./02-solved-numericals.md#b1--silver-chloride) · [M1](./02-solved-numericals.md#m1--conductivity) · [M3](./02-solved-numericals.md#m3--chromium-chloride) · [P1](./03-practice.md#p1--ions) · [P16](./03-practice.md#p16--alum) · [A1](./02-solved-numericals.md#a1--freezing-point) · [A2](./02-solved-numericals.md#a2--ion-exchanger)
 
 ---
 
@@ -166,7 +166,7 @@ CN = number of ligands: with en that gives half.
 
 </details>
 
-🎯 **More of this kind:** [B2](./02-solved-numericals.md#b2) · [B3](./02-solved-numericals.md#b3) · [P2](./03-practice.md#p2) · [P3](./03-practice.md#p3) · [P17](./03-practice.md#p17)
+🎯 **More of this kind:** [B2](./02-solved-numericals.md#b2--on-and-cn) · [B3](./02-solved-numericals.md#b3--teeth) · [P2](./03-practice.md#p2--donor) · [P3](./03-practice.md#p3--how-many-teeth-at-work) · [P17](./03-practice.md#p17--glycine)
 
 ---
 
@@ -236,7 +236,7 @@ Hexaamminecobalt(III) chloride: charge $3+$: $\mathrm{[Co(NH_3)_6]Cl_3}$. Correc
 
 </details>
 
-🎯 **More of this kind:** [B4](./02-solved-numericals.md#b4) · [B5](./02-solved-numericals.md#b5) · [M2](./02-solved-numericals.md#m2) · [P4](./03-practice.md#p4) · [P18](./03-practice.md#p18)
+🎯 **More of this kind:** [B4](./02-solved-numericals.md#b4--name-it) · [B5](./02-solved-numericals.md#b5--write-it) · [M2](./02-solved-numericals.md#m2--both-complex) · [P4](./03-practice.md#p4--iron) · [P18](./03-practice.md#p18--aluminate)
 
 ---
 
@@ -305,7 +305,7 @@ Calling cis and trans structural isomers: their bonds are the same.
 
 </details>
 
-🎯 **More of this kind:** [B6](./02-solved-numericals.md#b6) · [P5](./03-practice.md#p5) · [P19](./03-practice.md#p19)
+🎯 **More of this kind:** [B6](./02-solved-numericals.md#b6--which-kind) · [P5](./03-practice.md#p5--two-reds) · [P19](./03-practice.md#p19--partner)
 
 ---
 
@@ -379,7 +379,7 @@ Drawing the flat octahedron and counting turned pictures twice. Ask only: who is
 
 </details>
 
-🎯 **More of this kind:** [B7](./02-solved-numericals.md#b7) · [M4](./02-solved-numericals.md#m4) · [P6](./03-practice.md#p6) · [P20](./03-practice.md#p20)
+🎯 **More of this kind:** [B7](./02-solved-numericals.md#b7--cis-and-trans) · [M4](./02-solved-numericals.md#m4--three-in-a-square) · [P6](./03-practice.md#p6--cancer-drug) · [P20](./03-practice.md#p20--faces)
 
 ---
 
@@ -453,7 +453,7 @@ All six places different: $6!=720$ ways, $24$ turnings: $30$. Correct (a program
 
 </details>
 
-🎯 **More of this kind:** [B8](./02-solved-numericals.md#b8) · [M5](./02-solved-numericals.md#m5) · [P7](./03-practice.md#p7) · [P21](./03-practice.md#p21) · [A3](./02-solved-numericals.md#a3) · [A4](./02-solved-numericals.md#a4) · [A5](./02-solved-numericals.md#a5) · [A15](./02-solved-numericals.md#a15) · [P31](./03-practice.md#p31) · [P32](./03-practice.md#p32) · [P33](./03-practice.md#p33)
+🎯 **More of this kind:** [B8](./02-solved-numericals.md#b8--active) · [M5](./02-solved-numericals.md#m5--all-of-them) · [P7](./03-practice.md#p7--propeller) · [P21](./03-practice.md#p21--square-and-active) · [A3](./02-solved-numericals.md#a3--three-pairs) · [A4](./02-solved-numericals.md#a4--one-ring) · [A5](./02-solved-numericals.md#a5--count-for-the-exam) · [A15](./02-solved-numericals.md#a15--violet-green) · [P31](./03-practice.md#p31--pair-of-pairs) · [P32](./03-practice.md#p32--six-different) · [P33](./03-practice.md#p33--two-rings-two-different)
 
 ---
 
@@ -523,7 +523,7 @@ All CN $4$ complexes are tetrahedra.
 
 </details>
 
-🎯 **More of this kind:** [B9](./02-solved-numericals.md#b9) · [M6](./02-solved-numericals.md#m6) · [P8](./03-practice.md#p8) · [P22](./03-practice.md#p22)
+🎯 **More of this kind:** [B9](./02-solved-numericals.md#b9--hybrids) · [M6](./02-solved-numericals.md#m6--inner-outer) · [P8](./03-practice.md#p8--silver) · [P22](./03-practice.md#p22--which-d-boxes)
 
 ---
 
@@ -596,7 +596,7 @@ A strong ligand is one with a large charge. CO has none and is the strongest.
 
 </details>
 
-🎯 **More of this kind:** [B10](./02-solved-numericals.md#b10) · [M7](./02-solved-numericals.md#m7) · [P9](./03-practice.md#p9) · [P23](./03-practice.md#p23)
+🎯 **More of this kind:** [B10](./02-solved-numericals.md#b10--which-go-up) · [M7](./02-solved-numericals.md#m7--order-the-gaps) · [P9](./03-practice.md#p9--strongest) · [P23](./03-practice.md#p23--charge)
 
 ---
 
@@ -671,7 +671,7 @@ $d^6$: high $-0.4\Delta$, low $-2.4\Delta+2P$: equal at $\Delta=P$. Correct.
 
 </details>
 
-🎯 **More of this kind:** [B11](./02-solved-numericals.md#b11) · [M8](./02-solved-numericals.md#m8) · [M9](./02-solved-numericals.md#m9) · [P10](./03-practice.md#p10) · [P24](./03-practice.md#p24) · [A6](./02-solved-numericals.md#a6) · [A7](./02-solved-numericals.md#a7) · [A14](./02-solved-numericals.md#a14) · [P34](./03-practice.md#p34) · [P35](./03-practice.md#p35) · [A8](./02-solved-numericals.md#a8) · [P36](./03-practice.md#p36) · [P37](./03-practice.md#p37)
+🎯 **More of this kind:** [B11](./02-solved-numericals.md#b11--fill-the-boxes) · [M8](./02-solved-numericals.md#m8--energies) · [M9](./02-solved-numericals.md#m9--which-spin) · [P10](./03-practice.md#p10--no-choice) · [P24](./03-practice.md#p24--cobalt-fluoride) · [A6](./02-solved-numericals.md#a6--pairing-counted) · [A7](./02-solved-numericals.md#a7--two-metals) · [A14](./02-solved-numericals.md#a14--cobalt-changes-its-mind) · [P34](./03-practice.md#p34--low-spin-d) · [P35](./03-practice.md#p35--when-equal) · [A8](./02-solved-numericals.md#a8--uneven) · [P36](./03-practice.md#p36--long-bonds) · [P37](./03-practice.md#p37--even)
 
 ---
 
@@ -744,7 +744,7 @@ Taking the seen colour for the eaten one.
 
 </details>
 
-🎯 **More of this kind:** [B13](./02-solved-numericals.md#b13) · [M11](./02-solved-numericals.md#m11) · [M12](./02-solved-numericals.md#m12) · [P12](./03-practice.md#p12) · [P26](./03-practice.md#p26) · [P27](./03-practice.md#p27)
+🎯 **More of this kind:** [B13](./02-solved-numericals.md#b13--moments) · [M11](./02-solved-numericals.md#m11--wavelength) · [M12](./02-solved-numericals.md#m12--which-wave) · [P12](./03-practice.md#p12--colourless) · [P26](./03-practice.md#p26--light) · [P27](./03-practice.md#p27--copper)
 
 ---
 
@@ -813,7 +813,7 @@ $2\cdot0.6=3\cdot0.4$. Correct.
 
 </details>
 
-🎯 **More of this kind:** [B12](./02-solved-numericals.md#b12) · [M10](./02-solved-numericals.md#m10) · [P11](./03-practice.md#p11) · [P25](./03-practice.md#p25)
+🎯 **More of this kind:** [B12](./02-solved-numericals.md#b12--smaller-gap) · [M10](./02-solved-numericals.md#m10--nickel-four-ways) · [P11](./03-practice.md#p11--upside-down) · [P25](./03-practice.md#p25--tetrahedral-energy)
 
 ---
 
@@ -887,7 +887,7 @@ Fe $8+10=18$. Correct.
 
 </details>
 
-🎯 **More of this kind:** [B14](./02-solved-numericals.md#b14) · [M13](./02-solved-numericals.md#m13) · [P13](./03-practice.md#p13) · [P28](./03-practice.md#p28) · [A9](./02-solved-numericals.md#a9) · [A10](./02-solved-numericals.md#a10) · [A13](./02-solved-numericals.md#a13) · [P38](./03-practice.md#p38) · [P39](./03-practice.md#p39) · [P40](./03-practice.md#p40)
+🎯 **More of this kind:** [B14](./02-solved-numericals.md#b14--back-bond) · [M13](./02-solved-numericals.md#m13--co-bond) · [P13](./03-practice.md#p13--liquid-nickel) · [P28](./03-practice.md#p28--double-bond) · [A9](./02-solved-numericals.md#a9--find-x) · [A10](./02-solved-numericals.md#a10--two-metals-joined) · [A13](./02-solved-numericals.md#a13--brown-ring) · [P38](./03-practice.md#p38--ean) · [P39](./03-practice.md#p39--ean-again) · [P40](./03-practice.md#p40--vanadium)
 
 ---
 
@@ -960,7 +960,7 @@ AgCl in ammonia: $K=3\times10^{-3}$: dissolves well. AgI ($10^{-16}$): $10^{-9}$
 
 </details>
 
-🎯 **More of this kind:** [B15](./02-solved-numericals.md#b15) · [M14](./02-solved-numericals.md#m14) · [M15](./02-solved-numericals.md#m15) · [P14](./03-practice.md#p14) · [P15](./03-practice.md#p15) · [P29](./03-practice.md#p29) · [P30](./03-practice.md#p30) · [A11](./02-solved-numericals.md#a11) · [A12](./02-solved-numericals.md#a12) · [P41](./03-practice.md#p41) · [P42](./03-practice.md#p42) · [P43](./03-practice.md#p43) · [P44](./03-practice.md#p44) · [P45](./03-practice.md#p45)
+🎯 **More of this kind:** [B15](./02-solved-numericals.md#b15--which-holds-better) · [M14](./02-solved-numericals.md#m14--free-copper) · [M15](./02-solved-numericals.md#m15--overall-constant) · [P14](./03-practice.md#p14--in-the-blood) · [P15](./03-practice.md#p15--hard-water) · [P29](./03-practice.md#p29--step-by-step) · [P30](./03-practice.md#p30--ring-size) · [A11](./02-solved-numericals.md#a11--silver-chloride-in-ammonia) · [A12](./02-solved-numericals.md#a12--two-cells) · [P41](./03-practice.md#p41--dissolve-agbr) · [P42](./03-practice.md#p42--cyanide-wins) · [P43](./03-practice.md#p43--gold) · [P44](./03-practice.md#p44--purest-nickel) · [P45](./03-practice.md#p45--hydrogen-on-cc)
 
 ---
 

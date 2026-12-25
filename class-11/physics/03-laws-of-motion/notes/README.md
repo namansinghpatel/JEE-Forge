@@ -26,7 +26,7 @@ These sheets are useful, but please correct these points on your copy:
 | Chapter notes PDF, last page | "Third law: friction is the reaction to the applied force" | the partner of friction on the block is the block's friction on the **floor** |
 | Chapter notes PDF, last page | $f = \mu N$ | only at the limit ($\mu_sN$) or while sliding ($\mu_kN$). Otherwise friction adjusts itself |
 | Chapter notes PDF, momentum conservation | "interaction time is very small" as a condition | the condition is zero net external force. A short time only lets us **neglect** ordinary external forces |
-| Newton's Laws sheet, no. 56 | $F = m\dfrac{dv}{dt}+v\dfrac{dm}{dt}$ for variable mass | in general $m\dfrac{dv}{dt} = F_{ext}+v_{rel}\dfrac{dm}{dt}$. See [Concepts, section 12](../01-concepts.md#12-variable-mass) |
+| Newton's Laws sheet, no. 56 | $F = m\dfrac{dv}{dt}+v\dfrac{dm}{dt}$ for variable mass | in general $m\dfrac{dv}{dt} = F_{ext}+v_{rel}\dfrac{dm}{dt}$. See [Concepts, section 12](../01-concepts.md#12-variable-mass--rockets-carts-and-belts) |
 | Circular Motion sheet, no. 29 | $a$–$t$ graph drawn as a rising line | horizontal line, because $a_c = v^2/r$ is constant |
 
 ---

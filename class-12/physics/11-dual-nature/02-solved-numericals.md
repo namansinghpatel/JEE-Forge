@@ -147,7 +147,7 @@ Related: [Concepts](./01-concepts.md) · [Practice Range](./03-practice.md) · [
 ---
 
 <a id="b8"></a>
-### B8 · Electron, $100$ V
+### B8 · Electron, 100 V
 
 ![B8 Electron, $100$ V](./assets/cards/b8.webp)
 
@@ -164,7 +164,7 @@ Related: [Concepts](./01-concepts.md) · [Practice Range](./03-practice.md) · [
 ---
 
 <a id="b9"></a>
-### B9 · Electron, $54$ V
+### B9 · Electron, 54 V
 
 ![B9 Electron, $54$ V](./assets/cards/b9.webp)
 

@@ -180,7 +180,7 @@ For the disc $|z-c|\le r$ with $|c|>r$:
 - tangent length $\sqrt{|c|^2-r^2}$, half angle $\phi$ with $\sin\phi=\dfrac r{|c|}$
 
 > [!IMPORTANT]
-> The point with the smallest argument is not the rightmost point of the circle. See [A15](./02-solved-numericals.md#a15).
+> The point with the smallest argument is not the rightmost point of the circle. See [A15](./02-solved-numericals.md#a15--smallest-argument).
 
 </details>
 

@@ -92,7 +92,7 @@ $1$ mol, $273$ K, $1.013\cdot10^5$ Pa: $V=22.4$ litres. The known value. Correct
 
 </details>
 
-🎯 **More of this kind:** [B1](./02-solved-numericals.md#b1) · [B2](./02-solved-numericals.md#b2) · [P1](./03-practice.md#p1) · [P12](./03-practice.md#p12) · [P23](./03-practice.md#p23) · [A9](./02-solved-numericals.md#a9)
+🎯 **More of this kind:** [B1](./02-solved-numericals.md#b1--moles-and-molecules) · [B2](./02-solved-numericals.md#b2--molecules-in-one-cubic-centimetre) · [P1](./03-practice.md#p1--molecules-in-a-sample) · [P12](./03-practice.md#p12--equal-masses) · [P23](./03-practice.md#p23--best-vacuum) · [A9](./02-solved-numericals.md#a9--how-good-must-a-vacuum-be)
 
 ---
 
@@ -163,7 +163,7 @@ Out: $\mathbf{2.4}$ **mol**.
 
 </details>
 
-🎯 **More of this kind:** [B3](./02-solved-numericals.md#b3) · [B4](./02-solved-numericals.md#b4) · [M2](./02-solved-numericals.md#m2) · [M3](./02-solved-numericals.md#m3) · [M8](./02-solved-numericals.md#m8) · [P2](./03-practice.md#p2) · [P3](./03-practice.md#p3) · [P4](./03-practice.md#p4) · [P19](./03-practice.md#p19) · [P21](./03-practice.md#p21) · [P24](./03-practice.md#p24) · [P38](./03-practice.md#p38) · [M11](./02-solved-numericals.md#m11)
+🎯 **More of this kind:** [B3](./02-solved-numericals.md#b3--pressure-after-a-change) · [B4](./02-solved-numericals.md#b4--density-of-a-gas) · [M2](./02-solved-numericals.md#m2--air-escapes-from-an-open-bottle) · [M3](./02-solved-numericals.md#m3--two-vessels-are-joined) · [M8](./02-solved-numericals.md#m8--bubble-rising-in-a-lake) · [P2](./03-practice.md#p2--find-the-pressure) · [P3](./03-practice.md#p3--warm-tyre) · [P4](./03-practice.md#p4--double-the-volume) · [P19](./03-practice.md#p19--air-left-in-a-flask) · [P21](./03-practice.md#p21--bubble-that-doubles) · [P24](./03-practice.md#p24--joined-at-a-new-temperature) · [P38](./03-practice.md#p38--hot-air-balloon) · [M11](./02-solved-numericals.md#m11--oxygen-taken-from-a-cylinder)
 
 ---
 
@@ -236,7 +236,7 @@ Air: $\rho=1.2$, $v=500$ m/s: $\frac13\cdot1.2\cdot250\thinspace000=10^5$ Pa. Co
 
 </details>
 
-🎯 **More of this kind:** [B8](./02-solved-numericals.md#b8) · [M15](./02-solved-numericals.md#m15) · [P11](./03-practice.md#p11) · [P44](./03-practice.md#p44) · [A15](./02-solved-numericals.md#a15)
+🎯 **More of this kind:** [B8](./02-solved-numericals.md#b8--speed-from-pressure-and-density) · [M15](./02-solved-numericals.md#m15--molecules-hitting-a-wall) · [P11](./03-practice.md#p11--energy-in-one-litre) · [P44](./03-practice.md#p44--pressure-inside-the-sun) · [A15](./02-solved-numericals.md#a15--hits-on-a-wall)
 
 ---
 
@@ -309,7 +309,7 @@ $300$ K: $\frac32\cdot1.38\cdot10^{-23}\cdot300=6.2\cdot10^{-21}$ J. Per mole $3
 
 </details>
 
-🎯 **More of this kind:** [B5](./02-solved-numericals.md#b5) · [P5](./03-practice.md#p5) · [P14](./03-practice.md#p14) · [P42](./03-practice.md#p42)
+🎯 **More of this kind:** [B5](./02-solved-numericals.md#b5--energy-of-one-molecule) · [P5](./03-practice.md#p5--energy-at-two-temperatures) · [P14](./03-practice.md#p14--which-stores-more) · [P42](./03-practice.md#p42--into-a-vacuum)
 
 ---
 
@@ -380,7 +380,7 @@ In the thin upper air (about $1000$ K) a **few** molecules are always much faste
 
 </details>
 
-🎯 **More of this kind:** [B6](./02-solved-numericals.md#b6) · [B7](./02-solved-numericals.md#b7) · [B9](./02-solved-numericals.md#b9) · [B10](./02-solved-numericals.md#b10) · [M1](./02-solved-numericals.md#m1) · [P6](./03-practice.md#p6) · [P7](./03-practice.md#p7) · [P16](./03-practice.md#p16) · [P20](./03-practice.md#p20) · [P29](./03-practice.md#p29) · [A6](./02-solved-numericals.md#a6)
+🎯 **More of this kind:** [B6](./02-solved-numericals.md#b6--rms-speed-of-oxygen) · [B7](./02-solved-numericals.md#b7--doubling-the-speed) · [B9](./02-solved-numericals.md#b9--mean-and-rms-of-a-few-speeds) · [B10](./02-solved-numericals.md#b10--light-and-heavy-gas) · [M1](./02-solved-numericals.md#m1--hydrogen-as-slow-as-oxygen) · [P6](./03-practice.md#p6--hydrogen-at-room-temperature) · [P7](./03-practice.md#p7--the-other-two-speeds) · [P16](./03-practice.md#p16--heavy-and-light) · [P20](./03-practice.md#p20--three-groups-of-molecules) · [P29](./03-practice.md#p29--adiabatic-expansion-and-speed) · [A6](./02-solved-numericals.md#a6--same-temperature-different-gases)
 
 ---
 
@@ -455,7 +455,7 @@ $\overline{v^2}=\frac2{v_0^2}\cdot\frac{v_0^4}4$: $v_{rms}=\mathbf{\frac{v_0}{\s
 
 </details>
 
-🎯 **More of this kind:** [P34](./03-practice.md#p34) · [P40](./03-practice.md#p40) · [A3](./02-solved-numericals.md#a3) · [A14](./02-solved-numericals.md#a14)
+🎯 **More of this kind:** [P34](./03-practice.md#p34--evenly-spread-speeds) · [P40](./03-practice.md#p40--speed-distribution) · [A3](./02-solved-numericals.md#a3--a-made-up-speed-distribution) · [A14](./02-solved-numericals.md#a14--why-is-there-no-hydrogen-in-our-air)
 
 ---
 
@@ -530,7 +530,7 @@ Flying: $3\cdot\frac12kT=\frac32kT$. As we found it from the pressure. Correct.
 
 </details>
 
-🎯 **More of this kind:** [B11](./02-solved-numericals.md#b11) · [M12](./02-solved-numericals.md#m12) · [P8](./03-practice.md#p8) · [P43](./03-practice.md#p43) · [A7](./02-solved-numericals.md#a7)
+🎯 **More of this kind:** [B11](./02-solved-numericals.md#b11--counting-degrees-of-freedom) · [M12](./02-solved-numericals.md#m12--an-unusual-expansion) · [P8](./03-practice.md#p8--from-gamma-to-f) · [P43](./03-practice.md#p43--spinning-molecules) · [A7](./02-solved-numericals.md#a7--matching-gases-and-their-numbers)
 
 ---
 
@@ -603,7 +603,7 @@ The heating goes with the escaping air. We heat for temperature, not for energy!
 
 </details>
 
-🎯 **More of this kind:** [B12](./02-solved-numericals.md#b12) · [B13](./02-solved-numericals.md#b13) · [B14](./02-solved-numericals.md#b14) · [M7](./02-solved-numericals.md#m7) · [M14](./02-solved-numericals.md#m14) · [P9](./03-practice.md#p9) · [P10](./03-practice.md#p10) · [P25](./03-practice.md#p25) · [P27](./03-practice.md#p27) · [P28](./03-practice.md#p28)
+🎯 **More of this kind:** [B12](./02-solved-numericals.md#b12--internal-energy) · [B13](./02-solved-numericals.md#b13--specific-heats-of-a-diatomic-gas) · [B14](./02-solved-numericals.md#b14--heating-at-constant-pressure) · [M7](./02-solved-numericals.md#m7--stopping-a-moving-vessel) · [M14](./02-solved-numericals.md#m14--where-does-the-heat-go) · [P9](./03-practice.md#p9--the-missing-specific-heat) · [P10](./03-practice.md#p10--heating-in-a-closed-vessel) · [P25](./03-practice.md#p25--helium-at-constant-pressure) · [P27](./03-practice.md#p27--stopping-nitrogen) · [P28](./03-practice.md#p28--splitting-the-heat)
 
 ---
 
@@ -674,7 +674,7 @@ $1.7$: never. Even pure helium has only $1.67$.
 
 </details>
 
-🎯 **More of this kind:** [B15](./02-solved-numericals.md#b15) · [M5](./02-solved-numericals.md#m5) · [M6](./02-solved-numericals.md#m6) · [M13](./02-solved-numericals.md#m13) · [P17](./03-practice.md#p17) · [P18](./03-practice.md#p18) · [P30](./03-practice.md#p30) · [P33](./03-practice.md#p33) · [A10](./02-solved-numericals.md#a10)
+🎯 **More of this kind:** [B15](./02-solved-numericals.md#b15--partial-pressures) · [M5](./02-solved-numericals.md#m5--mixture-of-two-gases) · [M6](./02-solved-numericals.md#m6--mixing-at-different-temperatures) · [M13](./02-solved-numericals.md#m13--molecules-break-into-atoms) · [P17](./03-practice.md#p17--oxygen-and-helium) · [P18](./03-practice.md#p18--molar-mass-of-a-mixture) · [P30](./03-practice.md#p30--sharing-the-pressure) · [P33](./03-practice.md#p33--half-of-it-splits) · [A10](./02-solved-numericals.md#a10--partly-broken-molecules)
 
 ---
 
@@ -749,7 +749,7 @@ Time: $2^{1.25}=\mathbf{2.4}$ **times**. (In general $V^{(\gamma+1)/2}$.)
 
 </details>
 
-🎯 **More of this kind:** [M9](./02-solved-numericals.md#m9) · [M10](./02-solved-numericals.md#m10) · [P15](./03-practice.md#p15) · [P26](./03-practice.md#p26) · [P41](./03-practice.md#p41) · [A12](./02-solved-numericals.md#a12)
+🎯 **More of this kind:** [M9](./02-solved-numericals.md#m9--mean-free-path-in-air) · [M10](./02-solved-numericals.md#m10--what-changes-the-mean-free-path) · [P15](./03-practice.md#p15--bigger-molecules) · [P26](./03-practice.md#p26--time-between-collisions) · [P41](./03-practice.md#p41--matching-how-things-grow-with-t) · [A12](./02-solved-numericals.md#a12--mean-free-path-statements)
 
 ---
 
@@ -824,7 +824,7 @@ Right: from $\frac12$ to $\frac38$ at the same $T$: $p=\frac{1/2}{3/8}p_0=\mathb
 
 </details>
 
-🎯 **More of this kind:** [M4](./02-solved-numericals.md#m4) · [P31](./03-practice.md#p31) · [P32](./03-practice.md#p32) · [P45](./03-practice.md#p45) · [A1](./02-solved-numericals.md#a1) · [A2](./02-solved-numericals.md#a2) · [A4](./02-solved-numericals.md#a4)
+🎯 **More of this kind:** [M4](./02-solved-numericals.md#m4--one-bulb-is-heated) · [P31](./03-practice.md#p31--piston-and-moles) · [P32](./03-practice.md#p32--piston-and-temperatures) · [P45](./03-practice.md#p45--vacuum-pump) · [A1](./02-solved-numericals.md#a1--piston-between-hot-and-cold) · [A2](./02-solved-numericals.md#a2--heating-against-a-spring) · [A4](./02-solved-numericals.md#a4--air-rushes-into-a-vacuum)
 
 ---
 
@@ -901,7 +901,7 @@ $T_{max}=\mathbf{\frac{p_0V_0}{2R}}$.
 
 </details>
 
-🎯 **More of this kind:** [M12](./02-solved-numericals.md#m12) · [P13](./03-practice.md#p13) · [P22](./03-practice.md#p22) · [P35](./03-practice.md#p35) · [P36](./03-practice.md#p36) · [P37](./03-practice.md#p37) · [P39](./03-practice.md#p39) · [A5](./02-solved-numericals.md#a5) · [A8](./02-solved-numericals.md#a8) · [A11](./02-solved-numericals.md#a11) · [A13](./02-solved-numericals.md#a13)
+🎯 **More of this kind:** [M12](./02-solved-numericals.md#m12--an-unusual-expansion) · [P13](./03-practice.md#p13--two-gases-through-a-pinhole) · [P22](./03-practice.md#p22--adiabatic-clue) · [P35](./03-practice.md#p35--heat-capacity-of-a-path) · [P36](./03-practice.md#p36--hottest-point-of-a-line) · [P37](./03-practice.md#p37--scale-height) · [P39](./03-practice.md#p39--separating-uranium) · [A5](./02-solved-numericals.md#a5--leaking-through-a-pinhole) · [A8](./02-solved-numericals.md#a8--how-high-for-half-the-pressure) · [A11](./02-solved-numericals.md#a11--small-hole-or-wide-tube) · [A13](./02-solved-numericals.md#a13--heat-along-a-straight-line)
 
 ---
 

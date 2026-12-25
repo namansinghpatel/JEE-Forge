@@ -94,7 +94,7 @@ Butane $0$, propanal $49$, propan-1-ol $97$, ethanoic acid $118$ °C. Correct.
 
 </details>
 
-🎯 **More of this kind:** [B1](./02-solved-numericals.md#b1) · [B2](./02-solved-numericals.md#b2) · [P1](./03-practice.md#p1) · [P2](./03-practice.md#p2) · [P6](./03-practice.md#p6) · [P16](./03-practice.md#p16) · [P20](./03-practice.md#p20)
+🎯 **More of this kind:** [B1](./02-solved-numericals.md#b1--names) · [B2](./02-solved-numericals.md#b2--boiling-points) · [P1](./03-practice.md#p1--ring-aldehyde) · [P2](./03-practice.md#p2--two-groups) · [P6](./03-practice.md#p6--in-pairs) · [P16](./03-practice.md#p16--isomers) · [P20](./03-practice.md#p20--no-hydrogen-bond)
 
 ---
 
@@ -164,7 +164,7 @@ $$\boxed{\mathrm{RCOCl\xrightarrow{H_2,\ Pd/BaSO_4}RCHO\qquad RCN\xrightarrow[2.
 
 </details>
 
-🎯 **More of this kind:** [A12](./02-solved-numericals.md#a12) · [B3](./02-solved-numericals.md#b3) · [B4](./02-solved-numericals.md#b4) · [M1](./02-solved-numericals.md#m1) · [M4](./02-solved-numericals.md#m4) · [P3](./03-practice.md#p3) · [P4](./03-practice.md#p4) · [P5](./03-practice.md#p5) · [P17](./03-practice.md#p17) · [P18](./03-practice.md#p18) · [P19](./03-practice.md#p19)
+🎯 **More of this kind:** [A12](./02-solved-numericals.md#a12--match) · [B3](./02-solved-numericals.md#b3--three-ways-to-benzaldehyde) · [B4](./02-solved-numericals.md#b4--a-ketone) · [M1](./02-solved-numericals.md#m1--water-on-propyne) · [M4](./02-solved-numericals.md#m4--back-from-ozone) · [P3](./03-practice.md#p3--poisoned) · [P4](./03-practice.md#p4--toluene) · [P5](./03-practice.md#p5--cadmium) · [P17](./03-practice.md#p17--nitrile) · [P18](./03-practice.md#p18--from-light) · [P19](./03-practice.md#p19--too-far)
 
 ---
 
@@ -238,7 +238,7 @@ Hydrate in water: methanal $99.9\%$, ethanal about $50\%$, propanone $0.1\%$. Co
 
 </details>
 
-🎯 **More of this kind:** [A10](./02-solved-numericals.md#a10) · [B5](./02-solved-numericals.md#b5) · [P7](./03-practice.md#p7) · [P8](./03-practice.md#p8) · [P21](./03-practice.md#p21) · [P31](./03-practice.md#p31) · [P32](./03-practice.md#p32)
+🎯 **More of this kind:** [A10](./02-solved-numericals.md#a10--hydrates-and-enols) · [B5](./02-solved-numericals.md#b5--who-is-attacked-first) · [P7](./03-practice.md#p7--faster) · [P8](./03-practice.md#p8--bisulphite) · [P21](./03-practice.md#p21--slowest) · [P31](./03-practice.md#p31--chloral) · [P32](./03-practice.md#p32--new-centre)
 
 ---
 
@@ -312,7 +312,7 @@ Oxime of propanone: $58+33-18=73$: $\mathrm{C_3H_7NO}$: $73$. Correct.
 
 </details>
 
-🎯 **More of this kind:** [A14](./02-solved-numericals.md#a14) · [B6](./02-solved-numericals.md#b6) · [B7](./02-solved-numericals.md#b7) · [M15](./02-solved-numericals.md#m15) · [P22](./03-practice.md#p22) · [P44](./03-practice.md#p44)
+🎯 **More of this kind:** [A14](./02-solved-numericals.md#a14--acid-first) · [B6](./02-solved-numericals.md#b6--cyanohydrin) · [B7](./02-solved-numericals.md#b7--cn) · [M15](./02-solved-numericals.md#m15--which-nitrogen) · [P22](./03-practice.md#p22--two-oximes) · [P44](./03-practice.md#p44--which-group-moves)
 
 ---
 
@@ -381,7 +381,7 @@ Clemmensen for a molecule with an acetal.
 
 </details>
 
-🎯 **More of this kind:** [B8](./02-solved-numericals.md#b8) · [M2](./02-solved-numericals.md#m2) · [P9](./03-practice.md#p9) · [P23](./03-practice.md#p23)
+🎯 **More of this kind:** [B8](./02-solved-numericals.md#b8--three-reductions) · [M2](./02-solved-numericals.md#m2--choose-the-reduction) · [P9](./03-practice.md#p9--in-base) · [P23](./03-practice.md#p23--keep-the-double-bond)
 
 ---
 
@@ -455,7 +455,7 @@ Ethanal: Tollens yes, iodoform yes. The only aldehyde with both. Correct.
 
 </details>
 
-🎯 **More of this kind:** [A7](./02-solved-numericals.md#a7) · [B9](./02-solved-numericals.md#b9) · [B10](./02-solved-numericals.md#b10) · [M3](./02-solved-numericals.md#m3) · [M9](./02-solved-numericals.md#m9) · [P10](./03-practice.md#p10) · [P24](./03-practice.md#p24)
+🎯 **More of this kind:** [A7](./02-solved-numericals.md#a7--classic) · [B9](./02-solved-numericals.md#b9--tell-apart) · [B10](./02-solved-numericals.md#b10--yellow-solid) · [M3](./02-solved-numericals.md#m3--unknown-ketone) · [M9](./02-solved-numericals.md#m9--iodoform-by-weight) · [P10](./03-practice.md#p10--mirror) · [P24](./03-practice.md#p24--red-or-not)
 
 ---
 
@@ -529,7 +529,7 @@ Joining the C=O carbons of both molecules, or the end carbon $\gamma$.
 
 </details>
 
-🎯 **More of this kind:** [A2](./02-solved-numericals.md#a2) · [B11](./02-solved-numericals.md#b11) · [M5](./02-solved-numericals.md#m5) · [M6](./02-solved-numericals.md#m6) · [M8](./02-solved-numericals.md#m8) · [P11](./03-practice.md#p11) · [P25](./03-practice.md#p25) · [P40](./03-practice.md#p40)
+🎯 **More of this kind:** [A2](./02-solved-numericals.md#a2--rings-from-diketones) · [B11](./02-solved-numericals.md#b11--aldol) · [M5](./02-solved-numericals.md#m5--how-many-aldols) · [M6](./02-solved-numericals.md#m6--one-product-only) · [M8](./02-solved-numericals.md#m8--sort-them) · [P11](./03-practice.md#p11--no-aldol) · [P25](./03-practice.md#p25--acetone-and-benzaldehyde) · [P40](./03-practice.md#p40--six-members)
 
 ---
 
@@ -603,7 +603,7 @@ Reaction in $\mathrm{D_2O}$: no D on the carbon of the alcohol: H came directly 
 
 </details>
 
-🎯 **More of this kind:** [A9](./02-solved-numericals.md#a9) · [B12](./02-solved-numericals.md#b12) · [M7](./02-solved-numericals.md#m7) · [P12](./03-practice.md#p12) · [P26](./03-practice.md#p26) · [P33](./03-practice.md#p33)
+🎯 **More of this kind:** [A9](./02-solved-numericals.md#a9--four-times-formaldehyde) · [B12](./02-solved-numericals.md#b12--without-α-h) · [M7](./02-solved-numericals.md#m7--who-is-oxidised) · [P12](./03-practice.md#p12--formalin) · [P26](./03-practice.md#p26--hydride) · [P33](./03-practice.md#p33--crossed)
 
 ---
 
@@ -677,7 +677,7 @@ Both C–O bonds in formate: $127$ pm, between C=O ($120$) and C–O ($134$). Co
 
 </details>
 
-🎯 **More of this kind:** [A13](./02-solved-numericals.md#a13) · [B13](./02-solved-numericals.md#b13) · [M10](./02-solved-numericals.md#m10) · [P14](./03-practice.md#p14) · [P28](./03-practice.md#p28) · [P34](./03-practice.md#p34) · [P35](./03-practice.md#p35)
+🎯 **More of this kind:** [A13](./02-solved-numericals.md#a13--how-much-is-ion) · [B13](./02-solved-numericals.md#b13--halogen-acids) · [M10](./02-solved-numericals.md#m10--acids-on-the-ring) · [P14](./03-practice.md#p14--strongest) · [P28](./03-practice.md#p28--place-of-chlorine) · [P34](./03-practice.md#p34--ortho-effect) · [P35](./03-practice.md#p35--neutral-equivalent)
 
 ---
 
@@ -746,7 +746,7 @@ Ethylbenzene gives phenylethanoic acid. No: benzoic acid.
 
 </details>
 
-🎯 **More of this kind:** [B14](./02-solved-numericals.md#b14) · [M12](./02-solved-numericals.md#m12) · [P13](./03-practice.md#p13) · [P27](./03-practice.md#p27)
+🎯 **More of this kind:** [B14](./02-solved-numericals.md#b14--three-ways-to-an-acid) · [M12](./02-solved-numericals.md#m12--order-of-steps) · [P13](./03-practice.md#p13--one-c-more) · [P27](./03-practice.md#p27--no-benzoic-acid)
 
 ---
 
@@ -816,7 +816,7 @@ Sodium ethanoate: soda lime gives methane, electrolysis ethane. Correct.
 
 </details>
 
-🎯 **More of this kind:** [A8](./02-solved-numericals.md#a8) · [B15](./02-solved-numericals.md#b15) · [M11](./02-solved-numericals.md#m11) · [M13](./02-solved-numericals.md#m13) · [M14](./02-solved-numericals.md#m14) · [P15](./03-practice.md#p15) · [P29](./03-practice.md#p29) · [P30](./03-practice.md#p30)
+🎯 **More of this kind:** [A8](./02-solved-numericals.md#a8--silver-salt) · [B15](./02-solved-numericals.md#b15--four-products) · [M11](./02-solved-numericals.md#m11--ester-balance) · [M13](./02-solved-numericals.md#m13--to-an-amino-acid) · [M14](./02-solved-numericals.md#m14--two-ways-to-lose-carbon-dioxide) · [P15](./03-practice.md#p15--fizz) · [P29](./03-practice.md#p29--meta) · [P30](./03-practice.md#p30--four-carbons)
 
 ---
 
@@ -890,7 +890,7 @@ Acetyl chloride smokes in moist air, ethyl ethanoate stands in water for months.
 
 </details>
 
-🎯 **More of this kind:** [A3](./02-solved-numericals.md#a3) · [A14](./02-solved-numericals.md#a14) · [A15](./02-solved-numericals.md#a15) · [P36](./03-practice.md#p36) · [P37](./03-practice.md#p37) · [P38](./03-practice.md#p38)
+🎯 **More of this kind:** [A3](./02-solved-numericals.md#a3--only-the-ester) · [A14](./02-solved-numericals.md#a14--acid-first) · [A15](./02-solved-numericals.md#a15--the-ladder) · [P36](./03-practice.md#p36--anhydride) · [P37](./03-practice.md#p37--slow-one) · [P38](./03-practice.md#p38--cap)
 
 ---
 
@@ -964,7 +964,7 @@ C=O at α or γ would do the same. Only β closes the ring of six.
 
 </details>
 
-🎯 **More of this kind:** [A1](./02-solved-numericals.md#a1) · [A4](./02-solved-numericals.md#a4) · [A5](./02-solved-numericals.md#a5) · [A6](./02-solved-numericals.md#a6) · [A11](./02-solved-numericals.md#a11) · [P39](./03-practice.md#p39) · [P41](./03-practice.md#p41) · [P42](./03-practice.md#p42) · [P43](./03-practice.md#p43) · [P45](./03-practice.md#p45)
+🎯 **More of this kind:** [A1](./02-solved-numericals.md#a1--which-lose-carbon-dioxide) · [A4](./02-solved-numericals.md#a4--two-esters) · [A5](./02-solved-numericals.md#a5--o-steps-in) · [A6](./02-solved-numericals.md#a6--nylon-ring) · [A11](./02-solved-numericals.md#a11--perkin-closes-a-ring) · [P39](./03-practice.md#p39--spice) · [P41](./03-practice.md#p41--benzoin) · [P42](./03-practice.md#p42--malonic-acid) · [P43](./03-practice.md#p43--ring-ester) · [P45](./03-practice.md#p45--tert-butyl)
 
 ---
 

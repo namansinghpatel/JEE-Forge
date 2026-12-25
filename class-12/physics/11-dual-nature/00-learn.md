@@ -93,7 +93,7 @@ Red $700$ nm: $1.8$ eV, violet $400$ nm: $3.1$ eV. Violet is the stronger packet
 
 </details>
 
-🎯 **More of this kind:** [B1](./02-solved-numericals.md#b1) · [B7](./02-solved-numericals.md#b7) · [P1](./03-practice.md#p1) · [P2](./03-practice.md#p2) · [P3](./03-practice.md#p3) · [P12](./03-practice.md#p12) · [P15](./03-practice.md#p15) · [M4](./02-solved-numericals.md#m4) · [P18](./03-practice.md#p18)
+🎯 **More of this kind:** [B1](./02-solved-numericals.md#b1--one-photon) · [B7](./02-solved-numericals.md#b7--laser) · [P1](./03-practice.md#p1--orange) · [P2](./03-practice.md#p2--backwards) · [P3](./03-practice.md#p3--push-of-a-photon) · [P12](./03-practice.md#p12--at-rest) · [P15](./03-practice.md#p15--dimension) · [M4](./02-solved-numericals.md#m4--sodium-lamp) · [P18](./03-practice.md#p18--photon-stream)
 
 ---
 
@@ -161,7 +161,7 @@ Caesium $2.14$ eV: $\lambda_0=580$ nm: yellow light still works, red not. Correc
 
 </details>
 
-🎯 **More of this kind:** [B3](./02-solved-numericals.md#b3) · [B4](./02-solved-numericals.md#b4) · [B15](./02-solved-numericals.md#b15) · [P4](./03-practice.md#p4) · [P5](./03-practice.md#p5)
+🎯 **More of this kind:** [B3](./02-solved-numericals.md#b3--threshold-wavelength) · [B4](./02-solved-numericals.md#b4--threshold-frequency) · [B15](./02-solved-numericals.md#b15--which-metals) · [P4](./03-practice.md#p4--frequency) · [P5](./03-practice.md#p5--enough)
 
 ---
 
@@ -234,7 +234,7 @@ Double frequency, double $K$. No: the price is paid only once, so **more** than 
 
 </details>
 
-🎯 **More of this kind:** [B2](./02-solved-numericals.md#b2) · [B5](./02-solved-numericals.md#b5) · [P6](./03-practice.md#p6) · [M3](./02-solved-numericals.md#m3) · [M13](./02-solved-numericals.md#m13) · [P17](./03-practice.md#p17) · [P19](./03-practice.md#p19) · [P25](./03-practice.md#p25)
+🎯 **More of this kind:** [B2](./02-solved-numericals.md#b2--first-einstein) · [B5](./02-solved-numericals.md#b5--caesium) · [P6](./03-practice.md#p6--rest) · [M3](./02-solved-numericals.md#m3--speeds) · [M13](./02-solved-numericals.md#m13--mixed-light) · [P17](./03-practice.md#p17--equal-parts) · [P19](./03-practice.md#p19--double-frequency) · [P25](./03-practice.md#p25--two-lights)
 
 ---
 
@@ -307,7 +307,7 @@ $V_0$ is the voltage that frees the electrons. It **stops** them.
 
 </details>
 
-🎯 **More of this kind:** [B6](./02-solved-numericals.md#b6) · [M1](./02-solved-numericals.md#m1) · [M2](./02-solved-numericals.md#m2) · [M14](./02-solved-numericals.md#m14) · [P16](./03-practice.md#p16)
+🎯 **More of this kind:** [B6](./02-solved-numericals.md#b6--from-volt-to-joule) · [M1](./02-solved-numericals.md#m1--two-colours) · [M2](./02-solved-numericals.md#m2--twice-the-wavelength) · [M14](./02-solved-numericals.md#m14--at-the-collector) · [P16](./03-practice.md#p16--ultraviolet)
 
 ---
 
@@ -377,7 +377,7 @@ The curve starts at the origin (this is drawn so in one corner of the mind map).
 
 </details>
 
-🎯 **More of this kind:** [B13](./02-solved-numericals.md#b13) · [M5](./02-solved-numericals.md#m5) · [M6](./02-solved-numericals.md#m6) · [P7](./03-practice.md#p7) · [P26](./03-practice.md#p26)
+🎯 **More of this kind:** [B13](./02-solved-numericals.md#b13--twice-as-bright) · [M5](./02-solved-numericals.md#m5--how-much-current) · [M6](./02-solved-numericals.md#m6--lamp-further-away) · [P7](./03-practice.md#p7--brighter) · [P26](./03-practice.md#p26--counting)
 
 ---
 
@@ -450,7 +450,7 @@ $\nu-\nu_0=10^{15}$ Hz: $4.14$ V. A $4.14$ eV photon more. Correct.
 
 </details>
 
-🎯 **More of this kind:** [B14](./02-solved-numericals.md#b14) · [M12](./02-solved-numericals.md#m12) · [P8](./03-practice.md#p8) · [P27](./03-practice.md#p27) · [P30](./03-practice.md#p30)
+🎯 **More of this kind:** [B14](./02-solved-numericals.md#b14--millikan) · [M12](./02-solved-numericals.md#m12--from-the-graph) · [P8](./03-practice.md#p8--slope) · [P27](./03-practice.md#p27--two-metals) · [P30](./03-practice.md#p30--half-a-volt-more)
 
 ---
 
@@ -523,7 +523,7 @@ $v\to0$: $\lambda\to\infty$: nothing to notice for a resting stone. Fine.
 
 </details>
 
-🎯 **More of this kind:** [B10](./02-solved-numericals.md#b10) · [B12](./02-solved-numericals.md#b12) · [P11](./03-practice.md#p11) · [P13](./03-practice.md#p13) · [P14](./03-practice.md#p14) · [P24](./03-practice.md#p24) · [M10](./02-solved-numericals.md#m10)
+🎯 **More of this kind:** [B10](./02-solved-numericals.md#b10--bullet) · [B12](./02-solved-numericals.md#b12--both-1-nm) · [P11](./03-practice.md#p11--proton) · [P13](./03-practice.md#p13--same-push) · [P14](./03-practice.md#p14--speed) · [P24](./03-practice.md#p24--same-speed) · [M10](./02-solved-numericals.md#m10--same-wavelength)
 
 ---
 
@@ -592,7 +592,7 @@ Using $\frac{1240}\lambda$ for electrons, or $12.27$ for protons.
 
 </details>
 
-🎯 **More of this kind:** [B8](./02-solved-numericals.md#b8) · [B9](./02-solved-numericals.md#b9) · [B11](./02-solved-numericals.md#b11) · [M7](./02-solved-numericals.md#m7) · [M8](./02-solved-numericals.md#m8) · [M9](./02-solved-numericals.md#m9) · [M11](./02-solved-numericals.md#m11) · [P9](./03-practice.md#p9) · [P10](./03-practice.md#p10) · [P20](./03-practice.md#p20) · [P21](./03-practice.md#p21) · [P22](./03-practice.md#p22) · [P23](./03-practice.md#p23) · [P28](./03-practice.md#p28)
+🎯 **More of this kind:** [B8](./02-solved-numericals.md#b8--electron-100-v) · [B9](./02-solved-numericals.md#b9--electron-54-v) · [B11](./02-solved-numericals.md#b11--same-energy) · [M7](./02-solved-numericals.md#m7--proton-and-alpha) · [M8](./02-solved-numericals.md#m8--thermal-neutron) · [M9](./02-solved-numericals.md#m9--sixteen-times) · [M11](./02-solved-numericals.md#m11--same-energy-light-and-matter) · [P9](./03-practice.md#p9--150-volt) · [P10](./03-practice.md#p10--400-volt) · [P20](./03-practice.md#p20--four-times) · [P21](./03-practice.md#p21--deuteron) · [P22](./03-practice.md#p22--which-voltage) · [P23](./03-practice.md#p23--hot-gas) · [P28](./03-practice.md#p28--longer-wave)
 
 ---
 
@@ -665,7 +665,7 @@ Putting $50^\circ$ into Bragg (coaching notes): $0.139$ nm does not fit.
 
 </details>
 
-🎯 **More of this kind:** [M15](./02-solved-numericals.md#m15) · [P29](./03-practice.md#p29)
+🎯 **More of this kind:** [M15](./02-solved-numericals.md#m15--crystal-test) · [P29](./03-practice.md#p29--bragg-angle)
 
 ---
 
@@ -738,7 +738,7 @@ A photon has no mass, so it cannot push.
 
 </details>
 
-🎯 **More of this kind:** [A1](./02-solved-numericals.md#a1) · [A11](./02-solved-numericals.md#a11) · [A15](./02-solved-numericals.md#a15) · [P31](./03-practice.md#p31) · [P32](./03-practice.md#p32) · [P41](./03-practice.md#p41)
+🎯 **More of this kind:** [A1](./02-solved-numericals.md#a1--pressure-of-sunlight) · [A11](./02-solved-numericals.md#a11--floating-mirror) · [A15](./02-solved-numericals.md#a15--tilted-mirror) · [P31](./03-practice.md#p31--black-plate) · [P32](./03-practice.md#p32--mirror) · [P41](./03-practice.md#p41--recoil)
 
 ---
 
@@ -811,7 +811,7 @@ The ball loses electrons for ever.
 
 </details>
 
-🎯 **More of this kind:** [A2](./02-solved-numericals.md#a2) · [A4](./02-solved-numericals.md#a4) · [A5](./02-solved-numericals.md#a5) · [A12](./02-solved-numericals.md#a12) · [P33](./03-practice.md#p33) · [P34](./03-practice.md#p34) · [P35](./03-practice.md#p35) · [P36](./03-practice.md#p36) · [P45](./03-practice.md#p45)
+🎯 **More of this kind:** [A2](./02-solved-numericals.md#a2--silver-ball) · [A4](./02-solved-numericals.md#a4--circle-in-a-field) · [A5](./02-solved-numericals.md#a5--double-speed) · [A12](./02-solved-numericals.md#a12--the-complete-ball) · [P33](./03-practice.md#p33--lonely-ball) · [P34](./03-practice.md#p34--radius) · [P35](./03-practice.md#p35--how-far) · [P36](./03-practice.md#p36--perfect-cell) · [P45](./03-practice.md#p45--light-from-hydrogen)
 
 ---
 
@@ -881,7 +881,7 @@ Adding wavelengths. Add momentum arrows, that is $\frac1\lambda$.
 
 </details>
 
-🎯 **More of this kind:** [A3](./02-solved-numericals.md#a3) · [A6](./02-solved-numericals.md#a6) · [A7](./02-solved-numericals.md#a7) · [A8](./02-solved-numericals.md#a8) · [A9](./02-solved-numericals.md#a9) · [A14](./02-solved-numericals.md#a14) · [P40](./03-practice.md#p40) · [P42](./03-practice.md#p42) · [P43](./03-practice.md#p43) · [P44](./03-practice.md#p44)
+🎯 **More of this kind:** [A3](./02-solved-numericals.md#a3--small-changes) · [A6](./02-solved-numericals.md#a6--wave-in-a-field-along) · [A7](./02-solved-numericals.md#a7--wave-in-a-field-across) · [A8](./02-solved-numericals.md#a8--two-become-one) · [A9](./02-solved-numericals.md#a9--one-becomes-two) · [A14](./02-solved-numericals.md#a14--fast-electron) · [P40](./03-practice.md#p40--more-speed) · [P42](./03-practice.md#p42--broken) · [P43](./03-practice.md#p43--three-and-four) · [P44](./03-practice.md#p44--one-moment)
 
 ---
 
@@ -954,7 +954,7 @@ Uncertainty means bad instruments. It is a property of waves.
 
 </details>
 
-🎯 **More of this kind:** [A10](./02-solved-numericals.md#a10) · [A13](./02-solved-numericals.md#a13) · [P37](./03-practice.md#p37) · [P38](./03-practice.md#p38) · [P39](./03-practice.md#p39)
+🎯 **More of this kind:** [A10](./02-solved-numericals.md#a10--electron-in-a-box) · [A13](./02-solved-numericals.md#a13--how-sharp) · [P37](./03-practice.md#p37--third-state) · [P38](./03-practice.md#p38--energy-ratio) · [P39](./03-practice.md#p39--tighter)
 
 ---
 

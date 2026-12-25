@@ -372,23 +372,23 @@ $\mathrm{RNH_2\to RN_2^+\to R^+}$: it moves and grows: butan-1-amine gives much 
 
 | Idea | Start here | Then this | Go deeper |
 |---|---|---|---|
-| Names | [B1](./02-solved-numericals.md#b1), [B2](./02-solved-numericals.md#b2), [B3](./02-solved-numericals.md#b3), [P1](./03-practice.md#p1), [P2](./03-practice.md#p2) | [M4](./02-solved-numericals.md#m4) |  |
-| Ways to amines | [B4](./02-solved-numericals.md#b4), [B13](./02-solved-numericals.md#b13), [P3](./03-practice.md#p3), [P4](./03-practice.md#p4) | [M13](./02-solved-numericals.md#m13), [P16](./03-practice.md#p16), [P17](./03-practice.md#p17) | [A13](./02-solved-numericals.md#a13) |
-| Hofmann | [P5](./03-practice.md#p5) | [M1](./02-solved-numericals.md#m1), [M5](./02-solved-numericals.md#m5) | [A1](./02-solved-numericals.md#a1) |
-| Boiling, dissolving | [B15](./02-solved-numericals.md#b15), [P6](./03-practice.md#p6) | [M14](./02-solved-numericals.md#m14), [P18](./03-practice.md#p18) |  |
-| Basic strength | [B5](./02-solved-numericals.md#b5), [B6](./02-solved-numericals.md#b6), [P7](./03-practice.md#p7) | [M15](./02-solved-numericals.md#m15), [P19](./03-practice.md#p19), [P20](./03-practice.md#p20) |  |
-| Aniline as a base | [B7](./02-solved-numericals.md#b7), [P8](./03-practice.md#p8) | [M6](./02-solved-numericals.md#m6), [P21](./03-practice.md#p21) | [A15](./02-solved-numericals.md#a15) |
-| Arms on N | [B8](./02-solved-numericals.md#b8), [P9](./03-practice.md#p9) | [M9](./02-solved-numericals.md#m9), [M11](./02-solved-numericals.md#m11), [P22](./03-practice.md#p22), [P23](./03-practice.md#p23) |  |
-| Nitrous acid | [B10](./02-solved-numericals.md#b10), [P10](./03-practice.md#p10) | [M8](./02-solved-numericals.md#m8), [P24](./03-practice.md#p24) | [A7](./02-solved-numericals.md#a7) |
-| Hinsberg | [B9](./02-solved-numericals.md#b9), [P11](./03-practice.md#p11) | [M10](./02-solved-numericals.md#m10), [P25](./03-practice.md#p25) |  |
-| Ring of aniline | [B11](./02-solved-numericals.md#b11), [B12](./02-solved-numericals.md#b12), [P12](./03-practice.md#p12), [P13](./03-practice.md#p13) | [M7](./02-solved-numericals.md#m7), [P26](./03-practice.md#p26) | [A8](./02-solved-numericals.md#a8) |
-| Diazonium | [B14](./02-solved-numericals.md#b14), [P14](./03-practice.md#p14) | [M2](./02-solved-numericals.md#m2), [M3](./02-solved-numericals.md#m3), [M12](./02-solved-numericals.md#m12), [P27](./03-practice.md#p27), [P28](./03-practice.md#p28), [P29](./03-practice.md#p29) | [A11](./02-solved-numericals.md#a11) |
-| Azo dyes | [P15](./03-practice.md#p15) | [P30](./03-practice.md#p30) | [A9](./02-solved-numericals.md#a9), [A10](./02-solved-numericals.md#a10), [P31](./03-practice.md#p31) |
-| Elimination |  |  | [A4](./02-solved-numericals.md#a4), [A5](./02-solved-numericals.md#a5), [P32](./03-practice.md#p32), [P33](./03-practice.md#p33), [P34](./03-practice.md#p34) |
-| Relatives |  |  | [A14](./02-solved-numericals.md#a14), [P35](./03-practice.md#p35), [P36](./03-practice.md#p36) |
-| Rings with N |  |  | [A6](./02-solved-numericals.md#a6), [P37](./03-practice.md#p37), [P38](./03-practice.md#p38), [P39](./03-practice.md#p39) |
-| Cation tricks |  |  | [A2](./02-solved-numericals.md#a2), [A3](./02-solved-numericals.md#a3), [P40](./03-practice.md#p40), [P41](./03-practice.md#p41) |
-| Nitrobenzene |  |  | [A12](./02-solved-numericals.md#a12), [P42](./03-practice.md#p42), [P43](./03-practice.md#p43), [P44](./03-practice.md#p44), [P45](./03-practice.md#p45) |
+| Names | [B1](./02-solved-numericals.md#b1--four-names), [B2](./02-solved-numericals.md#b2--isomers), [B3](./02-solved-numericals.md#b3--which-class), [P1](./03-practice.md#p1--side-group), [P2](./03-practice.md#p2--class) | [M4](./02-solved-numericals.md#m4--five-aromatic-isomers) |  |
+| Ways to amines | [B4](./02-solved-numericals.md#b4--two-ways-with-an-amide), [B13](./02-solved-numericals.md#b13--not-with-gabriel), [P3](./03-practice.md#p3--nitro), [P4](./03-practice.md#p4--from-nitrile) | [M13](./02-solved-numericals.md#m13--up-and-down), [P16](./03-practice.md#p16--pure-primary), [P17](./03-practice.md#p17--alcohol-to-amine) | [A13](./02-solved-numericals.md#a13--from-co-to-cn) |
+| Hofmann | [P5](./03-practice.md#p5--one-less) | [M1](./02-solved-numericals.md#m1--hofmann-with-numbers), [M5](./02-solved-numericals.md#m5--a-b-c) | [A1](./02-solved-numericals.md#a1--the-jump-keeps-its-shape) |
+| Boiling, dissolving | [B15](./02-solved-numericals.md#b15--boiling-order), [P6](./03-practice.md#p6--no-h-bond) | [M14](./02-solved-numericals.md#m14--separate-them), [P18](./03-practice.md#p18--into-water) |  |
+| Basic strength | [B5](./02-solved-numericals.md#b5--methylamines-in-water), [B6](./02-solved-numericals.md#b6--ethylamines-in-water), [P7](./03-practice.md#p7--small-number) | [M15](./02-solved-numericals.md#m15--ph-of-an-amine), [P19](./03-practice.md#p19--gas), [P20](./03-practice.md#p20--factor) |  |
+| Aniline as a base | [B7](./02-solved-numericals.md#b7--why-so-weak), [P8](./03-practice.md#p8--pull) | [M6](./02-solved-numericals.md#m6--rank-them), [P21](./03-practice.md#p21--ortho) | [A15](./02-solved-numericals.md#a15--too-narrow) |
+| Arms on N | [B8](./02-solved-numericals.md#b8--terrible-smell), [P9](./03-practice.md#p9--no-amide) | [M9](./02-solved-numericals.md#m9--count-the-amino-groups), [M11](./02-solved-numericals.md#m11--until-it-stops), [P22](./03-practice.md#p22--count), [P23](./03-practice.md#p23--isocyanide) |  |
+| Nitrous acid | [B10](./02-solved-numericals.md#b10--cold-nitrous-acid), [P10](./03-practice.md#p10--yellow-oil) | [M8](./02-solved-numericals.md#m8--measure-the-gas), [P24](./03-practice.md#p24--on-the-ring) | [A7](./02-solved-numericals.md#a7--find-a-and-b) |
+| Hinsberg | [B9](./02-solved-numericals.md#b9--hinsberg), [P11](./03-practice.md#p11--clear-in-alkali) | [M10](./02-solved-numericals.md#m10--tell-them-apart), [P25](./03-practice.md#p25--hinsberg-reagent) |  |
+| Ring of aniline | [B11](./02-solved-numericals.md#b11--bromine-water), [B12](./02-solved-numericals.md#b12--only-one-bromine), [P12](./03-practice.md#p12--white-solid), [P13](./03-practice.md#p13--no-friedelcrafts) | [M7](./02-solved-numericals.md#m7--surprise-in-nitration), [P26](./03-practice.md#p26--mass) | [A8](./02-solved-numericals.md#a8--sulphanilic-acid) |
+| Diazonium | [B14](./02-solved-numericals.md#b14--five-partners), [P14](./03-practice.md#p14--cold) | [M2](./02-solved-numericals.md#m2--three-bromines-no-nitrogen), [M3](./02-solved-numericals.md#m3--meta-place), [M12](./02-solved-numericals.md#m12--aniline-to-benzoic-acid), [P27](./03-practice.md#p27--fluorine), [P28](./03-practice.md#p28--take-it-off), [P29](./03-practice.md#p29--gas-again) | [A11](./02-solved-numericals.md#a11--meta-to-methyl) |
+| Azo dyes | [P15](./03-practice.md#p15--orange) | [P30](./03-practice.md#p30--naphthol) | [A9](./02-solved-numericals.md#a9--which-ph), [A10](./02-solved-numericals.md#a10--para-is-taken), [P31](./03-practice.md#p31--dye) |
+| Elimination |  |  | [A4](./02-solved-numericals.md#a4--against-saytzeff), [A5](./02-solved-numericals.md#a5--open-the-ring), [P32](./03-practice.md#p32--elimination), [P33](./03-practice.md#p33--no-beta-h), [P34](./03-practice.md#p34--rounds) |
+| Relatives |  |  | [A14](./02-solved-numericals.md#a14--curtius), [P35](./03-practice.md#p35--in-between), [P36](./03-practice.md#p36--schmidt) |
+| Rings with N |  |  | [A6](./02-solved-numericals.md#a6--nitrogen-in-many-coats), [P37](./03-practice.md#p37--pyridine-or-aniline), [P38](./03-practice.md#p38--six-electrons), [P39](./03-practice.md#p39--sp) |
+| Cation tricks |  |  | [A2](./02-solved-numericals.md#a2--the-ring-grows), [A3](./02-solved-numericals.md#a3--it-moves), [P40](./03-practice.md#p40--grow), [P41](./03-practice.md#p41--neopentyl) |
+| Nitrobenzene |  |  | [A12](./02-solved-numericals.md#a12--the-medium-decides), [P42](./03-practice.md#p42--hydrogen), [P43](./03-practice.md#p43--neutral), [P44](./03-practice.md#p44--half-of-them), [P45](./03-practice.md#p45--oxidation-number) |
 
 ---
 

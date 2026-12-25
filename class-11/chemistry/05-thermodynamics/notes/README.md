@@ -32,7 +32,7 @@ These sheets are useful, but please correct these points on your copy:
 | Formula poster 2, no. 8 | $\Delta H_{rxn}$ − (broken over formed) | $\Delta H_{rxn} = \sum(\text{broken})-\sum(\text{formed})$ |
 
 > [!NOTE]
-> Posters 4 and 5 use the **physics** signs ($Q = \Delta U+W$, work done **by** the gas). They are correct, but do not mix them with the chemistry formula $\Delta U = q+w$. See [Deep Dive 3](../04-deep-dive.md#3-signs).
+> Posters 4 and 5 use the **physics** signs ($Q = \Delta U+W$, work done **by** the gas). They are correct, but do not mix them with the chemistry formula $\Delta U = q+w$. See [Deep Dive 3](../04-deep-dive.md#3-chemistry-signs-and-physics-signs).
 
 ---
 

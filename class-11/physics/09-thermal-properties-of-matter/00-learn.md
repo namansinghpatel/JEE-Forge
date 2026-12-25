@@ -97,7 +97,7 @@ $C=100$: $F=212$. Correct.
 
 </details>
 
-🎯 **More of this kind:** [B1](./02-solved-numericals.md#b1) · [B2](./02-solved-numericals.md#b2) · [P1](./03-practice.md#p1) · [P2](./03-practice.md#p2)
+🎯 **More of this kind:** [B1](./02-solved-numericals.md#b1--fever) · [B2](./02-solved-numericals.md#b2--faulty-thermometer) · [P1](./03-practice.md#p1--from-f-to-c) · [P2](./03-practice.md#p2--same-number)
 
 ---
 
@@ -172,7 +172,7 @@ $0.5L_b=10$: brass $\mathbf{20}$ **cm**, steel $\mathbf{30}$ **cm**.
 
 </details>
 
-🎯 **More of this kind:** [B3](./02-solved-numericals.md#b3) · [B4](./02-solved-numericals.md#b4) · [B5](./02-solved-numericals.md#b5) · [M1](./02-solved-numericals.md#m1) · [M2](./02-solved-numericals.md#m2) · [P3](./03-practice.md#p3) · [P4](./03-practice.md#p4) · [P16](./03-practice.md#p16) · [P17](./03-practice.md#p17)
+🎯 **More of this kind:** [B3](./02-solved-numericals.md#b3--rail) · [B4](./02-solved-numericals.md#b4--hole-in-a-plate) · [B5](./02-solved-numericals.md#b5--brass-cube) · [M1](./02-solved-numericals.md#m1--clock-in-summer) · [M2](./02-solved-numericals.md#m2--steel-tape) · [P3](./03-practice.md#p3--copper-wire) · [P4](./03-practice.md#p4--aluminium-plate) · [P16](./03-practice.md#p16--hot-tyre) · [P17](./03-practice.md#p17--slow-clock)
 
 ---
 
@@ -247,7 +247,7 @@ Pressure depends only on **height** and density, not on the width of the tube.
 
 </details>
 
-🎯 **More of this kind:** [M3](./02-solved-numericals.md#m3) · [A7](./02-solved-numericals.md#a7) · [P15](./03-practice.md#p15) · [P18](./03-practice.md#p18)
+🎯 **More of this kind:** [M3](./02-solved-numericals.md#m3--overflow) · [A7](./02-solved-numericals.md#a7--two-columns) · [P15](./03-practice.md#p15--bottom-of-a-lake) · [P18](./03-practice.md#p18--hot-mercury)
 
 ---
 
@@ -316,7 +316,7 @@ Kettle $2000$ W, $1$ litre, from $20$ to $100$ °C: $\frac{4200\cdot80}{2000}=16
 
 </details>
 
-🎯 **More of this kind:** [B6](./02-solved-numericals.md#b6) · [B9](./02-solved-numericals.md#b9) · [B15](./02-solved-numericals.md#b15) · [M8](./02-solved-numericals.md#m8) · [M9](./02-solved-numericals.md#m9) · [P5](./03-practice.md#p5) · [P6](./03-practice.md#p6) · [P22](./03-practice.md#p22) · [P29](./03-practice.md#p29)
+🎯 **More of this kind:** [B6](./02-solved-numericals.md#b6--warming-water) · [B9](./02-solved-numericals.md#b9--unknown-metal) · [B15](./02-solved-numericals.md#b15--waterfall) · [M8](./02-solved-numericals.md#m8--kettle) · [M9](./02-solved-numericals.md#m9--bullet) · [P5](./03-practice.md#p5--heat-capacity) · [P6](./03-practice.md#p6--a-little-heat) · [P22](./03-practice.md#p22--brakes) · [P29](./03-practice.md#p29--solar-heater)
 
 ---
 
@@ -390,7 +390,7 @@ A flat line means a large $c$.
 
 </details>
 
-🎯 **More of this kind:** [B7](./02-solved-numericals.md#b7) · [P7](./03-practice.md#p7) · [M7](./02-solved-numericals.md#m7) · [P21](./03-practice.md#p21)
+🎯 **More of this kind:** [B7](./02-solved-numericals.md#b7--melting-ice) · [P7](./03-practice.md#p7--boiling-away) · [M7](./02-solved-numericals.md#m7--steam-into-water) · [P21](./03-practice.md#p21--steam-melts-ice)
 
 ---
 
@@ -463,7 +463,7 @@ $\mathbf{0}$ **°C**, with $\mathbf{62.5}$ **g** of ice.
 
 </details>
 
-🎯 **More of this kind:** [B8](./02-solved-numericals.md#b8) · [M5](./02-solved-numericals.md#m5) · [M6](./02-solved-numericals.md#m6) · [P8](./03-practice.md#p8) · [P20](./03-practice.md#p20) · [P43](./03-practice.md#p43) · [A9](./02-solved-numericals.md#a9)
+🎯 **More of this kind:** [B8](./02-solved-numericals.md#b8--mixing) · [M5](./02-solved-numericals.md#m5--ice-into-water) · [M6](./02-solved-numericals.md#m6--not-all-melts) · [P8](./03-practice.md#p8--equal-parts) · [P20](./03-practice.md#p20--cooling-a-drink) · [P43](./03-practice.md#p43--bath-water) · [A9](./02-solved-numericals.md#a9--very-cold-solid)
 
 ---
 
@@ -535,7 +535,7 @@ Window: $1\ \mathrm{m^2}$, $4$ mm glass, $20$ K: $\frac{0.8\cdot20}{0.004}=4000$
 
 </details>
 
-🎯 **More of this kind:** [B10](./02-solved-numericals.md#b10) · [P9](./03-practice.md#p9) · [P10](./03-practice.md#p10) · [P19](./03-practice.md#p19) · [P34](./03-practice.md#p34)
+🎯 **More of this kind:** [B10](./02-solved-numericals.md#b10--copper-rod) · [P9](./03-practice.md#p9--window) · [P10](./03-practice.md#p10--its-resistance) · [P19](./03-practice.md#p19--along-the-rod) · [P34](./03-practice.md#p34--rod-between-ice-and-steam)
 
 ---
 
@@ -605,7 +605,7 @@ $2(100-T)+(50-T)+(0-T)=0$: $T=\frac{250}4=\mathbf{62.5}$ **°C**.
 
 </details>
 
-🎯 **More of this kind:** [B11](./02-solved-numericals.md#b11) · [M10](./02-solved-numericals.md#m10) · [M11](./02-solved-numericals.md#m11) · [M12](./02-solved-numericals.md#m12) · [P23](./03-practice.md#p23) · [P24](./03-practice.md#p24) · [P31](./03-practice.md#p31) · [A8](./02-solved-numericals.md#a8) · [A13](./02-solved-numericals.md#a13) · [A14](./02-solved-numericals.md#a14)
+🎯 **More of this kind:** [B11](./02-solved-numericals.md#b11--two-resistances) · [M10](./02-solved-numericals.md#m10--two-layers) · [M11](./02-solved-numericals.md#m11--behind-or-beside-each-other) · [M12](./02-solved-numericals.md#m12--three-rods-meet) · [P23](./03-practice.md#p23--k-and-2k) · [P24](./03-practice.md#p24--wall-with-foam) · [P31](./03-practice.md#p31--steel-and-copper) · [A8](./02-solved-numericals.md#a8--flowing-water) · [A13](./02-solved-numericals.md#a13--cube-of-rods) · [A14](./02-solved-numericals.md#a14--flame-under-a-rod)
 
 ---
 
@@ -684,7 +684,7 @@ $H=\mathbf{\frac{K_0A}L(T_1-T_2)\left[1+\frac b2(T_1+T_2)\right]}$: simply $K$ a
 
 </details>
 
-🎯 **More of this kind:** [A1](./02-solved-numericals.md#a1) · [A2](./02-solved-numericals.md#a2) · [A3](./02-solved-numericals.md#a3) · [A4](./02-solved-numericals.md#a4) · [P32](./03-practice.md#p32) · [P41](./03-practice.md#p41)
+🎯 **More of this kind:** [A1](./02-solved-numericals.md#a1--ice-on-a-pond) · [A2](./02-solved-numericals.md#a2--heat-through-a-hollow-ball) · [A3](./02-solved-numericals.md#a3--pipe-with-insulation) · [A4](./02-solved-numericals.md#a4--tapered-rod) · [P32](./03-practice.md#p32--twice-as-thick) · [P41](./03-practice.md#p41--changing-conductivity)
 
 ---
 
@@ -753,7 +753,7 @@ Using °C. From $27$ to $327$ °C is not $12$ times, but from $300$ to $600$ K: 
 
 </details>
 
-🎯 **More of this kind:** [B12](./02-solved-numericals.md#b12) · [B14](./02-solved-numericals.md#b14) · [P11](./03-practice.md#p11) · [P13](./03-practice.md#p13) · [P14](./03-practice.md#p14) · [P27](./03-practice.md#p27) · [P28](./03-practice.md#p28) · [P38](./03-practice.md#p38)
+🎯 **More of this kind:** [B12](./02-solved-numericals.md#b12--twice-as-hot) · [B14](./02-solved-numericals.md#b14--radiating-plate) · [P11](./03-practice.md#p11--in-kelvin) · [P13](./03-practice.md#p13--black-or-shiny) · [P14](./03-practice.md#p14--thermos-flask) · [P27](./03-practice.md#p27--person-in-a-room) · [P28](./03-practice.md#p28--filament) · [P38](./03-practice.md#p38--giant-star)
 
 ---
 
@@ -826,7 +826,7 @@ Blue star, $\lambda_m=0.29\ \mathrm{\mu m}$: $10\thinspace000$ K, hotter than th
 
 </details>
 
-🎯 **More of this kind:** [B13](./02-solved-numericals.md#b13) · [M14](./02-solved-numericals.md#m14) · [M15](./02-solved-numericals.md#m15) · [P12](./03-practice.md#p12) · [P39](./03-practice.md#p39) · [P44](./03-practice.md#p44) · [A6](./02-solved-numericals.md#a6) · [A15](./02-solved-numericals.md#a15)
+🎯 **More of this kind:** [B13](./02-solved-numericals.md#b13--colour-of-the-sun) · [M14](./02-solved-numericals.md#m14--two-stars) · [M15](./02-solved-numericals.md#m15--hot-blue-star) · [P12](./03-practice.md#p12--your-own-radiation) · [P39](./03-practice.md#p39--hot-and-small) · [P44](./03-practice.md#p44--afterglow-of-the-big-bang) · [A6](./02-solved-numericals.md#a6--matching-powers) · [A15](./02-solved-numericals.md#a15--how-hot-is-the-sun)
 
 ---
 
@@ -903,7 +903,7 @@ Rate $\propto\frac{r^2}{r^3}=\frac1r$: $\mathbf{2:1}$: the small one cools twice
 
 </details>
 
-🎯 **More of this kind:** [M13](./02-solved-numericals.md#m13) · [P25](./03-practice.md#p25) · [P26](./03-practice.md#p26) · [P30](./03-practice.md#p30) · [P33](./03-practice.md#p33) · [A5](./02-solved-numericals.md#a5)
+🎯 **More of this kind:** [M13](./02-solved-numericals.md#m13--cup-of-tea) · [P25](./03-practice.md#p25--cooling-in-steps) · [P26](./03-practice.md#p26--rate-of-cooling) · [P30](./03-practice.md#p30--which-shape) · [P33](./03-practice.md#p33--small-and-large-ball) · [A5](./02-solved-numericals.md#a5--solid-and-hollow-ball)
 
 ---
 
@@ -979,7 +979,7 @@ $I^2\propto r^3$: $I$ is $2^{3/2}=\mathbf{2.83}$ times larger. The length does n
 
 </details>
 
-🎯 **More of this kind:** [A10](./02-solved-numericals.md#a10) · [A11](./02-solved-numericals.md#a11) · [A12](./02-solved-numericals.md#a12) · [P37](./03-practice.md#p37) · [P40](./03-practice.md#p40) · [P42](./03-practice.md#p42) · [P45](./03-practice.md#p45)
+🎯 **More of this kind:** [A10](./02-solved-numericals.md#a10--temperature-of-the-earth) · [A11](./02-solved-numericals.md#a11--heat-shield) · [A12](./02-solved-numericals.md#a12--ball-in-space) · [P37](./03-practice.md#p37--farther-planet) · [P40](./03-practice.md#p40--more-shields) · [P42](./03-practice.md#p42--fuse-wire) · [P45](./03-practice.md#p45--sunlight-on-mars)
 
 ---
 

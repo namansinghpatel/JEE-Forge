@@ -103,7 +103,7 @@ $70\cdot3.7\cdot10^7=2.6\cdot10^9$: order $\mathbf{10^9}$. With $60$ or $80$ bea
 
 </details>
 
-🎯 **More of this kind:** [B3](./02-solved-numericals.md#b3) · [B4](./02-solved-numericals.md#b4) · [P3](./03-practice.md#p3) · [P11](./03-practice.md#p11) · [P15](./03-practice.md#p15) · [A13](./02-solved-numericals.md#a13)
+🎯 **More of this kind:** [B3](./02-solved-numericals.md#b3--converting-units) · [B4](./02-solved-numericals.md#b4--force-pressure-power) · [P3](./03-practice.md#p3--two-conversions) · [P11](./03-practice.md#p11--one-light-year) · [P15](./03-practice.md#p15--order-of-magnitude) · [A13](./02-solved-numericals.md#a13--a-number-hidden-in-nature)
 
 ---
 
@@ -174,7 +174,7 @@ The product of both is $LC=$ time², so $\sqrt{LC}$ also: **all three**. You nev
 
 </details>
 
-🎯 **More of this kind:** [B5](./02-solved-numericals.md#b5) · [B6](./02-solved-numericals.md#b6) · [P2](./03-practice.md#p2) · [P4](./03-practice.md#p4) · [P5](./03-practice.md#p5) · [A11](./02-solved-numericals.md#a11) · [A12](./02-solved-numericals.md#a12) · [P36](./03-practice.md#p36) · [P41](./03-practice.md#p41) · [P42](./03-practice.md#p42)
+🎯 **More of this kind:** [B5](./02-solved-numericals.md#b5--dimensions-of-g) · [B6](./02-solved-numericals.md#b6--plancks-constant) · [P2](./03-practice.md#p2--three-easy-formulas) · [P4](./03-practice.md#p4--frequency-and-angular-velocity) · [P5](./03-practice.md#p5--spring-constant) · [A11](./02-solved-numericals.md#a11--which-pairs-match) · [A12](./02-solved-numericals.md#a12--matching-constants) · [P36](./03-practice.md#p36--force-velocity-time) · [P41](./03-practice.md#p41--which-are-times) · [P42](./03-practice.md#p42--matching-four-quantities)
 
 ---
 
@@ -248,7 +248,7 @@ $\frac\alpha{\sqrt\beta}=\frac{\mathrm{MLT^{-2}}}{\mathrm{M^{1/2}T^{-1}}}=\mathb
 
 </details>
 
-🎯 **More of this kind:** [B7](./02-solved-numericals.md#b7) · [M2](./02-solved-numericals.md#m2) · [M3](./02-solved-numericals.md#m3) · [P14](./03-practice.md#p14) · [P16](./03-practice.md#p16) · [P17](./03-practice.md#p17) · [P45](./03-practice.md#p45)
+🎯 **More of this kind:** [B7](./02-solved-numericals.md#b7--is-it-consistent) · [M2](./02-solved-numericals.md#m2--constants-inside-an-equation) · [M3](./02-solved-numericals.md#m3--a-real-gas) · [P14](./03-practice.md#p14--what-is-wrong-here) · [P16](./03-practice.md#p16--polynomial-in-time) · [P17](./03-practice.md#p17--a-fractional-power) · [P45](./03-practice.md#p45--hidden-in-the-exponent)
 
 ---
 
@@ -325,7 +325,7 @@ $R=\mathbf{k\left(\frac{Et^2}\rho\right)^{1/5}}$. From photos and this formula o
 
 </details>
 
-🎯 **More of this kind:** [M1](./02-solved-numericals.md#m1) · [M9](./02-solved-numericals.md#m9) · [M10](./02-solved-numericals.md#m10) · [A8](./02-solved-numericals.md#a8) · [A9](./02-solved-numericals.md#a9) · [A10](./02-solved-numericals.md#a10) · [P18](./03-practice.md#p18) · [P19](./03-practice.md#p19) · [P38](./03-practice.md#p38) · [P39](./03-practice.md#p39) · [P40](./03-practice.md#p40)
+🎯 **More of this kind:** [M1](./02-solved-numericals.md#m1--viscosity) · [M9](./02-solved-numericals.md#m9--deriving-the-pendulum-law) · [M10](./02-solved-numericals.md#m10--vibrating-string) · [A8](./02-solved-numericals.md#a8--keplers-law-from-dimensions) · [A9](./02-solved-numericals.md#a9--radius-of-an-explosion) · [A10](./02-solved-numericals.md#a10--flow-through-a-pipe) · [P18](./03-practice.md#p18--centripetal-force) · [P19](./03-practice.md#p19--speed-of-sound) · [P38](./03-practice.md#p38--oscillating-drop) · [P39](./03-practice.md#p39--air-drag-on-a-car) · [P40](./03-practice.md#p40--terminal-speed)
 
 ---
 
@@ -395,7 +395,7 @@ Energy = force × way $=F\cdot vT$: $\mathbf{F\thinspace v\thinspace T}$. Use kn
 
 </details>
 
-🎯 **More of this kind:** [B13](./02-solved-numericals.md#b13) · [M11](./02-solved-numericals.md#m11) · [P20](./03-practice.md#p20) · [P21](./03-practice.md#p21) · [P37](./03-practice.md#p37) · [A3](./02-solved-numericals.md#a3)
+🎯 **More of this kind:** [B13](./02-solved-numericals.md#b13--newton-to-dyne) · [M11](./02-solved-numericals.md#m11--a-new-system-of-units) · [P20](./03-practice.md#p20--g-in-cgs-units) · [P21](./03-practice.md#p21--power-in-new-units) · [P37](./03-practice.md#p37--energy-velocity-time) · [A3](./02-solved-numericals.md#a3--units-made-from-nature)
 
 ---
 
@@ -468,7 +468,7 @@ $20.17-20.15=\mathbf{0.02}$ **g**: from four figures only **one** is left. Subtr
 
 </details>
 
-🎯 **More of this kind:** [B1](./02-solved-numericals.md#b1) · [B2](./02-solved-numericals.md#b2) · [B8](./02-solved-numericals.md#b8) · [B9](./02-solved-numericals.md#b9) · [P1](./03-practice.md#p1) · [P6](./03-practice.md#p6) · [P7](./03-practice.md#p7) · [P30](./03-practice.md#p30)
+🎯 **More of this kind:** [B1](./02-solved-numericals.md#b1--counting-significant-figures) · [B2](./02-solved-numericals.md#b2--rounding-off) · [B8](./02-solved-numericals.md#b8--adding-measured-values) · [B9](./02-solved-numericals.md#b9--multiplying-measured-values) · [P1](./03-practice.md#p1--count-them) · [P6](./03-practice.md#p6--subtract-correctly) · [P7](./03-practice.md#p7--divide-correctly) · [P30](./03-practice.md#p30--coins-in-a-box)
 
 ---
 
@@ -544,7 +544,7 @@ $n\ge\mathbf{50}$. The error is **divided** by the number of swings.
 
 </details>
 
-🎯 **More of this kind:** [B10](./02-solved-numericals.md#b10) · [M7](./02-solved-numericals.md#m7) · [P8](./03-practice.md#p8) · [P25](./03-practice.md#p25)
+🎯 **More of this kind:** [B10](./02-solved-numericals.md#b10--percentage-error) · [M7](./02-solved-numericals.md#m7--mean-of-several-readings) · [P8](./03-practice.md#p8--simple-error) · [P25](./03-practice.md#p25--four-readings)
 
 ---
 
@@ -614,7 +614,7 @@ $\frac{40}{50}=\mathbf{0.80}$ $\mathbf{g/cm^3}$, $\pm\mathbf{7\thinspace\%}$. Im
 
 </details>
 
-🎯 **More of this kind:** [B11](./02-solved-numericals.md#b11) · [M15](./02-solved-numericals.md#m15) · [P9](./03-practice.md#p9)
+🎯 **More of this kind:** [B11](./02-solved-numericals.md#b11--resistances-in-series) · [M15](./02-solved-numericals.md#m15--small-difference-big-error) · [P9](./03-practice.md#p9--difference-with-error)
 
 ---
 
@@ -689,7 +689,7 @@ $\frac{0.1}{20}+2\cdot\frac1{90}=0.5\thinspace\%+2.2\thinspace\%=2.7\thinspace\%
 
 </details>
 
-🎯 **More of this kind:** [B12](./02-solved-numericals.md#b12) · [M4](./02-solved-numericals.md#m4) · [M5](./02-solved-numericals.md#m5) · [M6](./02-solved-numericals.md#m6) · [M8](./02-solved-numericals.md#m8) · [P10](./03-practice.md#p10) · [P22](./03-practice.md#p22) · [P23](./03-practice.md#p23) · [P24](./03-practice.md#p24) · [P29](./03-practice.md#p29) · [P43](./03-practice.md#p43) · [P44](./03-practice.md#p44) · [A5](./02-solved-numericals.md#a5)
+🎯 **More of this kind:** [B12](./02-solved-numericals.md#b12--a-power-doubles-the-error) · [M4](./02-solved-numericals.md#m4--density-of-a-cube) · [M5](./02-solved-numericals.md#m5--finding-g-with-a-pendulum) · [M6](./02-solved-numericals.md#m6--volume-of-a-sphere) · [M8](./02-solved-numericals.md#m8--four-measured-quantities) · [P10](./03-practice.md#p10--square-and-cube) · [P22](./03-practice.md#p22--volume-of-a-cylinder) · [P23](./03-practice.md#p23--kinetic-energy) · [P24](./03-practice.md#p24--ohms-law) · [P29](./03-practice.md#p29--area-with-error) · [P43](./03-practice.md#p43--which-error-dominates) · [P44](./03-practice.md#p44--density-of-a-ball) · [A5](./02-solved-numericals.md#a5--surface-area-of-a-wire)
 
 ---
 
@@ -765,7 +765,7 @@ $Z=\frac{q-1}{q+1}=1-\frac2{q+1}$: $\Delta Z=\frac2{(q+1)^2}\Delta q=\frac2{16}\
 
 </details>
 
-🎯 **More of this kind:** [A1](./02-solved-numericals.md#a1) · [A2](./02-solved-numericals.md#a2) · [A6](./02-solved-numericals.md#a6) · [A7](./02-solved-numericals.md#a7) · [A14](./02-solved-numericals.md#a14) · [A15](./02-solved-numericals.md#a15) · [P31](./03-practice.md#p31) · [P32](./03-practice.md#p32) · [P33](./03-practice.md#p33)
+🎯 **More of this kind:** [A1](./02-solved-numericals.md#a1--resistances-in-parallel) · [A2](./02-solved-numericals.md#a2--focal-length) · [A6](./02-solved-numericals.md#a6--the-same-quantity-twice) · [A7](./02-solved-numericals.md#a7--error-inside-an-exponential) · [A14](./02-solved-numericals.md#a14--how-many-swings-should-i-count) · [A15](./02-solved-numericals.md#a15--youngs-modulus-of-a-wire) · [P31](./03-practice.md#p31--parallel-again) · [P32](./03-practice.md#p32--appears-twice) · [P33](./03-practice.md#p33--decay)
 
 ---
 
@@ -842,7 +842,7 @@ $x$ between $15$ and $16$: $x+3.3=19$: $x=\mathbf{15.7}$ **mm**. Do not trust th
 
 </details>
 
-🎯 **More of this kind:** [B14](./02-solved-numericals.md#b14) · [M12](./02-solved-numericals.md#m12) · [M13](./02-solved-numericals.md#m13) · [P12](./03-practice.md#p12) · [P26](./03-practice.md#p26) · [P28](./03-practice.md#p28) · [P34](./03-practice.md#p34) · [P35](./03-practice.md#p35) · [A4](./02-solved-numericals.md#a4)
+🎯 **More of this kind:** [B14](./02-solved-numericals.md#b14--reading-a-vernier) · [M12](./02-solved-numericals.md#m12--vernier-with-positive-zero-error) · [M13](./02-solved-numericals.md#m13--vernier-with-negative-zero-error) · [P12](./03-practice.md#p12--finer-vernier) · [P26](./03-practice.md#p26--vernier-with-zero-error) · [P28](./03-practice.md#p28--half-millimetre-scale) · [P34](./03-practice.md#p34--strange-vernier) · [P35](./03-practice.md#p35--longer-vernier-divisions) · [A4](./02-solved-numericals.md#a4--two-unusual-verniers)
 
 ---
 
@@ -916,7 +916,7 @@ Errors: $0.2\thinspace\%+3.3\thinspace\%+2\cdot1\thinspace\%=5.5\thinspace\%$: $
 
 </details>
 
-🎯 **More of this kind:** [B15](./02-solved-numericals.md#b15) · [M14](./02-solved-numericals.md#m14) · [P13](./03-practice.md#p13) · [P27](./03-practice.md#p27)
+🎯 **More of this kind:** [B15](./02-solved-numericals.md#b15--reading-a-screw-gauge) · [M14](./02-solved-numericals.md#m14--screw-gauge-with-zero-error) · [P13](./03-practice.md#p13--pitch-of-a-screw) · [P27](./03-practice.md#p27--negative-zero-error)
 
 ---
 

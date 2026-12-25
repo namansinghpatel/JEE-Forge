@@ -93,7 +93,7 @@ $\mathrm{C_4H_9Br}$: butane has two kinds of carbon, 2-methylpropane two: $4$ is
 
 </details>
 
-🎯 **More of this kind:** [B1](./02-solved-numericals.md#b1) · [B2](./02-solved-numericals.md#b2) · [B3](./02-solved-numericals.md#b3) · [P1](./03-practice.md#p1) · [P2](./03-practice.md#p2) · [P3](./03-practice.md#p3) · [P16](./03-practice.md#p16) · [P45](./03-practice.md#p45)
+🎯 **More of this kind:** [B1](./02-solved-numericals.md#b1--name-and-class) · [B2](./02-solved-numericals.md#b2--four-neighbours) · [B3](./02-solved-numericals.md#b3--isomers) · [P1](./03-practice.md#p1--name) · [P2](./03-practice.md#p2--class) · [P3](./03-practice.md#p3--two-chlorines) · [P16](./03-practice.md#p16--how-many) · [P45](./03-practice.md#p45--isomers-with-ring)
 
 ---
 
@@ -162,7 +162,7 @@ $\mathrm{CH_3Cl}$ is a gas, $\mathrm{CH_3I}$ a liquid ($42$ °C). Correct.
 
 </details>
 
-🎯 **More of this kind:** [B4](./02-solved-numericals.md#b4) · [M9](./02-solved-numericals.md#m9) · [P4](./03-practice.md#p4) · [P8](./03-practice.md#p8) · [P17](./03-practice.md#p17) · [P21](./03-practice.md#p21)
+🎯 **More of this kind:** [B4](./02-solved-numericals.md#b4--boiling-points) · [M9](./02-solved-numericals.md#m9--melting) · [P4](./03-practice.md#p4--weakest-bond) · [P8](./03-practice.md#p8--higher) · [P17](./03-practice.md#p17--dipole) · [P21](./03-practice.md#p21--heavy)
 
 ---
 
@@ -232,7 +232,7 @@ Finkelstein: NaI dissolves in acetone, NaCl and NaBr do not: the balance is pull
 
 </details>
 
-🎯 **More of this kind:** [A14](./02-solved-numericals.md#a14) · [B5](./02-solved-numericals.md#b5) · [B6](./02-solved-numericals.md#b6) · [M7](./02-solved-numericals.md#m7) · [M15](./02-solved-numericals.md#m15) · [P5](./03-practice.md#p5) · [P6](./03-practice.md#p6) · [P18](./03-practice.md#p18) · [P19](./03-practice.md#p19)
+🎯 **More of this kind:** [A14](./02-solved-numericals.md#a14--three-steps) · [B5](./02-solved-numericals.md#b5--the-clean-way) · [B6](./02-solved-numericals.md#b6--two-ways-of-hbr) · [M7](./02-solved-numericals.md#m7--one-monochloride) · [M15](./02-solved-numericals.md#m15--chlorine-in-sunlight) · [P5](./03-practice.md#p5--halogen-exchange) · [P6](./03-practice.md#p6--fluoride) · [P18](./03-practice.md#p18--anti) · [P19](./03-practice.md#p19--no-effect)
 
 ---
 
@@ -305,7 +305,7 @@ Radioactive iodide exchanged with (R)-2-iodobutane: the rotation is lost **twice
 
 </details>
 
-🎯 **More of this kind:** [B7](./02-solved-numericals.md#b7) · [B15](./02-solved-numericals.md#b15) · [M2](./02-solved-numericals.md#m2) · [M3](./02-solved-numericals.md#m3) · [M4](./02-solved-numericals.md#m4) · [P9](./03-practice.md#p9) · [P22](./03-practice.md#p22) · [P23](./03-practice.md#p23) · [P31](./03-practice.md#p31)
+🎯 **More of this kind:** [B7](./02-solved-numericals.md#b7--two-races) · [B15](./02-solved-numericals.md#b15--which-is-chiral) · [M2](./02-solved-numericals.md#m2--r-or-s) · [M3](./02-solved-numericals.md#m3--rates) · [M4](./02-solved-numericals.md#m4--primary-but-slow) · [P9](./03-practice.md#p9--best-for-sn2) · [P22](./03-practice.md#p22--order) · [P23](./03-practice.md#p23--back-side) · [P31](./03-practice.md#p31--letters)
 
 ---
 
@@ -382,7 +382,7 @@ tert-Butyl bromide reacts with water at the same speed whether a little NaOH is 
 
 </details>
 
-🎯 **More of this kind:** [A4](./02-solved-numericals.md#a4) · [M1](./02-solved-numericals.md#m1) · [P10](./03-practice.md#p10) · [P24](./03-practice.md#p24) · [P25](./03-practice.md#p25) · [P32](./03-practice.md#p32) · [P33](./03-practice.md#p33)
+🎯 **More of this kind:** [A4](./02-solved-numericals.md#a4--how-much-inversion) · [M1](./02-solved-numericals.md#m1--benzyl-family) · [P10](./03-practice.md#p10--intermediate) · [P24](./03-practice.md#p24--best-cation) · [P25](./03-practice.md#p25--water) · [P32](./03-practice.md#p32--racemic) · [P33](./03-practice.md#p33--excess)
 
 ---
 
@@ -451,7 +451,7 @@ $$\boxed{\text{SN2: }1^\circ,\text{ strong, aprotic}\qquad\text{SN1: }3^\circ,\t
 
 </details>
 
-🎯 **More of this kind:** [A1](./02-solved-numericals.md#a1) · [A11](./02-solved-numericals.md#a11) · [A15](./02-solved-numericals.md#a15) · [B8](./02-solved-numericals.md#b8) · [P11](./03-practice.md#p11) · [P34](./03-practice.md#p34)
+🎯 **More of this kind:** [A1](./02-solved-numericals.md#a1--true-about-sn) · [A11](./02-solved-numericals.md#a11--both-at-the-same-time) · [A15](./02-solved-numericals.md#a15--never) · [B8](./02-solved-numericals.md#b8--leaving) · [P11](./03-practice.md#p11--solvent) · [P34](./03-practice.md#p34--switch)
 
 ---
 
@@ -525,7 +525,7 @@ $$\boxed{\text{alc. KOH: alkene, Saytzeff}\qquad3^\circ\gt2^\circ\gt1^\circ}$$
 
 </details>
 
-🎯 **More of this kind:** [A7](./02-solved-numericals.md#a7) · [A12](./02-solved-numericals.md#a12) · [B10](./02-solved-numericals.md#b10) · [M5](./02-solved-numericals.md#m5) · [M11](./02-solved-numericals.md#m11) · [P12](./03-practice.md#p12) · [P26](./03-practice.md#p26) · [P35](./03-practice.md#p35) · [P41](./03-practice.md#p41)
+🎯 **More of this kind:** [A7](./02-solved-numericals.md#a7--fat-base) · [A12](./02-solved-numericals.md#a12--three-alkenes) · [B10](./02-solved-numericals.md#b10--alkene) · [M5](./02-solved-numericals.md#m5--two-alkenes) · [M11](./02-solved-numericals.md#m11--two-halogens) · [P12](./03-practice.md#p12--alkene) · [P26](./03-practice.md#p26--count-alkenes) · [P35](./03-practice.md#p35--alkyne) · [P41](./03-practice.md#p41--fat-base-again)
 
 ---
 
@@ -594,7 +594,7 @@ The same hand for both silver salts and both potassium salts: note that potassiu
 
 </details>
 
-🎯 **More of this kind:** [B9](./02-solved-numericals.md#b9) · [M10](./02-solved-numericals.md#m10) · [M12](./02-solved-numericals.md#m12) · [P13](./03-practice.md#p13) · [P27](./03-practice.md#p27)
+🎯 **More of this kind:** [B9](./02-solved-numericals.md#b9--two-cyanides) · [M10](./02-solved-numericals.md#m10--silver-chloride) · [M12](./02-solved-numericals.md#m12--water-or-alcohol) · [P13](./03-practice.md#p13--nitrite) · [P27](./03-practice.md#p27--one-carbon-more)
 
 ---
 
@@ -663,7 +663,7 @@ Wurtz with two different halides for one product: you get three alkanes.
 
 </details>
 
-🎯 **More of this kind:** [B11](./02-solved-numericals.md#b11) · [M6](./02-solved-numericals.md#m6) · [M8](./02-solved-numericals.md#m8) · [M13](./02-solved-numericals.md#m13) · [P14](./03-practice.md#p14) · [P28](./03-practice.md#p28) · [P36](./03-practice.md#p36)
+🎯 **More of this kind:** [B11](./02-solved-numericals.md#b11--water-in-the-flask) · [M6](./02-solved-numericals.md#m6--chain-of-reactions) · [M8](./02-solved-numericals.md#m8--detective) · [M13](./02-solved-numericals.md#m13--counting-acid-h) · [P14](./03-practice.md#p14--double) · [P28](./03-practice.md#p28--methane) · [P36](./03-practice.md#p36--deuterium)
 
 ---
 
@@ -737,7 +737,7 @@ Nitro in meta: the minus never sits there: little help. Correct.
 
 </details>
 
-🎯 **More of this kind:** [A8](./02-solved-numericals.md#a8) · [B12](./02-solved-numericals.md#b12) · [B13](./02-solved-numericals.md#b13) · [M14](./02-solved-numericals.md#m14) · [P7](./03-practice.md#p7) · [P20](./03-practice.md#p20) · [P29](./03-practice.md#p29) · [P37](./03-practice.md#p37) · [P42](./03-practice.md#p42)
+🎯 **More of this kind:** [A8](./02-solved-numericals.md#a8--nitro-groups) · [B12](./02-solved-numericals.md#b12--lazy) · [B13](./02-solved-numericals.md#b13--from-the-diazonium-salt) · [M14](./02-solved-numericals.md#m14--slow-but-where) · [P7](./03-practice.md#p7--ring) · [P20](./03-practice.md#p20--fluorobenzene) · [P29](./03-practice.md#p29--next-group) · [P37](./03-practice.md#p37--dow) · [P42](./03-practice.md#p42--best-x)
 
 ---
 
@@ -810,7 +810,7 @@ DDT: $\mathrm{(ClC_6H_4)_2CH{-}CCl_3}$: $14$ C, $9$ H, $5$ Cl: $\mathrm{C_{14}H_
 
 </details>
 
-🎯 **More of this kind:** [B14](./02-solved-numericals.md#b14) · [P15](./03-practice.md#p15) · [P30](./03-practice.md#p30)
+🎯 **More of this kind:** [B14](./02-solved-numericals.md#b14--dark-bottles) · [P15](./03-practice.md#p15--poison) · [P30](./03-practice.md#p30--ozone)
 
 ---
 
@@ -884,7 +884,7 @@ Letting the H jump to a carbon that is **not** a neighbour.
 
 </details>
 
-🎯 **More of this kind:** [A2](./02-solved-numericals.md#a2) · [A3](./02-solved-numericals.md#a3) · [A13](./02-solved-numericals.md#a13) · [P38](./03-practice.md#p38) · [P39](./03-practice.md#p39) · [P44](./03-practice.md#p44)
+🎯 **More of this kind:** [A2](./02-solved-numericals.md#a2--shift-of-h) · [A3](./02-solved-numericals.md#a3--shift-of-methyl) · [A13](./02-solved-numericals.md#a13--same-mixture) · [P38](./03-practice.md#p38--ring-grows) · [P39](./03-practice.md#p39--shift-or-not) · [P44](./03-practice.md#p44--at-once)
 
 ---
 
@@ -957,7 +957,7 @@ Taking the most stable alkene without looking whether H and X can stand anti.
 
 </details>
 
-🎯 **More of this kind:** [A5](./02-solved-numericals.md#a5) · [A6](./02-solved-numericals.md#a6) · [A9](./02-solved-numericals.md#a9) · [A10](./02-solved-numericals.md#a10) · [P40](./03-practice.md#p40) · [P43](./03-practice.md#p43)
+🎯 **More of this kind:** [A5](./02-solved-numericals.md#a5--meso-and-mirror) · [A6](./02-solved-numericals.md#a6--only-one-h-fits) · [A9](./02-solved-numericals.md#a9--benzyne) · [A10](./02-solved-numericals.md#a10--alone-or-with-pyridine) · [P40](./03-practice.md#p40--opposite) · [P43](./03-practice.md#p43--same-side)
 
 ---
 

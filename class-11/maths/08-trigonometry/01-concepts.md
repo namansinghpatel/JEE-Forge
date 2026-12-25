@@ -390,18 +390,18 @@ $$\sin\alpha+\sin(\alpha+\beta)+\dots=\frac{\sin\frac{n\beta}2}{\sin\frac\beta2}
 
 | Idea | Start here | Then this | Go deeper |
 |---|---|---|---|
-| Angles, unit circle | [B1](./02-solved-numericals.md#b1), [B3](./02-solved-numericals.md#b3), [B4](./02-solved-numericals.md#b4) | [M3](./02-solved-numericals.md#m3), [P34](./03-practice.md#p34) | [P45](./03-practice.md#p45) |
-| Identities | [B7](./02-solved-numericals.md#b7) | [M2](./02-solved-numericals.md#m2), [P20](./03-practice.md#p20) | [A14](./02-solved-numericals.md#a14) |
-| Allied angles | [B5](./02-solved-numericals.md#b5), [B6](./02-solved-numericals.md#b6) | [P4](./03-practice.md#p4) | [P31](./03-practice.md#p31) |
-| Compound angles | [B8](./02-solved-numericals.md#b8), [B10](./02-solved-numericals.md#b10) | [M1](./02-solved-numericals.md#m1), [P17](./03-practice.md#p17) | [A15](./02-solved-numericals.md#a15) |
-| Double and half | [B9](./02-solved-numericals.md#b9) | [M6](./02-solved-numericals.md#m6), [P18](./03-practice.md#p18) | [A2](./02-solved-numericals.md#a2), [A13](./02-solved-numericals.md#a13) |
-| Sum and product | [B11](./02-solved-numericals.md#b11) | [M5](./02-solved-numericals.md#m5), [P19](./03-practice.md#p19) | [A8](./02-solved-numericals.md#a8), [P33](./03-practice.md#p33) |
-| Equations | [B13](./02-solved-numericals.md#b13), [P13](./03-practice.md#p13) | [M7](./02-solved-numericals.md#m7), [M8](./02-solved-numericals.md#m8), [M9](./02-solved-numericals.md#m9) | [A3](./02-solved-numericals.md#a3), [A9](./02-solved-numericals.md#a9), [P36](./03-practice.md#p36) |
-| Range | [B12](./02-solved-numericals.md#b12) | [M10](./02-solved-numericals.md#m10), [M15](./02-solved-numericals.md#m15) | [A5](./02-solved-numericals.md#a5), [P41](./03-practice.md#p41) |
-| Triangles | [P25](./03-practice.md#p25), [P26](./03-practice.md#p26) | [M11](./02-solved-numericals.md#m11), [M12](./02-solved-numericals.md#m12) | [A10](./02-solved-numericals.md#a10), [A11](./02-solved-numericals.md#a11) |
-| Heights | [B15](./02-solved-numericals.md#b15), [P28](./03-practice.md#p28) | [M13](./02-solved-numericals.md#m13) | [A12](./02-solved-numericals.md#a12), [P42](./03-practice.md#p42) |
-| Angle sum 180° | [P37](./03-practice.md#p37) | [M14](./02-solved-numericals.md#m14) | [A4](./02-solved-numericals.md#a4) |
-| Long products | [M4](./02-solved-numericals.md#m4) | [P32](./03-practice.md#p32) | [A1](./02-solved-numericals.md#a1), [A6](./02-solved-numericals.md#a6), [A13](./02-solved-numericals.md#a13) |
+| Angles, unit circle | [B1](./02-solved-numericals.md#b1--degrees-and-radians), [B3](./02-solved-numericals.md#b3--other-ratios), [B4](./02-solved-numericals.md#b4--large-angles) | [M3](./02-solved-numericals.md#m3--secant-and-tangent), [P34](./03-practice.md#p34--which-are-true) | [P45](./03-practice.md#p45--distance-to-a-star) |
+| Identities | [B7](./02-solved-numericals.md#b7--an-identity) | [M2](./02-solved-numericals.md#m2--known-sum), [P20](./03-practice.md#p20--sixth-powers) | [A14](./02-solved-numericals.md#a14--power-sum) |
+| Allied angles | [B5](./02-solved-numericals.md#b5--allied-angles), [B6](./02-solved-numericals.md#b6--simplify) | [P4](./03-practice.md#p4--exact-value) | [P31](./03-practice.md#p31--four-cosines) |
+| Compound angles | [B8](./02-solved-numericals.md#b8--fifteen-degrees), [B10](./02-solved-numericals.md#b10--tangent-of-a-sum) | [M1](./02-solved-numericals.md#m1--compound-angle), [P17](./03-practice.md#p17--product-with-one) | [A15](./02-solved-numericals.md#a15--least-value-with-tangents) |
+| Double and half | [B9](./02-solved-numericals.md#b9--double-angle) | [M6](./02-solved-numericals.md#m6--half-angle), [P18](./03-practice.md#p18--triple-angle) | [A2](./02-solved-numericals.md#a2--eighteen-degrees), [A13](./02-solved-numericals.md#a13--cosines-in-a-row) |
+| Sum and product | [B11](./02-solved-numericals.md#b11--sum-into-product) | [M5](./02-solved-numericals.md#m5--sum-of-three), [P19](./03-practice.md#p19--difference-of-cosines) | [A8](./02-solved-numericals.md#a8--system-on-a-circle), [P33](./03-practice.md#p33--cosec-and-sec) |
+| Equations | [B13](./02-solved-numericals.md#b13--simple-equation), [P13](./03-practice.md#p13--all-solutions) | [M7](./02-solved-numericals.md#m7--quadratic-equation), [M8](./02-solved-numericals.md#m8--do-not-divide), [M9](./02-solved-numericals.md#m9--linear-equation) | [A3](./02-solved-numericals.md#a3--number-of-solutions), [A9](./02-solved-numericals.md#a9--when-has-it-a-solution), [P36](./03-practice.md#p36--number-of-solutions) |
+| Range | [B12](./02-solved-numericals.md#b12--greatest-value) | [M10](./02-solved-numericals.md#m10--range), [M15](./02-solved-numericals.md#m15--fourth-powers) | [A5](./02-solved-numericals.md#a5--extreme-of-a-fraction), [P41](./03-practice.md#p41--least-of-a-sum) |
+| Triangles | [P25](./03-practice.md#p25--cosine-rule), [P26](./03-practice.md#p26--sine-rule) | [M11](./02-solved-numericals.md#m11--sides-and-angles), [M12](./02-solved-numericals.md#m12--two-triangles) | [A10](./02-solved-numericals.md#a10--area-and-circumradius), [A11](./02-solved-numericals.md#a11--which-triangle) |
+| Heights | [B15](./02-solved-numericals.md#b15--height-of-a-tower), [P28](./03-practice.md#p28--river) | [M13](./02-solved-numericals.md#m13--two-angles-of-elevation) | [A12](./02-solved-numericals.md#a12--tower-on-a-hill), [P42](./03-practice.md#p42--two-buildings) |
+| Angle sum 180° | [P37](./03-practice.md#p37--three-angles) | [M14](./02-solved-numericals.md#m14--tangent-sum-in-a-triangle) | [A4](./02-solved-numericals.md#a4--statements-about-a-triangle) |
+| Long products | [M4](./02-solved-numericals.md#m4--product-of-cosines) | [P32](./03-practice.md#p32--product-of-sines) | [A1](./02-solved-numericals.md#a1--sine-product), [A6](./02-solved-numericals.md#a6--telescoping-tangent), [A13](./02-solved-numericals.md#a13--cosines-in-a-row) |
 
 ---
 

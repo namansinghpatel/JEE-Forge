@@ -138,7 +138,7 @@ The line $lx+my=1$ meets a curve of degree $2$ in $A$ and $B$. The lines $OA$ an
 Now every term has degree $2$: a pair of lines through $O$. "$\angle AOB=90^\circ$" is: coefficient of $x^2$ $+$ coefficient of $y^2$ $=0$.
 
 > [!TIP]
-> You multiply by $1$, only written in another way. See [A9](./02-solved-numericals.md#a9).
+> You multiply by $1$, only written in another way. See [A9](./02-solved-numericals.md#a9--joint-equation).
 
 </details>
 

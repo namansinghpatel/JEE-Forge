@@ -101,7 +101,7 @@ $y'=x+y$ and $y=e^x-x-1$: $y'=e^x-1$ and $x+y=e^x-1$. Correct.
 
 </details>
 
-🎯 **More of this kind:** [A9](./02-solved-numericals.md#a9) · [B3](./02-solved-numericals.md#b3) · [B15](./02-solved-numericals.md#b15) · [P3](./03-practice.md#p3) · [P17](./03-practice.md#p17) · [P31](./03-practice.md#p31) · [P32](./03-practice.md#p32)
+🎯 **More of this kind:** [A9](./02-solved-numericals.md#a9--read-the-field) · [B3](./02-solved-numericals.md#b3--test-a-solution) · [B15](./02-solved-numericals.md#b15--constants) · [P3](./03-practice.md#p3--check) · [P17](./03-practice.md#p17--how-many) · [P31](./03-practice.md#p31--flat-arrows) · [P32](./03-practice.md#p32--no-crossing)
 
 ---
 
@@ -170,7 +170,7 @@ $\frac1{y'}+y=x$: $1=(x-y)y'$: order $1$, degree $1$. Correct.
 
 </details>
 
-🎯 **More of this kind:** [B1](./02-solved-numericals.md#b1) · [B2](./02-solved-numericals.md#b2) · [P1](./03-practice.md#p1) · [P2](./03-practice.md#p2) · [P16](./03-practice.md#p16)
+🎯 **More of this kind:** [B1](./02-solved-numericals.md#b1--order-and-degree) · [B2](./02-solved-numericals.md#b2--not-defined) · [P1](./03-practice.md#p1--power) · [P2](./03-practice.md#p2--root) · [P16](./03-practice.md#p16--hidden-power)
 
 ---
 
@@ -242,7 +242,7 @@ $y=(x+a)^2$: $y'=2(x+a)$: $(y')^2=4y$. One constant, order $1$. Correct.
 
 </details>
 
-🎯 **More of this kind:** [B4](./02-solved-numericals.md#b4) · [B5](./02-solved-numericals.md#b5) · [M1](./02-solved-numericals.md#m1) · [M2](./02-solved-numericals.md#m2) · [P4](./03-practice.md#p4) · [P18](./03-practice.md#p18) · [P19](./03-practice.md#p19)
+🎯 **More of this kind:** [B4](./02-solved-numericals.md#b4--two-constants) · [B5](./02-solved-numericals.md#b5--lines) · [M1](./02-solved-numericals.md#m1--melt-the-constants) · [M2](./02-solved-numericals.md#m2--circles-touching-the-axis) · [P4](./03-practice.md#p4--one-constant) · [P18](./03-practice.md#p18--parabolas) · [P19](./03-practice.md#p19--circles-on-the-axis)
 
 ---
 
@@ -312,7 +312,7 @@ Writing $C$ at the very end: $\ln y=x^2$, so $y=e^{x^2}+C$. Wrong: $y=Ae^{x^2}$.
 
 </details>
 
-🎯 **More of this kind:** [B6](./02-solved-numericals.md#b6) · [B7](./02-solved-numericals.md#b7) · [B8](./02-solved-numericals.md#b8) · [P5](./03-practice.md#p5) · [P6](./03-practice.md#p6) · [P20](./03-practice.md#p20)
+🎯 **More of this kind:** [B6](./02-solved-numericals.md#b6--separate) · [B7](./02-solved-numericals.md#b7--two-arcs) · [B8](./02-solved-numericals.md#b8--sum-in-the-exponent) · [P5](./03-practice.md#p5--easy) · [P6](./03-practice.md#p6--cubes) · [P20](./03-practice.md#p20--branch)
 
 ---
 
@@ -382,7 +382,7 @@ $y=vx$, so $y'=v'x$. The $v$ is missing.
 
 </details>
 
-🎯 **More of this kind:** [A8](./02-solved-numericals.md#a8) · [B9](./02-solved-numericals.md#b9) · [M3](./02-solved-numericals.md#m3) · [M4](./02-solved-numericals.md#m4) · [M5](./02-solved-numericals.md#m5) · [M12](./02-solved-numericals.md#m12) · [P7](./03-practice.md#p7) · [P21](./03-practice.md#p21) · [P22](./03-practice.md#p22)
+🎯 **More of this kind:** [A8](./02-solved-numericals.md#a8--shift-first) · [B9](./02-solved-numericals.md#b9--homogeneous) · [M3](./02-solved-numericals.md#m3--sum-squared) · [M4](./02-solved-numericals.md#m4--sum-of-squares) · [M5](./02-solved-numericals.md#m5--logs-inside) · [M12](./02-solved-numericals.md#m12--with-a-root) · [P7](./03-practice.md#p7--is-it-homogeneous) · [P21](./03-practice.md#p21--cosine) · [P22](./03-practice.md#p22--tangent-of-the-ratio)
 
 ---
 
@@ -452,7 +452,7 @@ $xy'+2y=x^2$ with IF $=e^{2x}$. First divide by $x$: IF $=x^2$.
 
 </details>
 
-🎯 **More of this kind:** [B10](./02-solved-numericals.md#b10) · [B11](./02-solved-numericals.md#b11) · [B12](./02-solved-numericals.md#b12) · [M6](./02-solved-numericals.md#m6) · [M15](./02-solved-numericals.md#m15) · [P8](./03-practice.md#p8) · [P9](./03-practice.md#p9) · [P10](./03-practice.md#p10) · [P23](./03-practice.md#p23) · [P24](./03-practice.md#p24)
+🎯 **More of this kind:** [B10](./02-solved-numericals.md#b10--linear) · [B11](./02-solved-numericals.md#b11--first-divide) · [B12](./02-solved-numericals.md#b12--with-tan) · [M6](./02-solved-numericals.md#m6--starting-value-and-maximum) · [M15](./02-solved-numericals.md#m15--value-at-2) · [P8](./03-practice.md#p8--if-1) · [P9](./03-practice.md#p9--if-2) · [P10](./03-practice.md#p10--if-3) · [P23](./03-practice.md#p23--start-at-1) · [P24](./03-practice.md#p24--limit)
 
 ---
 
@@ -520,7 +520,7 @@ Integrating $Q(y)$ with $dx$.
 
 </details>
 
-🎯 **More of this kind:** [M7](./02-solved-numericals.md#m7) · [M8](./02-solved-numericals.md#m8) · [P11](./03-practice.md#p11) · [P25](./03-practice.md#p25)
+🎯 **More of this kind:** [M7](./02-solved-numericals.md#m7--turn-it-round) · [M8](./02-solved-numericals.md#m8--arc-tangent) · [P11](./03-practice.md#p11--in-y-or-in-x) · [P25](./03-practice.md#p25--solve-it)
 
 ---
 
@@ -593,7 +593,7 @@ $100\to50\to25$ °C in a warm room. The tea never gets colder than the room.
 
 </details>
 
-🎯 **More of this kind:** [A7](./02-solved-numericals.md#a7) · [B13](./02-solved-numericals.md#b13) · [M9](./02-solved-numericals.md#m9) · [M14](./02-solved-numericals.md#m14) · [P12](./03-practice.md#p12) · [P13](./03-practice.md#p13) · [P26](./03-practice.md#p26)
+🎯 **More of this kind:** [A7](./02-solved-numericals.md#a7--empty-tank) · [B13](./02-solved-numericals.md#b13--bacteria) · [M9](./02-solved-numericals.md#m9--hot-tea) · [M14](./02-solved-numericals.md#m14--mothball) · [P12](./03-practice.md#p12--half-life) · [P13](./03-practice.md#p13--rate) · [P26](./03-practice.md#p26--cooling)
 
 ---
 
@@ -667,7 +667,7 @@ Taking the length of the subtangent as $\frac xm$. It is $\left\lvert\frac ym\ri
 
 </details>
 
-🎯 **More of this kind:** [A12](./02-solved-numericals.md#a12) · [B14](./02-solved-numericals.md#b14) · [M10](./02-solved-numericals.md#m10) · [M11](./02-solved-numericals.md#m11) · [P14](./03-practice.md#p14) · [P15](./03-practice.md#p15) · [P27](./03-practice.md#p27) · [P28](./03-practice.md#p28)
+🎯 **More of this kind:** [A12](./02-solved-numericals.md#a12--one-third-of-the-rectangle) · [B14](./02-solved-numericals.md#b14--slope-and-point) · [M10](./02-solved-numericals.md#m10--halved-tangent) · [M11](./02-solved-numericals.md#m11--slope-is-the-sum) · [P14](./03-practice.md#p14--constant-slope-ratio) · [P15](./03-practice.md#p15--normal-through-the-origin) · [P27](./03-practice.md#p27--subnormal) · [P28](./03-practice.md#p28--subtangent)
 
 ---
 
@@ -736,7 +736,7 @@ Forgetting the minus: $z=\frac1y$ gives $z'=-\frac{y'}{y^2}$.
 
 </details>
 
-🎯 **More of this kind:** [A1](./02-solved-numericals.md#a1) · [A14](./02-solved-numericals.md#a14) · [P33](./03-practice.md#p33) · [P34](./03-practice.md#p34)
+🎯 **More of this kind:** [A1](./02-solved-numericals.md#a1--bernoulli) · [A14](./02-solved-numericals.md#a14--hidden-linear) · [P33](./03-practice.md#p33--which-z) · [P34](./03-practice.md#p34--its-linear-form)
 
 ---
 
@@ -808,7 +808,7 @@ Replacing $y'$ by $-\frac1{y'}$ while the family constant is still there: then e
 
 </details>
 
-🎯 **More of this kind:** [A2](./02-solved-numericals.md#a2) · [A3](./02-solved-numericals.md#a3) · [A13](./02-solved-numericals.md#a13) · [M13](./02-solved-numericals.md#m13) · [P29](./03-practice.md#p29) · [P35](./03-practice.md#p35) · [P36](./03-practice.md#p36) · [P37](./03-practice.md#p37) · [P38](./03-practice.md#p38)
+🎯 **More of this kind:** [A2](./02-solved-numericals.md#a2--angle-inside) · [A3](./02-solved-numericals.md#a3--at-right-angles) · [A13](./02-solved-numericals.md#a13--jee-main-type) · [M13](./02-solved-numericals.md#m13--see-the-piece) · [P29](./03-practice.md#p29--product) · [P35](./03-practice.md#p35--circle-piece) · [P36](./03-practice.md#p36--quotient) · [P37](./03-practice.md#p37--hyperbolas) · [P38](./03-practice.md#p38--exponentials)
 
 ---
 
@@ -886,7 +886,7 @@ Out $=$ concentration of the **inflow** $\times$ flow. What leaves is the mixtur
 
 </details>
 
-🎯 **More of this kind:** [A4](./02-solved-numericals.md#a4) · [A11](./02-solved-numericals.md#a11) · [P30](./03-practice.md#p30) · [P39](./03-practice.md#p39) · [P40](./03-practice.md#p40)
+🎯 **More of this kind:** [A4](./02-solved-numericals.md#a4--salt) · [A11](./02-solved-numericals.md#a11--limited-growth) · [P30](./03-practice.md#p30--capacitor) · [P39](./03-practice.md#p39--final-salt) · [P40](./03-practice.md#p40--fastest)
 
 ---
 
@@ -956,7 +956,7 @@ Forgetting $f(a)$ and leaving a free $C$. The integral equation has only **one**
 
 </details>
 
-🎯 **More of this kind:** [A5](./02-solved-numericals.md#a5) · [A6](./02-solved-numericals.md#a6) · [A10](./02-solved-numericals.md#a10) · [A15](./02-solved-numericals.md#a15) · [P41](./03-practice.md#p41) · [P42](./03-practice.md#p42) · [P43](./03-practice.md#p43) · [P44](./03-practice.md#p44) · [P45](./03-practice.md#p45)
+🎯 **More of this kind:** [A5](./02-solved-numericals.md#a5--integral-inside) · [A6](./02-solved-numericals.md#a6--jee-classic) · [A10](./02-solved-numericals.md#a10--second-order) · [A15](./02-solved-numericals.md#a15--from-a-rule) · [P41](./03-practice.md#p41--simple-one) · [P42](./03-practice.md#p42--with-a-factor) · [P43](./03-practice.md#p43--two-times) · [P44](./03-practice.md#p44--only-y-and-y) · [P45](./03-practice.md#p45--rule)
 
 ---
 

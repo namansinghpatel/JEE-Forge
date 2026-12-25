@@ -98,7 +98,7 @@ $\mathrm{TlI_3}$ exists, but it is $\mathrm{Tl^+}$ with $\mathrm{I_3^-}$. Correc
 
 </details>
 
-🎯 **More of this kind:** [B1](./02-solved-numericals.md#b1) · [B2](./02-solved-numericals.md#b2) · [M1](./02-solved-numericals.md#m1) · [P1](./03-practice.md#p1) · [P2](./03-practice.md#p2) · [P16](./03-practice.md#p16)
+🎯 **More of this kind:** [B1](./02-solved-numericals.md#b1--outer-electrons) · [B2](./02-solved-numericals.md#b2--which-charge) · [M1](./02-solved-numericals.md#m1--strong-oxidisers) · [P1](./03-practice.md#p1--metal) · [P2](./03-practice.md#p2--highest-state) · [P16](./03-practice.md#p16--reducer-or-oxidiser)
 
 ---
 
@@ -171,7 +171,7 @@ $\mathrm{CO_2}$ is a gas, $\mathrm{SiO_2}$ is sand. Correct.
 
 </details>
 
-🎯 **More of this kind:** [B3](./02-solved-numericals.md#b3) · [M2](./02-solved-numericals.md#m2) · [P3](./03-practice.md#p3) · [P17](./03-practice.md#p17)
+🎯 **More of this kind:** [B3](./02-solved-numericals.md#b3--five-chlorines) · [M2](./02-solved-numericals.md#m2--weak-single-bonds) · [P3](./03-practice.md#p3--solid-or-gas) · [P17](./03-practice.md#p17--hydrazine)
 
 ---
 
@@ -240,7 +240,7 @@ Boric acid tribasic, because it has three OH.
 
 </details>
 
-🎯 **More of this kind:** [B4](./02-solved-numericals.md#b4) · [M3](./02-solved-numericals.md#m3) · [P4](./03-practice.md#p4) · [P18](./03-practice.md#p18) · [A3](./02-solved-numericals.md#a3) · [P34](./03-practice.md#p34) · [P35](./03-practice.md#p35)
+🎯 **More of this kind:** [B4](./02-solved-numericals.md#b4--boric-acid) · [M3](./02-solved-numericals.md#m3--lewis-acids) · [P4](./03-practice.md#p4--both-ways) · [P18](./03-practice.md#p18--borax) · [A3](./02-solved-numericals.md#a3--flat-or-not) · [P34](./03-practice.md#p34--shorter) · [P35](./03-practice.md#p35--borazine)
 
 ---
 
@@ -313,7 +313,7 @@ A B–B bond in the middle.
 
 </details>
 
-🎯 **More of this kind:** [M4](./02-solved-numericals.md#m4) · [P5](./03-practice.md#p5) · [A14](./02-solved-numericals.md#a14)
+🎯 **More of this kind:** [M4](./02-solved-numericals.md#m4--diborane) · [P5](./03-practice.md#p5--count) · [A14](./02-solved-numericals.md#a14--diborane-and-more)
 
 ---
 
@@ -383,7 +383,7 @@ $s=4$: $\mathrm{SiO_2}$, no charge. Correct.
 
 </details>
 
-🎯 **More of this kind:** [B5](./02-solved-numericals.md#b5) · [P6](./03-practice.md#p6) · [P19](./03-practice.md#p19) · [A4](./02-solved-numericals.md#a4) · [A5](./02-solved-numericals.md#a5) · [P36](./03-practice.md#p36)
+🎯 **More of this kind:** [B5](./02-solved-numericals.md#b5--water-and-chlorides) · [P6](./03-practice.md#p6--conducts) · [P19](./03-practice.md#p19--glass) · [A4](./02-solved-numericals.md#a4--beryl) · [A5](./02-solved-numericals.md#a5--silicones) · [P36](./03-practice.md#p36--sheet)
 
 ---
 
@@ -457,7 +457,7 @@ $\mathrm{3Cu+8HNO_3\to3Cu(NO_3)_2+2NO+4H_2O}$: $6$ electrons on both sides. Corr
 
 </details>
 
-🎯 **More of this kind:** [B6](./02-solved-numericals.md#b6) · [B7](./02-solved-numericals.md#b7) · [B8](./02-solved-numericals.md#b8) · [M5](./02-solved-numericals.md#m5) · [M6](./02-solved-numericals.md#m6) · [P7](./03-practice.md#p7) · [P8](./03-practice.md#p8) · [P20](./03-practice.md#p20) · [P21](./03-practice.md#p21) · [P22](./03-practice.md#p22)
+🎯 **More of this kind:** [B6](./02-solved-numericals.md#b6--bases) · [B7](./02-solved-numericals.md#b7--odd-electrons) · [B8](./02-solved-numericals.md#b8--copper-and-nitric-acid) · [M5](./02-solved-numericals.md#m5--phosphine) · [M6](./02-solved-numericals.md#m6--zinc-and-nitric-acid) · [P7](./03-practice.md#p7--angle) · [P8](./03-practice.md#p8--brown-gas) · [P20](./03-practice.md#p20--donor) · [P21](./03-practice.md#p21--in-the-cold) · [P22](./03-practice.md#p22--passive)
 
 ---
 
@@ -531,7 +531,7 @@ $\mathrm{H_3PO_3}$ tribasic: read the drawing, not the formula.
 
 </details>
 
-🎯 **More of this kind:** [B9](./02-solved-numericals.md#b9) · [B10](./02-solved-numericals.md#b10) · [M7](./02-solved-numericals.md#m7) · [M8](./02-solved-numericals.md#m8) · [P9](./03-practice.md#p9) · [P23](./03-practice.md#p23) · [P10](./03-practice.md#p10) · [P24](./03-practice.md#p24)
+🎯 **More of this kind:** [B9](./02-solved-numericals.md#b9--white-and-red) · [B10](./02-solved-numericals.md#b10--count-oh) · [M7](./02-solved-numericals.md#m7--which-reduces) · [M8](./02-solved-numericals.md#m8--titration) · [P9](./03-practice.md#p9--storage) · [P23](./03-practice.md#p23--solid-ions) · [P10](./03-practice.md#p10--ph) · [P24](./03-practice.md#p24--bridges)
 
 ---
 
@@ -605,7 +605,7 @@ $\mathrm{H_2S_2O_8}$: with O–O (two O at $-1$): $2x+2-12-2=0$: $x=+6$. Correct
 
 </details>
 
-🎯 **More of this kind:** [B11](./02-solved-numericals.md#b11) · [B12](./02-solved-numericals.md#b12) · [M9](./02-solved-numericals.md#m9) · [M10](./02-solved-numericals.md#m10) · [M11](./02-solved-numericals.md#m11) · [P11](./03-practice.md#p11) · [P25](./03-practice.md#p25) · [P12](./03-practice.md#p12) · [P26](./03-practice.md#p26)
+🎯 **More of this kind:** [B11](./02-solved-numericals.md#b11--measure-ozone) · [B12](./02-solved-numericals.md#b12--contact-process) · [M9](./02-solved-numericals.md#m9--ozone-in-oxygen) · [M10](./02-solved-numericals.md#m10--bonds-in-sulphur-acids) · [M11](./02-solved-numericals.md#m11--oleum) · [P11](./03-practice.md#p11--equal-bonds) · [P25](./03-practice.md#p25--acid-hydrides) · [P12](./03-practice.md#p12--black-sugar) · [P26](./03-practice.md#p26--purple-gone)
 
 ---
 
@@ -675,7 +675,7 @@ $\frac{159}2-333-515=-769$; chlorine $-609$ kJ/mol. Correct.
 
 </details>
 
-🎯 **More of this kind:** [B13](./02-solved-numericals.md#b13) · [M12](./02-solved-numericals.md#m12) · [P13](./03-practice.md#p13) · [P27](./03-practice.md#p27)
+🎯 **More of this kind:** [B13](./02-solved-numericals.md#b13--halogen-halides) · [M12](./02-solved-numericals.md#m12--fluorine-wins) · [P13](./03-practice.md#p13--only-one) · [P27](./03-practice.md#p27--largest)
 
 ---
 
@@ -749,7 +749,7 @@ Charges: $-2=-2$ and $-6=-6$. Correct.
 
 </details>
 
-🎯 **More of this kind:** [B14](./02-solved-numericals.md#b14) · [M13](./02-solved-numericals.md#m13) · [M14](./02-solved-numericals.md#m14) · [P14](./03-practice.md#p14) · [P28](./03-practice.md#p28)
+🎯 **More of this kind:** [B14](./02-solved-numericals.md#b14--lye) · [M13](./02-solved-numericals.md#m13--chlorine-and-ammonia) · [M14](./02-solved-numericals.md#m14--acids-of-chlorine) · [P14](./03-practice.md#p14--bleach) · [P28](./03-practice.md#p28--bleaching-powder)
 
 ---
 
@@ -824,7 +824,7 @@ Counting O as one electron: then $\mathrm{XeO_3}$ would have $2.5$ lone pairs.
 
 </details>
 
-🎯 **More of this kind:** [B15](./02-solved-numericals.md#b15) · [M15](./02-solved-numericals.md#m15) · [P15](./03-practice.md#p15) · [P29](./03-practice.md#p29) · [P30](./03-practice.md#p30) · [A1](./02-solved-numericals.md#a1) · [A2](./02-solved-numericals.md#a2) · [P31](./03-practice.md#p31) · [P32](./03-practice.md#p32) · [P33](./03-practice.md#p33)
+🎯 **More of this kind:** [B15](./02-solved-numericals.md#b15--xenon-fluorides) · [M15](./02-solved-numericals.md#m15--xenon-and-water) · [P15](./03-practice.md#p15--first-one) · [P29](./03-practice.md#p29--lone-pairs) · [P30](./03-practice.md#p30--not-square) · [A1](./02-solved-numericals.md#a1--seven-at-once) · [A2](./02-solved-numericals.md#a2--equal-shapes) · [P31](./03-practice.md#p31--hybrid) · [P32](./03-practice.md#p32--angle-in-t) · [P33](./03-practice.md#p33--which-has-a-dipole)
 
 ---
 
@@ -894,7 +894,7 @@ $\mathrm{PCl_5}$: $+5$; $\mathrm{H_3PO_4}$: $+5$. Correct.
 
 </details>
 
-🎯 **More of this kind:** [A9](./02-solved-numericals.md#a9) · [A10](./02-solved-numericals.md#a10) · [A11](./02-solved-numericals.md#a11) · [P40](./03-practice.md#p40) · [P41](./03-practice.md#p41)
+🎯 **More of this kind:** [A9](./02-solved-numericals.md#a9--step-by-step) · [A10](./02-solved-numericals.md#a10--two-chlorides) · [A11](./02-solved-numericals.md#a11--fluoride-catcher) · [P40](./03-practice.md#p40--half-way) · [P41](./03-practice.md#p41--xeiv)
 
 ---
 
@@ -964,7 +964,7 @@ All ammonium salts give $\mathrm{NH_3}$.
 
 </details>
 
-🎯 **More of this kind:** [A6](./02-solved-numericals.md#a6) · [A7](./02-solved-numericals.md#a7) · [A8](./02-solved-numericals.md#a8) · [P37](./03-practice.md#p37) · [P38](./03-practice.md#p38) · [P39](./03-practice.md#p39) · [A12](./02-solved-numericals.md#a12) · [A13](./02-solved-numericals.md#a13) · [A15](./02-solved-numericals.md#a15) · [P42](./03-practice.md#p42) · [P43](./03-practice.md#p43) · [P44](./03-practice.md#p44) · [P45](./03-practice.md#p45)
+🎯 **More of this kind:** [A6](./02-solved-numericals.md#a6--phosphorous-acid-hot) · [A7](./02-solved-numericals.md#a7--who-cannot) · [A8](./02-solved-numericals.md#a8--iodine-from-chlorine) · [P37](./03-practice.md#p37--nitrous-acid) · [P38](./03-practice.md#p38--chlorate) · [P39](./03-practice.md#p39--fluorine-in-water) · [A12](./02-solved-numericals.md#a12--gases) · [A13](./02-solved-numericals.md#a13--a-chain) · [A15](./02-solved-numericals.md#a15--gas-x) · [P42](./03-practice.md#p42--purest) · [P43](./03-practice.md#p43--aqua-regia) · [P44](./03-practice.md#p44--laughing) · [P45](./03-practice.md#p45--smoke-screen)
 
 ---
 

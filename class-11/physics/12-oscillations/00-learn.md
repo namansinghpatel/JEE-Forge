@@ -104,7 +104,7 @@ $\omega^2=\frac82=4$, $T=\frac{2\pi}2=\mathbf{3.1}$ **s**. A constant extra forc
 
 </details>
 
-🎯 **More of this kind:** [B1](./02-solved-numericals.md#b1) · [B13](./02-solved-numericals.md#b13) · [P1](./03-practice.md#p1) · [P2](./03-practice.md#p2) · [P44](./03-practice.md#p44)
+🎯 **More of this kind:** [B1](./02-solved-numericals.md#b1--spring-and-block) · [B13](./02-solved-numericals.md#b13--is-it-harmonic) · [P1](./03-practice.md#p1--period) · [P2](./03-practice.md#p2--mains) · [P44](./03-practice.md#p44--through-the-middle)
 
 ---
 
@@ -181,7 +181,7 @@ $\frac{240}{360}=\mathbf{\frac23}$ of the time. It "lives" mostly near the ends.
 
 </details>
 
-🎯 **More of this kind:** [B2](./02-solved-numericals.md#b2) · [B12](./02-solved-numericals.md#b12) · [M11](./02-solved-numericals.md#m11) · [P5](./03-practice.md#p5) · [P10](./03-practice.md#p10) · [P13](./03-practice.md#p13) · [P15](./03-practice.md#p15) · [P16](./03-practice.md#p16) · [P42](./03-practice.md#p42) · [A14](./02-solved-numericals.md#a14)
+🎯 **More of this kind:** [B2](./02-solved-numericals.md#b2--reading-an-equation) · [B12](./02-solved-numericals.md#b12--not-at-half-time) · [M11](./02-solved-numericals.md#m11--meeting-again) · [P5](./03-practice.md#p5--way-in-one-period) · [P10](./03-practice.md#p10--three-in-a-row) · [P13](./03-practice.md#p13--a-quarter) · [P15](./03-practice.md#p15--phase-after-t6) · [P16](./03-practice.md#p16--from-a-to-a2) · [P42](./03-practice.md#p42--together-again) · [A14](./02-solved-numericals.md#a14--passing-each-other)
 
 ---
 
@@ -251,7 +251,7 @@ $A^2=9+16=25$: $A=\mathbf5$ **cm**, $v_{max}=\mathbf{10}$ **cm/s**.
 
 </details>
 
-🎯 **More of this kind:** [B3](./02-solved-numericals.md#b3) · [B4](./02-solved-numericals.md#b4) · [M2](./02-solved-numericals.md#m2) · [P3](./03-practice.md#p3) · [P7](./03-practice.md#p7) · [P12](./03-practice.md#p12) · [P14](./03-practice.md#p14) · [P17](./03-practice.md#p17) · [P18](./03-practice.md#p18) · [P36](./03-practice.md#p36)
+🎯 **More of this kind:** [B3](./02-solved-numericals.md#b3--greatest-values) · [B4](./02-solved-numericals.md#b4--speed-at-a-place) · [M2](./02-solved-numericals.md#m2--two-speeds) · [P3](./03-practice.md#p3--greatest-values) · [P7](./03-practice.md#p7--half-the-amplitude) · [P12](./03-practice.md#p12--acceleration) · [P14](./03-practice.md#p14--at-the-left-end) · [P17](./03-practice.md#p17--mean-speed) · [P18](./03-practice.md#p18--speed-at-half-way) · [P36](./03-practice.md#p36--matching-graphs)
 
 ---
 
@@ -329,7 +329,7 @@ $x=5\cos(2t+53^\circ)$. You need **both** signs to choose the right angle.
 
 </details>
 
-🎯 **More of this kind:** [B14](./02-solved-numericals.md#b14) · [M1](./02-solved-numericals.md#m1) · [P6](./03-practice.md#p6)
+🎯 **More of this kind:** [B14](./02-solved-numericals.md#b14--phase) · [M1](./02-solved-numericals.md#m1--from-the-start-values) · [P6](./03-practice.md#p6--displacement)
 
 ---
 
@@ -404,7 +404,7 @@ Four times the mass: twice the period. Four times as stiff: half the period. Cor
 
 </details>
 
-🎯 **More of this kind:** [B1](./02-solved-numericals.md#b1) · [B11](./02-solved-numericals.md#b11) · [B15](./02-solved-numericals.md#b15) · [M10](./02-solved-numericals.md#m10) · [P9](./03-practice.md#p9) · [P19](./03-practice.md#p19) · [P22](./03-practice.md#p22)
+🎯 **More of this kind:** [B1](./02-solved-numericals.md#b1--spring-and-block) · [B11](./02-solved-numericals.md#b11--from-the-extension) · [B15](./02-solved-numericals.md#b15--twice-the-amplitude) · [M10](./02-solved-numericals.md#m10--spring-on-a-slope) · [P9](./03-practice.md#p9--four-times-the-mass) · [P19](./03-practice.md#p19--extension) · [P22](./03-practice.md#p22--unknown-mass)
 
 ---
 
@@ -478,7 +478,7 @@ $\frac T4=\mathbf{0.5}$ **s**. The same every time.
 
 </details>
 
-🎯 **More of this kind:** [B7](./02-solved-numericals.md#b7) · [B8](./02-solved-numericals.md#b8) · [M13](./02-solved-numericals.md#m13) · [P8](./03-practice.md#p8) · [P30](./03-practice.md#p30) · [P43](./03-practice.md#p43)
+🎯 **More of this kind:** [B7](./02-solved-numericals.md#b7--energy) · [B8](./02-solved-numericals.md#b8--half-and-half) · [M13](./02-solved-numericals.md#m13--sine-squared) · [P8](./03-practice.md#p8--energy-at-a2) · [P30](./03-practice.md#p30--potential-energy) · [P43](./03-practice.md#p43--from-v-squared)
 
 ---
 
@@ -556,7 +556,7 @@ $\omega^2=\frac{400}1$, $\omega=20$: $T=\mathbf{0.31}$ **s**. The heavy one: $\f
 
 </details>
 
-🎯 **More of this kind:** [B9](./02-solved-numericals.md#b9) · [B10](./02-solved-numericals.md#b10) · [M8](./02-solved-numericals.md#m8) · [P20](./03-practice.md#p20) · [P21](./03-practice.md#p21) · [P40](./03-practice.md#p40) · [A7](./02-solved-numericals.md#a7) · [A15](./02-solved-numericals.md#a15)
+🎯 **More of this kind:** [B9](./02-solved-numericals.md#b9--two-springs) · [B10](./02-solved-numericals.md#b10--half-a-spring) · [M8](./02-solved-numericals.md#m8--two-blocks-on-a-spring) · [P20](./03-practice.md#p20--cut-one-to-two) · [P21](./03-practice.md#p21--between-two-springs) · [P40](./03-practice.md#p40--heavy-spring) · [A7](./02-solved-numericals.md#a7--rod-between-springs) · [A15](./02-solved-numericals.md#a15--a-vibrating-molecule)
 
 ---
 
@@ -634,7 +634,7 @@ One day has $86\thinspace400$ s: $\mathbf{16}$ **s slow**.
 
 </details>
 
-🎯 **More of this kind:** [B5](./02-solved-numericals.md#b5) · [B6](./02-solved-numericals.md#b6) · [P4](./03-practice.md#p4) · [P11](./03-practice.md#p11) · [P23](./03-practice.md#p23) · [A12](./02-solved-numericals.md#a12)
+🎯 **More of this kind:** [B5](./02-solved-numericals.md#b5--seconds-pendulum) · [B6](./02-solved-numericals.md#b6--on-the-moon) · [P4](./03-practice.md#p4--short-pendulum) · [P11](./03-practice.md#p11--heavier-bob) · [P23](./03-practice.md#p23--high-above-the-ground) · [A12](./02-solved-numericals.md#a12--clock-with-large-swings)
 
 ---
 
@@ -713,7 +713,7 @@ $T=2\sqrt{\frac{10}8}=\mathbf{2.24}$ **s**.
 
 </details>
 
-🎯 **More of this kind:** [M6](./02-solved-numericals.md#m6) · [P27](./03-practice.md#p27) · [A13](./02-solved-numericals.md#a13)
+🎯 **More of this kind:** [M6](./02-solved-numericals.md#m6--pendulum-on-the-move) · [P27](./03-practice.md#p27--lift-going-down) · [A13](./02-solved-numericals.md#a13--the-string-is-cut)
 
 ---
 
@@ -794,7 +794,7 @@ Simple pendulum: $\frac23L=\mathbf1$ **m**. If you hang a small bob beside the r
 
 </details>
 
-🎯 **More of this kind:** [M7](./02-solved-numericals.md#m7) · [M14](./02-solved-numericals.md#m14) · [M15](./02-solved-numericals.md#m15) · [P24](./03-practice.md#p24) · [P33](./03-practice.md#p33) · [P34](./03-practice.md#p34) · [P37](./03-practice.md#p37) · [P38](./03-practice.md#p38) · [A3](./02-solved-numericals.md#a3) · [A4](./02-solved-numericals.md#a4) · [A6](./02-solved-numericals.md#a6) · [A10](./02-solved-numericals.md#a10)
+🎯 **More of this kind:** [M7](./02-solved-numericals.md#m7--swinging-rod) · [M14](./02-solved-numericals.md#m14--from-the-potential-energy) · [M15](./02-solved-numericals.md#m15--liquid-in-a-u-tube) · [P24](./03-practice.md#p24--ring-on-a-nail) · [P33](./03-practice.md#p33--rod-on-a-nail) · [P34](./03-practice.md#p34--shortest-period) · [P37](./03-practice.md#p37--disc-on-its-rim) · [P38](./03-practice.md#p38--rolling-ball-and-spring) · [A3](./02-solved-numericals.md#a3--ball-in-a-bowl) · [A4](./02-solved-numericals.md#a4--rolling-cylinder-and-spring) · [A6](./02-solved-numericals.md#a6--matching-periods) · [A10](./02-solved-numericals.md#a10--gas-as-a-spring)
 
 ---
 
@@ -870,7 +870,7 @@ $\tan\varphi=\frac{\sqrt3}1$: $\varphi=\mathbf{60^\circ}$. $x=2\sin(\omega t+60^
 
 </details>
 
-🎯 **More of this kind:** [M9](./02-solved-numericals.md#m9) · [P25](./03-practice.md#p25) · [A11](./02-solved-numericals.md#a11)
+🎯 **More of this kind:** [M9](./02-solved-numericals.md#m9--adding-two-oscillations) · [P25](./03-practice.md#p25--one-sum) · [A11](./02-solved-numericals.md#a11--motion-in-two-directions)
 
 ---
 
@@ -952,7 +952,7 @@ One swing: amplitude $\cdot\thinspace0.5^{1/5}=0.871$, energy $\cdot\thinspace0.
 
 </details>
 
-🎯 **More of this kind:** [M12](./02-solved-numericals.md#m12) · [P28](./03-practice.md#p28) · [P29](./03-practice.md#p29) · [A9](./02-solved-numericals.md#a9)
+🎯 **More of this kind:** [M12](./02-solved-numericals.md#m12--dying-away) · [P28](./03-practice.md#p28--damping) · [P29](./03-practice.md#p29--bumps-in-the-road) · [A9](./02-solved-numericals.md#a9--oscillation-with-dry-friction)
 
 ---
 
@@ -1034,7 +1034,7 @@ At the wall only the direction changes, so the way back takes the same time: $\m
 
 </details>
 
-🎯 **More of this kind:** [M3](./02-solved-numericals.md#m3) · [M4](./02-solved-numericals.md#m4) · [M5](./02-solved-numericals.md#m5) · [P26](./03-practice.md#p26) · [P31](./03-practice.md#p31) · [P32](./03-practice.md#p32) · [P35](./03-practice.md#p35) · [P39](./03-practice.md#p39) · [P41](./03-practice.md#p41) · [P45](./03-practice.md#p45) · [A1](./02-solved-numericals.md#a1) · [A2](./02-solved-numericals.md#a2) · [A5](./02-solved-numericals.md#a5) · [A8](./02-solved-numericals.md#a8)
+🎯 **More of this kind:** [M3](./02-solved-numericals.md#m3--a-lump-falls-on-the-block) · [M4](./02-solved-numericals.md#m4--box-on-a-shaking-table) · [M5](./02-solved-numericals.md#m5--coin-on-a-platform) · [P26](./03-practice.md#p26--shifted-centre) · [P31](./03-practice.md#p31--wall-at-the-centre) · [P32](./03-practice.md#p32--falling-on-a-spring) · [P35](./03-practice.md#p35--what-is-true) · [P39](./03-practice.md#p39--bouncing-ball) · [P41](./03-practice.md#p41--force-with-x-cubed) · [P45](./03-practice.md#p45--breathing-stars) · [A1](./02-solved-numericals.md#a1--pendulum-and-wall) · [A2](./02-solved-numericals.md#a2--bullet-into-the-block) · [A5](./02-solved-numericals.md#a5--statements-about-harmonic-motion) · [A8](./02-solved-numericals.md#a8--force-for-a-short-time)
 
 ---
 

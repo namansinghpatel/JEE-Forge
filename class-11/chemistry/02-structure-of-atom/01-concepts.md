@@ -278,7 +278,7 @@ $$\mathrm{Cr:\ [Ar]\thinspace 3d^5\thinspace 4s^1 \qquad Cu:\ [Ar]\thinspace 3d^
 $$\mathrm{Fe:\ [Ar]\thinspace 3d^6\thinspace 4s^2 \qquad Fe^{2+}:\ [Ar]\thinspace 3d^6 \qquad Fe^{3+}:\ [Ar]\thinspace 3d^5}$$
 
 > [!WARNING]
-> $4s$ is **filled** before $3d$, and also **emptied** before $3d$. Both are true. See the [Deep Dive](./04-deep-dive.md#8-4s-3d).
+> $4s$ is **filled** before $3d$, and also **emptied** before $3d$. Both are true. See the [Deep Dive](./04-deep-dive.md#8-the-4s-and-3d-puzzle).
 
 > [!NOTE]
 > In hydrogen and other one-electron species the energy depends on $n$ only: $2s = 2p$ and $3s = 3p = 3d$. The $n+l$ rule is for atoms with many electrons.
@@ -421,18 +421,18 @@ $$\boxed{\mu = \sqrt{n(n+2)}\ \text{BM}}$$
 
 | Idea | Start here | Then this | Go deeper |
 |---|---|---|---|
-| Counting particles | [B1](./02-solved-numericals.md#b1) | [M14](./02-solved-numericals.md#m14) | [P26](./03-practice.md#p26) |
-| Photons | [B2](./02-solved-numericals.md#b2), [P2](./03-practice.md#p2) | [M12](./02-solved-numericals.md#m12), [P43](./03-practice.md#p43) | [A12](./02-solved-numericals.md#a12) |
-| Photoelectric effect | [B15](./02-solved-numericals.md#b15) | [M1](./02-solved-numericals.md#m1) | [A1](./02-solved-numericals.md#a1), [A2](./02-solved-numericals.md#a2) |
-| Bohr energies and radii | [B4](./02-solved-numericals.md#b4), [B5](./02-solved-numericals.md#b5) | [M6](./02-solved-numericals.md#m6), [M11](./02-solved-numericals.md#m11) | [A3](./02-solved-numericals.md#a3), [A5](./02-solved-numericals.md#a5) |
-| Spectral lines | [B7](./02-solved-numericals.md#b7), [B8](./02-solved-numericals.md#b8) | [M2](./02-solved-numericals.md#m2), [M3](./02-solved-numericals.md#m3) | [A4](./02-solved-numericals.md#a4), [A15](./02-solved-numericals.md#a15) |
-| Matter waves | [B9](./02-solved-numericals.md#b9) | [M4](./02-solved-numericals.md#m4), [M7](./02-solved-numericals.md#m7) | [A13](./02-solved-numericals.md#a13), [P44](./03-practice.md#p44) |
-| Uncertainty | [B10](./02-solved-numericals.md#b10) | [M15](./02-solved-numericals.md#m15) | [P22](./03-practice.md#p22) |
-| Quantum numbers | [B11](./02-solved-numericals.md#b11), [B12](./02-solved-numericals.md#b12) | [M8](./02-solved-numericals.md#m8) | [A10](./02-solved-numericals.md#a10), [P24](./03-practice.md#p24) |
-| Nodes and graphs | [B13](./02-solved-numericals.md#b13) | [A6](./02-solved-numericals.md#a6), [A7](./02-solved-numericals.md#a7) | [A8](./02-solved-numericals.md#a8), [P35](./03-practice.md#p35) |
-| Configurations | [B14](./02-solved-numericals.md#b14) | [M10](./02-solved-numericals.md#m10), [M13](./02-solved-numericals.md#m13) | [A9](./02-solved-numericals.md#a9), [P40](./03-practice.md#p40) |
-| Magnetic moment | [P23](./03-practice.md#p23) | [M9](./02-solved-numericals.md#m9) | [P41](./03-practice.md#p41) |
-| Light from the stars | [P34](./03-practice.md#p34) | [P42](./03-practice.md#p42) | [A14](./02-solved-numericals.md#a14) |
+| Counting particles | [B1](./02-solved-numericals.md#b1--counting-particles) | [M14](./02-solved-numericals.md#m14--a-mystery-ion) | [P26](./03-practice.md#p26--unknown-ion) |
+| Photons | [B2](./02-solved-numericals.md#b2--energy-of-a-photon), [P2](./03-practice.md#p2--a-mole-of-photons) | [M12](./02-solved-numericals.md#m12--ionising-sodium), [P43](./03-practice.md#p43--faint-light) | [A12](./02-solved-numericals.md#a12--breaking-iodine) |
+| Photoelectric effect | [B15](./02-solved-numericals.md#b15--photoelectric-effect) | [M1](./02-solved-numericals.md#m1--from-threshold-to-speed) | [A1](./02-solved-numericals.md#a1--two-colours-on-one-metal), [A2](./02-solved-numericals.md#a2--plancks-constant-from-a-graph) |
+| Bohr energies and radii | [B4](./02-solved-numericals.md#b4--energy-levels-of-hydrogen), [B5](./02-solved-numericals.md#b5--bohr-radii) | [M6](./02-solved-numericals.md#m6--kinetic-and-potential-energy), [M11](./02-solved-numericals.md#m11--tearing-off-the-last-electron) | [A3](./02-solved-numericals.md#a3--which-ion-and-which-level), [A5](./02-solved-numericals.md#a5--a-heavy-electron) |
+| Spectral lines | [B7](./02-solved-numericals.md#b7--the-red-line-of-hydrogen), [B8](./02-solved-numericals.md#b8--how-many-lines) | [M2](./02-solved-numericals.md#m2--absorbing-and-emitting), [M3](./02-solved-numericals.md#m3--same-line-from-another-ion) | [A4](./02-solved-numericals.md#a4--lines-from-level-four), [A15](./02-solved-numericals.md#a15--the-lines-that-fooled-astronomers) |
+| Matter waves | [B9](./02-solved-numericals.md#b9--wavelength-of-an-electron) | [M4](./02-solved-numericals.md#m4--electron-and-proton), [M7](./02-solved-numericals.md#m7--waves-in-an-orbit) | [A13](./02-solved-numericals.md#a13--photon-and-electron-of-equal-wavelength), [P44](./03-practice.md#p44--x-ray-tube) |
+| Uncertainty | [B10](./02-solved-numericals.md#b10--uncertainty-in-speed) | [M15](./02-solved-numericals.md#m15--how-well-is-the-position-known) | [P22](./03-practice.md#p22--uncertainty-for-a-dust-grain) |
+| Quantum numbers | [B11](./02-solved-numericals.md#b11--which-sets-are-allowed), [B12](./02-solved-numericals.md#b12--orbitals-in-a-shell) | [M8](./02-solved-numericals.md#m8--counting-electrons-by-quantum-numbers) | [A10](./02-solved-numericals.md#a10--statements-on-orbitals), [P24](./03-practice.md#p24--zero-magnetic-quantum-number) |
+| Nodes and graphs | [B13](./02-solved-numericals.md#b13--nodes) | [A6](./02-solved-numericals.md#a6--matching-orbitals-and-nodes), [A7](./02-solved-numericals.md#a7--where-is-the-node) | [A8](./02-solved-numericals.md#a8--most-likely-distance), [P35](./03-practice.md#p35--nodes-of-3s) |
+| Configurations | [B14](./02-solved-numericals.md#b14--iron-and-its-ion) | [M10](./02-solved-numericals.md#m10--order-of-energies), [M13](./02-solved-numericals.md#m13--electrons-of-each-type) | [A9](./02-solved-numericals.md#a9--exchange-pairs-in-chromium), [P40](./03-practice.md#p40--exchange-pairs-in-copper) |
+| Magnetic moment | [P23](./03-practice.md#p23--cobalt-ion) | [M9](./02-solved-numericals.md#m9--an-ion-of-manganese) | [P41](./03-practice.md#p41--two-magnetic-moments) |
+| Light from the stars | [P34](./03-practice.md#p34--visible-lines) | [P42](./03-practice.md#p42--the-balmer-jump-of-a-star) | [A14](./02-solved-numericals.md#a14--a-galaxy-moving-away) |
 
 ---
 

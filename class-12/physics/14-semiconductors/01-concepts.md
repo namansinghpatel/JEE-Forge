@@ -338,23 +338,23 @@ Emitter circuit: voltage gain $\beta\frac{R_C}{R_{in}}$, output upside down.
 
 | Idea | Start here | Then this | Go deeper |
 |---|---|---|---|
-| Bands | [B1](./02-solved-numericals.md#b1), [P1](./03-practice.md#p1), [P2](./03-practice.md#p2) |  |  |
-| Pure | [P3](./03-practice.md#p3) | [M3](./02-solved-numericals.md#m3), [M6](./02-solved-numericals.md#m6), [P16](./03-practice.md#p16) |  |
-| Doping | [B2](./02-solved-numericals.md#b2), [B3](./02-solved-numericals.md#b3), [P4](./03-practice.md#p4), [P5](./03-practice.md#p5), [P6](./03-practice.md#p6) | [M2](./02-solved-numericals.md#m2), [P17](./03-practice.md#p17) |  |
-| Conductivity | [B15](./02-solved-numericals.md#b15) | [P18](./03-practice.md#p18) | [A12](./02-solved-numericals.md#a12), [P31](./03-practice.md#p31) |
-| Junction | [B9](./02-solved-numericals.md#b9), [P7](./03-practice.md#p7), [P8](./03-practice.md#p8) | [P19](./03-practice.md#p19) |  |
-| Diode | [B7](./02-solved-numericals.md#b7), [B8](./02-solved-numericals.md#b8), [B13](./02-solved-numericals.md#b13), [P9](./03-practice.md#p9) | [P20](./03-practice.md#p20) |  |
-| In circuits |  | [M1](./02-solved-numericals.md#m1), [M10](./02-solved-numericals.md#m10), [M11](./02-solved-numericals.md#m11), [P21](./03-practice.md#p21), [P22](./03-practice.md#p22) |  |
-| Rectifier | [B6](./02-solved-numericals.md#b6), [B14](./02-solved-numericals.md#b14), [P10](./03-practice.md#p10) | [M12](./02-solved-numericals.md#m12), [M14](./02-solved-numericals.md#m14), [P23](./03-practice.md#p23), [P24](./03-practice.md#p24) |  |
-| Zener | [B10](./02-solved-numericals.md#b10), [P11](./03-practice.md#p11) | [M4](./02-solved-numericals.md#m4), [M5](./02-solved-numericals.md#m5), [P25](./03-practice.md#p25), [P26](./03-practice.md#p26) | [A1](./02-solved-numericals.md#a1) |
-| Light | [B4](./02-solved-numericals.md#b4), [B5](./02-solved-numericals.md#b5), [P12](./03-practice.md#p12), [P13](./03-practice.md#p13) | [M13](./02-solved-numericals.md#m13), [P27](./03-practice.md#p27) |  |
-| Gates | [B11](./02-solved-numericals.md#b11), [B12](./02-solved-numericals.md#b12), [P14](./03-practice.md#p14), [P15](./03-practice.md#p15) | [M7](./02-solved-numericals.md#m7), [P28](./03-practice.md#p28) |  |
-| De Morgan |  | [M8](./02-solved-numericals.md#m8), [M9](./02-solved-numericals.md#m9), [M15](./02-solved-numericals.md#m15), [P29](./03-practice.md#p29), [P30](./03-practice.md#p30) | [A4](./02-solved-numericals.md#a4), [A14](./02-solved-numericals.md#a14), [P32](./03-practice.md#p32), [P33](./03-practice.md#p33) |
-| Networks |  |  | [A2](./02-solved-numericals.md#a2), [A3](./02-solved-numericals.md#a3), [A13](./02-solved-numericals.md#a13), [P34](./03-practice.md#p34), [P35](./03-practice.md#p35), [P36](./03-practice.md#p36) |
-| Clipping, peak |  |  | [A8](./02-solved-numericals.md#a8), [A9](./02-solved-numericals.md#a9), [A11](./02-solved-numericals.md#a11), [A15](./02-solved-numericals.md#a15), [P37](./03-practice.md#p37), [P38](./03-practice.md#p38) |
-| Diode equation |  |  | [A5](./02-solved-numericals.md#a5), [P39](./03-practice.md#p39), [P40](./03-practice.md#p40) |
-| Width |  |  | [A10](./02-solved-numericals.md#a10), [P41](./03-practice.md#p41) |
-| Transistor |  |  | [A6](./02-solved-numericals.md#a6), [A7](./02-solved-numericals.md#a7), [P42](./03-practice.md#p42), [P43](./03-practice.md#p43), [P44](./03-practice.md#p44), [P45](./03-practice.md#p45) |
+| Bands | [B1](./02-solved-numericals.md#b1--longest-wave), [P1](./03-practice.md#p1--name-it), [P2](./03-practice.md#p2--warm-up) |  |  |
+| Pure | [P3](./03-practice.md#p3--pure) | [M3](./02-solved-numericals.md#m3--heat-it), [M6](./02-solved-numericals.md#m6--electrons-and-holes-share), [P16](./03-practice.md#p16--same-factor) |  |
+| Doping | [B2](./02-solved-numericals.md#b2--which-type), [B3](./02-solved-numericals.md#b3--one-in-a-million), [P4](./03-practice.md#p4--majority), [P5](./03-practice.md#p5--charge), [P6](./03-practice.md#p6--donor) | [M2](./02-solved-numericals.md#m2--boron), [P17](./03-practice.md#p17--both-kinds) |  |
+| Conductivity | [B15](./02-solved-numericals.md#b15--pure-germanium) | [P18](./03-practice.md#p18--mostly-electrons) | [A12](./02-solved-numericals.md#a12--worst-conductor), [P31](./03-practice.md#p31--speed) |
+| Junction | [B9](./02-solved-numericals.md#b9--field-in-the-layer), [P7](./03-practice.md#p7--ions), [P8](./03-practice.md#p8--reverse) | [P19](./03-practice.md#p19--diffusion-or-drift) |  |
+| Diode | [B7](./02-solved-numericals.md#b7--forward), [B8](./02-solved-numericals.md#b8--turned-around), [B13](./02-solved-numericals.md#b13--dynamic-resistance), [P9](./03-practice.md#p9--drop) | [P20](./03-practice.md#p20--largest-slope) |  |
+| In circuits |  | [M1](./02-solved-numericals.md#m1--two-branches), [M10](./02-solved-numericals.md#m10--two-diodes-side-by-side), [M11](./02-solved-numericals.md#m11--one-behind-the-other), [P21](./03-practice.md#p21--back-to-back), [P22](./03-practice.md#p22--lamp) |  |
+| Rectifier | [B6](./02-solved-numericals.md#b6--hum), [B14](./02-solved-numericals.md#b14--mean-value), [P10](./03-practice.md#p10--how-many) | [M12](./02-solved-numericals.md#m12--from-the-mains), [M14](./02-solved-numericals.md#m14--bridge-of-silicon), [P23](./03-practice.md#p23--peak-from-mean), [P24](./03-practice.md#p24--sixty-hertz) |  |
+| Zener | [B10](./02-solved-numericals.md#b10--first-regulator), [P11](./03-practice.md#p11--where) | [M4](./02-solved-numericals.md#m4--smallest-load), [M5](./02-solved-numericals.md#m5--do-not-burn-it), [P25](./03-practice.md#p25--zener-off), [P26](./03-practice.md#p26--zener-on) | [A1](./02-solved-numericals.md#a1--input-swings) |
+| Light | [B4](./02-solved-numericals.md#b4--can-it-see), [B5](./02-solved-numericals.md#b5--red-led), [P12](./03-practice.md#p12--seeing), [P13](./03-practice.md#p13--plus-pole) | [M13](./02-solved-numericals.md#m13--how-good-is-the-cell), [P27](./03-practice.md#p27--blue-light) |  |
+| Gates | [B11](./02-solved-numericals.md#b11--one-line-of-the-table), [B12](./02-solved-numericals.md#b12--joined-inputs), [P14](./03-practice.md#p14--both-ones), [P15](./03-practice.md#p15--both-zeros) | [M7](./02-solved-numericals.md#m7--diodes-make-a-gate), [P28](./03-practice.md#p28--xnor) |  |
+| De Morgan |  | [M8](./02-solved-numericals.md#m8--shorten), [M9](./02-solved-numericals.md#m9--four-nands), [M15](./02-solved-numericals.md#m15--how-often-one), [P29](./03-practice.md#p29--not-a-and-not-b), [P30](./03-practice.md#p30--absorb) | [A4](./02-solved-numericals.md#a4--only-nor), [A14](./02-solved-numericals.md#a14--bars-over-bars), [P32](./03-practice.md#p32--nand-to-and), [P33](./03-practice.md#p33--nand-to-or) |
+| Networks |  |  | [A2](./02-solved-numericals.md#a2--real-resistance), [A3](./02-solved-numericals.md#a3--who-wins), [A13](./02-solved-numericals.md#a13--depends-on-the-direction), [P34](./03-practice.md#p34--lowest-wins), [P35](./03-practice.md#p35--highest-wins), [P36](./03-practice.md#p36--diode-and) |
+| Clipping, peak |  |  | [A8](./02-solved-numericals.md#a8--cut-off), [A9](./02-solved-numericals.md#a9--charging-a-battery), [A11](./02-solved-numericals.md#a11--peak-and-strain), [A15](./02-solved-numericals.md#a15--both-sides), [P37](./03-practice.md#p37--clip), [P38](./03-practice.md#p38--doubler) |
+| Diode equation |  |  | [A5](./02-solved-numericals.md#a5--ten-times-the-current), [P39](./03-practice.md#p39--room-temperature), [P40](./03-practice.md#p40--far-reverse) |
+| Width |  |  | [A10](./02-solved-numericals.md#a10--which-side-is-wider), [P41](./03-practice.md#p41--heavy-side) |
+| Transistor |  |  | [A6](./02-solved-numericals.md#a6--emitter-circuit), [A7](./02-solved-numericals.md#a7--three-currents), [P42](./03-practice.md#p42--base), [P43](./03-practice.md#p43--beta), [P44](./03-practice.md#p44--alpha), [P45](./03-practice.md#p45--phase) |
 
 ---
 

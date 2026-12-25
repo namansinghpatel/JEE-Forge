@@ -245,7 +245,7 @@ All we know about what stars are made of comes from this chapter.
 - Balmer lines are strongest in stars of about $10000$ K. In cooler stars too few atoms are in $n = 2$. In hotter stars most hydrogen is ionised.
 
 > [!NOTE]
-> Nearly all galaxies show red-shifted lines. This was the first sign that the universe is expanding. Try [A14](./02-solved-numericals.md#a14) and [P42](./03-practice.md#p42).
+> Nearly all galaxies show red-shifted lines. This was the first sign that the universe is expanding. Try [A14](./02-solved-numericals.md#a14--a-galaxy-moving-away) and [P42](./03-practice.md#p42--the-balmer-jump-of-a-star).
 
 </details>
 

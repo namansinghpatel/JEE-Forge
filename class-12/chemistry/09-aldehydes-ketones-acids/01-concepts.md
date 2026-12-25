@@ -408,24 +408,24 @@ C=O at the **β** place: warm it, $\mathrm{CO_2}$ goes over a ring of six. β-Ke
 
 | Idea | Start here | Then this | Go deeper |
 |---|---|---|---|
-| Names | [B1](./02-solved-numericals.md#b1), [P1](./03-practice.md#p1), [P2](./03-practice.md#p2) | [P16](./03-practice.md#p16) |  |
-| Ways to an aldehyde | [B3](./02-solved-numericals.md#b3), [P3](./03-practice.md#p3), [P4](./03-practice.md#p4) | [P17](./03-practice.md#p17), [P18](./03-practice.md#p18) | [A12](./02-solved-numericals.md#a12) |
-| Ways to a ketone | [B4](./02-solved-numericals.md#b4), [P5](./03-practice.md#p5) | [M1](./02-solved-numericals.md#m1), [P19](./03-practice.md#p19) |  |
-| Boiling, dissolving | [B2](./02-solved-numericals.md#b2), [P6](./03-practice.md#p6) | [P20](./03-practice.md#p20) |  |
-| The nucleophile adds | [B5](./02-solved-numericals.md#b5), [P7](./03-practice.md#p7) | [P21](./03-practice.md#p21) | [A10](./02-solved-numericals.md#a10), [P31](./03-practice.md#p31) |
-| What adds | [B6](./02-solved-numericals.md#b6), [B7](./02-solved-numericals.md#b7), [P8](./03-practice.md#p8) | [M15](./02-solved-numericals.md#m15), [P22](./03-practice.md#p22) | [A14](./02-solved-numericals.md#a14), [P32](./03-practice.md#p32) |
-| Reduction | [B8](./02-solved-numericals.md#b8), [P9](./03-practice.md#p9) | [M2](./02-solved-numericals.md#m2), [P23](./03-practice.md#p23) |  |
-| Oxidation and tests | [B9](./02-solved-numericals.md#b9), [B10](./02-solved-numericals.md#b10), [P10](./03-practice.md#p10) | [M3](./02-solved-numericals.md#m3), [M4](./02-solved-numericals.md#m4), [M9](./02-solved-numericals.md#m9), [P24](./03-practice.md#p24) | [A7](./02-solved-numericals.md#a7) |
-| Aldol | [B11](./02-solved-numericals.md#b11), [P11](./03-practice.md#p11) | [M5](./02-solved-numericals.md#m5), [M6](./02-solved-numericals.md#m6), [M8](./02-solved-numericals.md#m8), [P25](./03-practice.md#p25) |  |
-| Cannizzaro | [B12](./02-solved-numericals.md#b12), [P12](./03-practice.md#p12) | [M7](./02-solved-numericals.md#m7), [P26](./03-practice.md#p26) | [A9](./02-solved-numericals.md#a9), [P33](./03-practice.md#p33) |
-| Ways to an acid | [B14](./02-solved-numericals.md#b14), [P13](./03-practice.md#p13) | [M12](./02-solved-numericals.md#m12), [P27](./03-practice.md#p27) |  |
-| Acid strength | [B13](./02-solved-numericals.md#b13), [P14](./03-practice.md#p14) | [M10](./02-solved-numericals.md#m10), [P28](./03-practice.md#p28) | [A13](./02-solved-numericals.md#a13), [P34](./03-practice.md#p34) |
-| What COOH does | [B15](./02-solved-numericals.md#b15), [P15](./03-practice.md#p15) | [M11](./02-solved-numericals.md#m11), [M13](./02-solved-numericals.md#m13), [M14](./02-solved-numericals.md#m14), [P29](./03-practice.md#p29), [P30](./03-practice.md#p30) | [A8](./02-solved-numericals.md#a8), [P35](./03-practice.md#p35) |
-| Ladder |  |  | [A15](./02-solved-numericals.md#a15), [P36](./03-practice.md#p36), [P37](./03-practice.md#p37) |
-| Cap |  |  | [A3](./02-solved-numericals.md#a3), [P38](./03-practice.md#p38) |
-| Joining carbon |  |  | [A2](./02-solved-numericals.md#a2), [A4](./02-solved-numericals.md#a4), [A11](./02-solved-numericals.md#a11), [P39](./03-practice.md#p39), [P40](./03-practice.md#p40), [P41](./03-practice.md#p41) |
-| Losing carbon dioxide |  |  | [A1](./02-solved-numericals.md#a1), [P42](./03-practice.md#p42) |
-| Baeyer–Villiger, Beckmann |  |  | [A5](./02-solved-numericals.md#a5), [A6](./02-solved-numericals.md#a6), [P43](./03-practice.md#p43), [P44](./03-practice.md#p44), [P45](./03-practice.md#p45) |
+| Names | [B1](./02-solved-numericals.md#b1--names), [P1](./03-practice.md#p1--ring-aldehyde), [P2](./03-practice.md#p2--two-groups) | [P16](./03-practice.md#p16--isomers) |  |
+| Ways to an aldehyde | [B3](./02-solved-numericals.md#b3--three-ways-to-benzaldehyde), [P3](./03-practice.md#p3--poisoned), [P4](./03-practice.md#p4--toluene) | [P17](./03-practice.md#p17--nitrile), [P18](./03-practice.md#p18--from-light) | [A12](./02-solved-numericals.md#a12--match) |
+| Ways to a ketone | [B4](./02-solved-numericals.md#b4--a-ketone), [P5](./03-practice.md#p5--cadmium) | [M1](./02-solved-numericals.md#m1--water-on-propyne), [P19](./03-practice.md#p19--too-far) |  |
+| Boiling, dissolving | [B2](./02-solved-numericals.md#b2--boiling-points), [P6](./03-practice.md#p6--in-pairs) | [P20](./03-practice.md#p20--no-hydrogen-bond) |  |
+| The nucleophile adds | [B5](./02-solved-numericals.md#b5--who-is-attacked-first), [P7](./03-practice.md#p7--faster) | [P21](./03-practice.md#p21--slowest) | [A10](./02-solved-numericals.md#a10--hydrates-and-enols), [P31](./03-practice.md#p31--chloral) |
+| What adds | [B6](./02-solved-numericals.md#b6--cyanohydrin), [B7](./02-solved-numericals.md#b7--cn), [P8](./03-practice.md#p8--bisulphite) | [M15](./02-solved-numericals.md#m15--which-nitrogen), [P22](./03-practice.md#p22--two-oximes) | [A14](./02-solved-numericals.md#a14--acid-first), [P32](./03-practice.md#p32--new-centre) |
+| Reduction | [B8](./02-solved-numericals.md#b8--three-reductions), [P9](./03-practice.md#p9--in-base) | [M2](./02-solved-numericals.md#m2--choose-the-reduction), [P23](./03-practice.md#p23--keep-the-double-bond) |  |
+| Oxidation and tests | [B9](./02-solved-numericals.md#b9--tell-apart), [B10](./02-solved-numericals.md#b10--yellow-solid), [P10](./03-practice.md#p10--mirror) | [M3](./02-solved-numericals.md#m3--unknown-ketone), [M4](./02-solved-numericals.md#m4--back-from-ozone), [M9](./02-solved-numericals.md#m9--iodoform-by-weight), [P24](./03-practice.md#p24--red-or-not) | [A7](./02-solved-numericals.md#a7--classic) |
+| Aldol | [B11](./02-solved-numericals.md#b11--aldol), [P11](./03-practice.md#p11--no-aldol) | [M5](./02-solved-numericals.md#m5--how-many-aldols), [M6](./02-solved-numericals.md#m6--one-product-only), [M8](./02-solved-numericals.md#m8--sort-them), [P25](./03-practice.md#p25--acetone-and-benzaldehyde) |  |
+| Cannizzaro | [B12](./02-solved-numericals.md#b12--without-α-h), [P12](./03-practice.md#p12--formalin) | [M7](./02-solved-numericals.md#m7--who-is-oxidised), [P26](./03-practice.md#p26--hydride) | [A9](./02-solved-numericals.md#a9--four-times-formaldehyde), [P33](./03-practice.md#p33--crossed) |
+| Ways to an acid | [B14](./02-solved-numericals.md#b14--three-ways-to-an-acid), [P13](./03-practice.md#p13--one-c-more) | [M12](./02-solved-numericals.md#m12--order-of-steps), [P27](./03-practice.md#p27--no-benzoic-acid) |  |
+| Acid strength | [B13](./02-solved-numericals.md#b13--halogen-acids), [P14](./03-practice.md#p14--strongest) | [M10](./02-solved-numericals.md#m10--acids-on-the-ring), [P28](./03-practice.md#p28--place-of-chlorine) | [A13](./02-solved-numericals.md#a13--how-much-is-ion), [P34](./03-practice.md#p34--ortho-effect) |
+| What COOH does | [B15](./02-solved-numericals.md#b15--four-products), [P15](./03-practice.md#p15--fizz) | [M11](./02-solved-numericals.md#m11--ester-balance), [M13](./02-solved-numericals.md#m13--to-an-amino-acid), [M14](./02-solved-numericals.md#m14--two-ways-to-lose-carbon-dioxide), [P29](./03-practice.md#p29--meta), [P30](./03-practice.md#p30--four-carbons) | [A8](./02-solved-numericals.md#a8--silver-salt), [P35](./03-practice.md#p35--neutral-equivalent) |
+| Ladder |  |  | [A15](./02-solved-numericals.md#a15--the-ladder), [P36](./03-practice.md#p36--anhydride), [P37](./03-practice.md#p37--slow-one) |
+| Cap |  |  | [A3](./02-solved-numericals.md#a3--only-the-ester), [P38](./03-practice.md#p38--cap) |
+| Joining carbon |  |  | [A2](./02-solved-numericals.md#a2--rings-from-diketones), [A4](./02-solved-numericals.md#a4--two-esters), [A11](./02-solved-numericals.md#a11--perkin-closes-a-ring), [P39](./03-practice.md#p39--spice), [P40](./03-practice.md#p40--six-members), [P41](./03-practice.md#p41--benzoin) |
+| Losing carbon dioxide |  |  | [A1](./02-solved-numericals.md#a1--which-lose-carbon-dioxide), [P42](./03-practice.md#p42--malonic-acid) |
+| Baeyer–Villiger, Beckmann |  |  | [A5](./02-solved-numericals.md#a5--o-steps-in), [A6](./02-solved-numericals.md#a6--nylon-ring), [P43](./03-practice.md#p43--ring-ester), [P44](./03-practice.md#p44--which-group-moves), [P45](./03-practice.md#p45--tert-butyl) |
 
 ---
 

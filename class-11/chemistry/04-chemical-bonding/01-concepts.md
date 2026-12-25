@@ -427,17 +427,17 @@ Estimate from electronegativity (Hannay and Smyth): $16\thinspace \Delta\chi+3.5
 
 | Idea | Start here | Then this | Go deeper |
 |---|---|---|---|
-| Lewis and formal charge | [B2](./02-solved-numericals.md#b2), [B3](./02-solved-numericals.md#b3) | [M2](./02-solved-numericals.md#m2) | [P17](./03-practice.md#p17), [A8](./02-solved-numericals.md#a8) |
-| Resonance | [P24](./03-practice.md#p24) | [M10](./02-solved-numericals.md#m10) | [P33](./03-practice.md#p33) |
-| Ionic bond | [B13](./02-solved-numericals.md#b13) | [P9](./03-practice.md#p9) | [A9](./02-solved-numericals.md#a9), [P37](./03-practice.md#p37) |
-| Shapes | [B5](./02-solved-numericals.md#b5), [B15](./02-solved-numericals.md#b15) | [M1](./02-solved-numericals.md#m1), [P16](./03-practice.md#p16) | [A5](./02-solved-numericals.md#a5), [A12](./02-solved-numericals.md#a12) |
-| Hybridisation, $\sigma$ and $\pi$ | [B6](./02-solved-numericals.md#b6), [B7](./02-solved-numericals.md#b7) | [M11](./02-solved-numericals.md#m11), [M12](./02-solved-numericals.md#m12) | [A14](./02-solved-numericals.md#a14) |
-| Bond angles | [M3](./02-solved-numericals.md#m3) | [M4](./02-solved-numericals.md#m4), [P18](./03-practice.md#p18) | [A3](./02-solved-numericals.md#a3), [A15](./02-solved-numericals.md#a15) |
-| Dipole moment | [B10](./02-solved-numericals.md#b10) | [M7](./02-solved-numericals.md#m7), [M8](./02-solved-numericals.md#m8) | [A2](./02-solved-numericals.md#a2), [M13](./02-solved-numericals.md#m13) |
-| Molecular orbitals | [B8](./02-solved-numericals.md#b8) | [M5](./02-solved-numericals.md#m5), [M6](./02-solved-numericals.md#m6) | [A4](./02-solved-numericals.md#a4), [A11](./02-solved-numericals.md#a11) |
-| Hydrogen bond | [B12](./02-solved-numericals.md#b12) | [M9](./02-solved-numericals.md#m9) | [A10](./02-solved-numericals.md#a10) |
-| Fajans, ionic character | [B14](./02-solved-numericals.md#b14), [B11](./02-solved-numericals.md#b11) | [M15](./02-solved-numericals.md#m15) | [A1](./02-solved-numericals.md#a1) |
-| Back bonding, bridges | [P5](./03-practice.md#p5) | [P41](./03-practice.md#p41) | [A6](./02-solved-numericals.md#a6), [A7](./02-solved-numericals.md#a7) |
+| Lewis and formal charge | [B2](./02-solved-numericals.md#b2--counting-outer-electrons), [B3](./02-solved-numericals.md#b3--formal-charges-in-ozone) | [M2](./02-solved-numericals.md#m2--the-best-structure) | [P17](./03-practice.md#p17--cyanate), [A8](./02-solved-numericals.md#a8--diborane-counts-its-electrons) |
+| Resonance | [P24](./03-practice.md#p24--equal-bonds) | [M10](./02-solved-numericals.md#m10--shared-double-bond) | [P33](./03-practice.md#p33--same-electrons-same-shape) |
+| Ionic bond | [B13](./02-solved-numericals.md#b13--lattice-enthalpy) | [P9](./03-practice.md#p9--stronger-lattice) | [A9](./02-solved-numericals.md#a9--from-salt-to-magnesia), [P37](./03-practice.md#p37--lattice-of-sodium-fluoride) |
+| Shapes | [B5](./02-solved-numericals.md#b5--three-shapes), [B15](./02-solved-numericals.md#b15--xenon-difluoride) | [M1](./02-solved-numericals.md#m1--three-fluorides), [P16](./03-practice.md#p16--more-shapes) | [A5](./02-solved-numericals.md#a5--matching-shapes-with-lone-pairs), [A12](./02-solved-numericals.md#a12--xenon-and-oxygen) |
+| Hybridisation, $\sigma$ and $\pi$ | [B6](./02-solved-numericals.md#b6--hybridisation-of-carbon), [B7](./02-solved-numericals.md#b7--sigma-and-pi) | [M11](./02-solved-numericals.md#m11--finding-hybridisation-fast), [M12](./02-solved-numericals.md#m12--a-longer-molecule) | [A14](./02-solved-numericals.md#a14--which-molecules-are-flat) |
+| Bond angles | [M3](./02-solved-numericals.md#m3--five-molecules-five-angles) | [M4](./02-solved-numericals.md#m4--ammonia-and-its-relatives), [P18](./03-practice.md#p18--one-electron-makes-the-difference) | [A3](./02-solved-numericals.md#a3--how-much-s-is-in-the-bond), [A15](./02-solved-numericals.md#a15--where-does-fluorine-sit) |
+| Dipole moment | [B10](./02-solved-numericals.md#b10--polar-or-not) | [M7](./02-solved-numericals.md#m7--why-is-ammonia-more-polar), [M8](./02-solved-numericals.md#m8--adding-two-arrows) | [A2](./02-solved-numericals.md#a2--angle-from-the-dipole-moment), [M13](./02-solved-numericals.md#m13--three-dichlorobenzenes) |
+| Molecular orbitals | [B8](./02-solved-numericals.md#b8--oxygen-is-attracted-by-a-magnet) | [M5](./02-solved-numericals.md#m5--losing-an-electron), [M6](./02-solved-numericals.md#m6--the-oxygen-family) | [A4](./02-solved-numericals.md#a4--molecular-orbital-statements), [A11](./02-solved-numericals.md#a11--easier-or-harder-to-ionise) |
+| Hydrogen bond | [B12](./02-solved-numericals.md#b12--hydrogen-bonds) | [M9](./02-solved-numericals.md#m9--two-nitrophenols) | [A10](./02-solved-numericals.md#a10--how-strong-is-a-hydrogen-bond-in-ice) |
+| Fajans, ionic character | [B14](./02-solved-numericals.md#b14--which-is-more-covalent), [B11](./02-solved-numericals.md#b11--how-ionic-is-hcl) | [M15](./02-solved-numericals.md#m15--melting-points-and-fajans) | [A1](./02-solved-numericals.md#a1--two-ways-to-the-ionic-character) |
+| Back bonding, bridges | [P5](./03-practice.md#p5--boron-takes-a-fourth-partner) | [P41](./03-practice.md#p41--aluminium-chloride-vapour) | [A6](./02-solved-numericals.md#a6--flat-or-pyramid), [A7](./02-solved-numericals.md#a7--the-strongest-lewis-acid) |
 
 ---
 

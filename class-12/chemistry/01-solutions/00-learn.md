@@ -93,7 +93,7 @@ $3$ M NaCl, density $1.25$: $1$ L weighs $1250$ g, salt $175.5$ g, water $1074.5
 
 </details>
 
-🎯 **More of this kind:** [B1](./02-solved-numericals.md#b1) · [B2](./02-solved-numericals.md#b2) · [B3](./02-solved-numericals.md#b3) · [P1](./03-practice.md#p1) · [P2](./03-practice.md#p2) · [P3](./03-practice.md#p3) · [P16](./03-practice.md#p16) · [P17](./03-practice.md#p17) · [P31](./03-practice.md#p31) · [M1](./02-solved-numericals.md#m1) · [A2](./02-solved-numericals.md#a2)
+🎯 **More of this kind:** [B1](./02-solved-numericals.md#b1--molality) · [B2](./02-solved-numericals.md#b2--mole-fraction) · [B3](./02-solved-numericals.md#b3--from-percent-to-molarity) · [P1](./03-practice.md#p1--moles-in-water) · [P2](./03-practice.md#p2--little-fluoride) · [P3](./03-practice.md#p3--which-stays-constant) · [P16](./03-practice.md#p16--nitric-acid) · [P17](./03-practice.md#p17--from-mole-fraction) · [P31](./03-practice.md#p31--molality-from-density) · [M1](./02-solved-numericals.md#m1--all-units-at-once) · [A2](./02-solved-numericals.md#a2--hydrogen-peroxide)
 
 ---
 
@@ -166,7 +166,7 @@ $\mathrm{N_2}$ at $1$ bar: $K_H=76500$ bar: $x=1.3\times10^{-5}$: about $0.7$ mm
 
 </details>
 
-🎯 **More of this kind:** [B4](./02-solved-numericals.md#b4) · [P4](./03-practice.md#p4) · [P18](./03-practice.md#p18) · [P32](./03-practice.md#p32) · [M2](./02-solved-numericals.md#m2)
+🎯 **More of this kind:** [B4](./02-solved-numericals.md#b4--gas-in-water) · [P4](./03-practice.md#p4--more-soluble) · [P18](./03-practice.md#p18--soda) · [P32](./03-practice.md#p32--leaving-gas) · [M2](./02-solved-numericals.md#m2--air-in-water)
 
 ---
 
@@ -239,7 +239,7 @@ Taking **mass** fractions. Raoult needs mole fractions: first grams to moles.
 
 </details>
 
-🎯 **More of this kind:** [B5](./02-solved-numericals.md#b5) · [P5](./03-practice.md#p5) · [P33](./03-practice.md#p33) · [M3](./02-solved-numericals.md#m3)
+🎯 **More of this kind:** [B5](./02-solved-numericals.md#b5--two-shares) · [P5](./03-practice.md#p5--partial-pressure) · [P33](./03-practice.md#p33--straight-line) · [M3](./02-solved-numericals.md#m3--two-mixtures)
 
 ---
 
@@ -312,7 +312,7 @@ Equal moles, $p^\circ$ $100$ and $300$: $p=200$, $y_A=\frac{50}{200}=\frac14$. R
 
 </details>
 
-🎯 **More of this kind:** [B6](./02-solved-numericals.md#b6) · [P6](./03-practice.md#p6) · [P19](./03-practice.md#p19) · [P34](./03-practice.md#p34) · [M4](./02-solved-numericals.md#m4) · [A1](./02-solved-numericals.md#a1)
+🎯 **More of this kind:** [B6](./02-solved-numericals.md#b6--in-the-vapour) · [P6](./03-practice.md#p6--who-evaporates-first) · [P19](./03-practice.md#p19--which-mixture) · [P34](./03-practice.md#p34--steps-of-distilling) · [M4](./02-solved-numericals.md#m4--equal-in-the-vapour) · [A1](./02-solved-numericals.md#a1--vapour-that-condenses)
 
 ---
 
@@ -381,7 +381,7 @@ $100$ mL chloroform + $100$ mL acetone: slightly less than $200$ mL, and the gla
 
 </details>
 
-🎯 **More of this kind:** [B7](./02-solved-numericals.md#b7) · [P7](./03-practice.md#p7) · [P8](./03-practice.md#p8) · [P20](./03-practice.md#p20) · [P35](./03-practice.md#p35) · [A5](./02-solved-numericals.md#a5)
+🎯 **More of this kind:** [B7](./02-solved-numericals.md#b7--which-deviation) · [P7](./03-practice.md#p7--cold-or-warm) · [P8](./03-practice.md#p8--azeotrope-of-ethanol) · [P20](./03-practice.md#p20--total-by-experiment) · [P35](./03-practice.md#p35--match-the-reason) · [A5](./02-solved-numericals.md#a5--what-fits)
 
 ---
 
@@ -454,7 +454,7 @@ $1$ mol in $9$ mol: $x_B=0.1$, $p=0.9p^\circ$. Second form: $\frac{0.1}{0.9}=\fr
 
 </details>
 
-🎯 **More of this kind:** [B8](./02-solved-numericals.md#b8) · [P9](./03-practice.md#p9) · [P21](./03-practice.md#p21) · [P22](./03-practice.md#p22) · [P36](./03-practice.md#p36) · [M5](./02-solved-numericals.md#m5)
+🎯 **More of this kind:** [B8](./02-solved-numericals.md#b8--less-vapour) · [P9](./03-practice.md#p9--relative-lowering) · [P21](./03-practice.md#p21--molar-mass-by-vapour) · [P22](./03-practice.md#p22--two-pressures) · [P36](./03-practice.md#p36--wet-air) · [M5](./02-solved-numericals.md#m5--how-much-urea)
 
 ---
 
@@ -527,7 +527,7 @@ $180$ g glucose in $1$ kg water: $m=1$: freezes at $-1.86$ °C, boils at $100.52
 
 </details>
 
-🎯 **More of this kind:** [B9](./02-solved-numericals.md#b9) · [B10](./02-solved-numericals.md#b10) · [P10](./03-practice.md#p10) · [P11](./03-practice.md#p11) · [P23](./03-practice.md#p23) · [P37](./03-practice.md#p37) · [M6](./02-solved-numericals.md#m6) · [M7](./02-solved-numericals.md#m7) · [A6](./02-solved-numericals.md#a6)
+🎯 **More of this kind:** [B9](./02-solved-numericals.md#b9--salty-road) · [B10](./02-solved-numericals.md#b10--which-molar-mass) · [P10](./03-practice.md#p10--freezing-point) · [P11](./03-practice.md#p11--boiling-point) · [P23](./03-practice.md#p23--glucose-against-sugar) · [P37](./03-practice.md#p37--steam) · [M6](./02-solved-numericals.md#m6--boiling-and-freezing) · [M7](./02-solved-numericals.md#m7--unknown-element) · [A6](./02-solved-numericals.md#a6--from-freezing-to-vapour)
 
 ---
 
@@ -601,7 +601,7 @@ $1$ mol in $22.4$ L at $273$ K: $\pi=1$ atm, exactly like a gas. Correct.
 
 </details>
 
-🎯 **More of this kind:** [B11](./02-solved-numericals.md#b11) · [B12](./02-solved-numericals.md#b12) · [P12](./03-practice.md#p12) · [P24](./03-practice.md#p24) · [P38](./03-practice.md#p38) · [M8](./02-solved-numericals.md#m8) · [A4](./02-solved-numericals.md#a4)
+🎯 **More of this kind:** [B11](./02-solved-numericals.md#b11--pressure-of-sugar-water) · [B12](./02-solved-numericals.md#b12--isotonic) · [P12](./03-practice.md#p12--urea) · [P24](./03-practice.md#p24--blood) · [P38](./03-practice.md#p38--two-polymers) · [M8](./02-solved-numericals.md#m8--a-protein) · [A4](./02-solved-numericals.md#a4--tree-and-pressure)
 
 ---
 
@@ -674,7 +674,7 @@ $0.1$ m NaCl: calculated $0.186$ K, measured $0.348$ K: $i=1.87$. Nearly $2$. Co
 
 </details>
 
-🎯 **More of this kind:** [B13](./02-solved-numericals.md#b13) · [B14](./02-solved-numericals.md#b14) · [P13](./03-practice.md#p13) · [P14](./03-practice.md#p14) · [P26](./03-practice.md#p26) · [P39](./03-practice.md#p39) · [M9](./02-solved-numericals.md#m9) · [A3](./02-solved-numericals.md#a3) · [A7](./02-solved-numericals.md#a7)
+🎯 **More of this kind:** [B13](./02-solved-numericals.md#b13--count-the-ions) · [B14](./02-solved-numericals.md#b14--salt-in-water) · [P13](./03-practice.md#p13--found-too-small) · [P14](./03-practice.md#p14--same-strength) · [P26](./03-practice.md#p26--found-from-freezing) · [P39](./03-practice.md#p39--which-has-the-largest) · [M9](./02-solved-numericals.md#m9--sodium-sulphate) · [A3](./02-solved-numericals.md#a3--sorted-by-freezing-point) · [A7](./02-solved-numericals.md#a7--formula-of-a-complex)
 
 ---
 
@@ -745,7 +745,7 @@ Pairs: $0.4\cdot0.448=0.179$; single: $0.4\cdot0.104=0.0416$. $K=\frac{0.179}{0.
 
 </details>
 
-🎯 **More of this kind:** [B15](./02-solved-numericals.md#b15) · [P15](./03-practice.md#p15) · [P27](./03-practice.md#p27) · [P28](./03-practice.md#p28) · [P40](./03-practice.md#p40) · [P41](./03-practice.md#p41) · [M10](./02-solved-numericals.md#m10) · [M11](./02-solved-numericals.md#m11) · [A8](./02-solved-numericals.md#a8) · [A10](./02-solved-numericals.md#a10) · [A11](./02-solved-numericals.md#a11)
+🎯 **More of this kind:** [B15](./02-solved-numericals.md#b15--partly-apart) · [P15](./03-practice.md#p15--half-dissociated) · [P27](./03-practice.md#p27--calcium-nitrate) · [P28](./03-practice.md#p28--three-join) · [P40](./03-practice.md#p40--weak-base) · [P41](./03-practice.md#p41--pairs-of-acetic-acid) · [M10](./02-solved-numericals.md#m10--fluoroacetic-acid) · [M11](./02-solved-numericals.md#m11--pairs-in-benzene) · [A8](./02-solved-numericals.md#a8--from-pressure-to-ph) · [A10](./02-solved-numericals.md#a10--matching-i) · [A11](./02-solved-numericals.md#a11--wrong-molar-mass)
 
 ---
 
@@ -813,7 +813,7 @@ Adding osmotic pressures when mixing equal volumes. Each solution is **diluted**
 
 </details>
 
-🎯 **More of this kind:** [P25](./03-practice.md#p25) · [P29](./03-practice.md#p29) · [P42](./03-practice.md#p42) · [M12](./02-solved-numericals.md#m12) · [A13](./02-solved-numericals.md#a13)
+🎯 **More of this kind:** [P25](./03-practice.md#p25--mixture-of-two) · [P29](./03-practice.md#p29--sea-water) · [P42](./03-practice.md#p42--mixed-solutions-react) · [M12](./02-solved-numericals.md#m12--two-solutes) · [A13](./02-solved-numericals.md#a13--a-reaction-in-the-glass)
 
 ---
 
@@ -885,7 +885,7 @@ Double the depth of the first freezing point: half of the water is ice. Correct,
 
 </details>
 
-🎯 **More of this kind:** [P30](./03-practice.md#p30) · [P43](./03-practice.md#p43) · [M13](./02-solved-numericals.md#m13) · [A12](./02-solved-numericals.md#a12) · [A15](./02-solved-numericals.md#a15)
+🎯 **More of this kind:** [P30](./03-practice.md#p30--less-ice) · [P43](./03-practice.md#p43--glycol-in-winter) · [M13](./02-solved-numericals.md#m13--antifreeze) · [A12](./02-solved-numericals.md#a12--salt-water-in-the-freezer) · [A15](./02-solved-numericals.md#a15--an-ocean-under-ice)
 
 ---
 
@@ -954,7 +954,7 @@ Using $R=0.0821$ in the formula for $K_f$. The heat is in joule, so $R$ must be 
 
 </details>
 
-🎯 **More of this kind:** [P44](./03-practice.md#p44) · [P45](./03-practice.md#p45) · [M14](./02-solved-numericals.md#m14) · [M15](./02-solved-numericals.md#m15) · [A9](./02-solved-numericals.md#a9) · [A14](./02-solved-numericals.md#a14)
+🎯 **More of this kind:** [P44](./03-practice.md#p44--constant-of-benzene) · [P45](./03-practice.md#p45--equal-vapour) · [M14](./02-solved-numericals.md#m14--constant-of-ice) · [M15](./02-solved-numericals.md#m15--first-bubble-first-drop) · [A9](./02-solved-numericals.md#a9--half-of-it-as-vapour) · [A14](./02-solved-numericals.md#a14--two-glasses-in-a-box)
 
 ---
 

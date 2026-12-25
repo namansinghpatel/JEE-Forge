@@ -332,7 +332,7 @@ $\vec v_{\text{cm}} = \dfrac{m_1\vec u_1 + m_2\vec u_2}{m_1+m_2}$ throughout (no
 > frame turns messy oblique collisions into clean ones.
 
 **Largest deflection.** When a heavier ball $m_1$ hits a lighter ball $m_2$ at rest elastically, it can turn by at most
-$\sin\theta_{max} = \dfrac{m_2}{m_1}$ (see solved problem [A11](./02-solved-numericals.md#a11)).
+$\sin\theta_{max} = \dfrac{m_2}{m_1}$ (see solved problem [A11](./02-solved-numericals.md#a11--largest-deflection)).
 
 </details>
 
@@ -371,14 +371,14 @@ Finished the theory? Do these in order. If the last column feels easy, you are r
 
 | Idea | Start here | Then this | Go deeper |
 |---|---|---|---|
-| Variable force and power | [B7](./02-solved-numericals.md#b7) | [M1](./02-solved-numericals.md#m1), [M3](./02-solved-numericals.md#m3) | [P45](./03-practice.md#p45) |
-| Potential energy curves | [B8](./02-solved-numericals.md#b8) | [M2](./02-solved-numericals.md#m2) | [A10](./02-solved-numericals.md#a10), [P40](./03-practice.md#p40) |
-| Springs with friction | [B5](./02-solved-numericals.md#b5) | [M6](./02-solved-numericals.md#m6) | [A1](./02-solved-numericals.md#a1), [P31](./03-practice.md#p31) |
-| Two bodies and a spring | [P14](./03-practice.md#p14) | [M12](./02-solved-numericals.md#m12) | [A2](./02-solved-numericals.md#a2), [P42](./03-practice.md#p42) |
-| Vertical circle | [B11](./02-solved-numericals.md#b11) | [M13](./02-solved-numericals.md#m13) | [A3](./02-solved-numericals.md#a3), [A6](./02-solved-numericals.md#a6), [P33](./03-practice.md#p33) |
-| Collisions | [B14](./02-solved-numericals.md#b14) | [M9](./02-solved-numericals.md#m9), [M11](./02-solved-numericals.md#m11) | [A7](./02-solved-numericals.md#a7), [A11](./02-solved-numericals.md#a11), [P43](./03-practice.md#p43) |
-| Movable wedge and plank | [B15](./02-solved-numericals.md#b15) | [M14](./02-solved-numericals.md#m14) | [A4](./02-solved-numericals.md#a4), [A12](./02-solved-numericals.md#a12), [P35](./03-practice.md#p35) |
-| Is the force conservative? | [B1](./02-solved-numericals.md#b1) | [M15](./02-solved-numericals.md#m15) | [A15](./02-solved-numericals.md#a15), [P44](./03-practice.md#p44) |
+| Variable force and power | [B7](./02-solved-numericals.md#b7--area-under-fx) | [M1](./02-solved-numericals.md#m1--constant-power-against-drag), [M3](./02-solved-numericals.md#m3--constant-power-from-rest) | [P45](./03-practice.md#p45--matching-how-k-grows) |
+| Potential energy curves | [B8](./02-solved-numericals.md#b8--force-from-ux) | [M2](./02-solved-numericals.md#m2--reading-a-potential-energy-curve) | [A10](./02-solved-numericals.md#a10--potential-well-with-escape), [P40](./03-practice.md#p40--potential-energy-in-a-plane) |
+| Springs with friction | [B5](./02-solved-numericals.md#b5--spring-not-from-zero) | [M6](./02-solved-numericals.md#m6--spring-at-the-foot-of-an-incline) | [A1](./02-solved-numericals.md#a1--spring-on-a-rough-floor-total-path), [P31](./03-practice.md#p31--the-last-movement-is-different) |
+| Two bodies and a spring | [P14](./03-practice.md#p14--block-meets-spring) | [M12](./02-solved-numericals.md#m12--spring-between-two-moving-blocks) | [A2](./02-solved-numericals.md#a2--two-blocks-spring-and-a-wall), [P42](./03-practice.md#p42--make-the-lower-block-jump) |
+| Vertical circle | [B11](./02-solved-numericals.md#b11--pendulum-from-60) | [M13](./02-solved-numericals.md#m13--tension-ratio-in-a-vertical-circle) | [A3](./02-solved-numericals.md#a3--leaves-the-loop-lands-at-the-lowest-point), [A6](./02-solved-numericals.md#a6--slack-string-through-the-support), [P33](./03-practice.md#p33--released-from-2r) |
+| Collisions | [B14](./02-solved-numericals.md#b14--light-hits-heavy) | [M9](./02-solved-numericals.md#m9--partly-elastic-collision), [M11](./02-solved-numericals.md#m11--oblique-impact-on-a-floor) | [A7](./02-solved-numericals.md#a7--best-middle-ball), [A11](./02-solved-numericals.md#a11--largest-deflection), [P43](./03-practice.md#p43--two-balls-dropped-together) |
+| Movable wedge and plank | [B15](./02-solved-numericals.md#b15--heat-by-friction) | [M14](./02-solved-numericals.md#m14--work-depends-on-the-frame) | [A4](./02-solved-numericals.md#a4--block-on-a-movable-wedge), [A12](./02-solved-numericals.md#a12--block-sliding-on-a-free-plank), [P35](./03-practice.md#p35--climbing-a-free-wedge) |
+| Is the force conservative? | [B1](./02-solved-numericals.md#b1--work-from-vectors) | [M15](./02-solved-numericals.md#m15--friction-that-grows-with-distance) | [A15](./02-solved-numericals.md#a15--is-the-force-conservative), [P44](./03-practice.md#p44--two-paths-agree-yet) |
 
 ---
 

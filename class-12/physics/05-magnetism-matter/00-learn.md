@@ -98,7 +98,7 @@ Two halves: $\frac m2+\frac m2=m$. Joined again, you have the old magnet. Correc
 
 </details>
 
-🎯 **More of this kind:** [B1](./02-solved-numericals.md#b1) · [B7](./02-solved-numericals.md#b7) · [B15](./02-solved-numericals.md#b15) · [P1](./03-practice.md#p1) · [P2](./03-practice.md#p2) · [P3](./03-practice.md#p3) · [P8](./03-practice.md#p8) · [P19](./03-practice.md#p19) · [P22](./03-practice.md#p22)
+🎯 **More of this kind:** [B1](./02-solved-numericals.md#b1--pole-strength) · [B7](./02-solved-numericals.md#b7--around-one-pole) · [B15](./02-solved-numericals.md#b15--cut-in-two) · [P1](./03-practice.md#p1--pole) · [P2](./03-practice.md#p2--crossing) · [P3](./03-practice.md#p3--loop) · [P8](./03-practice.md#p8--broken) · [P19](./03-practice.md#p19--four-parts) · [P22](./03-practice.md#p22--coil-as-a-magnet)
 
 ---
 
@@ -170,7 +170,7 @@ Measuring $r$ from the pole. In these formulas it starts at the **centre**.
 
 </details>
 
-🎯 **More of this kind:** [B2](./02-solved-numericals.md#b2) · [B3](./02-solved-numericals.md#b3) · [P4](./03-practice.md#p4) · [P5](./03-practice.md#p5) · [P16](./03-practice.md#p16) · [M2](./02-solved-numericals.md#m2) · [M3](./02-solved-numericals.md#m3) · [A2](./02-solved-numericals.md#a2) · [A3](./02-solved-numericals.md#a3) · [P31](./03-practice.md#p31) · [P32](./03-practice.md#p32)
+🎯 **More of this kind:** [B2](./02-solved-numericals.md#b2--on-the-axis) · [B3](./02-solved-numericals.md#b3--on-the-side) · [P4](./03-practice.md#p4--twice-as-far) · [P5](./03-practice.md#p5--axis-to-side) · [P16](./03-practice.md#p16--strong-magnet) · [M2](./02-solved-numericals.md#m2--between-axis-and-side) · [M3](./02-solved-numericals.md#m3--equal-fields) · [A2](./02-solved-numericals.md#a2--axis-and-side-at-once) · [A3](./02-solved-numericals.md#a3--field-across-the-magnet) · [P31](./03-practice.md#p31--direction-of-the-field) · [P32](./03-practice.md#p32--compare)
 
 ---
 
@@ -243,7 +243,7 @@ Learning by heart "axis or side". Better draw both arrows: they must be opposite
 
 </details>
 
-🎯 **More of this kind:** [M12](./02-solved-numericals.md#m12) · [M14](./02-solved-numericals.md#m14) · [P30](./03-practice.md#p30) · [A9](./02-solved-numericals.md#a9) · [P36](./03-practice.md#p36)
+🎯 **More of this kind:** [M12](./02-solved-numericals.md#m12--null-point) · [M14](./02-solved-numericals.md#m14--tangent-galvanometer) · [P30](./03-practice.md#p30--moment-from-a-null-point) · [A9](./02-solved-numericals.md#a9--balanced-needle) · [P36](./03-practice.md#p36--turned-needle)
 
 ---
 
@@ -313,7 +313,7 @@ From $0°$ to $180°$: $2mB$. From $0°$ all the way round to $360°$: $0$. Corr
 
 </details>
 
-🎯 **More of this kind:** [B4](./02-solved-numericals.md#b4) · [B5](./02-solved-numericals.md#b5) · [P6](./03-practice.md#p6) · [P7](./03-practice.md#p7) · [P17](./03-practice.md#p17) · [P23](./03-practice.md#p23) · [M1](./02-solved-numericals.md#m1) · [A8](./02-solved-numericals.md#a8) · [P42](./03-practice.md#p42)
+🎯 **More of this kind:** [B4](./02-solved-numericals.md#b4--torque) · [B5](./02-solved-numericals.md#b5--two-equilibria) · [P6](./03-practice.md#p6--greatest-torque) · [P7](./03-practice.md#p7--zero-energy) · [P17](./03-practice.md#p17--turn-over) · [P23](./03-practice.md#p23--its-torque) · [M1](./02-solved-numericals.md#m1--work-of-turning) · [A8](./02-solved-numericals.md#a8--fastest-moment) · [P42](./03-practice.md#p42--released-at-right-angles)
 
 ---
 
@@ -387,7 +387,7 @@ Mixing up $\omega=\sqrt{\frac{mB}I}$ (swings) with the speed of turning, which c
 
 </details>
 
-🎯 **More of this kind:** [B6](./02-solved-numericals.md#b6) · [P18](./03-practice.md#p18) · [M4](./02-solved-numericals.md#m4) · [M5](./02-solved-numericals.md#m5) · [P20](./03-practice.md#p20) · [P43](./03-practice.md#p43) · [A14](./02-solved-numericals.md#a14)
+🎯 **More of this kind:** [B6](./02-solved-numericals.md#b6--swinging-needle) · [P18](./03-practice.md#p18--faster) · [M4](./02-solved-numericals.md#m4--cut-across) · [M5](./02-solved-numericals.md#m5--cut-along) · [P20](./03-practice.md#p20--three-parts) · [P43](./03-practice.md#p43--old-magnet) · [A14](./02-solved-numericals.md#a14--two-cities)
 
 ---
 
@@ -455,7 +455,7 @@ No material: $M=0$, $B=\mu_0nI$. The old formula. Correct.
 
 </details>
 
-🎯 **More of this kind:** [B8](./02-solved-numericals.md#b8) · [B10](./02-solved-numericals.md#b10) · [M9](./02-solved-numericals.md#m9) · [M15](./02-solved-numericals.md#m15) · [P11](./03-practice.md#p11) · [P25](./03-practice.md#p25) · [P39](./03-practice.md#p39)
+🎯 **More of this kind:** [B8](./02-solved-numericals.md#b8--core-in-a-coil) · [B10](./02-solved-numericals.md#b10--magnetisation) · [M9](./02-solved-numericals.md#m9--one-domain) · [M15](./02-solved-numericals.md#m15--magnet-as-a-coil) · [P11](./03-practice.md#p11--intensity) · [P25](./03-practice.md#p25--its-magnetisation) · [P39](./03-practice.md#p39--moment-of-an-atom)
 
 ---
 
@@ -524,7 +524,7 @@ Vacuum: $\chi=0$, $\mu_r=1$. Correct.
 
 </details>
 
-🎯 **More of this kind:** [B9](./02-solved-numericals.md#b9) · [M7](./02-solved-numericals.md#m7) · [P9](./03-practice.md#p9) · [P10](./03-practice.md#p10) · [P12](./03-practice.md#p12) · [P24](./03-practice.md#p24) · [P40](./03-practice.md#p40)
+🎯 **More of this kind:** [B9](./02-solved-numericals.md#b9--which-kind) · [M7](./02-solved-numericals.md#m7--ring-with-a-core) · [P9](./03-practice.md#p9--from-chi) · [P10](./03-practice.md#p10--units) · [P12](./03-practice.md#p12--superconductor) · [P24](./03-practice.md#p24--iron-core) · [P40](./03-practice.md#p40--from-b-and-h)
 
 ---
 
@@ -596,7 +596,7 @@ Water pushed away: in $16$ T a frog floats. Done in 1997. Correct.
 
 </details>
 
-🎯 **More of this kind:** [B12](./02-solved-numericals.md#b12) · [P15](./03-practice.md#p15) · [P26](./03-practice.md#p26) · [P44](./03-practice.md#p44) · [A10](./02-solved-numericals.md#a10)
+🎯 **More of this kind:** [B12](./02-solved-numericals.md#b12--sort-them) · [P15](./03-practice.md#p15--across-the-field) · [P26](./03-practice.md#p26--warm-bismuth) · [P44](./03-practice.md#p44--no-pull) · [A10](./02-solved-numericals.md#a10--true-or-not)
 
 ---
 
@@ -669,7 +669,7 @@ Using °C. From $27$ °C to $54$ °C is not a doubling: $300$ K to $327$ K.
 
 </details>
 
-🎯 **More of this kind:** [B11](./02-solved-numericals.md#b11) · [M8](./02-solved-numericals.md#m8) · [P13](./03-practice.md#p13) · [P27](./03-practice.md#p27) · [P45](./03-practice.md#p45) · [A13](./02-solved-numericals.md#a13)
+🎯 **More of this kind:** [B11](./02-solved-numericals.md#b11--cooling) · [M8](./02-solved-numericals.md#m8--cold-salt) · [P13](./03-practice.md#p13--half-of-it) · [P27](./03-practice.md#p27--field-and-temperature) · [P45](./03-practice.md#p45--very-cold) · [A13](./02-solved-numericals.md#a13--how-many-point-along)
 
 ---
 
@@ -747,7 +747,7 @@ Unit of the area: $\mathrm{T\cdot\frac Am}=\mathrm{\frac{N}{A\thinspace m}\cdot\
 
 </details>
 
-🎯 **More of this kind:** [B13](./02-solved-numericals.md#b13) · [M10](./02-solved-numericals.md#m10) · [M11](./02-solved-numericals.md#m11) · [P28](./03-practice.md#p28)
+🎯 **More of this kind:** [B13](./02-solved-numericals.md#b13--soft-or-hard) · [M10](./02-solved-numericals.md#m10--warm-core) · [M11](./02-solved-numericals.md#m11--make-it-zero) · [P28](./03-practice.md#p28--loss-in-a-core)
 
 ---
 
@@ -821,7 +821,7 @@ $\varphi=90°$: $\delta'=90°$: the needle stands upright, although the dip is s
 
 </details>
 
-🎯 **More of this kind:** [B14](./02-solved-numericals.md#b14) · [M13](./02-solved-numericals.md#m13) · [P14](./03-practice.md#p14) · [P29](./03-practice.md#p29) · [A5](./02-solved-numericals.md#a5) · [P38](./03-practice.md#p38)
+🎯 **More of this kind:** [B14](./02-solved-numericals.md#b14--earth) · [M13](./02-solved-numericals.md#m13--dip) · [P14](./03-practice.md#p14--dip-at-the-ends) · [P29](./03-practice.md#p29--dip) · [A5](./02-solved-numericals.md#a5--two-wrong-planes) · [P38](./03-practice.md#p38--wrong-plane)
 
 ---
 
@@ -890,7 +890,7 @@ Adding periods or adding moments as numbers.
 
 </details>
 
-🎯 **More of this kind:** [M6](./02-solved-numericals.md#m6) · [P21](./03-practice.md#p21) · [P33](./03-practice.md#p33) · [P35](./03-practice.md#p35) · [P37](./03-practice.md#p37) · [A4](./02-solved-numericals.md#a4) · [A6](./02-solved-numericals.md#a6)
+🎯 **More of this kind:** [M6](./02-solved-numericals.md#m6--a-cross-of-two-magnets) · [P21](./03-practice.md#p21--halves-together) · [P33](./03-practice.md#p33--crossed-magnets) · [P35](./03-practice.md#p35--bent-in-the-middle) · [P37](./03-practice.md#p37--two-periods) · [A4](./02-solved-numericals.md#a4--sum-and-difference) · [A6](./02-solved-numericals.md#a6--bent-magnet)
 
 ---
 
@@ -960,7 +960,7 @@ $-\frac{dU}{dr}$ of $-\frac{2k}{r^3}$ is $-\frac{6k}{r^4}$: attraction. Correct.
 
 </details>
 
-🎯 **More of this kind:** [P34](./03-practice.md#p34) · [P41](./03-practice.md#p41) · [A1](./02-solved-numericals.md#a1) · [A7](./02-solved-numericals.md#a7) · [A11](./02-solved-numericals.md#a11) · [A12](./02-solved-numericals.md#a12) · [A15](./02-solved-numericals.md#a15)
+🎯 **More of this kind:** [P34](./03-practice.md#p34--half-the-distance) · [P41](./03-practice.md#p41--pulled-magnet) · [A1](./02-solved-numericals.md#a1--two-magnets-on-a-line) · [A7](./02-solved-numericals.md#a7--rod-and-disc) · [A11](./02-solved-numericals.md#a11--pulled-aluminium) · [A12](./02-solved-numericals.md#a12--floating-water) · [A15](./02-solved-numericals.md#a15--which-arrangement)
 
 ---
 

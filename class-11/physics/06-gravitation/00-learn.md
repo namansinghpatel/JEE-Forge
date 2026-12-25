@@ -101,7 +101,7 @@ Radius of the circle: $\frac a{\sqrt3}$. $\sqrt3\frac{Gm^2}{a^2}=\frac{mv^2\sqrt
 
 </details>
 
-🎯 **More of this kind:** [B1](./02-solved-numericals.md#b1) · [B2](./02-solved-numericals.md#b2) · [M1](./02-solved-numericals.md#m1) · [P1](./03-practice.md#p1) · [P14](./03-practice.md#p14) · [P15](./03-practice.md#p15) · [P21](./03-practice.md#p21)
+🎯 **More of this kind:** [B1](./02-solved-numericals.md#b1--two-people) · [B2](./02-solved-numericals.md#b2--three-times-the-distance) · [M1](./02-solved-numericals.md#m1--three-equal-masses) · [P1](./03-practice.md#p1--distance-and-force) · [P14](./03-practice.md#p14--dimensions-of-g) · [P15](./03-practice.md#p15--zero-field) · [P21](./03-practice.md#p21--square-force)
 
 ---
 
@@ -175,7 +175,7 @@ Twice as much as the rocks: the inside must be much **heavier**. (It is an iron 
 
 </details>
 
-🎯 **More of this kind:** [B3](./02-solved-numericals.md#b3) · [B4](./02-solved-numericals.md#b4) · [B7](./02-solved-numericals.md#b7) · [P2](./03-practice.md#p2) · [P4](./03-practice.md#p4) · [P5](./03-practice.md#p5) · [A12](./02-solved-numericals.md#a12)
+🎯 **More of this kind:** [B3](./02-solved-numericals.md#b3--another-planet) · [B4](./02-solved-numericals.md#b4--a-quarter-of-g) · [B7](./02-solved-numericals.md#b7--weighing-the-earth) · [P2](./03-practice.md#p2--one-radius-up) · [P4](./03-practice.md#p4--moon) · [P5](./03-practice.md#p5--same-density) · [A12](./02-solved-numericals.md#a12--a-strange-planet)
 
 ---
 
@@ -253,7 +253,7 @@ It is **larger inside**, $1.2$ times! "Deeper is weaker" holds only for equal de
 
 </details>
 
-🎯 **More of this kind:** [B5](./02-solved-numericals.md#b5) · [B6](./02-solved-numericals.md#b6) · [B8](./02-solved-numericals.md#b8) · [M2](./02-solved-numericals.md#m2) · [P3](./03-practice.md#p3) · [P11](./03-practice.md#p11) · [P23](./03-practice.md#p23) · [P24](./03-practice.md#p24) · [A6](./02-solved-numericals.md#a6) · [A8](./02-solved-numericals.md#a8)
+🎯 **More of this kind:** [B5](./02-solved-numericals.md#b5--one-per-cent-less) · [B6](./02-solved-numericals.md#b6--halfway-to-the-centre) · [B8](./02-solved-numericals.md#b8--no-force-here) · [M2](./02-solved-numericals.md#m2--same-g-above-and-below) · [P3](./03-practice.md#p3--going-down) · [P11](./03-practice.md#p11--inside-a-shell) · [P23](./03-practice.md#p23--small-change) · [P24](./03-practice.md#p24--shrinking-earth) · [A6](./02-solved-numericals.md#a6--matching-powers-of-r) · [A8](./02-solved-numericals.md#a8--sphere-inside-a-shell)
 
 ---
 
@@ -324,7 +324,7 @@ With $g=\frac43\pi G\rho R$: $T=\sqrt{\frac{3\pi}{G\rho}}$: the radius drops out
 
 </details>
 
-🎯 **More of this kind:** [M6](./02-solved-numericals.md#m6) · [M7](./02-solved-numericals.md#m7) · [P25](./03-practice.md#p25) · [A15](./02-solved-numericals.md#a15)
+🎯 **More of this kind:** [M6](./02-solved-numericals.md#m6--weightless-at-the-equator) · [M7](./02-solved-numericals.md#m7--effect-of-the-spin) · [P25](./03-practice.md#p25--faster-spin) · [A15](./02-solved-numericals.md#a15--if-the-earth-stood-still)
 
 ---
 
@@ -400,7 +400,7 @@ With $v=\sqrt{2gh}$ you would get $11.2$: too much, because $g$ is smaller up th
 
 </details>
 
-🎯 **More of this kind:** [P6](./03-practice.md#p6) · [P8](./03-practice.md#p8) · [P17](./03-practice.md#p17) · [M5](./02-solved-numericals.md#m5) · [P34](./03-practice.md#p34)
+🎯 **More of this kind:** [P6](./03-practice.md#p6--potential-at-the-surface) · [P8](./03-practice.md#p8--higher-orbit) · [P17](./03-practice.md#p17--lifting-work) · [M5](./02-solved-numericals.md#m5--fall-from-a-great-height) · [P34](./03-practice.md#p34--dropped-from-above)
 
 ---
 
@@ -475,7 +475,7 @@ $v^2=2\cdot\frac{GM}{2R}$: $v=\mathbf{\sqrt{\frac{GM}R}}$. With forces this woul
 
 </details>
 
-🎯 **More of this kind:** [B9](./02-solved-numericals.md#b9) · [P16](./03-practice.md#p16) · [P20](./03-practice.md#p20) · [P29](./03-practice.md#p29) · [M13](./02-solved-numericals.md#m13) · [P32](./03-practice.md#p32) · [P33](./03-practice.md#p33) · [A9](./02-solved-numericals.md#a9)
+🎯 **More of this kind:** [B9](./02-solved-numericals.md#b9--field-and-potential-in-the-middle) · [P16](./03-practice.md#p16--up-and-down) · [P20](./03-practice.md#p20--square-energy) · [P29](./03-practice.md#p29--potential-with-a-hole) · [M13](./02-solved-numericals.md#m13--sphere-with-a-hole) · [P32](./03-practice.md#p32--field-of-a-rod) · [P33](./03-practice.md#p33--half-ring) · [A9](./02-solved-numericals.md#a9--on-the-axis-of-a-ring)
 
 ---
 
@@ -553,7 +553,7 @@ Energies add: $v^2=12.4^2+11.2^2$: $v=\mathbf{16.7}$ **km/s**.
 
 </details>
 
-🎯 **More of this kind:** [B10](./02-solved-numericals.md#b10) · [B11](./02-solved-numericals.md#b11) · [M4](./02-solved-numericals.md#m4) · [P7](./03-practice.md#p7) · [P10](./03-practice.md#p10) · [P12](./03-practice.md#p12) · [P18](./03-practice.md#p18) · [P19](./03-practice.md#p19) · [P30](./03-practice.md#p30)
+🎯 **More of this kind:** [B10](./02-solved-numericals.md#b10--escape-speed) · [B11](./02-solved-numericals.md#b11--escape-from-a-heavy-planet) · [M4](./02-solved-numericals.md#m4--half-the-escape-speed) · [P7](./03-practice.md#p7--escape-same-density) · [P10](./03-practice.md#p10--far-planet) · [P12](./03-practice.md#p12--on-the-moon) · [P18](./03-practice.md#p18--very-high-throw) · [P19](./03-practice.md#p19--twice-the-escape-speed) · [P30](./03-practice.md#p30--black-hole)
 
 ---
 
@@ -631,7 +631,7 @@ The inner one must gain one whole round: $\frac t2-\frac t{16}=1$: $t=\frac{16}7
 
 </details>
 
-🎯 **More of this kind:** [B12](./02-solved-numericals.md#b12) · [M3](./02-solved-numericals.md#m3) · [M8](./02-solved-numericals.md#m8) · [M9](./02-solved-numericals.md#m9) · [M11](./02-solved-numericals.md#m11) · [P35](./03-practice.md#p35) · [P44](./03-practice.md#p44) · [A14](./02-solved-numericals.md#a14)
+🎯 **More of this kind:** [B12](./02-solved-numericals.md#b12--low-orbit) · [M3](./02-solved-numericals.md#m3--thrown-up-with-orbital-speed) · [M8](./02-solved-numericals.md#m8--geostationary-orbit) · [M9](./02-solved-numericals.md#m9--into-orbit) · [M11](./02-solved-numericals.md#m11--four-times-as-far) · [P35](./03-practice.md#p35--geostationary-what-is-true) · [P44](./03-practice.md#p44--polar-satellite) · [A14](./02-solved-numericals.md#a14--two-satellites-meet)
 
 ---
 
@@ -709,7 +709,7 @@ Ground → $2R$: from $-mgR$ to $-\frac{mgR}4$: $\frac34mgR=\mathbf{9.4\cdot10^9
 
 </details>
 
-🎯 **More of this kind:** [B14](./02-solved-numericals.md#b14) · [M10](./02-solved-numericals.md#m10) · [M12](./02-solved-numericals.md#m12) · [P9](./03-practice.md#p9) · [P26](./03-practice.md#p26) · [A5](./02-solved-numericals.md#a5) · [A11](./02-solved-numericals.md#a11) · [P41](./03-practice.md#p41) · [P45](./03-practice.md#p45)
+🎯 **More of this kind:** [B14](./02-solved-numericals.md#b14--three-energies) · [M10](./02-solved-numericals.md#m10--changing-the-orbit) · [M12](./02-solved-numericals.md#m12--a-push-for-freedom) · [P9](./03-practice.md#p9--setting-free) · [P26](./03-practice.md#p26--leaving-an-orbit) · [A5](./02-solved-numericals.md#a5--satellite-in-thin-air) · [A11](./02-solved-numericals.md#a11--change-between-two-orbits) · [P41](./03-practice.md#p41--a-star-loses-mass) · [P45](./03-practice.md#p45--energy-of-a-star)
 
 ---
 
@@ -785,7 +785,7 @@ You weigh the **central** body, never the one that goes round.
 
 </details>
 
-🎯 **More of this kind:** [B13](./02-solved-numericals.md#b13) · [B15](./02-solved-numericals.md#b15) · [M14](./02-solved-numericals.md#m14) · [P13](./03-practice.md#p13) · [P22](./03-practice.md#p22) · [P28](./03-practice.md#p28) · [P36](./03-practice.md#p36)
+🎯 **More of this kind:** [B13](./02-solved-numericals.md#b13--keplers-third-law) · [B15](./02-solved-numericals.md#b15--fast-and-slow) · [M14](./02-solved-numericals.md#m14--weighing-the-sun) · [P13](./03-practice.md#p13--area-per-second) · [P22](./03-practice.md#p22--period-and-density) · [P28](./03-practice.md#p28--distance-of-the-moon) · [P36](./03-practice.md#p36--matching-laws)
 
 ---
 
@@ -863,7 +863,7 @@ It was kicked forward twice, and still it is slower at the end than at the start
 
 </details>
 
-🎯 **More of this kind:** [A1](./02-solved-numericals.md#a1) · [A4](./02-solved-numericals.md#a4) · [A10](./02-solved-numericals.md#a10) · [P27](./03-practice.md#p27) · [P37](./03-practice.md#p37) · [P38](./03-practice.md#p38)
+🎯 **More of this kind:** [A1](./02-solved-numericals.md#a1--elliptical-orbit) · [A4](./02-solved-numericals.md#a4--launched-at-an-angle) · [A10](./02-solved-numericals.md#a10--from-planet-to-planet) · [P27](./03-practice.md#p27--comet) · [P37](./03-practice.md#p37--end-of-the-minor-axis) · [P38](./03-practice.md#p38--horizontal-shot)
 
 ---
 
@@ -939,7 +939,7 @@ The trap: $F=ma$ with constant $a$. The force grows four times on the way.
 
 </details>
 
-🎯 **More of this kind:** [A2](./02-solved-numericals.md#a2) · [A7](./02-solved-numericals.md#a7) · [A13](./02-solved-numericals.md#a13) · [P31](./03-practice.md#p31) · [P39](./03-practice.md#p39) · [P42](./03-practice.md#p42) · [P43](./03-practice.md#p43)
+🎯 **More of this kind:** [A2](./02-solved-numericals.md#a2--double-star) · [A7](./02-solved-numericals.md#a7--two-bodies-fall-together) · [A13](./02-solved-numericals.md#a13--stars-that-move-too-fast) · [P31](./03-practice.md#p31--equal-double-star) · [P39](./03-practice.md#p39--two-planets-collide) · [P42](./03-practice.md#p42--moon-stands-still) · [P43](./03-practice.md#p43--the-sun-moves-too)
 
 ---
 
@@ -1023,7 +1023,7 @@ It is **not** one single oscillation: outside the force is $\frac1{r^2}$, inside
 
 </details>
 
-🎯 **More of this kind:** [M15](./02-solved-numericals.md#m15) · [A3](./02-solved-numericals.md#a3) · [P40](./03-practice.md#p40)
+🎯 **More of this kind:** [M15](./02-solved-numericals.md#m15--hole-through-the-earth) · [A3](./02-solved-numericals.md#a3--tunnel-beside-the-centre) · [P40](./03-practice.md#p40--pressure-at-the-centre)
 
 ---
 

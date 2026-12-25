@@ -420,16 +420,16 @@ Every function on a symmetric domain is the sum of an even and an odd one: $f(x)
 
 | Idea | Start here | Then this | Go deeper |
 |---|---|---|---|
-| Sets and subsets | [B1](./02-solved-numericals.md#b1), [B2](./02-solved-numericals.md#b2) | [M3](./02-solved-numericals.md#m3) | [A12](./02-solved-numericals.md#a12), [P37](./03-practice.md#p37) |
-| Venn and counting | [B4](./02-solved-numericals.md#b4) | [M1](./02-solved-numericals.md#m1), [M2](./02-solved-numericals.md#m2) | [A1](./02-solved-numericals.md#a1), [P44](./03-practice.md#p44) |
-| Relations | [B8](./02-solved-numericals.md#b8) | [M9](./02-solved-numericals.md#m9), [M10](./02-solved-numericals.md#m10) | [A2](./02-solved-numericals.md#a2), [A13](./02-solved-numericals.md#a13) |
-| Domain | [B11](./02-solved-numericals.md#b11) | [M4](./02-solved-numericals.md#m4), [M5](./02-solved-numericals.md#m5) | [A4](./02-solved-numericals.md#a4), [P33](./03-practice.md#p33) |
-| Range | [B12](./02-solved-numericals.md#b12) | [M6](./02-solved-numericals.md#m6), [M7](./02-solved-numericals.md#m7) | [A14](./02-solved-numericals.md#a14), [P45](./03-practice.md#p45) |
-| One-one and onto | [B9](./02-solved-numericals.md#b9) | [M11](./02-solved-numericals.md#m11), [M13](./02-solved-numericals.md#m13) | [A3](./02-solved-numericals.md#a3), [A7](./02-solved-numericals.md#a7) |
-| Composition and inverse | [B14](./02-solved-numericals.md#b14) | [M12](./02-solved-numericals.md#m12), [P27](./03-practice.md#p27) | [A9](./02-solved-numericals.md#a9), [A15](./02-solved-numericals.md#a15) |
-| $[x]$ and $\lbrace x\rbrace$ | [B13](./02-solved-numericals.md#b13) | [M14](./02-solved-numericals.md#m14) | [A10](./02-solved-numericals.md#a10), [P41](./03-practice.md#p41) |
-| Period, even, odd | [B15](./02-solved-numericals.md#b15) | [M15](./02-solved-numericals.md#m15) | [P39](./03-practice.md#p39) |
-| Equations with $f$ | [P28](./03-practice.md#p28) | [P36](./03-practice.md#p36) | [A6](./02-solved-numericals.md#a6), [A11](./02-solved-numericals.md#a11) |
+| Sets and subsets | [B1](./02-solved-numericals.md#b1--writing-a-set), [B2](./02-solved-numericals.md#b2--element-or-subset) | [M3](./02-solved-numericals.md#m3--two-power-sets) | [A12](./02-solved-numericals.md#a12--two-disjoint-subsets), [P37](./03-practice.md#p37--subset-pairs) |
+| Venn and counting | [B4](./02-solved-numericals.md#b4--two-sports) | [M1](./02-solved-numericals.md#m1--three-subjects), [M2](./02-solved-numericals.md#m2--smallest-and-largest-overlap) | [A1](./02-solved-numericals.md#a1--numbers-that-escape), [P44](./03-practice.md#p44--galaxies) |
+| Relations | [B8](./02-solved-numericals.md#b8--checking-a-relation) | [M9](./02-solved-numericals.md#m9--remainders), [M10](./02-solved-numericals.md#m10--a-relation-with-no-luck) | [A2](./02-solved-numericals.md#a2--how-many-equivalence-relations), [A13](./02-solved-numericals.md#a13--counting-special-relations) |
+| Domain | [B11](./02-solved-numericals.md#b11--two-domains) | [M4](./02-solved-numericals.md#m4--root-and-fraction-together), [M5](./02-solved-numericals.md#m5--logarithm-and-root) | [A4](./02-solved-numericals.md#a4--base-below-one), [P33](./03-practice.md#p33--a-base-with-x) |
+| Range | [B12](./02-solved-numericals.md#b12--two-ranges) | [M6](./02-solved-numericals.md#m6--range-by-the-discriminant), [M7](./02-solved-numericals.md#m7--quadratic-over-quadratic) | [A14](./02-solved-numericals.md#a14--every-real-value), [P45](./03-practice.md#p45--integers-in-a-range) |
+| One-one and onto | [B9](./02-solved-numericals.md#b9--function-or-not) | [M11](./02-solved-numericals.md#m11--one-one-and-onto), [M13](./02-solved-numericals.md#m13--counting-functions) | [A3](./02-solved-numericals.md#a3--onto-functions), [A7](./02-solved-numericals.md#a7--statements-about-one-function) |
+| Composition and inverse | [B14](./02-solved-numericals.md#b14--which-comes-first) | [M12](./02-solved-numericals.md#m12--a-function-that-undoes-itself), [P27](./03-practice.md#p27--squeezed-line) | [A9](./02-solved-numericals.md#a9--a-hundred-times), [A15](./02-solved-numericals.md#a15--folding-twice) |
+| $[x]$ and $\lbrace x\rbrace$ | [B13](./02-solved-numericals.md#b13--greatest-integer) | [M14](./02-solved-numericals.md#m14--brackets-that-are-not-brackets) | [A10](./02-solved-numericals.md#a10--integer-and-fraction-in-one-equation), [P41](./03-practice.md#p41--square-of-the-floor) |
+| Period, even, odd | [B15](./02-solved-numericals.md#b15--even-or-odd) | [M15](./02-solved-numericals.md#m15--periods) | [P39](./03-practice.md#p39--matching-periods) |
+| Equations with $f$ | [P28](./03-practice.md#p28--find-the-outer-function) | [P36](./03-practice.md#p36--a-new-variable) | [A6](./02-solved-numericals.md#a6--a-function-hidden-in-an-equation), [A11](./02-solved-numericals.md#a11--pairs-that-add-to-one) |
 
 ---
 

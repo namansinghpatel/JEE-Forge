@@ -98,7 +98,7 @@ $\mathbf{C_3H_8}$, steam $\mathbf{80}$ **mL**.
 
 </details>
 
-🎯 **More of this kind:** [B14](./02-solved-numericals.md#b14) · [P15](./03-practice.md#p15) · [P7](./03-practice.md#p7) · [P45](./03-practice.md#p45)
+🎯 **More of this kind:** [B14](./02-solved-numericals.md#b14--law-of-multiple-proportions) · [P15](./03-practice.md#p15--conservation-of-mass) · [P7](./03-practice.md#p7--an-oxide-of-sulphur) · [P45](./03-practice.md#p45--a-metal-and-its-two-oxides)
 
 ---
 
@@ -166,7 +166,7 @@ Chlorine: $0.75\cdot35+0.25\cdot37=35.5$. The known value. Correct.
 
 </details>
 
-🎯 **More of this kind:** [B4](./02-solved-numericals.md#b4) · [M10](./02-solved-numericals.md#m10) · [P28](./03-practice.md#p28) · [P27](./03-practice.md#p27)
+🎯 **More of this kind:** [B4](./02-solved-numericals.md#b4--average-atomic-mass) · [M10](./02-solved-numericals.md#m10--isotope-percentages) · [P28](./03-practice.md#p28--isotopes-of-copper) · [P27](./03-practice.md#p27--average-molar-mass-of-air)
 
 ---
 
@@ -241,7 +241,7 @@ One atom has $\frac1{5.9\cdot10^{22}}=1.7\cdot10^{-23}\ \mathrm{cm^3}$. Third ro
 
 </details>
 
-🎯 **More of this kind:** [B1](./02-solved-numericals.md#b1) · [B2](./02-solved-numericals.md#b2) · [B5](./02-solved-numericals.md#b5) · [P1](./03-practice.md#p1) · [P2](./03-practice.md#p2) · [P4](./03-practice.md#p4) · [P6](./03-practice.md#p6) · [P30](./03-practice.md#p30) · [P42](./03-practice.md#p42) · [A7](./02-solved-numericals.md#a7) · [A8](./02-solved-numericals.md#a8) · [A14](./02-solved-numericals.md#a14)
+🎯 **More of this kind:** [B1](./02-solved-numericals.md#b1--molecules-and-atoms) · [B2](./02-solved-numericals.md#b2--mass-of-one-molecule) · [B5](./02-solved-numericals.md#b5--counting-ions) · [P1](./03-practice.md#p1--atoms-of-oxygen) · [P2](./03-practice.md#p2--mass-of-many-molecules) · [P4](./03-practice.md#p4--electrons-in-water) · [P6](./03-practice.md#p6--most-atoms-in-one-gram) · [P30](./03-practice.md#p30--a-drop-of-water) · [P42](./03-practice.md#p42--one-gram-of-space) · [A7](./02-solved-numericals.md#a7--statements-about-methane) · [A8](./02-solved-numericals.md#a8--matching-numbers-of-atoms) · [A14](./02-solved-numericals.md#a14--measuring-avogadros-number)
 
 ---
 
@@ -316,7 +316,7 @@ CH weighs $13$: $\frac{78}{13}=6$: $\mathbf{C_6H_6}$ (benzene). $VD=\frac{78}2=\
 
 </details>
 
-🎯 **More of this kind:** [B3](./02-solved-numericals.md#b3) · [M13](./02-solved-numericals.md#m13) · [P3](./03-practice.md#p3) · [P8](./03-practice.md#p8)
+🎯 **More of this kind:** [B3](./02-solved-numericals.md#b3--gas-volume-to-mass) · [M13](./02-solved-numericals.md#m13--density-of-a-gas) · [P3](./03-practice.md#p3--volume-of-methane) · [P8](./03-practice.md#p8--which-gas-could-it-be)
 
 ---
 
@@ -387,7 +387,7 @@ $\mathrm{CH_2O}$ ($30$), $k=2$: $\mathbf{C_2H_4O_2}$.
 
 </details>
 
-🎯 **More of this kind:** [B6](./02-solved-numericals.md#b6) · [B7](./02-solved-numericals.md#b7) · [M1](./02-solved-numericals.md#m1) · [M6](./02-solved-numericals.md#m6) · [M15](./02-solved-numericals.md#m15) · [P5](./03-practice.md#p5) · [P17](./03-practice.md#p17) · [P18](./03-practice.md#p18)
+🎯 **More of this kind:** [B6](./02-solved-numericals.md#b6--nitrogen-in-urea) · [B7](./02-solved-numericals.md#b7--empirical-and-molecular-formula) · [M1](./02-solved-numericals.md#m1--formula-from-burning) · [M6](./02-solved-numericals.md#m6--water-of-crystallisation) · [M15](./02-solved-numericals.md#m15--iron-in-haemoglobin) · [P5](./03-practice.md#p5--calcium-in-limestone) · [P17](./03-practice.md#p17--formula-of-a-fuel) · [P18](./03-practice.md#p18--epsom-salt)
 
 ---
 
@@ -456,7 +456,7 @@ Methane, $x=1$, $y=4$: $2\ \mathrm{O_2}$. $16+64=44+36$. Correct.
 
 </details>
 
-🎯 **More of this kind:** [B8](./02-solved-numericals.md#b8) · [M9](./02-solved-numericals.md#m9) · [M14](./02-solved-numericals.md#m14) · [P9](./03-practice.md#p9) · [P10](./03-practice.md#p10) · [P29](./03-practice.md#p29) · [P35](./03-practice.md#p35) · [P43](./03-practice.md#p43)
+🎯 **More of this kind:** [B8](./02-solved-numericals.md#b8--heating-limestone) · [M9](./02-solved-numericals.md#m9--a-chain-of-two-reactions) · [M14](./02-solved-numericals.md#m14--air-for-burning-propane) · [P9](./03-practice.md#p9--burning-magnesium) · [P10](./03-practice.md#p10--oxygen-for-ethane) · [P29](./03-practice.md#p29--weighing-a-precipitate) · [P35](./03-practice.md#p35--iron-from-ore) · [P43](./03-practice.md#p43--mass-falling-in-steps)
 
 ---
 
@@ -531,7 +531,7 @@ In $150$ mL: $\mathrm{Ag^+}$ $\frac{10}{150}=\mathbf{0.067}$, $\mathrm{NO_3^-}$ 
 
 </details>
 
-🎯 **More of this kind:** [B9](./02-solved-numericals.md#b9) · [M8](./02-solved-numericals.md#m8) · [P16](./03-practice.md#p16) · [P24](./03-practice.md#p24) · [P26](./03-practice.md#p26) · [A11](./02-solved-numericals.md#a11)
+🎯 **More of this kind:** [B9](./02-solved-numericals.md#b9--which-one-runs-out) · [M8](./02-solved-numericals.md#m8--acid-or-base-left) · [P16](./03-practice.md#p16--aluminium-and-chlorine) · [P24](./03-practice.md#p24--neutralising) · [P26](./03-practice.md#p26--volumes-of-gases) · [A11](./02-solved-numericals.md#a11--not-enough-oxygen)
 
 ---
 
@@ -599,7 +599,7 @@ Adding or taking the mean of the yields of two steps. $80\thinspace\%$ and then 
 
 </details>
 
-🎯 **More of this kind:** [M4](./02-solved-numericals.md#m4) · [M5](./02-solved-numericals.md#m5) · [P22](./03-practice.md#p22) · [P23](./03-practice.md#p23) · [A2](./02-solved-numericals.md#a2) · [A13](./02-solved-numericals.md#a13)
+🎯 **More of this kind:** [M4](./02-solved-numericals.md#m4--purity-of-limestone) · [M5](./02-solved-numericals.md#m5--percentage-yield) · [P22](./03-practice.md#p22--impure-zinc) · [P23](./03-practice.md#p23--yield-of-oxygen) · [A2](./02-solved-numericals.md#a2--from-ore-to-acid) · [A13](./02-solved-numericals.md#a13--purity-of-iron-wire)
 
 ---
 
@@ -672,7 +672,7 @@ $100$ mL of $1$ M to $1000$ mL: $0.1$ M: ten times the volume, one tenth. Correc
 
 </details>
 
-🎯 **More of this kind:** [B10](./02-solved-numericals.md#b10) · [B11](./02-solved-numericals.md#b11) · [B12](./02-solved-numericals.md#b12) · [B13](./02-solved-numericals.md#b13) · [B15](./02-solved-numericals.md#b15) · [M7](./02-solved-numericals.md#m7) · [M11](./02-solved-numericals.md#m11) · [P11](./03-practice.md#p11) · [P12](./03-practice.md#p12) · [P13](./03-practice.md#p13) · [P14](./03-practice.md#p14) · [P20](./03-practice.md#p20) · [P25](./03-practice.md#p25) · [P38](./03-practice.md#p38)
+🎯 **More of this kind:** [B10](./02-solved-numericals.md#b10--molarity) · [B11](./02-solved-numericals.md#b11--dilution) · [B12](./02-solved-numericals.md#b12--molality) · [B13](./02-solved-numericals.md#b13--mole-fraction) · [B15](./02-solved-numericals.md#b15--parts-per-million) · [M7](./02-solved-numericals.md#m7--mixing-and-diluting) · [M11](./02-solved-numericals.md#m11--ions-after-a-precipitate) · [P11](./03-practice.md#p11--making-dilute-acid) · [P12](./03-practice.md#p12--water-to-be-added) · [P13](./03-practice.md#p13--glucose-by-mass) · [P14](./03-practice.md#p14--salt-solution) · [P20](./03-practice.md#p20--one-molal-water-solution) · [P25](./03-practice.md#p25--total-chloride) · [P38](./03-practice.md#p38--what-changes-on-warming)
 
 ---
 
@@ -744,7 +744,7 @@ $\frac4{20.2}=\mathbf{19.8\thinspace\%}$. Volume $\frac{20.2}{1.2}=16.8$ mL: $\f
 
 </details>
 
-🎯 **More of this kind:** [M2](./02-solved-numericals.md#m2) · [M3](./02-solved-numericals.md#m3) · [P19](./03-practice.md#p19) · [P21](./03-practice.md#p21) · [P44](./03-practice.md#p44) · [A12](./02-solved-numericals.md#a12)
+🎯 **More of this kind:** [M2](./02-solved-numericals.md#m2--concentrated-acid) · [M3](./02-solved-numericals.md#m3--molarity-to-molality) · [P19](./03-practice.md#p19--from-mass-percent-to-molality) · [P21](./03-practice.md#p21--nitric-acid) · [P44](./03-practice.md#p44--alcohol-and-water) · [A12](./02-solved-numericals.md#a12--one-solution-four-statements)
 
 ---
 
@@ -812,7 +812,7 @@ Setting the parts as **masses** and then using the ratio of the equation. Set mo
 
 </details>
 
-🎯 **More of this kind:** [A3](./02-solved-numericals.md#a3) · [A9](./02-solved-numericals.md#a9) · [A10](./02-solved-numericals.md#a10) · [M12](./02-solved-numericals.md#m12) · [P31](./03-practice.md#p31) · [P32](./03-practice.md#p32) · [P36](./03-practice.md#p36) · [P41](./03-practice.md#p41)
+🎯 **More of this kind:** [A3](./02-solved-numericals.md#a3--skipping-five-reactions) · [A9](./02-solved-numericals.md#a9--composition-of-an-alloy) · [A10](./02-solved-numericals.md#a10--heating-washing-and-baking-soda) · [M12](./02-solved-numericals.md#m12--mixture-of-two-carbonates) · [P31](./03-practice.md#p31--hot-charcoal) · [P32](./03-practice.md#p32--two-chlorides) · [P36](./03-practice.md#p36--mixture-of-two-fuels) · [P41](./03-practice.md#p41--silver-in-a-coin)
 
 ---
 
@@ -886,7 +886,7 @@ $x=\mathbf{0.04}$ **mol** $\mathrm{Na_2CO_3}$, $y=\mathbf{0.02}$ **mol** $\mathr
 
 </details>
 
-🎯 **More of this kind:** [A4](./02-solved-numericals.md#a4) · [A15](./02-solved-numericals.md#a15) · [P37](./03-practice.md#p37) · [P39](./03-practice.md#p39) · [P40](./03-practice.md#p40)
+🎯 **More of this kind:** [A4](./02-solved-numericals.md#a4--back-titration) · [A15](./02-solved-numericals.md#a15--carbon-dioxide-in-alkali) · [P37](./03-practice.md#p37--ammonium-chloride) · [P39](./03-practice.md#p39--matching-n-factors) · [P40](./03-practice.md#p40--dichromate-titration)
 
 ---
 
@@ -961,7 +961,7 @@ Shrinking: $10\left(1+\frac84\right)=30$: $80-50$. Correct.
 
 </details>
 
-🎯 **More of this kind:** [A1](./02-solved-numericals.md#a1) · [A5](./02-solved-numericals.md#a5) · [A6](./02-solved-numericals.md#a6) · [P33](./03-practice.md#p33) · [P34](./03-practice.md#p34)
+🎯 **More of this kind:** [A1](./02-solved-numericals.md#a1--burning-a-gas-in-a-tube) · [A5](./02-solved-numericals.md#a5--oleum) · [A6](./02-solved-numericals.md#a6--volume-strength-of-hydrogen-peroxide) · [P33](./03-practice.md#p33--another-oleum) · [P34](./03-practice.md#p34--twenty-volume-peroxide)
 
 ---
 

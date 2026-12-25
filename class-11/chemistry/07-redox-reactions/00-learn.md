@@ -96,7 +96,7 @@ Add both halves: $\mathrm{Zn+Cu^{2+}\to Zn^{2+}+Cu}$: no electron left over, cha
 
 </details>
 
-🎯 **More of this kind:** [B1](./02-solved-numericals.md#b1) · [P1](./03-practice.md#p1)
+🎯 **More of this kind:** [B1](./02-solved-numericals.md#b1--who-gives-who-takes) · [P1](./03-practice.md#p1--salt-from-its-elements)
 
 ---
 
@@ -165,7 +165,7 @@ $\mathrm{MnO_4^-}$: $x-8=-1$: $x=+7$. Mn has $7$ outer electrons. More is not po
 
 </details>
 
-🎯 **More of this kind:** [B2](./02-solved-numericals.md#b2) · [B3](./02-solved-numericals.md#b3) · [B4](./02-solved-numericals.md#b4) · [P2](./03-practice.md#p2) · [P3](./03-practice.md#p3) · [P4](./03-practice.md#p4) · [P5](./03-practice.md#p5) · [P6](./03-practice.md#p6) · [P17](./03-practice.md#p17)
+🎯 **More of this kind:** [B2](./02-solved-numericals.md#b2--sulphur) · [B3](./02-solved-numericals.md#b3--manganese) · [B4](./02-solved-numericals.md#b4--ions) · [P2](./03-practice.md#p2--phosphoric-acid) · [P3](./03-practice.md#p3--three-times-nitrogen) · [P4](./03-practice.md#p4--carbon) · [P5](./03-practice.md#p5--chlorine-in-acids) · [P6](./03-practice.md#p6--a-salt-with-a-group) · [P17](./03-practice.md#p17--complexes)
 
 ---
 
@@ -236,7 +236,7 @@ $\mathrm{Pb_3O_4=2PbO\cdot PbO_2}$: $\mathbf{+2,+2,+4}$.
 
 </details>
 
-🎯 **More of this kind:** [B5](./02-solved-numericals.md#b5) · [B6](./02-solved-numericals.md#b6) · [P7](./03-practice.md#p7) · [P8](./03-practice.md#p8) · [P16](./03-practice.md#p16) · [P31](./03-practice.md#p31) · [P32](./03-practice.md#p32) · [P33](./03-practice.md#p33) · [A1](./02-solved-numericals.md#a1) · [A2](./02-solved-numericals.md#a2) · [A3](./02-solved-numericals.md#a3) · [M9](./02-solved-numericals.md#m9)
+🎯 **More of this kind:** [B5](./02-solved-numericals.md#b5--oxygen-is-not-always-minus-two) · [B6](./02-solved-numericals.md#b6--hydride) · [P7](./03-practice.md#p7--barium-peroxide) · [P8](./03-practice.md#p8--calcium-hydride) · [P16](./03-practice.md#p16--averages) · [P31](./03-practice.md#p31--carbon-suboxide) · [P32](./03-practice.md#p32--brown-ring) · [P33](./03-practice.md#p33--oxygen-with-plus-one) · [A1](./02-solved-numericals.md#a1--chromium-peroxide) · [A2](./02-solved-numericals.md#a2--two-kinds-of-sulphur) · [A3](./02-solved-numericals.md#a3--peroxo-acids-of-sulphur) · [M9](./02-solved-numericals.md#m9--rust-and-magnetite)
 
 ---
 
@@ -308,7 +308,7 @@ Zinc into $\mathrm{Cu^{2+}}$: copper comes out. Copper into $\mathrm{Zn^{2+}}$: 
 
 </details>
 
-🎯 **More of this kind:** [B8](./02-solved-numericals.md#b8) · [B13](./02-solved-numericals.md#b13) · [P9](./03-practice.md#p9) · [P11](./03-practice.md#p11) · [P12](./03-practice.md#p12) · [P18](./03-practice.md#p18) · [P29](./03-practice.md#p29) · [M5](./02-solved-numericals.md#m5) · [A10](./02-solved-numericals.md#a10)
+🎯 **More of this kind:** [B8](./02-solved-numericals.md#b8--find-the-agents) · [B13](./02-solved-numericals.md#b13--copper-and-silver) · [P9](./03-practice.md#p9--making-oxygen) · [P11](./03-practice.md#p11--thermite) · [P12](./03-practice.md#p12--fluorine-and-water) · [P18](./03-practice.md#p18--one-role-or-two) · [P29](./03-practice.md#p29--three-metals) · [M5](./02-solved-numericals.md#m5--acid-with-two-jobs) · [A10](./02-solved-numericals.md#a10--statements-about-peroxide)
 
 ---
 
@@ -385,7 +385,7 @@ $\mathbf{\frac16}$ of the atoms.
 
 </details>
 
-🎯 **More of this kind:** [B7](./02-solved-numericals.md#b7) · [B9](./02-solved-numericals.md#b9) · [B11](./02-solved-numericals.md#b11) · [P10](./03-practice.md#p10) · [P24](./03-practice.md#p24) · [P25](./03-practice.md#p25) · [P37](./03-practice.md#p37) · [A4](./02-solved-numericals.md#a4) · [M4](./02-solved-numericals.md#m4)
+🎯 **More of this kind:** [B7](./02-solved-numericals.md#b7--redox-or-not) · [B9](./02-solved-numericals.md#b9--name-the-type) · [B11](./02-solved-numericals.md#b11--chlorine-in-cold-alkali) · [P10](./03-practice.md#p10--white-precipitate) · [P24](./03-practice.md#p24--yellow-deposit-at-volcanoes) · [P25](./03-practice.md#p25--green-turns-purple) · [P37](./03-practice.md#p37--who-can-disproportionate) · [A4](./02-solved-numericals.md#a4--fertiliser) · [M4](./02-solved-numericals.md#m4--chlorine-in-hot-alkali)
 
 ---
 
@@ -458,7 +458,7 @@ $\mathbf{4Zn+10HNO_3\to4Zn(NO_3)_2+NH_4NO_3+3H_2O}$. O: $30=24+3+3$. Correct.
 
 </details>
 
-🎯 **More of this kind:** [B10](./02-solved-numericals.md#b10) · [P13](./03-practice.md#p13) · [P15](./03-practice.md#p15) · [M6](./02-solved-numericals.md#m6) · [P34](./03-practice.md#p34) · [A5](./02-solved-numericals.md#a5) · [A8](./02-solved-numericals.md#a8)
+🎯 **More of this kind:** [B10](./02-solved-numericals.md#b10--counting-electrons) · [P13](./03-practice.md#p13--nitrate-to-no) · [P15](./03-practice.md#p15--aluminium-in-acid) · [M6](./02-solved-numericals.md#m6--copper-in-nitric-acid) · [P34](./03-practice.md#p34--roasting-pyrite) · [A5](./02-solved-numericals.md#a5--three-atoms-change) · [A8](./02-solved-numericals.md#a8--acid-and-reducing-agent)
 
 ---
 
@@ -535,7 +535,7 @@ $\mathbf{2Mn^{2+}+5BiO_3^-+14H^+\to2MnO_4^-+5Bi^{3+}+7H_2O}$. Charge $+13=+13$.
 
 </details>
 
-🎯 **More of this kind:** [B12](./02-solved-numericals.md#b12) · [M1](./02-solved-numericals.md#m1) · [M2](./02-solved-numericals.md#m2) · [P19](./03-practice.md#p19) · [P20](./03-practice.md#p20)
+🎯 **More of this kind:** [B12](./02-solved-numericals.md#b12--half-reaction) · [M1](./02-solved-numericals.md#m1--permanganate-and-oxalate) · [M2](./02-solved-numericals.md#m2--dichromate-and-iron) · [P19](./03-practice.md#p19--dichromate-and-iodide) · [P20](./03-practice.md#p20--sulphite)
 
 ---
 
@@ -607,7 +607,7 @@ $\mathbf{8Al+3NO_3^-+5OH^-+2H_2O\to8AlO_2^-+3NH_3}$. O: $9+5+2=16$. Correct.
 
 </details>
 
-🎯 **More of this kind:** [M3](./02-solved-numericals.md#m3) · [M8](./02-solved-numericals.md#m8) · [P21](./03-practice.md#p21) · [P22](./03-practice.md#p22) · [P35](./03-practice.md#p35)
+🎯 **More of this kind:** [M3](./02-solved-numericals.md#m3--in-a-base) · [M8](./02-solved-numericals.md#m8--white-phosphorus-in-alkali) · [P21](./03-practice.md#p21--green-to-brown) · [P22](./03-practice.md#p22--nitrate-to-ammonia) · [P35](./03-practice.md#p35--cyanide)
 
 ---
 
@@ -678,7 +678,7 @@ $5$ electrons for $3\ \mathrm{Br_2}$: $n=\mathbf{\frac53}$.
 
 </details>
 
-🎯 **More of this kind:** [M13](./02-solved-numericals.md#m13) · [A6](./02-solved-numericals.md#a6) · [A7](./02-solved-numericals.md#a7) · [A11](./02-solved-numericals.md#a11) · [P26](./03-practice.md#p26) · [P27](./03-practice.md#p27) · [P36](./03-practice.md#p36) · [P42](./03-practice.md#p42) · [P45](./03-practice.md#p45)
+🎯 **More of this kind:** [M13](./02-solved-numericals.md#m13--permanganate-in-three-media) · [A6](./02-solved-numericals.md#a6--ironii-oxalate) · [A7](./02-solved-numericals.md#a7--copperi-sulphide) · [A11](./02-solved-numericals.md#a11--matching-n-factors) · [P26](./03-practice.md#p26--equivalent-masses) · [P27](./03-practice.md#p27--sulphur-dioxide) · [P36](./03-practice.md#p36--a-big-n-factor) · [P42](./03-practice.md#p42--another-medium) · [P45](./03-practice.md#p45--bromine-in-carbonate)
 
 ---
 
@@ -751,7 +751,7 @@ Taking the $5$ on the wrong side. Ask: "**one** permanganate serves **five** iro
 
 </details>
 
-🎯 **More of this kind:** [M7](./02-solved-numericals.md#m7) · [M10](./02-solved-numericals.md#m10) · [M11](./02-solved-numericals.md#m11) · [P28](./03-practice.md#p28) · [P38](./03-practice.md#p38) · [P39](./03-practice.md#p39) · [P40](./03-practice.md#p40) · [P43](./03-practice.md#p43) · [A9](./02-solved-numericals.md#a9) · [A15](./02-solved-numericals.md#a15)
+🎯 **More of this kind:** [M7](./02-solved-numericals.md#m7--peroxide-can-do-both) · [M10](./02-solved-numericals.md#m10--titration-of-iron) · [M11](./02-solved-numericals.md#m11--oxalic-acid-crystals) · [P28](./03-practice.md#p28--dichromate-titration) · [P38](./03-practice.md#p38--matching-titrations) · [P39](./03-practice.md#p39--volume-strength) · [P40](./03-practice.md#p40--iron-ore) · [P43](./03-practice.md#p43--why-not-hydrochloric-acid) · [A9](./02-solved-numericals.md#a9--back-titration) · [A15](./02-solved-numericals.md#a15--unknown-ion)
 
 ---
 
@@ -825,7 +825,7 @@ $\mathrm{MnO_2}$ takes $2$, oxalic acid gives $2$: $2.0$ mmol $=0.174$ g: $\math
 
 </details>
 
-🎯 **More of this kind:** [A12](./02-solved-numericals.md#a12) · [A13](./02-solved-numericals.md#a13) · [P23](./03-practice.md#p23) · [P41](./03-practice.md#p41)
+🎯 **More of this kind:** [A12](./02-solved-numericals.md#a12--finding-the-strength-of-thiosulphate) · [A13](./02-solved-numericals.md#a13--bleaching-powder) · [P23](./03-practice.md#p23--iodine-and-thiosulphate) · [P41](./03-practice.md#p41--iodate)
 
 ---
 
@@ -897,7 +897,7 @@ Sum of both: $\mathrm{Zn+Cu^{2+}\to Zn^{2+}+Cu}$: the same as with the zinc stri
 
 </details>
 
-🎯 **More of this kind:** [B14](./02-solved-numericals.md#b14) · [M12](./02-solved-numericals.md#m12)
+🎯 **More of this kind:** [B14](./02-solved-numericals.md#b14--daniell-cell) · [M12](./02-solved-numericals.md#m12--how-much-copper)
 
 ---
 
@@ -975,7 +975,7 @@ Down ($\to$ Fe) $-0.44$, up ($\to\mathrm{Fe^{3+}}$) $0.77$: $-0.44-0.77=-1.21$: 
 
 </details>
 
-🎯 **More of this kind:** [B15](./02-solved-numericals.md#b15) · [M14](./02-solved-numericals.md#m14) · [M15](./02-solved-numericals.md#m15) · [P14](./03-practice.md#p14) · [P30](./03-practice.md#p30) · [P44](./03-practice.md#p44) · [A14](./02-solved-numericals.md#a14)
+🎯 **More of this kind:** [B15](./02-solved-numericals.md#b15--will-it-react) · [M14](./02-solved-numericals.md#m14--who-is-stronger) · [M15](./02-solved-numericals.md#m15--ironiii-and-iodide) · [P14](./03-practice.md#p14--zinc-coat) · [P30](./03-practice.md#p30--zinc-and-silver) · [P44](./03-practice.md#p44--adding-steps) · [A14](./02-solved-numericals.md#a14--can-copperi-live-in-water)
 
 ---
 

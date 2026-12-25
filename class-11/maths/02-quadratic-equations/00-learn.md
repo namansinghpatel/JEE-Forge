@@ -96,7 +96,7 @@ Dividing $x^2=5x$ by $x$: "$x=5$". You have thrown away $x=0$. Bring everything 
 
 </details>
 
-🎯 **More of this kind:** [B1](./02-solved-numericals.md#b1) · [B2](./02-solved-numericals.md#b2) · [B3](./02-solved-numericals.md#b3) · [B4](./02-solved-numericals.md#b4) · [P1](./03-practice.md#p1) · [P2](./03-practice.md#p2) · [P3](./03-practice.md#p3) · [P28](./03-practice.md#p28)
+🎯 **More of this kind:** [B1](./02-solved-numericals.md#b1--factorising) · [B2](./02-solved-numericals.md#b2--splitting-the-middle-term) · [B3](./02-solved-numericals.md#b3--completing-the-square) · [B4](./02-solved-numericals.md#b4--the-formula) · [P1](./03-practice.md#p1--easy-factors) · [P2](./03-practice.md#p2--no-middle-term) · [P3](./03-practice.md#p3--no-constant) · [P28](./03-practice.md#p28--line-and-parabola)
 
 ---
 
@@ -164,7 +164,7 @@ Forgetting $a\ne0$. $kx^2+2x+1=0$ with "two real roots": $4-4k\gt0$, so $k\lt1$,
 
 </details>
 
-🎯 **More of this kind:** [B5](./02-solved-numericals.md#b5) · [B9](./02-solved-numericals.md#b9) · [M6](./02-solved-numericals.md#m6) · [M14](./02-solved-numericals.md#m14) · [P4](./03-practice.md#p4) · [P7](./03-practice.md#p7) · [P20](./03-practice.md#p20)
+🎯 **More of this kind:** [B5](./02-solved-numericals.md#b5--nature-of-the-roots) · [B9](./02-solved-numericals.md#b9--equal-roots) · [M6](./02-solved-numericals.md#m6--real-for-all) · [M14](./02-solved-numericals.md#m14--irrational-roots-in-pairs) · [P4](./03-practice.md#p4--discriminant) · [P7](./03-practice.md#p7--equal-roots-again) · [P20](./03-practice.md#p20--real-roots)
 
 ---
 
@@ -234,7 +234,7 @@ Roots $3,9$: $k=\mathbf{12}$. Roots $1,-5$: $k=\mathbf{-4}$.
 
 </details>
 
-🎯 **More of this kind:** [B6](./02-solved-numericals.md#b6) · [B7](./02-solved-numericals.md#b7) · [B8](./02-solved-numericals.md#b8) · [P5](./03-practice.md#p5) · [P6](./03-practice.md#p6) · [P13](./03-practice.md#p13) · [P14](./03-practice.md#p14) · [P15](./03-practice.md#p15) · [P19](./03-practice.md#p19) · [P35](./03-practice.md#p35) · [M1](./02-solved-numericals.md#m1) · [M4](./02-solved-numericals.md#m4) · [P41](./03-practice.md#p41) · [A9](./02-solved-numericals.md#a9)
+🎯 **More of this kind:** [B6](./02-solved-numericals.md#b6--sum-and-product) · [B7](./02-solved-numericals.md#b7--equation-from-roots) · [B8](./02-solved-numericals.md#b8--sum-of-squares) · [P5](./03-practice.md#p5--sum-and-product) · [P6](./03-practice.md#p6--from-roots) · [P13](./03-practice.md#p13--reciprocals) · [P14](./03-practice.md#p14--square-of-the-difference) · [P15](./03-practice.md#p15--two-numbers) · [P19](./03-practice.md#p19--fourth-powers) · [P35](./03-practice.md#p35--which-are-true) · [M1](./02-solved-numericals.md#m1--cubes-and-reciprocals) · [M4](./02-solved-numericals.md#m4--difference-of-roots) · [P41](./03-practice.md#p41--integer-roots) · [A9](./02-solved-numericals.md#a9--integer-roots)
 
 ---
 
@@ -302,7 +302,7 @@ Roots $2$ larger, and replacing $x$ by $x+2$. That makes them $2$ **smaller**. A
 
 </details>
 
-🎯 **More of this kind:** [M2](./02-solved-numericals.md#m2) · [M3](./02-solved-numericals.md#m3) · [P16](./03-practice.md#p16) · [P17](./03-practice.md#p17) · [P18](./03-practice.md#p18) · [P42](./03-practice.md#p42)
+🎯 **More of this kind:** [M2](./02-solved-numericals.md#m2--new-roots) · [M3](./02-solved-numericals.md#m3--ratio-of-roots) · [P16](./03-practice.md#p16--shifted-roots) · [P17](./03-practice.md#p17--reciprocal-roots) · [P18](./03-practice.md#p18--one-root-doubled) · [P42](./03-practice.md#p42--two-parameters)
 
 ---
 
@@ -375,7 +375,7 @@ $x^2-4x+3$: vertex $x=2$, $y=-\frac44=-1$. Directly: $4-8+3=-1$. Correct.
 
 </details>
 
-🎯 **More of this kind:** [B10](./02-solved-numericals.md#b10) · [P9](./03-practice.md#p9) · [P29](./03-practice.md#p29) · [P36](./03-practice.md#p36) · [P45](./03-practice.md#p45) · [A3](./02-solved-numericals.md#a3)
+🎯 **More of this kind:** [B10](./02-solved-numericals.md#b10--vertex) · [P9](./03-practice.md#p9--vertex-form) · [P29](./03-practice.md#p29--tangent-line) · [P36](./03-practice.md#p36--matching-graphs) · [P45](./03-practice.md#p45--a-ball-on-the-moon) · [A3](./02-solved-numericals.md#a3--statements-from-a-graph)
 
 ---
 
@@ -444,7 +444,7 @@ Taking the vertex although it is not allowed. $x^2-4x$ on $[3,5]$: the vertex $2
 
 </details>
 
-🎯 **More of this kind:** [B11](./02-solved-numericals.md#b11) · [P8](./03-practice.md#p8) · [P30](./03-practice.md#p30) · [P39](./03-practice.md#p39) · [P44](./03-practice.md#p44) · [M13](./02-solved-numericals.md#m13) · [A8](./02-solved-numericals.md#a8) · [A15](./02-solved-numericals.md#a15)
+🎯 **More of this kind:** [B11](./02-solved-numericals.md#b11--smallest-value) · [P8](./03-practice.md#p8--greatest-value) · [P30](./03-practice.md#p30--profit) · [P39](./03-practice.md#p39--sum-of-reciprocals) · [P44](./03-practice.md#p44--least-value-in-an-interval) · [M13](./02-solved-numericals.md#m13--largest-area) · [A8](./02-solved-numericals.md#a8--greatest-of-a-product) · [A15](./02-solved-numericals.md#a15--smallest-sum-of-squares)
 
 ---
 
@@ -517,7 +517,7 @@ $x^2\gt9$, so $x\gt\pm3$. This sentence means nothing. Draw: outside: $x\lt-3$ *
 
 </details>
 
-🎯 **More of this kind:** [B12](./02-solved-numericals.md#b12) · [B13](./02-solved-numericals.md#b13) · [B14](./02-solved-numericals.md#b14) · [P10](./03-practice.md#p10) · [P11](./03-practice.md#p11) · [P12](./03-practice.md#p12) · [P21](./03-practice.md#p21)
+🎯 **More of this kind:** [B12](./02-solved-numericals.md#b12--inequality) · [B13](./02-solved-numericals.md#b13--other-inequality) · [B14](./02-solved-numericals.md#b14--always-positive) · [P10](./03-practice.md#p10--outside) · [P11](./03-practice.md#p11--between) · [P12](./03-practice.md#p12--always-negative) · [P21](./03-practice.md#p21--always-above)
 
 ---
 
@@ -590,7 +590,7 @@ $\frac1x\lt1$, so $x\gt1$. But $x=-5$ works too. Right: $\frac{1-x}x\lt0$: $x\lt
 
 </details>
 
-🎯 **More of this kind:** [M9](./02-solved-numericals.md#m9) · [P22](./03-practice.md#p22) · [P23](./03-practice.md#p23) · [P24](./03-practice.md#p24)
+🎯 **More of this kind:** [M9](./02-solved-numericals.md#m9--rational-inequality) · [P22](./03-practice.md#p22--double-inequality) · [P23](./03-practice.md#p23--fraction) · [P24](./03-practice.md#p24--with-a-square-factor)
 
 ---
 
@@ -662,7 +662,7 @@ $x+\frac1x=2$: $\mathbf1$. $x+\frac1x=\frac52$: $\mathbf{2,\ \frac12}$.
 
 </details>
 
-🎯 **More of this kind:** [B15](./02-solved-numericals.md#b15) · [M10](./02-solved-numericals.md#m10) · [M11](./02-solved-numericals.md#m11) · [M12](./02-solved-numericals.md#m12) · [P25](./03-practice.md#p25) · [P26](./03-practice.md#p26) · [P37](./03-practice.md#p37) · [P38](./03-practice.md#p38) · [P40](./03-practice.md#p40) · [A6](./02-solved-numericals.md#a6) · [A13](./02-solved-numericals.md#a13) · [A14](./02-solved-numericals.md#a14)
+🎯 **More of this kind:** [B15](./02-solved-numericals.md#b15--hidden-quadratic) · [M10](./02-solved-numericals.md#m10--root-equation) · [M11](./02-solved-numericals.md#m11--exponential-in-disguise) · [M12](./02-solved-numericals.md#m12--reciprocal-equation) · [P25](./03-practice.md#p25--square-root) · [P26](./03-practice.md#p26--ninths) · [P37](./03-practice.md#p37--modulus) · [P38](./03-practice.md#p38--infinite-fraction) · [P40](./03-practice.md#p40--product-of-four) · [A6](./02-solved-numericals.md#a6--equation-with-modulus) · [A13](./02-solved-numericals.md#a13--nested-roots) · [A14](./02-solved-numericals.md#a14--how-many-solutions)
 
 ---
 
@@ -739,7 +739,7 @@ $\mathbf{2\sqrt2\le a\lt\frac{11}3}$.
 
 </details>
 
-🎯 **More of this kind:** [M7](./02-solved-numericals.md#m7) · [M8](./02-solved-numericals.md#m8) · [P31](./03-practice.md#p31) · [P32](./03-practice.md#p32) · [P43](./03-practice.md#p43) · [A1](./02-solved-numericals.md#a1) · [A2](./02-solved-numericals.md#a2) · [A7](./02-solved-numericals.md#a7) · [A10](./02-solved-numericals.md#a10) · [A11](./02-solved-numericals.md#a11)
+🎯 **More of this kind:** [M7](./02-solved-numericals.md#m7--both-roots-positive) · [M8](./02-solved-numericals.md#m8--opposite-signs) · [P31](./03-practice.md#p31--between-the-roots) · [P32](./03-practice.md#p32--both-less-than-two) · [P43](./03-practice.md#p43--both-conditions) · [A1](./02-solved-numericals.md#a1--between-two-numbers) · [A2](./02-solved-numericals.md#a2--three-between-two) · [A7](./02-solved-numericals.md#a7--matching-conditions) · [A10](./02-solved-numericals.md#a10--two-conditions-on-a-parameter) · [A11](./02-solved-numericals.md#a11--roots-larger-than-a-number)
 
 ---
 
@@ -808,7 +808,7 @@ Stopping at $r$ without putting it back. The difference has a solution, but it m
 
 </details>
 
-🎯 **More of this kind:** [M5](./02-solved-numericals.md#m5) · [A12](./02-solved-numericals.md#a12)
+🎯 **More of this kind:** [M5](./02-solved-numericals.md#m5--common-root) · [A12](./02-solved-numericals.md#a12--common-root-in-general)
 
 ---
 
@@ -877,7 +877,7 @@ Putting in $D\gt0$. Equality is allowed: there the highest and lowest points sit
 
 </details>
 
-🎯 **More of this kind:** [A4](./02-solved-numericals.md#a4) · [P33](./03-practice.md#p33)
+🎯 **More of this kind:** [A4](./02-solved-numericals.md#a4--range-of-a-quotient) · [P33](./03-practice.md#p33--range)
 
 ---
 
@@ -945,7 +945,7 @@ The product of the roots of a cubic with $+$: for degree $3$ it is $-\frac da$, 
 
 </details>
 
-🎯 **More of this kind:** [M15](./02-solved-numericals.md#m15) · [P27](./03-practice.md#p27) · [P34](./03-practice.md#p34) · [A5](./02-solved-numericals.md#a5)
+🎯 **More of this kind:** [M15](./02-solved-numericals.md#m15--three-relations) · [P27](./03-practice.md#p27--cubic-relations) · [P34](./03-practice.md#p34--recursion) · [A5](./02-solved-numericals.md#a5--newtons-trick)
 
 ---
 

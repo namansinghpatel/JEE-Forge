@@ -97,7 +97,7 @@ Put radioactive B into a mixture at balance: after some time A is radioactive, t
 
 </details>
 
-🎯 **More of this kind:** [B8](./02-solved-numericals.md#b8) · [P12](./03-practice.md#p12) · [P13](./03-practice.md#p13) · [P15](./03-practice.md#p15)
+🎯 **More of this kind:** [B8](./02-solved-numericals.md#b8--from-rate-constants) · [P12](./03-practice.md#p12--backward-rate-constant) · [P13](./03-practice.md#p13--still-moving) · [P15](./03-practice.md#p15--soda-bottle)
 
 ---
 
@@ -168,7 +168,7 @@ For $\mathrm{H_2+I_2\rightleftharpoons2HI}$ the volume would cancel.
 
 </details>
 
-🎯 **More of this kind:** [B1](./02-solved-numericals.md#b1) · [B2](./02-solved-numericals.md#b2) · [P1](./03-practice.md#p1) · [P2](./03-practice.md#p2) · [P6](./03-practice.md#p6)
+🎯 **More of this kind:** [B1](./02-solved-numericals.md#b1--writing-the-constant) · [B2](./02-solved-numericals.md#b2--finding-the-constant) · [P1](./03-practice.md#p1--with-pressures) · [P2](./03-practice.md#p2--hydrogen-iodide) · [P6](./03-practice.md#p6--a-very-small-constant)
 
 ---
 
@@ -236,7 +236,7 @@ Counting **solids** in $\Delta n_g$. $\mathrm{C(s)+CO_2\rightleftharpoons2CO}$: 
 
 </details>
 
-🎯 **More of this kind:** [B3](./02-solved-numericals.md#b3) · [B4](./02-solved-numericals.md#b4) · [M5](./02-solved-numericals.md#m5) · [P5](./03-practice.md#p5) · [P17](./03-practice.md#p17)
+🎯 **More of this kind:** [B3](./02-solved-numericals.md#b3--counting-gas-moles) · [B4](./02-solved-numericals.md#b4--from-one-constant-to-the-other) · [M5](./02-solved-numericals.md#m5--big-powers-of-rt) · [P5](./03-practice.md#p5--equal-constants) · [P17](./03-practice.md#p17--nitrosyl-chloride)
 
 ---
 
@@ -304,7 +304,7 @@ Equation plus its reverse: nothing happens: $K\cdot\frac1K=1$. Correct.
 
 </details>
 
-🎯 **More of this kind:** [B5](./02-solved-numericals.md#b5) · [B6](./02-solved-numericals.md#b6) · [M6](./02-solved-numericals.md#m6) · [A9](./02-solved-numericals.md#a9) · [A14](./02-solved-numericals.md#a14) · [P3](./03-practice.md#p3) · [P4](./03-practice.md#p4) · [P18](./03-practice.md#p18) · [P34](./03-practice.md#p34)
+🎯 **More of this kind:** [B5](./02-solved-numericals.md#b5--turn-it-round-halve-it) · [B6](./02-solved-numericals.md#b6--adding-reactions) · [M6](./02-solved-numericals.md#m6--other-ways-to-write-it) · [A9](./02-solved-numericals.md#a9--matching-ratio-of-the-constants) · [A14](./02-solved-numericals.md#a14--a-constant-from-two-others) · [P3](./03-practice.md#p3--the-reverse-reaction) · [P4](./03-practice.md#p4--for-one-hi) · [P18](./03-practice.md#p18--turning-the-brown-gas-round) · [P34](./03-practice.md#p34--what-changes-the-number)
 
 ---
 
@@ -379,7 +379,7 @@ $x^2-0.45x+0.02=0$: $x=0.05$. New: $\mathbf{0.45}$, $\mathbf{0.15}$, $\mathbf{0.
 
 </details>
 
-🎯 **More of this kind:** [B7](./02-solved-numericals.md#b7) · [P7](./03-practice.md#p7) · [P35](./03-practice.md#p35) · [P43](./03-practice.md#p43) · [A7](./02-solved-numericals.md#a7)
+🎯 **More of this kind:** [B7](./02-solved-numericals.md#b7--which-way) · [P7](./03-practice.md#p7--direction) · [P35](./03-practice.md#p35--matching-which-way) · [P43](./03-practice.md#p43--iron-from-its-oxide) · [A7](./02-solved-numericals.md#a7--which-way-at-these-pressures)
 
 ---
 
@@ -451,7 +451,7 @@ $\mathrm{H_2}$, $\mathrm{I_2}$: $\mathbf{0.44}$ **M** each. HI: $\mathbf{3.11}$ 
 
 </details>
 
-🎯 **More of this kind:** [B9](./02-solved-numericals.md#b9) · [M4](./02-solved-numericals.md#m4) · [M11](./02-solved-numericals.md#m11) · [P11](./03-practice.md#p11) · [P16](./03-practice.md#p16) · [P19](./03-practice.md#p19) · [P29](./03-practice.md#p29) · [P41](./03-practice.md#p41) · [P42](./03-practice.md#p42) · [A2](./02-solved-numericals.md#a2) · [A8](./02-solved-numericals.md#a8) · [A12](./02-solved-numericals.md#a12)
+🎯 **More of this kind:** [B9](./02-solved-numericals.md#b9--first-ice-table) · [M4](./02-solved-numericals.md#m4--water-gas-shift) · [M11](./02-solved-numericals.md#m11--starting-from-the-product) · [P11](./03-practice.md#p11--moles-of-product) · [P16](./03-practice.md#p16--equal-starting-amounts) · [P19](./03-practice.md#p19--a-quadratic) · [P29](./03-practice.md#p29--ester) · [P41](./03-practice.md#p41--ozone) · [P42](./03-practice.md#p42--unequal-amounts) · [A2](./02-solved-numericals.md#a2--more-product-is-added) · [A8](./02-solved-numericals.md#a8--more-ammonia) · [A12](./02-solved-numericals.md#a12--ammonia-at-low-yield)
 
 ---
 
@@ -522,7 +522,7 @@ $\alpha^2=\frac{K_p}{4P+K_p}=\frac{0.167}{0.567}=0.294$: $\alpha=\mathbf{0.54}$.
 
 </details>
 
-🎯 **More of this kind:** [B10](./02-solved-numericals.md#b10) · [B11](./02-solved-numericals.md#b11) · [M1](./02-solved-numericals.md#m1) · [M2](./02-solved-numericals.md#m2) · [M3](./02-solved-numericals.md#m3) · [P21](./03-practice.md#p21) · [P22](./03-practice.md#p22) · [P23](./03-practice.md#p23) · [P28](./03-practice.md#p28) · [P32](./03-practice.md#p32) · [P33](./03-practice.md#p33) · [P36](./03-practice.md#p36) · [P40](./03-practice.md#p40) · [P45](./03-practice.md#p45) · [A15](./02-solved-numericals.md#a15)
+🎯 **More of this kind:** [B10](./02-solved-numericals.md#b10--degree-of-dissociation) · [B11](./02-solved-numericals.md#b11--partial-pressures) · [M1](./02-solved-numericals.md#m1--breaking-phosphorus-pentachloride) · [M2](./02-solved-numericals.md#m2--constant-from-the-degree-of-dissociation) · [M3](./02-solved-numericals.md#m3--degree-from-the-constant) · [P21](./03-practice.md#p21--total-pressure-from-the-constant) · [P22](./03-practice.md#p22--three-molecules-of-gas) · [P23](./03-practice.md#p23--hot-carbon) · [P28](./03-practice.md#p28--sulphur-trioxide) · [P32](./03-practice.md#p32--small-degree-of-dissociation) · [P33](./03-practice.md#p33--two-types-compared) · [P36](./03-practice.md#p36--at-half-the-pressure) · [P40](./03-practice.md#p40--atoms-in-thin-gas) · [P45](./03-practice.md#p45--breaking-ammonia) · [A15](./02-solved-numericals.md#a15--lower-pressure-more-breaking)
 
 ---
 
@@ -597,7 +597,7 @@ $[\mathrm{NO_2}]=\mathbf{0.29}$ **M**: more than $0.20$ (**darker**), less than 
 
 </details>
 
-🎯 **More of this kind:** [B13](./02-solved-numericals.md#b13) · [P10](./03-practice.md#p10) · [P26](./03-practice.md#p26) · [P27](./03-practice.md#p27) · [P37](./03-practice.md#p37) · [A1](./02-solved-numericals.md#a1)
+🎯 **More of this kind:** [B13](./02-solved-numericals.md#b13--pressing-the-gas) · [P10](./03-practice.md#p10--taking-product-away) · [P26](./03-practice.md#p26--ammonia-vessel) · [P27](./03-practice.md#p27--lower-pressure-for-the-oxide) · [P37](./03-practice.md#p37--squeezing-the-brown-gas) · [A1](./02-solved-numericals.md#a1--doubling-the-volume)
 
 ---
 
@@ -670,7 +670,7 @@ Ice $\rightleftharpoons$ water needs heat: warmer: more water. And pressure: wat
 
 </details>
 
-🎯 **More of this kind:** [B14](./02-solved-numericals.md#b14) · [B15](./02-solved-numericals.md#b15) · [P8](./03-practice.md#p8) · [P9](./03-practice.md#p9) · [P14](./03-practice.md#p14)
+🎯 **More of this kind:** [B14](./02-solved-numericals.md#b14--heating) · [B15](./02-solved-numericals.md#b15--catalyst) · [P8](./03-practice.md#p8--ice-and-pressure) · [P9](./03-practice.md#p9--brown-gas-in-hot-water) · [P14](./03-practice.md#p14--what-changes-k)
 
 ---
 
@@ -749,7 +749,7 @@ Total $0.50+2\cdot0.14=\mathbf{0.78}$ **bar**.
 
 </details>
 
-🎯 **More of this kind:** [B12](./02-solved-numericals.md#b12) · [M9](./02-solved-numericals.md#m9) · [M10](./02-solved-numericals.md#m10) · [M15](./02-solved-numericals.md#m15) · [P30](./03-practice.md#p30) · [A4](./02-solved-numericals.md#a4) · [A6](./02-solved-numericals.md#a6)
+🎯 **More of this kind:** [B12](./02-solved-numericals.md#b12--a-solid-in-the-equation) · [M9](./02-solved-numericals.md#m9--a-solid-makes-two-gases) · [M10](./02-solved-numericals.md#m10--the-same-with-ammonia-already-there) · [M15](./02-solved-numericals.md#m15--how-much-limestone-breaks) · [P30](./03-practice.md#p30--too-little-solid) · [A4](./02-solved-numericals.md#a4--ammonium-carbamate) · [A6](./02-solved-numericals.md#a6--when-does-blue-vitriol-lose-water)
 
 ---
 
@@ -822,7 +822,7 @@ $2.667\alpha^2+\alpha-1.667=0$: $\alpha=\mathbf{0.625}$.
 
 </details>
 
-🎯 **More of this kind:** [M8](./02-solved-numericals.md#m8) · [A10](./02-solved-numericals.md#a10)
+🎯 **More of this kind:** [M8](./02-solved-numericals.md#m8--argon-in-the-vessel) · [A10](./02-solved-numericals.md#a10--adding-a-reactant-going-backward)
 
 ---
 
@@ -893,7 +893,7 @@ Taking $R=0.0831$ here. Energies are in joule: $R=8.314$. And $\Delta H$ from kJ
 
 </details>
 
-🎯 **More of this kind:** [M12](./02-solved-numericals.md#m12) · [M13](./02-solved-numericals.md#m13) · [M14](./02-solved-numericals.md#m14) · [A13](./02-solved-numericals.md#a13) · [P24](./03-practice.md#p24) · [P25](./03-practice.md#p25) · [P38](./03-practice.md#p38) · [P39](./03-practice.md#p39)
+🎯 **More of this kind:** [M12](./02-solved-numericals.md#m12--constant-from-gibbs-energy) · [M13](./02-solved-numericals.md#m13--doubling-in-ten-degrees) · [M14](./02-solved-numericals.md#m14--hot-air) · [A13](./02-solved-numericals.md#a13--constant-and-temperature-on-a-line) · [P24](./03-practice.md#p24--gibbs-energy-from-k) · [P25](./03-practice.md#p25--heating-an-exothermic-reaction) · [P38](./03-practice.md#p38--slope-of-a-graph) · [P39](./03-practice.md#p39--where-ammonia-is-even)
 
 ---
 
@@ -964,7 +964,7 @@ $\rho=\frac{pM}{RT}=\frac{76.7}{24.9}=\mathbf{3.1}$ **g/L**.
 
 </details>
 
-🎯 **More of this kind:** [M7](./02-solved-numericals.md#m7) · [A3](./02-solved-numericals.md#a3) · [A5](./02-solved-numericals.md#a5) · [A11](./02-solved-numericals.md#a11) · [P20](./03-practice.md#p20) · [P31](./03-practice.md#p31) · [P44](./03-practice.md#p44)
+🎯 **More of this kind:** [M7](./02-solved-numericals.md#m7--weighing-the-gas) · [A3](./02-solved-numericals.md#a3--two-solids-one-common-gas) · [A5](./02-solved-numericals.md#a5--two-steps-one-oxygen) · [A11](./02-solved-numericals.md#a11--density-gives-the-constant) · [P20](./03-practice.md#p20--vapour-density-of-phosphorus-pentachloride) · [P31](./03-practice.md#p31--two-solids-again) · [P44](./03-practice.md#p44--poison-gas)
 
 ---
 

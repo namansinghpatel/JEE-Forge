@@ -403,18 +403,18 @@ $$\left(P+\frac{an^2}{V^2}\right)(V-nb) = nRT \quad\text{(van der Waals)}$$
 
 | Idea | Start here | Then this | Go deeper |
 |---|---|---|---|
-| Moles and $PV = nRT$ | [B1](./02-solved-numericals.md#b1), [B3](./02-solved-numericals.md#b3) | [M8](./02-solved-numericals.md#m8), [M11](./02-solved-numericals.md#m11) | [A10](./02-solved-numericals.md#a10), [P38](./03-practice.md#p38) |
-| Open and joined vessels | [P19](./03-practice.md#p19) | [M2](./02-solved-numericals.md#m2), [M3](./02-solved-numericals.md#m3), [M4](./02-solved-numericals.md#m4) | [A11](./02-solved-numericals.md#a11) |
-| Pistons and springs | [P31](./03-practice.md#p31) | [P32](./03-practice.md#p32) | [A1](./02-solved-numericals.md#a1), [A2](./02-solved-numericals.md#a2) |
-| Pressure from molecules | [B8](./02-solved-numericals.md#b8) | [M15](./02-solved-numericals.md#m15) | [A15](./02-solved-numericals.md#a15) |
-| Speeds and temperature | [B6](./02-solved-numericals.md#b6), [B7](./02-solved-numericals.md#b7) | [M1](./02-solved-numericals.md#m1), [M13](./02-solved-numericals.md#m13) | [A14](./02-solved-numericals.md#a14) |
-| Degrees of freedom, $C_V$, $\gamma$ | [B11](./02-solved-numericals.md#b11), [B13](./02-solved-numericals.md#b13) | [M14](./02-solved-numericals.md#m14) | [A7](./02-solved-numericals.md#a7), [P43](./03-practice.md#p43) |
-| Mixtures | [B15](./02-solved-numericals.md#b15) | [M5](./02-solved-numericals.md#m5), [M6](./02-solved-numericals.md#m6) | [P33](./03-practice.md#p33) |
-| Ordered to random energy | [P27](./03-practice.md#p27) | [M7](./02-solved-numericals.md#m7) | [A4](./02-solved-numericals.md#a4), [P42](./03-practice.md#p42) |
-| Speed distributions | [B9](./02-solved-numericals.md#b9) | [P34](./03-practice.md#p34), [P40](./03-practice.md#p40) | [A3](./02-solved-numericals.md#a3) |
-| Mean free path | [P15](./03-practice.md#p15) | [M9](./02-solved-numericals.md#m9), [M10](./02-solved-numericals.md#m10) | [A9](./02-solved-numericals.md#a9), [A12](./02-solved-numericals.md#a12) |
-| Unusual processes | [M12](./02-solved-numericals.md#m12) | [P36](./03-practice.md#p36) | [A13](./02-solved-numericals.md#a13), [P35](./03-practice.md#p35) |
-| Leaks and atmospheres | [P13](./03-practice.md#p13) | [A5](./02-solved-numericals.md#a5) | [A8](./02-solved-numericals.md#a8), [P37](./03-practice.md#p37) |
+| Moles and $PV = nRT$ | [B1](./02-solved-numericals.md#b1--moles-and-molecules), [B3](./02-solved-numericals.md#b3--pressure-after-a-change) | [M8](./02-solved-numericals.md#m8--bubble-rising-in-a-lake), [M11](./02-solved-numericals.md#m11--oxygen-taken-from-a-cylinder) | [A10](./02-solved-numericals.md#a10--partly-broken-molecules), [P38](./03-practice.md#p38--hot-air-balloon) |
+| Open and joined vessels | [P19](./03-practice.md#p19--air-left-in-a-flask) | [M2](./02-solved-numericals.md#m2--air-escapes-from-an-open-bottle), [M3](./02-solved-numericals.md#m3--two-vessels-are-joined), [M4](./02-solved-numericals.md#m4--one-bulb-is-heated) | [A11](./02-solved-numericals.md#a11--small-hole-or-wide-tube) |
+| Pistons and springs | [P31](./03-practice.md#p31--piston-and-moles) | [P32](./03-practice.md#p32--piston-and-temperatures) | [A1](./02-solved-numericals.md#a1--piston-between-hot-and-cold), [A2](./02-solved-numericals.md#a2--heating-against-a-spring) |
+| Pressure from molecules | [B8](./02-solved-numericals.md#b8--speed-from-pressure-and-density) | [M15](./02-solved-numericals.md#m15--molecules-hitting-a-wall) | [A15](./02-solved-numericals.md#a15--hits-on-a-wall) |
+| Speeds and temperature | [B6](./02-solved-numericals.md#b6--rms-speed-of-oxygen), [B7](./02-solved-numericals.md#b7--doubling-the-speed) | [M1](./02-solved-numericals.md#m1--hydrogen-as-slow-as-oxygen), [M13](./02-solved-numericals.md#m13--molecules-break-into-atoms) | [A14](./02-solved-numericals.md#a14--why-is-there-no-hydrogen-in-our-air) |
+| Degrees of freedom, $C_V$, $\gamma$ | [B11](./02-solved-numericals.md#b11--counting-degrees-of-freedom), [B13](./02-solved-numericals.md#b13--specific-heats-of-a-diatomic-gas) | [M14](./02-solved-numericals.md#m14--where-does-the-heat-go) | [A7](./02-solved-numericals.md#a7--matching-gases-and-their-numbers), [P43](./03-practice.md#p43--spinning-molecules) |
+| Mixtures | [B15](./02-solved-numericals.md#b15--partial-pressures) | [M5](./02-solved-numericals.md#m5--mixture-of-two-gases), [M6](./02-solved-numericals.md#m6--mixing-at-different-temperatures) | [P33](./03-practice.md#p33--half-of-it-splits) |
+| Ordered to random energy | [P27](./03-practice.md#p27--stopping-nitrogen) | [M7](./02-solved-numericals.md#m7--stopping-a-moving-vessel) | [A4](./02-solved-numericals.md#a4--air-rushes-into-a-vacuum), [P42](./03-practice.md#p42--into-a-vacuum) |
+| Speed distributions | [B9](./02-solved-numericals.md#b9--mean-and-rms-of-a-few-speeds) | [P34](./03-practice.md#p34--evenly-spread-speeds), [P40](./03-practice.md#p40--speed-distribution) | [A3](./02-solved-numericals.md#a3--a-made-up-speed-distribution) |
+| Mean free path | [P15](./03-practice.md#p15--bigger-molecules) | [M9](./02-solved-numericals.md#m9--mean-free-path-in-air), [M10](./02-solved-numericals.md#m10--what-changes-the-mean-free-path) | [A9](./02-solved-numericals.md#a9--how-good-must-a-vacuum-be), [A12](./02-solved-numericals.md#a12--mean-free-path-statements) |
+| Unusual processes | [M12](./02-solved-numericals.md#m12--an-unusual-expansion) | [P36](./03-practice.md#p36--hottest-point-of-a-line) | [A13](./02-solved-numericals.md#a13--heat-along-a-straight-line), [P35](./03-practice.md#p35--heat-capacity-of-a-path) |
+| Leaks and atmospheres | [P13](./03-practice.md#p13--two-gases-through-a-pinhole) | [A5](./02-solved-numericals.md#a5--leaking-through-a-pinhole) | [A8](./02-solved-numericals.md#a8--how-high-for-half-the-pressure), [P37](./03-practice.md#p37--scale-height) |
 
 ---
 

@@ -97,7 +97,7 @@ $\mathbf{7\cdot10^{-12}}$: about $7$ of a million million. Tiny shifts already m
 
 </details>
 
-🎯 **More of this kind:** [B1](./02-solved-numericals.md#b1) · [P1](./03-practice.md#p1) · [P2](./03-practice.md#p2) · [P45](./03-practice.md#p45)
+🎯 **More of this kind:** [B1](./02-solved-numericals.md#b1--counting-electrons) · [P1](./03-practice.md#p1--one-coulomb) · [P2](./03-practice.md#p2--possible-or-not) · [P45](./03-practice.md#p45--floating-moon-dust)
 
 ---
 
@@ -172,7 +172,7 @@ Balls with $+6$ and $-2$: after touching $+2$ and $+2$. Sum before $4$, after $4
 
 </details>
 
-🎯 **More of this kind:** [B4](./02-solved-numericals.md#b4) · [P6](./03-practice.md#p6) · [P19](./03-practice.md#p19)
+🎯 **More of this kind:** [B4](./02-solved-numericals.md#b4--touch-and-part) · [P6](./03-practice.md#p6--induction) · [P19](./03-practice.md#p19--before-and-after)
 
 ---
 
@@ -248,7 +248,7 @@ Only about half a million electrons: the electric force is enormously stronger.
 
 </details>
 
-🎯 **More of this kind:** [B2](./02-solved-numericals.md#b2) · [B3](./02-solved-numericals.md#b3) · [B5](./02-solved-numericals.md#b5) · [P3](./03-practice.md#p3) · [P4](./03-practice.md#p4) · [P5](./03-practice.md#p5) · [P36](./03-practice.md#p36) · [A15](./02-solved-numericals.md#a15)
+🎯 **More of this kind:** [B2](./02-solved-numericals.md#b2--two-charges) · [B3](./02-solved-numericals.md#b3--changing-the-numbers) · [B5](./02-solved-numericals.md#b5--under-water) · [P3](./03-practice.md#p3--two-protons) · [P4](./03-practice.md#p4--three-times-as-far) · [P5](./03-practice.md#p5--equal-charges) · [P36](./03-practice.md#p36--best-division) · [A15](./02-solved-numericals.md#a15--could-charge-hold-the-moon)
 
 ---
 
@@ -321,7 +321,7 @@ $+4q$ and $-q$: "the zero is between them". There **both** push the same way. It
 
 </details>
 
-🎯 **More of this kind:** [M1](./02-solved-numericals.md#m1) · [M2](./02-solved-numericals.md#m2) · [M3](./02-solved-numericals.md#m3) · [P16](./03-practice.md#p16) · [P17](./03-practice.md#p17) · [P18](./03-practice.md#p18) · [A10](./02-solved-numericals.md#a10)
+🎯 **More of this kind:** [M1](./02-solved-numericals.md#m1--where-is-the-field-zero) · [M2](./02-solved-numericals.md#m2--third-charge) · [M3](./02-solved-numericals.md#m3--triangle-with-a-centre) · [P16](./03-practice.md#p16--zero-place) · [P17](./03-practice.md#p17--triangle) · [P18](./03-practice.md#p18--square-with-a-centre) · [A10](./02-solved-numericals.md#a10--stable-or-not)
 
 ---
 
@@ -394,7 +394,7 @@ Rest $8\cdot10^{-14}$ N: $\mathbf{10}\ \mathrm{m/s^2}$ **upwards**.
 
 </details>
 
-🎯 **More of this kind:** [B6](./02-solved-numericals.md#b6) · [B7](./02-solved-numericals.md#b7) · [P7](./03-practice.md#p7) · [P9](./03-practice.md#p9) · [M6](./02-solved-numericals.md#m6) · [P20](./03-practice.md#p20) · [A11](./02-solved-numericals.md#a11)
+🎯 **More of this kind:** [B6](./02-solved-numericals.md#b6--field-of-a-point-charge) · [B7](./02-solved-numericals.md#b7--floating-drop) · [P7](./03-practice.md#p7--field-value) · [P9](./03-practice.md#p9--force-on-a-proton) · [M6](./02-solved-numericals.md#m6--square) · [P20](./03-practice.md#p20--in-the-middle) · [A11](./02-solved-numericals.md#a11--charges-without-end)
 
 ---
 
@@ -469,7 +469,7 @@ No field: on the side of $-q$, $r_1=2r_2$: at the distance $\mathbf d$ beyond $-
 
 </details>
 
-🎯 **More of this kind:** [P8](./03-practice.md#p8) · [P10](./03-practice.md#p10) · [P32](./03-practice.md#p32)
+🎯 **More of this kind:** [P8](./03-practice.md#p8--counting-lines) · [P10](./03-practice.md#p10--around-a-dipole) · [P32](./03-practice.md#p32--what-does-gauss-say)
 
 ---
 
@@ -544,7 +544,7 @@ The straight line backwards from the exit always passes the **middle** of the pl
 
 </details>
 
-🎯 **More of this kind:** [B15](./02-solved-numericals.md#b15) · [M9](./02-solved-numericals.md#m9) · [M10](./02-solved-numericals.md#m10) · [P24](./03-practice.md#p24) · [P25](./03-practice.md#p25) · [A9](./02-solved-numericals.md#a9) · [P41](./03-practice.md#p41) · [M4](./02-solved-numericals.md#m4) · [M5](./02-solved-numericals.md#m5) · [P33](./03-practice.md#p33)
+🎯 **More of this kind:** [B15](./02-solved-numericals.md#b15--electron-in-a-field) · [M9](./02-solved-numericals.md#m9--electron-between-plates) · [M10](./02-solved-numericals.md#m10--pendulum-in-a-side-field) · [P24](./03-practice.md#p24--stopping-an-electron) · [P25](./03-practice.md#p25--field-turned-round) · [A9](./02-solved-numericals.md#a9--boomerang) · [P41](./03-practice.md#p41--slow-pendulum) · [M4](./02-solved-numericals.md#m4--two-balls-on-strings) · [M5](./02-solved-numericals.md#m5--the-same-angle-in-oil) · [P33](./03-practice.md#p33--no-gravity)
 
 ---
 
@@ -621,7 +621,7 @@ $T=\frac{2\pi}{20}=\mathbf{0.31}$ **s**.
 
 </details>
 
-🎯 **More of this kind:** [B8](./02-solved-numericals.md#b8) · [B9](./02-solved-numericals.md#b9) · [P11](./03-practice.md#p11) · [P12](./03-practice.md#p12) · [M15](./02-solved-numericals.md#m15) · [P22](./03-practice.md#p22) · [A7](./02-solved-numericals.md#a7) · [A8](./02-solved-numericals.md#a8) · [P37](./03-practice.md#p37) · [P38](./03-practice.md#p38) · [P40](./03-practice.md#p40)
+🎯 **More of this kind:** [B8](./02-solved-numericals.md#b8--dipole-in-a-field) · [B9](./02-solved-numericals.md#b9--field-of-a-dipole) · [P11](./03-practice.md#p11--direction) · [P12](./03-practice.md#p12--no-torque) · [M15](./02-solved-numericals.md#m15--swinging-dipole) · [P22](./03-practice.md#p22--axis-and-middle-plane) · [A7](./02-solved-numericals.md#a7--at-right-angles-to-the-dipole) · [A8](./02-solved-numericals.md#a8--two-dipoles-in-line) · [P37](./03-practice.md#p37--atom-in-a-field) · [P38](./03-practice.md#p38--turning-a-molecule) · [P40](./03-practice.md#p40--dipole-near-a-wire)
 
 ---
 
@@ -698,7 +698,7 @@ $\frac{9\cdot10^9\cdot5\cdot10^{-11}}{0.04}=\mathbf{11}$ **N/C**, towards the ga
 
 </details>
 
-🎯 **More of this kind:** [M7](./02-solved-numericals.md#m7) · [M8](./02-solved-numericals.md#m8) · [P21](./03-practice.md#p21) · [P23](./03-practice.md#p23) · [A1](./02-solved-numericals.md#a1) · [A4](./02-solved-numericals.md#a4) · [P31](./03-practice.md#p31) · [P34](./03-practice.md#p34)
+🎯 **More of this kind:** [M7](./02-solved-numericals.md#m7--strongest-place-on-the-axis) · [M8](./02-solved-numericals.md#m8--half-ring) · [P21](./03-practice.md#p21--on-the-axis-of-a-ring) · [P23](./03-practice.md#p23--quarter-ring) · [A1](./02-solved-numericals.md#a1--next-to-the-end-of-a-long-wire) · [A4](./02-solved-numericals.md#a4--bead-through-a-ring) · [P31](./03-practice.md#p31--in-line-with-a-rod) · [P34](./03-practice.md#p34--half-of-the-sheet)
 
 ---
 
@@ -773,7 +773,7 @@ $0^\circ$: $EA$. $90^\circ$: $0$. $180^\circ$: $-EA$, from behind. Correct.
 
 </details>
 
-🎯 **More of this kind:** [B10](./02-solved-numericals.md#b10) · [M12](./02-solved-numericals.md#m12) · [A13](./02-solved-numericals.md#a13)
+🎯 **More of this kind:** [B10](./02-solved-numericals.md#b10--flux) · [M12](./02-solved-numericals.md#m12--field-that-grows) · [A13](./02-solved-numericals.md#a13--matching-flux-in-an-even-field)
 
 ---
 
@@ -847,7 +847,7 @@ A dipole in the bag: $+q-q=0$. As many lines out as in. Correct.
 
 </details>
 
-🎯 **More of this kind:** [B11](./02-solved-numericals.md#b11) · [P26](./03-practice.md#p26) · [P27](./03-practice.md#p27) · [P43](./03-practice.md#p43) · [M11](./02-solved-numericals.md#m11) · [A5](./02-solved-numericals.md#a5)
+🎯 **More of this kind:** [B11](./02-solved-numericals.md#b11--who-counts) · [P26](./03-practice.md#p26--one-face) · [P27](./03-practice.md#p27--above-a-square) · [P43](./03-practice.md#p43--on-the-edge) · [M11](./02-solved-numericals.md#m11--charge-and-cube) · [A5](./02-solved-numericals.md#a5--a-quarter-of-the-lines)
 
 ---
 
@@ -922,7 +922,7 @@ Solid ball at $r=R$: from inside $\frac{kQR}{R^3}=\frac{kQ}{R^2}$, the same as f
 
 </details>
 
-🎯 **More of this kind:** [B12](./02-solved-numericals.md#b12) · [B13](./02-solved-numericals.md#b13) · [B14](./02-solved-numericals.md#b14) · [P13](./03-practice.md#p13) · [P14](./03-practice.md#p14) · [P28](./03-practice.md#p28) · [P29](./03-practice.md#p29) · [M13](./02-solved-numericals.md#m13) · [M14](./02-solved-numericals.md#m14) · [A3](./02-solved-numericals.md#a3) · [A12](./02-solved-numericals.md#a12) · [P35](./03-practice.md#p35) · [P39](./03-practice.md#p39) · [P44](./03-practice.md#p44)
+🎯 **More of this kind:** [B12](./02-solved-numericals.md#b12--long-wire) · [B13](./02-solved-numericals.md#b13--sheets) · [B14](./02-solved-numericals.md#b14--hollow-ball) · [P13](./03-practice.md#p13--sheet-twice-as-far) · [P14](./03-practice.md#p14--wire-twice-as-far) · [P28](./03-practice.md#p28--solid-ball) · [P29](./03-practice.md#p29--two-equal-sheets) · [M13](./02-solved-numericals.md#m13--same-field-inside-and-outside) · [M14](./02-solved-numericals.md#m14--two-shells) · [A3](./02-solved-numericals.md#a3--charge-that-thins-out) · [A12](./02-solved-numericals.md#a12--electron-around-a-wire) · [P35](./03-practice.md#p35--denser-outside) · [P39](./03-practice.md#p39--matching-distance) · [P44](./03-practice.md#p44--hydrogen-atom)
 
 ---
 
@@ -993,7 +993,7 @@ Metal ball: $\sigma=\frac Q{4\pi R^2}$, so $\frac\sigma{\varepsilon_0}=\frac Q{4
 
 </details>
 
-🎯 **More of this kind:** [P15](./03-practice.md#p15) · [P30](./03-practice.md#p30) · [P42](./03-practice.md#p42) · [A2](./02-solved-numericals.md#a2) · [A6](./02-solved-numericals.md#a6) · [A14](./02-solved-numericals.md#a14)
+🎯 **More of this kind:** [P15](./03-practice.md#p15--metal-ball) · [P30](./03-practice.md#p30--surface-of-a-metal) · [P42](./03-practice.md#p42--small-hole) · [A2](./02-solved-numericals.md#a2--ball-with-a-hole) · [A6](./02-solved-numericals.md#a6--bursting-shell) · [A14](./02-solved-numericals.md#a14--charge-in-a-cavity)
 
 ---
 

@@ -99,7 +99,7 @@ So large animals cannot have the same shape: they get **thicker** legs.
 
 </details>
 
-🎯 **More of this kind:** [B1](./02-solved-numericals.md#b1) · [B11](./02-solved-numericals.md#b11) · [P1](./03-practice.md#p1) · [P10](./03-practice.md#p10) · [P13](./03-practice.md#p13) · [P15](./03-practice.md#p15)
+🎯 **More of this kind:** [B1](./02-solved-numericals.md#b1--stress) · [B11](./02-solved-numericals.md#b11--breaking-force) · [P1](./03-practice.md#p1--stress) · [P10](./03-practice.md#p10--thicker-rope) · [P13](./03-practice.md#p13--concrete-column) · [P15](./03-practice.md#p15--safe-load)
 
 ---
 
@@ -170,7 +170,7 @@ $1$ m of steel, $1\ \mathrm{mm^2}$, $100$ N: $\frac{100}{10^{-6}\cdot2\cdot10^{1
 
 </details>
 
-🎯 **More of this kind:** [B2](./02-solved-numericals.md#b2) · [B3](./02-solved-numericals.md#b3) · [B5](./02-solved-numericals.md#b5) · [B14](./02-solved-numericals.md#b14) · [P2](./03-practice.md#p2) · [P3](./03-practice.md#p3) · [P4](./03-practice.md#p4) · [P8](./03-practice.md#p8) · [P14](./03-practice.md#p14) · [A7](./02-solved-numericals.md#a7)
+🎯 **More of this kind:** [B2](./02-solved-numericals.md#b2--strain) · [B3](./02-solved-numericals.md#b3--how-much-longer) · [B5](./02-solved-numericals.md#b5--longer-and-thicker) · [B14](./02-solved-numericals.md#b14--steel-or-rubber) · [P2](./03-practice.md#p2--strain) · [P3](./03-practice.md#p3--copper-wire) · [P4](./03-practice.md#p4--twice-the-radius) · [P8](./03-practice.md#p8--dimensions) · [P14](./03-practice.md#p14--hookes-law) · [A7](./02-solved-numericals.md#a7--matching-length)
 
 ---
 
@@ -240,7 +240,7 @@ $T_1L_2-T_1L=T_2L_1-T_2L$: $L=\mathbf{\frac{T_2L_1-T_1L_2}{T_2-T_1}}$.
 
 </details>
 
-🎯 **More of this kind:** [B12](./02-solved-numericals.md#b12) · [B15](./02-solved-numericals.md#b15) · [M3](./02-solved-numericals.md#m3) · [M4](./02-solved-numericals.md#m4) · [M13](./02-solved-numericals.md#m13) · [P6](./03-practice.md#p6) · [P17](./03-practice.md#p17) · [P18](./03-practice.md#p18) · [P19](./03-practice.md#p19) · [P20](./03-practice.md#p20)
+🎯 **More of this kind:** [B12](./02-solved-numericals.md#b12--half-a-wire) · [B15](./02-solved-numericals.md#b15--a-wire-is-a-spring) · [M3](./02-solved-numericals.md#m3--two-wires-in-a-row) · [M4](./02-solved-numericals.md#m4--two-wires-side-by-side) · [M13](./02-solved-numericals.md#m13--same-steel-new-wire) · [P6](./03-practice.md#p6--a-third) · [P17](./03-practice.md#p17--equal-extension) · [P18](./03-practice.md#p18--side-by-side) · [P19](./03-practice.md#p19--end-to-end) · [P20](./03-practice.md#p20--natural-length)
 
 ---
 
@@ -317,7 +317,7 @@ $0.010-0.002=\mathbf{0.008}$ stays for ever.
 
 </details>
 
-🎯 **More of this kind:** [B4](./02-solved-numericals.md#b4) · [M14](./02-solved-numericals.md#m14) · [P35](./03-practice.md#p35) · [A6](./02-solved-numericals.md#a6)
+🎯 **More of this kind:** [B4](./02-solved-numericals.md#b4--from-the-graph) · [M14](./02-solved-numericals.md#m14--reading-a-graph) · [P35](./03-practice.md#p35--what-is-true) · [A6](./02-solved-numericals.md#a6--statements-about-elasticity)
 
 ---
 
@@ -392,7 +392,7 @@ $1$ km deep: $p=10^7$ Pa. Water: $\frac{10^7}{2.2\cdot10^9}=0.45\thinspace\%$. T
 
 </details>
 
-🎯 **More of this kind:** [B6](./02-solved-numericals.md#b6) · [B13](./02-solved-numericals.md#b13) · [M9](./02-solved-numericals.md#m9) · [P5](./03-practice.md#p5) · [P27](./03-practice.md#p27) · [P28](./03-practice.md#p28) · [P41](./03-practice.md#p41) · [P42](./03-practice.md#p42) · [A11](./02-solved-numericals.md#a11) · [A15](./02-solved-numericals.md#a15)
+🎯 **More of this kind:** [B6](./02-solved-numericals.md#b6--pressing-water) · [B13](./02-solved-numericals.md#b13--compressibility) · [M9](./02-solved-numericals.md#m9--at-the-bottom-of-the-ocean) · [P5](./03-practice.md#p5--pressed-steel) · [P27](./03-practice.md#p27--diving-ball) · [P28](./03-practice.md#p28--denser) · [P41](./03-practice.md#p41--air-pump) · [P42](./03-practice.md#p42--heat-and-pressure) · [A11](./02-solved-numericals.md#a11--bulk-modulus-of-a-gas) · [A15](./02-solved-numericals.md#a15--sphere-in-a-press)
 
 ---
 
@@ -466,7 +466,7 @@ Second: the bolt must be cut at **two** places: $\mathbf{8\cdot10^4}$ **N**.
 
 </details>
 
-🎯 **More of this kind:** [B7](./02-solved-numericals.md#b7) · [M15](./02-solved-numericals.md#m15) · [P9](./03-practice.md#p9) · [P12](./03-practice.md#p12) · [P29](./03-practice.md#p29) · [P36](./03-practice.md#p36)
+🎯 **More of this kind:** [B7](./02-solved-numericals.md#b7--shear) · [M15](./02-solved-numericals.md#m15--punching-a-hole) · [P9](./03-practice.md#p9--rubber-block) · [P12](./03-practice.md#p12--liquids) · [P29](./03-practice.md#p29--shearing-a-bolt) · [P36](./03-practice.md#p36--matching-which-modulus)
 
 ---
 
@@ -541,7 +541,7 @@ The **area** cancels: a thick and a thin wire gain the same volume.
 
 </details>
 
-🎯 **More of this kind:** [B8](./02-solved-numericals.md#b8) · [M10](./02-solved-numericals.md#m10) · [M11](./02-solved-numericals.md#m11) · [P11](./03-practice.md#p11) · [P22](./03-practice.md#p22) · [P23](./03-practice.md#p23) · [P24](./03-practice.md#p24)
+🎯 **More of this kind:** [B8](./02-solved-numericals.md#b8--thinner-while-longer) · [M10](./02-solved-numericals.md#m10--volume-of-a-stretched-wire) · [M11](./02-solved-numericals.md#m11--from-two-constants-to-four) · [P11](./03-practice.md#p11--diameter) · [P22](./03-practice.md#p22--third-constant) · [P23](./03-practice.md#p23--no-change-of-volume) · [P24](./03-practice.md#p24--per-cent-of-volume)
 
 ---
 
@@ -616,7 +616,7 @@ $x=\mathbf{x_0\left(1+\sqrt{1+\frac{2h}{x_0}}\right)}$. For $h=0$: $2x_0$. Corre
 
 </details>
 
-🎯 **More of this kind:** [B9](./02-solved-numericals.md#b9) · [B10](./02-solved-numericals.md#b10) · [M12](./02-solved-numericals.md#m12) · [P7](./03-practice.md#p7) · [P25](./03-practice.md#p25) · [P26](./03-practice.md#p26) · [P30](./03-practice.md#p30) · [P37](./03-practice.md#p37) · [A5](./02-solved-numericals.md#a5)
+🎯 **More of this kind:** [B9](./02-solved-numericals.md#b9--energy-in-a-wire) · [B10](./02-solved-numericals.md#b10--energy-per-volume) · [M12](./02-solved-numericals.md#m12--the-next-millimetre) · [P7](./03-practice.md#p7--energy) · [P25](./03-practice.md#p25--energy-ratio) · [P26](./03-practice.md#p26--same-stress) · [P30](./03-practice.md#p30--catapult) · [P37](./03-practice.md#p37--suddenly) · [A5](./02-solved-numericals.md#a5--falling-only-a-little)
 
 ---
 
@@ -691,7 +691,7 @@ One third of the cylinder everywhere: $\Delta L=\mathbf{\frac{\rho gL^2}{6Y}}$.
 
 </details>
 
-🎯 **More of this kind:** [M1](./02-solved-numericals.md#m1) · [M2](./02-solved-numericals.md#m2) · [P16](./03-practice.md#p16) · [P34](./03-practice.md#p34) · [P39](./03-practice.md#p39) · [P44](./03-practice.md#p44) · [P45](./03-practice.md#p45) · [A2](./02-solved-numericals.md#a2) · [A12](./02-solved-numericals.md#a12)
+🎯 **More of this kind:** [M1](./02-solved-numericals.md#m1--stretched-by-its-own-weight) · [M2](./02-solved-numericals.md#m2--longest-rope) · [P16](./03-practice.md#p16--own-weight) · [P34](./03-practice.md#p34--hanging-cone) · [P39](./03-practice.md#p39--under-water) · [P44](./03-practice.md#p44--highest-mountain) · [P45](./03-practice.md#p45--mountains-on-mars) · [A2](./02-solved-numericals.md#a2--tapered-rod) · [A12](./02-solved-numericals.md#a12--energy-of-a-hanging-rope)
 
 ---
 
@@ -766,7 +766,7 @@ $\Delta L=\mathbf{\frac{FL}{2AY}}$: like a hanging rope.
 
 </details>
 
-🎯 **More of this kind:** [M6](./02-solved-numericals.md#m6) · [M8](./02-solved-numericals.md#m8) · [P32](./03-practice.md#p32) · [P33](./03-practice.md#p33) · [P43](./03-practice.md#p43) · [A3](./02-solved-numericals.md#a3) · [A4](./02-solved-numericals.md#a4) · [A10](./02-solved-numericals.md#a10) · [A14](./02-solved-numericals.md#a14)
+🎯 **More of this kind:** [M6](./02-solved-numericals.md#m6--rope-of-a-lift) · [M8](./02-solved-numericals.md#m8--whirled-in-a-circle) · [P32](./03-practice.md#p32--fastest-rod) · [P33](./03-practice.md#p33--pulled-on-both-sides) · [P43](./03-practice.md#p43--copper-ring) · [A3](./02-solved-numericals.md#a3--rotating-rod) · [A4](./02-solved-numericals.md#a4--pulled-over-a-smooth-table) · [A10](./02-solved-numericals.md#a10--pendulum-on-a-wire) · [A14](./02-solved-numericals.md#a14--how-fast-may-a-ring-turn)
 
 ---
 
@@ -841,7 +841,7 @@ $\sigma=\mathbf{\frac{(\alpha_1+\alpha_2)\Delta T\ Y_1Y_2}{Y_1+Y_2}}$. Joint res
 
 </details>
 
-🎯 **More of this kind:** [M7](./02-solved-numericals.md#m7) · [P21](./03-practice.md#p21) · [P38](./03-practice.md#p38) · [A8](./02-solved-numericals.md#a8) · [A9](./02-solved-numericals.md#a9)
+🎯 **More of this kind:** [M7](./02-solved-numericals.md#m7--heated-between-walls) · [P21](./03-practice.md#p21--cooling) · [P38](./03-practice.md#p38--bimetal-strip) · [A8](./02-solved-numericals.md#a8--two-rods-between-walls) · [A9](./02-solved-numericals.md#a9--core-and-tube)
 
 ---
 
@@ -920,7 +920,7 @@ Using Hooke's "twice the load, twice the sag". The **strain** follows Hooke. The
 
 </details>
 
-🎯 **More of this kind:** [M5](./02-solved-numericals.md#m5) · [P31](./03-practice.md#p31) · [P40](./03-practice.md#p40) · [A1](./02-solved-numericals.md#a1) · [A13](./02-solved-numericals.md#a13)
+🎯 **More of this kind:** [M5](./02-solved-numericals.md#m5--where-to-hang-the-load) · [P31](./03-practice.md#p31--sag) · [P40](./03-practice.md#p40--horizontal-bar) · [A1](./02-solved-numericals.md#a1--a-sagging-wire) · [A13](./02-solved-numericals.md#a13--beam-on-two-wires)
 
 ---
 

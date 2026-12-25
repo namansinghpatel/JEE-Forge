@@ -101,7 +101,7 @@ If the velocity points along another line, the body moves on a **parabola**, lik
 
 </details>
 
-🎯 **More of this kind:** [B2](./02-solved-numericals.md#b2) · [P44](./03-practice.md#p44)
+🎯 **More of this kind:** [B2](./02-solved-numericals.md#b2--constant-velocity) · [P44](./03-practice.md#p44--true-statements)
 
 ---
 
@@ -178,7 +178,7 @@ With $a=4$ and $s=\frac12at^2$ you would get $8$ m: wrong.
 
 </details>
 
-🎯 **More of this kind:** [B1](./02-solved-numericals.md#b1) · [P1](./03-practice.md#p1) · [P2](./03-practice.md#p2) · [P28](./03-practice.md#p28)
+🎯 **More of this kind:** [B1](./02-solved-numericals.md#b1--two-forces-at-right-angles) · [P1](./03-practice.md#p1--three-forces) · [P2](./03-practice.md#p2--force-from-momentum) · [P28](./03-practice.md#p28--force-that-reverses)
 
 ---
 
@@ -257,7 +257,7 @@ Direction of the force $+$: $2v-2\cdot(-6)=20$, so $v=\mathbf{+4}$ **m/s**: it g
 
 </details>
 
-🎯 **More of this kind:** [B3](./02-solved-numericals.md#b3) · [B4](./02-solved-numericals.md#b4) · [M7](./02-solved-numericals.md#m7) · [M14](./02-solved-numericals.md#m14) · [P3](./03-practice.md#p3) · [P12](./03-practice.md#p12) · [P21](./03-practice.md#p21) · [P37](./03-practice.md#p37) · [P38](./03-practice.md#p38) · [P45](./03-practice.md#p45) · [A8](./02-solved-numericals.md#a8) · [A9](./02-solved-numericals.md#a9)
+🎯 **More of this kind:** [B3](./02-solved-numericals.md#b3--ball-rebounds) · [B4](./02-solved-numericals.md#b4--area-under-ft) · [M7](./02-solved-numericals.md#m7--force-that-grows-with-time) · [M14](./02-solved-numericals.md#m14--machine-gun) · [P3](./03-practice.md#p3--oblique-bounce) · [P12](./03-practice.md#p12--water-on-a-wall) · [P21](./03-practice.md#p21--bag-on-a-conveyor-belt) · [P37](./03-practice.md#p37--just-enough-thrust) · [P38](./03-practice.md#p38--rain-in-then-a-leak) · [P45](./03-practice.md#p45--lifted-off-the-floor) · [A8](./02-solved-numericals.md#a8--rocket) · [A9](./02-solved-numericals.md#a9--filling-cart-and-leaking-cart)
 
 ---
 
@@ -335,7 +335,7 @@ The third ($3$ kg) must have $20$ in the opposite direction: $\frac{20}3=\mathbf
 
 </details>
 
-🎯 **More of this kind:** [B12](./02-solved-numericals.md#b12) · [P11](./03-practice.md#p11) · [P15](./03-practice.md#p15) · [P36](./03-practice.md#p36) · [A7](./02-solved-numericals.md#a7)
+🎯 **More of this kind:** [B12](./02-solved-numericals.md#b12--recoil) · [P11](./03-practice.md#p11--explosion) · [P15](./03-practice.md#p15--the-horse-and-the-cart) · [P36](./03-practice.md#p36--self-lifting-platform) · [A7](./02-solved-numericals.md#a7--man-lifting-himself)
 
 ---
 
@@ -416,7 +416,7 @@ From the other side: $a$ is the same. The contact at the $2$ kg block now pushes
 
 </details>
 
-🎯 **More of this kind:** [B10](./02-solved-numericals.md#b10) · [B14](./02-solved-numericals.md#b14) · [P1](./03-practice.md#p1) · [P8](./03-practice.md#p8) · [P18](./03-practice.md#p18)
+🎯 **More of this kind:** [B10](./02-solved-numericals.md#b10--contact-force-depends-on-the-side) · [B14](./02-solved-numericals.md#b14--find-the-reaction) · [P1](./03-practice.md#p1--three-forces) · [P8](./03-practice.md#p8--train-of-blocks) · [P18](./03-practice.md#p18--stop-it-with-extra-mass)
 
 ---
 
@@ -497,7 +497,7 @@ $t=\frac{10.95}2+\frac{10.95}{10}=\mathbf{6.6}$ **s**.
 
 </details>
 
-🎯 **More of this kind:** [B5](./02-solved-numericals.md#b5) · [B15](./02-solved-numericals.md#b15) · [P4](./03-practice.md#p4) · [P10](./03-practice.md#p10) · [P24](./03-practice.md#p24) · [P25](./03-practice.md#p25) · [M8](./02-solved-numericals.md#m8)
+🎯 **More of this kind:** [B5](./02-solved-numericals.md#b5--weighing-in-a-lift) · [B15](./02-solved-numericals.md#b15--will-the-string-break) · [P4](./03-practice.md#p4--lift-cable) · [P10](./03-practice.md#p10--reading-the-scale) · [P24](./03-practice.md#p24--climbing-a-weak-rope) · [P25](./03-practice.md#p25--heavy-rope-with-a-load) · [M8](./02-solved-numericals.md#m8--a-rope-with-mass)
 
 ---
 
@@ -571,7 +571,7 @@ Into the slope: $N=mg\cos37^\circ+F\sin37^\circ=32+18=\mathbf{50}$ **N**. Now $N
 
 </details>
 
-🎯 **More of this kind:** [B8](./02-solved-numericals.md#b8) · [P17](./03-practice.md#p17) · [P19](./03-practice.md#p19)
+🎯 **More of this kind:** [B8](./02-solved-numericals.md#b8--smooth-incline) · [P17](./03-practice.md#p17--horizontal-push-on-an-incline) · [P19](./03-practice.md#p19--double-incline)
 
 ---
 
@@ -651,7 +651,7 @@ With the pull: $80$ up, $50$ down. Needed: $\mathbf{30}$ **N down**. Below the l
 
 </details>
 
-🎯 **More of this kind:** [B6](./02-solved-numericals.md#b6) · [B7](./02-solved-numericals.md#b7) · [B9](./02-solved-numericals.md#b9) · [M1](./02-solved-numericals.md#m1) · [M6](./02-solved-numericals.md#m6) · [P5](./03-practice.md#p5) · [P6](./03-practice.md#p6) · [P7](./03-practice.md#p7) · [P16](./03-practice.md#p16) · [P22](./03-practice.md#p22) · [A12](./02-solved-numericals.md#a12)
+🎯 **More of this kind:** [B6](./02-solved-numericals.md#b6--friction-adjusts-itself) · [B7](./02-solved-numericals.md#b7--pull-or-push) · [B9](./02-solved-numericals.md#b9--angle-of-repose) · [M1](./02-solved-numericals.md#m1--the-best-angle-to-pull) · [M6](./02-solved-numericals.md#m6--pressed-against-a-wall-at-an-angle) · [P5](./03-practice.md#p5--not-moving-yet) · [P6](./03-practice.md#p6--steady-slide) · [P7](./03-practice.md#p7--pull-with-friction) · [P16](./03-practice.md#p16--pull-or-push-on-a-rough-floor) · [P22](./03-practice.md#p22--box-sliding-off-a-truck) · [A12](./02-solved-numericals.md#a12--pushing-sideways-on-a-slope)
 
 ---
 
@@ -729,7 +729,7 @@ Load $\mathbf{0.71}\ \mathrm{m/s^2}$, free end $\mathbf{1.43}\ \mathrm{m/s^2}$, 
 
 </details>
 
-🎯 **More of this kind:** [B11](./02-solved-numericals.md#b11) · [M2](./02-solved-numericals.md#m2) · [M5](./02-solved-numericals.md#m5) · [P9](./03-practice.md#p9) · [P20](./03-practice.md#p20) · [P33](./03-practice.md#p33) · [A3](./02-solved-numericals.md#a3) · [A13](./02-solved-numericals.md#a13)
+🎯 **More of this kind:** [B11](./02-solved-numericals.md#b11--atwood-machine) · [M2](./02-solved-numericals.md#m2--range-of-the-hanging-mass) · [M5](./02-solved-numericals.md#m5--movable-pulley) · [P9](./03-practice.md#p9--table-and-hanging-block) · [P20](./03-practice.md#p20--lifting-with-a-movable-pulley) · [P33](./03-practice.md#p33--double-atwood-moving) · [A3](./02-solved-numericals.md#a3--double-atwood-machine) · [A13](./02-solved-numericals.md#a13--cut-the-string)
 
 ---
 
@@ -807,7 +807,7 @@ Seen from the lower one, the upper one slides back with $2\ \mathrm{m/s^2}$: $1=
 
 </details>
 
-🎯 **More of this kind:** [M4](./02-solved-numericals.md#m4) · [P29](./03-practice.md#p29) · [P32](./03-practice.md#p32) · [A2](./02-solved-numericals.md#a2) · [A14](./02-solved-numericals.md#a14)
+🎯 **More of this kind:** [M4](./02-solved-numericals.md#m4--block-on-block) · [P29](./03-practice.md#p29--pull-the-lower-block-out) · [P32](./03-practice.md#p32--pulling-the-lower-of-two-blocks) · [A2](./02-solved-numericals.md#a2--two-rough-surfaces) · [A14](./02-solved-numericals.md#a14--matching-friction-on-one-block)
 
 ---
 
@@ -883,7 +883,7 @@ At $20$ m/s the car needs less inward force than the tilt gives. It would slide 
 
 </details>
 
-🎯 **More of this kind:** [B13](./02-solved-numericals.md#b13) · [M11](./02-solved-numericals.md#m11) · [M12](./02-solved-numericals.md#m12) · [M13](./02-solved-numericals.md#m13) · [M15](./02-solved-numericals.md#m15) · [P13](./03-practice.md#p13) · [P14](./03-practice.md#p14) · [P26](./03-practice.md#p26) · [P27](./03-practice.md#p27) · [P30](./03-practice.md#p30) · [P35](./03-practice.md#p35) · [P42](./03-practice.md#p42) · [P43](./03-practice.md#p43) · [A4](./02-solved-numericals.md#a4) · [A5](./02-solved-numericals.md#a5) · [A6](./02-solved-numericals.md#a6) · [A15](./02-solved-numericals.md#a15)
+🎯 **More of this kind:** [B13](./02-solved-numericals.md#b13--flat-curve) · [M11](./02-solved-numericals.md#m11--banked-road-with-friction) · [M12](./02-solved-numericals.md#m12--rotor-ride) · [M13](./02-solved-numericals.md#m13--conical-pendulum) · [M15](./02-solved-numericals.md#m15--over-a-bridge-through-a-dip) · [P13](./03-practice.md#p13--angular-speed) · [P14](./03-practice.md#p14--design-speed) · [P26](./03-practice.md#p26--coin-on-a-record) · [P27](./03-practice.md#p27--leaning-cyclist) · [P30](./03-practice.md#p30--side-of-a-vertical-circle) · [P35](./03-practice.md#p35--blocks-on-opposite-sides) · [P42](./03-practice.md#p42--insect-in-a-bowl) · [P43](./03-practice.md#p43--braking-in-a-turn) · [A4](./02-solved-numericals.md#a4--bead-on-a-spinning-hoop) · [A5](./02-solved-numericals.md#a5--two-blocks-on-a-turntable) · [A6](./02-solved-numericals.md#a6--tension-in-a-spinning-loop) · [A15](./02-solved-numericals.md#a15--speeding-up-on-a-curve)
 
 ---
 
@@ -962,7 +962,7 @@ $T=2\cdot(12+2.4)=\mathbf{28.8}$ **N**. (At rest it was $24$ N.)
 
 </details>
 
-🎯 **More of this kind:** [M9](./02-solved-numericals.md#m9) · [M10](./02-solved-numericals.md#m10) · [P23](./03-practice.md#p23) · [P31](./03-practice.md#p31) · [P39](./03-practice.md#p39) · [A1](./02-solved-numericals.md#a1) · [A10](./02-solved-numericals.md#a10)
+🎯 **More of this kind:** [M9](./02-solved-numericals.md#m9--wedge-that-holds-the-block) · [M10](./02-solved-numericals.md#m10--stuck-to-a-moving-cart) · [P23](./03-practice.md#p23--pendulum-in-a-car) · [P31](./03-practice.md#p31--true-path-of-the-block) · [P39](./03-practice.md#p39--wedge-at-the-angle-of-repose) · [A1](./02-solved-numericals.md#a1--block-on-a-free-wedge) · [A10](./02-solved-numericals.md#a10--accelerating-wedge-with-friction)
 
 ---
 
@@ -1040,7 +1040,7 @@ All together: $F=(6+4+2)\cdot5=\mathbf{60}$ **N**. (The cart presses the hanging
 
 </details>
 
-🎯 **More of this kind:** [M3](./02-solved-numericals.md#m3) · [P34](./03-practice.md#p34) · [P40](./03-practice.md#p40) · [P41](./03-practice.md#p41) · [A1](./02-solved-numericals.md#a1) · [A11](./02-solved-numericals.md#a11)
+🎯 **More of this kind:** [M3](./02-solved-numericals.md#m3--twice-the-time) · [P34](./03-practice.md#p34--bead-at-37) · [P40](./03-practice.md#p40--rings-at-45) · [P41](./03-practice.md#p41--two-strings-one-cut) · [A1](./02-solved-numericals.md#a1--block-on-a-free-wedge) · [A11](./02-solved-numericals.md#a11--rod-joining-two-rings)
 
 ---
 

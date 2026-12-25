@@ -93,7 +93,7 @@ Put in one simple plan, for example $x=y=1$: is each line what you would say in 
 
 </details>
 
-🎯 **More of this kind:** [B1](./02-solved-numericals.md#b1) · [B3](./02-solved-numericals.md#b3) · [P3](./03-practice.md#p3) · [P15](./03-practice.md#p15) · [M12](./02-solved-numericals.md#m12)
+🎯 **More of this kind:** [B1](./02-solved-numericals.md#b1--tables-and-chairs) · [B3](./02-solved-numericals.md#b3--linear) · [P3](./03-practice.md#p3--quadrant) · [P15](./03-practice.md#p15--twice-as-many) · [M12](./02-solved-numericals.md#m12--air-tickets)
 
 ---
 
@@ -161,7 +161,7 @@ $(1,1)$: $3\le10$ true, the same side as $(0,0)$. Correct.
 
 </details>
 
-🎯 **More of this kind:** [B2](./02-solved-numericals.md#b2) · [B15](./02-solved-numericals.md#b15) · [P1](./03-practice.md#p1) · [P2](./03-practice.md#p2) · [P27](./03-practice.md#p27)
+🎯 **More of this kind:** [B2](./02-solved-numericals.md#b2--which-side) · [B15](./02-solved-numericals.md#b15--allowed-or-not) · [P1](./03-practice.md#p1--inside) · [P2](./03-practice.md#p2--origin) · [P27](./03-practice.md#p27--useless)
 
 ---
 
@@ -234,7 +234,7 @@ Taking every crossing point. This mistake comes again and again in the coaching 
 
 </details>
 
-🎯 **More of this kind:** [B11](./02-solved-numericals.md#b11) · [P4](./03-practice.md#p4) · [B9](./02-solved-numericals.md#b9) · [M10](./02-solved-numericals.md#m10) · [P26](./03-practice.md#p26)
+🎯 **More of this kind:** [B11](./02-solved-numericals.md#b11--find-the-corners) · [P4](./03-practice.md#p4--crossing) · [B9](./02-solved-numericals.md#b9--no-region) · [M10](./02-solved-numericals.md#m10--against-each-other) · [P26](./03-practice.md#p26--any-point)
 
 ---
 
@@ -307,7 +307,7 @@ $Z=3x+2y$ at $(4,3)$: $18$. Near it, allowed: $(3.8,3.1)$: $17.6$. Correct.
 
 </details>
 
-🎯 **More of this kind:** [B4](./02-solved-numericals.md#b4) · [B5](./02-solved-numericals.md#b5) · [B6](./02-solved-numericals.md#b6) · [B10](./02-solved-numericals.md#b10) · [B14](./02-solved-numericals.md#b14) · [M2](./02-solved-numericals.md#m2) · [M4](./02-solved-numericals.md#m4) · [P5](./03-practice.md#p5) · [P6](./03-practice.md#p6) · [P7](./03-practice.md#p7) · [P8](./03-practice.md#p8) · [P9](./03-practice.md#p9) · [P10](./03-practice.md#p10) · [P11](./03-practice.md#p11) · [P29](./03-practice.md#p29)
+🎯 **More of this kind:** [B4](./02-solved-numericals.md#b4--first-one) · [B5](./02-solved-numericals.md#b5--two-conditions) · [B6](./02-solved-numericals.md#b6--both-signs) · [B10](./02-solved-numericals.md#b10--fractions) · [B14](./02-solved-numericals.md#b14--slope-of-the-goal) · [M2](./02-solved-numericals.md#m2--real-corners) · [M4](./02-solved-numericals.md#m4--large-numbers) · [P5](./03-practice.md#p5--easy-one) · [P6](./03-practice.md#p6--easy-two) · [P7](./03-practice.md#p7--rectangle) · [P8](./03-practice.md#p8--value) · [P9](./03-practice.md#p9--five-corners) · [P10](./03-practice.md#p10--standard) · [P11](./03-practice.md#p11--minus-sign) · [P29](./03-practice.md#p29--difference)
 
 ---
 
@@ -379,7 +379,7 @@ $Z=x+2y$, point $(2,4)$: $10$, as at $(0,5)$ and $(4,3)$. Correct.
 
 </details>
 
-🎯 **More of this kind:** [B7](./02-solved-numericals.md#b7) · [P13](./03-practice.md#p13) · [P14](./03-practice.md#p14) · [M8](./02-solved-numericals.md#m8) · [M14](./02-solved-numericals.md#m14) · [P16](./03-practice.md#p16) · [P25](./03-practice.md#p25)
+🎯 **More of this kind:** [B7](./02-solved-numericals.md#b7--many-points) · [P13](./03-practice.md#p13--which-points) · [P14](./03-practice.md#p14--equal-neighbours) · [M8](./02-solved-numericals.md#m8--the-same-at-two-corners) · [M14](./02-solved-numericals.md#m14--both-ends) · [P16](./03-practice.md#p16--two-ends) · [P25](./03-practice.md#p25--parallel)
 
 ---
 
@@ -452,7 +452,7 @@ $2x+3y\lt9.5$ with $x\ge1$, $x+2y\ge6$: $2x+3y=\frac32(x+2y)+\frac x2\ge9.5$. Im
 
 </details>
 
-🎯 **More of this kind:** [B8](./02-solved-numericals.md#b8) · [P12](./03-practice.md#p12) · [M1](./02-solved-numericals.md#m1) · [M3](./02-solved-numericals.md#m3) · [M5](./02-solved-numericals.md#m5) · [M9](./02-solved-numericals.md#m9) · [P24](./03-practice.md#p24) · [P28](./03-practice.md#p28)
+🎯 **More of this kind:** [B8](./02-solved-numericals.md#b8--no-minimum) · [P12](./03-practice.md#p12--open-one) · [M1](./02-solved-numericals.md#m1--minimum-in-an-open-region) · [M3](./02-solved-numericals.md#m3--two-at-least) · [M5](./02-solved-numericals.md#m5--one-is-not-needed) · [M9](./02-solved-numericals.md#m9--does-it-stop) · [P24](./03-practice.md#p24--growing) · [P28](./03-practice.md#p28--two-at-least)
 
 ---
 
@@ -522,7 +522,7 @@ $4$ hours and $6$ minutes in one line without changing the units.
 
 </details>
 
-🎯 **More of this kind:** [B12](./02-solved-numericals.md#b12) · [B13](./02-solved-numericals.md#b13) · [M6](./02-solved-numericals.md#m6) · [M7](./02-solved-numericals.md#m7) · [M11](./02-solved-numericals.md#m11) · [M13](./02-solved-numericals.md#m13) · [M15](./02-solved-numericals.md#m15) · [P17](./03-practice.md#p17) · [P18](./03-practice.md#p18) · [P19](./03-practice.md#p19) · [P20](./03-practice.md#p20) · [P21](./03-practice.md#p21) · [P22](./03-practice.md#p22) · [P23](./03-practice.md#p23) · [P30](./03-practice.md#p30)
+🎯 **More of this kind:** [B12](./02-solved-numericals.md#b12--diet) · [B13](./02-solved-numericals.md#b13--cakes) · [M6](./02-solved-numericals.md#m6--lamps) · [M7](./02-solved-numericals.md#m7--screws) · [M11](./02-solved-numericals.md#m11--transport) · [M13](./02-solved-numericals.md#m13--fertiliser) · [M15](./02-solved-numericals.md#m15--trips) · [P17](./03-practice.md#p17--rackets) · [P18](./03-practice.md#p18--nuts-and-bolts) · [P19](./03-practice.md#p19--computers) · [P20](./03-practice.md#p20--vitamins) · [P21](./03-practice.md#p21--three-machines) · [P22](./03-practice.md#p22--souvenirs) · [P23](./03-practice.md#p23--dolls) · [P30](./03-practice.md#p30--food-mixture)
 
 ---
 
@@ -595,7 +595,7 @@ A little more profit always changes the plan. Mostly the corner stays.
 
 </details>
 
-🎯 **More of this kind:** [A1](./02-solved-numericals.md#a1) · [A6](./02-solved-numericals.md#a6) · [P31](./03-practice.md#p31) · [P32](./03-practice.md#p32)
+🎯 **More of this kind:** [A1](./02-solved-numericals.md#a1--for-which-goal) · [A6](./02-solved-numericals.md#a6--find-the-limit) · [P31](./03-practice.md#p31--steep-goal) · [P32](./03-practice.md#p32--flat-goal)
 
 ---
 
@@ -668,7 +668,7 @@ Rounding the corner.
 
 </details>
 
-🎯 **More of this kind:** [A2](./02-solved-numericals.md#a2) · [A8](./02-solved-numericals.md#a8) · [P33](./03-practice.md#p33) · [P34](./03-practice.md#p34)
+🎯 **More of this kind:** [A2](./02-solved-numericals.md#a2--whole-plan) · [A8](./02-solved-numericals.md#a8--count-them) · [P33](./03-practice.md#p33--whole-numbers) · [P34](./03-practice.md#p34--grid)
 
 ---
 
@@ -741,7 +741,7 @@ The smallest $x^2+y^2$ is at a corner. Not always: it can be in the middle of an
 
 </details>
 
-🎯 **More of this kind:** [A3](./02-solved-numericals.md#a3) · [A5](./02-solved-numericals.md#a5) · [A7](./02-solved-numericals.md#a7) · [A9](./02-solved-numericals.md#a9) · [A12](./02-solved-numericals.md#a12) · [A13](./02-solved-numericals.md#a13) · [P35](./03-practice.md#p35) · [P36](./03-practice.md#p36) · [P38](./03-practice.md#p38) · [P39](./03-practice.md#p39) · [P42](./03-practice.md#p42) · [P43](./03-practice.md#p43)
+🎯 **More of this kind:** [A3](./02-solved-numericals.md#a3--nearest-and-farthest) · [A5](./02-solved-numericals.md#a5--square-on-its-corner) · [A7](./02-solved-numericals.md#a7--slope-as-a-goal) · [A9](./02-solved-numericals.md#a9--area-of-the-region) · [A12](./02-solved-numericals.md#a12--distances-with-corners) · [A13](./02-solved-numericals.md#a13--powers) · [P35](./03-practice.md#p35--near) · [P36](./03-practice.md#p36--far) · [P38](./03-practice.md#p38--area) · [P39](./03-practice.md#p39--largest-value) · [P42](./03-practice.md#p42--steepest) · [P43](./03-practice.md#p43--product-of-powers)
 
 ---
 
@@ -811,7 +811,7 @@ Subtracting inequalities.
 
 </details>
 
-🎯 **More of this kind:** [A4](./02-solved-numericals.md#a4) · [A11](./02-solved-numericals.md#a11) · [A14](./02-solved-numericals.md#a14) · [P37](./03-practice.md#p37) · [P40](./03-practice.md#p40) · [P44](./03-practice.md#p44)
+🎯 **More of this kind:** [A4](./02-solved-numericals.md#a4--proof-without-a-picture) · [A11](./02-solved-numericals.md#a11--price-of-an-hour) · [A14](./02-solved-numericals.md#a14--known-sums) · [P37](./03-practice.md#p37--sum-and-difference) · [P40](./03-practice.md#p40--add-them) · [P44](./03-practice.md#p44--one-unit-more)
 
 ---
 
@@ -880,7 +880,7 @@ Making the sum as large as possible.
 
 </details>
 
-🎯 **More of this kind:** [A10](./02-solved-numericals.md#a10) · [A15](./02-solved-numericals.md#a15) · [P41](./03-practice.md#p41) · [P45](./03-practice.md#p45)
+🎯 **More of this kind:** [A10](./02-solved-numericals.md#a10--the-weaker-side) · [A15](./02-solved-numericals.md#a15--three-unknowns) · [P41](./03-practice.md#p41--smaller-one) · [P45](./03-practice.md#p45--three-again)
 
 ---
 

@@ -370,18 +370,18 @@ The number of terms grows with $n$: first write **one** formula, then take the l
 
 | Idea | Start here | Then this | Go deeper |
 |---|---|---|---|
-| Put in, factorise | [B1](./02-solved-numericals.md#b1), [B2](./02-solved-numericals.md#b2), [B7](./02-solved-numericals.md#b7) | [M8](./02-solved-numericals.md#m8), [P22](./03-practice.md#p22) | [A9](./02-solved-numericals.md#a9) |
-| Conjugate | [B3](./02-solved-numericals.md#b3), [P8](./03-practice.md#p8) | [P18](./03-practice.md#p18), [P24](./03-practice.md#p24) | [P43](./03-practice.md#p43) |
-| Left and right | [B4](./02-solved-numericals.md#b4) | [M9](./02-solved-numericals.md#m9), [M10](./02-solved-numericals.md#m10) | [A4](./02-solved-numericals.md#a4), [A10](./02-solved-numericals.md#a10) |
-| Sine limits | [B5](./02-solved-numericals.md#b5), [B6](./02-solved-numericals.md#b6) | [M1](./02-solved-numericals.md#m1), [M2](./02-solved-numericals.md#m2), [M3](./02-solved-numericals.md#m3), [M4](./02-solved-numericals.md#m4) | [A1](./02-solved-numericals.md#a1), [P31](./03-practice.md#p31) |
-| Exponential | [B9](./02-solved-numericals.md#b9), [B10](./02-solved-numericals.md#b10) | [M11](./02-solved-numericals.md#m11), [P20](./03-practice.md#p20) | [P38](./03-practice.md#p38) |
-| Infinity | [B8](./02-solved-numericals.md#b8), [P7](./03-practice.md#p7) | [M5](./02-solved-numericals.md#m5) | [A12](./02-solved-numericals.md#a12), [P41](./03-practice.md#p41) |
-| One to the infinity | [P21](./03-practice.md#p21) | [M6](./02-solved-numericals.md#m6), [M7](./02-solved-numericals.md#m7) | [A5](./02-solved-numericals.md#a5), [P37](./03-practice.md#p37) |
-| Squeeze | [B15](./02-solved-numericals.md#b15) | [P35](./03-practice.md#p35) | [A14](./02-solved-numericals.md#a14) |
-| Series, L'Hôpital | [P32](./03-practice.md#p32) | [P33](./03-practice.md#p33) | [A2](./02-solved-numericals.md#a2), [A3](./02-solved-numericals.md#a3) |
-| Sums | [P29](./03-practice.md#p29) | [M15](./02-solved-numericals.md#m15), [P28](./03-practice.md#p28) | [A11](./02-solved-numericals.md#a11), [P42](./03-practice.md#p42) |
-| Derivative as a limit | [B12](./02-solved-numericals.md#b12) | [M13](./02-solved-numericals.md#m13), [M14](./02-solved-numericals.md#m14) | [P39](./03-practice.md#p39), [P40](./03-practice.md#p40) |
-| Rules | [B13](./02-solved-numericals.md#b13), [B14](./02-solved-numericals.md#b14) | [M12](./02-solved-numericals.md#m12), [P26](./03-practice.md#p26) | [A13](./02-solved-numericals.md#a13), [P44](./03-practice.md#p44) |
+| Put in, factorise | [B1](./02-solved-numericals.md#b1--just-put-it-in), [B2](./02-solved-numericals.md#b2--factorise), [B7](./02-solved-numericals.md#b7--power-form) | [M8](./02-solved-numericals.md#m8--find-the-constants), [P22](./03-practice.md#p22--constants) | [A9](./02-solved-numericals.md#a9--hidden-derivative) |
+| Conjugate | [B3](./02-solved-numericals.md#b3--conjugate), [P8](./03-practice.md#p8--root) | [P18](./03-practice.md#p18--two-roots), [P24](./03-practice.md#p24--difference-of-roots) | [P43](./03-practice.md#p43--nested-roots) |
+| Left and right | [B4](./02-solved-numericals.md#b4--left-and-right) | [M9](./02-solved-numericals.md#m9--piecewise-function), [M10](./02-solved-numericals.md#m10--greatest-integer) | [A4](./02-solved-numericals.md#a4--statements-about-one-sided-limits), [A10](./02-solved-numericals.md#a10--fractional-part) |
+| Sine limits | [B5](./02-solved-numericals.md#b5--standard-sine), [B6](./02-solved-numericals.md#b6--sine-over-sine) | [M1](./02-solved-numericals.md#m1--one-minus-cosine), [M2](./02-solved-numericals.md#m2--tangent-minus-sine), [M3](./02-solved-numericals.md#m3--move-to-zero), [M4](./02-solved-numericals.md#m4--degrees) | [A1](./02-solved-numericals.md#a1--cosine-of-a-cosine), [P31](./03-practice.md#p31--third-order) |
+| Exponential | [B9](./02-solved-numericals.md#b9--exponential), [B10](./02-solved-numericals.md#b10--logarithm) | [M11](./02-solved-numericals.md#m11--exponentials-with-different-bases), [P20](./03-practice.md#p20--quotient) | [P38](./03-practice.md#p38--logarithm) |
+| Infinity | [B8](./02-solved-numericals.md#b8--infinity), [P7](./03-practice.md#p7--at-infinity) | [M5](./02-solved-numericals.md#m5--difference-of-roots-at-infinity) | [A12](./02-solved-numericals.md#a12--root-at-infinity-with-a-sign), [P41](./03-practice.md#p41--left-minus-infinity) |
+| One to the infinity | [P21](./03-practice.md#p21--power-of-a-sum) | [M6](./02-solved-numericals.md#m6--one-to-the-infinity), [M7](./02-solved-numericals.md#m7--fraction-to-the-power) | [A5](./02-solved-numericals.md#a5--mean-of-powers), [P37](./03-practice.md#p37--one-to-infinity) |
+| Squeeze | [B15](./02-solved-numericals.md#b15--zero-times-bounded) | [P35](./03-practice.md#p35--which-are-true) | [A14](./02-solved-numericals.md#a14--squeeze-with-the-greatest-integer) |
+| Series, L'Hôpital | [P32](./03-practice.md#p32--second-order) | [P33](./03-practice.md#p33--cotangent) | [A2](./02-solved-numericals.md#a2--series-needed), [A3](./02-solved-numericals.md#a3--three-constants) |
+| Sums | [P29](./03-practice.md#p29--sum-over-square) | [M15](./02-solved-numericals.md#m15--sum-in-the-numerator), [P28](./03-practice.md#p28--geometric-sum) | [A11](./02-solved-numericals.md#a11--product-of-cosines), [P42](./03-practice.md#p42--sum-of-fractions) |
+| Derivative as a limit | [B12](./02-solved-numericals.md#b12--first-principle) | [M13](./02-solved-numericals.md#m13--derivative-of-sine), [M14](./02-solved-numericals.md#m14--limit-as-a-derivative) | [P39](./03-practice.md#p39--hidden-derivative), [P40](./03-practice.md#p40--product-at-one) |
+| Rules | [B13](./02-solved-numericals.md#b13--differentiate-a-polynomial), [B14](./02-solved-numericals.md#b14--tangent) | [M12](./02-solved-numericals.md#m12--product-rule), [P26](./03-practice.md#p26--quotient-rule) | [A13](./02-solved-numericals.md#a13--function-from-its-limit), [P44](./03-practice.md#p44--tangent-through-a-point) |
 
 ---
 

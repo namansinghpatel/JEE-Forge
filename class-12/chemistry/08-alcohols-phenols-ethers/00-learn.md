@@ -98,7 +98,7 @@ Ethanol $78$ °C, methoxymethane $-24$ °C, propane $-42$ °C, all with $M\appro
 
 </details>
 
-🎯 **More of this kind:** [B1](./02-solved-numericals.md#b1) · [B2](./02-solved-numericals.md#b2) · [B6](./02-solved-numericals.md#b6) · [M4](./02-solved-numericals.md#m4) · [P1](./03-practice.md#p1) · [P2](./03-practice.md#p2) · [P6](./03-practice.md#p6) · [P16](./03-practice.md#p16) · [P20](./03-practice.md#p20)
+🎯 **More of this kind:** [B1](./02-solved-numericals.md#b1--class) · [B2](./02-solved-numericals.md#b2--isomers) · [B6](./02-solved-numericals.md#b6--boiling-points) · [M4](./02-solved-numericals.md#m4--steam) · [P1](./03-practice.md#p1--name) · [P2](./03-practice.md#p2--ring-names) · [P6](./03-practice.md#p6--which-dissolves-better) · [P16](./03-practice.md#p16--how-many) · [P20](./03-practice.md#p20--highest)
 
 ---
 
@@ -172,7 +172,7 @@ Propan-1-ol cannot come from propene with acid and water, but with $\mathrm{BH_3
 
 </details>
 
-🎯 **More of this kind:** [A9](./02-solved-numericals.md#a9) · [B3](./02-solved-numericals.md#b3) · [B4](./02-solved-numericals.md#b4) · [M1](./02-solved-numericals.md#m1) · [M2](./02-solved-numericals.md#m2) · [M3](./02-solved-numericals.md#m3) · [M15](./02-solved-numericals.md#m15) · [P3](./03-practice.md#p3) · [P4](./03-practice.md#p4) · [P17](./03-practice.md#p17) · [P18](./03-practice.md#p18) · [P30](./03-practice.md#p30) · [P31](./03-practice.md#p31) · [P32](./03-practice.md#p32)
+🎯 **More of this kind:** [A9](./02-solved-numericals.md#a9--optical) · [B3](./02-solved-numericals.md#b3--two-ways) · [B4](./02-solved-numericals.md#b4--grignard) · [M1](./02-solved-numericals.md#m1--third-way) · [M2](./02-solved-numericals.md#m2--choose-the-hydride) · [M3](./02-solved-numericals.md#m3--find-the-partners) · [M15](./02-solved-numericals.md#m15--fermentation) · [P3](./03-practice.md#p3--alcohol-from-acid) · [P4](./03-practice.md#p4--one-more) · [P17](./03-practice.md#p17--hydrate) · [P18](./03-practice.md#p18--ester-and-grignard) · [P30](./03-practice.md#p30--enzyme) · [P31](./03-practice.md#p31--same-side) · [P32](./03-practice.md#p32--without-shift)
 
 ---
 
@@ -241,7 +241,7 @@ Count C: $9=6+3$. Correct.
 
 </details>
 
-🎯 **More of this kind:** [B5](./02-solved-numericals.md#b5) · [P5](./03-practice.md#p5) · [P19](./03-practice.md#p19)
+🎯 **More of this kind:** [B5](./02-solved-numericals.md#b5--from-cumene) · [P5](./03-practice.md#p5--phenol-from-aniline) · [P19](./03-practice.md#p19--by-product)
 
 ---
 
@@ -315,7 +315,7 @@ Phenol dissolves in NaOH; blow $\mathrm{CO_2}$ in: phenol comes out again. Corre
 
 </details>
 
-🎯 **More of this kind:** [A15](./02-solved-numericals.md#a15) · [B7](./02-solved-numericals.md#b7) · [M5](./02-solved-numericals.md#m5) · [P7](./03-practice.md#p7) · [P8](./03-practice.md#p8) · [P21](./03-practice.md#p21) · [P45](./03-practice.md#p45)
+🎯 **More of this kind:** [A15](./02-solved-numericals.md#a15--close-call) · [B7](./02-solved-numericals.md#b7--acids) · [M5](./02-solved-numericals.md#m5--order-of-phenols) · [P7](./03-practice.md#p7--soda) · [P8](./03-practice.md#p8--weaker) · [P21](./03-practice.md#p21--strongest) · [P45](./03-practice.md#p45--too-crowded)
 
 ---
 
@@ -385,7 +385,7 @@ Alcohol with marked $\mathrm{^{18}O}$: the mark is in the ester, not in the wate
 
 </details>
 
-🎯 **More of this kind:** [B8](./02-solved-numericals.md#b8) · [M6](./02-solved-numericals.md#m6) · [P9](./03-practice.md#p9) · [P33](./03-practice.md#p33)
+🎯 **More of this kind:** [B8](./02-solved-numericals.md#b8--sodium) · [M6](./02-solved-numericals.md#m6--aspirin) · [P9](./03-practice.md#p9--fastest-ester) · [P33](./03-practice.md#p33--mark)
 
 ---
 
@@ -459,7 +459,7 @@ H⁺ used in step 1 comes back in step 4: a catalyst. Correct.
 
 </details>
 
-🎯 **More of this kind:** [A1](./02-solved-numericals.md#a1) · [B9](./02-solved-numericals.md#b9) · [M7](./02-solved-numericals.md#m7) · [P10](./03-practice.md#p10) · [P22](./03-practice.md#p22) · [P34](./03-practice.md#p34)
+🎯 **More of this kind:** [A1](./02-solved-numericals.md#a1--ring-grows) · [B9](./02-solved-numericals.md#b9--two-temperatures) · [M7](./02-solved-numericals.md#m7--main-alkene) · [P10](./03-practice.md#p10--fastest-with-hbr) · [P22](./03-practice.md#p22--cyclohexanol) · [P34](./03-practice.md#p34--order)
 
 ---
 
@@ -529,7 +529,7 @@ PCC for making an acid.
 
 </details>
 
-🎯 **More of this kind:** [A8](./02-solved-numericals.md#a8) · [B10](./02-solved-numericals.md#b10) · [M8](./02-solved-numericals.md#m8) · [P11](./03-practice.md#p11) · [P23](./03-practice.md#p23)
+🎯 **More of this kind:** [A8](./02-solved-numericals.md#a8--only-one-kind) · [B10](./02-solved-numericals.md#b10--oxidise) · [M8](./02-solved-numericals.md#m8--over-copper) · [P11](./03-practice.md#p11--mild) · [P23](./03-practice.md#p23--purple-goes)
 
 ---
 
@@ -603,7 +603,7 @@ Methanol and ethanol both $1^\circ$: Lucas cannot tell them, iodoform can. Corre
 
 </details>
 
-🎯 **More of this kind:** [A12](./02-solved-numericals.md#a12) · [B11](./02-solved-numericals.md#b11) · [B12](./02-solved-numericals.md#b12) · [M9](./02-solved-numericals.md#m9) · [P12](./03-practice.md#p12) · [P24](./03-practice.md#p24)
+🎯 **More of this kind:** [A12](./02-solved-numericals.md#a12--tell-apart) · [B11](./02-solved-numericals.md#b11--lucas) · [B12](./02-solved-numericals.md#b12--iodoform) · [M9](./02-solved-numericals.md#m9--unknown) · [P12](./03-practice.md#p12--violet) · [P24](./03-practice.md#p24--victor-meyer)
 
 ---
 
@@ -673,7 +673,7 @@ p-Cresol with bromine water: only two Br, as p is taken. Correct.
 
 </details>
 
-🎯 **More of this kind:** [A7](./02-solved-numericals.md#a7) · [A13](./02-solved-numericals.md#a13) · [B13](./02-solved-numericals.md#b13) · [M10](./02-solved-numericals.md#m10) · [M11](./02-solved-numericals.md#m11) · [P13](./03-practice.md#p13) · [P25](./03-practice.md#p25) · [P26](./03-practice.md#p26) · [P35](./03-practice.md#p35) · [P36](./03-practice.md#p36)
+🎯 **More of this kind:** [A7](./02-solved-numericals.md#a7--acid-and-aldehyde) · [A13](./02-solved-numericals.md#a13--route) · [B13](./02-solved-numericals.md#b13--bromine-and-phenol) · [M10](./02-solved-numericals.md#m10--ortho-aldehyde) · [M11](./02-solved-numericals.md#m11--better-way) · [P13](./03-practice.md#p13--white) · [P25](./03-practice.md#p25--two-isomers) · [P26](./03-practice.md#p26--back-to-benzene) · [P35](./03-practice.md#p35--dye) · [P36](./03-practice.md#p36--two-active-places)
 
 ---
 
@@ -743,7 +743,7 @@ Anisole: phenoxide + $\mathrm{CH_3I}$. Correct.
 
 </details>
 
-🎯 **More of this kind:** [B14](./02-solved-numericals.md#b14) · [M12](./02-solved-numericals.md#m12) · [P14](./03-practice.md#p14) · [P27](./03-practice.md#p27)
+🎯 **More of this kind:** [B14](./02-solved-numericals.md#b14--right-partners) · [M12](./02-solved-numericals.md#m12--three-ethers) · [P14](./03-practice.md#p14--williamson) · [P27](./03-practice.md#p27--not-this-way)
 
 ---
 
@@ -817,7 +817,7 @@ tert-Butyl methyl ether: mark O with $\mathrm{^{18}O}$: it ends in methanol. So 
 
 </details>
 
-🎯 **More of this kind:** [A10](./02-solved-numericals.md#a10) · [B15](./02-solved-numericals.md#b15) · [M13](./02-solved-numericals.md#m13) · [M14](./02-solved-numericals.md#m14) · [P15](./03-practice.md#p15) · [P28](./03-practice.md#p28) · [P29](./03-practice.md#p29) · [P37](./03-practice.md#p37)
+🎯 **More of this kind:** [A10](./02-solved-numericals.md#a10--unsymmetrical) · [B15](./02-solved-numericals.md#b15--anisole) · [M13](./02-solved-numericals.md#m13--three-splits) · [M14](./02-solved-numericals.md#m14--count-the-methoxy-groups) · [P15](./03-practice.md#p15--hot-hi) · [P28](./03-practice.md#p28--benzyl-phenyl-ether) · [P29](./03-practice.md#p29--bromine-and-anisole) · [P37](./03-practice.md#p37--which-bond)
 
 ---
 
@@ -890,7 +890,7 @@ Letting a group of the **same** carbon jump, on which the plus sits.
 
 </details>
 
-🎯 **More of this kind:** [A2](./02-solved-numericals.md#a2) · [A3](./02-solved-numericals.md#a3) · [A6](./02-solved-numericals.md#a6) · [P38](./03-practice.md#p38) · [P39](./03-practice.md#p39) · [P42](./03-practice.md#p42) · [P43](./03-practice.md#p43)
+🎯 **More of this kind:** [A2](./02-solved-numericals.md#a2--pinacol) · [A3](./02-solved-numericals.md#a3--which-oh-which-group) · [A6](./02-solved-numericals.md#a6--periodic-acid) · [P38](./03-practice.md#p38--aldehyde) · [P39](./03-practice.md#p39--benzopinacol) · [P42](./03-practice.md#p42--glycerol) · [P43](./03-practice.md#p43--no-cut)
 
 ---
 
@@ -964,7 +964,7 @@ $$\boxed{\text{base: less crowded C}\qquad\text{acid: more substituted C}\qquad\
 
 </details>
 
-🎯 **More of this kind:** [A4](./02-solved-numericals.md#a4) · [A5](./02-solved-numericals.md#a5) · [A11](./02-solved-numericals.md#a11) · [A14](./02-solved-numericals.md#a14) · [P40](./03-practice.md#p40) · [P41](./03-practice.md#p41) · [P44](./03-practice.md#p44)
+🎯 **More of this kind:** [A4](./02-solved-numericals.md#a4--two-openings) · [A5](./02-solved-numericals.md#a5--two-carbons-more) · [A11](./02-solved-numericals.md#a11--turned-round) · [A14](./02-solved-numericals.md#a14--where-does-the-acyl-go) · [P40](./03-practice.md#p40--ammonia) · [P41](./03-practice.md#p41--back-side) · [P44](./03-practice.md#p44--allyl)
 
 ---
 

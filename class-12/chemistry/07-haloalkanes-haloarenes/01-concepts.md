@@ -424,24 +424,24 @@ Chiral alcohol with $\mathrm{SOCl_2}$ alone: **retention** (SNi). With pyridine:
 
 | Idea | Start here | Then this | Go deeper |
 |---|---|---|---|
-| Classes and names | [B1](./02-solved-numericals.md#b1), [B2](./02-solved-numericals.md#b2), [B3](./02-solved-numericals.md#b3), [P1](./03-practice.md#p1), [P2](./03-practice.md#p2), [P3](./03-practice.md#p3), [P16](./03-practice.md#p16) |  |  |
-| C–X bond | [P4](./03-practice.md#p4) | [P17](./03-practice.md#p17) |  |
-| Making haloalkanes | [B5](./02-solved-numericals.md#b5), [B6](./02-solved-numericals.md#b6), [P5](./03-practice.md#p5), [P6](./03-practice.md#p6) | [M7](./02-solved-numericals.md#m7), [M15](./02-solved-numericals.md#m15), [P18](./03-practice.md#p18), [P19](./03-practice.md#p19) | [A14](./02-solved-numericals.md#a14) |
-| Making haloarenes | [B13](./02-solved-numericals.md#b13), [P7](./03-practice.md#p7) | [P20](./03-practice.md#p20) |  |
-| Boiling, melting | [B4](./02-solved-numericals.md#b4), [P8](./03-practice.md#p8) | [M9](./02-solved-numericals.md#m9), [P21](./03-practice.md#p21) |  |
-| SN2 | [B7](./02-solved-numericals.md#b7), [B15](./02-solved-numericals.md#b15), [P9](./03-practice.md#p9) | [M2](./02-solved-numericals.md#m2), [M3](./02-solved-numericals.md#m3), [M4](./02-solved-numericals.md#m4), [P22](./03-practice.md#p22), [P23](./03-practice.md#p23) | [A11](./02-solved-numericals.md#a11), [P31](./03-practice.md#p31) |
-| SN1 | [P10](./03-practice.md#p10) | [M1](./02-solved-numericals.md#m1), [P24](./03-practice.md#p24) | [A4](./02-solved-numericals.md#a4), [P32](./03-practice.md#p32), [P33](./03-practice.md#p33) |
-| Which way? | [B8](./02-solved-numericals.md#b8), [P11](./03-practice.md#p11) | [P25](./03-practice.md#p25) | [A1](./02-solved-numericals.md#a1), [A15](./02-solved-numericals.md#a15), [P34](./03-practice.md#p34) |
-| Elimination | [B10](./02-solved-numericals.md#b10), [P12](./03-practice.md#p12) | [M5](./02-solved-numericals.md#m5), [M11](./02-solved-numericals.md#m11), [P26](./03-practice.md#p26) | [A7](./02-solved-numericals.md#a7), [A12](./02-solved-numericals.md#a12), [P35](./03-practice.md#p35) |
-| Nucleophiles | [B9](./02-solved-numericals.md#b9), [P13](./03-practice.md#p13) | [M10](./02-solved-numericals.md#m10), [M12](./02-solved-numericals.md#m12), [P27](./03-practice.md#p27) |  |
-| Metals | [B11](./02-solved-numericals.md#b11), [P14](./03-practice.md#p14) | [M6](./02-solved-numericals.md#m6), [M8](./02-solved-numericals.md#m8), [M13](./02-solved-numericals.md#m13), [P28](./03-practice.md#p28) | [P36](./03-practice.md#p36) |
-| Haloarenes | [B12](./02-solved-numericals.md#b12) | [M14](./02-solved-numericals.md#m14), [P29](./03-practice.md#p29) | [P37](./03-practice.md#p37) |
-| Several halogens | [B14](./02-solved-numericals.md#b14), [P15](./03-practice.md#p15) | [P30](./03-practice.md#p30) |  |
-| The cation moves |  |  | [A2](./02-solved-numericals.md#a2), [A3](./02-solved-numericals.md#a3), [P38](./03-practice.md#p38), [P39](./03-practice.md#p39) |
-| E2 needs anti |  |  | [A5](./02-solved-numericals.md#a5), [A6](./02-solved-numericals.md#a6), [P40](./03-practice.md#p40), [P41](./03-practice.md#p41) |
-| Ring, benzyne |  |  | [A8](./02-solved-numericals.md#a8), [A9](./02-solved-numericals.md#a9), [P42](./03-practice.md#p42) |
-| Thionyl chloride |  |  | [A10](./02-solved-numericals.md#a10), [P43](./03-practice.md#p43) |
-| Orders |  |  | [A13](./02-solved-numericals.md#a13), [P44](./03-practice.md#p44), [P45](./03-practice.md#p45) |
+| Classes and names | [B1](./02-solved-numericals.md#b1--name-and-class), [B2](./02-solved-numericals.md#b2--four-neighbours), [B3](./02-solved-numericals.md#b3--isomers), [P1](./03-practice.md#p1--name), [P2](./03-practice.md#p2--class), [P3](./03-practice.md#p3--two-chlorines), [P16](./03-practice.md#p16--how-many) |  |  |
+| C–X bond | [P4](./03-practice.md#p4--weakest-bond) | [P17](./03-practice.md#p17--dipole) |  |
+| Making haloalkanes | [B5](./02-solved-numericals.md#b5--the-clean-way), [B6](./02-solved-numericals.md#b6--two-ways-of-hbr), [P5](./03-practice.md#p5--halogen-exchange), [P6](./03-practice.md#p6--fluoride) | [M7](./02-solved-numericals.md#m7--one-monochloride), [M15](./02-solved-numericals.md#m15--chlorine-in-sunlight), [P18](./03-practice.md#p18--anti), [P19](./03-practice.md#p19--no-effect) | [A14](./02-solved-numericals.md#a14--three-steps) |
+| Making haloarenes | [B13](./02-solved-numericals.md#b13--from-the-diazonium-salt), [P7](./03-practice.md#p7--ring) | [P20](./03-practice.md#p20--fluorobenzene) |  |
+| Boiling, melting | [B4](./02-solved-numericals.md#b4--boiling-points), [P8](./03-practice.md#p8--higher) | [M9](./02-solved-numericals.md#m9--melting), [P21](./03-practice.md#p21--heavy) |  |
+| SN2 | [B7](./02-solved-numericals.md#b7--two-races), [B15](./02-solved-numericals.md#b15--which-is-chiral), [P9](./03-practice.md#p9--best-for-sn2) | [M2](./02-solved-numericals.md#m2--r-or-s), [M3](./02-solved-numericals.md#m3--rates), [M4](./02-solved-numericals.md#m4--primary-but-slow), [P22](./03-practice.md#p22--order), [P23](./03-practice.md#p23--back-side) | [A11](./02-solved-numericals.md#a11--both-at-the-same-time), [P31](./03-practice.md#p31--letters) |
+| SN1 | [P10](./03-practice.md#p10--intermediate) | [M1](./02-solved-numericals.md#m1--benzyl-family), [P24](./03-practice.md#p24--best-cation) | [A4](./02-solved-numericals.md#a4--how-much-inversion), [P32](./03-practice.md#p32--racemic), [P33](./03-practice.md#p33--excess) |
+| Which way? | [B8](./02-solved-numericals.md#b8--leaving), [P11](./03-practice.md#p11--solvent) | [P25](./03-practice.md#p25--water) | [A1](./02-solved-numericals.md#a1--true-about-sn), [A15](./02-solved-numericals.md#a15--never), [P34](./03-practice.md#p34--switch) |
+| Elimination | [B10](./02-solved-numericals.md#b10--alkene), [P12](./03-practice.md#p12--alkene) | [M5](./02-solved-numericals.md#m5--two-alkenes), [M11](./02-solved-numericals.md#m11--two-halogens), [P26](./03-practice.md#p26--count-alkenes) | [A7](./02-solved-numericals.md#a7--fat-base), [A12](./02-solved-numericals.md#a12--three-alkenes), [P35](./03-practice.md#p35--alkyne) |
+| Nucleophiles | [B9](./02-solved-numericals.md#b9--two-cyanides), [P13](./03-practice.md#p13--nitrite) | [M10](./02-solved-numericals.md#m10--silver-chloride), [M12](./02-solved-numericals.md#m12--water-or-alcohol), [P27](./03-practice.md#p27--one-carbon-more) |  |
+| Metals | [B11](./02-solved-numericals.md#b11--water-in-the-flask), [P14](./03-practice.md#p14--double) | [M6](./02-solved-numericals.md#m6--chain-of-reactions), [M8](./02-solved-numericals.md#m8--detective), [M13](./02-solved-numericals.md#m13--counting-acid-h), [P28](./03-practice.md#p28--methane) | [P36](./03-practice.md#p36--deuterium) |
+| Haloarenes | [B12](./02-solved-numericals.md#b12--lazy) | [M14](./02-solved-numericals.md#m14--slow-but-where), [P29](./03-practice.md#p29--next-group) | [P37](./03-practice.md#p37--dow) |
+| Several halogens | [B14](./02-solved-numericals.md#b14--dark-bottles), [P15](./03-practice.md#p15--poison) | [P30](./03-practice.md#p30--ozone) |  |
+| The cation moves |  |  | [A2](./02-solved-numericals.md#a2--shift-of-h), [A3](./02-solved-numericals.md#a3--shift-of-methyl), [P38](./03-practice.md#p38--ring-grows), [P39](./03-practice.md#p39--shift-or-not) |
+| E2 needs anti |  |  | [A5](./02-solved-numericals.md#a5--meso-and-mirror), [A6](./02-solved-numericals.md#a6--only-one-h-fits), [P40](./03-practice.md#p40--opposite), [P41](./03-practice.md#p41--fat-base-again) |
+| Ring, benzyne |  |  | [A8](./02-solved-numericals.md#a8--nitro-groups), [A9](./02-solved-numericals.md#a9--benzyne), [P42](./03-practice.md#p42--best-x) |
+| Thionyl chloride |  |  | [A10](./02-solved-numericals.md#a10--alone-or-with-pyridine), [P43](./03-practice.md#p43--same-side) |
+| Orders |  |  | [A13](./02-solved-numericals.md#a13--same-mixture), [P44](./03-practice.md#p44--at-once), [P45](./03-practice.md#p45--isomers-with-ring) |
 
 ---
 

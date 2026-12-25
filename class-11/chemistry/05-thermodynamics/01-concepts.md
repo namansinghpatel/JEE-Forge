@@ -414,17 +414,17 @@ $$\Delta H_2 = \Delta H_1+\Delta C_P(T_2-T_1)$$
 
 | Idea | Start here | Then this | Go deeper |
 |---|---|---|---|
-| Signs of heat and work | [B1](./02-solved-numericals.md#b1), [B2](./02-solved-numericals.md#b2) | [P1](./03-practice.md#p1) | [A2](./02-solved-numericals.md#a2), [P33](./03-practice.md#p33) |
-| Reversible and irreversible | [M1](./02-solved-numericals.md#m1) | [M2](./02-solved-numericals.md#m2) | [A1](./02-solved-numericals.md#a1), [P42](./03-practice.md#p42) |
-| $\Delta H$ and $\Delta U$ | [B7](./02-solved-numericals.md#b7) | [M3](./02-solved-numericals.md#m3), [M4](./02-solved-numericals.md#m4) | [M13](./02-solved-numericals.md#m13) |
-| Hess's law | [B8](./02-solved-numericals.md#b8), [B10](./02-solved-numericals.md#b10) | [M5](./02-solved-numericals.md#m5), [M6](./02-solved-numericals.md#m6) | [A14](./02-solved-numericals.md#a14) |
-| Bond enthalpy | [B11](./02-solved-numericals.md#b11) | [M7](./02-solved-numericals.md#m7), [P23](./03-practice.md#p23) | [P45](./03-practice.md#p45) |
-| Heat and calorimetry | [B6](./02-solved-numericals.md#b6) | [M8](./02-solved-numericals.md#m8), [M12](./02-solved-numericals.md#m12) | [P26](./03-practice.md#p26), [A12](./02-solved-numericals.md#a12) |
-| Born–Haber and resonance | [P35](./03-practice.md#p35) | [A5](./02-solved-numericals.md#a5) | [A6](./02-solved-numericals.md#a6), [P31](./03-practice.md#p31) |
-| Adiabatic changes | [P32](./03-practice.md#p32) | [A3](./02-solved-numericals.md#a3) | [A4](./02-solved-numericals.md#a4) |
-| Entropy | [B13](./02-solved-numericals.md#b13), [B15](./02-solved-numericals.md#b15) | [P38](./03-practice.md#p38), [P39](./03-practice.md#p39) | [A7](./02-solved-numericals.md#a7), [A13](./02-solved-numericals.md#a13) |
-| Gibbs energy | [B14](./02-solved-numericals.md#b14) | [M9](./02-solved-numericals.md#m9), [M10](./02-solved-numericals.md#m10) | [P40](./03-practice.md#p40), [P41](./03-practice.md#p41) |
-| $\Delta G^\circ$ and $K$ | [M11](./02-solved-numericals.md#m11) | [P22](./03-practice.md#p22) | [A11](./02-solved-numericals.md#a11), [P43](./03-practice.md#p43) |
+| Signs of heat and work | [B1](./02-solved-numericals.md#b1--first-law), [B2](./02-solved-numericals.md#b2--work-of-expansion) | [P1](./03-practice.md#p1--squeezing-a-gas) | [A2](./02-solved-numericals.md#a2--round-trip-on-a-pv-diagram), [P33](./03-practice.md#p33--triangle-on-the-diagram) |
+| Reversible and irreversible | [M1](./02-solved-numericals.md#m1--slow-expansion-at-constant-temperature) | [M2](./02-solved-numericals.md#m2--fast-or-slow) | [A1](./02-solved-numericals.md#a1--one-step-two-steps-many-steps), [P42](./03-practice.md#p42--pushing-hard) |
+| $\Delta H$ and $\Delta U$ | [B7](./02-solved-numericals.md#b7--enthalpy-and-internal-energy) | [M3](./02-solved-numericals.md#m3--bomb-calorimeter), [M4](./02-solved-numericals.md#m4--from-internal-energy-to-enthalpy) | [M13](./02-solved-numericals.md#m13--energy-of-evaporation) |
+| Hess's law | [B8](./02-solved-numericals.md#b8--burning-methane), [B10](./02-solved-numericals.md#b10--hesss-law) | [M5](./02-solved-numericals.md#m5--formation-from-combustion), [M6](./02-solved-numericals.md#m6--adding-hydrogen-to-ethene) | [A14](./02-solved-numericals.md#a14--water-in-a-crystal) |
+| Bond enthalpy | [B11](./02-solved-numericals.md#b11--bond-enthalpies) | [M7](./02-solved-numericals.md#m7--average-ch-bond), [P23](./03-practice.md#p23--the-oh-bond) | [P45](./03-practice.md#p45--the-cc-bond-in-ethane) |
+| Heat and calorimetry | [B6](./02-solved-numericals.md#b6--warming-a-metal) | [M8](./02-solved-numericals.md#m8--from-ice-to-steam), [M12](./02-solved-numericals.md#m12--mixing-hot-and-cold-water) | [P26](./03-practice.md#p26--warm-neutralisation), [A12](./02-solved-numericals.md#a12--fuel-for-a-climber) |
+| Born–Haber and resonance | [P35](./03-practice.md#p35--dissolving-common-salt) | [A5](./02-solved-numericals.md#a5--bornhaber-cycle) | [A6](./02-solved-numericals.md#a6--resonance-energy-of-benzene), [P31](./03-practice.md#p31--two-electrons-for-oxygen) |
+| Adiabatic changes | [P32](./03-practice.md#p32--fire-by-pressure) | [A3](./02-solved-numericals.md#a3--slow-expansion-without-heat) | [A4](./02-solved-numericals.md#a4--fast-expansion-without-heat) |
+| Entropy | [B13](./02-solved-numericals.md#b13--entropy-of-melting), [B15](./02-solved-numericals.md#b15--sign-of-the-entropy-change) | [P38](./03-practice.md#p38--warming-and-entropy), [P39](./03-practice.md#p39--hotter-and-larger) | [A7](./02-solved-numericals.md#a7--freezing-below-zero), [A13](./02-solved-numericals.md#a13--same-change-different-surroundings) |
+| Gibbs energy | [B14](./02-solved-numericals.md#b14--gibbs-energy-of-ammonia) | [M9](./02-solved-numericals.md#m9--when-does-limestone-break-up), [M10](./02-solved-numericals.md#m10--boiling-water) | [P40](./03-practice.md#p40--hydrogen-on-the-sun), [P41](./03-practice.md#p41--coupled-reactions-in-the-body) |
+| $\Delta G^\circ$ and $K$ | [M11](./02-solved-numericals.md#m11--from-gibbs-energy-to-k) | [P22](./03-practice.md#p22--from-k-to-gibbs-energy) | [A11](./02-solved-numericals.md#a11--brown-gas), [P43](./03-practice.md#p43--equilibrium-at-another-temperature) |
 
 ---
 
