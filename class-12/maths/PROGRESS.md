@@ -1,0 +1,37 @@
+# Class 12 · Maths — Progress
+
+Live status of every chapter. Each built chapter has `00-learn` (first learning), `01-concepts` → `05-formula-recap`,
+`notes/` and `assets/`.
+
+| # | Chapter | Status |
+|---|---|---|
+| 01 | [Relations & Functions](./01-relations-functions/) | ✅ built · ⭐ new standard |
+| 02 | Inverse Trigonometric Functions | ⬜ planned |
+| 03 | Matrices | ⬜ planned |
+| 04 | Determinants | ⬜ planned |
+| 05 | Continuity & Differentiability | ⬜ planned |
+| 06 | Application of Derivatives | ⬜ planned |
+| 07 | Integrals | ⬜ planned |
+| 08 | Application of Integrals | ⬜ planned |
+| 09 | Differential Equations | ⬜ planned |
+| 10 | Vector Algebra | ⬜ planned |
+| 11 | Three-Dimensional Geometry | ⬜ planned |
+| 12 | Probability | ⬜ planned |
+| 13 | Linear Programming | ⬜ planned |
+
+**Legend:** ✅ built · 🟨 in progress · ⬜ planned
+
+---
+
+## Built-chapter detail
+
+### 01 — Relations & Functions ✅ (built 2026-12-25, new standard)
+**Learn It Step by Step** (13 lessons, each with three practice steps) · 8 moving pictures in the chapter ·
+concepts (17 sections: 10 core + 6 Advanced + a **Go deeper** map:
+from relations and classes over one-one, onto and counting to composition and inverse, then piecewise composition, equations with $f$, symmetry and period, and $[x]$) · **45 solved** (15/15/15) · **45 practice** (15/15/15, hints + solutions) ·
+deep dive (10 sections, including this chapter in the sky) · one-page printable formula sheet. Answers were checked with
+a program. All shown as handwritten-style colour cards with a text version under each card, plus printable PDFs in `assets/`. Source
+notes are linked from `notes/README.md` (Google Drive). Own handwritten pages go in `notes/my-pages/`.
+
+
+---
