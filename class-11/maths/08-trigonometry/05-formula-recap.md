@@ -11,7 +11,7 @@
 
 ## Identities
 
-$$\sin^2\theta+\cos^2\theta=1,\qquad1+\tan^2\theta=\sec^2\theta,\qquad1+\cot^2\theta=\operatorname{cosec}^2\theta$$
+$$\sin^2\theta+\cos^2\theta=1,\qquad1+\tan^2\theta=\sec^2\theta,\qquad1+\cot^2\theta=\mathrm{cosec}^2\theta$$
 
 $$\sin(A\pm B)=\sin A\cos B\pm\cos A\sin B,\qquad\cos(A\pm B)=\cos A\cos B\mp\sin A\sin B$$
 

@@ -142,10 +142,10 @@ Given $a$, $b$ and the acute angle $A$. The height from $C$ is $h=b\sin A$.
 1. $a\cos x+b\sin x$: $\pm\sqrt{a^2+b^2}$
 2. Quadratic in $\sin x$ or $\cos x$: complete the square, and remember $-1\le t\le1$
 3. $a^2\tan^2x+b^2\cot^2x\ge2ab$: AM and GM
-4. $a^2\sec^2x+b^2\operatorname{cosec}^2x\ge(a+b)^2$: write $\sec^2=1+\tan^2$, then tool 3
+4. $a^2\sec^2x+b^2\mathrm{cosec}^2x\ge(a+b)^2$: write $\sec^2=1+\tan^2$, then tool 3
 
 > [!WARNING]
-> $\sin^2x+\operatorname{cosec}^2x\ge2$, but $\sin x+\operatorname{cosec}x$ can be negative: AM–GM needs positive numbers.
+> $\sin^2x+\mathrm{cosec}^2x\ge2$, but $\sin x+\mathrm{cosec}\thinspace x$ can be negative: AM–GM needs positive numbers.
 
 </details>
 

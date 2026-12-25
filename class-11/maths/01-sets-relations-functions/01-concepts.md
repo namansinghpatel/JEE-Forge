@@ -251,7 +251,7 @@ A **function** $f:A\to B$ is a relation in which **every** element of $A$ has **
 | $\lvert x\rvert$ | $\mathbb R$ | $[0,\infty)$ |
 | $[x]$, greatest integer $\le x$ | $\mathbb R$ | $\mathbb Z$ |
 | $\lbrace x\rbrace = x-[x]$ | $\mathbb R$ | $[0,1)$ |
-| $\operatorname{sgn}x$ | $\mathbb R$ | $\lbrace-1,0,1\rbrace$ |
+| $\mathrm{sgn}\thinspace x$ | $\mathbb R$ | $\lbrace-1,0,1\rbrace$ |
 | $\frac1x$ | $x\ne0$ | $y\ne0$ |
 | $\sqrt x$ | $[0,\infty)$ | $[0,\infty)$ |
 | $a^x$ ($a>0$, $a\ne1$) | $\mathbb R$ | $(0,\infty)$ |

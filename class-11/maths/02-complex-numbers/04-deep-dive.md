@@ -214,7 +214,7 @@ For the disc $|z-c|\le r$ with $|c|>r$:
 <details><summary>📝 Text version (copy / search, clickable links)</summary>
 
 - [ ] $\sqrt{-a}\sqrt{-b}=-\sqrt{ab}$ for positive $a$, $b$.
-- [ ] $\operatorname{Im}(3-4i)=-4$, not $-4i$.
+- [ ] $\mathrm{Im}(3-4i)=-4$, not $-4i$.
 - [ ] Principal argument in $(-\pi,\pi]$. Quadrant first, then $\tan^{-1}$.
 - [ ] $|z+3|$: distance from $-3$.
 - [ ] Conjugate roots only with real coefficients.

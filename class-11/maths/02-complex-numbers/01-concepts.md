@@ -49,7 +49,7 @@ Related: [Solved Numericals](./02-solved-numericals.md) · [Practice Range](./03
 There is no real number with $x^2=-1$. So we invent one and call it $i$:
 $$\boxed{i^2=-1}$$
 
-A **complex number** is $z=a+ib$ with real $a$ and $b$. $a=\operatorname{Re}z$ is the real part, $b=\operatorname{Im}z$ the imaginary part. The imaginary part is the **real** number $b$, without the $i$.
+A **complex number** is $z=a+ib$ with real $a$ and $b$. $a=\mathrm{Re}\thinspace z$ is the real part, $b=\mathrm{Im}\thinspace z$ the imaginary part. The imaginary part is the **real** number $b$, without the $i$.
 
 | $i^1$ | $i^2$ | $i^3$ | $i^4$ | $i^5$ |
 |---|---|---|---|---|
@@ -101,7 +101,7 @@ Calculate as with $a+bx$ and replace $i^2$ by $-1$.
 **Conjugate:** $\bar z=a-ib$. **Modulus:** $|z|=\sqrt{a^2+b^2}$.
 $$\boxed{z\bar z=|z|^2}$$
 
-- $z+\bar z=2\operatorname{Re}z$ and $z-\bar z=2i\operatorname{Im}z$
+- $z+\bar z=2\mathrm{Re}\thinspace z$ and $z-\bar z=2i\mathrm{Im}\thinspace z$
 - $\overline{z+w}=\bar z+\bar w$, $\overline{zw}=\bar z\bar w$
 - $|zw|=|z||w|$, $\left|\dfrac zw\right|=\dfrac{|z|}{|w|}$, $|z^n|=|z|^n$
 - $\dfrac1z=\dfrac{\bar z}{|z|^2}$. For $|z|=1$: $\dfrac1z=\bar z$.

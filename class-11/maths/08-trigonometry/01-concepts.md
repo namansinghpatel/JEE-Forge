@@ -75,7 +75,7 @@ The point at the angle $\theta$ is $(\cos\theta,\sin\theta)$. So for **every** a
 
 - $\cos\theta$ = $x$, $\sin\theta$ = $y$, $\tan\theta=\dfrac{\sin\theta}{\cos\theta}$ = slope
 - $-1\le\sin\theta,\cos\theta\le1$; $\tan\theta$ takes all real values
-- $|\sec\theta|\ge1$, $|\operatorname{cosec}\theta|\ge1$
+- $|\sec\theta|\ge1$, $|\mathrm{cosec}\thinspace \theta|\ge1$
 
 **Signs:** I all, II sine, III tangent, IV cosine are positive. ("**A**ll **S**chool **T**eachers **C**ome")
 
@@ -117,7 +117,7 @@ The point at the angle $\theta$ is $(\cos\theta,\sin\theta)$. So for **every** a
 
 <details><summary>📝 Text version (copy / search, clickable links)</summary>
 
-$$\boxed{\sin^2\theta+\cos^2\theta=1,\quad1+\tan^2\theta=\sec^2\theta,\quad1+\cot^2\theta=\operatorname{cosec}^2\theta}$$
+$$\boxed{\sin^2\theta+\cos^2\theta=1,\quad1+\tan^2\theta=\sec^2\theta,\quad1+\cot^2\theta=\mathrm{cosec}^2\theta}$$
 
 - $(\sec\theta+\tan\theta)(\sec\theta-\tan\theta)=1$: if you know one bracket, the other is its reciprocal.
 - $\sin^4\theta+\cos^4\theta=1-2\sin^2\theta\cos^2\theta$

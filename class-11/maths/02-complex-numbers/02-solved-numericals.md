@@ -780,9 +780,9 @@ Related: [Concepts](./01-concepts.md) · [Practice Range](./03-practice.md) · [
 
 **Step 2.** **(B) true.** The conjugate is $\dfrac{1/z-1}{1/z+1}=\dfrac{1-z}{1+z}$: the negative.
 
-**Step 3.** **(C) true.** $z+\bar z=2\operatorname{Re}z$.
+**Step 3.** **(C) true.** $z+\bar z=2\mathrm{Re}\thinspace z$.
 
-**Step 4.** **(D) false.** $z-\bar z=2i\operatorname{Im}z\ne0$ is imaginary.
+**Step 4.** **(D) false.** $z-\bar z=2i\mathrm{Im}\thinspace z\ne0$ is imaginary.
 
 **✅ Answer.** (A), (B), (C)
 

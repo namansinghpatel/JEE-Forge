@@ -277,7 +277,7 @@ There are six functions and pages full of identities. Must you learn them all? N
 
 1. The point $(\cos\theta,\sin\theta)$ has the distance $1$ from the centre: $\cos^2\theta+\sin^2\theta=1$.
 2. Divide by $\cos^2\theta$: $1+\tan^2\theta=\sec^2\theta$.
-3. Divide by $\sin^2\theta$: $\cot^2\theta+1=\operatorname{cosec}^2\theta$.
+3. Divide by $\sin^2\theta$: $\cot^2\theta+1=\mathrm{cosec}^2\theta$.
 4. A difference of squares can be split: $(\sec\theta-\tan\theta)(\sec\theta+\tan\theta)=1$. So the brackets are reciprocals.
 5. Higher powers: write them with $s^2+c^2=1$ and the product $sc$.
 
