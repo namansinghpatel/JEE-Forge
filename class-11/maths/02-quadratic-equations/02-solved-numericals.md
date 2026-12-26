@@ -6,7 +6,7 @@
 
 > **Convention:** all coefficients are real unless the question says otherwise. $D=b^2-4ac$. $\alpha,\beta$ are the roots.
 
-Related: [Concepts](./01-concepts.md) · [Practice Range](./03-practice.md) · [Deep Dive](./04-deep-dive.md) · [Formula Sheet](./05-formula-recap.md)
+Related: [Concepts](./01-concepts.md) · [Practice Range](./03-practice.md) · [Deep Dive](./04-deep-dive.md) · [Formula Sheet](./05-formula-recap.md) · [🎓 IIT-JEE Zone](./06-iit-jee.md)
 
 ---
 
@@ -18,7 +18,9 @@ Related: [Concepts](./01-concepts.md) · [Practice Range](./03-practice.md) · [
 
 **🔴 Advanced** — [A1](#a1) Between two numbers · [A2](#a2) Three between two · [A3](#a3) Statements from a graph · [A4](#a4) Range of a quotient · [A5](#a5) Newton's trick · [A6](#a6) Equation with modulus · [A7](#a7) Matching: conditions · [A8](#a8) Greatest of a product · [A9](#a9) Integer roots · [A10](#a10) Two conditions on a parameter · [A11](#a11) Roots larger than a number · [A12](#a12) Common root in general · [A13](#a13) Nested roots · [A14](#a14) How many solutions? · [A15](#a15) Smallest sum of squares
 
-**⭐ My own** — [JEE Questions by Me](#jee-questions-by-me)
+**🎓 Real exam questions** — [IIT-JEE Zone: JEE Main and JEE Advanced](./06-iit-jee.md)
+
+**⭐ My own** — [JEE Questions by Me](./06-iit-jee.md#jee-questions-by-me)
 
 ---
 
@@ -1061,17 +1063,4 @@ Related: [Concepts](./01-concepts.md) · [Practice Range](./03-practice.md) · [
 
 ---
 
-<a id="jee-questions-by-me"></a>
-## ⭐ JEE Questions by Me
-
-> **Your personal log.** Paste a tough/interesting quadratics question from practice and say
-> *"add this to JEE Questions by Me in Quadratic Equations."* I'll number them **MY-1, MY-2, …**
-> with a full plain-English 🧭 Strategy → Steps → ✅ Answer solution, and tag the source/year if you tell me.
-
-<!-- New solved questions will be appended below this line. Keep this comment. -->
-
-*(No entries yet — add your first one!)*
-
----
-
-**Next:** [Practice Range →](./03-practice.md)
+**Next:** [Practice Range →](./03-practice.md) · [IIT-JEE Zone →](./06-iit-jee.md)

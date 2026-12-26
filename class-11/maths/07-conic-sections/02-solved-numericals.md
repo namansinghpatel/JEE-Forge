@@ -6,7 +6,7 @@
 
 > **Convention:** $S$ is the left side of the equation, $S_1$ its value at $(x_1,y_1)$, $T$ the expression after replacing $x^2\to xx_1$, $y^2\to yy_1$, $2x\to x+x_1$, $2y\to y+y_1$.
 
-Related: [Concepts](./01-concepts.md) · [Practice Range](./03-practice.md) · [Deep Dive](./04-deep-dive.md) · [Formula Sheet](./05-formula-recap.md)
+Related: [Concepts](./01-concepts.md) · [Practice Range](./03-practice.md) · [Deep Dive](./04-deep-dive.md) · [Formula Sheet](./05-formula-recap.md) · [🎓 IIT-JEE Zone](./06-iit-jee.md)
 
 ---
 
@@ -18,7 +18,9 @@ Related: [Concepts](./01-concepts.md) · [Practice Range](./03-practice.md) · [
 
 **🔴 Advanced** — [A1](#a1) Circle and its tangents · [A2](#a2) Common chord · [A3](#a3) Least distance to a parabola · [A4](#a4) Statements about a focal chord · [A5](#a5) Normals from a point · [A6](#a6) Rectangle in an ellipse · [A7](#a7) Triangle with the foci · [A8](#a8) Rectangular hyperbola · [A9](#a9) Matching: equations · [A10](#a10) Right angle at the centre · [A11](#a11) Circle that cuts at right angles · [A12](#a12) Two points and a tangent line · [A13](#a13) Common tangent · [A14](#a14) Hyperbola and foci · [A15](#a15) Midpoints of parallel chords
 
-**⭐ My own** — [JEE Questions by Me](#jee-questions-by-me)
+**🎓 Real exam questions** — [IIT-JEE Zone: JEE Main and JEE Advanced](./06-iit-jee.md)
+
+**⭐ My own** — [JEE Questions by Me](./06-iit-jee.md#jee-questions-by-me)
 
 ---
 
@@ -1041,32 +1043,4 @@ Related: [Concepts](./01-concepts.md) · [Practice Range](./03-practice.md) · [
 
 ---
 
-<a id="jee-questions-by-me"></a>
-## ⭐ JEE Questions by Me
-
-> **How to use this section.** Paste your own problems here (from coaching sheets, PYQs, test
-> series). I'll add a full **🧭 Strategy + step-by-step solution** in the same style as above, and
-> tag each with its difficulty and which conic it tests.
-
-> [!NOTE]
-> _No questions added yet._ Drop a problem in `notes/my-pages/` (photo) or paste the text, and it will
-> be solved and logged here with the date.
-
-<!--
-TEMPLATE for each entry — copy below when adding one:
-
-### Q1 · <short title> · <🟢/🟡/🔴> · <circle/parabola/ellipse/hyperbola>
-> ❓ **Question.** <your question text, added YYYY-MM-DD>
-
-> [!TIP]
-> 🧭 **Strategy.** <how to approach>
-
-**Steps.**
-1. ...
-
-**✅ Answer.** <boxed result>
--->
-
----
-
-**Next:** [Practice Range →](./03-practice.md) · [Formula Sheet →](./05-formula-recap.md)
+**Next:** [Practice Range →](./03-practice.md) · [IIT-JEE Zone →](./06-iit-jee.md) · [Formula Sheet →](./05-formula-recap.md)
