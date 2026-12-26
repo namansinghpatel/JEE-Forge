@@ -26,6 +26,8 @@ Every topic folder follows the same mold:
 | `03-practice.md` | **Range** | 10 basic · 15 medium · 10 advanced — with hints + collapsible solutions |
 | `04-deep-dive.md` | **Forge+** | JEE Advanced depth, common traps, previous-year-question (PYQ) patterns |
 | `05-formula-recap.md` | **Range** | One-page revision cheat sheet |
+| `06-iit-jee.md` | **Range** | Questions really asked in JEE Main and Advanced, with strategy and solution. Ends with "JEE Questions by Me" |
+| `07-exam-tips.md` | **Range** | Exam tips on one page: how the exam asks, ideas beyond the school book |
 | `notes/` | *yours* | Your own notes — typed, or scanned notes rewritten into clean markdown |
 | `assets/` | — | SVG diagrams for the topic |
 
