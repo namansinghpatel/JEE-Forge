@@ -19,7 +19,7 @@ Related: [Concepts](./01-concepts.md) · [Practice Range](./03-practice.md) · [
 
 **🔴 Advanced** — [A1](#a1) · [A2](#a2) · [A3](#a3) · [A4](#a4) · [A5](#a5) · [A6](#a6) · [A7](#a7) · [A8](#a8) · [A9](#a9) · [A10](#a10)
 
-**⭐ My own:** [JEE Questions by Me](#jee-questions-by-me)
+**⭐ My own:** [JEE Questions by Me](./06-iit-jee.md#jee-questions-by-me)
 
 ---
 
@@ -75,17 +75,6 @@ Related: [Concepts](./01-concepts.md) · [Practice Range](./03-practice.md) · [
 
 <!-- repeat A2…A10 (each with Strategy + Steps) -->
 
-<a id="jee-questions-by-me"></a>
-## ⭐ JEE Questions by Me
-
-> **Your personal log.** Paste a tough/interesting question from practice and say
-> *"add this to JEE Questions by Me."* Claude numbers them **MY-1, MY-2, …** and writes
-> a full plain-English 🧭 Strategy → Steps → ✅ Answer solution, tagging source/year if given.
-
-<!-- New solved questions will be appended below this line. Keep this comment. -->
-
-*(No entries yet — add your first one!)*
-
 ---
 
-**Next:** [Practice Range →](./03-practice.md)
+**Next:** [Practice Range →](./03-practice.md) · [IIT-JEE Zone →](./06-iit-jee.md)
