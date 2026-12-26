@@ -6,7 +6,7 @@
 
 > **Convention:** $h = 6.626\times10^{-34}$ J s, $c = 3\times10^8$ m/s, $m_e = 9.1\times10^{-31}$ kg, $1$ eV $= 1.6\times10^{-19}$ J, $hc = 1240$ eV nm, $R = 1.097\times10^7$ per metre.
 
-Related: [Concepts](./01-concepts.md) · [Practice Range](./03-practice.md) · [Deep Dive](./04-deep-dive.md) · [Formula Sheet](./05-formula-recap.md)
+Related: [Concepts](./01-concepts.md) · [Practice Range](./03-practice.md) · [Deep Dive](./04-deep-dive.md) · [Formula Sheet](./05-formula-recap.md) · [🎓 IIT-JEE Zone](./06-iit-jee.md)
 
 ---
 
@@ -18,7 +18,9 @@ Related: [Concepts](./01-concepts.md) · [Practice Range](./03-practice.md) · [
 
 **🔴 Advanced** — [A1](#a1) Two colours on one metal · [A2](#a2) Planck's constant from a graph · [A3](#a3) Which ion and which level? · [A4](#a4) Lines from level four · [A5](#a5) A heavy electron · [A6](#a6) Matching: orbitals and nodes · [A7](#a7) Where is the node? · [A8](#a8) Most likely distance · [A9](#a9) Exchange pairs in chromium · [A10](#a10) Statements on orbitals · [A11](#a11) From angular momentum to infrared · [A12](#a12) Breaking iodine · [A13](#a13) Photon and electron of equal wavelength · [A14](#a14) A galaxy moving away · [A15](#a15) The lines that fooled astronomers
 
-**⭐ My own** — [JEE Questions by Me](#jee-questions-by-me)
+**🎓 Real exam questions** — [IIT-JEE Zone: JEE Main and JEE Advanced](./06-iit-jee.md)
+
+**⭐ My own** — [JEE Questions by Me](./06-iit-jee.md#jee-questions-by-me)
 
 ---
 
@@ -1089,56 +1091,4 @@ Related: [Concepts](./01-concepts.md) · [Practice Range](./03-practice.md) · [
 
 ---
 
-<a id="jee-questions-by-me"></a>
-## ⭐ JEE Questions by Me
-
-> **How to use this section.** Paste your own problems here (from coaching sheets, PYQs, test
-> series). I'll add a full **🧭 Strategy + step-by-step solution** in the same style, and tag each
-> with its difficulty and sub-topic (Bohr / spectra / dual nature / quantum numbers / configuration).
-
-### Q1 · Photons per second from a 50 W bulb · 🟡 · dual (photon energy)
-> ❓ **Question.** _(added 2026-11-30)_ A 50 watt bulb emits monochromatic red light of wavelength $795\ \mathrm{nm}$. The number of photons emitted per second by the bulb is $x \times 10^{20}$. Find the value of $x$.
-> **Given:** $h = 6.63\times10^{-34}\ \mathrm{J\,s}$, $c = 3.0\times10^{8}\ \mathrm{m\,s^{-1}}$.
-
-> [!TIP]
-> 🧭 **Strategy.** Power is *energy per second*. Each photon carries energy $E = \dfrac{hc}{\lambda}$. So the number of photons per second is the total energy emitted per second (the wattage) divided by the energy of one photon: $n = \dfrac{P}{E} = \dfrac{P\lambda}{hc}$.
-
-**Steps.**
-
-1. **List the data in SI units.**
-   $$P = 50\ \mathrm{W} = 50\ \mathrm{J\,s^{-1}}, \qquad \lambda = 795\ \mathrm{nm} = 795\times10^{-9}\ \mathrm{m} = 7.95\times10^{-7}\ \mathrm{m}.$$
-
-2. **Energy of one photon** $E = \dfrac{hc}{\lambda}$:
-   $$E = \frac{(6.63\times10^{-34})(3.0\times10^{8})}{7.95\times10^{-7}} = \frac{1.989\times10^{-25}}{7.95\times10^{-7}}\ \mathrm{J} \approx 2.50\times10^{-19}\ \mathrm{J}.$$
-
-3. **Photons emitted per second** = total energy per second ÷ energy per photon:
-   $$n = \frac{P}{E} = \frac{50}{2.50\times10^{-19}} \approx 2.0\times10^{20}\ \text{photons s}^{-1}.$$
-
-4. **Match to the required form** $n = x \times 10^{20}$:
-   $$x \times 10^{20} = 2.0\times10^{20} \;\Rightarrow\; x \approx 2.$$
-
-> [!NOTE]
-> **Why this works.** A watt is a joule per second, so a 50 W bulb pours out $50\ \mathrm{J}$ of light energy every second. Light energy is quantised into photons, each worth only $E = hc/\lambda$. Dividing the second's worth of energy by the per-photon packet size counts how many packets were sent — hence $n = P/E$. Combining the steps in one formula, $n = \dfrac{P\lambda}{hc}$, shows the count rises with wavelength: redder (longer-$\lambda$) light has *lower-energy* photons, so **more** of them are needed to carry the same 50 W.
-
-**✅ Answer.** $x \approx 2$ (precisely $n \approx 1.998\times10^{20}$ photons per second).
-
----
-
-<!--
-TEMPLATE for each entry — copy below when adding one:
-
-### Q1 · <short title> · <🟢/🟡/🔴> · <bohr/spectra/dual/quantum/config>
-> ❓ **Question.** <your question text, added YYYY-MM-DD>
-
-> [!TIP]
-> 🧭 **Strategy.** <how to approach>
-
-**Steps.**
-1. ...
-
-**✅ Answer.** <boxed result>
--->
-
----
-
-**Next:** [Practice Range →](./03-practice.md) · [Formula Sheet →](./05-formula-recap.md)
+**Next:** [Practice Range →](./03-practice.md) · [IIT-JEE Zone →](./06-iit-jee.md) · [Formula Sheet →](./05-formula-recap.md)

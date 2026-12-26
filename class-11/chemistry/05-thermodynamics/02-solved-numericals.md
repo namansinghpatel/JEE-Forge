@@ -6,7 +6,7 @@
 
 > **Convention:** chemistry signs, $\Delta U = q+w$ with $w = -P_{ext}\Delta V$. $R = 8.314$ J/(mol K), $1$ L atm $= 101.3$ J, $2.303RT = 5.71$ kJ/mol at $298$ K. Gases are ideal.
 
-Related: [Concepts](./01-concepts.md) · [Practice Range](./03-practice.md) · [Deep Dive](./04-deep-dive.md) · [Formula Sheet](./05-formula-recap.md)
+Related: [Concepts](./01-concepts.md) · [Practice Range](./03-practice.md) · [Deep Dive](./04-deep-dive.md) · [Formula Sheet](./05-formula-recap.md) · [🎓 IIT-JEE Zone](./06-iit-jee.md)
 
 ---
 
@@ -18,7 +18,9 @@ Related: [Concepts](./01-concepts.md) · [Practice Range](./03-practice.md) · [
 
 **🔴 Advanced** — [A1](#a1) One step, two steps, many steps · [A2](#a2) Round trip on a P–V diagram · [A3](#a3) Slow expansion without heat · [A4](#a4) Fast expansion without heat · [A5](#a5) Born–Haber cycle · [A6](#a6) Resonance energy of benzene · [A7](#a7) Freezing below zero · [A8](#a8) Slow expansion: what is true? · [A9](#a9) Matching: four processes · [A10](#a10) Reaction enthalpy when it is hot · [A11](#a11) Brown gas · [A12](#a12) Fuel for a climber · [A13](#a13) Same change, different surroundings · [A14](#a14) Water in a crystal · [A15](#a15) A straight line on the diagram
 
-**⭐ My own** — [JEE Questions by Me](#jee-questions-by-me)
+**🎓 Real exam questions** — [IIT-JEE Zone: JEE Main and JEE Advanced](./06-iit-jee.md)
+
+**⭐ My own** — [JEE Questions by Me](./06-iit-jee.md#jee-questions-by-me)
 
 ---
 
@@ -1089,32 +1091,4 @@ Related: [Concepts](./01-concepts.md) · [Practice Range](./03-practice.md) · [
 
 ---
 
-<a id="jee-questions-by-me"></a>
-## ⭐ JEE Questions by Me
-
-> **How to use this section.** Paste your own problems here (from coaching sheets, PYQs, test
-> series). I'll add a full **🧭 Strategy + step-by-step solution** in the same style, and tag each
-> with its difficulty and sub-topic (first-law / enthalpy / Hess / entropy / Gibbs / work).
-
-> [!NOTE]
-> _No questions added yet._ Drop a problem in `notes/my-pages/` (photo) or paste the text, and it will
-> be solved and logged here with the date.
-
-<!--
-TEMPLATE for each entry — copy below when adding one:
-
-### Q1 · <short title> · <🟢/🟡/🔴> · <firstlaw/enthalpy/hess/entropy/gibbs/work>
-> ❓ **Question.** <your question text, added YYYY-MM-DD>
-
-> [!TIP]
-> 🧭 **Strategy.** <how to approach>
-
-**Steps.**
-1. ...
-
-**✅ Answer.** <boxed result>
--->
-
----
-
-**Next:** [Practice Range →](./03-practice.md) · [Formula Sheet →](./05-formula-recap.md)
+**Next:** [Practice Range →](./03-practice.md) · [IIT-JEE Zone →](./06-iit-jee.md) · [Formula Sheet →](./05-formula-recap.md)

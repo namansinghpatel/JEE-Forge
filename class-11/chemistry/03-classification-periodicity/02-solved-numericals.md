@@ -6,7 +6,7 @@
 
 > **Convention:** enthalpies in kJ/mol, radii in pm. "More negative" electron gain enthalpy means **more energy given out**. Orders follow measured values.
 
-Related: [Concepts](./01-concepts.md) · [Practice Range](./03-practice.md) · [Deep Dive](./04-deep-dive.md) · [Formula Sheet](./05-formula-recap.md)
+Related: [Concepts](./01-concepts.md) · [Practice Range](./03-practice.md) · [Deep Dive](./04-deep-dive.md) · [Formula Sheet](./05-formula-recap.md) · [🎓 IIT-JEE Zone](./06-iit-jee.md)
 
 ---
 
@@ -18,7 +18,9 @@ Related: [Concepts](./01-concepts.md) · [Practice Range](./03-practice.md) · [
 
 **🔴 Advanced** — [A1](#a1) Reading X-rays · [A2](#a2) Half ionised · [A3](#a3) Steps of a staircase · [A4](#a4) If an orbital could hold three · [A5](#a5) Twins in the table · [A6](#a6) Four statements · [A7](#a7) Matching: configuration and character · [A8](#a8) Group 13 zigzag · [A9](#a9) Electronegativity from size and charge · [A10](#a10) Why oxides exist · [A11](#a11) Acid or base? · [A12](#a12) Ionisation enthalpy from Slater · [A13](#a13) Two neighbours in a group · [A14](#a14) Pauling's ionic radii · [A15](#a15) Oxidation state $+1$ or $+3$?
 
-**⭐ My own** — [JEE Questions by Me](#jee-questions-by-me)
+**🎓 Real exam questions** — [IIT-JEE Zone: JEE Main and JEE Advanced](./06-iit-jee.md)
+
+**⭐ My own** — [JEE Questions by Me](./06-iit-jee.md#jee-questions-by-me)
 
 ---
 
@@ -1061,32 +1063,4 @@ Related: [Concepts](./01-concepts.md) · [Practice Range](./03-practice.md) · [
 
 ---
 
-<a id="jee-questions-by-me"></a>
-## ⭐ JEE Questions by Me
-
-> **How to use this section.** Paste your own problems here (from coaching sheets, PYQs, test
-> series). I'll add a full **🧭 Strategy + step-by-step solution** in the same style, and tag each
-> with its difficulty and sub-topic (blocks / radius / IE / electron gain / electronegativity / Zeff).
-
-> [!NOTE]
-> _No questions added yet._ Drop a problem in `notes/my-pages/` (photo) or paste the text, and it will
-> be solved and logged here with the date.
-
-<!--
-TEMPLATE for each entry — copy below when adding one:
-
-### Q1 · <short title> · <🟢/🟡/🔴> · <blocks/radius/IE/eg/EN/zeff>
-> ❓ **Question.** <your question text, added YYYY-MM-DD>
-
-> [!TIP]
-> 🧭 **Strategy.** <how to approach>
-
-**Steps.**
-1. ...
-
-**✅ Answer.** <result>
--->
-
----
-
-**Next:** [Practice Range →](./03-practice.md) · [Formula Sheet →](./05-formula-recap.md)
+**Next:** [Practice Range →](./03-practice.md) · [IIT-JEE Zone →](./06-iit-jee.md) · [Formula Sheet →](./05-formula-recap.md)

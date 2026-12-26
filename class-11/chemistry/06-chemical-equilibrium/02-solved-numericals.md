@@ -6,7 +6,7 @@
 
 > **Convention:** $R = 0.0821$ L atm/(mol K) $= 0.0831$ L bar/(mol K) $= 8.314$ J/(mol K). Gases are ideal. $K$ is given with its usual exam unit.
 
-Related: [Concepts](./01-concepts.md) · [Practice Range](./03-practice.md) · [Deep Dive](./04-deep-dive.md) · [Formula Sheet](./05-formula-recap.md)
+Related: [Concepts](./01-concepts.md) · [Practice Range](./03-practice.md) · [Deep Dive](./04-deep-dive.md) · [Formula Sheet](./05-formula-recap.md) · [🎓 IIT-JEE Zone](./06-iit-jee.md)
 
 ---
 
@@ -18,7 +18,9 @@ Related: [Concepts](./01-concepts.md) · [Practice Range](./03-practice.md) · [
 
 **🔴 Advanced** — [A1](#a1) Doubling the volume · [A2](#a2) More product is added · [A3](#a3) Two solids, one common gas · [A4](#a4) Ammonium carbamate · [A5](#a5) Two steps, one oxygen · [A6](#a6) When does blue vitriol lose water? · [A7](#a7) Which way at these pressures? · [A8](#a8) More ammonia · [A9](#a9) Matching: ratio of the constants · [A10](#a10) Adding a reactant, going backward? · [A11](#a11) Density gives the constant · [A12](#a12) Ammonia at low yield · [A13](#a13) Constant and temperature on a line · [A14](#a14) A constant from two others · [A15](#a15) Lower pressure, more breaking
 
-**⭐ My own** — [JEE Questions by Me](#jee-questions-by-me)
+**🎓 Real exam questions** — [IIT-JEE Zone: JEE Main and JEE Advanced](./06-iit-jee.md)
+
+**⭐ My own** — [JEE Questions by Me](./06-iit-jee.md#jee-questions-by-me)
 
 ---
 
@@ -1073,33 +1075,4 @@ Related: [Concepts](./01-concepts.md) · [Practice Range](./03-practice.md) · [
 
 ---
 
-<a id="jee-questions-by-me"></a>
-## ⭐ JEE Questions by Me
-
-> **How to use this section.** Paste your own problems here (from coaching sheets, PYQs,
-> test series). I'll add a full **🧭 Strategy + step-by-step solution** in the same style as
-> above, and tag each with its difficulty. This keeps your personal problem bank and its
-> worked solutions in one place.
-
-> [!NOTE]
-> _No questions added yet._ Drop a problem in `notes/my-pages/` (photo) or paste the text, and it
-> will be solved and logged here with the date.
-
-<!--
-TEMPLATE for each entry — copy below when adding one:
-
-### Q1 · <short title> · <🟢/🟡/🔴>
-> ❓ **Question.** <your question text, added YYYY-MM-DD>
-
-> [!TIP]
-> 🧭 **Strategy.** <how to approach>
-
-**Steps.**
-1. ...
-
-**✅ Answer.** <boxed result>
--->
-
----
-
-**Next:** [Practice Range →](./03-practice.md) · [Formula Sheet →](./05-formula-recap.md)
+**Next:** [Practice Range →](./03-practice.md) · [IIT-JEE Zone →](./06-iit-jee.md) · [Formula Sheet →](./05-formula-recap.md)

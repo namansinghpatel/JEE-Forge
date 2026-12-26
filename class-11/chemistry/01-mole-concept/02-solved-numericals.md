@@ -6,7 +6,7 @@
 
 > **Convention:** STP means $0$ °C and $1$ atm, so $22.4$ L for one mole of gas. Atomic masses: H $1$, C $12$, N $14$, O $16$, Na $23$, Al $27$, S $32$, Cl $35.5$, Ca $40$. Others are given in the question.
 
-Related: [Concepts](./01-concepts.md) · [Practice Range](./03-practice.md) · [Deep Dive](./04-deep-dive.md) · [Formula Sheet](./05-formula-recap.md)
+Related: [Concepts](./01-concepts.md) · [Practice Range](./03-practice.md) · [Deep Dive](./04-deep-dive.md) · [Formula Sheet](./05-formula-recap.md) · [🎓 IIT-JEE Zone](./06-iit-jee.md)
 
 ---
 
@@ -18,7 +18,9 @@ Related: [Concepts](./01-concepts.md) · [Practice Range](./03-practice.md) · [
 
 **🔴 Advanced** — [A1](#a1) Burning a gas in a tube · [A2](#a2) From ore to acid · [A3](#a3) Skipping five reactions · [A4](#a4) Back titration · [A5](#a5) Oleum · [A6](#a6) Volume strength of hydrogen peroxide · [A7](#a7) Statements about methane · [A8](#a8) Matching: numbers of atoms · [A9](#a9) Composition of an alloy · [A10](#a10) Heating washing and baking soda · [A11](#a11) Not enough oxygen · [A12](#a12) One solution, four statements · [A13](#a13) Purity of iron wire · [A14](#a14) Measuring Avogadro's number · [A15](#a15) Carbon dioxide in alkali
 
-**⭐ My own** — [JEE Questions by Me](#jee-questions-by-me)
+**🎓 Real exam questions** — [IIT-JEE Zone: JEE Main and JEE Advanced](./06-iit-jee.md)
+
+**⭐ My own** — [JEE Questions by Me](./06-iit-jee.md#jee-questions-by-me)
 
 ---
 
@@ -1117,18 +1119,4 @@ Related: [Concepts](./01-concepts.md) · [Practice Range](./03-practice.md) · [
 
 ---
 
-<a id="jee-questions-by-me"></a>
-## ⭐ JEE Questions by Me
-
-> **Your personal log.** Paste a tough/interesting mole-concept or stoichiometry question
-> from practice and say *"add this to JEE Questions by Me in Mole Concept."* I'll number
-> them **MY-1, MY-2, …** with a full plain-English 🧭 Strategy → Steps → ✅ Answer solution,
-> and tag the source/year if you tell me.
-
-<!-- New solved questions will be appended below this line. Keep this comment. -->
-
-*(No entries yet — add your first one!)*
-
----
-
-**Next:** [Practice Range →](./03-practice.md)
+**Next:** [Practice Range →](./03-practice.md) · [IIT-JEE Zone →](./06-iit-jee.md)
