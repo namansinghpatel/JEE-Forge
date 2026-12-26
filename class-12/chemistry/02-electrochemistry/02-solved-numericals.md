@@ -6,7 +6,7 @@
 
 > **Convention:** All electrode potentials are **reduction** potentials. $25$ °C unless another temperature is given: $\frac{2.303RT}F=0.0591$ V (often $0.06$). $F=96500\ \mathrm{C\thinspace mol^{-1}}$. $\log2=0.30$, $\log3=0.48$. $\kappa$ in $\mathrm{S\thinspace cm^{-1}}$, $\Lambda_m$ in $\mathrm{S\thinspace cm^2\thinspace mol^{-1}}$.
 
-Related: [Concepts](./01-concepts.md) · [Practice Range](./03-practice.md) · [Deep Dive](./04-deep-dive.md) · [Formula Sheet](./05-formula-recap.md)
+Related: [Concepts](./01-concepts.md) · [Practice Range](./03-practice.md) · [Deep Dive](./04-deep-dive.md) · [Formula Sheet](./05-formula-recap.md) · [🎓 IIT-JEE Zone](./06-iit-jee.md)
 
 ---
 
@@ -18,7 +18,9 @@ Related: [Concepts](./01-concepts.md) · [Practice Range](./03-practice.md) · [
 
 **🔴 Advanced** — [A1](#a1) A cell with four partners · [A2](#a2) Two acids against each other · [A3](#a3) Which are true? · [A4](#a4) Kohlrausch with calcium · [A5](#a5) Alloy on the cathode · [A6](#a6) Equation written differently · [A7](#a7) Matching: products · [A8](#a8) Mixing two solutions · [A9](#a9) Weak acid at two dilutions · [A10](#a10) Rust · [A11](#a11) Silver complex · [A12](#a12) Manganese steps · [A13](#a13) Cell and temperature · [A14](#a14) Conductivity curve · [A15](#a15) Breathing on the space station
 
-**⭐ My own** — [JEE Questions by Me](#jee-questions-by-me)
+**🎓 Real exam questions** — [IIT-JEE Zone: JEE Main and JEE Advanced](./06-iit-jee.md)
+
+**⭐ My own** — [JEE Questions by Me](./06-iit-jee.md#jee-questions-by-me)
 
 ---
 
@@ -1014,32 +1016,4 @@ Related: [Concepts](./01-concepts.md) · [Practice Range](./03-practice.md) · [
 
 ---
 
-<a id="jee-questions-by-me"></a>
-## ⭐ JEE Questions by Me
-
-> **How to use this section.** Paste your own problems here (from coaching sheets, PYQs, test
-> series). I'll add a full **🧭 Strategy + step-by-step solution** in the same style, and tag each
-> with its difficulty and sub-topic.
-
-> [!NOTE]
-> _No questions added yet._ Drop a problem in `notes/my-pages/` (photo) or paste the text, and it will
-> be solved and logged here with the date.
-
-<!--
-TEMPLATE for each entry — copy below when adding one:
-
-### Q1 · <short title> · <🟢/🟡/🔴> · <sub-topic>
-> ❓ **Question.** <your question text, added YYYY-MM-DD>
-
-> [!TIP]
-> 🧭 **Strategy.** <how to approach>
-
-**Steps.**
-1. ...
-
-**✅ Answer.** <boxed result>
--->
-
----
-
-**Next:** [Practice Range →](./03-practice.md) · [Formula Sheet →](./05-formula-recap.md)
+**Next:** [Practice Range →](./03-practice.md) · [IIT-JEE Zone →](./06-iit-jee.md) · [Formula Sheet →](./05-formula-recap.md)

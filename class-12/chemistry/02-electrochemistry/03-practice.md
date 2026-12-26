@@ -6,7 +6,7 @@
 
 > **Convention:** All electrode potentials are **reduction** potentials. $25$ °C unless another temperature is given: $\frac{2.303RT}F=0.0591$ V (often $0.06$). $F=96500\ \mathrm{C\thinspace mol^{-1}}$. $\log2=0.30$, $\log3=0.48$. $\kappa$ in $\mathrm{S\thinspace cm^{-1}}$, $\Lambda_m$ in $\mathrm{S\thinspace cm^2\thinspace mol^{-1}}$.
 
-Related: [Concepts](./01-concepts.md) · [Solved Numericals](./02-solved-numericals.md) · [Formula Sheet](./05-formula-recap.md)
+Related: [Concepts](./01-concepts.md) · [Solved Numericals](./02-solved-numericals.md) · [Formula Sheet](./05-formula-recap.md) · [🎓 IIT-JEE Zone](./06-iit-jee.md)
 
 ---
 
@@ -1119,9 +1119,9 @@ Salt is formed; later $\mathrm{OH^-}$ is left.
 | | | | | |
 
 > [!TIP]
-> Any problem you got wrong, copy into **[⭐ JEE Questions by Me](./02-solved-numericals.md#-jee-questions-by-me)**
+> Any problem you got wrong, copy into **[⭐ JEE Questions by Me](./06-iit-jee.md#jee-questions-by-me)**
 > and I'll write out the full strategy + solution so you master that exact type.
 
 ---
 
-**Next:** [Deep Dive →](./04-deep-dive.md) · [Formula Sheet →](./05-formula-recap.md)
+**Next:** [Deep Dive →](./04-deep-dive.md) · [IIT-JEE Zone →](./06-iit-jee.md) · [Formula Sheet →](./05-formula-recap.md)
