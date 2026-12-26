@@ -6,7 +6,7 @@
 
 > **Convention:** $G=6.67\times10^{-11}$ N m²/kg², $g=9.8$ m/s², radius of the Earth $R=6400$ km. Potential energy is zero at infinity. The Earth is a uniform sphere unless stated.
 
-Related: [Concepts](./01-concepts.md) · [Practice Range](./03-practice.md) · [Deep Dive](./04-deep-dive.md) · [Formula Sheet](./05-formula-recap.md)
+Related: [Concepts](./01-concepts.md) · [Practice Range](./03-practice.md) · [Deep Dive](./04-deep-dive.md) · [Formula Sheet](./05-formula-recap.md) · [🎓 IIT-JEE Zone](./06-iit-jee.md)
 
 ---
 
@@ -18,7 +18,9 @@ Related: [Concepts](./01-concepts.md) · [Practice Range](./03-practice.md) · [
 
 **🔴 Advanced** — [A1](#a1) Elliptical orbit · [A2](#a2) Double star · [A3](#a3) Tunnel beside the centre · [A4](#a4) Launched at an angle · [A5](#a5) Satellite in thin air · [A6](#a6) Matching: powers of r · [A7](#a7) Two bodies fall together · [A8](#a8) Sphere inside a shell · [A9](#a9) On the axis of a ring · [A10](#a10) From planet to planet · [A11](#a11) Change between two orbits · [A12](#a12) A strange planet · [A13](#a13) Stars that move too fast · [A14](#a14) Two satellites meet · [A15](#a15) If the Earth stood still
 
-**⭐ My own** — [JEE Questions by Me](#jee-questions-by-me)
+**🎓 Real exam questions** — [IIT-JEE Zone: JEE Main and JEE Advanced](./06-iit-jee.md)
+
+**⭐ My own** — [JEE Questions by Me](./06-iit-jee.md#jee-questions-by-me)
 
 ---
 
@@ -1053,32 +1055,4 @@ Related: [Concepts](./01-concepts.md) · [Practice Range](./03-practice.md) · [
 
 ---
 
-<a id="jee-questions-by-me"></a>
-## ⭐ JEE Questions by Me
-
-> **How to use this section.** Paste your own problems here (from coaching sheets, PYQs, test
-> series). I'll add a full **🧭 Strategy + step-by-step solution** in the same style, and tag each
-> with its difficulty and sub-topic.
-
-> [!NOTE]
-> _No questions added yet._ Drop a problem in `notes/my-pages/` (photo) or paste the text, and it will
-> be solved and logged here with the date.
-
-<!--
-TEMPLATE for each entry — copy below when adding one:
-
-### Q1 · <short title> · <🟢/🟡/🔴> · <sub-topic>
-> ❓ **Question.** <your question text, added YYYY-MM-DD>
-
-> [!TIP]
-> 🧭 **Strategy.** <how to approach>
-
-**Steps.**
-1. ...
-
-**✅ Answer.** <boxed result>
--->
-
----
-
-**Next:** [Practice Range →](./03-practice.md) · [Formula Sheet →](./05-formula-recap.md)
+**Next:** [Practice Range →](./03-practice.md) · [IIT-JEE Zone →](./06-iit-jee.md) · [Formula Sheet →](./05-formula-recap.md)

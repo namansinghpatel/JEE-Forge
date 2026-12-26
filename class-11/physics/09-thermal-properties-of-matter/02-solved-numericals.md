@@ -6,7 +6,7 @@
 
 > **Convention:** water $c=4200$, ice $2100$ J/(kg K), melting $L_f=3.36\times10^5$ J/kg, boiling $L_v=2.26\times10^6$ J/kg, $\sigma=5.67\times10^{-8}$ W/(m² K⁴), Wien $b=2.9\times10^{-3}$ m K. $T$ in kelvin. No heat is lost unless stated.
 
-Related: [Concepts](./01-concepts.md) · [Practice Range](./03-practice.md) · [Deep Dive](./04-deep-dive.md) · [Formula Sheet](./05-formula-recap.md)
+Related: [Concepts](./01-concepts.md) · [Practice Range](./03-practice.md) · [Deep Dive](./04-deep-dive.md) · [Formula Sheet](./05-formula-recap.md) · [🎓 IIT-JEE Zone](./06-iit-jee.md)
 
 ---
 
@@ -18,7 +18,9 @@ Related: [Concepts](./01-concepts.md) · [Practice Range](./03-practice.md) · [
 
 **🔴 Advanced** — [A1](#a1) Ice on a pond · [A2](#a2) Heat through a hollow ball · [A3](#a3) Pipe with insulation · [A4](#a4) Tapered rod · [A5](#a5) Solid and hollow ball · [A6](#a6) Matching: powers · [A7](#a7) Two columns · [A8](#a8) Flowing water · [A9](#a9) Very cold solid · [A10](#a10) Temperature of the Earth · [A11](#a11) Heat shield · [A12](#a12) Ball in space · [A13](#a13) Cube of rods · [A14](#a14) Flame under a rod · [A15](#a15) How hot is the Sun?
 
-**⭐ My own** — [JEE Questions by Me](#jee-questions-by-me)
+**🎓 Real exam questions** — [IIT-JEE Zone: JEE Main and JEE Advanced](./06-iit-jee.md)
+
+**⭐ My own** — [JEE Questions by Me](./06-iit-jee.md#jee-questions-by-me)
 
 ---
 
@@ -1033,32 +1035,4 @@ Related: [Concepts](./01-concepts.md) · [Practice Range](./03-practice.md) · [
 
 ---
 
-<a id="jee-questions-by-me"></a>
-## ⭐ JEE Questions by Me
-
-> **How to use this section.** Paste your own problems here (from coaching sheets, PYQs, test
-> series). I'll add a full **🧭 Strategy + step-by-step solution** in the same style, and tag each
-> with its difficulty and sub-topic.
-
-> [!NOTE]
-> _No questions added yet._ Drop a problem in `notes/my-pages/` (photo) or paste the text, and it will
-> be solved and logged here with the date.
-
-<!--
-TEMPLATE for each entry — copy below when adding one:
-
-### Q1 · <short title> · <🟢/🟡/🔴> · <sub-topic>
-> ❓ **Question.** <your question text, added YYYY-MM-DD>
-
-> [!TIP]
-> 🧭 **Strategy.** <how to approach>
-
-**Steps.**
-1. ...
-
-**✅ Answer.** <boxed result>
--->
-
----
-
-**Next:** [Practice Range →](./03-practice.md) · [Formula Sheet →](./05-formula-recap.md)
+**Next:** [Practice Range →](./03-practice.md) · [IIT-JEE Zone →](./06-iit-jee.md) · [Formula Sheet →](./05-formula-recap.md)

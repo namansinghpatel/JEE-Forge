@@ -16,6 +16,8 @@ Related: [Concepts](./01-concepts.md) · [Solved Numericals](./02-solved-numeric
 
 **🟥 JEE Advanced** — [JA1](#ja1) Two gases, one vessel · [JA2](#ja2) What more freedom does · [JA3](#ja3) Hydrogen with helium · [JA4](#ja4) Listening to one atom · [JA5](#ja5) Piston held by a spring · [JA6](#ja6) Squeeze a mixture · [JA7](#ja7) The falling partition · [JA8](#ja8) Gas pushes a spring · [JA9](#ja9) One container, two stories · [JA10](#ja10) Heat leaks through the wall
 
+**⭐ My own** — [JEE Questions by Me](#jee-questions-by-me)
+
 ---
 
 ## 🔎 Main or Advanced?
@@ -1685,6 +1687,15 @@ $$d(\Delta T)=-\Big(\underbrace{\tfrac23}_{\text{hot gas cools}}+\underbrace{\tf
 - **Official papers:** JEE Advanced: [jeeadv.ac.in](https://jeeadv.ac.in) (Archive). For example [2020 Paper 2](https://jeeadv.ac.in/past_qps/2020_2_English.pdf) has JA7 as Q 6. JEE Main: [jeemain.nta.nic.in](https://jeemain.nta.nic.in).
 - **How they were checked:** year and paper of every question were compared with published question collections. Each question was solved here and then compared with the answer published there; they agree (for JA9 part (i) we have only our own calculation). JA5 and JA10 were also compared with the official JEE Advanced keys of 2025 and 2026: correct. JA7 has a remark, see its solution.
 - **JM2 and JA4** are from the old IIT-JEE. Until 2012 the IITs had their own exam, the IIT-JEE. JEE Main and JEE Advanced came in 2013. JM2 has the level of today's Main, so it stands there.
+
+---
+
+<a id="jee-questions-by-me"></a>
+## ⭐ JEE Questions by Me
+
+> Three questions that were first asked here now stand above in colour: mean free path → [JM1](#jm1) · two pistons → [JM2](#jm2) · piston with a spring → [JA5](#ja5).
+
+> **How to use this section.** Paste your own new problems here (coaching sheets, test series). They get a full solution and, if the exam year is known, a place in the Zone.
 
 ---
 

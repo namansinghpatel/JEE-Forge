@@ -6,7 +6,7 @@
 
 > **Convention:** $g = 10\ \mathrm{m/s^2}$. Strings are light and do not slip. Bodies are uniform unless stated.
 
-Related: [Concepts](./01-concepts.md) · [Practice Range](./03-practice.md) · [Deep Dive](./04-deep-dive.md) · [Formula Sheet](./05-formula-recap.md)
+Related: [Concepts](./01-concepts.md) · [Practice Range](./03-practice.md) · [Deep Dive](./04-deep-dive.md) · [Formula Sheet](./05-formula-recap.md) · [🎓 IIT-JEE Zone](./06-iit-jee.md)
 
 ---
 
@@ -18,7 +18,9 @@ Related: [Concepts](./01-concepts.md) · [Practice Range](./03-practice.md) · [
 
 **🔴 Advanced** — [A1](#a1) Hinged rod: force at the hinge · [A2](#a2) Particle sticks to a free rod · [A3](#a3) Pulling a spool · [A4](#a4) Ball with backspin · [A5](#a5) Clay on a hanging rod · [A6](#a6) The sweet spot · [A7](#a7) Sphere on a loop · [A8](#a8) Cylinder pulled by a falling block · [A9](#a9) Slide or topple? · [A10](#a10) Points on a rolling disc · [A11](#a11) What is conserved? · [A12](#a12) Matching: the race · [A13](#a13) Moment of inertia with a hole · [A14](#a14) Ladder that loses the wall · [A15](#a15) Two discs rub at their rims
 
-**⭐ My own** — [JEE Questions by Me](#jee-questions-by-me)
+**🎓 Real exam questions** — [IIT-JEE Zone: JEE Main and JEE Advanced](./06-iit-jee.md)
+
+**⭐ My own** — [JEE Questions by Me](./06-iit-jee.md#jee-questions-by-me)
 
 ---
 
@@ -1115,22 +1117,4 @@ Related: [Concepts](./01-concepts.md) · [Practice Range](./03-practice.md) · [
 
 ---
 
-<a id="jee-questions-by-me"></a>
-## ⭐ JEE Questions by Me
-
-> **Your personal log.** Whenever you hit a tough or interesting rotational-motion
-> question during practice — a PYQ, a coaching-sheet problem, a doubt from a mock —
-> drop it here (or just paste it to Claude) and I'll add it below with a full,
-> plain-English, step-by-step solution in the same style as above.
->
-> **How to add one:** paste the question and say *"add this to JEE Questions by Me
-> in Rotational Motion."* I'll number it **MY-1, MY-2, …**, keep the 🧭 Strategy →
-> Steps → ✅ Answer format, and tag the source/year if you tell me.
-
-<!-- New solved questions will be appended below this line. Keep this comment. -->
-
-*(No entries yet — add your first one!)*
-
----
-
-**Next:** [Practice Range →](./03-practice.md)
+**Next:** [Practice Range →](./03-practice.md) · [IIT-JEE Zone →](./06-iit-jee.md)

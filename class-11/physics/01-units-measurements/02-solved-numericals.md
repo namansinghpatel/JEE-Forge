@@ -6,7 +6,7 @@
 
 > **Convention:** errors are the greatest possible errors. Dimensions use M, L, T, A (current) and K (temperature).
 
-Related: [Concepts](./01-concepts.md) · [Practice Range](./03-practice.md) · [Deep Dive](./04-deep-dive.md) · [Formula Sheet](./05-formula-recap.md)
+Related: [Concepts](./01-concepts.md) · [Practice Range](./03-practice.md) · [Deep Dive](./04-deep-dive.md) · [Formula Sheet](./05-formula-recap.md) · [🎓 IIT-JEE Zone](./06-iit-jee.md)
 
 ---
 
@@ -18,7 +18,9 @@ Related: [Concepts](./01-concepts.md) · [Practice Range](./03-practice.md) · [
 
 **🔴 Advanced** — [A1](#a1) Resistances in parallel · [A2](#a2) Focal length · [A3](#a3) Units made from nature · [A4](#a4) Two unusual verniers · [A5](#a5) Surface area of a wire · [A6](#a6) The same quantity twice · [A7](#a7) Error inside an exponential · [A8](#a8) Kepler's law from dimensions · [A9](#a9) Radius of an explosion · [A10](#a10) Flow through a pipe · [A11](#a11) Which pairs match? · [A12](#a12) Matching: constants · [A13](#a13) A number hidden in nature · [A14](#a14) How many swings should I count? · [A15](#a15) Young's modulus of a wire
 
-**⭐ My own** — [JEE Questions by Me](#jee-questions-by-me)
+**🎓 Real exam questions** — [IIT-JEE Zone: JEE Main and JEE Advanced](./06-iit-jee.md)
+
+**⭐ My own** — [JEE Questions by Me](./06-iit-jee.md#jee-questions-by-me)
 
 ---
 
@@ -1125,32 +1127,4 @@ Related: [Concepts](./01-concepts.md) · [Practice Range](./03-practice.md) · [
 
 ---
 
-<a id="jee-questions-by-me"></a>
-## ⭐ JEE Questions by Me
-
-> **How to use this section.** Paste your own problems here (coaching sheets, PYQs, test series). I'll add a
-> full **🧭 Strategy + step-by-step solution** in this style and tag each with its difficulty and sub-topic
-> (dimensions / homogeneity / sig-fig / error-propagation / dimensional-method).
-
-> [!NOTE]
-> _No questions added yet._ Drop a problem in `notes/my-pages/` (photo) or paste the text, and it will be solved
-> and logged here with the date.
-
-<!--
-TEMPLATE for each entry:
-
-### Q1 · <short title> · <🟢/🟡/🔴> · <dimensions/homogeneity/sig-fig/error/method>
-> ❓ **Question.** <your question text, added YYYY-MM-DD>
-
-> [!TIP]
-> 🧭 **Strategy.** <how to approach>
-
-**Steps.**
-1. ...
-
-**✅ Answer.** <boxed result>
--->
-
----
-
-**Next:** [Practice Range →](./03-practice.md) · [Formula Sheet →](./05-formula-recap.md)
+**Next:** [Practice Range →](./03-practice.md) · [IIT-JEE Zone →](./06-iit-jee.md) · [Formula Sheet →](./05-formula-recap.md)
