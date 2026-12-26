@@ -6,7 +6,7 @@
 
 > **Convention:** $E_0,B_0$: peak values. $I$ in "intensity": mean power per area, in W/m². $i$: current. $n$ = refractive index. $\hat k$ in "direction of the wave" is called $\hat c$ here, so that nobody mixes it up with the z-axis.
 
-Related: [Concepts](./01-concepts.md) · [Practice Range](./03-practice.md) · [Deep Dive](./04-deep-dive.md) · [Formula Sheet](./05-formula-recap.md)
+Related: [Concepts](./01-concepts.md) · [Practice Range](./03-practice.md) · [Deep Dive](./04-deep-dive.md) · [Formula Sheet](./05-formula-recap.md) · [🎓 IIT-JEE Zone](./06-iit-jee.md)
 
 ---
 
@@ -18,7 +18,9 @@ Related: [Concepts](./01-concepts.md) · [Practice Range](./03-practice.md) · [
 
 **🔴 Advanced** — [A1](#a1) Floating dust · [A2](#a2) Electric and magnetic push · [A3](#a3) Half a mirror · [A4](#a4) Slanted mirror · [A5](#a5) Ball in the light · [A6](#a6) Solar sail · [A7](#a7) While it is charged · [A8](#a8) Slanted E · [A9](#a9) Speed of light in the kitchen · [A10](#a10) Weaker or stronger? · [A11](#a11) Match · [A12](#a12) Heat of a wire · [A13](#a13) Two antennas · [A14](#a14) A part of it · [A15](#a15) Radio photons
 
-**⭐ My own** — [JEE Questions by Me](#jee-questions-by-me)
+**🎓 Real exam questions** — [IIT-JEE Zone: JEE Main and JEE Advanced](./06-iit-jee.md)
+
+**⭐ My own** — [JEE Questions by Me](./06-iit-jee.md#jee-questions-by-me)
 
 ---
 
@@ -982,32 +984,4 @@ Related: [Concepts](./01-concepts.md) · [Practice Range](./03-practice.md) · [
 
 ---
 
-<a id="jee-questions-by-me"></a>
-## ⭐ JEE Questions by Me
-
-> **How to use this section.** Paste your own problems here (from coaching sheets, PYQs, test
-> series). I'll add a full **🧭 Strategy + step-by-step solution** in the same style, and tag each
-> with its difficulty and sub-topic.
-
-> [!NOTE]
-> _No questions added yet._ Drop a problem in `notes/my-pages/` (photo) or paste the text, and it will
-> be solved and logged here with the date.
-
-<!--
-TEMPLATE for each entry — copy below when adding one:
-
-### Q1 · <short title> · <🟢/🟡/🔴> · <sub-topic>
-> ❓ **Question.** <your question text, added YYYY-MM-DD>
-
-> [!TIP]
-> 🧭 **Strategy.** <how to approach>
-
-**Steps.**
-1. ...
-
-**✅ Answer.** <boxed result>
--->
-
----
-
-**Next:** [Practice Range →](./03-practice.md) · [Formula Sheet →](./05-formula-recap.md)
+**Next:** [Practice Range →](./03-practice.md) · [IIT-JEE Zone →](./06-iit-jee.md) · [Formula Sheet →](./05-formula-recap.md)

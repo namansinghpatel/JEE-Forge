@@ -6,7 +6,7 @@
 
 > **Convention:** $k=\dfrac1{4\pi\varepsilon_0}=9\times10^9$ N m²/C², $\varepsilon_0=8.85\times10^{-12}$ C²/(N m²), $e=1.6\times10^{-19}$ C, $g=10$ m/s². Charges are at rest and in vacuum (air) unless stated. $1$ μC $=10^{-6}$ C, $1$ nC $=10^{-9}$ C.
 
-Related: [Concepts](./01-concepts.md) · [Solved Numericals](./02-solved-numericals.md) · [Formula Sheet](./05-formula-recap.md)
+Related: [Concepts](./01-concepts.md) · [Solved Numericals](./02-solved-numericals.md) · [Formula Sheet](./05-formula-recap.md) · [🎓 IIT-JEE Zone](./06-iit-jee.md)
 
 ---
 
@@ -1119,9 +1119,9 @@ $qE=\frac43\pi r^3\rho g$.
 | | | | | |
 
 > [!TIP]
-> Any problem you got wrong, copy into **[⭐ JEE Questions by Me](./02-solved-numericals.md#-jee-questions-by-me)**
+> Any problem you got wrong, copy into **[⭐ JEE Questions by Me](./06-iit-jee.md#jee-questions-by-me)**
 > and I'll write out the full strategy + solution so you master that exact type.
 
 ---
 
-**Next:** [Deep Dive →](./04-deep-dive.md) · [Formula Sheet →](./05-formula-recap.md)
+**Next:** [Deep Dive →](./04-deep-dive.md) · [IIT-JEE Zone →](./06-iit-jee.md) · [Formula Sheet →](./05-formula-recap.md)

@@ -6,7 +6,7 @@
 
 > **Convention:** $\vec m$ magnetic moment, $q_m$ pole strength, $2l$ magnetic length, $\vec M$ magnetisation (moment per volume), $\vec H$ magnetic intensity, $\chi$ susceptibility, $\mu_r$ relative permeability. $\frac{\mu_0}{4\pi}=10^{-7}\ \mathrm{T\thinspace m/A}$. $I$ in a swinging problem is the moment of inertia. $1$ G $=10^{-4}$ T.
 
-Related: [Concepts](./01-concepts.md) · [Solved Numericals](./02-solved-numericals.md) · [Formula Sheet](./05-formula-recap.md)
+Related: [Concepts](./01-concepts.md) · [Solved Numericals](./02-solved-numericals.md) · [Formula Sheet](./05-formula-recap.md) · [🎓 IIT-JEE Zone](./06-iit-jee.md)
 
 ---
 
@@ -1119,9 +1119,9 @@ $\frac1T$, still weak.
 | | | | | |
 
 > [!TIP]
-> Any problem you got wrong, copy into **[⭐ JEE Questions by Me](./02-solved-numericals.md#-jee-questions-by-me)**
+> Any problem you got wrong, copy into **[⭐ JEE Questions by Me](./06-iit-jee.md#jee-questions-by-me)**
 > and I'll write out the full strategy + solution so you master that exact type.
 
 ---
 
-**Next:** [Deep Dive →](./04-deep-dive.md) · [Formula Sheet →](./05-formula-recap.md)
+**Next:** [Deep Dive →](./04-deep-dive.md) · [IIT-JEE Zone →](./06-iit-jee.md) · [Formula Sheet →](./05-formula-recap.md)

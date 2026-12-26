@@ -6,7 +6,7 @@
 
 > **Convention:** $\Delta$ = path difference, $\varphi$ = phase difference, $\beta$ = fringe width, $d$ = distance of the two slits, $a$ = width of **one** slit, $D$ = distance to the screen, $I_0$ = brightness of **one** slit alone.
 
-Related: [Concepts](./01-concepts.md) · [Practice Range](./03-practice.md) · [Deep Dive](./04-deep-dive.md) · [Formula Sheet](./05-formula-recap.md)
+Related: [Concepts](./01-concepts.md) · [Practice Range](./03-practice.md) · [Deep Dive](./04-deep-dive.md) · [Formula Sheet](./05-formula-recap.md) · [🎓 IIT-JEE Zone](./06-iit-jee.md)
 
 ---
 
@@ -18,7 +18,9 @@ Related: [Concepts](./01-concepts.md) · [Practice Range](./03-practice.md) · [
 
 **🔴 Advanced** — [A1](#a1) Plate and liquid · [A2](#a2) Slanted light · [A3](#a3) Soap film · [A4](#a4) No reflection · [A5](#a5) Round trip · [A6](#a6) Two plates · [A7](#a7) One slit narrower · [A8](#a8) Missing · [A9](#a9) Moving screen · [A10](#a10) Oil helps · [A11](#a11) Partly polarised · [A12](#a12) Three slits · [A13](#a13) Thickness of a hair · [A14](#a14) With a mirror · [A15](#a15) JEE Advanced type
 
-**⭐ My own** — [JEE Questions by Me](#jee-questions-by-me)
+**🎓 Real exam questions** — [IIT-JEE Zone: JEE Main and JEE Advanced](./06-iit-jee.md)
+
+**⭐ My own** — [JEE Questions by Me](./06-iit-jee.md#jee-questions-by-me)
 
 ---
 
@@ -978,32 +980,4 @@ Related: [Concepts](./01-concepts.md) · [Practice Range](./03-practice.md) · [
 
 ---
 
-<a id="jee-questions-by-me"></a>
-## ⭐ JEE Questions by Me
-
-> **How to use this section.** Paste your own problems here (from coaching sheets, PYQs, test
-> series). I'll add a full **🧭 Strategy + step-by-step solution** in the same style, and tag each
-> with its difficulty and sub-topic.
-
-> [!NOTE]
-> _No questions added yet._ Drop a problem in `notes/my-pages/` (photo) or paste the text, and it will
-> be solved and logged here with the date.
-
-<!--
-TEMPLATE for each entry — copy below when adding one:
-
-### Q1 · <short title> · <🟢/🟡/🔴> · <sub-topic>
-> ❓ **Question.** <your question text, added YYYY-MM-DD>
-
-> [!TIP]
-> 🧭 **Strategy.** <how to approach>
-
-**Steps.**
-1. ...
-
-**✅ Answer.** <boxed result>
--->
-
----
-
-**Next:** [Practice Range →](./03-practice.md) · [Formula Sheet →](./05-formula-recap.md)
+**Next:** [Practice Range →](./03-practice.md) · [IIT-JEE Zone →](./06-iit-jee.md) · [Formula Sheet →](./05-formula-recap.md)

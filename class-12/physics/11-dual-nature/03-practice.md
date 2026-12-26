@@ -6,7 +6,7 @@
 
 > **Convention:** $hc=1240\ \mathrm{eV\thinspace nm}$, $h=6.63\times10^{-34}\ \mathrm{J\thinspace s}=4.14\times10^{-15}\ \mathrm{eV\thinspace s}$, $\phi$ = work function, $K$ = kinetic energy, $V_0$ = stopping voltage, $m$ = electron mass $9.11\times10^{-31}$ kg.
 
-Related: [Concepts](./01-concepts.md) · [Solved Numericals](./02-solved-numericals.md) · [Formula Sheet](./05-formula-recap.md)
+Related: [Concepts](./01-concepts.md) · [Solved Numericals](./02-solved-numericals.md) · [Formula Sheet](./05-formula-recap.md) · [🎓 IIT-JEE Zone](./06-iit-jee.md)
 
 ---
 
@@ -1119,9 +1119,9 @@ Subtract.
 | | | | | |
 
 > [!TIP]
-> Any problem you got wrong, copy into **[⭐ JEE Questions by Me](./02-solved-numericals.md#-jee-questions-by-me)**
+> Any problem you got wrong, copy into **[⭐ JEE Questions by Me](./06-iit-jee.md#jee-questions-by-me)**
 > and I'll write out the full strategy + solution so you master that exact type.
 
 ---
 
-**Next:** [Deep Dive →](./04-deep-dive.md) · [Formula Sheet →](./05-formula-recap.md)
+**Next:** [Deep Dive →](./04-deep-dive.md) · [IIT-JEE Zone →](./06-iit-jee.md) · [Formula Sheet →](./05-formula-recap.md)

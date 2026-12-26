@@ -6,7 +6,7 @@
 
 > **Convention:** $\Phi$ flux through one turn, $\mathcal E$ induced emf, $L$ self-inductance, $M$ mutual inductance, $\tau=\frac LR$. $\otimes$ into the page. $\mu_0=4\pi\times10^{-7}$ T m/A. $g=10\ \mathrm{m/s^2}$ if not given. Coils are ideal unless a resistance is given.
 
-Related: [Concepts](./01-concepts.md) · [Solved Numericals](./02-solved-numericals.md) · [Formula Sheet](./05-formula-recap.md)
+Related: [Concepts](./01-concepts.md) · [Solved Numericals](./02-solved-numericals.md) · [Formula Sheet](./05-formula-recap.md) · [🎓 IIT-JEE Zone](./06-iit-jee.md)
 
 ---
 
@@ -1119,9 +1119,9 @@ $\frac{B^2}{2\mu_0}V$.
 | | | | | |
 
 > [!TIP]
-> Any problem you got wrong, copy into **[⭐ JEE Questions by Me](./02-solved-numericals.md#-jee-questions-by-me)**
+> Any problem you got wrong, copy into **[⭐ JEE Questions by Me](./06-iit-jee.md#jee-questions-by-me)**
 > and I'll write out the full strategy + solution so you master that exact type.
 
 ---
 
-**Next:** [Deep Dive →](./04-deep-dive.md) · [Formula Sheet →](./05-formula-recap.md)
+**Next:** [Deep Dive →](./04-deep-dive.md) · [IIT-JEE Zone →](./06-iit-jee.md) · [Formula Sheet →](./05-formula-recap.md)

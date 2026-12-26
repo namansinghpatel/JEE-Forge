@@ -6,7 +6,7 @@
 
 > **Convention:** wires without a given resistance have none. $\varepsilon$ or $E$ is the emf, $r$ the inner resistance of a cell. $e=1.6\times10^{-19}$ C, $\rho_{Cu}=1.7\times10^{-8}$ Ω m. Meters are ideal unless stated.
 
-Related: [Concepts](./01-concepts.md) · [Solved Numericals](./02-solved-numericals.md) · [Formula Sheet](./05-formula-recap.md)
+Related: [Concepts](./01-concepts.md) · [Solved Numericals](./02-solved-numericals.md) · [Formula Sheet](./05-formula-recap.md) · [🎓 IIT-JEE Zone](./06-iit-jee.md)
 
 ---
 
@@ -1119,9 +1119,9 @@ $P=VI$.
 | | | | | |
 
 > [!TIP]
-> Any problem you got wrong, copy into **[⭐ JEE Questions by Me](./02-solved-numericals.md#-jee-questions-by-me)**
+> Any problem you got wrong, copy into **[⭐ JEE Questions by Me](./06-iit-jee.md#jee-questions-by-me)**
 > and I'll write out the full strategy + solution so you master that exact type.
 
 ---
 
-**Next:** [Deep Dive →](./04-deep-dive.md) · [Formula Sheet →](./05-formula-recap.md)
+**Next:** [Deep Dive →](./04-deep-dive.md) · [IIT-JEE Zone →](./06-iit-jee.md) · [Formula Sheet →](./05-formula-recap.md)

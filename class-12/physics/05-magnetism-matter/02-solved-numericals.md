@@ -6,7 +6,7 @@
 
 > **Convention:** $\vec m$ magnetic moment, $q_m$ pole strength, $2l$ magnetic length, $\vec M$ magnetisation (moment per volume), $\vec H$ magnetic intensity, $\chi$ susceptibility, $\mu_r$ relative permeability. $\frac{\mu_0}{4\pi}=10^{-7}\ \mathrm{T\thinspace m/A}$. $I$ in a swinging problem is the moment of inertia. $1$ G $=10^{-4}$ T.
 
-Related: [Concepts](./01-concepts.md) · [Practice Range](./03-practice.md) · [Deep Dive](./04-deep-dive.md) · [Formula Sheet](./05-formula-recap.md)
+Related: [Concepts](./01-concepts.md) · [Practice Range](./03-practice.md) · [Deep Dive](./04-deep-dive.md) · [Formula Sheet](./05-formula-recap.md) · [🎓 IIT-JEE Zone](./06-iit-jee.md)
 
 ---
 
@@ -18,7 +18,9 @@ Related: [Concepts](./01-concepts.md) · [Practice Range](./03-practice.md) · [
 
 **🔴 Advanced** — [A1](#a1) Two magnets on a line · [A2](#a2) Axis and side at once · [A3](#a3) Field across the magnet · [A4](#a4) Sum and difference · [A5](#a5) Two wrong planes · [A6](#a6) Bent magnet · [A7](#a7) Rod and disc · [A8](#a8) Fastest moment · [A9](#a9) Balanced needle · [A10](#a10) True or not · [A11](#a11) Pulled aluminium · [A12](#a12) Floating water · [A13](#a13) How many point along? · [A14](#a14) Two cities · [A15](#a15) Which arrangement?
 
-**⭐ My own** — [JEE Questions by Me](#jee-questions-by-me)
+**🎓 Real exam questions** — [IIT-JEE Zone: JEE Main and JEE Advanced](./06-iit-jee.md)
+
+**⭐ My own** — [JEE Questions by Me](./06-iit-jee.md#jee-questions-by-me)
 
 ---
 
@@ -1006,32 +1008,4 @@ Related: [Concepts](./01-concepts.md) · [Practice Range](./03-practice.md) · [
 
 ---
 
-<a id="jee-questions-by-me"></a>
-## ⭐ JEE Questions by Me
-
-> **How to use this section.** Paste your own problems here (from coaching sheets, PYQs, test
-> series). I'll add a full **🧭 Strategy + step-by-step solution** in the same style, and tag each
-> with its difficulty and sub-topic.
-
-> [!NOTE]
-> _No questions added yet._ Drop a problem in `notes/my-pages/` (photo) or paste the text, and it will
-> be solved and logged here with the date.
-
-<!--
-TEMPLATE for each entry — copy below when adding one:
-
-### Q1 · <short title> · <🟢/🟡/🔴> · <sub-topic>
-> ❓ **Question.** <your question text, added YYYY-MM-DD>
-
-> [!TIP]
-> 🧭 **Strategy.** <how to approach>
-
-**Steps.**
-1. ...
-
-**✅ Answer.** <boxed result>
--->
-
----
-
-**Next:** [Practice Range →](./03-practice.md) · [Formula Sheet →](./05-formula-recap.md)
+**Next:** [Practice Range →](./03-practice.md) · [IIT-JEE Zone →](./06-iit-jee.md) · [Formula Sheet →](./05-formula-recap.md)

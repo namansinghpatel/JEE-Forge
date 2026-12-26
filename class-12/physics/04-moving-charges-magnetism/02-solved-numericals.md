@@ -6,7 +6,7 @@
 
 > **Convention:** $\odot$ out of the page, $\otimes$ into the page. $\frac{\mu_0}{4\pi}=10^{-7}\ \mathrm{T\thinspace m/A}$. $e=1.6\times10^{-19}$ C, $m_p=1.67\times10^{-27}$ kg, $m_e=9.1\times10^{-31}$ kg. $K$ = kinetic energy, $m$ = mass or magnetic moment (the unit tells which). Gravity is left out unless stated.
 
-Related: [Concepts](./01-concepts.md) · [Practice Range](./03-practice.md) · [Deep Dive](./04-deep-dive.md) · [Formula Sheet](./05-formula-recap.md)
+Related: [Concepts](./01-concepts.md) · [Practice Range](./03-practice.md) · [Deep Dive](./04-deep-dive.md) · [Formula Sheet](./05-formula-recap.md) · [🎓 IIT-JEE Zone](./06-iit-jee.md)
 
 ---
 
@@ -18,7 +18,9 @@ Related: [Concepts](./01-concepts.md) · [Practice Range](./03-practice.md) · [
 
 **🔴 Advanced** — [A1](#a1) Edge of a field · [A2](#a2) From rest in crossed fields · [A3](#a3) Spinning disc · [A4](#a4) Cavity · [A5](#a5) Two sheets · [A6](#a6) Twice as fast · [A7](#a7) Triangle · [A8](#a8) Swinging frame · [A9](#a9) Constant velocity · [A10](#a10) Two arcs · [A11](#a11) Spinning ball · [A12](#a12) Short solenoid · [A13](#a13) Electrons kept away · [A14](#a14) Rod across the field · [A15](#a15) Field that grows
 
-**⭐ My own** — [JEE Questions by Me](#jee-questions-by-me)
+**🎓 Real exam questions** — [IIT-JEE Zone: JEE Main and JEE Advanced](./06-iit-jee.md)
+
+**⭐ My own** — [JEE Questions by Me](./06-iit-jee.md#jee-questions-by-me)
 
 ---
 
@@ -988,32 +990,4 @@ Related: [Concepts](./01-concepts.md) · [Practice Range](./03-practice.md) · [
 
 ---
 
-<a id="jee-questions-by-me"></a>
-## ⭐ JEE Questions by Me
-
-> **How to use this section.** Paste your own problems here (from coaching sheets, PYQs, test
-> series). I'll add a full **🧭 Strategy + step-by-step solution** in the same style, and tag each
-> with its difficulty and sub-topic.
-
-> [!NOTE]
-> _No questions added yet._ Drop a problem in `notes/my-pages/` (photo) or paste the text, and it will
-> be solved and logged here with the date.
-
-<!--
-TEMPLATE for each entry — copy below when adding one:
-
-### Q1 · <short title> · <🟢/🟡/🔴> · <sub-topic>
-> ❓ **Question.** <your question text, added YYYY-MM-DD>
-
-> [!TIP]
-> 🧭 **Strategy.** <how to approach>
-
-**Steps.**
-1. ...
-
-**✅ Answer.** <boxed result>
--->
-
----
-
-**Next:** [Practice Range →](./03-practice.md) · [Formula Sheet →](./05-formula-recap.md)
+**Next:** [Practice Range →](./03-practice.md) · [IIT-JEE Zone →](./06-iit-jee.md) · [Formula Sheet →](./05-formula-recap.md)
