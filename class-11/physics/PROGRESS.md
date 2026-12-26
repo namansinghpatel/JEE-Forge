@@ -102,7 +102,7 @@ notes are linked from `notes/README.md` (Google Drive). Own handwritten pages go
 ### 11 — Kinetic Theory of Gases ✅ (reworked 2026-12-24, new standard)
 Same standard as Chapters 01 to 05. Concepts (13 sections: 8 core, from the gas laws to mixtures, + Advanced on the speed
 distribution, mean free path, pistons and joined vessels, leaks and real gases, with a **Go deeper** map) · **45 solved** (15/15/15)
-+ **[IIT-JEE Zone](./11-Kinetic-Theory-of-Gases/06-iit-jee.md)**: 20 questions really asked (10 JEE Main, 10 JEE Advanced, with year and paper; 3 moving pictures) · **45 practice** (15/15/15, hints + solutions) · deep dive (10 sections, including why the Moon has no air) ·
++ **[IIT-JEE Zone](./11-Kinetic-Theory-of-Gases/06-iit-jee.md)**: 20 questions really asked (10 JEE Main, 10 JEE Advanced, with year and paper; each with a strategy card (how to think), a solution with labelled equations and a postmortem; 3 moving pictures) · **45 practice** (15/15/15, hints + solutions) · deep dive (10 sections, including why the Moon has no air) ·
 one-page printable formula sheet. All shown as handwritten-style colour cards with a text version under each card, plus printable
 PDFs in `assets/`. Coaching notes are linked from `notes/README.md` (Google Drive), together with a list of **mistakes found in the
 coaching sheets**. Own handwritten pages go in `notes/my-pages/`.
