@@ -16,18 +16,12 @@ _No pages yet._ To add one: put the photo in `my-pages/`, named like `2026-12-24
 
 ## ⚠️ Mistakes found in the coaching sheets
 
-These sheets are useful, but please correct these points on your copy:
+**Chapter notes (PDF).** The first two pages of the PDF list all corrections. Read them first. Most important: $\Delta G^\circ=-RT\ln K$, not $\Delta G$.
+
+**Formula posters:**
 
 | Sheet | It says | Correct |
 |---|---|---|
-| Chapter PDF, page 17, box 2 | $\Delta H = \Delta H+\Delta n_gRT$ | $\Delta H = \Delta U+\Delta n_gRT$ |
-| Chapter PDF, pages 16 and 18 | $\Delta G = -RT\ln K$, and "$\Delta G = 0$, $K = 1$ (equilibrium)" | $\Delta G^\circ = -RT\ln K$. At equilibrium $\Delta G = 0$ for **every** $K$. $K = 1$ belongs to $\Delta G^\circ = 0$ |
-| Chapter PDF, page 16, examples | $\mathrm{2H_2+O_2\to2H_2O(l)}$ is spontaneous at all $T$ | $\Delta H<0$ and $\Delta S<0$: only **below** a certain temperature |
-| Chapter PDF, page 6, adiabatic work | $w = \dfrac{P_1V_1-P_2V_2}{\gamma-1}$ | with the signs of that page: $w = \dfrac{P_2V_2-P_1V_1}{\gamma-1}$ |
-| Chapter PDF, page 9, graph | the steep line is called "smaller slope (large $C$)" and the flat line "larger slope (small $C$)" | exchange the labels. Steep line = small $C$ |
-| Chapter PDF, page 13, methane | $\Delta H_f^\circ = -890.3$ kJ/mol | this is $\Delta_cH^\circ$ (combustion). $\Delta_fH^\circ$ is $-74.8$ |
-| Chapter PDF, page 17, box 8 | endothermic: $\Delta S>0$, $\Delta G<0$; exothermic: $\Delta S<0$, $\Delta G>0$ | there is no such rule. The signs are independent |
-| Chapter PDF, page 18, box 11 | $\Delta S>0$ for spontaneous processes | $\Delta S_{total}>0$. The system alone may have $\Delta S<0$ |
 | Formula poster 2, no. 5 | adiabatic work $\dfrac{P_2V_2-P_1V_1}{1-\gamma}$ | $\dfrac{P_2V_2-P_1V_1}{\gamma-1}$ for work done **on** the gas, as on the rest of the poster |
 | Formula poster 2, no. 8 | $\Delta H_{rxn}$ − (broken over formed) | $\Delta H_{rxn} = \sum(\text{broken})-\sum(\text{formed})$ |
 
@@ -42,5 +36,5 @@ Sign in with the Google account these files are shared with.
 
 | Folder | What is inside |
 |---|---|
-| **[Notes](https://drive.google.com/drive/folders/12_bqQlE9bvkrm-YZx7q4LN288tCxHSGy)** | chapter notes |
+| **[Notes](https://drive.google.com/drive/folders/12_bqQlE9bvkrm-YZx7q4LN288tCxHSGy)** | chapter notes (read the first two pages: corrections) |
 | **[Formulas](https://drive.google.com/drive/folders/1mfoIha5Yuo0SAfdF_1pgN5MBv13FqseD)** | formula posters (read the first page: corrections) |
