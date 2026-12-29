@@ -41,4 +41,4 @@ Sign in with the Google account these files are shared with.
 | Folder | What is inside |
 |---|---|
 | **[Notes](https://drive.google.com/drive/folders/1ccAkwkMBvc5unnk7Afq18ekBQ4a08bq-)** | chapter notes |
-| **[Formulas](https://drive.google.com/drive/folders/1oWe5nhe0LgdRdroP_KZHVhSA3Gb5YRkm)** | poster "Heat Transfer" |
+| **[Formulas](https://drive.google.com/drive/folders/1oWe5nhe0LgdRdroP_KZHVhSA3Gb5YRkm)** | formula poster "Heat Transfer" (read the first page: corrections) |

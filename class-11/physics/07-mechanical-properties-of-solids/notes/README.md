@@ -46,4 +46,4 @@ Sign in with the Google account these files are shared with.
 | Folder | What is inside |
 |---|---|
 | **[Notes](https://drive.google.com/drive/folders/1jTiHR7vl0mJewsrcOot7PiuMZ-fukURl)** | chapter notes |
-| **[Formulas](https://drive.google.com/drive/folders/1rf5oirU0KQ6fmaRMRO2GYM4WaP8_4cfh)** | poster "Elasticity" |
+| **[Formulas](https://drive.google.com/drive/folders/1rf5oirU0KQ6fmaRMRO2GYM4WaP8_4cfh)** | formula poster "Elasticity" (read the first page: corrections) |

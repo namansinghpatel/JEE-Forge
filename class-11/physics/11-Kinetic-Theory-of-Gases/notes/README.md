@@ -42,4 +42,4 @@ Sign in with the Google account these files are shared with.
 | Folder | What is inside |
 |---|---|
 | **[Notes](https://drive.google.com/drive/folders/1W-VlU9RrzUtVwQue1uZkdGKhiAsxngZa)** | chapter notes · Kinetic theory study notes (31 pages) |
-| **[Formulas](https://drive.google.com/drive/folders/1J_4ZyctPXLIRu0BuAVjfUj7GDppgqCb7)** | poster "Kinetic Theory of Gases" |
+| **[Formulas](https://drive.google.com/drive/folders/1J_4ZyctPXLIRu0BuAVjfUj7GDppgqCb7)** | formula poster "Kinetic Theory of Gases" (read the first page: corrections) |

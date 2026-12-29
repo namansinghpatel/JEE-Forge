@@ -35,4 +35,4 @@ Sign in with the Google account these files are shared with.
 | Folder | What is inside |
 |---|---|
 | **[Notes](https://drive.google.com/drive/folders/1vqRThTPlgBR4nHp3QC0N8LUG4Da-o2kk)** | chapter notes |
-| **[Formulas](https://drive.google.com/drive/folders/1_O7BaKU16831ZSaMljnVE0LffxrhaiAr)** | poster "Electromagnetic Waves" |
+| **[Formulas](https://drive.google.com/drive/folders/1_O7BaKU16831ZSaMljnVE0LffxrhaiAr)** | formula poster "Electromagnetic Waves" (read the first page: corrections) |

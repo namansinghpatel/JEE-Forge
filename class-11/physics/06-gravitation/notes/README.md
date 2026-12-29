@@ -44,4 +44,4 @@ Sign in with the Google account these files are shared with.
 | Folder | What is inside |
 |---|---|
 | **[Notes](https://drive.google.com/drive/folders/1qdwsw1tGEWfqGof5ERquOAhJ9WqZOQ9K)** | chapter notes · Escape velocity (21 pages) |
-| **[Formulas](https://drive.google.com/drive/folders/16esaMbzwTmHZx_bMGIfHQm_GHgAOR4hq)** | poster "Gravitation" |
+| **[Formulas](https://drive.google.com/drive/folders/16esaMbzwTmHZx_bMGIfHQm_GHgAOR4hq)** | formula poster "Gravitation" (read the first page: corrections) |

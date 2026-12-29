@@ -48,6 +48,6 @@ Sign in with the Google account these files are shared with.
 | Folder | What is inside |
 |---|---|
 | **[Notes](https://drive.google.com/drive/folders/1LYYMQG6C2_i9CCZ5MJM6JXSiImeUCb1S)** | chapter notes |
-| **[Formulas](https://drive.google.com/drive/folders/1xrWxtZNd33riQxwrnsPPzIvD2NO00EFx)** | poster "Magnetism and Matter" |
+| **[Formulas](https://drive.google.com/drive/folders/1xrWxtZNd33riQxwrnsPPzIvD2NO00EFx)** | formula poster "Magnetism and Matter" (read the first page: corrections) |
 
 Also useful: page 8 of `magnetic-field-theory` in the [Notes of Chapter 4](https://drive.google.com/drive/folders/1MMZYa7SaTySXUw2nDBQQAURw8s-Xf6Cr).

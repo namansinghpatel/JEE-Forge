@@ -46,4 +46,4 @@ Sign in with the Google account these files are shared with.
 | Folder | What is inside |
 |---|---|
 | **[Notes](https://drive.google.com/drive/folders/1JCDg-mLTMfpv7KNq_EuusoehOuHCMBAy)** | chapter notes · Simple harmonic motion (21 pages) |
-| **[Formulas](https://drive.google.com/drive/folders/1oa4_Qy25bb7yI0XgIpqUbiTTfDzYhYQr)** | poster "Simple Harmonic Motion" |
+| **[Formulas](https://drive.google.com/drive/folders/1oa4_Qy25bb7yI0XgIpqUbiTTfDzYhYQr)** | formula poster "Simple Harmonic Motion" (read the first page: corrections) |

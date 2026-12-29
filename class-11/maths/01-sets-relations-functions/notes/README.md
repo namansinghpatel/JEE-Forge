@@ -34,4 +34,4 @@ Sign in with the Google account these files are shared with.
 | Folder | What is inside |
 |---|---|
 | **[Notes](https://drive.google.com/drive/folders/1BrHS2mC1RyX3zKi8xF35K3nKYF3qGdSc)** | Set theory (20 pages) |
-| **[Formulas](https://drive.google.com/drive/folders/1Ut3vEHrHUWKpSwDGB09lt7StyesOTDu7)** | one-page formula sheet · poster "Graphs of Functions" |
+| **[Formulas](https://drive.google.com/drive/folders/1Ut3vEHrHUWKpSwDGB09lt7StyesOTDu7)** | one-page formula sheet · formula poster "Graphs of Functions" (read the first page: corrections) |

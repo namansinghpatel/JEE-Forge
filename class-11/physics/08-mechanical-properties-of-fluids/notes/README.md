@@ -33,7 +33,7 @@ _No pages yet._ To add one: put the photo in `my-pages/`, named like `2026-12-24
 
 **Missing in the notes, but important for JEE:** the equation of continuity, water from a hole, thin tubes in detail, Poiseuille's law, accelerated vessels. This chapter covers all of them.
 
-**Poster "Fluid Mechanics".** I found no wrong formula. Darcy's law (point 32) is not needed.
+**Poster "Fluid Mechanics".** The main formulas are right. Small corrections are on the first page of the formulas PDF. Darcy's law (point 32) is not needed.
 
 ---
 
@@ -44,4 +44,4 @@ Sign in with the Google account these files are shared with.
 | Folder | What is inside |
 |---|---|
 | **[Notes](https://drive.google.com/drive/folders/1bWO8w6NI_CKNufMGh0d3nYkLgTW8FIO-)** | chapter notes |
-| **[Formulas](https://drive.google.com/drive/folders/1xjeE6FNG7Rv36fxsWSTZ-NedQECvEYUC)** | poster "Fluid Mechanics" |
+| **[Formulas](https://drive.google.com/drive/folders/1xjeE6FNG7Rv36fxsWSTZ-NedQECvEYUC)** | formula poster "Fluid Mechanics" (read the first page: corrections) |

@@ -49,4 +49,4 @@ Sign in with the Google account these files are shared with.
 | Folder | What is inside |
 |---|---|
 | **[Notes](https://drive.google.com/drive/folders/16uI-AG840oGWW4otF-O_VXeUT6x5pZZe)** | chapter notes · Sound and waves (21 pages) |
-| **[Formulas](https://drive.google.com/drive/folders/1ujdlowqg0UO19bTnC0ZerfZN8HYTLzX3)** | poster "Waves" |
+| **[Formulas](https://drive.google.com/drive/folders/1ujdlowqg0UO19bTnC0ZerfZN8HYTLzX3)** | formula poster "Waves" (read the first page: corrections) |

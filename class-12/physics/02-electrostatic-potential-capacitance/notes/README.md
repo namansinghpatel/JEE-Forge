@@ -41,4 +41,4 @@ Sign in with the Google account these files are shared with.
 | Folder | What is inside |
 |---|---|
 | **[Notes](https://drive.google.com/drive/folders/1mmaLB6M9wzqioDSbyixxlVTLTtAAeiAu)** | chapter notes · Capacitors in circuits (21 pages) |
-| **[Formulas](https://drive.google.com/drive/folders/13RXzKsZFlG7P5P7hzoCSVBu0vPHveY70)** | poster "Capacitor" |
+| **[Formulas](https://drive.google.com/drive/folders/13RXzKsZFlG7P5P7hzoCSVBu0vPHveY70)** | formula poster "Capacitor" (read the first page: corrections) |
