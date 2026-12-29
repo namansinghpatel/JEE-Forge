@@ -16,19 +16,7 @@ _No pages yet._ To add one: put the photo in `my-pages/`, named like `2026-12-24
 
 ## ⚠️ Mistakes in the notes
 
-**Chapter notes (PDF).** Please correct:
-
-| Page | It shows | Correct |
-|---|---|---|
-| 6, example | forces of $+2$ μC and $-3$ μC on $+1$ μC between them are "opposite", take the difference | both forces point to the **same** side (towards $-3$ μC). Add them: $0.45+0.675=1.125$ N |
-| 11, points 3 and 4 | for $r\gg a$: $\dfrac{2p}{r^2}$ and $\dfrac p{r^2}$ | $\dfrac{2p}{r^3}$ and $\dfrac p{r^3}$ (the red boxes above are right) |
-| 13, box 4 | $\vec E$ is drawn at right angles to $\vec A$ in all three pictures | $0^\circ$: $\vec E$ along $\vec A$. $180^\circ$: $\vec E$ against $\vec A$. Only the middle picture ($90^\circ$) is right |
-| 7, lower diagram | some arrows at the charge $Q(-)$ point outwards | all arrows point **towards** a negative charge |
-| 5, box 4 | in a medium: $\dfrac1{4\pi\varepsilon_0}$ | $\dfrac1{4\pi\varepsilon}$ with $\varepsilon=K\varepsilon_0$ |
-| 3, induction | $+$ and $-$ are mixed on the ball | negative rod: $+$ gathers on the side near the rod. After earthing the ball is **positive** |
-| 12, picture | $2a$ is written at half of the dipole | $2a$ is the whole length, half of it is $a$ |
-
-**Page 17 has no answers.** They are: 1 c, 2 b, 3 b, 4 a, 5 a, 6 a, 7 c, 8 b, 9 a, 10 d.
+**Chapter notes (PDF).** The first two pages of the PDF list all corrections. Read them first. Most important: a positive charge between $+2$ μC and $-3$ μC is pushed to the **same** side by both, so add the forces; far from a dipole the field falls like $\dfrac1{r^3}$. The PDF also has the answers to the questions.
 
 **Poster "Electric Charges".** Box 5 shows two positive charges with the forces pointing **towards each other**. They must point away from each other, as the text below it says.
 
@@ -44,5 +32,5 @@ Sign in with the Google account these files are shared with.
 
 | Folder | What is inside |
 |---|---|
-| **[Notes](https://drive.google.com/drive/folders/1VMnbAbYNYicNh3UNG4kg7_RDpCHhsQrN)** | chapter notes |
+| **[Notes](https://drive.google.com/drive/folders/1VMnbAbYNYicNh3UNG4kg7_RDpCHhsQrN)** | chapter notes (read the first two pages: corrections) |
 | **[Formulas](https://drive.google.com/drive/folders/18Wb-G_195yXOdHsfTjnanCwx99BfYoR2)** | formula posters (read the first page: corrections) |

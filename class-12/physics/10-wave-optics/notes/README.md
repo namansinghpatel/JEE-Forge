@@ -16,14 +16,7 @@ _No pages yet._ To add one: put the photo in `my-pages/`, named like `2026-12-24
 
 ## ⚠️ Mistakes in the notes
 
-**Chapter notes (PDF, 18 pages).** Good notes. Please correct:
-
-| Page | It shows | Correct |
-|---|---|---|
-| 9, no. 2; 16 | side maxima of one slit: $a\sin\theta\approx\left(m+\frac12\right)\lambda$ with $m=\mathbf0,1,2\ldots$ | $m=\mathbf1,2,3\ldots$: $\frac\lambda2$ still lies inside the central band |
-| 9, graph | zeros at $\theta=\pm\frac\pi a,\pm\frac{2\pi}a$ | $\pm\frac\lambda a,\pm\frac{2\lambda}a$ (page 10 has it right) |
-| 14, key takeaways | "interference and diffraction show the **transverse** nature of light" | they show only the **wave** nature (sound does both). Only polarisation shows transverse |
-| 15, concept map | fringe width $\beta=\frac{2D\lambda}a$ under "Interference" | $\beta=\frac{\lambda D}d$. $\frac{2D\lambda}a$ is the central band of one slit |
+**Chapter notes (PDF).** The first two pages of the PDF list all corrections. Read them first. Most important: the zeros of a single slit lie at $\pm\dfrac\lambda a,\pm\dfrac{2\lambda}a$; $\beta=\dfrac{\lambda D}d$ is the fringe width of the double slit; only **polarisation** shows that light is transverse. The PDF also has the answers to the questions.
 
 ---
 
@@ -33,5 +26,5 @@ Sign in with the Google account these files are shared with.
 
 | Folder | What is inside |
 |---|---|
-| **[Notes](https://drive.google.com/drive/folders/1eRZTy6sIiSISG3deR0Dv0Kydo2yKFHKi)** | chapter notes |
+| **[Notes](https://drive.google.com/drive/folders/1eRZTy6sIiSISG3deR0Dv0Kydo2yKFHKi)** | chapter notes (read the first two pages: corrections) |
 | **[Formulas](https://drive.google.com/drive/folders/1DCaX8z-JGUHVcCLwoJnZZHAbfB7D5MzP)** | formula posters (read the first page: corrections) |

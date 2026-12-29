@@ -16,14 +16,7 @@ _No pages yet._ To add one: put the photo in `my-pages/`, named like `2026-12-24
 
 ## ⚠️ Mistakes in the notes
 
-**Chapter notes (PDF, 18 pages).** The solved numericals are right. Please correct:
-
-| Page | It shows | Correct |
-|---|---|---|
-| 10, no. 5, 6 | Davisson-Germer: $\lambda=2d\sin50^\circ=0.139$ nm, "good agreement" | $50^\circ$ is the **scattering** angle. Bragg needs $65^\circ$: $0.165$ nm. The $54$ V electron has $0.167$ nm: this agrees, $0.139$ does not |
-| 9, no. 3 | $\lambda=\frac{7.27\times10^{-44}\ \mathrm m}{\sqrt{\mathrm{m\,s^{-1}}}}$ | $\lambda=\frac{7.28\times10^{-4}}{v}$ m ($v$ in m/s) |
-| 8, no. 5 | "observed only for fast particles (high momentum)" | large $p$ makes $\lambda$ **smaller**. A long wave needs a light, slow particle |
-| 14, no. 3, 4 | $V_0\propto\nu$, $K_{max}\propto\nu$ | straight lines, but **not** through $0$: $V_0=\frac he(\nu-\nu_0)$ |
+**Chapter notes (PDF).** The first two pages of the PDF list all corrections. Read them first. Most important: $V_0$ and $K_{max}$ are straight lines, but **not** through $0$; in the Davisson-Germer experiment the Bragg angle is $65^\circ$, not $50^\circ$.
 
 **Mind map (page with 50 points).**
 
@@ -42,5 +35,5 @@ Sign in with the Google account these files are shared with.
 
 | Folder | What is inside |
 |---|---|
-| **[Notes](https://drive.google.com/drive/folders/1pkKy3_xNJcgihKBZCqV3CFnjsSuaEZzA)** | chapter notes |
+| **[Notes](https://drive.google.com/drive/folders/1pkKy3_xNJcgihKBZCqV3CFnjsSuaEZzA)** | chapter notes (read the first two pages: corrections) |
 | **[Formulas](https://drive.google.com/drive/folders/1jQw7atTlIyaAE0YZ35njKi7wqSMCy_49)** | formula posters (read the first page: corrections) |

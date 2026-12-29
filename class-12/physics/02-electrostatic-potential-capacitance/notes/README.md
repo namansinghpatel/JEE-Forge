@@ -16,17 +16,7 @@ _No pages yet._ To add one: put the photo in `my-pages/`, named like `2026-12-24
 
 ## ⚠️ Mistakes in the notes
 
-**Chapter notes (PDF).** Please correct:
-
-| Page | It shows | Correct |
-|---|---|---|
-| 16 and 18, box 5 | potential of a dipole on the axis $\dfrac{k\cdot2p}{r^2}$ | $\dfrac{kp}{r^2}$, as on page 5. The $2p$ belongs to the **field**: $\dfrac{2kp}{r^3}$ |
-| 13, note | "edge effects slightly reduce the capacitance" | they slightly **increase** it |
-| 11, picture | field downwards, but the molecules lie across it | they must stand along the field, $-$ side up to the $+$ plate |
-| 7, pictures iii and iv | dashed curves with arrows | these are field lines. Equipotential surfaces have no arrows, for the dipole they are closed curves around each charge |
-| 18, picture | field lines with arrows at both ends | one arrow, along $\vec E$ |
-
-**Page 17 has no answers.** Numericals: (1) $-0.18$ J (2) $177$ pF, $35.4$ nC, $3.54$ μJ (3) $8$ μF (4) $33.3$ V, $333$ μC and $667$ μC (5) $17.7$ J/m³. Assertion and reason: 1 A, 2 A, 3 A, 4 A. MCQ: 1 C, 2 B, 3 C, 4 A, 5 B, 6 C.
+**Chapter notes (PDF).** The first two pages of the PDF list all corrections. Read them first. Most important: the potential of a dipole on its axis is $\dfrac{kp}{r^2}$, without the factor $2$; edge effects **increase** the capacitance a little. The PDF also has the answers to the questions.
 
 **Poster "Capacitor".** Row 3: "$C\propto1/V^2$" is misleading. $C$ does not depend on $V$. Rows 9 and 10: the field has one direction, from $+$ to $-$, not arrows at both ends. Row 10: the force on each plate points **towards** the other plate.
 
@@ -40,5 +30,5 @@ Sign in with the Google account these files are shared with.
 
 | Folder | What is inside |
 |---|---|
-| **[Notes](https://drive.google.com/drive/folders/1mmaLB6M9wzqioDSbyixxlVTLTtAAeiAu)** | chapter notes · Capacitors in circuits (21 pages, read the first page: corrections) |
+| **[Notes](https://drive.google.com/drive/folders/1mmaLB6M9wzqioDSbyixxlVTLTtAAeiAu)** | chapter notes (read the first two pages: corrections) · Capacitors in circuits (21 pages, read the first page: corrections) |
 | **[Formulas](https://drive.google.com/drive/folders/13RXzKsZFlG7P5P7hzoCSVBu0vPHveY70)** | formula poster "Capacitor" (read the first page: corrections) |

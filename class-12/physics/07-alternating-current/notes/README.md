@@ -16,12 +16,7 @@ _No pages yet._ To add one: put the photo in `my-pages/`, named like `2026-12-24
 
 ## ⚠️ Mistakes in the notes
 
-**Chapter notes (PDF, 18 pages).** This is the best set so far: the formulas are correct. Only these points:
-
-| Page | It shows | Correct |
-|---|---|---|
-| 1, 2, 3, 8 | $v=V_0\sin\omega t$ and $i=I_0\sin\omega t$ drawn with **different** periods | same $\omega$: both curves cross zero at the same moments. On page 8 the two curves must keep a distance of $\frac T4$ everywhere |
-| 16, box 12 | $X_C$ and $I_{avg}$ are printed badly | $X_C=\frac1{2\pi fC}$, $I_{avg}=\frac{2I_0}\pi$ |
+**Chapter notes (PDF).** The first page of the PDF lists all corrections. Read it first. Most important: all formulas are right, only some graphs are not: $v$ and $i$ always have the same period. The PDF also has the answers to the questions.
 
 **Poster "Alternating Current, most important formulas":** the column "Dimension" gives $[\mathrm V]$ and $[\mathrm A]$. These are units. Voltage has $[\mathrm{ML^2T^{-3}A^{-1}}]$. Row 1: the two drawn curves do not fit the formulas. The rest is correct.
 
@@ -37,5 +32,5 @@ Sign in with the Google account these files are shared with.
 
 | Folder | What is inside |
 |---|---|
-| **[Notes](https://drive.google.com/drive/folders/1sllo2YzRTHaU7vBKv2Yx_wr5KBF2xs3o)** | chapter notes |
+| **[Notes](https://drive.google.com/drive/folders/1sllo2YzRTHaU7vBKv2Yx_wr5KBF2xs3o)** | chapter notes (read the first page: corrections) |
 | **[Formulas](https://drive.google.com/drive/folders/1h_r-pe5hPAyq-n-865aLZke-Ay8nFiKN)** | formula posters (read the first page: corrections) |
