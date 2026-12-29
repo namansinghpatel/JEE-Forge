@@ -39,7 +39,7 @@ These sheets are useful, but please correct these points on your copy. Pages are
 | Formula poster 5, no. 1 | the column heads "Charge (e)" and "Charge (C)" are exchanged | $-1.602\times10^{-19}$ is in **C**, $-1$ is in units of $e$ |
 | Formula poster 5, no. 10 | $\dfrac h{4\pi} = 1.055\times10^{-34}$ J s | that is $\dfrac h{2\pi}$. $\dfrac h{4\pi} = 5.27\times10^{-35}$ J s |
 
-The extra $100$-page notes are good on this chapter. Their second part is about the periodic table (Chapter 3).
+**Study notes "Atomic Structure and Periodic Table".** The first two pages of the PDF list all corrections. Read them first. The text is right, but many shell pictures show a wrong number of electrons.
 
 ---
 
@@ -49,7 +49,7 @@ Sign in with the Google account these files are shared with.
 
 | Folder | What is inside |
 |---|---|
-| **[Notes](https://drive.google.com/drive/folders/1uFsU1V6uOWb3YiaOp1uX-_7vhKiSGV0O)** | chapter notes · Atomic structure and periodic table (101 pages) |
+| **[Notes](https://drive.google.com/drive/folders/1uFsU1V6uOWb3YiaOp1uX-_7vhKiSGV0O)** | chapter notes · Atomic structure and periodic table (101 pages, read the first two pages: corrections) |
 | **[Formulas](https://drive.google.com/drive/folders/11lkoCWd_dNTljGRDPmwO76dCmMnBbUc6)** | formula posters (read the first page: corrections) |
 
-The 101-page PDF: up to page 60 is this chapter, from page 61 it is the periodic table (Chapter 3).
+These study notes: PDF pages 4 to 63 are this chapter, from page 64 it is the periodic table (Chapter 3).

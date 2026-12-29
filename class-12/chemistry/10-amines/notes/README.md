@@ -38,6 +38,8 @@ _No pages yet._ To add one: put the photo in `my-pages/`, named like `2026-12-24
 | 3 | 4-nitrobenzenamine is drawn with $\mathrm{NO_2}$ not opposite to $\mathrm{NH_2}$ | para: opposite |
 | 10, no. 8 | "picric acid test for $2^\circ$ and $3^\circ$ amines" | not a test of classes; $1^\circ$ amines form picrates too. Use Hinsberg |
 
+**Study notes "Amines".** The first three pages of the PDF list all corrections. Read them first. Most important: the order of basic strength **in water** is wrong in several answers. For methyl: $2^\circ\gt1^\circ\gt3^\circ\gt\mathrm{NH_3}$.
+
 ---
 
 ## 📎 Material (Google Drive)
@@ -46,5 +48,5 @@ Sign in with the Google account these files are shared with.
 
 | Folder | What is inside |
 |---|---|
-| **[Notes](https://drive.google.com/drive/folders/1TJ7h-fwQEkQuB8asaIeDLkER0WVd49te)** | chapter notes · Amines study notes (26 pages) |
+| **[Notes](https://drive.google.com/drive/folders/1TJ7h-fwQEkQuB8asaIeDLkER0WVd49te)** | chapter notes · Amines study notes (26 pages, read the first three pages: corrections) |
 | **[Formulas](https://drive.google.com/drive/folders/18eoxNc0E-mgOypmiBbkcsf3F7GVQFlOE)** | one-page formula sheet |

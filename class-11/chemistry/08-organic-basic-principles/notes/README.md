@@ -42,6 +42,8 @@ These sheets are useful, but please correct these points on your copy:
 | 2 | cyclohexane drawn with a double line | six single bonds |
 | 19, question 14 | only (B) Tollens | (C) Fehling's solution is right as well |
 
+**Study notes "Organic Chemistry, Notes Set 2".** The first three pages of the PDF list all corrections. Read them first. Most important: $6$ of the printed multiple-choice answers are wrong, nitrogen gives **Prussian blue** (not blood-red), and several resonance pictures are wrong.
+
 ---
 
 ## 📎 Coaching notes (Google Drive)
@@ -50,5 +52,5 @@ Sign in with the Google account these files are shared with.
 
 | Folder | What is inside |
 |---|---|
-| **[Notes](https://drive.google.com/drive/folders/1Q_PHstTQRQBTPGI7rtfhTqxtpvOm9UZY)** | chapter notes · Organic chemistry notes set 2 (20 pages) |
+| **[Notes](https://drive.google.com/drive/folders/1Q_PHstTQRQBTPGI7rtfhTqxtpvOm9UZY)** | chapter notes · Organic chemistry notes set 2 (20 pages, read the first three pages: corrections) |
 | **[Formulas](https://drive.google.com/drive/folders/1X49pGPKWmxaHJNlUKXuzVTogVwgNUbnl)** | one-page formula sheet |

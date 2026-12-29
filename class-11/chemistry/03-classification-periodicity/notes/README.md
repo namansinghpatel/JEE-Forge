@@ -41,6 +41,8 @@ These sheets are useful, but please correct these points on your copy. **This PD
 | 18 | highest oxidation state = group number, lowest = group − 8 | in groups $13$ to $17$: group $-10$ and group $-18$ |
 | 6 | K is $4s^2$; Th is $5f^16d^17s^2$ | K is $4s^1$; Th is $6d^27s^2$ (page 5 has it right) |
 
+**Study notes "Periodic Table and Trends".** The first page of the PDF lists all corrections. Read it first. The text is right, but many shell pictures show a wrong number of electrons.
+
 ---
 
 ## 📎 Coaching notes (Google Drive)
@@ -49,7 +51,7 @@ Sign in with the Google account these files are shared with.
 
 | Folder | What is inside |
 |---|---|
-| **[Notes](https://drive.google.com/drive/folders/1bv6ZRC0FxlI3vwtyq2MOIDlfOL1a5_sm)** | chapter notes · Periodic table and trends (26 pages) |
+| **[Notes](https://drive.google.com/drive/folders/1bv6ZRC0FxlI3vwtyq2MOIDlfOL1a5_sm)** | chapter notes · Periodic table and trends (26 pages, read the first page: corrections) |
 | **[Formulas](https://drive.google.com/drive/folders/1f5oq_0DqN7IkHhgi1Wo5xIQDJUf-NYRF)** | one-page formula sheet |
 
-More pages on this chapter: from page 61 of the 101-page PDF in the [Notes of Chapter 2](https://drive.google.com/drive/folders/1uFsU1V6uOWb3YiaOp1uX-_7vhKiSGV0O).
+More pages on this chapter: from PDF page 64 of "Atomic structure and periodic table" in the [Notes of Chapter 2](https://drive.google.com/drive/folders/1uFsU1V6uOWb3YiaOp1uX-_7vhKiSGV0O).
