@@ -29,9 +29,8 @@ These sheets are useful, but please correct these points on your copy:
 | Formula poster, no. 17 and 19 | $f = 3T$ and $f = 6T$ | $f = 3$ and $f = 6$. They are plain numbers |
 | Formula poster, no. 26 | "Pressure in terms of mean free path": $\tfrac13(nmv_{avg}^2)$ | $\tfrac13nmv_{rms}^2$. It has nothing to do with the mean free path |
 | Formula poster, no. 28 and 31 | the exponent and the $\dfrac{1}{\sqrt M}$ are smudged | $e^{-mv^2/2k_BT}$ and $\dfrac{1}{\sqrt M}$ |
-| Extra notes, page 21, part 2 | average energy per **molecule** is $\tfrac12k_BT$ | per **degree of freedom**. A molecule has $\tfrac f2k_BT$ |
-| Extra notes, page 21, part 4 | "polyatomic gases (e.g. $\mathrm{O_2}$)" | $\mathrm{O_2}$ is **diatomic** |
-| Extra notes, page 25 | $P = \dfrac{nRT}{V-nb}-\dfrac{a(n^2}{V^2}$ | $P = \dfrac{nRT}{V-nb}-\dfrac{an^2}{V^2}$ |
+
+**Study notes "Kinetic Theory of Gases".** The first page of the PDF lists all corrections. Read it first.
 
 ---
 
@@ -41,5 +40,5 @@ Sign in with the Google account these files are shared with.
 
 | Folder | What is inside |
 |---|---|
-| **[Notes](https://drive.google.com/drive/folders/1W-VlU9RrzUtVwQue1uZkdGKhiAsxngZa)** | chapter notes · Kinetic theory study notes (31 pages) |
+| **[Notes](https://drive.google.com/drive/folders/1W-VlU9RrzUtVwQue1uZkdGKhiAsxngZa)** | chapter notes · Kinetic theory study notes (31 pages, read the first page: corrections) |
 | **[Formulas](https://drive.google.com/drive/folders/1J_4ZyctPXLIRu0BuAVjfUj7GDppgqCb7)** | formula poster "Kinetic Theory of Gases" (read the first page: corrections) |

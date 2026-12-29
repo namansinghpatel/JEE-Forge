@@ -30,7 +30,7 @@ _No pages yet._ To add one: put the photo in `my-pages/`, named like `2026-12-24
 
 **Page 18, MCQ without answers:** 1 b, 2 a, 3 b, 4 b, 5 b.
 
-**Album "EMF and Ohm's Law".** Very good, all numbers are right. But page 2 is a copy of page 1: the page on electric current is missing.
+**Study notes "EMF and Ohm's Law".** The first page of the PDF lists all corrections. Read it first. Most important: in one circuit the current is drawn the wrong way round, and the diode graph has its axes exchanged.
 
 **Posters and mind map.** Correct. In the mind map number $50$ is printed as $40$. Colour code and potentiometer are asked rarely now.
 
@@ -42,5 +42,5 @@ Sign in with the Google account these files are shared with.
 
 | Folder | What is inside |
 |---|---|
-| **[Notes](https://drive.google.com/drive/folders/1vP-_1SuxEirNFS7HLJ6WVg7m2WsvhJgH)** | chapter notes · Emf and ohms law (26 pages) |
+| **[Notes](https://drive.google.com/drive/folders/1vP-_1SuxEirNFS7HLJ6WVg7m2WsvhJgH)** | chapter notes · Emf and ohms law (26 pages, read the first page: corrections) |
 | **[Formulas](https://drive.google.com/drive/folders/1xyrcq1GWNKesU7orunBfkPzIdWYIHa49)** | formula posters (read the first page: corrections) |

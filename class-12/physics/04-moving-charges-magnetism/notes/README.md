@@ -36,7 +36,7 @@ _No pages yet._ To add one: put the photo in `my-pages/`, named like `2026-12-24
 
 **Poster "Magnetism", row 05:** the drawing shows two equal currents that push each other away. Equal directions **attract**: the arrows must point inwards.
 
-**Album "Magnetic Field Theory" (21 pages):** correct. Pages 14–18 belong to Electromagnetic Induction.
+**Study notes "Magnetic Field Theory".** The first page of the PDF lists all corrections. Read it first. Most important: several arrows (straight wire, loop, bar magnet, Lenz) point the wrong way.
 
 ---
 
@@ -46,5 +46,5 @@ Sign in with the Google account these files are shared with.
 
 | Folder | What is inside |
 |---|---|
-| **[Notes](https://drive.google.com/drive/folders/1MMZYa7SaTySXUw2nDBQQAURw8s-Xf6Cr)** | chapter notes · Magnetic field theory (21 pages) |
+| **[Notes](https://drive.google.com/drive/folders/1MMZYa7SaTySXUw2nDBQQAURw8s-Xf6Cr)** | chapter notes · Magnetic field theory (21 pages, read the first page: corrections) |
 | **[Formulas](https://drive.google.com/drive/folders/1BeMOd629GrteTfRuiFDxJQ9O-5X0NJ2u)** | formula posters (read the first page: corrections) |

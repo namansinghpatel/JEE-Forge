@@ -37,6 +37,8 @@ _No pages yet._ To add one: put the photo in `my-pages/`, named like `2026-12-24
 
 **Formula poster (black).** No. 6, graph: $\frac{N_0}e$ is reached at $t=\frac1\lambda$, not at "$1\lambda$".
 
+**Study notes "Nuclear Physics".** The first page of the PDF lists all corrections. Read it first.
+
 ---
 
 ## 📎 Material (Google Drive)
@@ -45,5 +47,5 @@ Sign in with the Google account these files are shared with.
 
 | Folder | What is inside |
 |---|---|
-| **[Notes](https://drive.google.com/drive/folders/1KK01ApqLNeHJEKrpi0yEH_nqpi-JwgG_)** | chapter notes · Nuclear physics (31 pages) |
+| **[Notes](https://drive.google.com/drive/folders/1KK01ApqLNeHJEKrpi0yEH_nqpi-JwgG_)** | chapter notes · Nuclear physics (31 pages, read the first page: corrections) |
 | **[Formulas](https://drive.google.com/drive/folders/1QiFQQLmvBFt3nzaHzO1V-bV_fkpBfnxm)** | formula posters (read the first page: corrections) |

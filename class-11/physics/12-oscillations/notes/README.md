@@ -35,7 +35,7 @@ _No pages yet._ To add one: put the photo in `my-pages/`, named like `2026-12-24
 
 **Poster "SHM".** Point 22 (effective length) is printed unreadably. Correct: $L_{eq}=d+\dfrac{I_c}{md}$. The three small graphs at the bottom show the same curve for $x$, $v$ and $a$. They must be shifted by $90^\circ$ each.
 
-**Album "Simple Harmonic Motion" (21 pages).** Very good. But two worked examples have garbled lines in the middle: page 5 (the lines between the data and $0.32$ m/s) and page 15 (the lines before $0.314$ s and $0.628$ s). The results are right.
+**Study notes "Simple Harmonic Motion".** The first page of the PDF lists all corrections. Read it first.
 
 ---
 
@@ -45,5 +45,5 @@ Sign in with the Google account these files are shared with.
 
 | Folder | What is inside |
 |---|---|
-| **[Notes](https://drive.google.com/drive/folders/1JCDg-mLTMfpv7KNq_EuusoehOuHCMBAy)** | chapter notes · Simple harmonic motion (21 pages) |
+| **[Notes](https://drive.google.com/drive/folders/1JCDg-mLTMfpv7KNq_EuusoehOuHCMBAy)** | chapter notes · Simple harmonic motion (21 pages, read the first page: corrections) |
 | **[Formulas](https://drive.google.com/drive/folders/1oa4_Qy25bb7yI0XgIpqUbiTTfDzYhYQr)** | formula poster "Simple Harmonic Motion" (read the first page: corrections) |

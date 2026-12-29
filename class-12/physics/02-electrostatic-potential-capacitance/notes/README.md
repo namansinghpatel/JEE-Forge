@@ -30,7 +30,7 @@ _No pages yet._ To add one: put the photo in `my-pages/`, named like `2026-12-24
 
 **Poster "Capacitor".** Row 3: "$C\propto1/V^2$" is misleading. $C$ does not depend on $V$. Rows 9 and 10: the field has one direction, from $+$ to $-$, not arrows at both ends. Row 10: the force on each plate points **towards** the other plate.
 
-**Album "Capacitors in Electronic Circuits".** Very good. Page 11: in both curves the point "$1$ s" is drawn at $1.5$ s on the axis. Pages 14 to 18 (alternating current, filters) belong to Chapter 7. Charging through a resistor (pages 9 to 11) comes in Chapter 3.
+**Study notes "Capacitors in Electronic Circuits".** The first page of the PDF lists all corrections. Read it first.
 
 ---
 
@@ -40,5 +40,5 @@ Sign in with the Google account these files are shared with.
 
 | Folder | What is inside |
 |---|---|
-| **[Notes](https://drive.google.com/drive/folders/1mmaLB6M9wzqioDSbyixxlVTLTtAAeiAu)** | chapter notes · Capacitors in circuits (21 pages) |
+| **[Notes](https://drive.google.com/drive/folders/1mmaLB6M9wzqioDSbyixxlVTLTtAAeiAu)** | chapter notes · Capacitors in circuits (21 pages, read the first page: corrections) |
 | **[Formulas](https://drive.google.com/drive/folders/13RXzKsZFlG7P5P7hzoCSVBu0vPHveY70)** | formula poster "Capacitor" (read the first page: corrections) |

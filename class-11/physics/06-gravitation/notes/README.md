@@ -33,7 +33,7 @@ Page 17 is missing in the PDF.
 
 **Formula poster.** The main boxes are right. In the small lists at the bottom some powers of $r$ are printed unclearly. Use the formula sheet of this chapter.
 
-**Album "Escape Velocity" (21 pages).** Very good. I found no mistake.
+**Study notes "Escape Velocity".** The first page of the PDF lists all corrections. Read it first.
 
 ---
 
@@ -43,5 +43,5 @@ Sign in with the Google account these files are shared with.
 
 | Folder | What is inside |
 |---|---|
-| **[Notes](https://drive.google.com/drive/folders/1qdwsw1tGEWfqGof5ERquOAhJ9WqZOQ9K)** | chapter notes · Escape velocity (21 pages) |
+| **[Notes](https://drive.google.com/drive/folders/1qdwsw1tGEWfqGof5ERquOAhJ9WqZOQ9K)** | chapter notes · Escape velocity (21 pages, read the first page: corrections) |
 | **[Formulas](https://drive.google.com/drive/folders/16esaMbzwTmHZx_bMGIfHQm_GHgAOR4hq)** | formula poster "Gravitation" (read the first page: corrections) |

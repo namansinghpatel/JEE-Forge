@@ -38,7 +38,7 @@ _No pages yet._ To add one: put the photo in `my-pages/`, named like `2026-12-24
 
 **Poster "EMI, 60 points":** point 1 speaks of an emf "in a closed circuit": the emf is there in an open one, too. Points 34–58 belong to Alternating Current. Point 53 is wrong (see there).
 
-**Album "Magnetic Field Theory", pages 14–18:** correct.
+**Study notes "Magnetic Field Theory", PDF pages 16 to 20.** Page 19: when the north pole **approaches**, the current seen from the magnet is **anticlockwise**. The small circle is drawn the wrong way round.
 
 ---
 
@@ -51,4 +51,4 @@ Sign in with the Google account these files are shared with.
 | **[Notes](https://drive.google.com/drive/folders/1-3kJG13gUWZdT6D86fPyoshft_5LD8nX)** | chapter notes |
 | **[Formulas](https://drive.google.com/drive/folders/1Y40JWO_gby0N4UZW6Ub3F36AkkLHIKuj)** | formula posters (read the first page: corrections) |
 
-Also useful: pages 14 to 18 of `magnetic-field-theory` in the [Notes of Chapter 4](https://drive.google.com/drive/folders/1MMZYa7SaTySXUw2nDBQQAURw8s-Xf6Cr).
+Also useful: PDF pages 16 to 20 of `magnetic-field-theory` in the [Notes of Chapter 4](https://drive.google.com/drive/folders/1MMZYa7SaTySXUw2nDBQQAURw8s-Xf6Cr).

@@ -38,7 +38,7 @@ _No pages yet._ To add one: put the photo in `my-pages/`, named like `2026-12-24
 
 **Poster "Waves".** Point 20: closed pipe $f_1=\dfrac v{4L}$ (printed unclearly). Point 28: the pressure is $90^\circ$ out of step with the displacement, so it is a cosine if $y$ is a sine.
 
-**Album "Sound and Waves" (21 pages).** Good for pitch, sound colour and decibels. Two slips: on the first page the time between two peaks is called "frequency" (it is the **period**), and on page 16 the intensity falls **to** $\dfrac19$, not "by $\dfrac19$". Strings, pipes, beats and Doppler are hardly in it.
+**Study notes "Sound and Waves".** The first page of the PDF lists all corrections. Read it first. Beats, Doppler effect and the wave equation are not in it.
 
 ---
 
@@ -48,5 +48,5 @@ Sign in with the Google account these files are shared with.
 
 | Folder | What is inside |
 |---|---|
-| **[Notes](https://drive.google.com/drive/folders/16uI-AG840oGWW4otF-O_VXeUT6x5pZZe)** | chapter notes · Sound and waves (21 pages) |
+| **[Notes](https://drive.google.com/drive/folders/16uI-AG840oGWW4otF-O_VXeUT6x5pZZe)** | chapter notes · Sound and waves (21 pages, read the first page: corrections) |
 | **[Formulas](https://drive.google.com/drive/folders/1ujdlowqg0UO19bTnC0ZerfZN8HYTLzX3)** | formula poster "Waves" (read the first page: corrections) |

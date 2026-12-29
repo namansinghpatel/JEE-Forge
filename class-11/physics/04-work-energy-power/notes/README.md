@@ -20,5 +20,5 @@ Sign in with the Google account these folders are shared with.
 
 | Folder | What is inside |
 |---|---|
-| **[Notes](https://drive.google.com/drive/folders/1dMS_zl0FzuWshDm1Sx05w_7NQbkqgGer)** | chapter notes · Work energy power study notes (21 pages) |
+| **[Notes](https://drive.google.com/drive/folders/1dMS_zl0FzuWshDm1Sx05w_7NQbkqgGer)** | chapter notes · Work energy power study notes (21 pages, read the first page: corrections) |
 | **[Formulas](https://drive.google.com/drive/folders/1BWYVxaWwHMUMkwqhrraL3npHdmGDS-T8)** | formula posters (read the first page: corrections) |

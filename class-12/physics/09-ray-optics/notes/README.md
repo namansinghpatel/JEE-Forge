@@ -28,6 +28,8 @@ _No pages yet._ To add one: put the photo in `my-pages/`, named like `2026-12-24
 | 15, no. 5 and 8 | image at $D$: length $L=f_o+f_e$ | $L=f_o+\frac{f_eD}{f_e+D}$: a little shorter |
 | 15, no. 7 | magnifying power "about $10^3$" | usual telescopes: some $10$ to some $100$ |
 
+**Study notes "Refraction of Light".** The first page of the PDF lists all corrections. Read it first.
+
 ---
 
 ## 📎 Material (Google Drive)
@@ -36,5 +38,5 @@ Sign in with the Google account these files are shared with.
 
 | Folder | What is inside |
 |---|---|
-| **[Notes](https://drive.google.com/drive/folders/1FRwKyE48uaGXB8VsRJjD5D4W6WZJS7e4)** | chapter notes · Refraction of light (21 pages) |
+| **[Notes](https://drive.google.com/drive/folders/1FRwKyE48uaGXB8VsRJjD5D4W6WZJS7e4)** | chapter notes · Refraction of light (21 pages, read the first page: corrections) |
 | **[Formulas](https://drive.google.com/drive/folders/1TlIMipGRylZJ_NYcuJldpsFqAzjE5cJs)** | formula posters (read the first page: corrections) |
