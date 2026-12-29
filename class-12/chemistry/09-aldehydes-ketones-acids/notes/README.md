@@ -16,22 +16,7 @@ _No pages yet._ To add one: put the photo in `my-pages/`, named like `2026-12-24
 
 ## ⚠️ Mistakes in the notes
 
-**Chapter notes (PDF and album, 20 pages).** Most pages are fine. Please correct:
-
-| Page | It shows | Correct |
-|---|---|---|
-| 5, note | "terminal alkynes give aldehydes, internal ones ketones on hydration" | only with $\mathrm{BH_3}$. With water, $\mathrm{Hg^{2+}}$ and acid also terminal alkynes give **ketones** (only ethyne gives ethanal) |
-| 9, no. 8 | haloforms "$\mathrm{CBr_3I}$, $\mathrm{CCl_3I}$" | $\mathrm{CHBr_3}$, $\mathrm{CHCl_3}$ |
-| 11, no. 2, 3, 8 | "aldehydes" give Fehling and Benedict | only **aliphatic** ones. Benzaldehyde does not |
-| 14, no. 7 | acid chloride with $\mathrm{R'COONa}$ gives a ketone | it gives an **anhydride**. For the ketone: $\mathrm{R'_2Cd}$ |
-| 15, no. 1 | $\mathrm{KMnO_4}$ oxidises "easily oxidisable ketones" | ketones are hard to oxidise: hot conc. reagent, C–C breaks |
-| 16, aldehydes, no. 4 | Cannizzaro gives $\mathrm{R{-}CH_2{-}CHO}$ | it gives $\mathrm{RCOO^-}$ and $\mathrm{RCH_2OH}$ |
-| 17, no. 2 | "aldehydes do not undergo aldol reaction (no α-H)" | only those **without** α-H do not. Ethanal does |
-| 17, no. 5 | aldehydes: iodoform negative | ethanal is **positive** |
-| 13 and 17 | "aromatic acids are stronger than aliphatic acids" | true against ethanoic acid. But HCOOH ($3.75$) is stronger than benzoic acid ($4.20$) |
-| 18, Q 9 | ethanal with dilute NaOH: no right choice is given | 3-hydroxybutanal (aldol) |
-| 19, Q 1 | compound A: Tollens, **no** iodoform, oxidised to $\mathrm{CH_3COOH}$ | impossible: that is ethanal, and it **does** give iodoform |
-| 20, no. 9 | $\mathrm{C_2H_5COOH\gt CH_3COOH}$ | the other way round: $4.87$ and $4.76$ |
+**Chapter notes (PDF).** The first three pages of the PDF list all corrections. Read them first. Most important: Fehling works only with **aliphatic** aldehydes; aldehydes with an α-H **do** give the aldol reaction; HCOOH is stronger than benzoic acid.
 
 ---
 
@@ -41,5 +26,5 @@ Sign in with the Google account these files are shared with.
 
 | Folder | What is inside |
 |---|---|
-| **[Notes](https://drive.google.com/drive/folders/1xtlE0NQFwpl61hUeB3rHHnUMEKMvXzSz)** | chapter notes |
+| **[Notes](https://drive.google.com/drive/folders/1xtlE0NQFwpl61hUeB3rHHnUMEKMvXzSz)** | chapter notes (read the first three pages: corrections) |
 | **[Formulas](https://drive.google.com/drive/folders/1cfgFi9Wza5oUY7wjdfE2kuccN2LfshB9)** | one-page formula sheet |

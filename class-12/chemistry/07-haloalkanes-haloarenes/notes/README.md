@@ -16,22 +16,7 @@ _No pages yet._ To add one: put the photo in `my-pages/`, named like `2026-12-24
 
 ## ⚠️ Mistakes in the notes
 
-**Chapter notes** (PDF with pages 1–18, album with all pages except 2; the same drawings). Please correct:
-
-| Page | It shows | Correct |
-|---|---|---|
-| 3 | "2,3-dibromopropane" | **1,2**-dibromopropane |
-| 3, polyhaloalkanes | $\mathrm{CH_3CHCl_2}$ as "more than two halogens" | it has two: a (geminal) **di**haloalkane |
-| 4 | $3^\circ$ halide: $\mathrm{R_2C{-}X}$ | $\mathrm{R_3C{-}X}$ |
-| 5, example 8 | numbers written from the left, Cl on "3", name 2-chlorobutane | the name is right, count from the **right** |
-| 5, example 10 | $\mathrm{CH_2ClCHClCH_2Cl}$ = "1,2-dichloropropane" | **1,2,3-trichloropropane** |
-| 7 | "$\mathrm{PCl_3}$, $\mathrm{PCl_5}$, $\mathrm{SOCl_2}$ (Lucas reagent)" | Lucas reagent is conc. **HCl with $\mathrm{ZnCl_2}$** |
-| 9 | "$\mathrm{C_1}$ to $\mathrm{C_3}$ are gases" | only $\mathrm{CH_3Cl}$, $\mathrm{CH_3Br}$, $\mathrm{C_2H_5Cl}$ and some fluorides; 1-chloropropane is a liquid (its own table says so) |
-| 12 | 2-bromobutane drawn with **two** H on the chiral carbon | only one H: Br, H, $\mathrm{CH_3}$, $\mathrm{C_2H_5}$ |
-| 17 | chloroform drawn with four Cl | $\mathrm{CHCl_3}$: three Cl and one **H** |
-| 17 | DDT as $\mathrm{ClC_6H_4{-}CHCl{-}CCl_3{-}C_6H_4Cl}$ | $\mathrm{(ClC_6H_4)_2CH{-}CCl_3}$: both rings on **one** carbon |
-| 18 | "aryl halide reacts with alkyl halide and $\mathrm{AlCl_3}$" | the **arene** (Ar–H) reacts, as in the equation |
-| 20 | 1-bromobutane with alc. KOH: but-2-ene main product | only **but-1-ene**. But-2-ene comes from **2**-bromobutane |
+**Chapter notes (PDF).** The first two pages of the PDF list all corrections. Read them first. Most important: 1-bromobutane with alcoholic KOH gives only but-1-ene; the drawings of chloroform and DDT are wrong; Lucas reagent is conc. HCl + $\mathrm{ZnCl_2}$. The PDF also has the answers to the questions.
 
 ---
 
@@ -41,5 +26,5 @@ Sign in with the Google account these files are shared with.
 
 | Folder | What is inside |
 |---|---|
-| **[Notes](https://drive.google.com/drive/folders/1wvtq-bCAlQ5A5KWm_4H67zavSI1dpFk0)** | chapter notes |
+| **[Notes](https://drive.google.com/drive/folders/1wvtq-bCAlQ5A5KWm_4H67zavSI1dpFk0)** | chapter notes (read the first two pages: corrections) |
 | **[Formulas](https://drive.google.com/drive/folders/1iqFeGxciKKA1NsNPOOKiTVXVBagSlNsj)** | one-page formula sheet |
