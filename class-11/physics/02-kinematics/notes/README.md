@@ -16,6 +16,8 @@ _No pages yet._ To add one: put the photo in `my-pages/`, named like `2026-12-24
 
 ## ⚠️ Mistakes found in the coaching sheets
 
+**Chapter notes (PDFs).** The first pages of both PDFs (straight line: one page, plane: two pages) list all corrections. Read them first. Most important: a body slows down only if $a$ and $v$ have **opposite signs**; $\tan\theta=v_y/v_x$ without a root; $A_x=A\cos\theta$ always, if $\theta$ is measured from the $+x$ axis.
+
 These sheets are useful, but please correct these points on your copy:
 
 | Sheet | It says | Correct |
@@ -28,11 +30,6 @@ These sheets are useful, but please correct these points on your copy:
 | Projectile poster (black), "From height h" | $T = \sqrt{\dfrac{2h}{g}}+\dfrac{u\sin\theta}{g}$ | $T = \dfrac{u\sin\theta+\sqrt{u^2\sin^2\theta+2gh}}{g}$. The range beside it is correct |
 | Rectilinear Motion sheet, no. 23 | up positive: $v^2 = u^2+2g(y-y_0)$ | $v^2 = u^2-2g(y-y_0)$ |
 | Vectors sheet, no. 41 | $\vec A\cdot(\vec B\times\vec C)$ is called a **vector** triple product | it is the **scalar** triple product |
-| Straight-line PDF, page 9 | $a>0$: velocity increases. $a<0$ is "retardation" | $a<0$ slows a body only if $v>0$. See [Concepts, section 2](../01-concepts.md#2-speed-velocity-and-acceleration) |
-| Straight-line PDF, page 17 | A moves away from B if $v_A>v_B$, towards B if $v_A<v_B$ | in that picture A is **behind** B, so it is the other way round |
-| Straight-line PDF, page 17, example 1 | A moves away from B, and B moves towards A | impossible: the gap either grows or shrinks for both |
-| Plane-motion PDF, "Velocity in two dimensions" | $\tan\theta = \sqrt{v_y/v_x}$ | $\tan\theta = v_y/v_x$ |
-| Plane-motion PDF, "Components for different quadrants" | $A_x = -A\cos\theta$ for $\theta$ between $90°$ and $180°$, and similar for the other quadrants | $A_x = A\cos\theta$, $A_y = A\sin\theta$ always. The extra minus is right only if $\theta$ is the **small angle with the x-axis** |
 
 ---
 
@@ -42,5 +39,5 @@ Sign in with the Google account these files are shared with.
 
 | Folder | What is inside |
 |---|---|
-| **[Notes](https://drive.google.com/drive/folders/1BakKKhFmznAdyXetn0fgHKV3iKs9ac1W)** | Motion in a plane · Motion in a straight line |
+| **[Notes](https://drive.google.com/drive/folders/1BakKKhFmznAdyXetn0fgHKV3iKs9ac1W)** | Motion in a plane · Motion in a straight line (read the first pages: corrections) |
 | **[Formulas](https://drive.google.com/drive/folders/1IDq1eh7fKxaqyUipaDzI_8Nv6ChDXLLJ)** | formula posters (read the first page: corrections) |

@@ -16,22 +16,7 @@ _No pages yet._ To add one: put the photo in `my-pages/`, named like `2026-12-24
 
 ## ⚠️ Mistakes in the notes
 
-**Chapter notes (PDF).** Please correct:
-
-| Page | It shows | Correct |
-|---|---|---|
-| 7, box 6 | $T=2\pi\sqrt{k/k}$ | $T=2\pi\sqrt{m/k}$ |
-| 11, box 7 | $T=2\pi\sqrt{g/g}$ | $T=2\pi\sqrt{L/g}$ |
-| 8 | phase difference between $K$ and $U$ is $90^\circ$ | $K$ and $U$ are **opposite** ($180^\circ$ of their own cycle). Their peaks are $\dfrac T4$ apart |
-| 3, graph | $\dfrac T2$ is marked at the first peak and $T$ at the second one | one period is the distance from **peak to peak** |
-| 6 and 7, graphs | $\dfrac T2$ and $T$ are marked at wrong places | the same: peak to peak is $T$ |
-| 5 | velocity is "+ for the first quarter, − for the next quarter, and so on" | $\cos$: + in the 1st, − in the 2nd and 3rd, + in the 4th quarter |
-| 13, both graphs | $x_2=A\sin(\omega t+\varphi)$ is drawn to the **right** of $x_1$ | a positive $\varphi$ is ahead: the curve lies to the **left** |
-| 14 | the $a$–$t$ and $F$–$t$ curves start at $+A\omega^2$ although $a=-A\omega^2\sin\omega t$ | they start at $0$ and go **down** first |
-| 14 | "$a$ leads $v$ by $90^\circ$ (or $v$ leads $a$ by $90^\circ$)" | only the first is right |
-| 17, graphs | $a$–$t$ rises together with $x$–$t$ | $a$ is always opposite to $x$ |
-
-**Page 16 has no answers.** They are: 1 b, 2 a, 3 b, 4 d, 5 b, 6 b, 7 a (d shows the same curve), 8 c, 9 b, 10 a, 11 c **and** d, 12 a, 13 a, 14 b. Assertion and reason: 1 a, 2 a, 3 b, 4 a.
+**Chapter notes (PDF).** The first two pages of the PDF list all corrections. Read them first. Most important: $T=2\pi\sqrt{m/k}$ and $T=2\pi\sqrt{l/g}$ are misprinted; one period is from **peak to peak**; $a$ and $F$ are always opposite to $x$. The PDF also has the answers to all questions.
 
 **Poster "SHM".** Point 22 (effective length) is printed unreadably. Correct: $L_{eq}=d+\dfrac{I_c}{md}$. The three small graphs at the bottom show the same curve for $x$, $v$ and $a$. They must be shifted by $90^\circ$ each.
 
@@ -45,5 +30,5 @@ Sign in with the Google account these files are shared with.
 
 | Folder | What is inside |
 |---|---|
-| **[Notes](https://drive.google.com/drive/folders/1JCDg-mLTMfpv7KNq_EuusoehOuHCMBAy)** | chapter notes · Simple harmonic motion (21 pages, read the first page: corrections) |
+| **[Notes](https://drive.google.com/drive/folders/1JCDg-mLTMfpv7KNq_EuusoehOuHCMBAy)** | chapter notes (read the first two pages: corrections) · Simple harmonic motion (21 pages, read the first page: corrections) |
 | **[Formulas](https://drive.google.com/drive/folders/1oa4_Qy25bb7yI0XgIpqUbiTTfDzYhYQr)** | formula poster "Simple Harmonic Motion" (read the first page: corrections) |
