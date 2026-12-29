@@ -14,23 +14,11 @@ _No pages yet._ To add one: put the photo in `my-pages/`, named like `2026-12-24
 
 ---
 
-## ⚠️ Mistakes in the picture album "Permutation & Combination" (MV Maths Square)
+## ⚠️ Mistakes in the study notes
 
-The basic formulas and most examples are right. These points are **wrong**:
+**Study notes "Permutation and Combination".** The first page of the PDF lists all corrections. Read it first. Most important: clockwise and anticlockwise **different** gives $(n-1)!$, not $2(n-1)!$.
 
-| Page | It says | Correct |
-|---|---|---|
-| 3/10 | MATHEMATICS: $166320$ arrangements | $\dfrac{11!}{2!\,2!\,2!}=4989600$ |
-| 3/10 | digits $0,0,1,2$: $12-3=9$ numbers | $12-6=6$ (starting with $0$: arrange $0,1,2$, that is $3!=6$) |
-| 4/10 | "clockwise and anticlockwise different: $2(n-1)!$" | $(n-1)!$ already counts both as different. If they are the **same**: $\dfrac{(n-1)!}2$. Page 10/10 has it right |
-| 4/10 | $4$ people at a round table: $12$ | $3!=6$ |
-| 4/10 | equal things in a circle: $\dfrac{(n-1)!}{p!\,q!}$ | not true in general. For LEVEL it works, because V occurs only once |
-| 4/10 | necklace with $3$ red and $3$ blue beads: $20$ | $3$ patterns |
-| 8/10 | $4$-digit numbers from $0$ to $9$ without repetition: $5040$ | $9\cdot9\cdot8\cdot7=4536$, the first digit is not $0$ |
-| 9/10, no. 6 | team of $4$ from $10$, two always together: $\binom93=84$ | both in the team: $\binom82=28$. Both or neither: $\binom82+\binom84=98$ |
-| 9/10, no. 10 | $5$ prizes for $3$ students, each at least one: $540$ | $3^5-3\cdot2^5+3=150$ |
-
-On the pages with multiple-choice questions some questions have **no** right option, for example UNIVERSITY ($\dfrac{10!}{2!}=1814400$) and MATHEMATICS. Do not learn from them.
+The second page has the answers to all $140$ multiple-choice questions. In $46$ of them no option is right.
 
 ---
 
@@ -40,5 +28,5 @@ Sign in with the Google account these files are shared with.
 
 | Folder | What is inside |
 |---|---|
-| **[Notes](https://drive.google.com/drive/folders/1bJ2Ptao6CXohotgJ4ZuwrM4NNb7CQuaL)** | Permutation and combination (18 pages) |
+| **[Notes](https://drive.google.com/drive/folders/1bJ2Ptao6CXohotgJ4ZuwrM4NNb7CQuaL)** | Permutation and combination (18 pages, read the first two pages: corrections and answers) |
 | **[Formulas](https://drive.google.com/drive/folders/1dVXeuZ6UsshWBpA8PUDCzoWyphokzFeU)** | one-page formula sheet |

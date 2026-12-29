@@ -20,5 +20,5 @@ Sign in with the Google account these files are shared with.
 
 | Folder | What is inside |
 |---|---|
-| **[Notes](https://drive.google.com/drive/folders/1Xn8vjBvrqZPcq_qQFoM7DHGh4kbY9KJc)** | Inequalities (31 pages) · Quadratic equations and graphs (31 pages) |
+| **[Notes](https://drive.google.com/drive/folders/1Xn8vjBvrqZPcq_qQFoM7DHGh4kbY9KJc)** | Inequalities (31 pages, read the first page: corrections) · Quadratic equations and graphs (31 pages, read the first page: corrections) |
 | **[Formulas](https://drive.google.com/drive/folders/1pk-oun4sE-ANfFFsuueVAE_k_1tGazIA)** | one-page formula sheet |

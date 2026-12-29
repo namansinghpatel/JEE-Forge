@@ -24,9 +24,9 @@ _No pages yet._ To add one: put the photo in `my-pages/`, named like `2026-12-24
 | 11 | ogive through $(20,13)$ and $(30,25)$, median read as $28$ | at $25$ the curve is exactly at $30$. **The median is $30$** |
 | 12, question 7 | "The mean is $45$. Assumed mean $35$, $\sum fd=250$, $\sum f=100$. Find mean." | the numbers give $35+2.5=37.5$, not $45$ |
 
-**Album "Probability Theory" (21 pages).** Pages 2 to 5 are good for this chapter. From page 6 on it is college level: leave it out now. On page 19 (table of error types) and page 20 (the box "compact final revision") the text and formulas are garbled. Do not copy them.
+**Study notes "Probability Theory" (in Class 12, Chapter 12).** PDF pages 3 to 7 are good for this chapter. From page 8 on leave it out now. The first page of the PDF lists all corrections.
 
-**Album "Probability, Outcome Tables and Tree Diagrams" (31 pages).** Good for a first reading. I found no mistake.
+**Study notes "Probability, Outcome Tables and Tree Diagrams".** The first page of the PDF lists all corrections. Read it first.
 
 ---
 
@@ -36,5 +36,5 @@ Sign in with the Google account these files are shared with.
 
 | Folder | What is inside |
 |---|---|
-| **[Notes](https://drive.google.com/drive/folders/1AyFgKs1IjiUH3CUp-6GWb8FYWx-WUYcm)** | chapter notes · Probability outcome tables and tree diagrams (31 pages) |
+| **[Notes](https://drive.google.com/drive/folders/1AyFgKs1IjiUH3CUp-6GWb8FYWx-WUYcm)** | chapter notes · Probability outcome tables and tree diagrams (31 pages, read the first page: corrections) |
 | **[Formulas](https://drive.google.com/drive/folders/1-mRWpLbUjVZQq0LJ-UQAi3jNTU46VE0p)** | one-page formula sheet |

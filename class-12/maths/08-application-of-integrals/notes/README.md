@@ -28,7 +28,7 @@ _No pages yet._ To add one: put the photo in `my-pages/`, named like `2026-12-24
 | 8, example 2 | $y=x^2$, $y=x+2$, $x=0$: only $\frac76$ | the line $x=0$ makes **two** regions: left $\frac76$, right $\frac{10}3$. The question must say which one |
 | 6, picture | the arrow "left curve" points at the right curve | left is $x=g(y)$ |
 
-**Album "Integral Calculus":** pages 17 to 19 belong to this chapter. Correct.
+**Study notes "Integral Calculus":** PDF pages 19 to 21 belong to this chapter. The first page of the PDF lists all corrections.
 
 ---
 

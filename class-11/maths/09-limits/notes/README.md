@@ -14,9 +14,9 @@ _No pages yet._ To add one: put the photo in `my-pages/`, named like `2026-12-24
 
 ---
 
-## About the picture album
+## About the study notes "Differential Calculus"
 
-Pages 2 to 9 and 19 of the album "Differential Calculus" fit this chapter and I found no mistake on them. The other pages (chain rule, extreme values, related rates) belong to Class 12. The album is **not** marked as done, because Class 12 will need it.
+PDF pages 4 to 11 and 21 fit this chapter. The file is in the [Notes of Class 12, Chapter 5](https://drive.google.com/drive/folders/1LijmHc3Mmk5ORO9L74ByKI7Aio79FaCC). Its first page lists all corrections. The other pages (extreme values, related rates) belong to Class 12.
 
 ---
 

@@ -25,6 +25,8 @@ _No pages yet._ To add one: put the photo in `my-pages/`, named like `2026-12-24
 | 9, example 20 | **one** question with $4$ options, guessed: $\binom41\frac14\left(\frac34\right)^3=\frac{27}{64}$ | $\frac14$. The $\frac{27}{64}$ is "exactly one right in **four** questions" |
 | 9, mode | $(n+1)p$ whole: mode $=(n+1)p$ | then there are **two**: $(n+1)p$ and $(n+1)p-1$ |
 
+**Study notes "Probability Theory".** The first page of the PDF lists all corrections. Read it first. For JEE read only the pages named there.
+
 ---
 
 ## 📎 Material (Google Drive)
@@ -33,5 +35,5 @@ Sign in with the Google account these files are shared with.
 
 | Folder | What is inside |
 |---|---|
-| **[Notes](https://drive.google.com/drive/folders/10B0aaiKkhylnNnbyorgfVb6J3n7NVM2I)** | chapter notes · Probability theory (21 pages) |
+| **[Notes](https://drive.google.com/drive/folders/10B0aaiKkhylnNnbyorgfVb6J3n7NVM2I)** | chapter notes · Probability theory (21 pages, read the first page: corrections) |
 | **[Formulas](https://drive.google.com/drive/folders/1ZaOBQ-9_XvhgmWYrspSeC-wkF4jgNXJt)** | one-page formula sheet |

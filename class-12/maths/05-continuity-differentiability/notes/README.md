@@ -27,9 +27,9 @@ _No pages yet._ To add one: put the photo in `my-pages/`, named like `2026-12-24
 | 6, examples 1 and 3 | "LHL, RHL" for the slopes | these are the left and right **derivatives** $f'(0^-)$, $f'(0^+)$ |
 | 12, box 10 | $\frac{dy}{dx}$ with a parameter is written unreadably | $\frac{dy}{dx}=\frac{dy/dt}{dx/dt}$ |
 
-**Album "Exercise 5.1" (21 pictures):** the solutions are right. The pages are not in order.
+**Study notes "Exercise 5.1".** The first page of the PDF lists all corrections. Read it first. The answers are right, but several graphs are wrong, for example $\lvert\cos x\rvert$. The page also gives the right order of the pages.
 
-**Album "Differential Calculus" (21 pages):** correct. Pages 1–11 and 14 belong to this chapter, the others to Application of Derivatives.
+**Study notes "Differential Calculus".** The first page of the PDF lists all corrections. Read it first. PDF pages 3 to 13 and 16 belong to this chapter, the others to Application of Derivatives.
 
 ---
 
@@ -39,5 +39,5 @@ Sign in with the Google account these files are shared with.
 
 | Folder | What is inside |
 |---|---|
-| **[Notes](https://drive.google.com/drive/folders/1LijmHc3Mmk5ORO9L74ByKI7Aio79FaCC)** | chapter notes · Differential calculus (21 pages) · Exercise 5.1 solutions (21 pages) |
+| **[Notes](https://drive.google.com/drive/folders/1LijmHc3Mmk5ORO9L74ByKI7Aio79FaCC)** | chapter notes · Differential calculus (21 pages, read the first page: corrections) · Exercise 5.1 solutions (21 pages, read the first page: corrections) |
 | **[Formulas](https://drive.google.com/drive/folders/1cJg764Y-hOMF63qoFa-mz9xvD7Xe_3lQ)** | one-page formula sheet |

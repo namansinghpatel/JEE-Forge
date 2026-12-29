@@ -16,18 +16,7 @@ _No pages yet._ To add one: put the photo in `my-pages/`, named like `2026-12-24
 
 ## ⚠️ Mistakes in the notes
 
-**Album "Exercise 7.3" (28 pictures).** Several final answers are **wrong**. Please correct:
-
-| Picture | It shows | Correct |
-|---|---|---|
-| Part 8, $\int\sin^3x\cos^3x$ | $-\frac{\cos2x}{16}+\frac{\cos6x}{192}$ | $-\frac{3\cos2x}{64}+\frac{\cos6x}{192}$ |
-| Part 12, $\int\sin^6x$ | $\ldots-\frac{3\sin2x}{16}\ldots$ (from $-12\cos2x$) | $\frac{5x}{16}-\frac{15\sin2x}{64}+\frac{3\sin4x}{64}-\frac{\sin6x}{192}$ (it must be $-15\cos2x$) |
-| Part 15, $\int\frac{\sin x}{1-\sin x}$ | $-\ln\lvert1-\sin x\rvert$ | $\sec x+\tan x-x$ |
-| Part 17, $\int\frac{\sin x-\cos x}{\sin x+\cos x}$ | $x+\ln\lvert\sin x+\cos x\rvert$ | $-\ln\lvert\sin x+\cos x\rvert$ (Part 16 is right) |
-| Part 18, $\int\frac{\sin x+\cos x}{1+\sin2x}$ | $-\ln\lvert\sin x+\cos x\rvert$ | $\frac1{\sqrt2}\ln\left\lvert\tan\left(\frac x2+\frac\pi8\right)\right\rvert$ |
-| Part 27, $\int\frac{\sin x+\cos x}{1+\sin x\cos x}$ | logarithm with $\sqrt2\tan\frac x2$ | $\frac1{\sqrt3}\ln\left\lvert\frac{\sqrt3+\sin x-\cos x}{\sqrt3-\sin x+\cos x}\right\rvert$ |
-
-All were tested by differentiating.
+**Study notes "Exercise 7.3".** Seven final answers are **wrong** (questions 5, 9, 12, 14, 15, 18 and 24). The first page of the PDF has the right ones. Read it first.
 
 **Chapter notes (PDF, 19 pages):**
 
@@ -36,7 +25,7 @@ All were tested by differentiating.
 | 17, example 1 | $2x+3=2(x^2+x)-2x+3$ and the task stays unfinished | that equation is false. Split: $\frac{2x+3}{x(x+1)}=\frac3x-\frac1{x+1}$, result $3\ln\lvert x\rvert-\ln\lvert x+1\rvert$ |
 | 13 | only the first properties of definite integrals | $a+b-x$, odd and even, and the limit of a sum are missing. They are the most asked part: see concepts 8 to 12 |
 
-**Album "Integral Calculus" (21 pages):** correct and good. Pages 17–19 belong to Application of Integrals.
+**Study notes "Integral Calculus".** The first page of the PDF lists all corrections. Read it first. PDF pages 19 to 21 belong to Application of Integrals.
 
 ---
 
@@ -46,5 +35,5 @@ Sign in with the Google account these files are shared with.
 
 | Folder | What is inside |
 |---|---|
-| **[Notes](https://drive.google.com/drive/folders/1MtZr0kZcV5axNFkMKDUQuqMfd0UbsWme)** | chapter notes · Exercise 7.3 solutions (27 pages) · Integral calculus (21 pages) |
+| **[Notes](https://drive.google.com/drive/folders/1MtZr0kZcV5axNFkMKDUQuqMfd0UbsWme)** | chapter notes · Exercise 7.3 solutions (27 pages, read the first page: corrections) · Integral calculus (21 pages, read the first page: corrections) |
 | **[Formulas](https://drive.google.com/drive/folders/1CjoZyDaGUWQLhzFNbfy0UVz61lz8QCOa)** | one-page formula sheet |

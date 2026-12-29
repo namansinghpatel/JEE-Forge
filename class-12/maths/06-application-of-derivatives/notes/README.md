@@ -27,7 +27,7 @@ _No pages yet._ To add one: put the photo in `my-pages/`, named like `2026-12-24
 | 7, last row of the table | inflection: "$f'$ changes sign (e.g. $+$ to $+$)" | $f'$ does **not** change its sign. $f''$ changes its sign |
 | 6, picture | the point $Q(x+dx,\ y+dy)$ lies on the curve | on the curve is $(x+\Delta x,\ y+\Delta y)$; $y+dy$ lies on the **tangent** |
 
-**Album "Differential Calculus" (21 pages):** correct. Pages 12, 13 and 15–20 belong to this chapter.
+**Study notes "Differential Calculus".** The first page of the PDF lists all corrections. Read it first. PDF pages 14, 15 and 17 to 22 belong to this chapter.
 
 ---
 

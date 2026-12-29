@@ -41,6 +41,8 @@ These $21$ posters look nice, but several contain **wrong mathematics**. Please 
 
 The posters "Properties of circle", "Equation of circle" and the two hyperbola examples with a given focus are correct.
 
+**Study notes "Circle Geometry" and "Circle Theorems".** The first page of the PDF lists all corrections. Read it first.
+
 ---
 
 ## 📎 Material (Google Drive)
@@ -49,5 +51,5 @@ Sign in with the Google account these files are shared with.
 
 | Folder | What is inside |
 |---|---|
-| **[Notes](https://drive.google.com/drive/folders/1X3CHO1wcS2qdiuuSH3z8lgfSVYZtS2CZ)** | Circle geometry (21 pages) · Circle theorems (21 pages) |
+| **[Notes](https://drive.google.com/drive/folders/1X3CHO1wcS2qdiuuSH3z8lgfSVYZtS2CZ)** | Circle geometry (21 pages, read the first page: corrections) · Circle theorems (21 pages, read the first page: corrections) |
 | **[Formulas](https://drive.google.com/drive/folders/1u8v3eM6qaTJawRGAHxakc5c2AyaiQQhL)** | formula posters (read the first page: corrections) · one-page formula sheet |
