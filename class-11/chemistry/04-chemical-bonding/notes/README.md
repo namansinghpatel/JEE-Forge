@@ -44,8 +44,7 @@ These sheets are useful, but please correct these points on your copy:
 
 Sign in with the Google account these files are shared with.
 
-| What | Open |
+| Folder | What is inside |
 |---|---|
-| Chapter notes (PDF) | [Open in Drive](https://drive.google.com/file/d/1rh6AYhBt5DLbbp7ar1N9yVxxe5tvo8jh/view) |
-| Same notes as pictures | [Open folder: file `..._photos.pdf`](https://drive.google.com/drive/folders/162zntvZV73dIKrc6k0kenlcF2bbcF4_U) |
-| Old one-page formula sheet | [Open in Drive](https://drive.google.com/file/d/1hiIgXS9k7ixQ6BylJfR_m3GBq3GRjvqM/view) |
+| **[Notes](https://drive.google.com/drive/folders/162zntvZV73dIKrc6k0kenlcF2bbcF4_U)** | chapter notes |
+| **[Formulas](https://drive.google.com/drive/folders/188SQ3culexc9EJmrdTRnsBc2tEUE9xKs)** | one-page formula sheet |

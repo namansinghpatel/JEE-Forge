@@ -39,7 +39,7 @@ These sheets are useful, but please correct these points on your copy:
 
 Sign in with the Google account these files are shared with.
 
-| What | Open |
+| Folder | What is inside |
 |---|---|
-| Chapter notes (PDF) | [Open in Drive](https://drive.google.com/file/d/1vjSDd9oQx8_8Ht9Q-bTetKoeQGNJ75EK/view) |
-| Formula posters: centre of mass, rotational motion | [Open folder](https://drive.google.com/drive/folders/1yBcv8XHgG-KjaY60Uk9E6ESAs16zLDZP) |
+| **[Notes](https://drive.google.com/drive/folders/1hEQrZL2mTc14mTLsp2FMUNlOvtYkrdi1)** | chapter notes |
+| **[Formulas](https://drive.google.com/drive/folders/1IDheDA4pLY7lS4SUbntbsntULCc0Sn3w)** | formula posters (read the first page: corrections) |

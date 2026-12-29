@@ -18,8 +18,7 @@ _No pages yet._ To add one: put the photo in `my-pages/`, named like `2026-12-24
 
 Sign in with the Google account these folders are shared with.
 
-| What | Open |
+| Folder | What is inside |
 |---|---|
-| Chapter notes (PDF) | [Open in Drive](https://drive.google.com/file/d/1fQlJ7cFGUXWJ0jWU9tVkJ7UptXsSEHMi/view) |
-| Formula posters: work–energy, collisions | [Open folder](https://drive.google.com/drive/folders/19H0R0ydqAqVvle9-2YCoby0Fcdxodgwl) |
-| Extra notes, 20 concepts page by page | [Open folder](https://drive.google.com/drive/folders/16YvCKZnS-jLGef_WRqeMg7OzAq-BLQlb) |
+| **[Notes](https://drive.google.com/drive/folders/1dMS_zl0FzuWshDm1Sx05w_7NQbkqgGer)** | chapter notes · Work energy power study notes (21 pages) |
+| **[Formulas](https://drive.google.com/drive/folders/1BWYVxaWwHMUMkwqhrraL3npHdmGDS-T8)** | formula posters (read the first page: corrections) |

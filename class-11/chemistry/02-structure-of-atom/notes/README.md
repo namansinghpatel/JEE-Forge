@@ -47,9 +47,9 @@ The extra $100$-page notes are good on this chapter. Their second part is about 
 
 Sign in with the Google account these files are shared with.
 
-| What | Open |
+| Folder | What is inside |
 |---|---|
-| Chapter notes (PDF) | [Open in Drive](https://drive.google.com/file/d/1ITaJrOsdz_2KV-fVQg7SFSMdz6yvearK/view) |
-| Same notes as pictures | [Open folder: file `..._photos.pdf`](https://drive.google.com/drive/folders/1uFsU1V6uOWb3YiaOp1uX-_7vhKiSGV0O) |
-| Formula posters 1 to 5 | [Open folder](https://drive.google.com/drive/folders/11lkoCWd_dNTljGRDPmwO76dCmMnBbUc6) |
-| Atomic Structure and the Periodic Table, 100 pages | [Open folder](https://drive.google.com/drive/folders/1cbY9yj8vDqJwyNFBZ_rJgi1E7m4iCj31) |
+| **[Notes](https://drive.google.com/drive/folders/1uFsU1V6uOWb3YiaOp1uX-_7vhKiSGV0O)** | chapter notes · Atomic structure and periodic table (101 pages) |
+| **[Formulas](https://drive.google.com/drive/folders/11lkoCWd_dNTljGRDPmwO76dCmMnBbUc6)** | formula posters (read the first page: corrections) |
+
+The 101-page PDF: up to page 60 is this chapter, from page 61 it is the periodic table (Chapter 3).

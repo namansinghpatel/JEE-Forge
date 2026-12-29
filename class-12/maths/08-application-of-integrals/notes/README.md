@@ -36,8 +36,9 @@ _No pages yet._ To add one: put the photo in `my-pages/`, named like `2026-12-24
 
 Sign in with the Google account these files are shared with.
 
-| What | Open |
+| Folder | What is inside |
 |---|---|
-| Chapter notes (PDF, 14 pages) | [Open in Drive](https://drive.google.com/file/d/1U8pSFfJ5xqA4-ybzZtFK9xQYAEMOT06-/view) |
-| Album: Integral Calculus | [Open in Drive](https://drive.google.com/drive/folders/1dcHtK-0FlNV2RGrxyKFif2ATwIF4XgVw) |
-| Older formula sheet (PDF) | [Open in Drive](https://drive.google.com/file/d/1C25iqUQa2Tfg6QPe-bg2dKkejS7ka0Tq/view) |
+| **[Notes](https://drive.google.com/drive/folders/15osLjNhS0WZueLFuJbwsQl14p5qUsXnF)** | chapter notes |
+| **[Formulas](https://drive.google.com/drive/folders/14tk8chlS3TYlUCbLH0O9h3XgrHtebgWk)** | one-page formula sheet |
+
+Also useful: `integral-calculus` in the [Notes of Chapter 7](https://drive.google.com/drive/folders/1MtZr0kZcV5axNFkMKDUQuqMfd0UbsWme).

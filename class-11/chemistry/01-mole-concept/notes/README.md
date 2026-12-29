@@ -48,8 +48,7 @@ Other points in the same notes:
 
 Sign in with the Google account these files are shared with.
 
-| What | Open |
+| Folder | What is inside |
 |---|---|
-| Chapter notes (PDF) | [Open in Drive](https://drive.google.com/file/d/1ZmCohGqDDYv8nu7SUsC_dg4j1U2-bizo/view) |
-| Same notes as pictures (17 pages) | [Open PDF](https://drive.google.com/file/d/11l-cDHeKP2Chs8XRd0RW3tHf43NorD6H/view) |
-| Old formula sheet (PDF) | [Open in Drive](https://drive.google.com/file/d/1w_1SpDYxBeCoWCd-5w6Tqm3fbv1HC46u/view) |
+| **[Notes](https://drive.google.com/drive/folders/11UJKFDH71ZKZkdkS7CvKjE_DTL3Jhc_Z)** | chapter notes |
+| **[Formulas](https://drive.google.com/drive/folders/1sDEEiuzdZZaUUwtb4g_E0AT0uF4xi_mx)** | one-page formula sheet |

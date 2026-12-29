@@ -37,7 +37,7 @@ These sheets are useful, but please correct these points on your copy:
 
 Sign in with the Google account these files are shared with.
 
-| What | Open |
+| Folder | What is inside |
 |---|---|
-| Chapter notes (PDF) | [Open in Drive](https://drive.google.com/file/d/1AbnT5YtiSV3JcnXZhvGJ7GPKLFI4y_d5/view) |
-| Formula posters: units, dimensions, vernier callipers | [Open folder](https://drive.google.com/drive/folders/1mZm7vjIk-nUpMpLgTA8KE-Mi65wcCB2R) |
+| **[Notes](https://drive.google.com/drive/folders/1gOYLMxiFMsxwcSCdniQNnhQBOYsFg--c)** | chapter notes |
+| **[Formulas](https://drive.google.com/drive/folders/1zPGv8sbRI4zpo7orfBhWUqrre1WddkiU)** | formula posters (read the first page: corrections) |

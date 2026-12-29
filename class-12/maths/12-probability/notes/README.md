@@ -31,6 +31,7 @@ _No pages yet._ To add one: put the photo in `my-pages/`, named like `2026-12-24
 
 Sign in with the Google account these files are shared with.
 
-| What | Open |
+| Folder | What is inside |
 |---|---|
-| Chapter notes (PDF, 14 pages) | [Open in Drive](https://drive.google.com/file/d/1qhztLYto5o9rrPkyG1rNPX0n4Q4TcMlX/view) |
+| **[Notes](https://drive.google.com/drive/folders/10B0aaiKkhylnNnbyorgfVb6J3n7NVM2I)** | chapter notes · Probability theory (21 pages) |
+| **[Formulas](https://drive.google.com/drive/folders/1ZaOBQ-9_XvhgmWYrspSeC-wkF4jgNXJt)** | one-page formula sheet |

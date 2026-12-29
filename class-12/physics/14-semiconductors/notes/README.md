@@ -33,6 +33,7 @@ _No pages yet._ To add one: put the photo in `my-pages/`, named like `2026-12-24
 
 Sign in with the Google account these files are shared with.
 
-| What | Open |
+| Folder | What is inside |
 |---|---|
-| Chapter notes (PDF, 18 pages) | [Open in Drive](https://drive.google.com/file/d/15jhxq1ZJYIWAgMCSfn_NVg6KKoYAToDQ/view) |
+| **[Notes](https://drive.google.com/drive/folders/1IozTS5oGCoImHcoH-q9224pBgB9I0UIw)** | chapter notes |
+| **[Formulas](https://drive.google.com/drive/folders/1PhQhTxmYtDlgW-bFQOPrvDkEY7vHqo3y)** | one-page formula sheet |

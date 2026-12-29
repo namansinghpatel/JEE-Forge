@@ -36,7 +36,7 @@ Page 1 announces binary operations. They are no longer in the syllabus and are n
 
 Sign in with the Google account these files are shared with.
 
-| What | Open |
+| Folder | What is inside |
 |---|---|
-| Chapter notes (PDF, 17 pages) | [Open in Drive](https://drive.google.com/file/d/1rKul6xKQbojFr3q_3L7FHCA1K1Ttgq8m/view) |
-| Older formula sheet (PDF) | [Open in Drive](https://drive.google.com/file/d/1aUi-WrI_-aH2v-B3Vmejp6rBri23QRGf/view) |
+| **[Notes](https://drive.google.com/drive/folders/1DlgZeJsWy7bqaNnrNyBwsDsj-0JO0M37)** | chapter notes |
+| **[Formulas](https://drive.google.com/drive/folders/1zrSnwh6UL_iLBzqWLxMcanEP2lB-9Y1t)** | one-page formula sheet |

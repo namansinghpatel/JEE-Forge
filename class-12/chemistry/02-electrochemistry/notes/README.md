@@ -39,7 +39,7 @@ The pages 2, 3 and 4 are bound in the wrong order.
 
 Sign in with the Google account these files are shared with.
 
-| What | Open |
+| Folder | What is inside |
 |---|---|
-| Chapter notes (PDF, 17 pages) | [Open in Drive](https://drive.google.com/file/d/1QrrfrUEI4ZVZJ6h0a1w485UukxxO38UP/view) |
-| Older formula sheet (PDF) | [Open in Drive](https://drive.google.com/file/d/1GL_KAJEiWGSxUUvRZeUjHJyjQgm7jw13/view) |
+| **[Notes](https://drive.google.com/drive/folders/1U_0LQaeUL8cFpmk3AuTUmreggyqYaCAO)** | chapter notes |
+| **[Formulas](https://drive.google.com/drive/folders/1BpLPCxAv8kvhUHxB5R2FBtCEXxJ8f7Ez)** | one-page formula sheet |

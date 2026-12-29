@@ -39,7 +39,7 @@ _No pages yet._ To add one: put the photo in `my-pages/`, named like `2026-12-24
 
 Sign in with the Google account these files are shared with.
 
-| What | Open |
+| Folder | What is inside |
 |---|---|
-| Chapter notes (PDF, 18 pages) | [Open in Drive](https://drive.google.com/file/d/1GYu32UGQDkNnbVuI89BaB3vzwvflnZs1/view) |
-| Album: Haloalkanes and Haloarenes (19 pictures) | [Open PDF](https://drive.google.com/file/d/1YJajSmSVgdcQ8G5hDII1c6UtTXXL1T-G/view) |
+| **[Notes](https://drive.google.com/drive/folders/1wvtq-bCAlQ5A5KWm_4H67zavSI1dpFk0)** | chapter notes |
+| **[Formulas](https://drive.google.com/drive/folders/1iqFeGxciKKA1NsNPOOKiTVXVBagSlNsj)** | one-page formula sheet |

@@ -42,8 +42,9 @@ The PDF ends after pH. **Common ion, buffers and $K_{sp}$ are only in the pictur
 
 Sign in with the Google account these files are shared with.
 
-| What | Open |
+| Folder | What is inside |
 |---|---|
-| Chapter notes (PDF; pages 12 to 15 belong to this half) | [Open in Drive](https://drive.google.com/file/d/1O7QdlCd3XhXy1zvHvnu1KjXL2cT5QTHq/view) |
-| Same notes as pictures (with pages 16 to 18: buffers, $K_{sp}$) | [Open folder: file `..._photos.pdf`](https://drive.google.com/drive/folders/1_yyP_DjG0hvdrD88S-tujVZu_nhn6YGb) |
-| Formula posters 1 to 5 | [Open folder](https://drive.google.com/drive/folders/1uKpLuSPEOKKcbglWymyLtRN9fq6P_NUt) |
+| **[Notes](https://drive.google.com/drive/folders/1_yyP_DjG0hvdrD88S-tujVZu_nhn6YGb)** | chapter notes |
+| **[Formulas](https://drive.google.com/drive/folders/1uKpLuSPEOKKcbglWymyLtRN9fq6P_NUt)** | formula posters (read the first page: corrections) |
+
+In the chapter notes, start from page 12. Pages 18 to 20 are buffers, $K_{sp}$ and quick revision.

@@ -47,7 +47,7 @@ The posters "Properties of circle", "Equation of circle" and the two hyperbola e
 
 Sign in with the Google account these files are shared with.
 
-| What | Open |
+| Folder | What is inside |
 |---|---|
-| All 21 posters on conic sections | [Open the folder in Drive](https://drive.google.com/drive/folders/1_98MG8CYh1Lm1kPwkHy7a1cj5zwjX0aH) |
-| Album "Circle Geometry", 21 pages (Class 9 and 10 theorems, good for revision) | on the laptop: `PP-Knowledge-Base/_Sorted/JEE-Forge/Mathematics/Circle_Geometry_done` |
+| **[Notes](https://drive.google.com/drive/folders/1X3CHO1wcS2qdiuuSH3z8lgfSVYZtS2CZ)** | Circle geometry (21 pages) · Circle theorems (21 pages) |
+| **[Formulas](https://drive.google.com/drive/folders/1u8v3eM6qaTJawRGAHxakc5c2AyaiQQhL)** | formula posters (read the first page: corrections) · one-page formula sheet |

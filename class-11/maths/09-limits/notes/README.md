@@ -24,7 +24,7 @@ Pages 2 to 9 and 19 of the album "Differential Calculus" fit this chapter and I 
 
 Sign in with the Google account these files are shared with.
 
-| What | Open |
+| Folder | What is inside |
 |---|---|
-| Old one-page formula sheet | [Open in Drive](https://drive.google.com/file/d/1FhQQOjNQepJXegJBmfE5VyGEi_Q4RZMt/view) |
-| Album "Differential Calculus", 21 pages | on the laptop: `PP-Knowledge-Base/_Sorted/JEE-Forge/Mathematics/Differential_Calculus` |
+| **[Notes](https://drive.google.com/drive/folders/1E5QxqYfRhgyP_wswQQl-U9zrx8ZsEBob)** | empty for now |
+| **[Formulas](https://drive.google.com/drive/folders/1lT3-P3U9Tz1lP2yIbdrq3YWY9N-x0dbN)** | one-page formula sheet |

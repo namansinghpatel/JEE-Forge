@@ -31,9 +31,7 @@ Not in the albums, but needed for JEE: sums into products, general solutions, $a
 
 Sign in with the Google account these files are shared with.
 
-| What | Open |
+| Folder | What is inside |
 |---|---|
-| Old one-page formula sheet | [Open in Drive](https://drive.google.com/file/d/1eyB70t5JMcFpoOkD5frcqiE0FG01Gvtz/view) |
-| Album "Trigonometry", 21 pages | on the laptop: `PP-Knowledge-Base/_Sorted/JEE-Forge/Mathematics/Trigonometry_done` |
-| Album "Angles of Elevation and Depression", 21 pages | on the laptop, same folder: `Angles_of_Elevation_&_Depression_done` |
-| Album "Bearings and Distances", 31 pages | on the laptop, same folder: `Bearings_&_Distances_done` |
+| **[Notes](https://drive.google.com/drive/folders/12sEZzq2afBVxCcn55gaDrqyyYE7elqFc)** | Angles of elevation and depression (21 pages) · Bearings and distances (31 pages) · Trigonometry (21 pages) |
+| **[Formulas](https://drive.google.com/drive/folders/1Aq4Q5KHQtM4sVdi7qvJRIrWtBkPBHVl2)** | one-page formula sheet |

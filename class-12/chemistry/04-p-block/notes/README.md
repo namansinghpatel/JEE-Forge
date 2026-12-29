@@ -27,6 +27,7 @@ There is no scan of a coaching note for this chapter in the vault yet: the folde
 
 Sign in with the Google account these files are shared with.
 
-| What | Open |
+| Folder | What is inside |
 |---|---|
-| No scan yet | put your own pages into `notes/my-pages/` |
+| **[Notes](https://drive.google.com/drive/folders/1AlVUX9cArvx3t5HjTGaH3sudAhwQ_Abm)** | empty for now |
+| **[Formulas](https://drive.google.com/drive/folders/17FN7_pJEJkIQdzpLhE-w-X7p8ZcZiYjX)** | empty for now |

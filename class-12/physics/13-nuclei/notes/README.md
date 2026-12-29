@@ -43,7 +43,7 @@ _No pages yet._ To add one: put the photo in `my-pages/`, named like `2026-12-24
 
 Sign in with the Google account these files are shared with.
 
-| What | Open |
+| Folder | What is inside |
 |---|---|
-| Chapter notes (PDF, 17 pages) | [Open in Drive](https://drive.google.com/file/d/1uU1OEbWv12nyCQV57vKDtKBcarzphbVV/view) |
-| Mind map and formula poster | your folder `Class-12/Physics/13-Nuclei` |
+| **[Notes](https://drive.google.com/drive/folders/1KK01ApqLNeHJEKrpi0yEH_nqpi-JwgG_)** | chapter notes · Nuclear physics (31 pages) |
+| **[Formulas](https://drive.google.com/drive/folders/1QiFQQLmvBFt3nzaHzO1V-bV_fkpBfnxm)** | formula posters (read the first page: corrections) |

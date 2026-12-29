@@ -48,8 +48,7 @@ These sheets are useful, but please correct these points on your copy:
 
 Sign in with the Google account these files are shared with.
 
-| What | Open |
+| Folder | What is inside |
 |---|---|
-| Chapter notes (PDF) | [Open in Drive](https://drive.google.com/file/d/1QRjNehFQydlvog5cuRgsoj2HntiBXj-Z/view) |
-| Same notes as pictures | [Open folder: file `..._photos.pdf`](https://drive.google.com/drive/folders/1Q_PHstTQRQBTPGI7rtfhTqxtpvOm9UZY) |
-| Old one-page formula sheet | [Open in Drive](https://drive.google.com/file/d/1ulM3sKigl1GTRT9I-xUrjZ0hwe8nd7Bt/view) |
+| **[Notes](https://drive.google.com/drive/folders/1Q_PHstTQRQBTPGI7rtfhTqxtpvOm9UZY)** | chapter notes · Organic chemistry notes set 2 (20 pages) |
+| **[Formulas](https://drive.google.com/drive/folders/1X49pGPKWmxaHJNlUKXuzVTogVwgNUbnl)** | one-page formula sheet |

@@ -31,7 +31,7 @@ The poster "Functions – 20 important types" is good. Please correct these poin
 
 Sign in with the Google account these files are shared with.
 
-| What | Open |
+| Folder | What is inside |
 |---|---|
-| Poster: graphs of 20 functions | [Open in Drive](https://drive.google.com/file/d/1ReP5hUypINGMBLHs2MfY3pSDz1uPK-my/view) |
-| Old one-page formula sheet | [Open in Drive](https://drive.google.com/file/d/1mgHPARXpkMp2fx5Deewq_j95uakFmJDZ/view) |
+| **[Notes](https://drive.google.com/drive/folders/1BrHS2mC1RyX3zKi8xF35K3nKYF3qGdSc)** | Set theory (20 pages) |
+| **[Formulas](https://drive.google.com/drive/folders/1Ut3vEHrHUWKpSwDGB09lt7StyesOTDu7)** | one-page formula sheet · poster "Graphs of Functions" |

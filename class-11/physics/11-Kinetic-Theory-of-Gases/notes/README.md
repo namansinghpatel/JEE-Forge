@@ -39,8 +39,7 @@ These sheets are useful, but please correct these points on your copy:
 
 Sign in with the Google account these files are shared with.
 
-| What | Open |
+| Folder | What is inside |
 |---|---|
-| Chapter notes (PDF) | [Open in Drive](https://drive.google.com/file/d/1Po0dF_2GNgQlQAoUEftz-D9o7z-6G-FY/view) |
-| Formula poster | [Open folder](https://drive.google.com/drive/folders/1J_4ZyctPXLIRu0BuAVjfUj7GDppgqCb7) |
-| Extra notes, 31 pages | [Open folder](https://drive.google.com/drive/folders/12dun9LLdODCqZKF5XQ2iv8avonTi07MO) |
+| **[Notes](https://drive.google.com/drive/folders/1W-VlU9RrzUtVwQue1uZkdGKhiAsxngZa)** | chapter notes · Kinetic theory study notes (31 pages) |
+| **[Formulas](https://drive.google.com/drive/folders/1J_4ZyctPXLIRu0BuAVjfUj7GDppgqCb7)** | poster "Kinetic Theory of Gases" |

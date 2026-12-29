@@ -32,6 +32,7 @@ _No pages yet._ To add one: put the photo in `my-pages/`, named like `2026-12-24
 
 Sign in with the Google account these files are shared with.
 
-| What | Open |
+| Folder | What is inside |
 |---|---|
-| Chapter notes (PDF, 18 pages) | [Open in Drive](https://drive.google.com/file/d/1wxdXbOhZbdAkVIJrNy7Sq_pIjaarHrzv/view) |
+| **[Notes](https://drive.google.com/drive/folders/1vqRThTPlgBR4nHp3QC0N8LUG4Da-o2kk)** | chapter notes |
+| **[Formulas](https://drive.google.com/drive/folders/1_O7BaKU16831ZSaMljnVE0LffxrhaiAr)** | poster "Electromagnetic Waves" |

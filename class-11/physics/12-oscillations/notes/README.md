@@ -43,8 +43,7 @@ _No pages yet._ To add one: put the photo in `my-pages/`, named like `2026-12-24
 
 Sign in with the Google account these files are shared with.
 
-| What | Open |
+| Folder | What is inside |
 |---|---|
-| Chapter notes (PDF) | [Open in Drive](https://drive.google.com/file/d/1Ddbwdq9tZ0wmCn-tRM84z7C0DqlEYsUC/view) |
-| Poster "SHM" | [Open in Drive](https://drive.google.com/file/d/1bPJCCmEceOT5K7OIthq2-P-kpWA726qK/view) |
-| Album "Simple Harmonic Motion", 21 pages | [Open folder](https://drive.google.com/drive/folders/1PCAs2TRcHT7N1ybrk5M_HjowJRxmMEUF) |
+| **[Notes](https://drive.google.com/drive/folders/1JCDg-mLTMfpv7KNq_EuusoehOuHCMBAy)** | chapter notes · Simple harmonic motion (21 pages) |
+| **[Formulas](https://drive.google.com/drive/folders/1oa4_Qy25bb7yI0XgIpqUbiTTfDzYhYQr)** | poster "Simple Harmonic Motion" |

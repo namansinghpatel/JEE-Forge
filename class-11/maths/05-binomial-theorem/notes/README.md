@@ -18,6 +18,7 @@ _No pages yet._ To add one: put the photo in `my-pages/`, named like `2026-12-24
 
 Sign in with the Google account these files are shared with.
 
-| What | Open |
+| Folder | What is inside |
 |---|---|
-| Old one-page formula sheet | [Open in Drive](https://drive.google.com/file/d/1kKFxWWd8LnMd8JSNNkhe-ucBrHZ0kCqi/view) |
+| **[Notes](https://drive.google.com/drive/folders/1lUz8Hvr3KUwKSfTXxYdt0Fl6FWQZ-tm2)** | empty for now |
+| **[Formulas](https://drive.google.com/drive/folders/1HiRcNWEpZEfjgqkNmuO7S6Y7JoHYb4gK)** | one-page formula sheet |

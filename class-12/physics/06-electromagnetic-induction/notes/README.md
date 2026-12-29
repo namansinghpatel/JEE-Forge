@@ -46,9 +46,9 @@ _No pages yet._ To add one: put the photo in `my-pages/`, named like `2026-12-24
 
 Sign in with the Google account these files are shared with.
 
-| What | Open |
+| Folder | What is inside |
 |---|---|
-| Chapter notes (PDF, 18 pages) | [Open in Drive](https://drive.google.com/file/d/12lCEXOuTnmG3lyN5kq27RNFS4W0mO8U0/view) |
-| Album: Magnetic Field Theory, pages 14–18 | [Open in Drive](https://drive.google.com/drive/folders/1pxKXbOV-B1hbYSJTTAY4p3eHgI7UJxwj) |
-| Poster "EMI, most important formulas" | [Open in Drive](https://drive.google.com/file/d/1GfUi6z2Oaq2VDHeXL3V2lt2aYRVe6PgM/view) |
-| Poster "EMI, 60 points" | [Open in Drive](https://drive.google.com/file/d/17fHWrXYMTrb4XCsL7gkmIrHzb75smVn5/view) |
+| **[Notes](https://drive.google.com/drive/folders/1-3kJG13gUWZdT6D86fPyoshft_5LD8nX)** | chapter notes |
+| **[Formulas](https://drive.google.com/drive/folders/1Y40JWO_gby0N4UZW6Ub3F36AkkLHIKuj)** | formula posters (read the first page: corrections) |
+
+Also useful: pages 14 to 18 of `magnetic-field-theory` in the [Notes of Chapter 4](https://drive.google.com/drive/folders/1MMZYa7SaTySXUw2nDBQQAURw8s-Xf6Cr).

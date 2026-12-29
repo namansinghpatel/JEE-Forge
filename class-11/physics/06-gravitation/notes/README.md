@@ -41,8 +41,7 @@ Page 17 is missing in the PDF.
 
 Sign in with the Google account these files are shared with.
 
-| What | Open |
+| Folder | What is inside |
 |---|---|
-| Chapter notes (PDF) | [Open in Drive](https://drive.google.com/file/d/1IpE6rFQijAFzhPI1m7fIMYWqt09dY9q-/view) |
-| Formula poster | [Open in Drive](https://drive.google.com/file/d/1gmAbiFA9WpBYmxGXvqpaZH9l80AFHUM_/view) |
-| Album "Escape Velocity", 21 pages | on the laptop: `PP-Knowledge-Base/_Sorted/JEE-Forge/Physics/Escape_Velocity_done` |
+| **[Notes](https://drive.google.com/drive/folders/1qdwsw1tGEWfqGof5ERquOAhJ9WqZOQ9K)** | chapter notes · Escape velocity (21 pages) |
+| **[Formulas](https://drive.google.com/drive/folders/16esaMbzwTmHZx_bMGIfHQm_GHgAOR4hq)** | poster "Gravitation" |

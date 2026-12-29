@@ -42,9 +42,7 @@ _No pages yet._ To add one: put the photo in `my-pages/`, named like `2026-12-24
 
 Sign in with the Google account these files are shared with.
 
-| What | Open |
+| Folder | What is inside |
 |---|---|
-| Chapter notes (PDF, 18 pages) | [Open in Drive](https://drive.google.com/file/d/1U0I21RlJ6xiaxYlITUOStzWYF4yp1cR_/view) |
-| Poster "Electric Charges" | [Open in Drive](https://drive.google.com/file/d/1R8wmETE4MnKY2o9su0brE1lQW6BvPiKn/view) |
-| Poster "Electrostatic formulas" | [Open in Drive](https://drive.google.com/file/d/1AgB5D0t5hV33U-VDyMhzlUSPJBuHOLbL/view) |
-| Mind map "Electrostatics", 60 points | [Open in Drive](https://drive.google.com/file/d/1D50nJJ7x-WwVxBDWqI_7YjUyvEw-HaL-/view) |
+| **[Notes](https://drive.google.com/drive/folders/1VMnbAbYNYicNh3UNG4kg7_RDpCHhsQrN)** | chapter notes |
+| **[Formulas](https://drive.google.com/drive/folders/18Wb-G_195yXOdHsfTjnanCwx99BfYoR2)** | formula posters (read the first page: corrections) |

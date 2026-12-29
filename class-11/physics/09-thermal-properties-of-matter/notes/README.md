@@ -38,7 +38,7 @@ _No pages yet._ To add one: put the photo in `my-pages/`, named like `2026-12-24
 
 Sign in with the Google account these files are shared with.
 
-| What | Open |
+| Folder | What is inside |
 |---|---|
-| Chapter notes (PDF) | [Open in Drive](https://drive.google.com/file/d/13O9OXxSvlCEaVs1jbpT11KIgm_w9d8J9/view) |
-| Poster "Heat Transfer" | [Open in Drive](https://drive.google.com/file/d/12Fn3DX2HaDW8hWIRycrq5sYNrNHRDVL_/view) |
+| **[Notes](https://drive.google.com/drive/folders/1ccAkwkMBvc5unnk7Afq18ekBQ4a08bq-)** | chapter notes |
+| **[Formulas](https://drive.google.com/drive/folders/1oWe5nhe0LgdRdroP_KZHVhSA3Gb5YRkm)** | poster "Heat Transfer" |

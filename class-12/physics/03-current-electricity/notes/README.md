@@ -40,10 +40,7 @@ _No pages yet._ To add one: put the photo in `my-pages/`, named like `2026-12-24
 
 Sign in with the Google account these files are shared with.
 
-| What | Open |
+| Folder | What is inside |
 |---|---|
-| Chapter notes (PDF, 19 pages) | [Open in Drive](https://drive.google.com/file/d/1zwos0cqch6ezvbfKIbMpb_Kuolzv_3eO/view) |
-| Poster "Most important formulas" | [Open in Drive](https://drive.google.com/file/d/1L7jwl_89GIRDl_PxZZWHSYfds-oD8Odn/view) |
-| Poster "30 connected cases" | [Open in Drive](https://drive.google.com/file/d/1Ju_Pt1C85ie0tIZKY3BfOL0qt2wy0h4V/view) |
-| Mind map, 60 points | [Open in Drive](https://drive.google.com/file/d/1BT9c55l8xPMfyVqAuvzatSv_nWWmiIdj/view) |
-| Album "EMF and Ohm's Law", 26 pages | [Open folder](https://drive.google.com/drive/folders/1w5AliWlHQOZO-LWLf_MvQL15CLAea6Cn) |
+| **[Notes](https://drive.google.com/drive/folders/1vP-_1SuxEirNFS7HLJ6WVg7m2WsvhJgH)** | chapter notes · Emf and ohms law (26 pages) |
+| **[Formulas](https://drive.google.com/drive/folders/1xyrcq1GWNKesU7orunBfkPzIdWYIHa49)** | formula posters (read the first page: corrections) |

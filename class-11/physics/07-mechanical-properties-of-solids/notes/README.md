@@ -43,7 +43,7 @@ _No pages yet._ To add one: put the photo in `my-pages/`, named like `2026-12-24
 
 Sign in with the Google account these files are shared with.
 
-| What | Open |
+| Folder | What is inside |
 |---|---|
-| Chapter notes (PDF) | [Open in Drive](https://drive.google.com/file/d/10KjzMtMANdz1CT_Cq7lzoKXtcHO3HIZ1/view) |
-| Poster "Elasticity" | [Open in Drive](https://drive.google.com/file/d/1HC0M_3zhd17L6PTW1cIshiWwIO4pgwSK/view) |
+| **[Notes](https://drive.google.com/drive/folders/1jTiHR7vl0mJewsrcOot7PiuMZ-fukURl)** | chapter notes |
+| **[Formulas](https://drive.google.com/drive/folders/1rf5oirU0KQ6fmaRMRO2GYM4WaP8_4cfh)** | poster "Elasticity" |

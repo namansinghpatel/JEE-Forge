@@ -44,9 +44,7 @@ _No pages yet._ To add one: put the photo in `my-pages/`, named like `2026-12-24
 
 Sign in with the Google account these files are shared with.
 
-| What | Open |
+| Folder | What is inside |
 |---|---|
-| Chapter notes (PDF, 17 pages) | [Open in Drive](https://drive.google.com/file/d/1rab0faaV1qHpFlpKjuWReqZEOKpQDuTq/view) |
-| Album: Magnetic Field Theory | [Open in Drive](https://drive.google.com/drive/folders/1pxKXbOV-B1hbYSJTTAY4p3eHgI7UJxwj) |
-| Poster "Magnetic Effect of Current", 60 points | [Open in Drive](https://drive.google.com/file/d/1EH0j6gLssqTY4obDify_xSNPW3F6YwYU/view) |
-| Poster "Magnetism" | [Open in Drive](https://drive.google.com/file/d/1PhV9h1BAaaRtSsTKOxsc_3myaZg0RsUu/view) |
+| **[Notes](https://drive.google.com/drive/folders/1MMZYa7SaTySXUw2nDBQQAURw8s-Xf6Cr)** | chapter notes · Magnetic field theory (21 pages) |
+| **[Formulas](https://drive.google.com/drive/folders/1BeMOd629GrteTfRuiFDxJQ9O-5X0NJ2u)** | formula posters (read the first page: corrections) |

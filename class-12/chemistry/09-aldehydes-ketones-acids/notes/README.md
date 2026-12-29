@@ -39,7 +39,7 @@ _No pages yet._ To add one: put the photo in `my-pages/`, named like `2026-12-24
 
 Sign in with the Google account these files are shared with.
 
-| What | Open |
+| Folder | What is inside |
 |---|---|
-| Chapter notes (PDF, 20 pages) | [Open in Drive](https://drive.google.com/file/d/13_lZl5qXQJSfMYmFL5CZ-UP97N9LUPhR/view) |
-| Album: Aldehydes, Ketones, Carboxylic Acids | [Open folder: file `..._photos.pdf`](https://drive.google.com/drive/folders/1xtlE0NQFwpl61hUeB3rHHnUMEKMvXzSz) |
+| **[Notes](https://drive.google.com/drive/folders/1xtlE0NQFwpl61hUeB3rHHnUMEKMvXzSz)** | chapter notes |
+| **[Formulas](https://drive.google.com/drive/folders/1cfgFi9Wza5oUY7wjdfE2kuccN2LfshB9)** | one-page formula sheet |

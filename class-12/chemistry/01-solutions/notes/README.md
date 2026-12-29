@@ -39,7 +39,7 @@ Page 4 is missing in the PDF.
 
 Sign in with the Google account these files are shared with.
 
-| What | Open |
+| Folder | What is inside |
 |---|---|
-| Chapter notes (PDF, 18 pages) | [Open in Drive](https://drive.google.com/file/d/1ekdkfwWFoT2clAixFu6IqJvSWXAfdc70/view) |
-| Older formula sheet (PDF) | [Open in Drive](https://drive.google.com/file/d/1GXlyTIv-lQoLDIqybjndwoJqQbUO_xP3/view) |
+| **[Notes](https://drive.google.com/drive/folders/1kQ2wC9yn3V1aEpQSdmICuWxlvkOBsJsV)** | chapter notes |
+| **[Formulas](https://drive.google.com/drive/folders/1I7hKSa-DIJuU1D5cumRSaslkvK9CjJOA)** | one-page formula sheet |

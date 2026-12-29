@@ -18,6 +18,7 @@ _No pages yet._ To add one: put the photo in `my-pages/`, named like `2026-12-24
 
 Sign in with the Google account these files are shared with.
 
-| What | Open |
+| Folder | What is inside |
 |---|---|
-| Old one-page formula sheet (Complex Numbers and Quadratic Equations) | [Open in Drive](https://drive.google.com/file/d/1nUpm14i-RgkmTDS-iWwiceCe8OFodFuy/view) |
+| **[Notes](https://drive.google.com/drive/folders/1Xn8vjBvrqZPcq_qQFoM7DHGh4kbY9KJc)** | Inequalities (31 pages) · Quadratic equations and graphs (31 pages) |
+| **[Formulas](https://drive.google.com/drive/folders/1pk-oun4sE-ANfFFsuueVAE_k_1tGazIA)** | one-page formula sheet |

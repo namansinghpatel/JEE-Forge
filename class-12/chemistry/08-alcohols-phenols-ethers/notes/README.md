@@ -43,7 +43,7 @@ _No pages yet._ To add one: put the photo in `my-pages/`, named like `2026-12-24
 
 Sign in with the Google account these files are shared with.
 
-| What | Open |
+| Folder | What is inside |
 |---|---|
-| Chapter notes (PDF, 17 pages) | [Open in Drive](https://drive.google.com/file/d/1Qra7k59P_tVgs_cpe_zXfpzq9SyGEXvb/view) |
-| Album: Alcohols, Phenols, Ethers | [Open PDF](https://drive.google.com/file/d/16Zs2qdBsuZiDXG7XrX_YZfyVP8VoUupn/view) |
+| **[Notes](https://drive.google.com/drive/folders/10MrT0H6FJbCzmzGKX_Dcn23ocIxQz5ty)** | chapter notes |
+| **[Formulas](https://drive.google.com/drive/folders/18QFLYb8dg1-_tYlWZ4YElJRhinGImFaa)** | one-page formula sheet |

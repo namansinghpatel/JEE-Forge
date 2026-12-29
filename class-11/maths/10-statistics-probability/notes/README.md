@@ -34,9 +34,7 @@ _No pages yet._ To add one: put the photo in `my-pages/`, named like `2026-12-24
 
 Sign in with the Google account these files are shared with.
 
-| What | Open |
+| Folder | What is inside |
 |---|---|
-| Notebook "Statistics", 12 pages | [Open in Drive](https://drive.google.com/file/d/14NontuX1fFT6SamNM2uxeUuZBY8ptyKD/view) |
-| Old one-page formula sheet | [Open in Drive](https://drive.google.com/file/d/1ooilXRyJQvEXYjgW3Z4bhRubxdedbGFE/view) |
-| Album "Probability, Outcome Tables and Tree Diagrams", 31 pages | on the laptop: `PP-Knowledge-Base/_Sorted/JEE-Forge/Mathematics/Probability_Outcome-Tables_&_Tree-Diagrams_done` |
-| Album "Probability Theory", 21 pages (again needed in Class 12) | on the laptop, same folder: `Probability_Theory` |
+| **[Notes](https://drive.google.com/drive/folders/1AyFgKs1IjiUH3CUp-6GWb8FYWx-WUYcm)** | chapter notes · Probability outcome tables and tree diagrams (31 pages) |
+| **[Formulas](https://drive.google.com/drive/folders/1-mRWpLbUjVZQq0LJ-UQAi3jNTU46VE0p)** | one-page formula sheet |

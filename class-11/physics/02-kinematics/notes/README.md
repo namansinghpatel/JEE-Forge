@@ -40,8 +40,7 @@ These sheets are useful, but please correct these points on your copy:
 
 Sign in with the Google account these files are shared with.
 
-| What | Open |
+| Folder | What is inside |
 |---|---|
-| Motion in a straight line (PDF) | [Open in Drive](https://drive.google.com/file/d/1thoTFwo0SeV2QH3FfFMl_9x1H1QgqHK6/view) |
-| Motion in a plane (PDF) | [Open in Drive](https://drive.google.com/file/d/1ZYXYPzf5lou-VybNaEbOqxtD0XM7Axbl/view) |
-| Formula posters: rectilinear motion, projectile, river boat, vectors | [Open folder](https://drive.google.com/drive/folders/1iKCWR5W7YiwcQBiqTMnTOk08Pwmnv13x) |
+| **[Notes](https://drive.google.com/drive/folders/1BakKKhFmznAdyXetn0fgHKV3iKs9ac1W)** | Motion in a plane · Motion in a straight line |
+| **[Formulas](https://drive.google.com/drive/folders/1IDq1eh7fKxaqyUipaDzI_8Nv6ChDXLLJ)** | formula posters (read the first page: corrections) |

@@ -35,8 +35,7 @@ _No pages yet._ To add one: put the photo in `my-pages/`, named like `2026-12-24
 
 Sign in with the Google account these files are shared with.
 
-| What | Open |
+| Folder | What is inside |
 |---|---|
-| Chapter notes (PDF, 18 pages) | [Open in Drive](https://drive.google.com/file/d/1jqRtJKPIj9dwSlRvaf629k1Jrcn7DAc8/view) |
-| Poster "Alternating Current, most important formulas" | [Open in Drive](https://drive.google.com/file/d/1d9fDVGTixbmAHLcy9tk1Kd2fdaHKxGN4/view) |
-| Poster "Alternating Current", 60 points | [Open in Drive](https://drive.google.com/file/d/14dC18bN9FfgGNfhMp711GXc7NVlIOi8y/view) |
+| **[Notes](https://drive.google.com/drive/folders/1sllo2YzRTHaU7vBKv2Yx_wr5KBF2xs3o)** | chapter notes |
+| **[Formulas](https://drive.google.com/drive/folders/1h_r-pe5hPAyq-n-865aLZke-Ay8nFiKN)** | formula posters (read the first page: corrections) |

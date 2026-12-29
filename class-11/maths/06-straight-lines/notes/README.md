@@ -18,6 +18,7 @@ _No pages yet._ To add one: put the photo in `my-pages/`, named like `2026-12-24
 
 Sign in with the Google account these files are shared with.
 
-| What | Open |
+| Folder | What is inside |
 |---|---|
-| Old one-page formula sheet | [Open in Drive](https://drive.google.com/file/d/1LqmcvVp5dhboInoxkxzuC_qjltbBJmYD/view) |
+| **[Notes](https://drive.google.com/drive/folders/1bLgZFbQnSM0ATwpYb1L_CbVluhHsfe2u)** | Polygon geometry (31 pages) · Simultaneous linear equations (31 pages) |
+| **[Formulas](https://drive.google.com/drive/folders/1DwPMYADGVlkiyCuVKt8uxnHJu5P57qTj)** | one-page formula sheet |

@@ -35,7 +35,7 @@ These sheets are useful, but please correct these points on your copy:
 
 Sign in with the Google account these folders are shared with.
 
-| What | Open |
+| Folder | What is inside |
 |---|---|
-| Chapter notes (PDF) | [Open in Drive](https://drive.google.com/file/d/18yEJZKTXnNGemfdUMRHt-54ansmQ2kcL/view) |
-| Formula posters: Newton's laws, 180 force cases, circular motion | [Open folder](https://drive.google.com/drive/folders/1OVhbeV340cj7CR8Lz-3MsS7xEjPe7-mU) |
+| **[Notes](https://drive.google.com/drive/folders/11Ybs7yMRLMAsGlG-xvNXxshdWeZYj_WP)** | chapter notes |
+| **[Formulas](https://drive.google.com/drive/folders/1OVhbeV340cj7CR8Lz-3MsS7xEjPe7-mU)** | formula posters (read the first page: corrections) |

@@ -37,9 +37,7 @@ _No pages yet._ To add one: put the photo in `my-pages/`, named like `2026-12-24
 
 Sign in with the Google account these files are shared with.
 
-| What | Open |
+| Folder | What is inside |
 |---|---|
-| Chapter notes (PDF, 12 pages) | [Open in Drive](https://drive.google.com/file/d/1xJ5VqgzStt1Gr5ZVaoG7gaf746XmIxY0/view) |
-| Album: solved Exercise 5.1 | [Open in Drive](https://drive.google.com/drive/folders/1VYbGP6Ven1PwDE5wgiRrsPx65OBKJ0x-) |
-| Album: Differential Calculus | [Open in Drive](https://drive.google.com/drive/folders/1efgG2Zs5BOR9Xrj-WD5Ei4RH8Moj6DO6) |
-| Older formula sheet (PDF) | [Open in Drive](https://drive.google.com/file/d/18EERaMiALeZm3XHleYgOkdb04wzB8F-X/view) |
+| **[Notes](https://drive.google.com/drive/folders/1LijmHc3Mmk5ORO9L74ByKI7Aio79FaCC)** | chapter notes · Differential calculus (21 pages) · Exercise 5.1 solutions (21 pages) |
+| **[Formulas](https://drive.google.com/drive/folders/1cJg764Y-hOMF63qoFa-mz9xvD7Xe_3lQ)** | one-page formula sheet |

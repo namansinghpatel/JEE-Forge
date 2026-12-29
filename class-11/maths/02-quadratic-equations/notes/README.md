@@ -30,7 +30,7 @@ Not in the album, but needed for JEE: position of the roots, common roots, range
 
 Sign in with the Google account these files are shared with.
 
-| What | Open |
+| Folder | What is inside |
 |---|---|
-| Old one-page formula sheet (Complex Numbers and Quadratic Equations) | [Open in Drive](https://drive.google.com/file/d/1nUpm14i-RgkmTDS-iWwiceCe8OFodFuy/view) |
-| Album "Quadratic Equations and Graphs", 31 pages | on the laptop: `PP-Knowledge-Base/_Sorted/JEE-Forge/Mathematics/Quadratic_Equations_&_Graphs_done` |
+| **[Notes](https://drive.google.com/drive/folders/1Xn8vjBvrqZPcq_qQFoM7DHGh4kbY9KJc)** | Inequalities (31 pages) · Quadratic equations and graphs (31 pages) |
+| **[Formulas](https://drive.google.com/drive/folders/1pk-oun4sE-ANfFFsuueVAE_k_1tGazIA)** | one-page formula sheet |

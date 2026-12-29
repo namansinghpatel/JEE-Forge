@@ -40,8 +40,7 @@ These sheets are useful, but please correct these points on your copy:
 
 Sign in with the Google account these files are shared with.
 
-| What | Open |
+| Folder | What is inside |
 |---|---|
-| Chapter notes (PDF) | [Open in Drive](https://drive.google.com/file/d/126HC4iLFa85pRHh6_gd0Nmdb-lyX9z7B/view) |
-| Same notes as pictures | [Open PDF](https://drive.google.com/file/d/1-uFJKAbCqn9KPeqMM3P6NLiLz-jlT7Qs/view) |
-| Formula posters 1 to 5 | [Open folder](https://drive.google.com/drive/folders/1mfoIha5Yuo0SAfdF_1pgN5MBv13FqseD) |
+| **[Notes](https://drive.google.com/drive/folders/12_bqQlE9bvkrm-YZx7q4LN288tCxHSGy)** | chapter notes |
+| **[Formulas](https://drive.google.com/drive/folders/1mfoIha5Yuo0SAfdF_1pgN5MBv13FqseD)** | formula posters (read the first page: corrections) |

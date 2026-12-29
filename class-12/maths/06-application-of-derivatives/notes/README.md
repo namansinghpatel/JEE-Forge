@@ -35,8 +35,9 @@ _No pages yet._ To add one: put the photo in `my-pages/`, named like `2026-12-24
 
 Sign in with the Google account these files are shared with.
 
-| What | Open |
+| Folder | What is inside |
 |---|---|
-| Chapter notes (PDF, 16 pages) | [Open in Drive](https://drive.google.com/file/d/1n08nH1tlxBnXLTLr8-xGQwDpZn4FF_hs/view) |
-| Album: Differential Calculus | [Open in Drive](https://drive.google.com/drive/folders/1efgG2Zs5BOR9Xrj-WD5Ei4RH8Moj6DO6) |
-| Older formula sheet (PDF) | [Open in Drive](https://drive.google.com/file/d/1iJtTrkTiQw1IkqKd_A9A1KiYSzsYwK3v/view) |
+| **[Notes](https://drive.google.com/drive/folders/1pv0vsK8Zb0dTpzKO2ybFiKib81EjfT6x)** | chapter notes |
+| **[Formulas](https://drive.google.com/drive/folders/13IE35bZ1ORPRylozlzNXlfF7IH1G59xR)** | one-page formula sheet |
+
+Also useful: `differential-calculus` in the [Notes of Chapter 5](https://drive.google.com/drive/folders/1LijmHc3Mmk5ORO9L74ByKI7Aio79FaCC).

@@ -38,7 +38,7 @@ On the pages with multiple-choice questions some questions have **no** right opt
 
 Sign in with the Google account these files are shared with.
 
-| What | Open |
+| Folder | What is inside |
 |---|---|
-| Old one-page formula sheet | [Open in Drive](https://drive.google.com/file/d/1XXEmtPlneMecSN5meARVPOsYzulZZ4u1/view) |
-| Album "Permutation & Combination", 18 pages | on the laptop: `PP-Knowledge-Base/_Sorted/JEE-Forge/Mathematics/Maths_Class_12_Permutation_&_Combination_done` |
+| **[Notes](https://drive.google.com/drive/folders/1bJ2Ptao6CXohotgJ4ZuwrM4NNb7CQuaL)** | Permutation and combination (18 pages) |
+| **[Formulas](https://drive.google.com/drive/folders/1dVXeuZ6UsshWBpA8PUDCzoWyphokzFeU)** | one-page formula sheet |

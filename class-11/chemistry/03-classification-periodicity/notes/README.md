@@ -47,9 +47,9 @@ These sheets are useful, but please correct these points on your copy. **This PD
 
 Sign in with the Google account these files are shared with.
 
-| What | Open |
+| Folder | What is inside |
 |---|---|
-| Chapter notes (PDF) | [Open in Drive](https://drive.google.com/file/d/1TrGwGgw1Lot82MxDTOVcW_XrYjtbY6tj/view) |
-| Same notes as pictures (with page 20) | [Open folder: file `..._photos.pdf`](https://drive.google.com/drive/folders/1bv6ZRC0FxlI3vwtyq2MOIDlfOL1a5_sm) |
-| 100 pages, atomic structure and periodic table (pages 61 to 100 belong here; good and simple) | [Open folder](https://drive.google.com/drive/folders/1cbY9yj8vDqJwyNFBZ_rJgi1E7m4iCj31) |
-| Old one-page formula sheet | [Open in Drive](https://drive.google.com/file/d/1SjPVl7J7I0SgryQEgg5nxQtxzsEMLRlM/view) |
+| **[Notes](https://drive.google.com/drive/folders/1bv6ZRC0FxlI3vwtyq2MOIDlfOL1a5_sm)** | chapter notes · Periodic table and trends (26 pages) |
+| **[Formulas](https://drive.google.com/drive/folders/1f5oq_0DqN7IkHhgi1Wo5xIQDJUf-NYRF)** | one-page formula sheet |
+
+More pages on this chapter: from page 61 of the 101-page PDF in the [Notes of Chapter 2](https://drive.google.com/drive/folders/1uFsU1V6uOWb3YiaOp1uX-_7vhKiSGV0O).

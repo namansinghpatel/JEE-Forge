@@ -46,8 +46,7 @@ _No pages yet._ To add one: put the photo in `my-pages/`, named like `2026-12-24
 
 Sign in with the Google account these files are shared with.
 
-| What | Open |
+| Folder | What is inside |
 |---|---|
-| Chapter notes (PDF) | [Open in Drive](https://drive.google.com/file/d/1SgCRWN_h4RYYk_Zl33sMf7BVo-3D9Cps/view) |
-| Poster "Waves" | [Open in Drive](https://drive.google.com/file/d/1nNGFndhnXlSBIVhQPGXRUsYo-30HB1fi/view) |
-| Album "Sound and Waves", 21 pages | on the laptop: `PP-Knowledge-Base/_Sorted/JEE-Forge/Physics/Sound_&_Waves_done` |
+| **[Notes](https://drive.google.com/drive/folders/16uI-AG840oGWW4otF-O_VXeUT6x5pZZe)** | chapter notes · Sound and waves (21 pages) |
+| **[Formulas](https://drive.google.com/drive/folders/1ujdlowqg0UO19bTnC0ZerfZN8HYTLzX3)** | poster "Waves" |

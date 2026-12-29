@@ -38,8 +38,7 @@ _No pages yet._ To add one: put the photo in `my-pages/`, named like `2026-12-24
 
 Sign in with the Google account these files are shared with.
 
-| What | Open |
+| Folder | What is inside |
 |---|---|
-| Chapter notes (PDF, 18 pages) | [Open in Drive](https://drive.google.com/file/d/1zpO1Q7KyeNFUCyiz8Wnbox1qERnJk6Cj/view) |
-| Poster "Capacitor" | [Open in Drive](https://drive.google.com/file/d/1y_ao2RWNj2UmBjQ2uLRyw5fOlTIPPTto/view) |
-| Album "Capacitors in Electronic Circuits", 21 pages | [Open folder](https://drive.google.com/drive/folders/1Wf6yq4lpC9ItRtTZ2fNE_uNZRVEFUlvv) |
+| **[Notes](https://drive.google.com/drive/folders/1mmaLB6M9wzqioDSbyixxlVTLTtAAeiAu)** | chapter notes · Capacitors in circuits (21 pages) |
+| **[Formulas](https://drive.google.com/drive/folders/13RXzKsZFlG7P5P7hzoCSVBu0vPHveY70)** | poster "Capacitor" |

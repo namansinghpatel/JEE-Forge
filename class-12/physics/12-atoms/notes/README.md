@@ -41,7 +41,7 @@ _No pages yet._ To add one: put the photo in `my-pages/`, named like `2026-12-24
 
 Sign in with the Google account these files are shared with.
 
-| What | Open |
+| Folder | What is inside |
 |---|---|
-| Chapter notes (PDF, 19 pages) | [Open in Drive](https://drive.google.com/file/d/1huc9WmT5U48M8X81O-zcOJprjkZQQDwY/view) |
-| Mind map and two posters | your folder `Class-12/Physics/12-Atoms` |
+| **[Notes](https://drive.google.com/drive/folders/14TqSie5vSgi_CNey4tMp8ICeBZ8IuFR0)** | chapter notes |
+| **[Formulas](https://drive.google.com/drive/folders/1MLIZWuF90_9IPxjGSY0K1VmNdDoXgJgh)** | formula posters (read the first page: corrections) |

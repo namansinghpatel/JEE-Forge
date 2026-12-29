@@ -44,9 +44,7 @@ All were tested by differentiating.
 
 Sign in with the Google account these files are shared with.
 
-| What | Open |
+| Folder | What is inside |
 |---|---|
-| Chapter notes (PDF, 19 pages) | [Open in Drive](https://drive.google.com/file/d/1UQNaiO94UqKRdc7pxtmnHPq1eJ_a58O-/view) |
-| Album: Integral Calculus | [Open in Drive](https://drive.google.com/drive/folders/1dcHtK-0FlNV2RGrxyKFif2ATwIF4XgVw) |
-| Album: solved Exercise 7.3 | [Open in Drive](https://drive.google.com/drive/folders/1aPHCieGrT0v3NARm0vK39lkKqYOK1ngQ) |
-| Older formula sheet (PDF) | [Open in Drive](https://drive.google.com/file/d/1d-hzi-r7IbM2-HhQ8ZkrOJabdkZ1oOqU/view) |
+| **[Notes](https://drive.google.com/drive/folders/1MtZr0kZcV5axNFkMKDUQuqMfd0UbsWme)** | chapter notes · Exercise 7.3 solutions (27 pages) · Integral calculus (21 pages) |
+| **[Formulas](https://drive.google.com/drive/folders/1CjoZyDaGUWQLhzFNbfy0UVz61lz8QCOa)** | one-page formula sheet |

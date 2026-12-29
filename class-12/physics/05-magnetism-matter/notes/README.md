@@ -45,8 +45,9 @@ _No pages yet._ To add one: put the photo in `my-pages/`, named like `2026-12-24
 
 Sign in with the Google account these files are shared with.
 
-| What | Open |
+| Folder | What is inside |
 |---|---|
-| Chapter notes (PDF, 18 pages) | [Open in Drive](https://drive.google.com/file/d/1Pca76kyf8aZXRW2WXYblZrPdI2HNdg2k/view) |
-| Poster "Magnetism and Matter" | [Open in Drive](https://drive.google.com/file/d/1ISAvgTZyVhiEL8xlk2Xv4z_20yrps7fU/view) |
-| Album: Magnetic Field Theory, page 8 | [Open in Drive](https://drive.google.com/drive/folders/1pxKXbOV-B1hbYSJTTAY4p3eHgI7UJxwj) |
+| **[Notes](https://drive.google.com/drive/folders/1LYYMQG6C2_i9CCZ5MJM6JXSiImeUCb1S)** | chapter notes |
+| **[Formulas](https://drive.google.com/drive/folders/1xrWxtZNd33riQxwrnsPPzIvD2NO00EFx)** | poster "Magnetism and Matter" |
+
+Also useful: page 8 of `magnetic-field-theory` in the [Notes of Chapter 4](https://drive.google.com/drive/folders/1MMZYa7SaTySXUw2nDBQQAURw8s-Xf6Cr).

@@ -27,6 +27,7 @@ There is no scan of a coaching note for determinants in the vault yet: the folde
 
 Sign in with the Google account these files are shared with.
 
-| What | Open |
+| Folder | What is inside |
 |---|---|
-| No scan yet | put your own pages into `notes/my-pages/` |
+| **[Notes](https://drive.google.com/drive/folders/1if7tllATzCPUDbXLOO1lxeyUPFcmuDfw)** | empty for now |
+| **[Formulas](https://drive.google.com/drive/folders/1wvFWcy0NJ70EVDY37miuIw8IogqaioHt)** | one-page formula sheet |

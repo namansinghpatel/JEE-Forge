@@ -45,7 +45,7 @@ _No pages yet._ To add one: put the photo in `my-pages/`, named like `2026-12-24
 
 Sign in with the Google account these files are shared with.
 
-| What | Open |
+| Folder | What is inside |
 |---|---|
-| Chapter notes (PDF) | [Open in Drive](https://drive.google.com/file/d/178Sc1KMNGwSFjCnU-AoUxdN0Ppv0MwCd/view) |
-| Same notes as pictures (page 4 is only in the PDF) | [Open folder: file `..._photos.pdf`](https://drive.google.com/drive/folders/1HBBTpqLltcnQdLjF9imEvNrNNWmsPadI) |
+| **[Notes](https://drive.google.com/drive/folders/1HBBTpqLltcnQdLjF9imEvNrNNWmsPadI)** | chapter notes |
+| **[Formulas](https://drive.google.com/drive/folders/14GH0LSQGiqXBub1TmCG_QLLdbvwjt89c)** | one-page formula sheet |

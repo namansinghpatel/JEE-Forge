@@ -43,8 +43,7 @@ _No pages yet._ To add one: put the photo in `my-pages/`, named like `2026-12-24
 
 Sign in with the Google account these files are shared with.
 
-| What | Open |
+| Folder | What is inside |
 |---|---|
-| Chapter notes (PDF) | [Open in Drive](https://drive.google.com/file/d/1D2gwQsP_QjsQc1qxqAqhX4lTncKplTZT/view) |
-| Poster "Thermodynamics" | [Open in Drive](https://drive.google.com/file/d/1kyJ4Ps0PYUMtNInODTsJh74JgyJN7zPy/view) |
-| Poster "Heat and Thermodynamics, 30 cases" | [Open in Drive](https://drive.google.com/file/d/1GAG0ArNnBuhkxoRUD6NMN7Qn8gPMwnU7/view) |
+| **[Notes](https://drive.google.com/drive/folders/1ScqYMQjPq4iEXA5xzC24Pl89gwGc4IeI)** | chapter notes |
+| **[Formulas](https://drive.google.com/drive/folders/1QNDyu6-SAmcPY4xl8ckLaDrbI7ptZZmI)** | formula posters (read the first page: corrections) |
