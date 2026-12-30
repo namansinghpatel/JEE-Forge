@@ -16,19 +16,7 @@ _No pages yet._ To add one: put the photo in `my-pages/`, named like `2026-12-24
 
 ## ⚠️ Mistakes in the notes
 
-**Chapter notes (PDF, 17 pages).** Please correct:
-
-| Page | It shows | Correct |
-|---|---|---|
-| 9, onto | $f:\mathbb R\to\mathbb R$, $f(x)=x^2$ as an example of an **onto** function | it is **not** onto: negative numbers are never reached. Onto is $f:\mathbb R\to[0,\infty)$. The arrows are wrong as well: $-2\to4$, $-1\to1$, $0\to0$ |
-| 6, transitive | "$(1,2)\in R$ and $(2,1)\in R\Rightarrow(1,3)\in R$" | $(1,2)$ and $(2,3)$ give $(1,3)$ |
-| 4, set-builder form | "$x+y$ = corresponding letter position" | makes no sense. The list $\lbrace (1,a),(1,b),(2,a),(3,b)\rbrace$ has no simple rule |
-| 4, first picture | $b_3$ is written twice | the fourth arrow goes to $b_3$, too. $b_4$ is not reached |
-| 5, inverse relation | an arrow $2\to c$ is drawn | $(2,c)$ is not in $R$ |
-| 10, condition for $f\circ g$ | codomain of $g$ inside the domain of $f$ | it is enough that the **range** of $g$ lies inside |
-| 13, question 4 | "$4x^2-\ 2x+10$" | a digit is missing: $4x^2-12x+10$ |
-
-Page 1 announces binary operations. They are no longer in the syllabus and are not in the notes either.
+**Chapter notes (PDF).** The first two pages of the PDF list all corrections. Read them first. Most important: $f(x)=x^2$ from $\mathbb R$ to $\mathbb R$ is **not** onto; a function is either one-one **or** many-one, never both. The PDF also has the answers to the practice questions.
 
 ---
 
@@ -38,5 +26,5 @@ Sign in with the Google account these files are shared with.
 
 | Folder | What is inside |
 |---|---|
-| **[Notes](https://drive.google.com/drive/folders/1DlgZeJsWy7bqaNnrNyBwsDsj-0JO0M37)** | chapter notes |
+| **[Notes](https://drive.google.com/drive/folders/1DlgZeJsWy7bqaNnrNyBwsDsj-0JO0M37)** | chapter notes (read the first two pages: corrections) |
 | **[Formulas](https://drive.google.com/drive/folders/1zrSnwh6UL_iLBzqWLxMcanEP2lB-9Y1t)** | one-page formula sheet |
