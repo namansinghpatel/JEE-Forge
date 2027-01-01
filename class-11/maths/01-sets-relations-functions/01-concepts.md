@@ -4,11 +4,13 @@
 > **Prerequisites:** inequalities and factorising from Class 10
 > **JEE weightage:** Medium by itself: domain, range, counting of functions and relations come nearly every year. All of calculus speaks this language.
 
-> 🌱 **New to this chapter? Start with [Learn It Step by Step](./00-learn.md).** This page is for revision.
+> 🌱 **New to this chapter? Start with [Learn It Step by Step](./00-learn.md).** This page is the bridge from learning to solving: open **🧭 Use it** in every section.
 
 > 🖨️ **Print it in colour:** [concepts.pdf](./assets/concepts.pdf)
 
 ## 📑 Index
+
+**Stuck on a question? Start here:** [🧭 Which idea do I need?](#which-idea)
 
 1. [Sets](#1-sets)
 2. [Subsets and intervals](#2-subsets)
@@ -38,6 +40,33 @@ Related: [Solved Numericals](./02-solved-numericals.md) · [Practice Range](./03
 
 ---
 
+<a id="which-idea"></a>
+## 🧭 Which idea do I need?
+
+![Which idea do I need?](./assets/cards/which-idea.webp)
+
+<details><summary>📝 Text version (with links)</summary>
+
+| The question says | Think of | Section |
+|---|---|---|
+| "write as a list", element or subset | read the rule, watch the braces | [1](#1-sets) |
+| brackets $[$ or $($, number line | look at each end by itself | [2](#2-subsets) |
+| $\cup$, $\cap$, $-$, complement | Venn diagram | [3](#3-operations) |
+| "how many like both", "none" | inclusion–exclusion, fill from the middle | [4](#4-counting) |
+| pairs, "relation from $A$ to $B$" | $mn$ pairs, $2^{mn}$ relations | [5](#5-relations) |
+| "reflexive, symmetric, transitive" | check one by one; counterexample | [6](#6-equivalence) |
+| "is it a function", $f(a+1)$ | each input exactly once; replace $x$ | [7](#7-functions) |
+| $\lvert x\rvert$, $[x]$, $\lbrace x\rbrace$ | know the graph, write in pieces | [8](#8-graphs) |
+| "domain" | denominator $\ne0$, root $\ge0$, log $\gt 0$ | [9](#9-domain) |
+| "range" | set $y=f(x)$, ask for real $x$; or go step by step | [10](#10-range) |
+| "one-one", "onto", "how many functions" | $f(p)=f(q)$; count choices | [11](#11-types) |
+| $f(g(x))$, $f^{-1}$, apply many times | inside first; solve for $x$; look for a cycle | [12](#12-inverse) |
+| "even", "odd", "period", equation with $f(\frac1x)$ | put $-x$, $x+T$ or $\frac1x$ | [13](#13-symmetry) |
+
+</details>
+
+---
+
 <a id="1-sets"></a>
 ## 1. Sets
 
@@ -62,6 +91,34 @@ $$\mathbb N\subset\mathbb Z\subset\mathbb Q\subset\mathbb R$$
 > $\varnothing$, $\lbrace0\rbrace$ and $\lbrace\varnothing\rbrace$ are three different sets. They have $0$, $1$ and $1$ elements.
 
 </details>
+
+<details><summary>🧭 <b>Use it:</b> when, when not, small example, 30-second question</summary>
+
+![1. How to use it](./assets/cards/c1-use.webp)
+
+**When do I use it?**
+
+- "Write as a list", "how many subsets".
+
+**When does it fail?** A set inside a set is **one** element.
+
+**Do not mix it up with.** $\in$: element and set. $\subset$: set and set.
+
+**Small example.** Subsets of a set with $5$ elements?
+
+$2^5=32$.
+
+**30-second question.** Is $\varnothing\subset A$ always true?
+
+<details><summary>Answer</summary>
+
+Yes.
+
+</details>
+
+</details>
+
+📖 [Lesson 1: A bag of things](./00-learn.md#l1) · ✏️ [B1](./02-solved-numericals.md#b1) [B2](./02-solved-numericals.md#b2) [M3](./02-solved-numericals.md#m3) · 🎓 [JM1](./06-iit-jee.md#jm1) [JM2](./06-iit-jee.md#jm2) [JM5](./06-iit-jee.md#jm5)
 
 ---
 
@@ -90,6 +147,34 @@ The set of all subsets is the **power set** $P(A)$.
 > $\in$ connects an **element** with a set, $\subset$ connects a **set** with a set. For $A=\lbrace1,\lbrace2\rbrace\rbrace$: $\lbrace2\rbrace\in A$, but $\lbrace2\rbrace\not\subset A$.
 
 </details>
+
+<details><summary>🧭 <b>Use it:</b> when, when not, small example, 30-second question</summary>
+
+![2. How to use it](./assets/cards/c2-use.webp)
+
+**When do I use it?**
+
+- Solutions are parts of the number line.
+
+**When does it fail?** $\infty$ never gets a square bracket.
+
+**Do not mix it up with.** $[$: the end belongs. $($: it does not.
+
+**Small example.** $[0,3]\cap(1,5)$?
+
+$(1,3]$.
+
+**30-second question.** $[0,2]-\lbrace2\rbrace$?
+
+<details><summary>Answer</summary>
+
+$[0,2)$.
+
+</details>
+
+</details>
+
+📖 [Lesson 1: A bag of things](./00-learn.md#l1), [Lesson 8: Domain: which inputs are allowed?](./00-learn.md#l8) · ✏️ [B5](./02-solved-numericals.md#b5) · 🎓 [JM1](./06-iit-jee.md#jm1) [JM2](./06-iit-jee.md#jm2) [JM5](./06-iit-jee.md#jm5)
 
 ---
 
@@ -120,6 +205,34 @@ $$\boxed{(A\cup B)' = A'\cap B' \qquad (A\cap B)' = A'\cup B'}$$
 > De Morgan in words: "not (tea or coffee)" is the same as "no tea **and** no coffee".
 
 </details>
+
+<details><summary>🧭 <b>Use it:</b> when, when not, small example, 30-second question</summary>
+
+![3. How to use it](./assets/cards/c3-use.webp)
+
+**When do I use it?**
+
+- Words "and", "or", "not", "only".
+
+**When does it fail?** "Or" in mathematics includes both.
+
+**Do not mix it up with.** $(A\cup B)'=A'\cap B'$: the sign turns.
+
+**Small example.** $A=\lbrace1,2\rbrace$, $B=\lbrace2,3\rbrace$: $A-B$?
+
+$\lbrace1\rbrace$.
+
+**30-second question.** $A\cap A'$?
+
+<details><summary>Answer</summary>
+
+$\varnothing$.
+
+</details>
+
+</details>
+
+📖 [Lesson 2: Together, common, without](./00-learn.md#l2) · ✏️ [B3](./02-solved-numericals.md#b3) [B5](./02-solved-numericals.md#b5) [A12](./02-solved-numericals.md#a12) · 🎓 [JM6](./06-iit-jee.md#jm6)
 
 ---
 
@@ -152,6 +265,34 @@ $$n(A\cup B\cup C) = \sum n(A)-\sum n(A\cap B)+n(A\cap B\cap C)$$
 
 </details>
 
+<details><summary>🧭 <b>Use it:</b> when, when not, small example, 30-second question</summary>
+
+![4. How to use it](./assets/cards/c4-use.webp)
+
+**When do I use it?**
+
+- "How many like", "at least one", "none".
+
+**When does it fail?** "$30$ like M and P" includes those who like all three.
+
+**Do not mix it up with.** **At least one:** union. **Exactly one:** union − the rest.
+
+**Small example.** $20$, $15$, both $5$. Union?
+
+$30$.
+
+**30-second question.** Smallest overlap of $60$ and $50$ out of $100$?
+
+<details><summary>Answer</summary>
+
+$10$.
+
+</details>
+
+</details>
+
+📖 [Lesson 3: Counting without counting twice](./00-learn.md#l3) · ✏️ [B4](./02-solved-numericals.md#b4) [M1](./02-solved-numericals.md#m1) [M2](./02-solved-numericals.md#m2) [A1](./02-solved-numericals.md#a1) · 🎓 [JM1](./06-iit-jee.md#jm1) [JM2](./06-iit-jee.md#jm2) [JM3](./06-iit-jee.md#jm3)
+
 ---
 
 <a id="5-relations"></a>
@@ -176,6 +317,34 @@ $$\boxed{\text{number of relations} = 2^{mn}}$$
 > A relation needs no formula. $\lbrace(1,5),(2,5)\rbrace$ is a relation, simply because these pairs were chosen.
 
 </details>
+
+<details><summary>🧭 <b>Use it:</b> when, when not, small example, 30-second question</summary>
+
+![5. How to use it](./assets/cards/c5-use.webp)
+
+**When do I use it?**
+
+- Ordered pairs, "number of relations".
+
+**When does it fail?** $(1,2)$ and $(2,1)$ are different.
+
+**Do not mix it up with.** **Pairs:** $mn$. **Relations:** $2^{mn}$.
+
+**Small example.** $n(A)=2$, $n(B)=2$: relations?
+
+$2^4=16$.
+
+**30-second question.** $A\times B=B\times A$ when?
+
+<details><summary>Answer</summary>
+
+If $A=B$ (or one is empty).
+
+</details>
+
+</details>
+
+📖 [Lesson 4: Pairs and relations](./00-learn.md#l4) · ✏️ [B6](./02-solved-numericals.md#b6) [B7](./02-solved-numericals.md#b7) [A13](./02-solved-numericals.md#a13) · 🎓 [JM7](./06-iit-jee.md#jm7) [JA2](./06-iit-jee.md#ja2) [JA6](./06-iit-jee.md#ja6)
 
 ---
 
@@ -213,6 +382,34 @@ All three together: **equivalence relation**. It cuts the set into separate grou
 
 </details>
 
+<details><summary>🧭 <b>Use it:</b> when, when not, small example, 30-second question</summary>
+
+![6. How to use it](./assets/cards/c6-use.webp)
+
+**When do I use it?**
+
+- The three words in a question, "classes".
+
+**When does it fail?** One good example proves nothing.
+
+**Do not mix it up with.** To prove: letters. To disprove: **one** counterexample.
+
+**Small example.** "Is the brother of": symmetric?
+
+No: the other may be a sister.
+
+**30-second question.** Same remainder by $7$: classes?
+
+<details><summary>Answer</summary>
+
+$7$.
+
+</details>
+
+</details>
+
+📖 [Lesson 5: Sorting into drawers](./00-learn.md#l5) · ✏️ [B8](./02-solved-numericals.md#b8) [M9](./02-solved-numericals.md#m9) [M10](./02-solved-numericals.md#m10) [A2](./02-solved-numericals.md#a2) [A13](./02-solved-numericals.md#a13) · 🎓 [JA4](./06-iit-jee.md#ja4) [JA8](./06-iit-jee.md#ja8) [JA9](./06-iit-jee.md#ja9)
+
 ---
 
 <a id="7-functions"></a>
@@ -236,6 +433,34 @@ A **function** $f:A\to B$ is a relation in which **every** element of $A$ has **
 > A function is given by its rule **and** its domain **and** its codomain. $x^2$ on $\mathbb R$ and $x^2$ on $[0,\infty)$ are two different functions: only the second one is one-one.
 
 </details>
+
+<details><summary>🧭 <b>Use it:</b> when, when not, small example, 30-second question</summary>
+
+![7. How to use it](./assets/cards/c7-use.webp)
+
+**When do I use it?**
+
+- "Is this a function", $f(a)$, $f(a+1)$.
+
+**When does it fail?** Two inputs may share an output. One input may not have two.
+
+**Do not mix it up with.** **Codomain:** allowed outputs. **Range:** real outputs.
+
+**Small example.** $f(x)=x^2$: $f(a-1)$?
+
+$a^2-2a+1$.
+
+**30-second question.** How do you see a function in a graph?
+
+<details><summary>Answer</summary>
+
+Every vertical line hits it at most once.
+
+</details>
+
+</details>
+
+📖 [Lesson 6: A function is a machine](./00-learn.md#l6) · ✏️ [B9](./02-solved-numericals.md#b9) [B10](./02-solved-numericals.md#b10) · 🎓 [JM9](./06-iit-jee.md#jm9) [JM10](./06-iit-jee.md#jm10) [JA4](./06-iit-jee.md#ja4)
 
 ---
 
@@ -266,6 +491,34 @@ $a>1$: $a^x$ and $\log_ax$ grow. $0<a<1$: they fall, so inequalities **turn roun
 
 </details>
 
+<details><summary>🧭 <b>Use it:</b> when, when not, small example, 30-second question</summary>
+
+![8. How to use it](./assets/cards/c8-use.webp)
+
+**When do I use it?**
+
+- Bars, greatest integer, fractional part.
+
+**When does it fail?** $[-1.3]$ is $-2$, not $-1$.
+
+**Do not mix it up with.** $x=[x]+\lbrace x\rbrace$, with $0\le\lbrace x\rbrace\lt1$.
+
+**Small example.** $[x]=-2$?
+
+$-2\le x\lt-1$.
+
+**30-second question.** $x|x|$ for $x\lt0$?
+
+<details><summary>Answer</summary>
+
+$-x^2$.
+
+</details>
+
+</details>
+
+📖 [Lesson 7: Four faces to know](./00-learn.md#l7) · ✏️ [B13](./02-solved-numericals.md#b13) [M14](./02-solved-numericals.md#m14) [A5](./02-solved-numericals.md#a5) [A7](./02-solved-numericals.md#a7) [A10](./02-solved-numericals.md#a10) [A15](./02-solved-numericals.md#a15)
+
 ---
 
 <a id="9-domain"></a>
@@ -294,6 +547,34 @@ Go through the formula with this checklist. **All** conditions must hold: take t
 
 </details>
 
+<details><summary>🧭 <b>Use it:</b> when, when not, small example, 30-second question</summary>
+
+![9. How to use it](./assets/cards/c9-use.webp)
+
+**When do I use it?**
+
+- "For which $x$ is $f$ defined".
+
+**When does it fail?** All conditions must hold **together**: intersection.
+
+**Do not mix it up with.** Root: $\ge0$. Logarithm: $\gt0$. Denominator: $\ne0$.
+
+**Small example.** $\dfrac1{\sqrt{x-3}}$?
+
+$x\gt3$.
+
+**30-second question.** $\sqrt{x}+\sqrt{-x}$?
+
+<details><summary>Answer</summary>
+
+Only $x=0$.
+
+</details>
+
+</details>
+
+📖 [Lesson 8: Domain: which inputs are allowed?](./00-learn.md#l8) · ✏️ [B11](./02-solved-numericals.md#b11) [M4](./02-solved-numericals.md#m4) [M5](./02-solved-numericals.md#m5) [A4](./02-solved-numericals.md#a4) · 🎓 [JM6](./06-iit-jee.md#jm6) [JM8](./06-iit-jee.md#jm8)
+
 ---
 
 <a id="10-range"></a>
@@ -318,6 +599,34 @@ $$\boxed{y=f(x):\ \text{for which } y \text{ is there a real } x \text{ in the d
 > In the discriminant method check two things at the end: the value of $y$ that makes the equation **linear**, and common factors of numerator and denominator.
 
 </details>
+
+<details><summary>🧭 <b>Use it:</b> when, when not, small example, 30-second question</summary>
+
+![10. How to use it](./assets/cards/c10-use.webp)
+
+**When do I use it?**
+
+- "Which values does $f$ take".
+
+**When does it fail?** Check the case that makes the quadratic linear by itself.
+
+**Do not mix it up with.** Quadratic in $x$: $D\ge0$. Sine or cosine: from $-1$ to $1$, step by step.
+
+**Small example.** $3-2\sin x$?
+
+$[1,5]$.
+
+**30-second question.** $\dfrac1{x^2+2}$?
+
+<details><summary>Answer</summary>
+
+$\left(0,\tfrac12\right]$.
+
+</details>
+
+</details>
+
+📖 [Lesson 9: Range: which outputs really come?](./00-learn.md#l9) · ✏️ [B12](./02-solved-numericals.md#b12) [M6](./02-solved-numericals.md#m6) [M7](./02-solved-numericals.md#m7) [M8](./02-solved-numericals.md#m8) [A5](./02-solved-numericals.md#a5) [A8](./02-solved-numericals.md#a8) [A14](./02-solved-numericals.md#a14) · 🎓 [JA5](./06-iit-jee.md#ja5)
 
 ---
 
@@ -348,6 +657,34 @@ $$\boxed{y=f(x):\ \text{for which } y \text{ is there a real } x \text{ in the d
 > $n^m$: the **inputs** choose, so their number is the exponent. "Output to the power of input."
 
 </details>
+
+<details><summary>🧭 <b>Use it:</b> when, when not, small example, 30-second question</summary>
+
+![11. How to use it](./assets/cards/c11-use.webp)
+
+**When do I use it?**
+
+- "One-one", "onto", "how many functions".
+
+**When does it fail?** "Onto" depends on the given codomain.
+
+**Do not mix it up with.** $n(A)=m$, $n(B)=n$: all $n^m$, one-one $n(n-1)\cdots$.
+
+**Small example.** $2$ elements to $3$: one-one?
+
+$3(2)=6$.
+
+**30-second question.** $3$ elements onto $4$?
+
+<details><summary>Answer</summary>
+
+Impossible.
+
+</details>
+
+</details>
+
+📖 [Lesson 10: One-one, onto, and how many functions](./00-learn.md#l10) · ✏️ [M11](./02-solved-numericals.md#m11) [M13](./02-solved-numericals.md#m13) [A3](./02-solved-numericals.md#a3) [A7](./02-solved-numericals.md#a7) · 🎓 [JM10](./06-iit-jee.md#jm10) [JA4](./06-iit-jee.md#ja4) [JA7](./06-iit-jee.md#ja7)
 
 ---
 
@@ -382,6 +719,34 @@ First socks, then shoes. Undo: first the shoes, then the socks.
 
 </details>
 
+<details><summary>🧭 <b>Use it:</b> when, when not, small example, 30-second question</summary>
+
+![12. How to use it](./assets/cards/c12-use.webp)
+
+**When do I use it?**
+
+- $f\circ g$, $f^{-1}$, "apply $n$ times".
+
+**When does it fail?** $f^{-1}(x)$ is not $\dfrac1{f(x)}$.
+
+**Do not mix it up with.** In $f(g(x))$ the **inner** one works first.
+
+**Small example.** $f(x)=3x-2$: $f^{-1}$?
+
+$\dfrac{x+2}3$.
+
+**30-second question.** When does $f^{-1}$ exist?
+
+<details><summary>Answer</summary>
+
+If $f$ is one-one and onto.
+
+</details>
+
+</details>
+
+📖 [Lesson 11: One after the other, and back again](./00-learn.md#l11) · ✏️ [B14](./02-solved-numericals.md#b14) [M12](./02-solved-numericals.md#m12) [A9](./02-solved-numericals.md#a9) [A15](./02-solved-numericals.md#a15) · 🎓 [JM9](./06-iit-jee.md#jm9) [JA10](./06-iit-jee.md#ja10)
+
 ---
 
 <a id="13-symmetry"></a>
@@ -412,6 +777,34 @@ Every function on a symmetric domain is the sum of an even and an odd one: $f(x)
 > $f(x)=\dfrac{a^x}{a^x+\sqrt a}$ always gives $f(x)+f(1-x)=1$. Long sums become pairs.
 
 </details>
+
+<details><summary>🧭 <b>Use it:</b> when, when not, small example, 30-second question</summary>
+
+![13. How to use it](./assets/cards/c13-use.webp)
+
+**When do I use it?**
+
+- "Even", "odd", "period", $f(x)+f(1-x)$.
+
+**When does it fail?** A function can be neither even nor odd.
+
+**Do not mix it up with.** **Even:** mirror at the $y$-axis. **Odd:** turned about the origin.
+
+**Small example.** Period of $\cos4x$?
+
+$\dfrac{2\pi}4=\dfrac\pi2$.
+
+**30-second question.** Odd and defined at $0$: $f(0)$?
+
+<details><summary>Answer</summary>
+
+$0$.
+
+</details>
+
+</details>
+
+📖 [Lesson 12: Mirrors, waves and rules with f](./00-learn.md#l12) · ✏️ [B15](./02-solved-numericals.md#b15) [M15](./02-solved-numericals.md#m15) [A6](./02-solved-numericals.md#a6) [A11](./02-solved-numericals.md#a11) · 🎓 [JA1](./06-iit-jee.md#ja1)
 
 ---
 

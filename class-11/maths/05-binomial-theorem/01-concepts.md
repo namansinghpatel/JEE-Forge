@@ -4,11 +4,13 @@
 > **Prerequisites:** $\binom nr$ from Chapter 4, powers, geometric series
 > **JEE weightage:** High: one question nearly every time in JEE Main (coefficient, constant term, sum of coefficients, remainder).
 
-> 🌱 **New to this chapter? Start with [Learn It Step by Step](./00-learn.md).** This page is for revision.
+> 🌱 **New to this chapter? Start with [Learn It Step by Step](./00-learn.md).** This page is the bridge from learning to solving: open **🧭 Use it** in every section.
 
 > 🖨️ **Print it in colour:** [concepts.pdf](./assets/concepts.pdf)
 
 ## 📑 Index
+
+**Stuck on a question? Start here:** [🧭 Which idea do I need?](#which-idea)
 
 1. [The pattern: Pascal's triangle](#1-the-pattern-pascal-s-triangl)
 2. [The theorem](#2-the-theorem)
@@ -38,6 +40,33 @@ Related: [Solved Numericals](./02-solved-numericals.md) · [Practice Range](./03
 
 ---
 
+<a id="which-idea"></a>
+## 🧭 Which idea do I need?
+
+![Which idea do I need?](./assets/cards/which-idea.webp)
+
+<details><summary>📝 Text version (with links)</summary>
+
+| The question says | Think of | Section |
+|---|---|---|
+| small power, "expand" | row of Pascal's triangle | [1](#1-the-pattern-pascal-s-triangl) |
+| "expand $(a+b)^n$", numbers like $101^4$ | the theorem, sign stays with $b$ | [2](#2-the-theorem) |
+| "the $4$th term" | $T_{r+1}=\binom nra^{n-r}b^r$, so $r=3$ | [3](#3-the-general-term) |
+| "coefficient of $x^5$", "term without $x$" | collect the power of $x$, set it equal | [4](#4-a-certain-power-of-x) |
+| "middle term" | $n$ even: one; $n$ odd: two | [5](#5-middle-terms) |
+| "sum of all coefficients" | put $x=1$; also $x=-1$ | [6](#6-sums-by-clever-values) |
+| $(a+b)^n\pm(a-b)^n$, integer part of $(5+2\sqrt6)^n$ | odd or even terms cancel; partner | [7](#7-adding-and-subtracting-two-e) |
+| "remainder", "last digits" | write the base as (multiple) $\pm1$ | [8](#8-remainders-and-last-digits) |
+| "how many integer / rational terms" | exponents must be whole numbers | [9](#9-rational-and-integer-terms) |
+| "greatest term" | ratio of neighbours $\ge1$ | [10](#10-the-greatest-term) |
+| $\sum r\binom nr$, $\sum\frac1{r+1}\binom nr$, products of two | absorb the factor; read as one coefficient | [11](#11-sums-with-weights) |
+| three terms in the bracket, two brackets | split into cases | [12](#12-more-than-two-terms) |
+| exponent negative or a fraction, "approximately" | $1+nz+\frac{n(n-1)}2z^2$, $\lvert z\rvert\lt 1$ | [13](#13-any-exponent) |
+
+</details>
+
+---
+
 <a id="1-the-pattern-pascal-s-triangl"></a>
 ## 1. The pattern: Pascal's triangle
 
@@ -53,6 +82,34 @@ Each number is the **sum of the two above it**: $\binom nr+\binom n{r-1}=\binom{
 > Up to $n=6$ write the row from memory: $1,6,15,20,15,6,1$.
 
 </details>
+
+<details><summary>🧭 <b>Use it:</b> when, when not, small example, 30-second question</summary>
+
+![1. How to use it](./assets/cards/c1-use.webp)
+
+**When do I use it?**
+
+- $n$ is small, or neighbours are added.
+
+**When does it fail?** Row $n$ begins with $n=0$: row $4$ is $1,4,6,4,1$.
+
+**Do not mix it up with.** $\binom nr+\binom n{r-1}=\binom{n+1}r$.
+
+**Small example.** Row $5$?
+
+$1,5,10,10,5,1$.
+
+**30-second question.** Sum of row $5$?
+
+<details><summary>Answer</summary>
+
+$32$.
+
+</details>
+
+</details>
+
+📖 [Lesson 1: Pascal's triangle](./00-learn.md#l1) · ✏️ [B1](./02-solved-numericals.md#b1) [A9](./02-solved-numericals.md#a9) · 🎓 [JM7](./06-iit-jee.md#jm7)
 
 ---
 
@@ -76,6 +133,34 @@ $$\boxed{(a+b)^n=\binom n0a^n+\binom n1a^{n-1}b+\binom n2a^{n-2}b^2+\dots+\binom
 
 </details>
 
+<details><summary>🧭 <b>Use it:</b> when, when not, small example, 30-second question</summary>
+
+![2. How to use it](./assets/cards/c2-use.webp)
+
+**When do I use it?**
+
+- "Expand", numbers near a round one.
+
+**When does it fail?** The minus and the factor belong to the power: $(-3)^3$, $(2x)^2$.
+
+**Do not mix it up with.** $n+1$ terms, exponents add up to $n$.
+
+**Small example.** $99^2$?
+
+$10000-200+1=9801$.
+
+**30-second question.** $(1+0.01)^{5}$, first two terms?
+
+<details><summary>Answer</summary>
+
+$1.05$.
+
+</details>
+
+</details>
+
+📖 [Lesson 2: Why "choose" stands there](./00-learn.md#l2) · ✏️ [B1](./02-solved-numericals.md#b1) [B2](./02-solved-numericals.md#b2) [B3](./02-solved-numericals.md#b3) [B11](./02-solved-numericals.md#b11) [B15](./02-solved-numericals.md#b15) · 🎓 [JA4](./06-iit-jee.md#ja4)
+
 ---
 
 <a id="3-the-general-term"></a>
@@ -97,6 +182,34 @@ The $r$ starts at $0$. So the $4^{\text{th}}$ term has $r=3$.
 > "Binomial coefficient" is only $\binom nr$. "Coefficient" is the whole number in front, with signs and powers of $2$ or $3$.
 
 </details>
+
+<details><summary>🧭 <b>Use it:</b> when, when not, small example, 30-second question</summary>
+
+![3. How to use it](./assets/cards/c3-use.webp)
+
+**When do I use it?**
+
+- A numbered term, or coefficients of neighbours.
+
+**When does it fail?** The $5$th term has $r=4$.
+
+**Do not mix it up with.** $\dfrac{T_{r+1}}{T_r}$ contains $\dfrac{n-r+1}r$.
+
+**Small example.** $3$rd term of $(x+2)^5$?
+
+$10x^3\cdot4=40x^3$.
+
+**30-second question.** $\binom n3=\binom n7$: $n$?
+
+<details><summary>Answer</summary>
+
+$10$.
+
+</details>
+
+</details>
+
+📖 [Lesson 3: Catch a certain power](./00-learn.md#l3) · ✏️ [B4](./02-solved-numericals.md#b4) [B13](./02-solved-numericals.md#b13) [M4](./02-solved-numericals.md#m4) [M5](./02-solved-numericals.md#m5) [M12](./02-solved-numericals.md#m12) · 🎓 [JM1](./06-iit-jee.md#jm1) [JA3](./06-iit-jee.md#ja3) [JA4](./06-iit-jee.md#ja4)
 
 ---
 
@@ -121,6 +234,34 @@ The $r$ starts at $0$. So the $4^{\text{th}}$ term has $r=3$.
 > Shortcut for $\left(x^p+\dfrac1{x^q}\right)^n$: exponent of $x^m$ needs $r=\dfrac{np-m}{p+q}$.
 
 </details>
+
+<details><summary>🧭 <b>Use it:</b> when, when not, small example, 30-second question</summary>
+
+![4. How to use it](./assets/cards/c4-use.webp)
+
+**When do I use it?**
+
+- "Coefficient of", "independent of $x$".
+
+**When does it fail?** The coefficient includes the powers of the numbers.
+
+**Do not mix it up with.** First the exponent of $x$ as a formula in $r$.
+
+**Small example.** $\left(x+\dfrac1x\right)^4$: constant?
+
+$4-2r=0$: $\binom42=6$.
+
+**30-second question.** $r$ comes out as $2.5$. Meaning?
+
+<details><summary>Answer</summary>
+
+There is no such term.
+
+</details>
+
+</details>
+
+📖 [Lesson 3: Catch a certain power](./00-learn.md#l3) · ✏️ [B5](./02-solved-numericals.md#b5) [B8](./02-solved-numericals.md#b8) [M1](./02-solved-numericals.md#m1) [M15](./02-solved-numericals.md#m15) [A13](./02-solved-numericals.md#a13) · 🎓 [JM1](./06-iit-jee.md#jm1) [JA3](./06-iit-jee.md#ja3) [JA4](./06-iit-jee.md#ja4)
 
 ---
 
@@ -148,6 +289,34 @@ This helps whenever coefficients of neighbouring terms are given (ratio, AP).
 
 </details>
 
+<details><summary>🧭 <b>Use it:</b> when, when not, small example, 30-second question</summary>
+
+![5. How to use it](./assets/cards/c5-use.webp)
+
+**When do I use it?**
+
+- "Middle".
+
+**When does it fail?** The middle term is not always the greatest.
+
+**Do not mix it up with.** $n$ even: $r=\dfrac n2$. $n$ odd: $r=\dfrac{n\mp1}2$.
+
+**Small example.** $(1+x)^6$?
+
+$20x^3$.
+
+**30-second question.** How many middle terms has $(a+b)^{9}$?
+
+<details><summary>Answer</summary>
+
+Two.
+
+</details>
+
+</details>
+
+📖 [Lesson 4: Neighbours and the middle](./00-learn.md#l4) · ✏️ [B6](./02-solved-numericals.md#b6) [B7](./02-solved-numericals.md#b7) · 🎓 [JM4](./06-iit-jee.md#jm4) [JM10](./06-iit-jee.md#jm10) [JA2](./06-iit-jee.md#ja2)
+
 ---
 
 <a id="6-sums-by-clever-values"></a>
@@ -172,6 +341,34 @@ $(1+x)^n=C_0+C_1x+C_2x^2+\dots+C_nx^n$ holds for **every** $x$. Put in a value:
 
 </details>
 
+<details><summary>🧭 <b>Use it:</b> when, when not, small example, 30-second question</summary>
+
+![6. How to use it](./assets/cards/c6-use.webp)
+
+**When do I use it?**
+
+- Sums over all coefficients.
+
+**When does it fail?** $x=1$ must be put into the **whole** bracket.
+
+**Do not mix it up with.** $x=1$: all. $x=-1$: alternating. Half the sum: even places.
+
+**Small example.** $(1+4x)^3$: sum of coefficients?
+
+$125$.
+
+**30-second question.** $\binom71+\binom73+\binom75+\binom77$?
+
+<details><summary>Answer</summary>
+
+$2^6=64$.
+
+</details>
+
+</details>
+
+📖 [Lesson 5: Sums without adding](./00-learn.md#l5) · ✏️ [B9](./02-solved-numericals.md#b9) [B10](./02-solved-numericals.md#b10) [M11](./02-solved-numericals.md#m11) [A4](./02-solved-numericals.md#a4) [A14](./02-solved-numericals.md#a14) · 🎓 [JM7](./06-iit-jee.md#jm7) [JM8](./06-iit-jee.md#jm8) [JA1](./06-iit-jee.md#ja1)
+
 ---
 
 <a id="7-adding-and-subtracting-two-e"></a>
@@ -193,6 +390,34 @@ $(a+b)^n-(a-b)^n$: only **odd** powers of $b$.
 | $n$ odd | $\frac{n+1}2$ | $\frac{n+1}2$ |
 
 </details>
+
+<details><summary>🧭 <b>Use it:</b> when, when not, small example, 30-second question</summary>
+
+![7. How to use it](./assets/cards/c7-use.webp)
+
+**When do I use it?**
+
+- Two brackets with $+$ and $-$, or "integer part".
+
+**When does it fail?** The partner must lie between $0$ and $1$.
+
+**Do not mix it up with.** Sum: odd powers vanish. Difference: even powers vanish.
+
+**Small example.** $(1+x)^3+(1-x)^3$?
+
+$2+6x^2$.
+
+**30-second question.** $(2+\sqrt3)(2-\sqrt3)$?
+
+<details><summary>Answer</summary>
+
+$1$.
+
+</details>
+
+</details>
+
+📖 [Lesson 7: The partner with the minus](./00-learn.md#l7) · ✏️ [B3](./02-solved-numericals.md#b3) [B12](./02-solved-numericals.md#b12) [A1](./02-solved-numericals.md#a1) · 🎓 [JM3](./06-iit-jee.md#jm3)
 
 ---
 
@@ -218,6 +443,34 @@ $$(km\pm1)^n=\text{multiple of }m\ +(\pm1)^n$$
 
 </details>
 
+<details><summary>🧭 <b>Use it:</b> when, when not, small example, 30-second question</summary>
+
+![8. How to use it](./assets/cards/c8-use.webp)
+
+**When do I use it?**
+
+- "Remainder", "last two digits", "divisible by".
+
+**When does it fail?** A negative remainder is not the final answer.
+
+**Do not mix it up with.** Last two digits: modulo $100$.
+
+**Small example.** $8^{15}$ by $7$?
+
+$(7+1)^{15}$: $1$.
+
+**30-second question.** Remainder $-2$ by $9$ means?
+
+<details><summary>Answer</summary>
+
+$7$.
+
+</details>
+
+</details>
+
+📖 [Lesson 8: Remainders of giants](./00-learn.md#l8) · ✏️ [B14](./02-solved-numericals.md#b14) [M7](./02-solved-numericals.md#m7) [M8](./02-solved-numericals.md#m8) [M9](./02-solved-numericals.md#m9) [A10](./02-solved-numericals.md#a10) [A15](./02-solved-numericals.md#a15) · 🎓 [JM5](./06-iit-jee.md#jm5) [JM6](./06-iit-jee.md#jm6)
+
 ---
 
 <a id="9-rational-and-integer-terms"></a>
@@ -237,6 +490,34 @@ In $\left(\sqrt3+\sqrt[4]5\right)^{124}$ a term is rational if **both** exponent
 > Irrational terms = $(n+1)$ minus rational terms.
 
 </details>
+
+<details><summary>🧭 <b>Use it:</b> when, when not, small example, 30-second question</summary>
+
+![9. How to use it](./assets/cards/c9-use.webp)
+
+**When do I use it?**
+
+- Roots in the bracket.
+
+**When does it fail?** Do not forget $r=0$.
+
+**Do not mix it up with.** Irrational terms = all − rational.
+
+**Small example.** $(\sqrt2+\sqrt3)^4$: rational terms?
+
+$r=0,2,4$: $3$.
+
+**30-second question.** How many terms in all for $n=100$?
+
+<details><summary>Answer</summary>
+
+$101$.
+
+</details>
+
+</details>
+
+📖 [Lesson 9: Which terms are whole or rational?](./00-learn.md#l9) · ✏️ [M2](./02-solved-numericals.md#m2) [A11](./02-solved-numericals.md#a11) · 🎓 [JM2](./06-iit-jee.md#jm2)
 
 ---
 
@@ -258,6 +539,34 @@ For the greatest **coefficient** put $x=1$ first.
 **Example:** $(3+2x)^{15}$: $r\le\dfrac{16\cdot2}5=6.4$: $\binom{15}63^92^6$.
 
 </details>
+
+<details><summary>🧭 <b>Use it:</b> when, when not, small example, 30-second question</summary>
+
+![10. How to use it](./assets/cards/c10-use.webp)
+
+**When do I use it?**
+
+- "Greatest term", "greatest coefficient".
+
+**When does it fail?** It is the middle one only if $|a|=|b|$.
+
+**Do not mix it up with.** Terms grow as long as $\dfrac{n-r+1}r\left|\dfrac ba\right|\ge1$.
+
+**Small example.** $(1+1)^6$: greatest?
+
+$\binom63=20$.
+
+**30-second question.** The ratio is exactly $1$. What then?
+
+<details><summary>Answer</summary>
+
+Two equal greatest terms.
+
+</details>
+
+</details>
+
+📖 [Lesson 10: The greatest term](./00-learn.md#l10) · ✏️ [M6](./02-solved-numericals.md#m6) [A6](./02-solved-numericals.md#a6) · 🎓 [JM10](./06-iit-jee.md#jm10) [JA2](./06-iit-jee.md#ja2) [JA10](./06-iit-jee.md#ja10)
 
 ---
 
@@ -285,6 +594,34 @@ For the greatest **coefficient** put $x=1$ first.
 
 </details>
 
+<details><summary>🧭 <b>Use it:</b> when, when not, small example, 30-second question</summary>
+
+![11. How to use it](./assets/cards/c11-use.webp)
+
+**When do I use it?**
+
+- A factor $r$, $r^2$ or $\dfrac1{r+1}$ stands before $\binom nr$.
+
+**When does it fail?** $\sum C_r^2$ is not $\left(\sum C_r\right)^2$.
+
+**Do not mix it up with.** $r\binom nr=n\binom{n-1}{r-1}$.
+
+**Small example.** $\sum r\binom4r$?
+
+$4\cdot2^3=32$.
+
+**30-second question.** $\sum\binom nr^2$?
+
+<details><summary>Answer</summary>
+
+$\binom{2n}n$.
+
+</details>
+
+</details>
+
+📖 [Lesson 11: Sums with weights](./00-learn.md#l11) · ✏️ [M10](./02-solved-numericals.md#m10) [A2](./02-solved-numericals.md#a2) [A4](./02-solved-numericals.md#a4) [A5](./02-solved-numericals.md#a5) [A12](./02-solved-numericals.md#a12) · 🎓 [JM8](./06-iit-jee.md#jm8) [JA6](./06-iit-jee.md#ja6) [JA7](./06-iit-jee.md#ja7)
+
 ---
 
 <a id="12-more-than-two-terms"></a>
@@ -306,6 +643,34 @@ $$\boxed{\frac{n!}{p!\thinspace q!\thinspace s!}\thinspace a^pb^qc^s,\qquad p+q+
 > $1+x+x^2=\dfrac{1-x^3}{1-x}$ is useful for large exponents.
 
 </details>
+
+<details><summary>🧭 <b>Use it:</b> when, when not, small example, 30-second question</summary>
+
+![12. How to use it](./assets/cards/c12-use.webp)
+
+**When do I use it?**
+
+- $(1+x+x^2)^n$, or a product of brackets.
+
+**When does it fail?** Several ways may give the same power: add them all.
+
+**Do not mix it up with.** Same factors first: $(1+x)(1-x)=1-x^2$.
+
+**Small example.** $(1+x)^3(1+x^2)$: $x^2$?
+
+$3+1=4$.
+
+**30-second question.** Terms of $(a+b+c)^2$?
+
+<details><summary>Answer</summary>
+
+$6$.
+
+</details>
+
+</details>
+
+📖 [Lesson 6: Two brackets, three terms](./00-learn.md#l6) · ✏️ [M3](./02-solved-numericals.md#m3) [M15](./02-solved-numericals.md#m15) [A3](./02-solved-numericals.md#a3) [A8](./02-solved-numericals.md#a8) [A9](./02-solved-numericals.md#a9) · 🎓 [JM9](./06-iit-jee.md#jm9) [JA3](./06-iit-jee.md#ja3) [JA5](./06-iit-jee.md#ja5)
 
 ---
 
@@ -334,6 +699,34 @@ If $n$ is not a natural number, the series never ends.
 > First make the first number $1$: $\sqrt{26}=5\left(1+\frac1{25}\right)^{1/2}$. And check $|x|<1$.
 
 </details>
+
+<details><summary>🧭 <b>Use it:</b> when, when not, small example, 30-second question</summary>
+
+![13. How to use it](./assets/cards/c13-use.webp)
+
+**When do I use it?**
+
+- $n$ is not a natural number.
+
+**When does it fail?** Without $|z|\lt1$ the series has no value.
+
+**Do not mix it up with.** The first number must be $1$: take the rest out.
+
+**Small example.** $\sqrt{4.04}$?
+
+$2(1+0.01)^{1/2}\approx2.01$.
+
+**30-second question.** $\dfrac1{1-x}$?
+
+<details><summary>Answer</summary>
+
+$1+x+x^2+\dots$
+
+</details>
+
+</details>
+
+📖 [Lesson 12: Any exponent at all](./00-learn.md#l12) · ✏️ [M13](./02-solved-numericals.md#m13) [M14](./02-solved-numericals.md#m14)
 
 ---
 

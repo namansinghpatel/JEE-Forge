@@ -4,11 +4,13 @@
 > **Prerequisites:** linear and quadratic equations, powers, logarithms for a few questions
 > **JEE weightage:** High: one or two questions a year in JEE Main, often AP and GP mixed, special sums or telescoping.
 
-> 🌱 **New to this chapter? Start with [Learn It Step by Step](./00-learn.md).** This page is for revision.
+> 🌱 **New to this chapter? Start with [Learn It Step by Step](./00-learn.md).** This page is the bridge from learning to solving: open **🧭 Use it** in every section.
 
 > 🖨️ **Print it in colour:** [concepts.pdf](./assets/concepts.pdf)
 
 ## 📑 Index
+
+**Stuck on a question? Start here:** [🧭 Which idea do I need?](#which-idea)
 
 1. [Sequence, series, general term](#1-sequence-series-general-term)
 2. [Arithmetic progression (AP)](#2-arithmetic-progression-ap)
@@ -38,6 +40,33 @@ Related: [Solved Numericals](./02-solved-numericals.md) · [Practice Range](./03
 
 ---
 
+<a id="which-idea"></a>
+## 🧭 Which idea do I need?
+
+![Which idea do I need?](./assets/cards/which-idea.webp)
+
+<details><summary>📝 Text version (with links)</summary>
+
+| The question says | Think of | Section |
+|---|---|---|
+| $S_n$ is given, "find $a_n$" | $a_n=S_n-S_{n-1}$, $a_1=S_1$ | [1](#1-sequence-series-general-term) |
+| equal **differences**, "AP" | $a+(n-1)d$; $S_n=\frac n2(\text{first}+\text{last})$ | [2](#2-arithmetic-progression-ap) |
+| three or four unknown numbers with a sum or product | symmetric: $a-d,a,a+d$ or $\frac ar,a,ar$ | [3](#3-choosing-the-unknowns-clever) |
+| equal **ratios**, "GP" | $ar^{n-1}$ | [4](#4-geometric-progression-gp) |
+| "without end", repeating decimal, bouncing ball | $\frac a{1-r}$, only for $\lvert r\rvert\lt 1$ | [5](#5-the-infinite-gp) |
+| "HP" | take the reciprocals: AP | [6](#6-harmonic-progression-hp) |
+| "AM", "GM", "HM" | $G^2=AH$, $A\ge G\ge H$ | [7](#7-the-three-means) |
+| "which kind is it", condition on $a,b,c$ | test differences and ratios | [8](#8-ap-or-gp-how-to-test) |
+| $\sum k^2$, $\sum k(k+1)$, $9+99+\dots$ | split into known sums | [9](#9-special-sums) |
+| numbers in AP times powers | multiply by $r$, shift, subtract | [10](#10-agp-arithmetic-times-geometr) |
+| differences form an AP | $a_n$ is quadratic | [11](#11-method-of-differences) |
+| $\frac1{k(k+1)}$ | split into a difference; neighbours cancel | [12](#12-telescoping) |
+| "least value", product or sum is fixed | AM $\ge$ GM, check equality | [13](#13-greatest-and-least-values-wi) |
+
+</details>
+
+---
+
 <a id="1-sequence-series-general-term"></a>
 ## 1. Sequence, series, general term
 
@@ -59,6 +88,34 @@ A formula for $a_n$ is a machine: put in $n$, get the term.
 > If $S_n$ has a constant part, for example $S_n=n^2+1$, the first term does not follow the rule: $a_1=2$, but $2n-1=1$.
 
 </details>
+
+<details><summary>🧭 <b>Use it:</b> when, when not, small example, 30-second question</summary>
+
+![1. How to use it](./assets/cards/c1-use.webp)
+
+**When do I use it?**
+
+- A formula for $S_n$, or "general term".
+
+**When does it fail?** $S_n-S_{n-1}$ works only from $n=2$. Check $a_1$ by itself.
+
+**Do not mix it up with.** $a_n$: one number. $S_n$: sum up to there.
+
+**Small example.** $S_n=n^2$: $a_n$?
+
+$n^2-(n-1)^2=2n-1$.
+
+**30-second question.** $S_n=n^2+1$: $a_1$?
+
+<details><summary>Answer</summary>
+
+$2$, not $1$.
+
+</details>
+
+</details>
+
+📖 [Lesson 3: From the sum back to the term](./00-learn.md#l3) · ✏️ [B9](./02-solved-numericals.md#b9) [M3](./02-solved-numericals.md#m3) · 🎓 [JM2](./06-iit-jee.md#jm2)
 
 ---
 
@@ -85,6 +142,34 @@ $$\boxed{S_n=\frac n2\bigl(2a+(n-1)d\bigr)=\frac n2(\text{first}+\text{last})}$$
 
 </details>
 
+<details><summary>🧭 <b>Use it:</b> when, when not, small example, 30-second question</summary>
+
+![2. How to use it](./assets/cards/c2-use.webp)
+
+**When do I use it?**
+
+- Each step adds the same number.
+
+**When does it fail?** The $n$-th term has $n-1$ steps, not $n$.
+
+**Do not mix it up with.** $S_n=An^2+Bn$: no constant.
+
+**Small example.** $2,6,10,\dots$: $a_{15}$?
+
+$2+14\cdot4=58$.
+
+**30-second question.** Sum of terms with equal distance from both ends?
+
+<details><summary>Answer</summary>
+
+Always first + last.
+
+</details>
+
+</details>
+
+📖 [Lesson 1: Stairs with equal steps](./00-learn.md#l1), [Lesson 2: Adding stairs: Gauss's trick](./00-learn.md#l2) · ✏️ [B1](./02-solved-numericals.md#b1) [B2](./02-solved-numericals.md#b2) [B3](./02-solved-numericals.md#b3) [B15](./02-solved-numericals.md#b15) [M1](./02-solved-numericals.md#m1) [M2](./02-solved-numericals.md#m2) [M15](./02-solved-numericals.md#m15) [A1](./02-solved-numericals.md#a1) [A2](./02-solved-numericals.md#a2) · 🎓 [JM1](./06-iit-jee.md#jm1) [JM2](./06-iit-jee.md#jm2) [JA1](./06-iit-jee.md#ja1)
+
 ---
 
 <a id="3-choosing-the-unknowns-clever"></a>
@@ -106,6 +191,34 @@ If the **sum** (AP) or the **product** (GP) is given, one unknown disappears at 
 > With four terms the difference is $2d$, and the ratio is $r^2$. So this GP choice covers only positive ratios.
 
 </details>
+
+<details><summary>🧭 <b>Use it:</b> when, when not, small example, 30-second question</summary>
+
+![3. How to use it](./assets/cards/c3-use.webp)
+
+**When do I use it?**
+
+- "Three numbers in AP / GP".
+
+**When does it fail?** For four numbers in AP the steps are $2d$: $a-3d,a-d,a+d,a+3d$.
+
+**Do not mix it up with.** AP: the **sum** gives $a$. GP: the **product** gives $a$.
+
+**Small example.** AP, sum $15$: middle number?
+
+$5$.
+
+**30-second question.** GP, product $64$: middle number?
+
+<details><summary>Answer</summary>
+
+$4$.
+
+</details>
+
+</details>
+
+📖 [Lesson 4: Choose the unknowns cleverly](./00-learn.md#l4) · ✏️ [B11](./02-solved-numericals.md#b11) [M4](./02-solved-numericals.md#m4) [A5](./02-solved-numericals.md#a5) · 🎓 [JM3](./06-iit-jee.md#jm3) [JM4](./06-iit-jee.md#jm4) [JA4](./06-iit-jee.md#ja4)
 
 ---
 
@@ -132,6 +245,34 @@ $$\boxed{a_n=ar^{n-1},\qquad S_n=\frac{a(r^n-1)}{r-1}\quad(r\ne1)}$$
 
 </details>
 
+<details><summary>🧭 <b>Use it:</b> when, when not, small example, 30-second question</summary>
+
+![4. How to use it](./assets/cards/c4-use.webp)
+
+**When do I use it?**
+
+- Each step multiplies by the same number.
+
+**When does it fail?** $r=1$: then $S_n=na$.
+
+**Do not mix it up with.** The ratio may be negative: signs alternate.
+
+**Small example.** $5,10,20,\dots$: $S_4$?
+
+$5(2^4-1)=75$.
+
+**30-second question.** Terms $4$ to $6$ against $1$ to $3$?
+
+<details><summary>Answer</summary>
+
+$r^3$ times.
+
+</details>
+
+</details>
+
+📖 [Lesson 5: Equal factors: slow, then explosive](./00-learn.md#l5) · ✏️ [B4](./02-solved-numericals.md#b4) [B5](./02-solved-numericals.md#b5) [M5](./02-solved-numericals.md#m5) [A12](./02-solved-numericals.md#a12) · 🎓 [JM4](./06-iit-jee.md#jm4) [JM5](./06-iit-jee.md#jm5) [JM9](./06-iit-jee.md#jm9)
+
 ---
 
 <a id="5-the-infinite-gp"></a>
@@ -153,6 +294,34 @@ $$\boxed{S_\infty=\frac a{1-r}\qquad(|r|<1)}$$
 
 </details>
 
+<details><summary>🧭 <b>Use it:</b> when, when not, small example, 30-second question</summary>
+
+![5. How to use it](./assets/cards/c5-use.webp)
+
+**When do I use it?**
+
+- Infinitely many terms.
+
+**When does it fail?** No sum if $|r|\ge1$.
+
+**Do not mix it up with.** Squares of a GP: GP with $a^2$, $r^2$.
+
+**Small example.** $6+3+1.5+\dots$?
+
+$12$.
+
+**30-second question.** $0.\overline7$?
+
+<details><summary>Answer</summary>
+
+$\dfrac79$.
+
+</details>
+
+</details>
+
+📖 [Lesson 6: Infinitely many, and still finite](./00-learn.md#l6) · ✏️ [B6](./02-solved-numericals.md#b6) [M6](./02-solved-numericals.md#m6) [M14](./02-solved-numericals.md#m14) [A8](./02-solved-numericals.md#a8) [A13](./02-solved-numericals.md#a13) [A14](./02-solved-numericals.md#a14) · 🎓 [JM6](./06-iit-jee.md#jm6) [JM8](./06-iit-jee.md#jm8) [JA4](./06-iit-jee.md#ja4)
+
 ---
 
 <a id="6-harmonic-progression-hp"></a>
@@ -171,6 +340,34 @@ $$a_n=\frac1{A+(n-1)D}$$
 > There is **no** simple formula for the sum of an HP. A question that seems to need it wants something else.
 
 </details>
+
+<details><summary>🧭 <b>Use it:</b> when, when not, small example, 30-second question</summary>
+
+![6. How to use it](./assets/cards/c6-use.webp)
+
+**When do I use it?**
+
+- "HP", or reciprocals in AP.
+
+**When does it fail?** There is no short formula for the sum of an HP.
+
+**Do not mix it up with.** First reciprocals, at the end turn back.
+
+**Small example.** $\dfrac13,\dfrac15,\dfrac17$: next?
+
+$\dfrac19$.
+
+**30-second question.** Mean speed for equal ways?
+
+<details><summary>Answer</summary>
+
+Harmonic mean.
+
+</details>
+
+</details>
+
+📖 [Lesson 7: Three kinds of "middle"](./00-learn.md#l7) · ✏️ [B12](./02-solved-numericals.md#b12) · 🎓 [JA8](./06-iit-jee.md#ja8)
 
 ---
 
@@ -199,6 +396,34 @@ Equality only for $a=b$.
 - GP: $r=\left(\dfrac ba\right)^{1/(n+1)}$. Their product: $(\sqrt{ab})^n$
 
 </details>
+
+<details><summary>🧭 <b>Use it:</b> when, when not, small example, 30-second question</summary>
+
+![7. How to use it](./assets/cards/c7-use.webp)
+
+**When do I use it?**
+
+- "AM", "GM", "HM".
+
+**When does it fail?** The order holds for **positive** numbers.
+
+**Do not mix it up with.** $A,G,H$ are in **GP**, not in AP.
+
+**Small example.** $2$ and $8$: $A,G,H$?
+
+$5$, $4$, $3.2$.
+
+**30-second question.** When are all equal?
+
+<details><summary>Answer</summary>
+
+If the numbers are equal.
+
+</details>
+
+</details>
+
+📖 [Lesson 7: Three kinds of "middle"](./00-learn.md#l7) · ✏️ [B7](./02-solved-numericals.md#b7) [B8](./02-solved-numericals.md#b8) [M8](./02-solved-numericals.md#m8) [A4](./02-solved-numericals.md#a4) · 🎓 [JA8](./06-iit-jee.md#ja8)
 
 ---
 
@@ -229,6 +454,34 @@ Equality only for $a=b$.
 
 </details>
 
+<details><summary>🧭 <b>Use it:</b> when, when not, small example, 30-second question</summary>
+
+![8. How to use it](./assets/cards/c8-use.webp)
+
+**When do I use it?**
+
+- "AP, GP or neither", a condition on three letters.
+
+**When does it fail?** Two terms never decide. You need at least three.
+
+**Do not mix it up with.** AP: $2b=a+c$. GP: $b^2=ac$.
+
+**Small example.** $3,6,12$?
+
+$36=3\cdot12$: GP.
+
+**30-second question.** $\log a,\log b,\log c$ in AP?
+
+<details><summary>Answer</summary>
+
+$a,b,c$ in GP.
+
+</details>
+
+</details>
+
+📖 [Lesson 1: Stairs with equal steps](./00-learn.md#l1), [Lesson 5: Equal factors: slow, then explosive](./00-learn.md#l5) · ✏️ [B10](./02-solved-numericals.md#b10) [M12](./02-solved-numericals.md#m12) [A10](./02-solved-numericals.md#a10) · 🎓 [JM1](./06-iit-jee.md#jm1) [JM2](./06-iit-jee.md#jm2) [JA1](./06-iit-jee.md#ja1)
+
 ---
 
 <a id="9-special-sums"></a>
@@ -252,6 +505,34 @@ If $a_k$ is a polynomial, split the sum: $\sum(k^2+3k)=\sum k^2+3\sum k$.
 > $\sum_{k=1}^n5=5n$, not $5$.
 
 </details>
+
+<details><summary>🧭 <b>Use it:</b> when, when not, small example, 30-second question</summary>
+
+![9. How to use it](./assets/cards/c9-use.webp)
+
+**When do I use it?**
+
+- Sums of $k$, $k^2$, $k^3$, or products of neighbours.
+
+**When does it fail?** $\sum k^2\ne\left(\sum k\right)^2$.
+
+**Do not mix it up with.** $\sum k^3=\left(\sum k\right)^2$.
+
+**Small example.** $\sum_{k=1}^5k^2$?
+
+$\dfrac{5\cdot6\cdot11}6=55$.
+
+**30-second question.** How do you test a formula?
+
+<details><summary>Answer</summary>
+
+Put $n=1$ and $n=2$.
+
+</details>
+
+</details>
+
+📖 [Lesson 8: Sums of squares and cubes](./00-learn.md#l8) · ✏️ [B13](./02-solved-numericals.md#b13) [B14](./02-solved-numericals.md#b14) [M7](./02-solved-numericals.md#m7) [M10](./02-solved-numericals.md#m10) [A6](./02-solved-numericals.md#a6) [A11](./02-solved-numericals.md#a11) · 🎓 [JA7](./06-iit-jee.md#ja7) [JA8](./06-iit-jee.md#ja8)
 
 ---
 
@@ -277,6 +558,34 @@ $$\boxed{S_\infty=\frac a{1-r}+\frac{dr}{(1-r)^2}\qquad(|r|<1)}$$
 
 </details>
 
+<details><summary>🧭 <b>Use it:</b> when, when not, small example, 30-second question</summary>
+
+![10. How to use it](./assets/cards/c10-use.webp)
+
+**When do I use it?**
+
+- Numerators in AP, powers in GP.
+
+**When does it fail?** Do not forget the last term after shifting.
+
+**Do not mix it up with.** Infinite: $\dfrac a{1-r}+\dfrac{dr}{(1-r)^2}$.
+
+**Small example.** $1+\dfrac23+\dfrac39+\dots$?
+
+$\dfrac1{(1-1/3)^2}=\dfrac94$.
+
+**30-second question.** What do you subtract?
+
+<details><summary>Answer</summary>
+
+$rS$ from $S$.
+
+</details>
+
+</details>
+
+📖 [Lesson 11: AP times GP](./00-learn.md#l11) · ✏️ [M11](./02-solved-numericals.md#m11) [A3](./02-solved-numericals.md#a3) [A8](./02-solved-numericals.md#a8) · 🎓 [JM6](./06-iit-jee.md#jm6)
+
 ---
 
 <a id="11-method-of-differences"></a>
@@ -299,6 +608,34 @@ $$a_n=a_1+(\text{sum of the first } n-1 \text{ differences})$$
 > There are only $n-1$ differences up to $a_n$.
 
 </details>
+
+<details><summary>🧭 <b>Use it:</b> when, when not, small example, 30-second question</summary>
+
+![11. How to use it](./assets/cards/c11-use.webp)
+
+**When do I use it?**
+
+- Neither AP nor GP, but the differences look simple.
+
+**When does it fail?** For $a_n$ add $n-1$ differences.
+
+**Do not mix it up with.** Differences AP: $a_n$ quadratic. Differences GP: $a_n$ contains $r^n$.
+
+**Small example.** $1,2,4,7,11$: $a_n$?
+
+$1+\dfrac{n(n-1)}2$.
+
+**30-second question.** Next term of it?
+
+<details><summary>Answer</summary>
+
+$16$.
+
+</details>
+
+</details>
+
+📖 [Lesson 10: Look at the differences](./00-learn.md#l10) · ✏️ [A6](./02-solved-numericals.md#a6) · 🎓 [JA6](./06-iit-jee.md#ja6) [JA7](./06-iit-jee.md#ja7) [JA10](./06-iit-jee.md#ja10)
 
 ---
 
@@ -324,6 +661,34 @@ Write each term as a **difference** of two neighbours of the same kind. Almost e
 > With a gap of $m$, **$m$ parts** remain at each end. $\sum\frac1{k(k+2)}$ keeps $\frac11+\frac12$ at the start.
 
 </details>
+
+<details><summary>🧭 <b>Use it:</b> when, when not, small example, 30-second question</summary>
+
+![12. How to use it](./assets/cards/c12-use.webp)
+
+**When do I use it?**
+
+- Products in the denominator with equal steps.
+
+**When does it fail?** Divide by the step: $\dfrac1{k(k+2)}=\dfrac12\left(\dfrac1k-\dfrac1{k+2}\right)$.
+
+**Do not mix it up with.** Step $1$: one part remains at each end. Step $2$: two parts.
+
+**Small example.** $\dfrac1{1\cdot2}+\dots+\dfrac1{9\cdot10}$?
+
+$\dfrac9{10}$.
+
+**30-second question.** Sum without end?
+
+<details><summary>Answer</summary>
+
+$1$.
+
+</details>
+
+</details>
+
+📖 [Lesson 9: The telescope](./00-learn.md#l9) · ✏️ [M9](./02-solved-numericals.md#m9) [A7](./02-solved-numericals.md#a7) [A8](./02-solved-numericals.md#a8) [A15](./02-solved-numericals.md#a15) · 🎓 [JM7](./06-iit-jee.md#jm7) [JM10](./06-iit-jee.md#jm10)
 
 ---
 
@@ -351,6 +716,34 @@ Equality only if all are equal.
 > For $x<0$: $x+\dfrac1x\le-2$. AM–GM does not work with negative numbers.
 
 </details>
+
+<details><summary>🧭 <b>Use it:</b> when, when not, small example, 30-second question</summary>
+
+![13. How to use it](./assets/cards/c13-use.webp)
+
+**When do I use it?**
+
+- "Least", "greatest" with positive numbers.
+
+**When does it fail?** Without equality the bound is not the answer.
+
+**Do not mix it up with.** **Product fixed:** least sum. **Sum fixed:** greatest product.
+
+**Small example.** $x\gt0$: least of $x+\dfrac9x$?
+
+$2\sqrt9=6$ at $x=3$.
+
+**30-second question.** Equality when?
+
+<details><summary>Answer</summary>
+
+All parts are equal.
+
+</details>
+
+</details>
+
+📖 [Lesson 12: Greatest and least with AM and GM](./00-learn.md#l12) · ✏️ [M13](./02-solved-numericals.md#m13) [A9](./02-solved-numericals.md#a9) · 🎓 [JM4](./06-iit-jee.md#jm4) [JA2](./06-iit-jee.md#ja2) [JA9](./06-iit-jee.md#ja9)
 
 ---
 

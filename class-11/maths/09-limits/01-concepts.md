@@ -4,11 +4,13 @@
 > **Prerequisites:** factorising, trigonometric identities, exponent and logarithm, binomial series
 > **JEE weightage:** High: one question a year in JEE Main directly, and the entrance to all of calculus in Class 12.
 
-> 🌱 **New to this chapter? Start with [Learn It Step by Step](./00-learn.md).** This page is for revision.
+> 🌱 **New to this chapter? Start with [Learn It Step by Step](./00-learn.md).** This page is the bridge from learning to solving: open **🧭 Use it** in every section.
 
 > 🖨️ **Print it in colour:** [concepts.pdf](./assets/concepts.pdf)
 
 ## 📑 Index
+
+**Stuck on a question? Start here:** [🧭 Which idea do I need?](#which-idea)
 
 1. [What a limit is](#1-what-a-limit-is)
 2. [From the left and from the right](#2-from-the-left-and-from-the-r)
@@ -39,6 +41,34 @@ Related: [Solved Numericals](./02-solved-numericals.md) · [Practice Range](./03
 
 ---
 
+<a id="which-idea"></a>
+## 🧭 Which idea do I need?
+
+![Which idea do I need?](./assets/cards/which-idea.webp)
+
+<details><summary>📝 Text version (with links)</summary>
+
+| The question says | Think of | Section |
+|---|---|---|
+| "near $a$", $f(a)$ is something else | the limit looks only at the neighbours | [1](#1-what-a-limit-is) |
+| $\lvert x\rvert$, $[x]$, $\lbrace x\rbrace$, two rules, $2^{1/x}$ | left and right separately | [2](#2-from-the-left-and-from-the-r) |
+| put $a$ in: what comes out? | a number: finished. $\frac00$, $\frac\infty\infty$, $\infty-\infty$, $1^\infty$: work | [3](#3-rules-and-forms) |
+| $\frac00$ with powers or roots | take out $x-a$; conjugate | [4](#4-zero-over-zero-with-algebra) |
+| $\sin$, $\tan$, $1-\cos$ near $0$ | $\frac{\sin u}u\to1$, $\frac{1-\cos u}{u^2}\to\frac12$ | [5](#5-the-sine-limit) |
+| $e^{kx}-1$, $a^x-1$, $\ln(1+kx)$ | standard limits $1$, $\ln a$, $1$ | [6](#6-exponential-and-logarithm) |
+| $x\to\infty$ | divide by the highest power; conjugate for $\infty-\infty$ | [7](#7-x-goes-to-infinity) |
+| $\sin\frac1x$, $[nx]$: no limit, but bounded | squeeze | [8](#8-the-squeeze) |
+| "from the definition", "slope", $f'(2)$ given | difference quotient | [9](#9-the-derivative-slope-at-one) |
+| "differentiate" | power, product, quotient rule | [10](#10-first-rules-of-derivatives) |
+| base $\to1$, exponent $\to\infty$ | $e^{\lim(f-1)g}$ | [11](#11-one-to-the-infinity) |
+| everything cancels, $x^3$ or $x^4$ below | series up to this power | [12](#12-series-when-everything-cance) |
+| $\frac00$ or $\frac\infty\infty$ with functions you can differentiate | L'Hôpital | [13](#13-l-h-pital-s-rule) |
+| sums with $n$ terms, $n\to\infty$ | first one formula, then the limit | [14](#14-limits-of-sums-and-of-sequen) |
+
+</details>
+
+---
+
 <a id="1-what-a-limit-is"></a>
 ## 1. What a limit is
 
@@ -57,6 +87,34 @@ The limit does not ask what happens **at** $a$. $f(a)$ may be missing or may hav
 > First step always: put $x=a$ in. If a normal number comes out of a normal formula, that is the limit.
 
 </details>
+
+<details><summary>🧭 <b>Use it:</b> when, when not, small example, 30-second question</summary>
+
+![1. How to use it](./assets/cards/c1-use.webp)
+
+**When do I use it?**
+
+- "Limit" and "value" in one question.
+
+**When does it fail?** The limit does not care about $f(a)$.
+
+**Do not mix it up with.** **Limit:** where it is going. **Value:** where it is.
+
+**Small example.** $f(x)=3$ for $x\ne1$, $f(1)=0$: limit?
+
+$3$.
+
+**30-second question.** Must $f(a)$ exist?
+
+<details><summary>Answer</summary>
+
+No.
+
+</details>
+
+</details>
+
+📖 [Lesson 1: Coming close without arriving](./00-learn.md#l1) · ✏️ [B1](./02-solved-numericals.md#b1) [B11](./02-solved-numericals.md#b11)
 
 ---
 
@@ -81,6 +139,34 @@ $$\boxed{\text{The limit exists}\iff\text{left limit}=\text{right limit (finite)
 > Put $x=a-h$ and $x=a+h$ with $h>0$, $h\to0$.
 
 </details>
+
+<details><summary>🧭 <b>Use it:</b> when, when not, small example, 30-second question</summary>
+
+![2. How to use it](./assets/cards/c2-use.webp)
+
+**When do I use it?**
+
+- The rule changes at $a$.
+
+**When does it fail?** Use the second side only if the function exists there.
+
+**Do not mix it up with.** Equal: the limit exists. Different: no limit.
+
+**Small example.** $[x]$ at $5$?
+
+Left $4$, right $5$: no limit.
+
+**30-second question.** $[x]$ at $5.5$?
+
+<details><summary>Answer</summary>
+
+$5$, no jump.
+
+</details>
+
+</details>
+
+📖 [Lesson 2: From the left, from the right](./00-learn.md#l2) · ✏️ [B4](./02-solved-numericals.md#b4) [M9](./02-solved-numericals.md#m9) [M10](./02-solved-numericals.md#m10) [A4](./02-solved-numericals.md#a4) [A10](./02-solved-numericals.md#a10)
 
 ---
 
@@ -107,6 +193,34 @@ $$\frac00,\quad\frac\infty\infty,\quad0\cdot\infty,\quad\infty-\infty,\quad1^\in
 
 </details>
 
+<details><summary>🧭 <b>Use it:</b> when, when not, small example, 30-second question</summary>
+
+![3. How to use it](./assets/cards/c3-use.webp)
+
+**When do I use it?**
+
+- Always: this is the first step.
+
+**When does it fail?** $\infty-\infty$ and $0\cdot\infty$ have no fixed value.
+
+**Do not mix it up with.** $\dfrac50$ is not $\dfrac00$: it grows without bound.
+
+**Small example.** $\lim_{x\to1}\dfrac{x+1}{x+3}$?
+
+$\dfrac12$: just put in.
+
+**30-second question.** $\dfrac{\text{bounded}}\infty$?
+
+<details><summary>Answer</summary>
+
+$0$.
+
+</details>
+
+</details>
+
+📖 [Lesson 1: Coming close without arriving](./00-learn.md#l1), [Lesson 14: Endless sums, and which tool?](./00-learn.md#l14) · ✏️ [B1](./02-solved-numericals.md#b1) [M8](./02-solved-numericals.md#m8) [A7](./02-solved-numericals.md#a7) · 🎓 [JA6](./06-iit-jee.md#ja6)
+
 ---
 
 <a id="4-zero-over-zero-with-algebra"></a>
@@ -132,6 +246,34 @@ $$\boxed{\lim_{x\to a}\frac{x^n-a^n}{x-a}=na^{n-1}}$$
 
 </details>
 
+<details><summary>🧭 <b>Use it:</b> when, when not, small example, 30-second question</summary>
+
+![4. How to use it](./assets/cards/c4-use.webp)
+
+**When do I use it?**
+
+- $\dfrac00$ with polynomials and roots.
+
+**When does it fail?** Do not put $a$ in before the factor is cancelled.
+
+**Do not mix it up with.** $\dfrac{x^n-a^n}{x-a}\to na^{n-1}$.
+
+**Small example.** $\lim_{x\to1}\dfrac{x^2+x-2}{x-1}$?
+
+$x+2\to3$.
+
+**30-second question.** Denominator $\to0$, limit finite: numerator?
+
+<details><summary>Answer</summary>
+
+Must go to $0$ too.
+
+</details>
+
+</details>
+
+📖 [Lesson 3: Zero over zero: find the guilty factor](./00-learn.md#l3) · ✏️ [B2](./02-solved-numericals.md#b2) [B3](./02-solved-numericals.md#b3) [B7](./02-solved-numericals.md#b7) [M8](./02-solved-numericals.md#m8) [A9](./02-solved-numericals.md#a9) · 🎓 [JM2](./06-iit-jee.md#jm2) [JM3](./06-iit-jee.md#jm3) [JM4](./06-iit-jee.md#jm4)
+
 ---
 
 <a id="5-the-sine-limit"></a>
@@ -154,6 +296,34 @@ If $x\to a$, put $x=a+h$ first.
 
 </details>
 
+<details><summary>🧭 <b>Use it:</b> when, when not, small example, 30-second question</summary>
+
+![5. How to use it](./assets/cards/c5-use.webp)
+
+**When do I use it?**
+
+- Sine, tangent, cosine near zero.
+
+**When does it fail?** Only if the **inside** goes to $0$, and in radians.
+
+**Do not mix it up with.** $\sin u\approx u$, $1-\cos u\approx\dfrac{u^2}2$.
+
+**Small example.** $\lim_{x\to0}\dfrac{\tan3x}{\sin2x}$?
+
+$\dfrac32$.
+
+**30-second question.** May you replace in a difference?
+
+<details><summary>Answer</summary>
+
+No: $\tan x-\sin x$ would vanish.
+
+</details>
+
+</details>
+
+📖 [Lesson 4: The sine limit](./00-learn.md#l4) · ✏️ [B5](./02-solved-numericals.md#b5) [B6](./02-solved-numericals.md#b6) [M1](./02-solved-numericals.md#m1) [M2](./02-solved-numericals.md#m2) [M3](./02-solved-numericals.md#m3) [M4](./02-solved-numericals.md#m4) [A1](./02-solved-numericals.md#a1) [A8](./02-solved-numericals.md#a8) [A11](./02-solved-numericals.md#a11) · 🎓 [JM1](./06-iit-jee.md#jm1) [JM7](./06-iit-jee.md#jm7) [JM8](./06-iit-jee.md#jm8)
+
 ---
 
 <a id="6-exponential-and-logarithm"></a>
@@ -173,6 +343,34 @@ Again: exactly the same expression above and below, and it must go to $0$.
 > Subtract and add $1$: the most useful trick with exponentials.
 
 </details>
+
+<details><summary>🧭 <b>Use it:</b> when, when not, small example, 30-second question</summary>
+
+![6. How to use it](./assets/cards/c6-use.webp)
+
+**When do I use it?**
+
+- Exponential minus $1$, or logarithm of $1+$ something.
+
+**When does it fail?** $3^x-2^x$ is not $1^x$.
+
+**Do not mix it up with.** $\dfrac{a^x-1}x\to\ln a$.
+
+**Small example.** $\lim_{x\to0}\dfrac{e^{2x}-1}{\sin3x}$?
+
+$\dfrac23$.
+
+**30-second question.** $\lim_{x\to0}\dfrac{\ln(1-x)}x$?
+
+<details><summary>Answer</summary>
+
+$-1$.
+
+</details>
+
+</details>
+
+📖 [Lesson 5: Growth and its number e](./00-learn.md#l5) · ✏️ [B9](./02-solved-numericals.md#b9) [B10](./02-solved-numericals.md#b10) [M11](./02-solved-numericals.md#m11) [A5](./02-solved-numericals.md#a5) · 🎓 [JM7](./06-iit-jee.md#jm7) [JA2](./06-iit-jee.md#ja2) [JA4](./06-iit-jee.md#ja4)
 
 ---
 
@@ -200,6 +398,34 @@ Divide numerator and denominator by the **highest power** of the denominator. $\
 
 </details>
 
+<details><summary>🧭 <b>Use it:</b> when, when not, small example, 30-second question</summary>
+
+![7. How to use it](./assets/cards/c7-use.webp)
+
+**When do I use it?**
+
+- $x\to\infty$ or $x\to-\infty$.
+
+**When does it fail?** $\sqrt{x^2}=-x$ for negative $x$.
+
+**Do not mix it up with.** Equal degrees: ratio of the first coefficients. Lower above: $0$.
+
+**Small example.** $\lim_{x\to\infty}\dfrac{5x+1}{x^2}$?
+
+$0$.
+
+**30-second question.** $\sqrt{x^2+4x}-x$?
+
+<details><summary>Answer</summary>
+
+$2$.
+
+</details>
+
+</details>
+
+📖 [Lesson 6: Far, far away](./00-learn.md#l6) · ✏️ [B8](./02-solved-numericals.md#b8) [M5](./02-solved-numericals.md#m5) [A6](./02-solved-numericals.md#a6) [A12](./02-solved-numericals.md#a12) · 🎓 [JM6](./06-iit-jee.md#jm6) [JA4](./06-iit-jee.md#ja4) [JA8](./06-iit-jee.md#ja8)
+
 ---
 
 <a id="8-the-squeeze"></a>
@@ -218,6 +444,34 @@ If $g(x)\le f(x)\le h(x)$ near $a$ and $g,h\to L$, then $f\to L$ too.
 > $\sin$ and $\cos$ of something wild are still between $-1$ and $1$.
 
 </details>
+
+<details><summary>🧭 <b>Use it:</b> when, when not, small example, 30-second question</summary>
+
+![8. How to use it](./assets/cards/c8-use.webp)
+
+**When do I use it?**
+
+- Something oscillates or jumps, but stays between two bounds.
+
+**When does it fail?** Both bounds must have the **same** limit.
+
+**Do not mix it up with.** $u-1\lt[u]\le u$.
+
+**Small example.** $\lim_{x\to\infty}\dfrac{\cos x}x$?
+
+$0$.
+
+**30-second question.** $\lim_{x\to0}\sin\dfrac1x$?
+
+<details><summary>Answer</summary>
+
+Does not exist.
+
+</details>
+
+</details>
+
+📖 [Lesson 7: Caught in the middle](./00-learn.md#l7) · ✏️ [B15](./02-solved-numericals.md#b15) [A7](./02-solved-numericals.md#a7) [A14](./02-solved-numericals.md#a14) · 🎓 [JA8](./06-iit-jee.md#ja8)
 
 ---
 
@@ -239,6 +493,34 @@ This is the slope of the **tangent**, and the **speed** if $f$ is a way and $x$ 
 > $|x|$ has no derivative at $0$: left slope $-1$, right slope $1$.
 
 </details>
+
+<details><summary>🧭 <b>Use it:</b> when, when not, small example, 30-second question</summary>
+
+![9. How to use it](./assets/cards/c9-use.webp)
+
+**When do I use it?**
+
+- "From first principles", "speed at the moment", a limit with $f'(a)$.
+
+**When does it fail?** $\dfrac{f(x)}x$ is not the slope.
+
+**Do not mix it up with.** $f'(a)=\lim_{h\to0}\dfrac{f(a+h)-f(a)}h$.
+
+**Small example.** $f'(a)=4$: $\lim_{h\to0}\dfrac{f(a+2h)-f(a)}h$?
+
+$8$.
+
+**30-second question.** Geometric meaning?
+
+<details><summary>Answer</summary>
+
+Slope of the tangent.
+
+</details>
+
+</details>
+
+📖 [Lesson 8: The slope at one point](./00-learn.md#l8) · ✏️ [B12](./02-solved-numericals.md#b12) [M13](./02-solved-numericals.md#m13) [M14](./02-solved-numericals.md#m14) [A15](./02-solved-numericals.md#a15) · 🎓 [JM10](./06-iit-jee.md#jm10) [JA3](./06-iit-jee.md#ja3) [JA10](./06-iit-jee.md#ja10)
 
 ---
 
@@ -267,6 +549,34 @@ Sums: term by term. A factor stays: $(5f)'=5f'$.
 
 </details>
 
+<details><summary>🧭 <b>Use it:</b> when, when not, small example, 30-second question</summary>
+
+![10. How to use it](./assets/cards/c10-use.webp)
+
+**When do I use it?**
+
+- "Differentiate", "slope", "tangent", "extreme values".
+
+**When does it fail?** $(uv)'\ne u'v'$.
+
+**Do not mix it up with.** Quotient: $\dfrac{u'v-uv'}{v^2}$: first $u'$.
+
+**Small example.** $x\cos x$?
+
+$\cos x-x\sin x$.
+
+**30-second question.** Derivative of a constant?
+
+<details><summary>Answer</summary>
+
+$0$.
+
+</details>
+
+</details>
+
+📖 [Lesson 9: Rules, so that you need no limit](./00-learn.md#l9), [Lesson 10: Reading the slope: tangent, speed, summit](./00-learn.md#l10) · ✏️ [B13](./02-solved-numericals.md#b13) [B14](./02-solved-numericals.md#b14) [M12](./02-solved-numericals.md#m12) [A13](./02-solved-numericals.md#a13)
+
 ---
 
 <a id="11-one-to-the-infinity"></a>
@@ -290,6 +600,34 @@ The model: $\displaystyle\lim_{x\to0}(1+x)^{1/x}=e$ and $\displaystyle\lim_{n\to
 > $0^0$ and $\infty^0$: write $f^g=e^{g\ln f}$.
 
 </details>
+
+<details><summary>🧭 <b>Use it:</b> when, when not, small example, 30-second question</summary>
+
+![11. How to use it](./assets/cards/c11-use.webp)
+
+**When do I use it?**
+
+- $(1+\text{small})^{\text{large}}$.
+
+**When does it fail?** $1^\infty$ is not $1$.
+
+**Do not mix it up with.** $\lim f^g=e^{\lim(f-1)g}$, only if $f\to1$.
+
+**Small example.** $\lim_{x\to\infty}\left(1+\dfrac2x\right)^{x}$?
+
+$e^2$.
+
+**30-second question.** $\lim_{x\to0}(2+x)^{1/x}$ from the right?
+
+<details><summary>Answer</summary>
+
+Not this form: $\infty$.
+
+</details>
+
+</details>
+
+📖 [Lesson 11: One to the infinity](./00-learn.md#l11) · ✏️ [M6](./02-solved-numericals.md#m6) [M7](./02-solved-numericals.md#m7) [A5](./02-solved-numericals.md#a5) [A7](./02-solved-numericals.md#a7) · 🎓 [JM5](./06-iit-jee.md#jm5) [JM6](./06-iit-jee.md#jm6) [JM10](./06-iit-jee.md#jm10)
 
 ---
 
@@ -318,6 +656,34 @@ Look at the power in the denominator. Go **up to this power** in the numerator.
 
 </details>
 
+<details><summary>🧭 <b>Use it:</b> when, when not, small example, 30-second question</summary>
+
+![12. How to use it](./assets/cards/c12-use.webp)
+
+**When do I use it?**
+
+- Linear parts cancel, unknown constants.
+
+**When does it fail?** Do not stop the series too early.
+
+**Do not mix it up with.** $\sin x=x-\dfrac{x^3}6$, $\cos x=1-\dfrac{x^2}2+\dfrac{x^4}{24}$, $e^x=1+x+\dfrac{x^2}2+\dfrac{x^3}6$.
+
+**Small example.** $\lim_{x\to0}\dfrac{x-\sin x}{x^3}$?
+
+$\dfrac16$.
+
+**30-second question.** How far do you go?
+
+<details><summary>Answer</summary>
+
+Up to the power below.
+
+</details>
+
+</details>
+
+📖 [Lesson 12: Replace the function by a polynomial](./00-learn.md#l12) · ✏️ [M2](./02-solved-numericals.md#m2) [A1](./02-solved-numericals.md#a1) [A2](./02-solved-numericals.md#a2) [A3](./02-solved-numericals.md#a3) · 🎓 [JM1](./06-iit-jee.md#jm1) [JM2](./06-iit-jee.md#jm2) [JM3](./06-iit-jee.md#jm3)
+
 ---
 
 <a id="13-l-h-pital-s-rule"></a>
@@ -338,6 +704,34 @@ Differentiate above and below **separately**. Repeat if it is still $\frac00$.
 > Check the form **before every step**. $\dfrac{1+x}x$ at $0$ is not $\frac00$, the rule does not apply.
 
 </details>
+
+<details><summary>🧭 <b>Use it:</b> when, when not, small example, 30-second question</summary>
+
+![13. How to use it](./assets/cards/c13-use.webp)
+
+**When do I use it?**
+
+- $\dfrac00$ or $\dfrac\infty\infty$, derivatives are easy.
+
+**When does it fail?** Differentiate top and bottom **separately**: no quotient rule.
+
+**Do not mix it up with.** Any other form must be rewritten first.
+
+**Small example.** $\lim_{x\to1}\dfrac{\ln x}{x-1}$?
+
+$\dfrac{1/x}1\to1$.
+
+**30-second question.** Is it allowed for $\dfrac34$?
+
+<details><summary>Answer</summary>
+
+No.
+
+</details>
+
+</details>
+
+📖 [Lesson 13: L'Hôpital: compare the speeds](./00-learn.md#l13) · ✏️ [A2](./02-solved-numericals.md#a2) [M11](./02-solved-numericals.md#m11) [A9](./02-solved-numericals.md#a9) · 🎓 [JA6](./06-iit-jee.md#ja6) [JA9](./06-iit-jee.md#ja9) [JA10](./06-iit-jee.md#ja10)
 
 ---
 
@@ -362,6 +756,34 @@ The number of terms grows with $n$: first write **one** formula, then take the l
 > "Every term goes to $0$, so the sum goes to $0$" is wrong if the number of terms grows.
 
 </details>
+
+<details><summary>🧭 <b>Use it:</b> when, when not, small example, 30-second question</summary>
+
+![14. How to use it](./assets/cards/c14-use.webp)
+
+**When do I use it?**
+
+- The number of terms grows with $n$.
+
+**When does it fail?** The sum of many tiny terms need not be $0$.
+
+**Do not mix it up with.** Known sums: $\dfrac{n(n+1)}2$, $\dfrac{n(n+1)(2n+1)}6$.
+
+**Small example.** $\lim\dfrac{1+2+\dots+n}{n^2}$?
+
+$\dfrac12$.
+
+**30-second question.** $\lim\dfrac{1^3+\dots+n^3}{n^4}$?
+
+<details><summary>Answer</summary>
+
+$\dfrac14$.
+
+</details>
+
+</details>
+
+📖 [Lesson 14: Endless sums, and which tool?](./00-learn.md#l14) · ✏️ [M15](./02-solved-numericals.md#m15) [A8](./02-solved-numericals.md#a8) [A11](./02-solved-numericals.md#a11) [A14](./02-solved-numericals.md#a14) · 🎓 [JA6](./06-iit-jee.md#ja6)
 
 ---
 

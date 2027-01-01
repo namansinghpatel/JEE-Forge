@@ -4,11 +4,13 @@
 > **Prerequisites:** coordinates, Pythagoras, tangent of an angle, linear equations
 > **JEE weightage:** High: one or two direct questions a year in JEE Main, and the basis for circles and conics.
 
-> 🌱 **New to this chapter? Start with [Learn It Step by Step](./00-learn.md).** This page is for revision.
+> 🌱 **New to this chapter? Start with [Learn It Step by Step](./00-learn.md).** This page is the bridge from learning to solving: open **🧭 Use it** in every section.
 
 > 🖨️ **Print it in colour:** [concepts.pdf](./assets/concepts.pdf)
 
 ## 📑 Index
+
+**Stuck on a question? Start here:** [🧭 Which idea do I need?](#which-idea)
 
 1. [Points: distance, division, area](#1-points-distance-division-are)
 2. [Slope](#2-slope)
@@ -38,6 +40,33 @@ Related: [Solved Numericals](./02-solved-numericals.md) · [Practice Range](./03
 
 ---
 
+<a id="which-idea"></a>
+## 🧭 Which idea do I need?
+
+![Which idea do I need?](./assets/cards/which-idea.webp)
+
+<details><summary>📝 Text version (with links)</summary>
+
+| The question says | Think of | Section |
+|---|---|---|
+| "how far", "midpoint", "ratio", "area of the triangle" | coordinates into the formula | [1](#1-points-distance-division-are) |
+| "slope", "collinear" | $m=\frac{y_2-y_1}{x_2-x_1}$ | [2](#2-slope) |
+| "angle between two lines" | $\tan\theta=\left\lvert\frac{m_1-m_2}{1+m_1m_2}\right\rvert$ | [3](#3-angle-between-two-lines) |
+| point and slope, two points, intercepts | the form that fits the data | [4](#4-the-forms-of-a-line) |
+| "parallel to", "perpendicular to" a given line | same left side; exchange $a$, $b$ and one sign | [5](#5-general-form) |
+| "distance from a line", between parallels, points $r$ away | $\frac{\lvert ax_1+by_1+c\rvert}{\sqrt{a^2+b^2}}$; walk with $\cos\theta$, $\sin\theta$ | [6](#6-distances) |
+| "foot", "mirror image" | move along the normal $(a,b)$ | [7](#7-foot-and-mirror-image) |
+| "through the intersection of", "always passes through" | $L_1+\lambda L_2=0$ | [8](#8-lines-through-one-point) |
+| "median", "altitude", "circumcentre", ... | what is this line by definition? | [9](#9-centres-of-a-triangle) |
+| "bisector" | equal distances from both lines, $\pm$ | [10](#10-bisectors-of-two-lines) |
+| $ax^2+2hxy+by^2=0$, angle $AOB$ | factorise; make homogeneous | [11](#11-pair-of-lines) |
+| "a point moves so that" | call it $(h,k)$, write the condition | [12](#12-locus-the-path-of-a-point) |
+| "least way", mirror, moved origin | reflect one point; $x=X+h$ | [13](#13-shortest-ways-and-moved-axes) |
+
+</details>
+
+---
+
 <a id="1-points-distance-division-are"></a>
 ## 1. Points: distance, division, area
 
@@ -61,6 +90,34 @@ $$\boxed{AB=\sqrt{(x_2-x_1)^2+(y_2-y_1)^2}}$$
 > $m$ belongs to the **far** point: $m$ is multiplied by $B$, $n$ by $A$.
 
 </details>
+
+<details><summary>🧭 <b>Use it:</b> when, when not, small example, 30-second question</summary>
+
+![1. How to use it](./assets/cards/c1-use.webp)
+
+**When do I use it?**
+
+- Only points are given.
+
+**When does it fail?** The area formula needs the bars: an area is never negative.
+
+**Do not mix it up with.** $AP:PB=m:n$: the weight $m$ belongs to **$B$**.
+
+**Small example.** Midpoint of $(2,4)$ and $(6,-2)$?
+
+$(4,1)$.
+
+**30-second question.** Area $0$ means?
+
+<details><summary>Answer</summary>
+
+The points lie on one line.
+
+</details>
+
+</details>
+
+📖 [Lesson 1: Every point has an address](./00-learn.md#l1), [Lesson 2: Area from the coordinates](./00-learn.md#l2) · ✏️ [B1](./02-solved-numericals.md#b1) [B2](./02-solved-numericals.md#b2) [B3](./02-solved-numericals.md#b3) [M14](./02-solved-numericals.md#m14) · 🎓 [JM2](./06-iit-jee.md#jm2) [JA2](./06-iit-jee.md#ja2) [JA9](./06-iit-jee.md#ja9)
 
 ---
 
@@ -89,6 +146,34 @@ $$\boxed{m=\tan\theta=\frac{y_2-y_1}{x_2-x_1}}$$
 
 </details>
 
+<details><summary>🧭 <b>Use it:</b> when, when not, small example, 30-second question</summary>
+
+![2. How to use it](./assets/cards/c2-use.webp)
+
+**When do I use it?**
+
+- "Slope", "angle with the $x$-axis", "collinear".
+
+**When does it fail?** A vertical line has no slope.
+
+**Do not mix it up with.** Parallel: $m_1=m_2$. Perpendicular: $m_1m_2=-1$.
+
+**Small example.** Slope of $2x+5y=7$?
+
+$-\dfrac25$.
+
+**30-second question.** Falling line: angle?
+
+<details><summary>Answer</summary>
+
+More than $90°$.
+
+</details>
+
+</details>
+
+📖 [Lesson 3: Slope: how steep?](./00-learn.md#l3) · ✏️ [B4](./02-solved-numericals.md#b4) [B12](./02-solved-numericals.md#b12) [A13](./02-solved-numericals.md#a13) · 🎓 [JA4](./06-iit-jee.md#ja4) [JA8](./06-iit-jee.md#ja8) [JA10](./06-iit-jee.md#ja10)
+
 ---
 
 <a id="3-angle-between-two-lines"></a>
@@ -108,6 +193,34 @@ gives the **acute** angle. If $1+m_1m_2=0$, the angle is $90^\circ$.
 > Lines that make a given angle with another line: usually **two** solutions. If the equation gives only one $m$, the second line is vertical.
 
 </details>
+
+<details><summary>🧭 <b>Use it:</b> when, when not, small example, 30-second question</summary>
+
+![3. How to use it](./assets/cards/c3-use.webp)
+
+**When do I use it?**
+
+- "Angle between".
+
+**When does it fail?** If $1+m_1m_2=0$, the angle is $90°$.
+
+**Do not mix it up with.** With bars: the acute angle.
+
+**Small example.** Slopes $0$ and $1$?
+
+$45°$.
+
+**30-second question.** One line vertical: what then?
+
+<details><summary>Answer</summary>
+
+Use the angles with the $x$-axis.
+
+</details>
+
+</details>
+
+📖 [Lesson 5: The angle between two lines](./00-learn.md#l5) · ✏️ [M1](./02-solved-numericals.md#m1) [A5](./02-solved-numericals.md#a5) · 🎓 [JM5](./06-iit-jee.md#jm5) [JA4](./06-iit-jee.md#ja4)
 
 ---
 
@@ -135,6 +248,34 @@ gives the **acute** angle. If $1+m_1m_2=0$, the angle is $90^\circ$.
 
 </details>
 
+<details><summary>🧭 <b>Use it:</b> when, when not, small example, 30-second question</summary>
+
+![4. How to use it](./assets/cards/c4-use.webp)
+
+**When do I use it?**
+
+- "Find the line".
+
+**When does it fail?** The intercept form cannot show lines through the origin.
+
+**Do not mix it up with.** Point + slope: $y-y_1=m(x-x_1)$. Intercepts: $\dfrac xa+\dfrac yb=1$.
+
+**Small example.** Through $(0,2)$ with slope $3$?
+
+$y=3x+2$.
+
+**30-second question.** Line through $(5,1)$, vertical?
+
+<details><summary>Answer</summary>
+
+$x=5$.
+
+</details>
+
+</details>
+
+📖 [Lesson 4: The equation is a test](./00-learn.md#l4) · ✏️ [B5](./02-solved-numericals.md#b5) [B6](./02-solved-numericals.md#b6) [B7](./02-solved-numericals.md#b7) [B15](./02-solved-numericals.md#b15) [M3](./02-solved-numericals.md#m3) [M4](./02-solved-numericals.md#m4) [A2](./02-solved-numericals.md#a2) [A11](./02-solved-numericals.md#a11) · 🎓 [JM4](./06-iit-jee.md#jm4) [JM7](./06-iit-jee.md#jm7) [JM8](./06-iit-jee.md#jm8)
+
 ---
 
 <a id="5-general-form"></a>
@@ -157,6 +298,34 @@ $ax+by+c=0$: the vector $(a,b)$ is **perpendicular** to the line.
 
 </details>
 
+<details><summary>🧭 <b>Use it:</b> when, when not, small example, 30-second question</summary>
+
+![5. How to use it](./assets/cards/c5-use.webp)
+
+**When do I use it?**
+
+- A line in the form $ax+by+c=0$ is given.
+
+**When does it fail?** For the perpendicular line change **one** sign only.
+
+**Do not mix it up with.** Parallel: $ax+by=k$. Perpendicular: $bx-ay=k$.
+
+**Small example.** Perpendicular to $x+4y=1$ through $0$?
+
+$4x-y=0$.
+
+**30-second question.** How do you find $k$?
+
+<details><summary>Answer</summary>
+
+Put in the point.
+
+</details>
+
+</details>
+
+📖 [Lesson 4: The equation is a test](./00-learn.md#l4), [Lesson 7: The arrow (a, b)](./00-learn.md#l7) · ✏️ [B8](./02-solved-numericals.md#b8) [B9](./02-solved-numericals.md#b9) [B13](./02-solved-numericals.md#b13) [M11](./02-solved-numericals.md#m11) · 🎓 [JM4](./06-iit-jee.md#jm4) [JM7](./06-iit-jee.md#jm7) [JM8](./06-iit-jee.md#jm8)
+
 ---
 
 <a id="6-distances"></a>
@@ -175,6 +344,34 @@ $$d=\frac{|c_1-c_2|}{\sqrt{a^2+b^2}}$$
 > First make the coefficients of $x$ and $y$ **equal** in both equations. $3x+4y=5$ and $6x+8y=30$: write $3x+4y=15$.
 
 </details>
+
+<details><summary>🧭 <b>Use it:</b> when, when not, small example, 30-second question</summary>
+
+![6. How to use it](./assets/cards/c6-use.webp)
+
+**When do I use it?**
+
+- "Distance" and a line.
+
+**When does it fail?** Two parallel lines need **equal** left sides first.
+
+**Do not mix it up with.** Distance to the line: formula. Along the line: $r\cos\theta$, $r\sin\theta$.
+
+**Small example.** Origin to $3x+4y=10$?
+
+$\dfrac{10}5=2$.
+
+**30-second question.** Result $0$ means?
+
+<details><summary>Answer</summary>
+
+The point lies on the line.
+
+</details>
+
+</details>
+
+📖 [Lesson 6: Walking along the line](./00-learn.md#l6), [Lesson 7: The arrow (a, b)](./00-learn.md#l7) · ✏️ [B10](./02-solved-numericals.md#b10) [B11](./02-solved-numericals.md#b11) [M13](./02-solved-numericals.md#m13) [A11](./02-solved-numericals.md#a11) [A15](./02-solved-numericals.md#a15) · 🎓 [JM5](./06-iit-jee.md#jm5) [JA3](./06-iit-jee.md#ja3) [JA7](./06-iit-jee.md#ja7)
 
 ---
 
@@ -200,6 +397,34 @@ $$\frac{x-x_1}a=\frac{y-y_1}b=-k\cdot\frac{ax_1+by_1+c}{a^2+b^2}$$
 
 </details>
 
+<details><summary>🧭 <b>Use it:</b> when, when not, small example, 30-second question</summary>
+
+![7. How to use it](./assets/cards/c7-use.webp)
+
+**When do I use it?**
+
+- "Foot", "image", "reflection".
+
+**When does it fail?** The image is **twice** as far as the foot.
+
+**Do not mix it up with.** Foot: $-\dfrac{L}{a^2+b^2}$. Image: $-\dfrac{2L}{a^2+b^2}$.
+
+**Small example.** Image of $(3,1)$ in $y=x$?
+
+$(1,3)$.
+
+**30-second question.** Image in the $x$-axis?
+
+<details><summary>Answer</summary>
+
+$y$ changes its sign.
+
+</details>
+
+</details>
+
+📖 [Lesson 8: Foot and mirror image](./00-learn.md#l8) · ✏️ [M2](./02-solved-numericals.md#m2) [A1](./02-solved-numericals.md#a1) [A10](./02-solved-numericals.md#a10) · 🎓 [JM1](./06-iit-jee.md#jm1) [JM6](./06-iit-jee.md#jm6) [JA5](./06-iit-jee.md#ja5)
+
 ---
 
 <a id="8-lines-through-one-point"></a>
@@ -222,6 +447,34 @@ $$\boxed{L_1+\lambda L_2=0}$$
 > If the intersection is easy to calculate, calculate it. The family is useful when it has ugly coordinates.
 
 </details>
+
+<details><summary>🧭 <b>Use it:</b> when, when not, small example, 30-second question</summary>
+
+![8. How to use it](./assets/cards/c8-use.webp)
+
+**When do I use it?**
+
+- Many lines through one point, "concurrent".
+
+**When does it fail?** $L_1+\lambda L_2$ never gives $L_2$ itself.
+
+**Do not mix it up with.** Three lines: intersect the two without a letter, put into the third.
+
+**Small example.** $y=mx+2$ for all $m$: fixed point?
+
+$(0,2)$.
+
+**30-second question.** $a+b+c=0$: $ax+by+c=0$ passes through?
+
+<details><summary>Answer</summary>
+
+$(1,1)$.
+
+</details>
+
+</details>
+
+📖 [Lesson 9: All lines through one point](./00-learn.md#l9) · ✏️ [M5](./02-solved-numericals.md#m5) [M6](./02-solved-numericals.md#m6) [A3](./02-solved-numericals.md#a3) · 🎓 [JM6](./06-iit-jee.md#jm6) [JM9](./06-iit-jee.md#jm9)
 
 ---
 
@@ -247,6 +500,34 @@ $H$, $G$, $O$ lie on one line, and $HG:GO=2:1$.
 > **Right triangle:** $H$ is the corner with the right angle, $O$ is the midpoint of the hypotenuse. **Equilateral:** all four are the same point.
 
 </details>
+
+<details><summary>🧭 <b>Use it:</b> when, when not, small example, 30-second question</summary>
+
+![9. How to use it](./assets/cards/c9-use.webp)
+
+**When do I use it?**
+
+- Names like centroid, orthocentre.
+
+**When does it fail?** A median is usually not perpendicular.
+
+**Do not mix it up with.** Centroid: medians. Ortho-: altitudes. Circum-: perpendicular bisectors. In-: angle bisectors.
+
+**Small example.** Right triangle: orthocentre?
+
+The corner with the right angle.
+
+**30-second question.** And the circumcentre?
+
+<details><summary>Answer</summary>
+
+The middle of the hypotenuse.
+
+</details>
+
+</details>
+
+📖 [Lesson 10: The centres of a triangle](./00-learn.md#l10) · ✏️ [B14](./02-solved-numericals.md#b14) [M7](./02-solved-numericals.md#m7) [M8](./02-solved-numericals.md#m8) [M9](./02-solved-numericals.md#m9) [A7](./02-solved-numericals.md#a7) [A8](./02-solved-numericals.md#a8) · 🎓 [JM1](./06-iit-jee.md#jm1) [JM2](./06-iit-jee.md#jm2) [JM3](./06-iit-jee.md#jm3)
 
 ---
 
@@ -275,6 +556,34 @@ The two bisectors are perpendicular to each other.
 
 </details>
 
+<details><summary>🧭 <b>Use it:</b> when, when not, small example, 30-second question</summary>
+
+![10. How to use it](./assets/cards/c10-use.webp)
+
+**When do I use it?**
+
+- "Bisector of the angle between two lines".
+
+**When does it fail?** There are always **two**, perpendicular to each other.
+
+**Do not mix it up with.** Constants made positive: $+$ belongs to the angle with the origin.
+
+**Small example.** Bisectors of the axes?
+
+$y=\pm x$.
+
+**30-second question.** What is equal on a bisector?
+
+<details><summary>Answer</summary>
+
+The distances to both lines.
+
+</details>
+
+</details>
+
+📖 [Lesson 11: Exactly in the middle: bisectors](./00-learn.md#l11) · ✏️ [M10](./02-solved-numericals.md#m10) [A6](./02-solved-numericals.md#a6) · 🎓 [JA2](./06-iit-jee.md#ja2)
+
 ---
 
 <a id="11-pair-of-lines"></a>
@@ -298,6 +607,34 @@ $$abc+2fgh-af^2-bg^2-ch^2=0$$
 > The middle coefficient is $2h$. In $6x^2-5xy+y^2$: $h=-\dfrac52$.
 
 </details>
+
+<details><summary>🧭 <b>Use it:</b> when, when not, small example, 30-second question</summary>
+
+![11. How to use it](./assets/cards/c11-use.webp)
+
+**When do I use it?**
+
+- An equation of degree $2$ without linear terms.
+
+**When does it fail?** The middle coefficient is $2h$, not $h$.
+
+**Do not mix it up with.** Perpendicular: coefficient of $x^2$ + coefficient of $y^2$ $=0$.
+
+**Small example.** $x^2-4y^2=0$?
+
+$x=2y$ and $x=-2y$.
+
+**30-second question.** $x^2+3xy-y^2=0$: angle?
+
+<details><summary>Answer</summary>
+
+$90°$.
+
+</details>
+
+</details>
+
+📖 [Lesson 12: Two lines in one equation](./00-learn.md#l12) · ✏️ [A5](./02-solved-numericals.md#a5) [A9](./02-solved-numericals.md#a9)
 
 ---
 
@@ -323,6 +660,34 @@ $$abc+2fgh-af^2-bg^2-ch^2=0$$
 
 </details>
 
+<details><summary>🧭 <b>Use it:</b> when, when not, small example, 30-second question</summary>
+
+![12. How to use it](./assets/cards/c12-use.webp)
+
+**When do I use it?**
+
+- "Path", "locus", "moves so that".
+
+**When does it fail?** Do not drop the bars of a distance.
+
+**Do not mix it up with.** At the end write $x,y$ for $h,k$.
+
+**Small example.** Equal distance from $(0,0)$ and $(4,0)$?
+
+$x=2$.
+
+**30-second question.** $PA^2+PB^2$ constant?
+
+<details><summary>Answer</summary>
+
+A circle.
+
+</details>
+
+</details>
+
+📖 [Lesson 13: The path of a moving point](./00-learn.md#l13) · ✏️ [M12](./02-solved-numericals.md#m12) [A4](./02-solved-numericals.md#a4) [A12](./02-solved-numericals.md#a12) · 🎓 [JM10](./06-iit-jee.md#jm10) [JA7](./06-iit-jee.md#ja7) [JA8](./06-iit-jee.md#ja8)
+
 ---
 
 <a id="13-shortest-ways-and-moved-axes"></a>
@@ -344,6 +709,34 @@ $$abc+2fgh-af^2-bg^2-ch^2=0$$
 > New origin at $(1,-2)$: $x=X+1$, not $X-1$. Test: the new origin has $X=0$, and there $x=1$.
 
 </details>
+
+<details><summary>🧭 <b>Use it:</b> when, when not, small example, 30-second question</summary>
+
+![13. How to use it](./assets/cards/c13-use.webp)
+
+**When do I use it?**
+
+- Least sum of two ways, or a new origin.
+
+**When does it fail?** For the greatest **difference** do not reflect if both points are on the same side.
+
+**Do not mix it up with.** $x=X+h$: old = new + shift.
+
+**Small example.** $A(0,1)$, $B(3,3)$, touching the $x$-axis: least way?
+
+$A'(0,-1)$: $\sqrt{9+16}=5$.
+
+**30-second question.** New origin $(2,3)$: old point $(5,5)$?
+
+<details><summary>Answer</summary>
+
+$(3,2)$.
+
+</details>
+
+</details>
+
+📖 [Lesson 14: Which tool? Least and greatest](./00-learn.md#l14) · ✏️ [M15](./02-solved-numericals.md#m15) [A1](./02-solved-numericals.md#a1) [A2](./02-solved-numericals.md#a2) [A10](./02-solved-numericals.md#a10) [A14](./02-solved-numericals.md#a14) · 🎓 [JM6](./06-iit-jee.md#jm6) [JM7](./06-iit-jee.md#jm7) [JM8](./06-iit-jee.md#jm8)
 
 ---
 

@@ -1,7 +1,8 @@
 # Limits and Derivatives — Solved Numericals
 
 > **45 worked problems**: 🟢 Basic (15) · 🟡 Medium (15, JEE Main level) · 🔴 Advanced (15, two or three ideas in one problem).
-> Cover the solution, try for 5 minutes (10 for Advanced), then read **Think first** before the steps.
+> Each problem has three parts: the **question**, the **🧭 Strategy** and the **✅ Solution**. Try 5 minutes alone (10 for Advanced). Stuck? Open the Strategy. The answer is not inside.
+> **The help gets smaller on purpose:** Basic shows which idea and why, Medium gives a short strategy, Advanced A1 to A10 the full strategy. In **A11 to A15 you get one hint** and build the strategy yourself, as in the exam.
 > **Print it in colour:** [solved-numericals.pdf](./assets/solved-numericals.pdf)
 
 > **Convention:** angles are in radians. $[x]$ is the greatest integer $\le x$, $\lbrace x\rbrace$ the fractional part where the question says so. $\ln$ is the logarithm to the base $e$.
@@ -32,13 +33,35 @@ Related: [Concepts](./01-concepts.md) · [Practice Range](./03-practice.md) · [
 
 ![B1 Just put it in](./assets/cards/b1.webp)
 
-<details><summary>📝 Text version (copy / search)</summary>
+<details><summary>📝 Question as text</summary>
 
-> ❓ **Question.** Find $\displaystyle\lim_{x\to 2}(x^2+3x)$.
+Find $\displaystyle\lim_{x\to 2}(x^2+3x)$.
+
+</details>
+
+<details><summary>🧭 <b>Strategy: how to think</b> (open this first, the answer is not inside)</summary>
+
+![B1 how to think](./assets/cards/b1-think.webp)
+
+**1. What do the words tell me?**
+
+- polynomial → put it in
+
+**2. Which idea, and why?** The curve has no gaps or jumps.
+
+📖 **Not clear yet? Read:** [Lesson 1: Coming close without arriving](./00-learn.md#l1)
+
+</details>
+
+<details><summary>✅ <b>Solution</b> (try it first)</summary>
+
+![B1 solution](./assets/cards/b1-solution.webp)
 
 **Step 1.** A polynomial has no gaps: put $x=2$.
 
 **✅ Answer.** $10$
+
+**🔍 Does it make sense?** $x=2.01$: $10.07$. ✓
 
 </details>
 
@@ -49,15 +72,39 @@ Related: [Concepts](./01-concepts.md) · [Practice Range](./03-practice.md) · [
 
 ![B2 Factorise](./assets/cards/b2.webp)
 
-<details><summary>📝 Text version (copy / search)</summary>
+<details><summary>📝 Question as text</summary>
 
-> ❓ **Question.** Find $\displaystyle\lim_{x\to 3}\dfrac{x^2-9}{x-3}$.
+Find $\displaystyle\lim_{x\to 3}\dfrac{x^2-9}{x-3}$.
+
+</details>
+
+<details><summary>🧭 <b>Strategy: how to think</b> (open this first, the answer is not inside)</summary>
+
+![B2 how to think](./assets/cards/b2-think.webp)
+
+**1. What do the words tell me?**
+
+- $\dfrac00$ → a common factor $x-3$
+
+**2. Which idea, and why?** Away from $3$ one may cancel.
+
+📖 **Not clear yet? Read:** [Lesson 3: Zero over zero: find the guilty factor](./00-learn.md#l3)
+
+</details>
+
+<details><summary>✅ <b>Solution</b> (try it first)</summary>
+
+![B2 solution](./assets/cards/b2-solution.webp)
 
 **Step 1.** $\frac00$: take out $x-3$.
 
 **Step 2.** $\displaystyle\lim_{x\to 3}(x+3)$.
 
 **✅ Answer.** $6$
+
+**🔍 Does it make sense?** $x=3.1$: $\dfrac{0.61}{0.1}=6.1$. ✓
+
+**🩺 Where students slip.** $\dfrac00=0$ or $1$.
 
 </details>
 
@@ -68,15 +115,37 @@ Related: [Concepts](./01-concepts.md) · [Practice Range](./03-practice.md) · [
 
 ![B3 Conjugate](./assets/cards/b3.webp)
 
-<details><summary>📝 Text version (copy / search)</summary>
+<details><summary>📝 Question as text</summary>
 
-> ❓ **Question.** Find $\displaystyle\lim_{x\to 0}\dfrac{\sqrt{1+x}-1}x$.
+Find $\displaystyle\lim_{x\to 0}\dfrac{\sqrt{1+x}-1}x$.
+
+</details>
+
+<details><summary>🧭 <b>Strategy: how to think</b> (open this first, the answer is not inside)</summary>
+
+![B3 how to think](./assets/cards/b3-think.webp)
+
+**1. What do the words tell me?**
+
+- root minus number, $\dfrac00$ → conjugate
+
+**2. Which idea, and why?** $(\sqrt{1+x}-1)(\sqrt{1+x}+1)=x$.
+
+📖 **Not clear yet? Read:** [Lesson 3: Zero over zero: find the guilty factor](./00-learn.md#l3)
+
+</details>
+
+<details><summary>✅ <b>Solution</b> (try it first)</summary>
+
+![B3 solution](./assets/cards/b3-solution.webp)
 
 **Step 1.** Multiply top and bottom by $\sqrt{1+x}+1$.
 
 **Step 2.** $\dfrac x{x(\sqrt{1+x}+1)}=\dfrac1{\sqrt{1+x}+1}$.
 
 **✅ Answer.** $\dfrac12$
+
+**🔍 Does it make sense?** $x=0.1$: $\dfrac{0.0488}{0.1}=0.49$. ✓
 
 </details>
 
@@ -87,13 +156,35 @@ Related: [Concepts](./01-concepts.md) · [Practice Range](./03-practice.md) · [
 
 ![B4 Left and right](./assets/cards/b4.webp)
 
-<details><summary>📝 Text version (copy / search)</summary>
+<details><summary>📝 Question as text</summary>
 
-> ❓ **Question.** $f(x)=\dfrac{|x|}x$. Find the left and the right limit at $0$. Does the limit exist?
+$f(x)=\dfrac{|x|}x$. Find the left and the right limit at $0$. Does the limit exist?
+
+</details>
+
+<details><summary>🧭 <b>Strategy: how to think</b> (open this first, the answer is not inside)</summary>
+
+![B4 how to think](./assets/cards/b4-think.webp)
+
+**1. What do the words tell me?**
+
+- $|x|$ → two cases
+
+**2. Which idea, and why?** The rule changes at $0$.
+
+📖 **Not clear yet? Read:** [Lesson 2: From the left, from the right](./00-learn.md#l2)
+
+</details>
+
+<details><summary>✅ <b>Solution</b> (try it first)</summary>
+
+![B4 solution](./assets/cards/b4-solution.webp)
 
 **Step 1.** $x>0$: $f=1$. $x<0$: $f=-1$.
 
 **✅ Answer.** $-1$ and $1$: no limit
+
+**🔍 Does it make sense?** $f(0.01)=1$, $f(-0.01)=-1$. ✓
 
 </details>
 
@@ -104,13 +195,37 @@ Related: [Concepts](./01-concepts.md) · [Practice Range](./03-practice.md) · [
 
 ![B5 Standard sine](./assets/cards/b5.webp)
 
-<details><summary>📝 Text version (copy / search)</summary>
+<details><summary>📝 Question as text</summary>
 
-> ❓ **Question.** Find $\displaystyle\lim_{x\to 0}\dfrac{\sin5x}x$.
+Find $\displaystyle\lim_{x\to 0}\dfrac{\sin5x}x$.
+
+</details>
+
+<details><summary>🧭 <b>Strategy: how to think</b> (open this first, the answer is not inside)</summary>
+
+![B5 how to think](./assets/cards/b5-think.webp)
+
+**1. What do the words tell me?**
+
+- $\sin5x$, $x\to0$ → $\dfrac{\sin u}u$ with $u=5x$
+
+**2. Which idea, and why?** Top and bottom must have the same $u$.
+
+📖 **Not clear yet? Read:** [Lesson 4: The sine limit](./00-learn.md#l4)
+
+</details>
+
+<details><summary>✅ <b>Solution</b> (try it first)</summary>
+
+![B5 solution](./assets/cards/b5-solution.webp)
 
 **Step 1.** $5\cdot\dfrac{\sin5x}{5x}$.
 
 **✅ Answer.** $5$
+
+**🔍 Does it make sense?** $x=0.1$: $\dfrac{0.479}{0.1}=4.8$. ✓
+
+**🩺 Where students slip.** Answering $1$.
 
 </details>
 
@@ -121,13 +236,35 @@ Related: [Concepts](./01-concepts.md) · [Practice Range](./03-practice.md) · [
 
 ![B6 Sine over sine](./assets/cards/b6.webp)
 
-<details><summary>📝 Text version (copy / search)</summary>
+<details><summary>📝 Question as text</summary>
 
-> ❓ **Question.** Find $\displaystyle\lim_{x\to 0}\dfrac{\sin3x}{\sin7x}$.
+Find $\displaystyle\lim_{x\to 0}\dfrac{\sin3x}{\sin7x}$.
+
+</details>
+
+<details><summary>🧭 <b>Strategy: how to think</b> (open this first, the answer is not inside)</summary>
+
+![B6 how to think](./assets/cards/b6-think.webp)
+
+**1. What do the words tell me?**
+
+- sine over sine → both $\approx$ their angles
+
+**2. Which idea, and why?** $\dfrac{3x}{7x}$.
+
+📖 **Not clear yet? Read:** [Lesson 4: The sine limit](./00-learn.md#l4)
+
+</details>
+
+<details><summary>✅ <b>Solution</b> (try it first)</summary>
+
+![B6 solution](./assets/cards/b6-solution.webp)
 
 **Step 1.** Divide top and bottom by $x$: $\dfrac37$.
 
 **✅ Answer.** $\dfrac37$
+
+**🔍 Does it make sense?** $x=0.1$: $\dfrac{0.296}{0.644}=0.46$; smaller $x$: $0.43$. ✓
 
 </details>
 
@@ -138,13 +275,35 @@ Related: [Concepts](./01-concepts.md) · [Practice Range](./03-practice.md) · [
 
 ![B7 Power form](./assets/cards/b7.webp)
 
-<details><summary>📝 Text version (copy / search)</summary>
+<details><summary>📝 Question as text</summary>
 
-> ❓ **Question.** Find $\displaystyle\lim_{x\to 2}\dfrac{x^5-32}{x-2}$.
+Find $\displaystyle\lim_{x\to 2}\dfrac{x^5-32}{x-2}$.
+
+</details>
+
+<details><summary>🧭 <b>Strategy: how to think</b> (open this first, the answer is not inside)</summary>
+
+![B7 how to think](./assets/cards/b7-think.webp)
+
+**1. What do the words tell me?**
+
+- $x^5-2^5$ over $x-2$ → power form
+
+**2. Which idea, and why?** It is the slope of $x^5$ at $2$.
+
+📖 **Not clear yet? Read:** [Lesson 3: Zero over zero: find the guilty factor](./00-learn.md#l3)
+
+</details>
+
+<details><summary>✅ <b>Solution</b> (try it first)</summary>
+
+![B7 solution](./assets/cards/b7-solution.webp)
 
 **Step 1.** $\displaystyle\lim_{x\to a}\dfrac{x^n-a^n}{x-a}=na^{n-1}$: $5\cdot2^4$.
 
 **✅ Answer.** $80$
+
+**🔍 Does it make sense?** $x=2.01$: $80.8$. ✓
 
 </details>
 
@@ -155,13 +314,35 @@ Related: [Concepts](./01-concepts.md) · [Practice Range](./03-practice.md) · [
 
 ![B8 Infinity](./assets/cards/b8.webp)
 
-<details><summary>📝 Text version (copy / search)</summary>
+<details><summary>📝 Question as text</summary>
 
-> ❓ **Question.** Find $\displaystyle\lim_{x\to \infty}\dfrac{3x^2+5x}{2x^2-7}$.
+Find $\displaystyle\lim_{x\to \infty}\dfrac{3x^2+5x}{2x^2-7}$.
+
+</details>
+
+<details><summary>🧭 <b>Strategy: how to think</b> (open this first, the answer is not inside)</summary>
+
+![B8 how to think](./assets/cards/b8-think.webp)
+
+**1. What do the words tell me?**
+
+- $x\to\infty$, equal degrees → divide by $x^2$
+
+**2. Which idea, and why?** All smaller terms vanish.
+
+📖 **Not clear yet? Read:** [Lesson 6: Far, far away](./00-learn.md#l6)
+
+</details>
+
+<details><summary>✅ <b>Solution</b> (try it first)</summary>
+
+![B8 solution](./assets/cards/b8-solution.webp)
 
 **Step 1.** Divide by $x^2$: $\dfrac{3+\frac5x}{2-\frac7{x^2}}$.
 
 **✅ Answer.** $\dfrac32$
+
+**🔍 Does it make sense?** $x=100$: $\dfrac{30500}{19993}=1.53$. ✓
 
 </details>
 
@@ -172,13 +353,35 @@ Related: [Concepts](./01-concepts.md) · [Practice Range](./03-practice.md) · [
 
 ![B9 Exponential](./assets/cards/b9.webp)
 
-<details><summary>📝 Text version (copy / search)</summary>
+<details><summary>📝 Question as text</summary>
 
-> ❓ **Question.** Find $\displaystyle\lim_{x\to 0}\dfrac{e^{4x}-1}x$.
+Find $\displaystyle\lim_{x\to 0}\dfrac{e^{4x}-1}x$.
+
+</details>
+
+<details><summary>🧭 <b>Strategy: how to think</b> (open this first, the answer is not inside)</summary>
+
+![B9 how to think](./assets/cards/b9-think.webp)
+
+**1. What do the words tell me?**
+
+- $e^{4x}-1$ → standard limit with $u=4x$
+
+**2. Which idea, and why?** $\dfrac{e^u-1}u\to1$.
+
+📖 **Not clear yet? Read:** [Lesson 5: Growth and its number e](./00-learn.md#l5)
+
+</details>
+
+<details><summary>✅ <b>Solution</b> (try it first)</summary>
+
+![B9 solution](./assets/cards/b9-solution.webp)
 
 **Step 1.** $4\cdot\dfrac{e^{4x}-1}{4x}$.
 
 **✅ Answer.** $4$
+
+**🔍 Does it make sense?** $x=0.01$: $4.08$. ✓
 
 </details>
 
@@ -189,13 +392,35 @@ Related: [Concepts](./01-concepts.md) · [Practice Range](./03-practice.md) · [
 
 ![B10 Logarithm](./assets/cards/b10.webp)
 
-<details><summary>📝 Text version (copy / search)</summary>
+<details><summary>📝 Question as text</summary>
 
-> ❓ **Question.** Find $\displaystyle\lim_{x\to 0}\dfrac{\ln(1+3x)}{2x}$.
+Find $\displaystyle\lim_{x\to 0}\dfrac{\ln(1+3x)}{2x}$.
+
+</details>
+
+<details><summary>🧭 <b>Strategy: how to think</b> (open this first, the answer is not inside)</summary>
+
+![B10 how to think](./assets/cards/b10-think.webp)
+
+**1. What do the words tell me?**
+
+- $\ln(1+3x)$ → standard limit with $u=3x$
+
+**2. Which idea, and why?** $\dfrac{\ln(1+u)}u\to1$.
+
+📖 **Not clear yet? Read:** [Lesson 5: Growth and its number e](./00-learn.md#l5)
+
+</details>
+
+<details><summary>✅ <b>Solution</b> (try it first)</summary>
+
+![B10 solution](./assets/cards/b10-solution.webp)
 
 **Step 1.** $\dfrac32\cdot\dfrac{\ln(1+3x)}{3x}$.
 
 **✅ Answer.** $\dfrac32$
+
+**🔍 Does it make sense?** $x=0.01$: $\dfrac{0.02956}{0.02}=1.48$. ✓
 
 </details>
 
@@ -206,13 +431,35 @@ Related: [Concepts](./01-concepts.md) · [Practice Range](./03-practice.md) · [
 
 ![B11 A limit without the value](./assets/cards/b11.webp)
 
-<details><summary>📝 Text version (copy / search)</summary>
+<details><summary>📝 Question as text</summary>
 
-> ❓ **Question.** $f(x)=x+1$ for $x\ne2$ and $f(2)=7$. Find $\displaystyle\lim_{x\to 2}f(x)$ and $f(2)$.
+$f(x)=x+1$ for $x\ne2$ and $f(2)=7$. Find $\displaystyle\lim_{x\to 2}f(x)$ and $f(2)$.
+
+</details>
+
+<details><summary>🧭 <b>Strategy: how to think</b> (open this first, the answer is not inside)</summary>
+
+![B11 how to think](./assets/cards/b11-think.webp)
+
+**1. What do the words tell me?**
+
+- "for $x\ne2$" → limit and value are two things
+
+**2. Which idea, and why?** One never arrives at $2$.
+
+📖 **Not clear yet? Read:** [Lesson 1: Coming close without arriving](./00-learn.md#l1)
+
+</details>
+
+<details><summary>✅ <b>Solution</b> (try it first)</summary>
+
+![B11 solution](./assets/cards/b11-solution.webp)
 
 **Step 1.** The limit looks only at the neighbours of $2$.
 
 **✅ Answer.** $3$ and $7$
+
+**🔍 Does it make sense?** $f(1.99)=2.99$, $f(2.01)=3.01$. ✓
 
 </details>
 
@@ -223,15 +470,39 @@ Related: [Concepts](./01-concepts.md) · [Practice Range](./03-practice.md) · [
 
 ![B12 First principle](./assets/cards/b12.webp)
 
-<details><summary>📝 Text version (copy / search)</summary>
+<details><summary>📝 Question as text</summary>
 
-> ❓ **Question.** Find the derivative of $f(x)=x^2$ at $x=3$ from the definition.
+Find the derivative of $f(x)=x^2$ at $x=3$ from the definition.
+
+</details>
+
+<details><summary>🧭 <b>Strategy: how to think</b> (open this first, the answer is not inside)</summary>
+
+![B12 how to think](./assets/cards/b12-think.webp)
+
+**1. What do the words tell me?**
+
+- "from the definition" → $\dfrac{f(3+h)-f(3)}h$
+
+**2. Which idea, and why?** Slope of a shorter and shorter chord.
+
+📖 **Not clear yet? Read:** [Lesson 8: The slope at one point](./00-learn.md#l8)
+
+</details>
+
+<details><summary>✅ <b>Solution</b> (try it first)</summary>
+
+![B12 solution](./assets/cards/b12-solution.webp)
 
 **Step 1.** $\dfrac{(3+h)^2-9}h=6+h$.
 
 **Step 2.** $h\to0$.
 
 **✅ Answer.** $6$
+
+**🔍 Does it make sense?** $2x=6$. ✓
+
+**🩺 Where students slip.** Putting $h=0$ before cancelling.
 
 </details>
 
@@ -242,13 +513,35 @@ Related: [Concepts](./01-concepts.md) · [Practice Range](./03-practice.md) · [
 
 ![B13 Differentiate a polynomial](./assets/cards/b13.webp)
 
-<details><summary>📝 Text version (copy / search)</summary>
+<details><summary>📝 Question as text</summary>
 
-> ❓ **Question.** Differentiate $4x^3-5x^2+7x-2$.
+Differentiate $4x^3-5x^2+7x-2$.
+
+</details>
+
+<details><summary>🧭 <b>Strategy: how to think</b> (open this first, the answer is not inside)</summary>
+
+![B13 how to think](./assets/cards/b13-think.webp)
+
+**1. What do the words tell me?**
+
+- "differentiate", powers → $nx^{n-1}$
+
+**2. Which idea, and why?** Term by term.
+
+📖 **Not clear yet? Read:** [Lesson 9: Rules, so that you need no limit](./00-learn.md#l9)
+
+</details>
+
+<details><summary>✅ <b>Solution</b> (try it first)</summary>
+
+![B13 solution](./assets/cards/b13-solution.webp)
 
 **Step 1.** $(x^n)'=nx^{n-1}$, constants vanish.
 
 **✅ Answer.** $12x^2-10x+7$
+
+**🔍 Does it make sense?** Degree $3$ becomes $2$. ✓
 
 </details>
 
@@ -259,15 +552,37 @@ Related: [Concepts](./01-concepts.md) · [Practice Range](./03-practice.md) · [
 
 ![B14 Tangent](./assets/cards/b14.webp)
 
-<details><summary>📝 Text version (copy / search)</summary>
+<details><summary>📝 Question as text</summary>
 
-> ❓ **Question.** Find the slope of $y=x^3$ at $x=2$ and the tangent there.
+Find the slope of $y=x^3$ at $x=2$ and the tangent there.
+
+</details>
+
+<details><summary>🧭 <b>Strategy: how to think</b> (open this first, the answer is not inside)</summary>
+
+![B14 how to think](./assets/cards/b14-think.webp)
+
+**1. What do the words tell me?**
+
+- "slope", "tangent" → derivative, then point and slope
+
+**2. Which idea, and why?** The tangent has the slope of the curve.
+
+📖 **Not clear yet? Read:** [Lesson 10: Reading the slope: tangent, speed, summit](./00-learn.md#l10)
+
+</details>
+
+<details><summary>✅ <b>Solution</b> (try it first)</summary>
+
+![B14 solution](./assets/cards/b14-solution.webp)
 
 **Step 1.** $y'=3x^2=12$, point $(2,8)$.
 
 **Step 2.** $y-8=12(x-2)$.
 
 **✅ Answer.** $12$; $y=12x-16$
+
+**🔍 Does it make sense?** $12\cdot2-16=8$. ✓
 
 </details>
 
@@ -278,13 +593,37 @@ Related: [Concepts](./01-concepts.md) · [Practice Range](./03-practice.md) · [
 
 ![B15 Zero times bounded](./assets/cards/b15.webp)
 
-<details><summary>📝 Text version (copy / search)</summary>
+<details><summary>📝 Question as text</summary>
 
-> ❓ **Question.** Find $\displaystyle\lim_{x\to 0}x\sin\dfrac1x$.
+Find $\displaystyle\lim_{x\to 0}x\sin\dfrac1x$.
+
+</details>
+
+<details><summary>🧭 <b>Strategy: how to think</b> (open this first, the answer is not inside)</summary>
+
+![B15 how to think](./assets/cards/b15-think.webp)
+
+**1. What do the words tell me?**
+
+- $\sin\dfrac1x$ has no limit, but $|\sin|\le1$ → squeeze
+
+**2. Which idea, and why?** A bounded thing times $0$.
+
+📖 **Not clear yet? Read:** [Lesson 7: Caught in the middle](./00-learn.md#l7)
+
+</details>
+
+<details><summary>✅ <b>Solution</b> (try it first)</summary>
+
+![B15 solution](./assets/cards/b15-solution.webp)
 
 **Step 1.** $-|x|\le x\sin\dfrac1x\le|x|$: squeezed between two things that go to $0$.
 
 **✅ Answer.** $0$
+
+**🔍 Does it make sense?** $x=0.01$: at most $0.01$. ✓
+
+**🩺 Where students slip.** $\dfrac{\sin u}u\to1$: here $u=\dfrac1x\to\infty$.
 
 </details>
 
@@ -298,19 +637,41 @@ Related: [Concepts](./01-concepts.md) · [Practice Range](./03-practice.md) · [
 
 ![M1 One minus cosine](./assets/cards/m1.webp)
 
-<details><summary>📝 Text version (copy / search)</summary>
+<details><summary>📝 Question as text</summary>
 
-> ❓ **Question.** Find $\displaystyle\lim_{x\to 0}\dfrac{1-\cos4x}{x^2}$.
+Find $\displaystyle\lim_{x\to 0}\dfrac{1-\cos4x}{x^2}$.
 
-> [!TIP]
-> 🧭 **Think first.** $1-\cos\theta=2\sin^2\dfrac\theta2$.
+</details>
+
+<details><summary>🧭 <b>Strategy: how to think</b> (open this first, the answer is not inside)</summary>
+
+![M1 how to think](./assets/cards/m1-think.webp)
+
+**1. What do the words tell me?**
+
+- $1-\cos$ over $x^2$ → half angle
+
+**2. Which idea, and why?** $1-\cos u\approx\dfrac{u^2}2$.
+
+**3. My strategy.** Turn it into $\sin^2$, match the angles.
+
+📖 **Not clear yet? Read:** [Lesson 4: The sine limit](./00-learn.md#l4)
+
+</details>
+
+<details><summary>✅ <b>Solution</b> (try it first)</summary>
+
+![M1 solution](./assets/cards/m1-solution.webp)
+
+> **Key idea.** $1-\cos\theta=2\sin^2\dfrac\theta2$.
 
 **Step 1.** $\dfrac{2\sin^22x}{x^2}=2\cdot4\cdot\left(\dfrac{\sin2x}{2x}\right)^2$.
 
 **✅ Answer.** $8$
 
-> [!WARNING]
-> **Trap.** Taking $1-\cos4x\approx4x$. It goes like $x^2$.
+**🔍 Does it make sense?** $\dfrac{(4x)^2}2=8x^2$. ✓
+
+**🩺 Where students slip.** Taking $1-\cos4x\approx4x$. It goes like $x^2$.
 
 </details>
 
@@ -321,12 +682,33 @@ Related: [Concepts](./01-concepts.md) · [Practice Range](./03-practice.md) · [
 
 ![M2 Tangent minus sine](./assets/cards/m2.webp)
 
-<details><summary>📝 Text version (copy / search)</summary>
+<details><summary>📝 Question as text</summary>
 
-> ❓ **Question.** Find $\displaystyle\lim_{x\to 0}\dfrac{\tan x-\sin x}{x^3}$.
+Find $\displaystyle\lim_{x\to 0}\dfrac{\tan x-\sin x}{x^3}$.
 
-> [!TIP]
-> 🧭 **Think first.** Do not replace $\tan x$ and $\sin x$ by $x$: the difference would be $0$. Take out a factor.
+</details>
+
+<details><summary>🧭 <b>Strategy: how to think</b> (open this first, the answer is not inside)</summary>
+
+![M2 how to think](./assets/cards/m2-think.webp)
+
+**1. What do the words tell me?**
+
+- difference over $x^3$ → factor first
+
+**2. Which idea, and why?** Each alone is $\approx x$, the difference is much smaller.
+
+**3. My strategy.** Take out $\tan x$, two known limits.
+
+📖 **Not clear yet? Read:** [Lesson 4: The sine limit](./00-learn.md#l4)
+
+</details>
+
+<details><summary>✅ <b>Solution</b> (try it first)</summary>
+
+![M2 solution](./assets/cards/m2-solution.webp)
+
+> **Key idea.** Do not replace $\tan x$ and $\sin x$ by $x$: the difference would be $0$. Take out a factor.
 
 **Step 1.** $\tan x-\sin x=\tan x(1-\cos x)$.
 
@@ -334,8 +716,9 @@ Related: [Concepts](./01-concepts.md) · [Practice Range](./03-practice.md) · [
 
 **✅ Answer.** $\dfrac12$
 
-> [!WARNING]
-> **Trap.** Writing $\dfrac{x-x}{x^3}=0$.
+**🔍 Does it make sense?** $x=0.1$: $\dfrac{0.100335-0.099833}{0.001}=0.50$. ✓
+
+**🩺 Where students slip.** Writing $\dfrac{x-x}{x^3}=0$.
 
 </details>
 
@@ -346,12 +729,33 @@ Related: [Concepts](./01-concepts.md) · [Practice Range](./03-practice.md) · [
 
 ![M3 Move to zero](./assets/cards/m3.webp)
 
-<details><summary>📝 Text version (copy / search)</summary>
+<details><summary>📝 Question as text</summary>
 
-> ❓ **Question.** Find $\displaystyle\lim_{x\to \frac\pi2}\dfrac{\cos x}{\frac\pi2-x}$.
+Find $\displaystyle\lim_{x\to \frac\pi2}\dfrac{\cos x}{\frac\pi2-x}$.
 
-> [!TIP]
-> 🧭 **Think first.** Put $h=\dfrac\pi2-x$, then $h\to0$.
+</details>
+
+<details><summary>🧭 <b>Strategy: how to think</b> (open this first, the answer is not inside)</summary>
+
+![M3 how to think](./assets/cards/m3-think.webp)
+
+**1. What do the words tell me?**
+
+- $x\to\dfrac\pi2$ → new variable that goes to $0$
+
+**2. Which idea, and why?** Standard limits live at $0$.
+
+**3. My strategy.** $h=\dfrac\pi2-x$, allied angle.
+
+📖 **Not clear yet? Read:** [Lesson 4: The sine limit](./00-learn.md#l4)
+
+</details>
+
+<details><summary>✅ <b>Solution</b> (try it first)</summary>
+
+![M3 solution](./assets/cards/m3-solution.webp)
+
+> **Key idea.** Put $h=\dfrac\pi2-x$, then $h\to0$.
 
 **Step 1.** $\cos\left(\dfrac\pi2-h\right)=\sin h$.
 
@@ -359,8 +763,9 @@ Related: [Concepts](./01-concepts.md) · [Practice Range](./03-practice.md) · [
 
 **✅ Answer.** $1$
 
-> [!WARNING]
-> **Trap.** Using $\frac{\sin x}x\to1$ for $x\to\frac\pi2$.
+**🔍 Does it make sense?** $x=1.47$: $\dfrac{0.1006}{0.1008}=1.0$. ✓
+
+**🩺 Where students slip.** Using $\frac{\sin x}x\to1$ for $x\to\frac\pi2$.
 
 </details>
 
@@ -371,19 +776,41 @@ Related: [Concepts](./01-concepts.md) · [Practice Range](./03-practice.md) · [
 
 ![M4 Degrees](./assets/cards/m4.webp)
 
-<details><summary>📝 Text version (copy / search)</summary>
+<details><summary>📝 Question as text</summary>
 
-> ❓ **Question.** Find $\displaystyle\lim_{x\to 0}\dfrac{\sin x^\circ}x$.
+Find $\displaystyle\lim_{x\to 0}\dfrac{\sin x^\circ}x$.
 
-> [!TIP]
-> 🧭 **Think first.** The standard limit needs radians.
+</details>
+
+<details><summary>🧭 <b>Strategy: how to think</b> (open this first, the answer is not inside)</summary>
+
+![M4 how to think](./assets/cards/m4-think.webp)
+
+**1. What do the words tell me?**
+
+- $x^\circ$ → into radians
+
+**2. Which idea, and why?** $\dfrac{\sin u}u\to1$ holds only there.
+
+**3. My strategy.** Replace, match.
+
+📖 **Not clear yet? Read:** [Lesson 4: The sine limit](./00-learn.md#l4)
+
+</details>
+
+<details><summary>✅ <b>Solution</b> (try it first)</summary>
+
+![M4 solution](./assets/cards/m4-solution.webp)
+
+> **Key idea.** The standard limit needs radians.
 
 **Step 1.** $x^\circ=\dfrac{\pi x}{180}$.
 
 **✅ Answer.** $\dfrac\pi{180}$
 
-> [!WARNING]
-> **Trap.** Answering $1$.
+**🔍 Does it make sense?** $\sin1°=0.01745=\dfrac\pi{180}$. ✓
+
+**🩺 Where students slip.** Answering $1$.
 
 </details>
 
@@ -394,19 +821,41 @@ Related: [Concepts](./01-concepts.md) · [Practice Range](./03-practice.md) · [
 
 ![M5 Difference of roots at infinity](./assets/cards/m5.webp)
 
-<details><summary>📝 Text version (copy / search)</summary>
+<details><summary>📝 Question as text</summary>
 
-> ❓ **Question.** Find $\displaystyle\lim_{x\to \infty}\left(\sqrt{x^2+6x}-x\right)$.
+Find $\displaystyle\lim_{x\to \infty}\left(\sqrt{x^2+6x}-x\right)$.
 
-> [!TIP]
-> 🧭 **Think first.** $\infty-\infty$: use the conjugate.
+</details>
+
+<details><summary>🧭 <b>Strategy: how to think</b> (open this first, the answer is not inside)</summary>
+
+![M5 how to think](./assets/cards/m5-think.webp)
+
+**1. What do the words tell me?**
+
+- $\infty-\infty$ with a root → conjugate
+
+**2. Which idea, and why?** Both grow, only the difference matters.
+
+**3. My strategy.** Conjugate, divide by $x$.
+
+📖 **Not clear yet? Read:** [Lesson 6: Far, far away](./00-learn.md#l6)
+
+</details>
+
+<details><summary>✅ <b>Solution</b> (try it first)</summary>
+
+![M5 solution](./assets/cards/m5-solution.webp)
+
+> **Key idea.** $\infty-\infty$: use the conjugate.
 
 **Step 1.** $\dfrac{6x}{\sqrt{x^2+6x}+x}=\dfrac6{\sqrt{1+\frac6x}+1}$.
 
 **✅ Answer.** $3$
 
-> [!WARNING]
-> **Trap.** Saying $\infty-\infty=0$.
+**🔍 Does it make sense?** $x=100$: $\sqrt{10600}-100=2.96$. ✓
+
+**🩺 Where students slip.** Saying $\infty-\infty=0$.
 
 </details>
 
@@ -417,19 +866,41 @@ Related: [Concepts](./01-concepts.md) · [Practice Range](./03-practice.md) · [
 
 ![M6 One to the infinity](./assets/cards/m6.webp)
 
-<details><summary>📝 Text version (copy / search)</summary>
+<details><summary>📝 Question as text</summary>
 
-> ❓ **Question.** Find $\displaystyle\lim_{x\to 0}(1+3x)^{2/x}$.
+Find $\displaystyle\lim_{x\to 0}(1+3x)^{2/x}$.
 
-> [!TIP]
-> 🧭 **Think first.** Form $1^\infty$: the limit is $e^{\lim(f-1)g}$.
+</details>
+
+<details><summary>🧭 <b>Strategy: how to think</b> (open this first, the answer is not inside)</summary>
+
+![M6 how to think](./assets/cards/m6-think.webp)
+
+**1. What do the words tell me?**
+
+- base $\to1$, exponent $\to\infty$ → $e^{\lim(f-1)g}$
+
+**2. Which idea, and why?** $(1+u)^{1/u}\to e$.
+
+**3. My strategy.** $(f-1)$ times exponent.
+
+📖 **Not clear yet? Read:** [Lesson 11: One to the infinity](./00-learn.md#l11)
+
+</details>
+
+<details><summary>✅ <b>Solution</b> (try it first)</summary>
+
+![M6 solution](./assets/cards/m6-solution.webp)
+
+> **Key idea.** Form $1^\infty$: the limit is $e^{\lim(f-1)g}$.
 
 **Step 1.** $(f-1)g=3x\cdot\dfrac2x=6$.
 
 **✅ Answer.** $e^6$
 
-> [!WARNING]
-> **Trap.** Answering $1$, because $1$ to any power is $1$.
+**🔍 Does it make sense?** $x=0.001$: $1.003^{2000}=399$; $e^6=403$. ✓
+
+**🩺 Where students slip.** Answering $1$, because $1$ to any power is $1$.
 
 </details>
 
@@ -440,19 +911,41 @@ Related: [Concepts](./01-concepts.md) · [Practice Range](./03-practice.md) · [
 
 ![M7 Fraction to the power](./assets/cards/m7.webp)
 
-<details><summary>📝 Text version (copy / search)</summary>
+<details><summary>📝 Question as text</summary>
 
-> ❓ **Question.** Find $\displaystyle\lim_{x\to \infty}\left(\dfrac{x+3}{x-1}\right)^{x}$.
+Find $\displaystyle\lim_{x\to \infty}\left(\dfrac{x+3}{x-1}\right)^{x}$.
 
-> [!TIP]
-> 🧭 **Think first.** $1^\infty$ again.
+</details>
+
+<details><summary>🧭 <b>Strategy: how to think</b> (open this first, the answer is not inside)</summary>
+
+![M7 how to think](./assets/cards/m7-think.webp)
+
+**1. What do the words tell me?**
+
+- fraction $\to1$, exponent $x$ → $1^\infty$
+
+**2. Which idea, and why?** The small surplus $\dfrac4{x-1}$ is multiplied $x$ times.
+
+**3. My strategy.** $f-1$, times $x$, limit.
+
+📖 **Not clear yet? Read:** [Lesson 11: One to the infinity](./00-learn.md#l11)
+
+</details>
+
+<details><summary>✅ <b>Solution</b> (try it first)</summary>
+
+![M7 solution](./assets/cards/m7-solution.webp)
+
+> **Key idea.** $1^\infty$ again.
 
 **Step 1.** $f-1=\dfrac4{x-1}$, times $x$: $\to4$.
 
 **✅ Answer.** $e^4$
 
-> [!WARNING]
-> **Trap.** Taking $e^3$.
+**🔍 Does it make sense?** $x=1000$: $\approx54.6$; $e^4=54.6$. ✓
+
+**🩺 Where students slip.** Taking $e^3$.
 
 </details>
 
@@ -463,12 +956,33 @@ Related: [Concepts](./01-concepts.md) · [Practice Range](./03-practice.md) · [
 
 ![M8 Find the constants](./assets/cards/m8.webp)
 
-<details><summary>📝 Text version (copy / search)</summary>
+<details><summary>📝 Question as text</summary>
 
-> ❓ **Question.** $\displaystyle\lim_{x\to 2}\dfrac{x^2+ax+b}{x-2}=7$. Find $a$ and $b$.
+$\displaystyle\lim_{x\to 2}\dfrac{x^2+ax+b}{x-2}=7$. Find $a$ and $b$.
 
-> [!TIP]
-> 🧭 **Think first.** The denominator goes to $0$. If the limit is finite, the numerator must go to $0$ too.
+</details>
+
+<details><summary>🧭 <b>Strategy: how to think</b> (open this first, the answer is not inside)</summary>
+
+![M8 how to think](./assets/cards/m8-think.webp)
+
+**1. What do the words tell me?**
+
+- finite limit, denominator $\to0$ → numerator $\to0$
+
+**2. Which idea, and why?** Otherwise it would grow without bound.
+
+**3. My strategy.** Factor $x-2$, the rest must be $7$ at $2$.
+
+📖 **Not clear yet? Read:** [Lesson 3: Zero over zero: find the guilty factor](./00-learn.md#l3)
+
+</details>
+
+<details><summary>✅ <b>Solution</b> (try it first)</summary>
+
+![M8 solution](./assets/cards/m8-solution.webp)
+
+> **Key idea.** The denominator goes to $0$. If the limit is finite, the numerator must go to $0$ too.
 
 **Step 1.** $x^2+ax+b=(x-2)(x+k)$ with $2+k=7$.
 
@@ -476,8 +990,9 @@ Related: [Concepts](./01-concepts.md) · [Practice Range](./03-practice.md) · [
 
 **✅ Answer.** $a=3$, $b=-10$
 
-> [!WARNING]
-> **Trap.** Forgetting the first condition $4+2a+b=0$.
+**🔍 Does it make sense?** $4+6-10=0$; $x+5\to7$. ✓
+
+**🩺 Where students slip.** Forgetting the first condition $4+2a+b=0$.
 
 </details>
 
@@ -488,12 +1003,33 @@ Related: [Concepts](./01-concepts.md) · [Practice Range](./03-practice.md) · [
 
 ![M9 Piecewise function](./assets/cards/m9.webp)
 
-<details><summary>📝 Text version (copy / search)</summary>
+<details><summary>📝 Question as text</summary>
 
-> ❓ **Question.** $f(x)=2x+3$ for $x\le0$ and $f(x)=3(x+1)$ for $x>0$. Find the limits at $0$ and at $1$.
+$f(x)=2x+3$ for $x\le0$ and $f(x)=3(x+1)$ for $x>0$. Find the limits at $0$ and at $1$.
 
-> [!TIP]
-> 🧭 **Think first.** At $0$ use both rules, at $1$ only the second one.
+</details>
+
+<details><summary>🧭 <b>Strategy: how to think</b> (open this first, the answer is not inside)</summary>
+
+![M9 how to think](./assets/cards/m9-think.webp)
+
+**1. What do the words tell me?**
+
+- two rules, border at $0$ → two sides there
+
+**2. Which idea, and why?** Near $1$ only one rule is valid.
+
+**3. My strategy.** Border: left and right. Elsewhere: put in.
+
+📖 **Not clear yet? Read:** [Lesson 2: From the left, from the right](./00-learn.md#l2)
+
+</details>
+
+<details><summary>✅ <b>Solution</b> (try it first)</summary>
+
+![M9 solution](./assets/cards/m9-solution.webp)
+
+> **Key idea.** At $0$ use both rules, at $1$ only the second one.
 
 **Step 1.** At $0$: left $3$, right $3$.
 
@@ -501,8 +1037,9 @@ Related: [Concepts](./01-concepts.md) · [Practice Range](./03-practice.md) · [
 
 **✅ Answer.** $3$ and $6$
 
-> [!WARNING]
-> **Trap.** Using both rules at $x=1$.
+**🔍 Does it make sense?** $2\cdot0+3=3$, $3\cdot1=3$. ✓
+
+**🩺 Where students slip.** Using both rules at $x=1$.
 
 </details>
 
@@ -513,12 +1050,33 @@ Related: [Concepts](./01-concepts.md) · [Practice Range](./03-practice.md) · [
 
 ![M10 Greatest integer](./assets/cards/m10.webp)
 
-<details><summary>📝 Text version (copy / search)</summary>
+<details><summary>📝 Question as text</summary>
 
-> ❓ **Question.** Find $\displaystyle\lim_{x\to 2^-}[x]$, $\displaystyle\lim_{x\to 2^+}[x]$ and $\displaystyle\lim_{x\to 2}\left([x]+[-x]\right)$.
+Find $\displaystyle\lim_{x\to 2^-}[x]$, $\displaystyle\lim_{x\to 2^+}[x]$ and $\displaystyle\lim_{x\to 2}\left([x]+[-x]\right)$.
 
-> [!TIP]
-> 🧭 **Think first.** For a non-integer $x$: $[x]+[-x]=-1$.
+</details>
+
+<details><summary>🧭 <b>Strategy: how to think</b> (open this first, the answer is not inside)</summary>
+
+![M10 how to think](./assets/cards/m10-think.webp)
+
+**1. What do the words tell me?**
+
+- $[x]$ at a whole number → jump
+
+**2. Which idea, and why?** Near $2$ the numbers are not whole.
+
+**3. My strategy.** Test $1.99$ and $2.01$.
+
+📖 **Not clear yet? Read:** [Lesson 2: From the left, from the right](./00-learn.md#l2)
+
+</details>
+
+<details><summary>✅ <b>Solution</b> (try it first)</summary>
+
+![M10 solution](./assets/cards/m10-solution.webp)
+
+> **Key idea.** For a non-integer $x$: $[x]+[-x]=-1$.
 
 **Step 1.** Left of $2$: $1$. Right: $2$.
 
@@ -526,8 +1084,9 @@ Related: [Concepts](./01-concepts.md) · [Practice Range](./03-practice.md) · [
 
 **✅ Answer.** $1$, $2$, $-1$
 
-> [!WARNING]
-> **Trap.** Saying that the last limit does not exist, because the single ones do not.
+**🔍 Does it make sense?** $[1.99]+[-1.99]=1-2=-1$; $2-3=-1$. ✓
+
+**🩺 Where students slip.** Saying that the last limit does not exist, because the single ones do not.
 
 </details>
 
@@ -538,19 +1097,41 @@ Related: [Concepts](./01-concepts.md) · [Practice Range](./03-practice.md) · [
 
 ![M11 Exponentials with different bases](./assets/cards/m11.webp)
 
-<details><summary>📝 Text version (copy / search)</summary>
+<details><summary>📝 Question as text</summary>
 
-> ❓ **Question.** Find $\displaystyle\lim_{x\to 0}\dfrac{3^x-2^x}{x}$.
+Find $\displaystyle\lim_{x\to 0}\dfrac{3^x-2^x}{x}$.
 
-> [!TIP]
-> 🧭 **Think first.** Subtract and add $1$.
+</details>
+
+<details><summary>🧭 <b>Strategy: how to think</b> (open this first, the answer is not inside)</summary>
+
+![M11 how to think](./assets/cards/m11-think.webp)
+
+**1. What do the words tell me?**
+
+- two bases → make two standard forms
+
+**2. Which idea, and why?** $3^x-2^x=(3^x-1)-(2^x-1)$.
+
+**3. My strategy.** Split, $\ln a$ twice.
+
+📖 **Not clear yet? Read:** [Lesson 5: Growth and its number e](./00-learn.md#l5)
+
+</details>
+
+<details><summary>✅ <b>Solution</b> (try it first)</summary>
+
+![M11 solution](./assets/cards/m11-solution.webp)
+
+> **Key idea.** Subtract and add $1$.
 
 **Step 1.** $\dfrac{3^x-1}x-\dfrac{2^x-1}x\to\ln3-\ln2$.
 
 **✅ Answer.** $\ln\dfrac32$
 
-> [!WARNING]
-> **Trap.** Writing $\ln(3-2)=0$.
+**🔍 Does it make sense?** $x=0.01$: $0.408$; $\ln1.5=0.405$. ✓
+
+**🩺 Where students slip.** Writing $\ln(3-2)=0$.
 
 </details>
 
@@ -561,12 +1142,33 @@ Related: [Concepts](./01-concepts.md) · [Practice Range](./03-practice.md) · [
 
 ![M12 Product rule](./assets/cards/m12.webp)
 
-<details><summary>📝 Text version (copy / search)</summary>
+<details><summary>📝 Question as text</summary>
 
-> ❓ **Question.** Differentiate $x^2\sin x$ and $\dfrac{x}{1+x^2}$.
+Differentiate $x^2\sin x$ and $\dfrac{x}{1+x^2}$.
 
-> [!TIP]
-> 🧭 **Think first.** $(uv)'=u'v+uv'$, $\left(\dfrac uv\right)'=\dfrac{u'v-uv'}{v^2}$.
+</details>
+
+<details><summary>🧭 <b>Strategy: how to think</b> (open this first, the answer is not inside)</summary>
+
+![M12 how to think](./assets/cards/m12-think.webp)
+
+**1. What do the words tell me?**
+
+- product; quotient → the two rules
+
+**2. Which idea, and why?** Both factors change.
+
+**3. My strategy.** Name $u$ and $v$, put in, simplify.
+
+📖 **Not clear yet? Read:** [Lesson 9: Rules, so that you need no limit](./00-learn.md#l9)
+
+</details>
+
+<details><summary>✅ <b>Solution</b> (try it first)</summary>
+
+![M12 solution](./assets/cards/m12-solution.webp)
+
+> **Key idea.** $(uv)'=u'v+uv'$, $\left(\dfrac uv\right)'=\dfrac{u'v-uv'}{v^2}$.
 
 **Step 1.** $2x\sin x+x^2\cos x$.
 
@@ -574,8 +1176,9 @@ Related: [Concepts](./01-concepts.md) · [Practice Range](./03-practice.md) · [
 
 **✅ Answer.** $2x\sin x+x^2\cos x$; $\dfrac{1-x^2}{(1+x^2)^2}$
 
-> [!WARNING]
-> **Trap.** Differentiating numerator and denominator separately.
+**🔍 Does it make sense?** Second at $x=0$: $1$: near $0$ it is like $x$. ✓
+
+**🩺 Where students slip.** Differentiating numerator and denominator separately.
 
 </details>
 
@@ -586,12 +1189,33 @@ Related: [Concepts](./01-concepts.md) · [Practice Range](./03-practice.md) · [
 
 ![M13 Derivative of sine](./assets/cards/m13.webp)
 
-<details><summary>📝 Text version (copy / search)</summary>
+<details><summary>📝 Question as text</summary>
 
-> ❓ **Question.** Find the derivative of $\sin x$ from the definition.
+Find the derivative of $\sin x$ from the definition.
 
-> [!TIP]
-> 🧭 **Think first.** $\sin(x+h)-\sin x=2\cos\left(x+\dfrac h2\right)\sin\dfrac h2$.
+</details>
+
+<details><summary>🧭 <b>Strategy: how to think</b> (open this first, the answer is not inside)</summary>
+
+![M13 how to think](./assets/cards/m13-think.webp)
+
+**1. What do the words tell me?**
+
+- "from the definition" → difference of two sines
+
+**2. Which idea, and why?** Difference into product makes $\dfrac{\sin u}u$ appear.
+
+**3. My strategy.** Product form, split, limit.
+
+📖 **Not clear yet? Read:** [Lesson 8: The slope at one point](./00-learn.md#l8)
+
+</details>
+
+<details><summary>✅ <b>Solution</b> (try it first)</summary>
+
+![M13 solution](./assets/cards/m13-solution.webp)
+
+> **Key idea.** $\sin(x+h)-\sin x=2\cos\left(x+\dfrac h2\right)\sin\dfrac h2$.
 
 **Step 1.** Divide by $h$: $\cos\left(x+\dfrac h2\right)\cdot\dfrac{\sin\frac h2}{\frac h2}$.
 
@@ -599,8 +1223,9 @@ Related: [Concepts](./01-concepts.md) · [Practice Range](./03-practice.md) · [
 
 **✅ Answer.** $\cos x$
 
-> [!WARNING]
-> **Trap.** Using the result ($\sin'=\cos$) inside the proof.
+**🔍 Does it make sense?** At $x=0$: $\cos0=1$. ✓
+
+**🩺 Where students slip.** Using the result ($\sin'=\cos$) inside the proof.
 
 </details>
 
@@ -611,19 +1236,41 @@ Related: [Concepts](./01-concepts.md) · [Practice Range](./03-practice.md) · [
 
 ![M14 Limit as a derivative](./assets/cards/m14.webp)
 
-<details><summary>📝 Text version (copy / search)</summary>
+<details><summary>📝 Question as text</summary>
 
-> ❓ **Question.** $f(2)=5$, $f'(2)=3$. Find $\displaystyle\lim_{x\to 2}\dfrac{xf(2)-2f(x)}{x-2}$.
+$f(2)=5$, $f'(2)=3$. Find $\displaystyle\lim_{x\to 2}\dfrac{xf(2)-2f(x)}{x-2}$.
 
-> [!TIP]
-> 🧭 **Think first.** Add and subtract $2f(2)$ in the numerator.
+</details>
+
+<details><summary>🧭 <b>Strategy: how to think</b> (open this first, the answer is not inside)</summary>
+
+![M14 how to think](./assets/cards/m14-think.webp)
+
+**1. What do the words tell me?**
+
+- $f'(2)$ given → build a difference quotient
+
+**2. Which idea, and why?** $\dfrac{f(x)-f(2)}{x-2}\to f'(2)$.
+
+**3. My strategy.** Add and subtract $2f(2)$.
+
+📖 **Not clear yet? Read:** [Lesson 8: The slope at one point](./00-learn.md#l8)
+
+</details>
+
+<details><summary>✅ <b>Solution</b> (try it first)</summary>
+
+![M14 solution](./assets/cards/m14-solution.webp)
+
+> **Key idea.** Add and subtract $2f(2)$ in the numerator.
 
 **Step 1.** $\dfrac{(x-2)f(2)-2(f(x)-f(2))}{x-2}=f(2)-2\cdot\dfrac{f(x)-f(2)}{x-2}$.
 
 **✅ Answer.** $5-6=-1$
 
-> [!WARNING]
-> **Trap.** Putting $x=2$ and writing $\frac00=0$.
+**🔍 Does it make sense?** $f=3x-1$: $\dfrac{5x-6x+2}{x-2}=-1$. ✓
+
+**🩺 Where students slip.** Putting $x=2$ and writing $\frac00=0$.
 
 </details>
 
@@ -634,19 +1281,41 @@ Related: [Concepts](./01-concepts.md) · [Practice Range](./03-practice.md) · [
 
 ![M15 Sum in the numerator](./assets/cards/m15.webp)
 
-<details><summary>📝 Text version (copy / search)</summary>
+<details><summary>📝 Question as text</summary>
 
-> ❓ **Question.** Find $\displaystyle\lim_{n\to\infty}\dfrac{1^2+2^2+\dots+n^2}{n^3}$.
+Find $\displaystyle\lim_{n\to\infty}\dfrac{1^2+2^2+\dots+n^2}{n^3}$.
 
-> [!TIP]
-> 🧭 **Think first.** The number of terms grows. First write the sum as one formula.
+</details>
+
+<details><summary>🧭 <b>Strategy: how to think</b> (open this first, the answer is not inside)</summary>
+
+![M15 how to think](./assets/cards/m15-think.webp)
+
+**1. What do the words tell me?**
+
+- sum of $n$ terms → formula first
+
+**2. Which idea, and why?** Many small terms can add up.
+
+**3. My strategy.** $\sum k^2$, divide by $n^3$.
+
+📖 **Not clear yet? Read:** [Lesson 14: Endless sums, and which tool?](./00-learn.md#l14)
+
+</details>
+
+<details><summary>✅ <b>Solution</b> (try it first)</summary>
+
+![M15 solution](./assets/cards/m15-solution.webp)
+
+> **Key idea.** The number of terms grows. First write the sum as one formula.
 
 **Step 1.** $\dfrac{n(n+1)(2n+1)}{6n^3}=\dfrac{\left(1+\frac1n\right)\left(2+\frac1n\right)}6$.
 
 **✅ Answer.** $\dfrac13$
 
-> [!WARNING]
-> **Trap.** Taking the limit of each term ($0$) and adding zeros.
+**🔍 Does it make sense?** $n=10$: $0.385$; $n=100$: $0.338$. ✓
+
+**🩺 Where students slip.** Taking the limit of each term ($0$) and adding zeros.
 
 </details>
 
@@ -660,12 +1329,38 @@ Related: [Concepts](./01-concepts.md) · [Practice Range](./03-practice.md) · [
 
 ![A1 Cosine of a cosine](./assets/cards/a1.webp)
 
-<details><summary>📝 Text version (copy / search)</summary>
+<details><summary>📝 Question as text</summary>
 
-> ❓ **Question.** *(Numerical)* Find $\displaystyle\lim_{x\to 0}\dfrac{1-\cos(1-\cos2x)}{x^4}$.
+*(Numerical)* Find $\displaystyle\lim_{x\to 0}\dfrac{1-\cos(1-\cos2x)}{x^4}$.
 
-> [!TIP]
-> 🧭 **Think first.** $1-\cos u\approx\dfrac{u^2}2$ for small $u$. Use it twice.
+</details>
+
+<details><summary>🧭 <b>Strategy: how to think</b> (open this first, the answer is not inside)</summary>
+
+![A1 how to think](./assets/cards/a1-think.webp)
+
+**1. What is happening?** A cosine sits inside a cosine. Both are close to $1$.
+
+**2. What do the words tell me?**
+
+- $1-\cos(\dots)$ → $\dfrac{u^2}2$, twice
+
+**3. What do I want, and what is my plan?**
+
+- I want: The limit.
+- **My strategy:** Inner part first, then the outer one.
+
+**4. Which idea, and why?** **Small angles:** $1-\cos u\approx\dfrac{u^2}2$.
+
+📖 **Not clear yet? Read:** [Lesson 4: The sine limit](./00-learn.md#l4)
+
+</details>
+
+<details><summary>✅ <b>Solution</b> (try it first)</summary>
+
+![A1 solution](./assets/cards/a1-solution.webp)
+
+> **Key idea.** $1-\cos u\approx\dfrac{u^2}2$ for small $u$. Use it twice.
 
 **Step 1.** $u=1-\cos2x\approx\dfrac{(2x)^2}2=2x^2$.
 
@@ -673,8 +1368,9 @@ Related: [Concepts](./01-concepts.md) · [Practice Range](./03-practice.md) · [
 
 **✅ Answer.** $2$
 
-> [!WARNING]
-> **Trap.** Losing the square of the inner factor.
+**🔍 Does it make sense?** Power: $(x^2)^2=x^4$: fits below. ✓
+
+**🩺 Where students slip.** Losing the square of the inner factor.
 
 </details>
 
@@ -685,12 +1381,38 @@ Related: [Concepts](./01-concepts.md) · [Practice Range](./03-practice.md) · [
 
 ![A2 Series needed](./assets/cards/a2.webp)
 
-<details><summary>📝 Text version (copy / search)</summary>
+<details><summary>📝 Question as text</summary>
 
-> ❓ **Question.** *(Numerical)* Find $\displaystyle\lim_{x\to 0}\dfrac{e^x-e^{-x}-2x}{x-\sin x}$.
+*(Numerical)* Find $\displaystyle\lim_{x\to 0}\dfrac{e^x-e^{-x}-2x}{x-\sin x}$.
 
-> [!TIP]
-> 🧭 **Think first.** All terms of order $x$ cancel. Go to $x^3$.
+</details>
+
+<details><summary>🧭 <b>Strategy: how to think</b> (open this first, the answer is not inside)</summary>
+
+![A2 how to think](./assets/cards/a2-think.webp)
+
+**1. What is happening?** Above and below everything simple cancels.
+
+**2. What do the words tell me?**
+
+- $-2x$ and $x-\sin x$ → order $x^3$
+
+**3. What do I want, and what is my plan?**
+
+- I want: The limit.
+- **My strategy:** Series up to $x^3$ for both, ratio.
+
+**4. Which idea, and why?** **The first term that remains** decides.
+
+📖 **Not clear yet? Read:** [Lesson 12: Replace the function by a polynomial](./00-learn.md#l12)
+
+</details>
+
+<details><summary>✅ <b>Solution</b> (try it first)</summary>
+
+![A2 solution](./assets/cards/a2-solution.webp)
+
+> **Key idea.** All terms of order $x$ cancel. Go to $x^3$.
 
 **Step 1.** $e^x-e^{-x}=2\left(x+\dfrac{x^3}6+\cdots\right)$: numerator $\dfrac{x^3}3$.
 
@@ -698,8 +1420,9 @@ Related: [Concepts](./01-concepts.md) · [Practice Range](./03-practice.md) · [
 
 **✅ Answer.** $2$
 
-> [!WARNING]
-> **Trap.** Stopping the series too early: $\frac00$ remains.
+**🔍 Does it make sense?** $\dfrac{1/3}{1/6}=2$. ✓
+
+**🩺 Where students slip.** Stopping the series too early: $\frac00$ remains.
 
 </details>
 
@@ -710,12 +1433,38 @@ Related: [Concepts](./01-concepts.md) · [Practice Range](./03-practice.md) · [
 
 ![A3 Three constants](./assets/cards/a3.webp)
 
-<details><summary>📝 Text version (copy / search)</summary>
+<details><summary>📝 Question as text</summary>
 
-> ❓ **Question.** *(Numerical)* $\displaystyle\lim_{x\to 0}\dfrac{ae^x-b\cos x+ce^{-x}}{x\sin x}=2$. Find $a,b,c$.
+*(Numerical)* $\displaystyle\lim_{x\to 0}\dfrac{ae^x-b\cos x+ce^{-x}}{x\sin x}=2$. Find $a,b,c$.
 
-> [!TIP]
-> 🧭 **Think first.** Denominator $\approx x^2$. The numerator may have no constant and no linear part.
+</details>
+
+<details><summary>🧭 <b>Strategy: how to think</b> (open this first, the answer is not inside)</summary>
+
+![A3 how to think](./assets/cards/a3-think.webp)
+
+**1. What is happening?** Three letters must be chosen so that the limit is finite and equal to $2$.
+
+**2. What do the words tell me?**
+
+- denominator $\approx x^2$ → no constant, no $x$ above
+
+**3. What do I want, and what is my plan?**
+
+- I want: $a,b,c$.
+- **My strategy:** Series of the numerator, three equations.
+
+**4. Which idea, and why?** **A finite limit** forces the low powers to vanish.
+
+📖 **Not clear yet? Read:** [Lesson 12: Replace the function by a polynomial](./00-learn.md#l12)
+
+</details>
+
+<details><summary>✅ <b>Solution</b> (try it first)</summary>
+
+![A3 solution](./assets/cards/a3-solution.webp)
+
+> **Key idea.** Denominator $\approx x^2$. The numerator may have no constant and no linear part.
 
 **Step 1.** Constant: $a-b+c=0$. Linear: $a-c=0$.
 
@@ -723,8 +1472,9 @@ Related: [Concepts](./01-concepts.md) · [Practice Range](./03-practice.md) · [
 
 **✅ Answer.** $a=1$, $b=2$, $c=1$
 
-> [!WARNING]
-> **Trap.** Using only the condition for the constant part.
+**🔍 Does it make sense?** $e^x+e^{-x}-2\cos x\approx2x^2$. ✓
+
+**🩺 Where students slip.** Using only the condition for the constant part.
 
 </details>
 
@@ -735,12 +1485,38 @@ Related: [Concepts](./01-concepts.md) · [Practice Range](./03-practice.md) · [
 
 ![A4 Statements about one-sided limits](./assets/cards/a4.webp)
 
-<details><summary>📝 Text version (copy / search)</summary>
+<details><summary>📝 Question as text</summary>
 
-> ❓ **Question.** *(One or more correct)* $f(x)=\dfrac1{1+2^{1/x}}$ for $x\ne0$. Which are true?<br>(A) The right limit at $0$ is $0$.<br>(B) The left limit at $0$ is $1$.<br>(C) The limit at $0$ exists.<br>(D) The limit for $x\to\infty$ is $\dfrac12$.
+*(One or more correct)* $f(x)=\dfrac1{1+2^{1/x}}$ for $x\ne0$. Which are true?<br>(A) The right limit at $0$ is $0$.<br>(B) The left limit at $0$ is $1$.<br>(C) The limit at $0$ exists.<br>(D) The limit for $x\to\infty$ is $\dfrac12$.
 
-> [!TIP]
-> 🧭 **Think first.** Where does $\dfrac1x$ go from the right and from the left?
+</details>
+
+<details><summary>🧭 <b>Strategy: how to think</b> (open this first, the answer is not inside)</summary>
+
+![A4 how to think](./assets/cards/a4-think.webp)
+
+**1. What is happening?** $\dfrac1x$ flies to plus infinity on one side and to minus infinity on the other.
+
+**2. What do the words tell me?**
+
+- $2^{1/x}$ → two sides
+
+**3. What do I want, and what is my plan?**
+
+- I want: True or false.
+- **My strategy:** First $\dfrac1x$, then the power, then the fraction.
+
+**4. Which idea, and why?** **Each side** has its own way.
+
+📖 **Not clear yet? Read:** [Lesson 2: From the left, from the right](./00-learn.md#l2)
+
+</details>
+
+<details><summary>✅ <b>Solution</b> (try it first)</summary>
+
+![A4 solution](./assets/cards/a4-solution.webp)
+
+> **Key idea.** Where does $\dfrac1x$ go from the right and from the left?
 
 **Step 1.** **(A) true.** $\dfrac1x\to+\infty$, $2^{1/x}\to\infty$.
 
@@ -752,8 +1528,9 @@ Related: [Concepts](./01-concepts.md) · [Practice Range](./03-practice.md) · [
 
 **✅ Answer.** (A), (B), (D)
 
-> [!WARNING]
-> **Trap.** Putting $2^{1/x}\to\infty$ on both sides.
+**🔍 Does it make sense?** $f(0.1)=\dfrac1{1025}$, $f(-0.1)=0.999$. ✓
+
+**🩺 Where students slip.** Putting $2^{1/x}\to\infty$ on both sides.
 
 </details>
 
@@ -764,12 +1541,38 @@ Related: [Concepts](./01-concepts.md) · [Practice Range](./03-practice.md) · [
 
 ![A5 Mean of powers](./assets/cards/a5.webp)
 
-<details><summary>📝 Text version (copy / search)</summary>
+<details><summary>📝 Question as text</summary>
 
-> ❓ **Question.** *(Numerical)* Find $\displaystyle\lim_{x\to 0}\left(\dfrac{1^x+2^x+4^x}3\right)^{3/x}$.
+*(Numerical)* Find $\displaystyle\lim_{x\to 0}\left(\dfrac{1^x+2^x+4^x}3\right)^{3/x}$.
 
-> [!TIP]
-> 🧭 **Think first.** Form $1^\infty$.
+</details>
+
+<details><summary>🧭 <b>Strategy: how to think</b> (open this first, the answer is not inside)</summary>
+
+![A5 how to think](./assets/cards/a5-think.webp)
+
+**1. What is happening?** A mean goes to $1$ while its exponent grows.
+
+**2. What do the words tell me?**
+
+- $1^\infty$ → $e^{\lim(f-1)g}$
+
+**3. What do I want, and what is my plan?**
+
+- I want: The limit.
+- **My strategy:** $f-1$ as sum of $a^x-1$, then $\ln$.
+
+**4. Which idea, and why?** **Standard limit** $\dfrac{a^x-1}x\to\ln a$.
+
+📖 **Not clear yet? Read:** [Lesson 11: One to the infinity](./00-learn.md#l11)
+
+</details>
+
+<details><summary>✅ <b>Solution</b> (try it first)</summary>
+
+![A5 solution](./assets/cards/a5-solution.webp)
+
+> **Key idea.** Form $1^\infty$.
 
 **Step 1.** Exponent: $\dfrac3x\cdot\dfrac{(2^x-1)+(4^x-1)}3\to\ln2+\ln4$.
 
@@ -777,8 +1580,9 @@ Related: [Concepts](./01-concepts.md) · [Practice Range](./03-practice.md) · [
 
 **✅ Answer.** $8$
 
-> [!WARNING]
-> **Trap.** Forgetting that $1^x-1=0$.
+**🔍 Does it make sense?** $1\cdot2\cdot4=8$: the product of the bases. ✓
+
+**🩺 Where students slip.** Forgetting that $1^x-1=0$.
 
 </details>
 
@@ -789,12 +1593,39 @@ Related: [Concepts](./01-concepts.md) · [Practice Range](./03-practice.md) · [
 
 ![A6 Factorial ratio](./assets/cards/a6.webp)
 
-<details><summary>📝 Text version (copy / search)</summary>
+<details><summary>📝 Question as text</summary>
 
-> ❓ **Question.** *(Numerical)* Find $\displaystyle\lim_{n\to\infty}\dfrac{(n+2)!+(n+1)!}{(n+2)!-(n+1)!}$ and $\displaystyle\lim_{n\to\infty}\left(\sqrt{n^2+n+1}-\left[\sqrt{n^2+n+1}\right]\right)$ (greatest integer).
+*(Numerical)* Find $\displaystyle\lim_{n\to\infty}\dfrac{(n+2)!+(n+1)!}{(n+2)!-(n+1)!}$ and $\displaystyle\lim_{n\to\infty}\left(\sqrt{n^2+n+1}-\left[\sqrt{n^2+n+1}\right]\right)$ (greatest integer).
 
-> [!TIP]
-> 🧭 **Think first.** First: take out $(n+1)!$. Second: between which integers does the root lie?
+</details>
+
+<details><summary>🧭 <b>Strategy: how to think</b> (open this first, the answer is not inside)</summary>
+
+![A6 how to think](./assets/cards/a6-think.webp)
+
+**1. What is happening?** Two limits with $n$: factorials, and the part behind the comma.
+
+**2. What do the words tell me?**
+
+- $(n+2)!$ → take out $(n+1)!$
+- $[\sqrt{\ \ }]$ → between which squares?
+
+**3. What do I want, and what is my plan?**
+
+- I want: Two limits.
+- **My strategy:** Cancel; find the whole part; conjugate.
+
+**4. Which idea, and why?** The whole part must be known before subtracting.
+
+📖 **Not clear yet? Read:** [Lesson 11: One to the infinity](./00-learn.md#l11)
+
+</details>
+
+<details><summary>✅ <b>Solution</b> (try it first)</summary>
+
+![A6 solution](./assets/cards/a6-solution.webp)
+
+> **Key idea.** First: take out $(n+1)!$. Second: between which integers does the root lie?
 
 **Step 1.** $\dfrac{(n+2)+1}{(n+2)-1}=\dfrac{n+3}{n+1}\to1$.
 
@@ -804,8 +1635,9 @@ Related: [Concepts](./01-concepts.md) · [Practice Range](./03-practice.md) · [
 
 **✅ Answer.** $1$; $\dfrac12$
 
-> [!WARNING]
-> **Trap.** Taking $n+1$ as the integer part.
+**🔍 Does it make sense?** $n=100$: $\sqrt{10101}=100.504$. ✓
+
+**🩺 Where students slip.** Taking $n+1$ as the integer part.
 
 </details>
 
@@ -816,19 +1648,45 @@ Related: [Concepts](./01-concepts.md) · [Practice Range](./03-practice.md) · [
 
 ![A7 Matching: forms](./assets/cards/a7.webp)
 
-<details><summary>📝 Text version (copy / search)</summary>
+<details><summary>📝 Question as text</summary>
 
-> ❓ **Question.** *(Matching)* Match each limit with its value.
->
-> | Limit | Value |
-> |---|---|
-> | (P) $\lim_{x\to0}\frac{\tan2x}{x}$ | (1) $0$ |
-> | (Q) $\lim_{x\to\infty}\frac{\sin x}{x}$ | (2) $2$ |
-> | (R) $\lim_{x\to1}\frac{x^4-1}{x^2-1}\cdot\frac12$ | (3) $e$ |
-> | (S) $\lim_{x\to\infty}\left(1+\frac1x\right)^x$ | (4) $1$ |
+*(Matching)* Match each limit with its value.
 
-> [!TIP]
-> 🧭 **Think first.** Q is not $\frac00$.
+| Limit | Value |
+|---|---|
+| (P) $\lim_{x\to0}\frac{\tan2x}{x}$ | (1) $0$ |
+| (Q) $\lim_{x\to\infty}\frac{\sin x}{x}$ | (2) $2$ |
+| (R) $\lim_{x\to1}\frac{x^4-1}{x^2-1}\cdot\frac12$ | (3) $e$ |
+| (S) $\lim_{x\to\infty}\left(1+\frac1x\right)^x$ | (4) $1$ |
+
+</details>
+
+<details><summary>🧭 <b>Strategy: how to think</b> (open this first, the answer is not inside)</summary>
+
+![A7 how to think](./assets/cards/a7-think.webp)
+
+**1. What is happening?** Four limits that look alike but are not.
+
+**2. What do the words tell me?**
+
+- where does $x$ go? → decide the form
+
+**3. What do I want, and what is my plan?**
+
+- I want: Pairs.
+- **My strategy:** Form first, then the tool.
+
+**4. Which idea, and why?** **The same function** has other limits at other places.
+
+📖 **Not clear yet? Read:** [Lesson 13: L'Hôpital: compare the speeds](./00-learn.md#l13)
+
+</details>
+
+<details><summary>✅ <b>Solution</b> (try it first)</summary>
+
+![A7 solution](./assets/cards/a7-solution.webp)
+
+> **Key idea.** Q is not $\frac00$.
 
 **Step 1.** P: $2$. Q: bounded over infinity.
 
@@ -836,8 +1694,9 @@ Related: [Concepts](./01-concepts.md) · [Practice Range](./03-practice.md) · [
 
 **✅ Answer.** P→2, Q→1, R→4, S→3
 
-> [!WARNING]
-> **Trap.** Giving Q the value $1$. That is for $x\to0$.
+**🔍 Does it make sense?** R: $\dfrac{x^4-1}{x^2-1}=x^2+1\to2$. ✓
+
+**🩺 Where students slip.** Giving Q the value $1$. That is for $x\to0$.
 
 </details>
 
@@ -848,12 +1707,38 @@ Related: [Concepts](./01-concepts.md) · [Practice Range](./03-practice.md) · [
 
 ![A8 Triangle in a circle](./assets/cards/a8.webp)
 
-<details><summary>📝 Text version (copy / search)</summary>
+<details><summary>📝 Question as text</summary>
 
-> ❓ **Question.** *(Numerical)* A regular $n$-gon is drawn in a circle with radius $1$ (figure). Write its area with $n$ and find the limit for $n\to\infty$. *(See the figure on the card.)*
+*(Numerical)* A regular $n$-gon is drawn in a circle with radius $1$ (figure). Write its area with $n$ and find the limit for $n\to\infty$. *(See the figure on the card.)*
 
-> [!TIP]
-> 🧭 **Think first.** Cut it into $n$ equal triangles with the angle $\dfrac{2\pi}n$.
+</details>
+
+<details><summary>🧭 <b>Strategy: how to think</b> (open this first, the answer is not inside)</summary>
+
+![A8 how to think](./assets/cards/a8-think.webp)
+
+**1. What is happening?** More and more corners: the polygon becomes the circle.
+
+**2. What do the words tell me?**
+
+- "area with $n$" → $n$ triangles
+
+**3. What do I want, and what is my plan?**
+
+- I want: Formula and limit.
+- **My strategy:** One triangle $\dfrac12\sin\dfrac{2\pi}n$, times $n$, sine limit.
+
+**4. Which idea, and why?** $\infty\cdot0$ must be rewritten.
+
+📖 **Not clear yet? Read:** [Lesson 4: The sine limit](./00-learn.md#l4)
+
+</details>
+
+<details><summary>✅ <b>Solution</b> (try it first)</summary>
+
+![A8 solution](./assets/cards/a8-solution.webp)
+
+> **Key idea.** Cut it into $n$ equal triangles with the angle $\dfrac{2\pi}n$.
 
 **Step 1.** $A_n=\dfrac n2\sin\dfrac{2\pi}n$.
 
@@ -861,8 +1746,9 @@ Related: [Concepts](./01-concepts.md) · [Practice Range](./03-practice.md) · [
 
 **✅ Answer.** $A_n=\dfrac n2\sin\dfrac{2\pi}n\to\pi$
 
-> [!WARNING]
-> **Trap.** Writing $\sin0=0$ and $\infty\cdot0=0$.
+**🔍 Does it make sense?** $n=12$: $6\sin30°=3$; $n=100$: $3.140$. ✓
+
+**🩺 Where students slip.** Writing $\sin0=0$ and $\infty\cdot0=0$.
 
 </details>
 
@@ -873,19 +1759,46 @@ Related: [Concepts](./01-concepts.md) · [Practice Range](./03-practice.md) · [
 
 ![A9 Hidden derivative](./assets/cards/a9.webp)
 
-<details><summary>📝 Text version (copy / search)</summary>
+<details><summary>📝 Question as text</summary>
 
-> ❓ **Question.** *(Numerical)* Find $\displaystyle\lim_{x\to 1}\dfrac{x+x^2+x^3+\dots+x^{10}-10}{x-1}$.
+*(Numerical)* Find $\displaystyle\lim_{x\to 1}\dfrac{x+x^2+x^3+\dots+x^{10}-10}{x-1}$.
 
-> [!TIP]
-> 🧭 **Think first.** Give each power its own $-1$.
+</details>
+
+<details><summary>🧭 <b>Strategy: how to think</b> (open this first, the answer is not inside)</summary>
+
+![A9 how to think](./assets/cards/a9-think.webp)
+
+**1. What is happening?** Ten powers are near $1$, and ten ones are taken away.
+
+**2. What do the words tell me?**
+
+- $-10$ → one $-1$ for each power
+
+**3. What do I want, and what is my plan?**
+
+- I want: The limit.
+- **My strategy:** Split into ten simple limits.
+
+**4. Which idea, and why?** $\dfrac{x^k-1}{x-1}\to k$.
+
+📖 **Not clear yet? Read:** [Lesson 8: The slope at one point](./00-learn.md#l8)
+
+</details>
+
+<details><summary>✅ <b>Solution</b> (try it first)</summary>
+
+![A9 solution](./assets/cards/a9-solution.webp)
+
+> **Key idea.** Give each power its own $-1$.
 
 **Step 1.** $\sum\dfrac{x^k-1}{x-1}\to\sum k$.
 
 **✅ Answer.** $55$
 
-> [!WARNING]
-> **Trap.** Summing the geometric series first. It works, but is long.
+**🔍 Does it make sense?** It is the slope of the sum at $1$: $1+2+\dots+10$. ✓
+
+**🩺 Where students slip.** Summing the geometric series first. It works, but is long.
 
 </details>
 
@@ -896,12 +1809,38 @@ Related: [Concepts](./01-concepts.md) · [Practice Range](./03-practice.md) · [
 
 ![A10 Fractional part](./assets/cards/a10.webp)
 
-<details><summary>📝 Text version (copy / search)</summary>
+<details><summary>📝 Question as text</summary>
 
-> ❓ **Question.** *(Numerical)* Find the left and the right limit of $\dfrac{\sin\lbrace x\rbrace }{\lbrace x\rbrace }$ at $x=0$, $\lbrace x\rbrace$ is the fractional part.
+*(Numerical)* Find the left and the right limit of $\dfrac{\sin\lbrace x\rbrace }{\lbrace x\rbrace }$ at $x=0$, $\lbrace x\rbrace$ is the fractional part.
 
-> [!TIP]
-> 🧭 **Think first.** Left of $0$ the fractional part is not near $0$.
+</details>
+
+<details><summary>🧭 <b>Strategy: how to think</b> (open this first, the answer is not inside)</summary>
+
+![A10 how to think](./assets/cards/a10-think.webp)
+
+**1. What is happening?** The fractional part jumps at $0$.
+
+**2. What do the words tell me?**
+
+- $\lbrace x\rbrace$ → different on both sides
+
+**3. What do I want, and what is my plan?**
+
+- I want: Two limits.
+- **My strategy:** Where does $\lbrace x\rbrace$ go on each side?
+
+**4. Which idea, and why?** $\dfrac{\sin u}u\to1$ needs $u\to0$.
+
+📖 **Not clear yet? Read:** [Lesson 2: From the left, from the right](./00-learn.md#l2)
+
+</details>
+
+<details><summary>✅ <b>Solution</b> (try it first)</summary>
+
+![A10 solution](./assets/cards/a10-solution.webp)
+
+> **Key idea.** Left of $0$ the fractional part is not near $0$.
 
 **Step 1.** Right: $\lbrace x\rbrace =x\to0$.
 
@@ -909,8 +1848,9 @@ Related: [Concepts](./01-concepts.md) · [Practice Range](./03-practice.md) · [
 
 **✅ Answer.** Left $\sin1$, right $1$
 
-> [!WARNING]
-> **Trap.** Using $\dfrac{\sin u}u\to1$ on both sides.
+**🔍 Does it make sense?** $x=-0.01$: $\lbrace x\rbrace=0.99$: $\dfrac{0.836}{0.99}=0.84$. ✓
+
+**🩺 Where students slip.** Using $\dfrac{\sin u}u\to1$ on both sides.
 
 </details>
 
@@ -921,12 +1861,29 @@ Related: [Concepts](./01-concepts.md) · [Practice Range](./03-practice.md) · [
 
 ![A11 Product of cosines](./assets/cards/a11.webp)
 
-<details><summary>📝 Text version (copy / search)</summary>
+<details><summary>📝 Question as text</summary>
 
-> ❓ **Question.** *(Numerical)* Find $\displaystyle\lim_{n\to\infty}\cos\dfrac x2\cos\dfrac x4\cos\dfrac x8\cdots\cos\dfrac x{2^n}$ for $x\ne0$.
+*(Numerical)* Find $\displaystyle\lim_{n\to\infty}\cos\dfrac x2\cos\dfrac x4\cos\dfrac x8\cdots\cos\dfrac x{2^n}$ for $x\ne0$.
 
-> [!TIP]
-> 🧭 **Think first.** Multiply by $2^n\sin\dfrac x{2^n}$ (doubling formula).
+</details>
+
+<details><summary>🧭 <b>One hint</b> (build the strategy yourself)</summary>
+
+![A11 hint](./assets/cards/a11-think.webp)
+
+The angles are halved each time. Which formula doubles an angle and eats a cosine?
+
+📖 **Not clear yet? Read:** [Lesson 4: The sine limit](./00-learn.md#l4)
+
+</details>
+
+<details><summary>✅ <b>Solution</b> (try it first)</summary>
+
+![A11 solution](./assets/cards/a11-solution.webp)
+
+> **Compare with your strategy.** Times $2^n\sin\dfrac x{2^n}$, collapse, sine limit.
+
+> **Key idea.** Multiply by $2^n\sin\dfrac x{2^n}$ (doubling formula).
 
 **Step 1.** Product $=\dfrac{\sin x}{2^n\sin\frac x{2^n}}$.
 
@@ -934,8 +1891,9 @@ Related: [Concepts](./01-concepts.md) · [Practice Range](./03-practice.md) · [
 
 **✅ Answer.** $\dfrac{\sin x}x$
 
-> [!WARNING]
-> **Trap.** Saying: each factor goes to $1$, so the product too. The number of factors grows.
+**🔍 Does it make sense?** $x=\pi$: $\cos\dfrac\pi2=0$ and $\dfrac{\sin\pi}\pi=0$. ✓
+
+**🩺 Where students slip.** Saying: each factor goes to $1$, so the product too. The number of factors grows.
 
 </details>
 
@@ -946,19 +1904,37 @@ Related: [Concepts](./01-concepts.md) · [Practice Range](./03-practice.md) · [
 
 ![A12 Root at infinity with a sign](./assets/cards/a12.webp)
 
-<details><summary>📝 Text version (copy / search)</summary>
+<details><summary>📝 Question as text</summary>
 
-> ❓ **Question.** *(Numerical)* Find $\displaystyle\lim_{x\to -\infty}\dfrac{\sqrt{4x^2+x}}{3x-1}$.
+*(Numerical)* Find $\displaystyle\lim_{x\to -\infty}\dfrac{\sqrt{4x^2+x}}{3x-1}$.
 
-> [!TIP]
-> 🧭 **Think first.** $\sqrt{x^2}=|x|=-x$ for negative $x$.
+</details>
+
+<details><summary>🧭 <b>One hint</b> (build the strategy yourself)</summary>
+
+![A12 hint](./assets/cards/a12-think.webp)
+
+What is $\sqrt{x^2}$ for $x=-5$?
+
+📖 **Not clear yet? Read:** [Lesson 6: Far, far away](./00-learn.md#l6)
+
+</details>
+
+<details><summary>✅ <b>Solution</b> (try it first)</summary>
+
+![A12 solution](./assets/cards/a12-solution.webp)
+
+> **Compare with your strategy.** Take out $|x|=-x$, divide.
+
+> **Key idea.** $\sqrt{x^2}=|x|=-x$ for negative $x$.
 
 **Step 1.** $\dfrac{-x\sqrt{4+\frac1x}}{x\left(3-\frac1x\right)}$.
 
 **✅ Answer.** $-\dfrac23$
 
-> [!WARNING]
-> **Trap.** Writing $\sqrt{x^2}=x$ and getting $+\frac23$.
+**🔍 Does it make sense?** $x=-100$: $\dfrac{\sqrt{39900}}{-301}=-0.664$. ✓
+
+**🩺 Where students slip.** Writing $\sqrt{x^2}=x$ and getting $+\frac23$.
 
 </details>
 
@@ -969,12 +1945,29 @@ Related: [Concepts](./01-concepts.md) · [Practice Range](./03-practice.md) · [
 
 ![A13 Function from its limit](./assets/cards/a13.webp)
 
-<details><summary>📝 Text version (copy / search)</summary>
+<details><summary>📝 Question as text</summary>
 
-> ❓ **Question.** *(Numerical)* $f$ is a polynomial of degree $4$ with $\displaystyle\lim_{x\to 0}\dfrac{f(x)}{x^2}=3$, and $f$ has extreme values at $x=1$ and $x=2$, so $f'(1)=f'(2)=0$. Find $f(x)$.
+*(Numerical)* $f$ is a polynomial of degree $4$ with $\displaystyle\lim_{x\to 0}\dfrac{f(x)}{x^2}=3$, and $f$ has extreme values at $x=1$ and $x=2$, so $f'(1)=f'(2)=0$. Find $f(x)$.
 
-> [!TIP]
-> 🧭 **Think first.** A finite limit forces $f(x)$ to start with $3x^2$.
+</details>
+
+<details><summary>🧭 <b>One hint</b> (build the strategy yourself)</summary>
+
+![A13 hint](./assets/cards/a13-think.webp)
+
+What does the finite limit tell about the constant and the linear part of $f$?
+
+📖 **Not clear yet? Read:** [Lesson 14: Endless sums, and which tool?](./00-learn.md#l14)
+
+</details>
+
+<details><summary>✅ <b>Solution</b> (try it first)</summary>
+
+![A13 solution](./assets/cards/a13-solution.webp)
+
+> **Compare with your strategy.** $f=3x^2+px^3+qx^4$, then two equations from $f'$.
+
+> **Key idea.** A finite limit forces $f(x)$ to start with $3x^2$.
 
 **Step 1.** $f=3x^2+px^3+qx^4$, $f'=6x+3px^2+4qx^3$.
 
@@ -984,8 +1977,9 @@ Related: [Concepts](./01-concepts.md) · [Practice Range](./03-practice.md) · [
 
 **✅ Answer.** $3x^2-3x^3+\dfrac34x^4$
 
-> [!WARNING]
-> **Trap.** Leaving a constant or a linear part in $f$.
+**🔍 Does it make sense?** $f'=6x-9x^2+3x^3=3x(x-1)(x-2)$. ✓
+
+**🩺 Where students slip.** Leaving a constant or a linear part in $f$.
 
 </details>
 
@@ -996,12 +1990,29 @@ Related: [Concepts](./01-concepts.md) · [Practice Range](./03-practice.md) · [
 
 ![A14 Squeeze with the greatest integer](./assets/cards/a14.webp)
 
-<details><summary>📝 Text version (copy / search)</summary>
+<details><summary>📝 Question as text</summary>
 
-> ❓ **Question.** *(Numerical)* Find $\displaystyle\lim_{x\to 0}\thickspace x\left[\dfrac1x\right]$ and $\displaystyle\lim_{n\to\infty}\dfrac{[x]+[2x]+\dots+[nx]}{n^2}$.
+*(Numerical)* Find $\displaystyle\lim_{x\to 0}\thickspace x\left[\dfrac1x\right]$ and $\displaystyle\lim_{n\to\infty}\dfrac{[x]+[2x]+\dots+[nx]}{n^2}$.
 
-> [!TIP]
-> 🧭 **Think first.** $u-1<[u]\le u$.
+</details>
+
+<details><summary>🧭 <b>One hint</b> (build the strategy yourself)</summary>
+
+![A14 hint](./assets/cards/a14-think.webp)
+
+Between which two simple numbers does $[u]$ lie?
+
+📖 **Not clear yet? Read:** [Lesson 7: Caught in the middle](./00-learn.md#l7)
+
+</details>
+
+<details><summary>✅ <b>Solution</b> (try it first)</summary>
+
+![A14 solution](./assets/cards/a14-solution.webp)
+
+> **Compare with your strategy.** Write the bounds, multiply or add, take both limits.
+
+> **Key idea.** $u-1<[u]\le u$.
 
 **Step 1.** $x>0$: $1-x<x\left[\dfrac1x\right]\le1$; for $x<0$ the signs turn round, the limit is the same.
 
@@ -1009,8 +2020,9 @@ Related: [Concepts](./01-concepts.md) · [Practice Range](./03-practice.md) · [
 
 **✅ Answer.** $1$; $\dfrac x2$
 
-> [!WARNING]
-> **Trap.** Replacing $[u]$ by $u$ without a reason.
+**🔍 Does it make sense?** $x=0.3$: $0.3\cdot3=0.9$. $x=1$: $\dfrac{n(n+1)}{2n^2}\to\dfrac12$. ✓
+
+**🩺 Where students slip.** Replacing $[u]$ by $u$ without a reason.
 
 </details>
 
@@ -1021,12 +2033,29 @@ Related: [Concepts](./01-concepts.md) · [Practice Range](./03-practice.md) · [
 
 ![A15 Speed at one moment](./assets/cards/a15.webp)
 
-<details><summary>📝 Text version (copy / search)</summary>
+<details><summary>📝 Question as text</summary>
 
-> ❓ **Question.** *(Numerical)* A stone falls $s=4.9t^2$ metres. Find the mean speed between $t=2$ and $t=2+h$, and the speed at $t=2$. At which $t$ is the speed equal to the mean speed of the first $4$ seconds?
+*(Numerical)* A stone falls $s=4.9t^2$ metres. Find the mean speed between $t=2$ and $t=2+h$, and the speed at $t=2$. At which $t$ is the speed equal to the mean speed of the first $4$ seconds?
 
-> [!TIP]
-> 🧭 **Think first.** Mean speed = difference quotient, speed at a moment = its limit.
+</details>
+
+<details><summary>🧭 <b>One hint</b> (build the strategy yourself)</summary>
+
+![A15 hint](./assets/cards/a15-think.webp)
+
+What is the difference between the mean speed of a time span and the speed at one moment?
+
+📖 **Not clear yet? Read:** [Lesson 10: Reading the slope: tangent, speed, summit](./00-learn.md#l10)
+
+</details>
+
+<details><summary>✅ <b>Solution</b> (try it first)</summary>
+
+![A15 solution](./assets/cards/a15-solution.webp)
+
+> **Compare with your strategy.** Difference quotient, $h\to0$; then compare with $\dfrac{s(4)}4$.
+
+> **Key idea.** Mean speed = difference quotient, speed at a moment = its limit.
 
 **Step 1.** $\dfrac{4.9((2+h)^2-4)}h=19.6+4.9h$.
 
@@ -1034,8 +2063,9 @@ Related: [Concepts](./01-concepts.md) · [Practice Range](./03-practice.md) · [
 
 **✅ Answer.** $19.6+4.9h$; $19.6$ m/s; $t=2$ s
 
-> [!WARNING]
-> **Trap.** Taking $\dfrac st$ as the speed at the moment $t$.
+**🔍 Does it make sense?** $9.8\cdot2=19.6$. ✓
+
+**🩺 Where students slip.** Taking $\dfrac st$ as the speed at the moment $t$.
 
 </details>
 
