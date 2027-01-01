@@ -4,11 +4,13 @@
 > **Prerequisites:** [Laws of Motion](../03-laws-of-motion/01-concepts.md) (momentum), [Work, Energy & Power](../04-work-energy-power/01-concepts.md)
 > **JEE weightage:** Medium. One question almost every year in Main. In Advanced it usually comes mixed with Thermodynamics.
 
-> 🌱 **New to this chapter? Start with [Learn It Step by Step](./00-learn.md).** This page is for revision.
+> 🌱 **New to this chapter? Start with [Learn It Step by Step](./00-learn.md).** This page is the bridge from learning to solving: open **🧭 Use it** in every section.
 
 > 🖨️ **Print it in colour:** [concepts.pdf](./assets/concepts.pdf)
 
 ## 📑 Index
+
+**Stuck on a question? Start here:** [🧭 Which idea do I need?](#which-idea)
 
 1. [Molecules and moles](#1-moles)
 2. [The gas laws](#2-gas-laws)
@@ -34,6 +36,32 @@ Related: [Solved Numericals](./02-solved-numericals.md) · [Practice Range](./03
 ## 🗺️ Concept map
 
 ![Kinetic Theory of Gases concept map](./assets/cards/c0.webp)
+
+---
+
+<a id="which-idea"></a>
+## 🧭 Which idea do I need?
+
+![Which idea do I need?](./assets/cards/which-idea.webp)
+
+<details><summary>📝 Text version (with links)</summary>
+
+| The question says | Think of | Section |
+|---|---|---|
+| "how many molecules", grams | $n=\frac mM$, $N=nN_A$ | [1](#1-moles) |
+| $p$, $V$, $T$ before and after | $\frac{PV}{nT}$ stays the same | [2](#2-gas-laws) |
+| pressure and density given, speed asked | $P=\frac13\rho v_{rms}^2$ | [3](#3-pressure) |
+| "kinetic energy of a molecule" | $\frac32k_BT$, the same for every gas | [4](#4-temperature) |
+| "rms speed", "average speed" | $\sqrt{\frac{3RT}M}$; kelvin and kg | [5](#5-speeds) |
+| "degrees of freedom" | atoms, straight or bent, vibration | [6](#6-equipartition) |
+| "internal energy", "heat given" | $\frac f2nRT$; $C_V$, $C_P$ | [7](#7-specific-heats) |
+| "mixture", $\gamma$ of a mixture | mean $C_V$ over the moles | [8](#8-mixtures) |
+| a graph number–speed | area = number of molecules | [9](#9-maxwell) |
+| "mean free path", "collision frequency" | how crowded? $\lambda=\frac{1}{\sqrt2\pi d^2n}$ | [10](#10-mean-free-path) |
+| piston, joined vessels, open bottle | what is equal, what is constant? | [11](#11-vessels) |
+| "tiny hole", "leaks" | rate $\propto\frac{P}{\sqrt{MT}}$ | [12](#12-real-gases) |
+
+</details>
 
 ---
 
@@ -63,6 +91,34 @@ $$R = N_Ak_B = 8.31\ \mathrm{J/(mol\thinspace K)} \qquad k_B = 1.38\times10^{-23
 > **Avogadro's law:** equal volumes of gases at the same pressure and temperature hold equal numbers of molecules. One mole fills $22.4$ L at $273$ K and $1$ atm.
 
 </details>
+
+<details><summary>🧭 <b>Use it:</b> when, when not, small example, 30-second question</summary>
+
+![1. How to use it](./assets/cards/c1-use.webp)
+
+**When do I use it?**
+
+- Grams, moles and numbers of molecules are mixed.
+
+**When does it fail?** $22.4$ litres per mole only at $0\ °$C and $1$ atm.
+
+**Do not mix it up with.** $N$ counts molecules, $n$ counts moles.
+
+**Small example.** $36$ g of water ($M=18$). Molecules?
+
+$2$ mol, $1.2\times10^{24}$.
+
+**30-second question.** Which has more molecules: $2$ g of hydrogen or $32$ g of oxygen?
+
+<details><summary>Answer</summary>
+
+Equal: $1$ mol each.
+
+</details>
+
+</details>
+
+📖 [Lesson 1: Counting molecules](./00-learn.md#l1) · ✏️ [B1](./02-solved-numericals.md#b1) [B2](./02-solved-numericals.md#b2) · 🎓 [JM8](./06-iit-jee.md#jm8) [JA6](./06-iit-jee.md#ja6) [JA8](./06-iit-jee.md#ja8)
 
 ---
 
@@ -97,6 +153,35 @@ $$P = \frac{\rho RT}{M} \qquad \frac NV = \frac{P}{k_BT}$$
 
 </details>
 
+<details><summary>🧭 <b>Use it:</b> when, when not, small example, 30-second question</summary>
+
+![2. How to use it](./assets/cards/c2-use.webp)
+
+**When do I use it?**
+
+- The state of a gas changes.
+- First ask: which of $P,V,n,T$ stays constant?
+
+**When does it fail?** Celsius and gauge pressure give wrong answers.
+
+**Do not mix it up with.** Closed vessel: $n$ constant. Open vessel: $P$ constant, $n$ changes.
+
+**Small example.** $2$ atm at $300$ K, closed and rigid, heated to $450$ K. Pressure?
+
+$2\cdot\dfrac{450}{300}=3$ atm.
+
+**30-second question.** $20\ °$C is heated to $40\ °$C. Does the pressure double?
+
+<details><summary>Answer</summary>
+
+No: $\dfrac{313}{293}=1.07$.
+
+</details>
+
+</details>
+
+📖 [Lesson 2: One law for all gases](./00-learn.md#l2) · ✏️ [B3](./02-solved-numericals.md#b3) [B4](./02-solved-numericals.md#b4) [M8](./02-solved-numericals.md#m8) [M11](./02-solved-numericals.md#m11) · 🎓 [JM1](./06-iit-jee.md#jm1) [JM2](./06-iit-jee.md#jm2) [JM3](./06-iit-jee.md#jm3)
+
 ---
 
 <a id="3-pressure"></a>
@@ -122,6 +207,34 @@ $$PV = \frac23E \qquad P = \frac23\times(\text{translational energy per unit vol
 > **Brownian motion:** tiny grains in a fluid jitter because molecules hit them unevenly from all sides. It made molecules believable. It is stronger for smaller grains, thinner fluids and higher temperatures.
 
 </details>
+
+<details><summary>🧭 <b>Use it:</b> when, when not, small example, 30-second question</summary>
+
+![3. How to use it](./assets/cards/c3-use.webp)
+
+**When do I use it?**
+
+- Molecules hit a wall: pressure from momentum.
+
+**When does it fail?** $P=\tfrac13\rho v^2$ needs $v_{rms}$, not the average speed.
+
+**Do not mix it up with.** Elastic bounce: change $2mv$, not $mv$.
+
+**Small example.** $\rho=1\ \mathrm{kg/m^3}$, $v_{rms}=300$ m/s. Pressure?
+
+$\tfrac13(9\times10^4)=3\times10^4$ Pa.
+
+**30-second question.** Twice as many molecules, same temperature. Pressure?
+
+<details><summary>Answer</summary>
+
+Twice: twice as many hits.
+
+</details>
+
+</details>
+
+📖 [Lesson 3: Pressure is drumming](./00-learn.md#l3) · ✏️ [B8](./02-solved-numericals.md#b8) [M15](./02-solved-numericals.md#m15) · 🎓 [JM9](./06-iit-jee.md#jm9) [JA4](./06-iit-jee.md#ja4) [JA9](./06-iit-jee.md#ja9)
 
 ---
 
@@ -154,6 +267,34 @@ $$\boxed{\overline{K}_{trans} = \tfrac12m\overline{v^2} = \tfrac32k_BT}$$
 
 </details>
 
+<details><summary>🧭 <b>Use it:</b> when, when not, small example, 30-second question</summary>
+
+![4. How to use it](./assets/cards/c4-use.webp)
+
+**When do I use it?**
+
+- "Kinetic energy per molecule", "same temperature".
+
+**When does it fail?** $\tfrac32k_BT$ is only the energy of moving from place to place, not of turning.
+
+**Do not mix it up with.** Same temperature: same **energy**, not same speed.
+
+**Small example.** Helium and argon at $300$ K: ratio of kinetic energies per molecule?
+
+$1:1$.
+
+**30-second question.** The vessel is carried in a fast train. Is the gas hotter?
+
+<details><summary>Answer</summary>
+
+No. Ordered motion is not temperature.
+
+</details>
+
+</details>
+
+📖 [Lesson 4: What temperature really is](./00-learn.md#l4) · ✏️ [B5](./02-solved-numericals.md#b5) [M7](./02-solved-numericals.md#m7) [A6](./02-solved-numericals.md#a6) · 🎓 [JM9](./06-iit-jee.md#jm9) [JA2](./06-iit-jee.md#ja2) [JA3](./06-iit-jee.md#ja3)
+
 ---
 
 <a id="5-speeds"></a>
@@ -185,6 +326,34 @@ $$v_{mp} : v_{avg} : v_{rms} = 1.41 : 1.60 : 1.73$$
 
 </details>
 
+<details><summary>🧭 <b>Use it:</b> when, when not, small example, 30-second question</summary>
+
+![5. How to use it](./assets/cards/c5-use.webp)
+
+**When do I use it?**
+
+- A speed of molecules is asked.
+
+**When does it fail?** $M$ in kg/mol, $T$ in kelvin, otherwise nonsense.
+
+**Do not mix it up with.** $v_{mp}\lt v_{avg}\lt v_{rms}$ as $1.41:1.60:1.73$.
+
+**Small example.** $T$ becomes $9$ times. $v_{rms}$?
+
+$3$ times.
+
+**30-second question.** Hydrogen and oxygen at the same $T$. Which is faster, how much?
+
+<details><summary>Answer</summary>
+
+Hydrogen, $\sqrt{16}=4$ times.
+
+</details>
+
+</details>
+
+📖 [Lesson 5: How fast?](./00-learn.md#l5) · ✏️ [B6](./02-solved-numericals.md#b6) [B7](./02-solved-numericals.md#b7) [B10](./02-solved-numericals.md#b10) [M1](./02-solved-numericals.md#m1) [M13](./02-solved-numericals.md#m13) · 🎓 [JM4](./06-iit-jee.md#jm4) [JA4](./06-iit-jee.md#ja4) [JA6](./06-iit-jee.md#ja6)
+
 ---
 
 <a id="6-equipartition"></a>
@@ -212,6 +381,34 @@ $$\boxed{\text{Each one holds } \tfrac12k_BT \text{ on average, so a molecule ho
 > $\mathrm{CO_2}$ has three atoms, but it is **straight**: $f = 5$, not $6$. Look at the shape, not at the number of atoms.
 
 </details>
+
+<details><summary>🧭 <b>Use it:</b> when, when not, small example, 30-second question</summary>
+
+![6. How to use it](./assets/cards/c6-use.webp)
+
+**When do I use it?**
+
+- Before every question about $C_V$, $\gamma$ or internal energy.
+
+**When does it fail?** At usual temperatures vibration does not count, unless the question says so.
+
+**Do not mix it up with.** One vibration counts **two**: kinetic and potential.
+
+**Small example.** $\mathrm{CO_2}$, no vibration. $f$?
+
+Straight molecule: $3+2=5$.
+
+**30-second question.** Why does a straight molecule have only two rotations?
+
+<details><summary>Answer</summary>
+
+Turning about its own axis carries practically no energy.
+
+</details>
+
+</details>
+
+📖 [Lesson 7: Degrees of freedom: where energy can hide](./00-learn.md#l7) · ✏️ [B11](./02-solved-numericals.md#b11) [A7](./02-solved-numericals.md#a7) · 🎓 [JM5](./06-iit-jee.md#jm5) [JM10](./06-iit-jee.md#jm10) [JA2](./06-iit-jee.md#ja2)
 
 ---
 
@@ -243,6 +440,34 @@ $$\boxed{U = \tfrac f2nRT = \tfrac f2PV \qquad C_V = \tfrac f2R \qquad C_P = C_V
 
 </details>
 
+<details><summary>🧭 <b>Use it:</b> when, when not, small example, 30-second question</summary>
+
+![7. How to use it](./assets/cards/c7-use.webp)
+
+**When do I use it?**
+
+- Heat, internal energy or work of a gas.
+
+**When does it fail?** $Q=nC_V\Delta T$ is only for constant volume.
+
+**Do not mix it up with.** $C_P-C_V=R$ for every ideal gas.
+
+**Small example.** $\gamma=\dfrac43$. Find $f$.
+
+$\gamma=1+\dfrac2f$, $f=6$.
+
+**30-second question.** Larger $f$: does $\gamma$ grow or fall?
+
+<details><summary>Answer</summary>
+
+It falls towards $1$.
+
+</details>
+
+</details>
+
+📖 [Lesson 8: From freedom to specific heat](./00-learn.md#l8) · ✏️ [B12](./02-solved-numericals.md#b12) [B13](./02-solved-numericals.md#b13) [B14](./02-solved-numericals.md#b14) [M14](./02-solved-numericals.md#m14) · 🎓 [JM5](./06-iit-jee.md#jm5) [JM8](./06-iit-jee.md#jm8) [JA2](./06-iit-jee.md#ja2)
+
 ---
 
 <a id="8-mixtures"></a>
@@ -272,6 +497,34 @@ $$T = \frac{n_1C_{V1}T_1+n_2C_{V2}T_2}{n_1C_{V1}+n_2C_{V2}}$$
 
 </details>
 
+<details><summary>🧭 <b>Use it:</b> when, when not, small example, 30-second question</summary>
+
+![8. How to use it](./assets/cards/c8-use.webp)
+
+**When do I use it?**
+
+- Two gases are in one vessel.
+
+**When does it fail?** Never take the mean of the $\gamma$ values.
+
+**Do not mix it up with.** Partial pressures go with **moles**, not with grams.
+
+**Small example.** $1$ mol He and $1$ mol $\mathrm{N_2}$. $C_V$ of the mixture?
+
+$\dfrac{1.5+2.5}2R=2R$.
+
+**30-second question.** And $\gamma$?
+
+<details><summary>Answer</summary>
+
+$\dfrac{3}{2}=1.5$.
+
+</details>
+
+</details>
+
+📖 [Lesson 9: Mixtures: weigh by moles](./00-learn.md#l9) · ✏️ [B15](./02-solved-numericals.md#b15) [M5](./02-solved-numericals.md#m5) [M6](./02-solved-numericals.md#m6) · 🎓 [JM3](./06-iit-jee.md#jm3) [JM10](./06-iit-jee.md#jm10) [JA1](./06-iit-jee.md#ja1)
+
 ---
 
 <a id="9-maxwell"></a>
@@ -299,6 +552,34 @@ $$\boxed{\bar v = \frac1N\int v\ dN \qquad \overline{v^2} = \frac1N\int v^2\ dN}
 > In JEE Advanced the graph is often made of straight lines. Use area $= N$ first to find the unknown height. Then integrate.
 
 </details>
+
+<details><summary>🧭 <b>Use it:</b> when, when not, small example, 30-second question</summary>
+
+![9. How to use it](./assets/cards/c9-use.webp)
+
+**When do I use it?**
+
+- A distribution of speeds is given as a graph or a formula.
+
+**When does it fail?** The top of the curve is not the average speed.
+
+**Do not mix it up with.** Hotter: the hill moves right and gets **lower**, the area stays.
+
+**Small example.** Speeds evenly spread from $0$ to $v_0$. Average?
+
+$\dfrac{v_0}2$.
+
+**30-second question.** And the rms speed there: larger or smaller than $\dfrac{v_0}2$?
+
+<details><summary>Answer</summary>
+
+Larger: $\dfrac{v_0}{\sqrt3}$.
+
+</details>
+
+</details>
+
+📖 [Lesson 6: Not all are equal: the speed hill](./00-learn.md#l6) · ✏️ [B9](./02-solved-numericals.md#b9) [A3](./02-solved-numericals.md#a3) · 🎓 [JA9](./06-iit-jee.md#ja9)
 
 ---
 
@@ -330,6 +611,34 @@ In ordinary air $\lambda\approx10^{-7}$ m. This is a few hundred diameters, and 
 > This is why a smell crosses a room slowly although molecules move at $500$ m/s. Each molecule makes a zig-zag path.
 
 </details>
+
+<details><summary>🧭 <b>Use it:</b> when, when not, small example, 30-second question</summary>
+
+![10. How to use it](./assets/cards/c10-use.webp)
+
+**When do I use it?**
+
+- "How far between two hits", "how often".
+
+**When does it fail?** $\lambda\propto T$ only at constant pressure.
+
+**Do not mix it up with.** $d$ is the **diameter**.
+
+**Small example.** Volume three times, same gas. $\lambda$?
+
+Three times.
+
+**30-second question.** Closed vessel is heated. Does $\lambda$ change?
+
+<details><summary>Answer</summary>
+
+No. The gas is as crowded as before.
+
+</details>
+
+</details>
+
+📖 [Lesson 10: The mean free path](./00-learn.md#l10) · ✏️ [M9](./02-solved-numericals.md#m9) [M10](./02-solved-numericals.md#m10) [A9](./02-solved-numericals.md#a9) [A12](./02-solved-numericals.md#a12) · 🎓 [JM1](./06-iit-jee.md#jm1)
 
 ---
 
@@ -363,6 +672,34 @@ The left side is before, the right side is after. It says only that moles are co
 
 </details>
 
+<details><summary>🧭 <b>Use it:</b> when, when not, small example, 30-second question</summary>
+
+![11. How to use it](./assets/cards/c11-use.webp)
+
+**When do I use it?**
+
+- Two parts of a gas are connected or separated by a piston.
+
+**When does it fail?** Joined vessels do not get the mean pressure, unless volumes and temperatures are equal.
+
+**Do not mix it up with.** Free piston: equal **pressure**. Fixed wall that lets heat through: equal **temperature**.
+
+**Small example.** $1$ L at $5$ atm joined with $4$ L empty, same $T$. Pressure?
+
+$5(1)=P(5)$, $P=1$ atm.
+
+**30-second question.** Open bottle, $T$ doubled. How much gas is left?
+
+<details><summary>Answer</summary>
+
+Half.
+
+</details>
+
+</details>
+
+📖 [Lesson 11: Pistons and joined vessels](./00-learn.md#l11) · ✏️ [M2](./02-solved-numericals.md#m2) [M3](./02-solved-numericals.md#m3) [M4](./02-solved-numericals.md#m4) [A1](./02-solved-numericals.md#a1) [A2](./02-solved-numericals.md#a2) · 🎓 [JA5](./06-iit-jee.md#ja5) [JA7](./06-iit-jee.md#ja7) [JA8](./06-iit-jee.md#ja8)
+
 ---
 
 <a id="12-real-gases"></a>
@@ -395,6 +732,34 @@ $$\left(P+\frac{an^2}{V^2}\right)(V-nb) = nRT \quad\text{(van der Waals)}$$
 > A gas of large $a$ (such as $\mathrm{NH_3}$) is easy to make liquid. Helium has a tiny $a$ and is the hardest.
 
 </details>
+
+<details><summary>🧭 <b>Use it:</b> when, when not, small example, 30-second question</summary>
+
+![12. How to use it](./assets/cards/c12-use.webp)
+
+**When do I use it?**
+
+- Gas leaks through a very small hole.
+
+**When does it fail?** For a wide opening the pressures become equal instead.
+
+**Do not mix it up with.** By **number** the light gas wins, by **mass** it may lose.
+
+**Small example.** He and $\mathrm{CH_4}$ ($M=16$), equal pressure. Ratio of leak rates?
+
+$\sqrt{\dfrac{16}4}=2:1$.
+
+**30-second question.** What does a real gas need to behave like an ideal one?
+
+<details><summary>Answer</summary>
+
+Low pressure and high temperature.
+
+</details>
+
+</details>
+
+📖 [Lesson 12: Leaks, heights, and hidden processes](./00-learn.md#l12) · ✏️ [A5](./02-solved-numericals.md#a5) [A11](./02-solved-numericals.md#a11) [A14](./02-solved-numericals.md#a14) [A15](./02-solved-numericals.md#a15) · 🎓 [JM6](./06-iit-jee.md#jm6) [JM8](./06-iit-jee.md#jm8)
 
 ---
 

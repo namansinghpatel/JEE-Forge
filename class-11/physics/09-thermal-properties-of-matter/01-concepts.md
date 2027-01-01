@@ -4,11 +4,13 @@
 > **Prerequisites:** density and pressure (Chapter 8), heat stress (Chapter 7), ratios
 > **JEE weightage:** High: one or two questions in JEE Main (mixing with ice, conduction, radiation); radiation is a favourite in Advanced.
 
-> 🌱 **New to this chapter? Start with [Learn It Step by Step](./00-learn.md).** This page is for revision.
+> 🌱 **New to this chapter? Start with [Learn It Step by Step](./00-learn.md).** This page is the bridge from learning to solving: open **🧭 Use it** in every section.
 
 > 🖨️ **Print it in colour:** [concepts.pdf](./assets/concepts.pdf)
 
 ## 📑 Index
+
+**Stuck on a question? Start here:** [🧭 Which idea do I need?](#which-idea)
 
 1. [Temperature and heat](#1-temperature-and-heat)
 2. [Expansion of solids](#2-expansion-of-solids)
@@ -40,6 +42,34 @@ Related: [Solved Numericals](./02-solved-numericals.md) · [Practice Range](./03
 
 ---
 
+<a id="which-idea"></a>
+## 🧭 Which idea do I need?
+
+![Which idea do I need?](./assets/cards/which-idea.webp)
+
+<details><summary>📝 Text version (with links)</summary>
+
+| The question says | Think of | Section |
+|---|---|---|
+| "convert", faulty thermometer | equal parts of both scales | [1](#1-temperature-and-heat) |
+| rail, hole, tape, clock | $\Delta L=\alpha L\Delta T$; holes grow too | [2](#2-expansion-of-solids) |
+| "flows over", flask full of liquid | $\gamma_{liquid}-3\alpha$ | [3](#3-expansion-of-liquids) |
+| "warms from ... to", kettle, bullet | $Q=mc\Delta T$, $Pt=Q$ | [4](#4-heat-and-temperature) |
+| "melts", "evaporates", "steam" | $mL$, temperature stays | [5](#5-melting-and-boiling) |
+| "is put into", "final temperature" | lost = gained; first test if all melts | [6](#6-mixing) |
+| rod or wall between two temperatures | thermal resistance, like a circuit | [7](#7-conduction) |
+| $T$ in kelvin and "radiates" | $\sigma AT^4$ | [9](#9-radiation) |
+| "wavelength of the maximum", colour | $\lambda_mT=b$ | [10](#10-colour-and-temperature) |
+| "cools from ... to ... in ... minutes" | the **excess** falls by a fixed factor | [11](#11-cooling) |
+| hollow ball, pipe, tapered rod | add thin layers | [12](#12-conduction-when-the-area-cha) |
+| ice grows on a pond | $t\propto x^2$ | [13](#13-ice-on-a-pond) |
+| planet, sheet between plates | power in = power out | [14](#14-heat-balance-with-radiation) |
+| "which one cools faster" | power **and** $mc$ | [15](#15-how-fast-does-a-body-cool) |
+
+</details>
+
+---
+
 <a id="1-temperature-and-heat"></a>
 ## 1. Temperature and heat
 
@@ -61,6 +91,34 @@ $$\frac{\text{reading}-\text{ice point}}{\text{steam point}-\text{ice point}}\te
 > A body has no "heat inside". It has internal energy.
 
 </details>
+
+<details><summary>🧭 <b>Use it:</b> when, when not, small example, 30-second question</summary>
+
+![1. How to use it](./assets/cards/c1-use.webp)
+
+**When do I use it?**
+
+- Two scales are compared, or Celsius and kelvin are mixed.
+
+**When does it fail?** $T$ in $\sigma T^4$ must be kelvin.
+
+**Do not mix it up with.** A **difference** is the same in K and in $°$C. The values are not.
+
+**Small example.** $20\ °$C in kelvin and in $°$F?
+
+$293$ K. $\dfrac95(20)+32=68\ °$F.
+
+**30-second question.** A difference of $10\ °$C: how many kelvin, how many $°$F?
+
+<details><summary>Answer</summary>
+
+$10$ K and $18\ °$F.
+
+</details>
+
+</details>
+
+📖 [Lesson 1: Temperature is not heat](./00-learn.md#l1) · ✏️ [B1](./02-solved-numericals.md#b1) [B2](./02-solved-numericals.md#b2)
 
 ---
 
@@ -84,6 +142,34 @@ $\alpha$ of metals: about $10^{-5}$ per K. Steel $1.2\times10^{-5}$.
 
 </details>
 
+<details><summary>🧭 <b>Use it:</b> when, when not, small example, 30-second question</summary>
+
+![2. How to use it](./assets/cards/c2-use.webp)
+
+**When do I use it?**
+
+- Something solid gets warmer: length, area, hole, volume.
+
+**When does it fail?** If the body is held fast, it gets stress instead (chapter Solids).
+
+**Do not mix it up with.** Length $\alpha$, area $2\alpha$, volume $3\alpha$.
+
+**Small example.** $5$ m steel, $+20$ K. Longer by?
+
+$1.2\times10^{-5}(5)(20)=1.2$ mm.
+
+**30-second question.** A ring is too tight for a rod. Heat the ring or cool it?
+
+<details><summary>Answer</summary>
+
+Heat it: the hole grows.
+
+</details>
+
+</details>
+
+📖 [Lesson 2: Hot bodies grow](./00-learn.md#l2) · ✏️ [B3](./02-solved-numericals.md#b3) [B4](./02-solved-numericals.md#b4) [B5](./02-solved-numericals.md#b5) [M1](./02-solved-numericals.md#m1) [M2](./02-solved-numericals.md#m2) [M4](./02-solved-numericals.md#m4) · 🎓 [JM2](./06-iit-jee.md#jm2)
+
 ---
 
 <a id="3-expansion-of-liquids"></a>
@@ -103,6 +189,34 @@ Density: $\rho_t=\dfrac{\rho_0}{1+\gamma\Delta T}$.
 It is densest at $4\ ^\circ\text{C}$. So lakes freeze from the top, and the fish survive below.
 
 </details>
+
+<details><summary>🧭 <b>Use it:</b> when, when not, small example, 30-second question</summary>
+
+![3. How to use it](./assets/cards/c3-use.webp)
+
+**When do I use it?**
+
+- A liquid **in a vessel** is warmed.
+
+**When does it fail?** Water from $0$ to $4\ °$C gets smaller, not larger.
+
+**Do not mix it up with.** Overflow shows only the **difference** between liquid and vessel.
+
+**Small example.** $\gamma=5\times10^{-4}$, $\alpha=10^{-5}$, $V=100\ \mathrm{cm^3}$, $+20$ K. Overflow?
+
+$(5-0.3)\times10^{-4}(100)(20)=0.94\ \mathrm{cm^3}$.
+
+**30-second question.** Why does a pond freeze from above?
+
+<details><summary>Answer</summary>
+
+Water of $4\ °$C is densest and sinks. The colder water stays on top.
+
+</details>
+
+</details>
+
+📖 [Lesson 3: Liquids, and the strange water](./00-learn.md#l3) · ✏️ [M3](./02-solved-numericals.md#m3) [A7](./02-solved-numericals.md#a7) · 🎓 [JM7](./06-iit-jee.md#jm7)
 
 ---
 
@@ -131,6 +245,34 @@ $1$ cal $=4.2$ J. Water: $1$ cal per gram and degree.
 
 </details>
 
+<details><summary>🧭 <b>Use it:</b> when, when not, small example, 30-second question</summary>
+
+![4. How to use it](./assets/cards/c4-use.webp)
+
+**When do I use it?**
+
+- The temperature changes and nothing melts or boils.
+
+**When does it fail?** If $c$ changes with $T$, integrate.
+
+**Do not mix it up with.** Same heat does not mean same warming. A large $c$ warms slowly.
+
+**Small example.** $1$ kg water gets $8400$ J. Warmer by?
+
+$\dfrac{8400}{4200}=2$ K.
+
+**30-second question.** Iron and water, equal mass, equal heat. Which gets hotter?
+
+<details><summary>Answer</summary>
+
+Iron, $c$ is about ten times smaller.
+
+</details>
+
+</details>
+
+📖 [Lesson 4: How much heat for one degree?](./00-learn.md#l4) · ✏️ [B6](./02-solved-numericals.md#b6) [B15](./02-solved-numericals.md#b15) [M8](./02-solved-numericals.md#m8) [M9](./02-solved-numericals.md#m9) · 🎓 [JM1](./06-iit-jee.md#jm1) [JA1](./06-iit-jee.md#ja1)
+
 ---
 
 <a id="5-melting-and-boiling"></a>
@@ -150,6 +292,34 @@ $$\boxed{Q=mL}$$
 > More outer pressure: water boils later (pressure cooker). Ice under pressure melts a little **below** $0\ ^\circ\text{C}$.
 
 </details>
+
+<details><summary>🧭 <b>Use it:</b> when, when not, small example, 30-second question</summary>
+
+![5. How to use it](./assets/cards/c5-use.webp)
+
+**When do I use it?**
+
+- Clue words: "melts", "freezes", "evaporates", "condenses".
+
+**When does it fail?** During this the temperature does **not** change.
+
+**Do not mix it up with.** Ice of $-10\ °$C: first warm it ($mc\Delta T$), then melt it ($mL$).
+
+**Small example.** Heat to melt $2$ kg ice of $0\ °$C?
+
+$2(3.36\times10^5)=6.72\times10^5$ J.
+
+**30-second question.** Why does steam burn worse than boiling water?
+
+<details><summary>Answer</summary>
+
+It first gives off $L_v$, much more than the cooling water.
+
+</details>
+
+</details>
+
+📖 [Lesson 5: Melting and boiling: heat without getting warmer](./00-learn.md#l5) · ✏️ [B7](./02-solved-numericals.md#b7) [M7](./02-solved-numericals.md#m7) [M8](./02-solved-numericals.md#m8) · 🎓 [JM6](./06-iit-jee.md#jm6) [JM8](./06-iit-jee.md#jm8) [JA3](./06-iit-jee.md#ja3)
 
 ---
 
@@ -172,6 +342,34 @@ $$\boxed{\text{heat given}=\text{heat taken}}$$
 > Do not write one equation for $T$ before you know that everything melts.
 
 </details>
+
+<details><summary>🧭 <b>Use it:</b> when, when not, small example, 30-second question</summary>
+
+![6. How to use it](./assets/cards/c6-use.webp)
+
+**When do I use it?**
+
+- Hot and cold things come together, no loss to outside.
+
+**When does it fail?** Do not start with an equation for $T$ when ice is involved. First test if it all melts.
+
+**Do not mix it up with.** The mean temperature is right only for equal $mc$.
+
+**Small example.** $2$ kg at $60\ °$C and $1$ kg at $30\ °$C, both water. End?
+
+$\dfrac{2(60)+1(30)}3=50\ °$C.
+
+**30-second question.** Your result is $-5\ °$C with water left over. What is wrong?
+
+<details><summary>Answer</summary>
+
+Not all the ice melts. The end is $0\ °$C.
+
+</details>
+
+</details>
+
+📖 [Lesson 6: Mixing: what one loses the other gains](./00-learn.md#l6) · ✏️ [B8](./02-solved-numericals.md#b8) [B9](./02-solved-numericals.md#b9) [M5](./02-solved-numericals.md#m5) [M6](./02-solved-numericals.md#m6) · 🎓 [JM6](./06-iit-jee.md#jm6) [JM9](./06-iit-jee.md#jm9) [JA9](./06-iit-jee.md#ja9)
 
 ---
 
@@ -200,6 +398,35 @@ Exactly like current, voltage and resistance.
 
 </details>
 
+<details><summary>🧭 <b>Use it:</b> when, when not, small example, 30-second question</summary>
+
+![7. How to use it](./assets/cards/c7-use.webp)
+
+**When do I use it?**
+
+- Heat flows steadily through rods or layers.
+- Draw it as a circuit: $R=\dfrac L{KA}$, $H=\dfrac{\Delta T}R$.
+
+**When does it fail?** Only when the temperatures no longer change with time.
+
+**Do not mix it up with.** Good conductor: **small** drop of temperature.
+
+**Small example.** Layers $1$ and $4$ K/W, $50$ K. Heat flow?
+
+$\dfrac{50}5=10$ W.
+
+**30-second question.** Where is the larger drop?
+
+<details><summary>Answer</summary>
+
+At $4$ K/W: $40$ K.
+
+</details>
+
+</details>
+
+📖 [Lesson 7: Heat walks through a rod](./00-learn.md#l7), [Lesson 8: Walls in a row and side by side](./00-learn.md#l8) · ✏️ [B10](./02-solved-numericals.md#b10) [B11](./02-solved-numericals.md#b11) [M10](./02-solved-numericals.md#m10) [M11](./02-solved-numericals.md#m11) [M12](./02-solved-numericals.md#m12) · 🎓 [JM3](./06-iit-jee.md#jm3) [JM8](./06-iit-jee.md#jm8) [JA2](./06-iit-jee.md#ja2)
+
 ---
 
 <a id="8-convection"></a>
@@ -220,6 +447,34 @@ $$H=hA(T_{\text{wall}}-T_{\text{air}})$$
 > Wool and foam keep warm because air cannot move in them. Still air conducts very badly.
 
 </details>
+
+<details><summary>🧭 <b>Use it:</b> when, when not, small example, 30-second question</summary>
+
+![8. How to use it](./assets/cards/c8-use.webp)
+
+**When do I use it?**
+
+- A liquid or a gas moves and takes its heat along.
+
+**When does it fail?** There is no convection in solids or in empty space.
+
+**Do not mix it up with.** **Conduction:** heat walks, matter stays. **Convection:** matter moves.
+
+**Small example.** Why is the heater near the floor?
+
+Warm air rises, cool air flows to the heater.
+
+**30-second question.** Wind from the sea by day or by night?
+
+<details><summary>Answer</summary>
+
+By day: the land is warmer, its air rises.
+
+</details>
+
+</details>
+
+📖 [Lesson 7: Heat walks through a rod](./00-learn.md#l7) · ✏️ [A8](./02-solved-numericals.md#a8) · 🎓 [JM3](./06-iit-jee.md#jm3) [JM8](./06-iit-jee.md#jm8)
 
 ---
 
@@ -246,6 +501,34 @@ $$P_{net}=e\sigma A(T^4-T_0^4)$$
 
 </details>
 
+<details><summary>🧭 <b>Use it:</b> when, when not, small example, 30-second question</summary>
+
+![9. How to use it](./assets/cards/c9-use.webp)
+
+**When do I use it?**
+
+- Clue words: "black body", "radiates", "in space".
+
+**When does it fail?** With $°$C the law gives nonsense.
+
+**Do not mix it up with.** A body also **receives** radiation: net power $\sigma A(T^4-T_0^4)$.
+
+**Small example.** $T$ three times as large. Power?
+
+$3^4=81$ times.
+
+**30-second question.** Good absorber: good or bad radiator?
+
+<details><summary>Answer</summary>
+
+Good. Black things cool faster by radiation.
+
+</details>
+
+</details>
+
+📖 [Lesson 10: Heat without any matter](./00-learn.md#l10) · ✏️ [B12](./02-solved-numericals.md#b12) [B14](./02-solved-numericals.md#b14) [M14](./02-solved-numericals.md#m14) [A5](./02-solved-numericals.md#a5) · 🎓 [JM4](./06-iit-jee.md#jm4) [JA4](./06-iit-jee.md#ja4) [JA5](./06-iit-jee.md#ja5)
+
 ---
 
 <a id="10-colour-and-temperature"></a>
@@ -265,6 +548,34 @@ $$\boxed{\lambda_mT=b=2.9\times10^{-3}\text{ m K}}$$
 > $\lambda_m$ halved: $T$ doubled, power $16$ times.
 
 </details>
+
+<details><summary>🧭 <b>Use it:</b> when, when not, small example, 30-second question</summary>
+
+![10. How to use it](./assets/cards/c10-use.webp)
+
+**When do I use it?**
+
+- A wavelength or a colour tells the temperature.
+
+**When does it fail?** It is the wavelength of the **strongest** radiation, not the only one.
+
+**Do not mix it up with.** Hotter means **shorter** wavelength: blue is hotter than red.
+
+**Small example.** $T=2900$ K. $\lambda_m$?
+
+$\dfrac{2.9\times10^{-3}}{2900}=10^{-6}$ m.
+
+**30-second question.** $\lambda_m$ falls to half. Power per area?
+
+<details><summary>Answer</summary>
+
+$T$ doubles, so $16$ times.
+
+</details>
+
+</details>
+
+📖 [Lesson 11: The colour of hot things](./00-learn.md#l11) · ✏️ [B13](./02-solved-numericals.md#b13) [M15](./02-solved-numericals.md#m15) · 🎓 [JA4](./06-iit-jee.md#ja4)
 
 ---
 
@@ -287,6 +598,34 @@ $$\frac{T_1-T_2}t=k\left(\frac{T_1+T_2}2-T_0\right)$$
 > $80\to50\ ^\circ\text{C}$ in a room of $20\ ^\circ\text{C}$: excess $60\to30$. The next equal time: $30\to15$.
 
 </details>
+
+<details><summary>🧭 <b>Use it:</b> when, when not, small example, 30-second question</summary>
+
+![11. How to use it](./assets/cards/c11-use.webp)
+
+**When do I use it?**
+
+- A body only a little warmer than the room cools.
+
+**When does it fail?** Not for large differences. Then use $T^4$.
+
+**Do not mix it up with.** The **excess** falls by the same factor, not by the same number of degrees.
+
+**Small example.** Excess $80$ K, after $5$ min $40$ K. After $15$ min?
+
+$80\to40\to20\to10$ K.
+
+**30-second question.** Tea for later: milk now or later, if it should stay hot?
+
+<details><summary>Answer</summary>
+
+Now. A smaller excess loses less heat.
+
+</details>
+
+</details>
+
+📖 [Lesson 12: Cooling: fast first, slow later](./00-learn.md#l12) · ✏️ [M13](./02-solved-numericals.md#m13) [A6](./02-solved-numericals.md#a6) · 🎓 [JM5](./06-iit-jee.md#jm5) [JA6](./06-iit-jee.md#ja6) [JA7](./06-iit-jee.md#ja7)
 
 ---
 
@@ -311,6 +650,34 @@ Add thin layers: $R=\displaystyle\int\dfrac{dx}{KA(x)}$.
 
 </details>
 
+<details><summary>🧭 <b>Use it:</b> when, when not, small example, 30-second question</summary>
+
+![12. How to use it](./assets/cards/c12-use.webp)
+
+**When do I use it?**
+
+- The area is different at each place.
+
+**When does it fail?** $\dfrac{KA\Delta T}L$ with a mean area is wrong.
+
+**Do not mix it up with.** Ball: $\dfrac{r_2-r_1}{4\pi Kr_1r_2}$. Pipe: $\dfrac{\ln(r_2/r_1)}{2\pi KL}$.
+
+**Small example.** Which thickness of insulation gives the pipe double the resistance?
+
+$\ln$ doubles: $\dfrac{r_2}{r_1}$ must be squared.
+
+**30-second question.** What is the same in every layer?
+
+<details><summary>Answer</summary>
+
+The heat flow $H$.
+
+</details>
+
+</details>
+
+📖 [Lesson 9: When the area changes, and ice on a pond](./00-learn.md#l9) · ✏️ [A2](./02-solved-numericals.md#a2) [A3](./02-solved-numericals.md#a3) [A4](./02-solved-numericals.md#a4) · 🎓 [JM10](./06-iit-jee.md#jm10)
+
 ---
 
 <a id="13-ice-on-a-pond"></a>
@@ -333,6 +700,34 @@ Times for equal steps of thickness go like $1:3:5$.
 > The ice protects the water. That is why deep lakes never freeze to the bottom.
 
 </details>
+
+<details><summary>🧭 <b>Use it:</b> when, when not, small example, 30-second question</summary>
+
+![13. How to use it](./assets/cards/c13-use.webp)
+
+**When do I use it?**
+
+- Ice, or another layer, grows and its own thickness slows the growth.
+
+**When does it fail?** The thickness does not grow evenly.
+
+**Do not mix it up with.** $t$ for the **next** centimetre is longer than for the last one.
+
+**Small example.** $5$ cm in $3$ h. $15$ cm?
+
+$3^2(3)=27$ h.
+
+**30-second question.** Which heat flows through the ice?
+
+<details><summary>Answer</summary>
+
+The heat set free by freezing water.
+
+</details>
+
+</details>
+
+📖 [Lesson 9: When the area changes, and ice on a pond](./00-learn.md#l9) · ✏️ [A1](./02-solved-numericals.md#a1) · 🎓 [JM10](./06-iit-jee.md#jm10)
 
 ---
 
@@ -357,6 +752,34 @@ The size of the planet cancels.
 
 </details>
 
+<details><summary>🧭 <b>Use it:</b> when, when not, small example, 30-second question</summary>
+
+![14. How to use it](./assets/cards/c14-use.webp)
+
+**When do I use it?**
+
+- A temperature stays constant although radiation comes in.
+
+**When does it fail?** Only after a long time, when it is steady.
+
+**Do not mix it up with.** Catching area $\pi R^2$, radiating area $4\pi R^2$.
+
+**Small example.** A black sheet with power $S$ on one side. It radiates from both. $T$?
+
+$S=2\sigma T^4$.
+
+**30-second question.** The planet is twice as far away. Absorbed power?
+
+<details><summary>Answer</summary>
+
+A quarter, so $T$ is $\dfrac1{\sqrt2}$ times.
+
+</details>
+
+</details>
+
+📖 [Lesson 13: Balance: why the Earth has 15 °C](./00-learn.md#l13) · ✏️ [A10](./02-solved-numericals.md#a10) [A11](./02-solved-numericals.md#a11) [A15](./02-solved-numericals.md#a15) · 🎓 [JA6](./06-iit-jee.md#ja6) [JA10](./06-iit-jee.md#ja10)
+
 ---
 
 <a id="15-how-fast-does-a-body-cool"></a>
@@ -376,6 +799,34 @@ $$mc\frac{dT}{dt}=-e\sigma A(T^4-T_0^4)$$
 > Lost **power** depends on the surface. Fall of **temperature** depends also on $mc$.
 
 </details>
+
+<details><summary>🧭 <b>Use it:</b> when, when not, small example, 30-second question</summary>
+
+![15. How to use it](./assets/cards/c15-use.webp)
+
+**When do I use it?**
+
+- "Which one cools faster", two bodies of different size or mass.
+
+**When does it fail?** The one with more power does not always cool faster.
+
+**Do not mix it up with.** Lost **power**: surface. Fall of **temperature**: also $mc$.
+
+**Small example.** Two solid balls, radii $1:2$, same $T$. Which one cools faster?
+
+$\dfrac{\text{surface}}{\text{volume}}\propto\dfrac1r$: the small one, twice as fast.
+
+**30-second question.** Same outside, one is hollow. Which one cools faster?
+
+<details><summary>Answer</summary>
+
+The hollow one, less mass.
+
+</details>
+
+</details>
+
+📖 [Lesson 13: Balance: why the Earth has 15 °C](./00-learn.md#l13) · ✏️ [A5](./02-solved-numericals.md#a5) [A12](./02-solved-numericals.md#a12) · 🎓 [JA6](./06-iit-jee.md#ja6) [JA10](./06-iit-jee.md#ja10)
 
 ---
 

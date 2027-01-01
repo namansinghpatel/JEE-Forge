@@ -1,7 +1,8 @@
 # Thermal Properties of Matter — Solved Numericals
 
 > **45 worked problems**: 🟢 Basic (15) · 🟡 Medium (15, JEE Main level) · 🔴 Advanced (15, two or three ideas in one problem).
-> Cover the solution, try for 5 minutes (10 for Advanced), then read **Think first** before the steps.
+> Each problem has three parts: the **question**, the **🧭 Strategy** and the **✅ Solution**. Try 5 minutes alone (10 for Advanced). Stuck? Open the Strategy. The answer is not inside.
+> **The help gets smaller on purpose:** Basic shows which idea and why, Medium gives a short strategy, Advanced A1 to A10 the full strategy. In **A11 to A15 you get one hint** and build the strategy yourself, as in the exam.
 > **Print it in colour:** [solved-numericals.pdf](./assets/solved-numericals.pdf)
 
 > **Convention:** water $c=4200$, ice $2100$ J/(kg K), melting $L_f=3.36\times10^5$ J/kg, boiling $L_v=2.26\times10^6$ J/kg, $\sigma=5.67\times10^{-8}$ W/(m² K⁴), Wien $b=2.9\times10^{-3}$ m K. $T$ in kelvin. No heat is lost unless stated.
@@ -32,15 +33,39 @@ Related: [Concepts](./01-concepts.md) · [Practice Range](./03-practice.md) · [
 
 ![B1 Fever](./assets/cards/b1.webp)
 
-<details><summary>📝 Text version (copy / search)</summary>
+<details><summary>📝 Question as text</summary>
 
-> ❓ **Question.** A thermometer shows $98.6\ ^\circ\text{F}$. Convert to $^\circ\text{C}$ and K.
+A thermometer shows $98.6\ ^\circ\text{F}$. Convert to $^\circ\text{C}$ and K.
 
-**Step 1.** $t_C=\dfrac59(98.6-32)$.
+</details>
 
-**Step 2.** Add $273$.
+<details><summary>🧭 <b>Strategy: how to think</b> (open this first, the answer is not inside)</summary>
+
+![B1 how to think](./assets/cards/b1-think.webp)
+
+**1. What do the words tell me?**
+
+- $°$F given → subtract $32$ first, then the factor $\dfrac59$
+
+**2. Which idea, and why?** **Scales:** $180$ steps of $°$F are $100$ steps of $°$C, and the zero is shifted by $32$.
+
+📖 **Not clear yet? Read:** [Lesson 1: Temperature is not heat](./00-learn.md#l1)
+
+</details>
+
+<details><summary>✅ <b>Solution</b> (try it first)</summary>
+
+![B1 solution](./assets/cards/b1-solution.webp)
+
+**Step 1.** $t_C=\dfrac59(98.6-32)=\dfrac59(66.6)=37\ °$C.
+
+**Step 2.** $T=37+273=310$ K.
 
 **✅ Answer.** $37\ ^\circ\text{C}$; $310$ K
+
+**🔍 Does it make sense?** Body temperature. ✓
+
+**🩺 Where students slip.** Multiplying first and subtracting later.
 
 </details>
 
@@ -51,13 +76,37 @@ Related: [Concepts](./01-concepts.md) · [Practice Range](./03-practice.md) · [
 
 ![B2 Faulty thermometer](./assets/cards/b2.webp)
 
-<details><summary>📝 Text version (copy / search)</summary>
+<details><summary>📝 Question as text</summary>
 
-> ❓ **Question.** A thermometer shows $5^\circ$ in melting ice and $95^\circ$ in steam. It shows $32^\circ$. Find the true temperature.
+A thermometer shows $5^\circ$ in melting ice and $95^\circ$ in steam. It shows $32^\circ$. Find the true temperature.
 
-**Step 1.** $\dfrac{32-5}{95-5}=\dfrac t{100}$.
+</details>
+
+<details><summary>🧭 <b>Strategy: how to think</b> (open this first, the answer is not inside)</summary>
+
+![B2 how to think](./assets/cards/b2-think.webp)
+
+**1. What do the words tell me?**
+
+- $5°$ in ice, $95°$ in steam → $90$ steps for $100$ true degrees
+
+**2. Which idea, and why?** **Same part of the way** on both scales.
+
+📖 **Not clear yet? Read:** [Lesson 1: Temperature is not heat](./00-learn.md#l1)
+
+</details>
+
+<details><summary>✅ <b>Solution</b> (try it first)</summary>
+
+![B2 solution](./assets/cards/b2-solution.webp)
+
+**Step 1.** Part of the way: $\dfrac{32-5}{95-5}=\dfrac{27}{90}=0.3$.
+
+**Step 2.** True: $0.3(100)=30\ °$C.
 
 **✅ Answer.** $30\ ^\circ\text{C}$
+
+**🔍 Does it make sense?** At $5°$ it gives $0\ °$C, at $95°$ it gives $100\ °$C. ✓
 
 </details>
 
@@ -68,13 +117,37 @@ Related: [Concepts](./01-concepts.md) · [Practice Range](./03-practice.md) · [
 
 ![B3 Rail](./assets/cards/b3.webp)
 
-<details><summary>📝 Text version (copy / search)</summary>
+<details><summary>📝 Question as text</summary>
 
-> ❓ **Question.** A steel rail of $10$ m is warmed by $40$ K. Find its extension. ($\alpha=1.2\times10^{-5}$ per K)
+A steel rail of $10$ m is warmed by $40$ K. Find its extension. ($\alpha=1.2\times10^{-5}$ per K)
 
-**Step 1.** $\Delta L=\alpha L\Delta T=1.2\times10^{-5}\cdot10\cdot40$.
+</details>
+
+<details><summary>🧭 <b>Strategy: how to think</b> (open this first, the answer is not inside)</summary>
+
+![B3 how to think](./assets/cards/b3-think.webp)
+
+**1. What do the words tell me?**
+
+- "extension", length, temperature change → $\alpha L\Delta T$
+
+**2. Which idea, and why?** **Expansion** grows with the length and with the warming.
+
+📖 **Not clear yet? Read:** [Lesson 2: Hot bodies grow](./00-learn.md#l2)
+
+</details>
+
+<details><summary>✅ <b>Solution</b> (try it first)</summary>
+
+![B3 solution](./assets/cards/b3-solution.webp)
+
+**Step 1.** $\Delta L=1.2\times10^{-5}(10)(40)$.
+
+**Step 2.** $=4.8\times10^{-3}$ m $=4.8$ mm.
 
 **✅ Answer.** $4.8$ mm
+
+**🔍 Does it make sense?** That is the size of the gaps between rails. ✓
 
 </details>
 
@@ -85,13 +158,39 @@ Related: [Concepts](./01-concepts.md) · [Practice Range](./03-practice.md) · [
 
 ![B4 Hole in a plate](./assets/cards/b4.webp)
 
-<details><summary>📝 Text version (copy / search)</summary>
+<details><summary>📝 Question as text</summary>
 
-> ❓ **Question.** A metal plate has a round hole of $2$ cm diameter. It is heated by $100$ K ($\alpha=2\times10^{-5}$ per K). Does the hole get larger or smaller, and by how much?
+A metal plate has a round hole of $2$ cm diameter. It is heated by $100$ K ($\alpha=2\times10^{-5}$ per K). Does the hole get larger or smaller, and by how much?
 
-**Step 1.** Everything grows, like an enlarged photo. $\Delta d=\alpha d\Delta T$.
+</details>
+
+<details><summary>🧭 <b>Strategy: how to think</b> (open this first, the answer is not inside)</summary>
+
+![B4 how to think](./assets/cards/b4-think.webp)
+
+**1. What do the words tell me?**
+
+- "hole" → it behaves as if it were filled with the metal
+
+**2. Which idea, and why?** **Every length grows by the same factor**, also the edge of the hole.
+
+📖 **Not clear yet? Read:** [Lesson 2: Hot bodies grow](./00-learn.md#l2)
+
+</details>
+
+<details><summary>✅ <b>Solution</b> (try it first)</summary>
+
+![B4 solution](./assets/cards/b4-solution.webp)
+
+**Step 1.** The hole gets larger.
+
+**Step 2.** $\Delta d=2\times10^{-5}(2\ \mathrm{cm})(100)=0.004$ cm $=0.04$ mm.
 
 **✅ Answer.** Larger, by $0.04$ mm
+
+**🔍 Does it make sense?** A tight metal lid comes off in hot water. ✓
+
+**🩺 Where students slip.** Thinking that the metal grows into the hole.
 
 </details>
 
@@ -102,13 +201,37 @@ Related: [Concepts](./01-concepts.md) · [Practice Range](./03-practice.md) · [
 
 ![B5 Brass cube](./assets/cards/b5.webp)
 
-<details><summary>📝 Text version (copy / search)</summary>
+<details><summary>📝 Question as text</summary>
 
-> ❓ **Question.** A brass cube of $1000$ cm³ is heated by $50$ K ($\alpha=2\times10^{-5}$ per K). Find the increase of its volume.
+A brass cube of $1000$ cm³ is heated by $50$ K ($\alpha=2\times10^{-5}$ per K). Find the increase of its volume.
 
-**Step 1.** $\gamma=3\alpha$, $\Delta V=3\alpha V\Delta T$.
+</details>
+
+<details><summary>🧭 <b>Strategy: how to think</b> (open this first, the answer is not inside)</summary>
+
+![B5 how to think](./assets/cards/b5-think.webp)
+
+**1. What do the words tell me?**
+
+- "volume" → $\gamma=3\alpha$
+
+**2. Which idea, and why?** **Three directions** grow, each by $\alpha\Delta T$.
+
+📖 **Not clear yet? Read:** [Lesson 2: Hot bodies grow](./00-learn.md#l2)
+
+</details>
+
+<details><summary>✅ <b>Solution</b> (try it first)</summary>
+
+![B5 solution](./assets/cards/b5-solution.webp)
+
+**Step 1.** $\gamma=6\times10^{-5}$ per K.
+
+**Step 2.** $\Delta V=6\times10^{-5}(1000)(50)=3\ \mathrm{cm^3}$.
 
 **✅ Answer.** $3$ cm³
+
+**🔍 Does it make sense?** $0.3\%$: small, as for all solids. ✓
 
 </details>
 
@@ -119,13 +242,37 @@ Related: [Concepts](./01-concepts.md) · [Practice Range](./03-practice.md) · [
 
 ![B6 Warming water](./assets/cards/b6.webp)
 
-<details><summary>📝 Text version (copy / search)</summary>
+<details><summary>📝 Question as text</summary>
 
-> ❓ **Question.** Find the heat that warms $2$ kg of water from $20\ ^\circ\text{C}$ to $70\ ^\circ\text{C}$.
+Find the heat that warms $2$ kg of water from $20\ ^\circ\text{C}$ to $70\ ^\circ\text{C}$.
 
-**Step 1.** $Q=mc\Delta T=2\cdot4200\cdot50$.
+</details>
+
+<details><summary>🧭 <b>Strategy: how to think</b> (open this first, the answer is not inside)</summary>
+
+![B6 how to think](./assets/cards/b6-think.webp)
+
+**1. What do the words tell me?**
+
+- "warms from ... to", water stays water → $mc\Delta T$
+
+**2. Which idea, and why?** **Specific heat:** $4200$ J for each kilogram and each kelvin.
+
+📖 **Not clear yet? Read:** [Lesson 4: How much heat for one degree?](./00-learn.md#l4)
+
+</details>
+
+<details><summary>✅ <b>Solution</b> (try it first)</summary>
+
+![B6 solution](./assets/cards/b6-solution.webp)
+
+**Step 1.** $\Delta T=70-20=50$ K.
+
+**Step 2.** $Q=2(4200)(50)=4.2\times10^5$ J.
 
 **✅ Answer.** $4.2\times10^5$ J
+
+**🔍 Does it make sense?** A $2$ kW kettle needs $210$ s. Sensible. ✓
 
 </details>
 
@@ -136,13 +283,35 @@ Related: [Concepts](./01-concepts.md) · [Practice Range](./03-practice.md) · [
 
 ![B7 Melting ice](./assets/cards/b7.webp)
 
-<details><summary>📝 Text version (copy / search)</summary>
+<details><summary>📝 Question as text</summary>
 
-> ❓ **Question.** Find the heat that melts $0.5$ kg of ice at $0\ ^\circ\text{C}$.
+Find the heat that melts $0.5$ kg of ice at $0\ ^\circ\text{C}$.
 
-**Step 1.** $Q=mL_f=0.5\cdot3.36\times10^5$.
+</details>
+
+<details><summary>🧭 <b>Strategy: how to think</b> (open this first, the answer is not inside)</summary>
+
+![B7 how to think](./assets/cards/b7-think.webp)
+
+**1. What do the words tell me?**
+
+- "melts ice at $0\ °$C" → no warming, only latent heat
+
+**2. Which idea, and why?** **$Q=mL_f$:** the heat breaks the order of the crystal.
+
+📖 **Not clear yet? Read:** [Lesson 5: Melting and boiling: heat without getting warmer](./00-learn.md#l5)
+
+</details>
+
+<details><summary>✅ <b>Solution</b> (try it first)</summary>
+
+![B7 solution](./assets/cards/b7-solution.webp)
+
+**Step 1.** $Q=0.5(3.36\times10^5)=1.68\times10^5$ J.
 
 **✅ Answer.** $1.68\times10^5$ J
+
+**🔍 Does it make sense?** The same heat would warm this water by $80$ K. Melting needs a lot. ✓
 
 </details>
 
@@ -153,13 +322,37 @@ Related: [Concepts](./01-concepts.md) · [Practice Range](./03-practice.md) · [
 
 ![B8 Mixing](./assets/cards/b8.webp)
 
-<details><summary>📝 Text version (copy / search)</summary>
+<details><summary>📝 Question as text</summary>
 
-> ❓ **Question.** $1$ kg of water at $80\ ^\circ\text{C}$ is mixed with $3$ kg at $20\ ^\circ\text{C}$. Find the final temperature.
+$1$ kg of water at $80\ ^\circ\text{C}$ is mixed with $3$ kg at $20\ ^\circ\text{C}$. Find the final temperature.
 
-**Step 1.** Lost = gained: $80-T=3(T-20)$.
+</details>
+
+<details><summary>🧭 <b>Strategy: how to think</b> (open this first, the answer is not inside)</summary>
+
+![B8 how to think](./assets/cards/b8-think.webp)
+
+**1. What do the words tell me?**
+
+- "is mixed with", both water → $c$ cancels
+
+**2. Which idea, and why?** **Lost = gained.**
+
+📖 **Not clear yet? Read:** [Lesson 6: Mixing: what one loses the other gains](./00-learn.md#l6)
+
+</details>
+
+<details><summary>✅ <b>Solution</b> (try it first)</summary>
+
+![B8 solution](./assets/cards/b8-solution.webp)
+
+**Step 1.** $1(80-T)=3(T-20)$.
+
+**Step 2.** $80+60=4T$, $T=35\ °$C.
 
 **✅ Answer.** $35\ ^\circ\text{C}$
+
+**🔍 Does it make sense?** Nearer to the larger amount ($20\ °$C). ✓
 
 </details>
 
@@ -170,13 +363,40 @@ Related: [Concepts](./01-concepts.md) · [Practice Range](./03-practice.md) · [
 
 ![B9 Unknown metal](./assets/cards/b9.webp)
 
-<details><summary>📝 Text version (copy / search)</summary>
+<details><summary>📝 Question as text</summary>
 
-> ❓ **Question.** $0.2$ kg of a metal at $100\ ^\circ\text{C}$ is put into $0.4$ kg of water at $20\ ^\circ\text{C}$. The end temperature is $24\ ^\circ\text{C}$. Find the specific heat of the metal.
+$0.2$ kg of a metal at $100\ ^\circ\text{C}$ is put into $0.4$ kg of water at $20\ ^\circ\text{C}$. The end temperature is $24\ ^\circ\text{C}$. Find the specific heat of the metal.
 
-**Step 1.** $0.2\cdot c\cdot76=0.4\cdot4200\cdot4$.
+</details>
+
+<details><summary>🧭 <b>Strategy: how to think</b> (open this first, the answer is not inside)</summary>
+
+![B9 how to think](./assets/cards/b9-think.webp)
+
+**1. What do the words tell me?**
+
+- "unknown metal" in water → find $c$ from the balance
+- three temperatures → each body has its own change
+
+**2. Which idea, and why?** **Lost = gained.**
+
+📖 **Not clear yet? Read:** [Lesson 4: How much heat for one degree?](./00-learn.md#l4)
+
+</details>
+
+<details><summary>✅ <b>Solution</b> (try it first)</summary>
+
+![B9 solution](./assets/cards/b9-solution.webp)
+
+**Step 1.** Metal cools by $100-24=76$ K, water warms by $24-20=4$ K.
+
+**Step 2.** $0.2c(76)=0.4(4200)(4)=6720$.
+
+**Step 3.** $c=\dfrac{6720}{15.2}=440$ J/(kg K).
 
 **✅ Answer.** $440$ J/(kg K)
+
+**🔍 Does it make sense?** Close to iron ($450$). ✓
 
 </details>
 
@@ -187,13 +407,36 @@ Related: [Concepts](./01-concepts.md) · [Practice Range](./03-practice.md) · [
 
 ![B10 Copper rod](./assets/cards/b10.webp)
 
-<details><summary>📝 Text version (copy / search)</summary>
+<details><summary>📝 Question as text</summary>
 
-> ❓ **Question.** A copper rod ($0.5$ m, $1$ cm², $K=400$ W/(m K)) has $100\ ^\circ\text{C}$ at one end and $0\ ^\circ\text{C}$ at the other. Find the heat flow.
+A copper rod ($0.5$ m, $1$ cm², $K=400$ W/(m K)) has $100\ ^\circ\text{C}$ at one end and $0\ ^\circ\text{C}$ at the other. Find the heat flow.
 
-**Step 1.** $H=\dfrac{KA\Delta T}L=\dfrac{400\cdot10^{-4}\cdot100}{0.5}$.
+</details>
+
+<details><summary>🧭 <b>Strategy: how to think</b> (open this first, the answer is not inside)</summary>
+
+![B10 how to think](./assets/cards/b10-think.webp)
+
+**1. What do the words tell me?**
+
+- two fixed temperatures → steady heat flow
+- $1\ \mathrm{cm^2}$ → $10^{-4}\ \mathrm{m^2}$
+
+**2. Which idea, and why?** **Conduction:** $H=\dfrac{KA\Delta T}L$.
+
+📖 **Not clear yet? Read:** [Lesson 7: Heat walks through a rod](./00-learn.md#l7)
+
+</details>
+
+<details><summary>✅ <b>Solution</b> (try it first)</summary>
+
+![B10 solution](./assets/cards/b10-solution.webp)
+
+**Step 1.** $H=\dfrac{400(10^{-4})(100)}{0.5}=8$ W.
 
 **✅ Answer.** $8$ W
+
+**🔍 Does it make sense?** $R=\dfrac{0.5}{0.04}=12.5$ K/W, $\dfrac{100}{12.5}=8$. ✓
 
 </details>
 
@@ -204,15 +447,40 @@ Related: [Concepts](./01-concepts.md) · [Practice Range](./03-practice.md) · [
 
 ![B11 Two resistances](./assets/cards/b11.webp)
 
-<details><summary>📝 Text version (copy / search)</summary>
+<details><summary>📝 Question as text</summary>
 
-> ❓ **Question.** Two layers with the thermal resistances $2$ K/W and $3$ K/W lie one behind the other between $100\ ^\circ\text{C}$ and $0\ ^\circ\text{C}$. Find the heat flow and the temperature between them.
+Two layers with the thermal resistances $2$ K/W and $3$ K/W lie one behind the other between $100\ ^\circ\text{C}$ and $0\ ^\circ\text{C}$. Find the heat flow and the temperature between them.
+
+</details>
+
+<details><summary>🧭 <b>Strategy: how to think</b> (open this first, the answer is not inside)</summary>
+
+![B11 how to think](./assets/cards/b11-think.webp)
+
+**1. What do the words tell me?**
+
+- "one behind the other" → resistances add, like in a circuit
+- "temperature between them" → drop over the first layer
+
+**2. Which idea, and why?** **Same heat flow** through both layers.
+
+📖 **Not clear yet? Read:** [Lesson 8: Walls in a row and side by side](./00-learn.md#l8)
+
+</details>
+
+<details><summary>✅ <b>Solution</b> (try it first)</summary>
+
+![B11 solution](./assets/cards/b11-solution.webp)
 
 **Step 1.** $H=\dfrac{100}{2+3}=20$ W.
 
-**Step 2.** Drop over the first layer: $20\cdot2=40$ K.
+**Step 2.** First drop: $20(2)=40$ K.
+
+**Step 3.** Between: $100-40=60\ °$C.
 
 **✅ Answer.** $20$ W; $60\ ^\circ\text{C}$
+
+**🔍 Does it make sense?** Second drop: $20(3)=60$ K down to $0$. ✓
 
 </details>
 
@@ -223,13 +491,37 @@ Related: [Concepts](./01-concepts.md) · [Practice Range](./03-practice.md) · [
 
 ![B12 Twice as hot](./assets/cards/b12.webp)
 
-<details><summary>📝 Text version (copy / search)</summary>
+<details><summary>📝 Question as text</summary>
 
-> ❓ **Question.** The absolute temperature of a black body rises from $300$ K to $600$ K. By which factor does its radiated power grow?
+The absolute temperature of a black body rises from $300$ K to $600$ K. By which factor does its radiated power grow?
 
-**Step 1.** $P\propto T^4$.
+</details>
+
+<details><summary>🧭 <b>Strategy: how to think</b> (open this first, the answer is not inside)</summary>
+
+![B12 how to think](./assets/cards/b12-think.webp)
+
+**1. What do the words tell me?**
+
+- "black body", "absolute temperature" → Stefan's law
+
+**2. Which idea, and why?** **$P\propto T^4$.**
+
+📖 **Not clear yet? Read:** [Lesson 10: Heat without any matter](./00-learn.md#l10)
+
+</details>
+
+<details><summary>✅ <b>Solution</b> (try it first)</summary>
+
+![B12 solution](./assets/cards/b12-solution.webp)
+
+**Step 1.** $T$: factor $2$.
+
+**Step 2.** $P$: factor $2^4=16$.
 
 **✅ Answer.** $16$
+
+**🔍 Does it make sense?** Small rise in $T$, huge rise in power: this is why hot things glow so strongly. ✓
 
 </details>
 
@@ -240,13 +532,35 @@ Related: [Concepts](./01-concepts.md) · [Practice Range](./03-practice.md) · [
 
 ![B13 Colour of the Sun](./assets/cards/b13.webp)
 
-<details><summary>📝 Text version (copy / search)</summary>
+<details><summary>📝 Question as text</summary>
 
-> ❓ **Question.** The surface of the Sun has $5800$ K. At which wavelength does it radiate most?
+The surface of the Sun has $5800$ K. At which wavelength does it radiate most?
 
-**Step 1.** $\lambda_m=\dfrac{2.9\times10^{-3}}{5800}$.
+</details>
+
+<details><summary>🧭 <b>Strategy: how to think</b> (open this first, the answer is not inside)</summary>
+
+![B13 how to think](./assets/cards/b13-think.webp)
+
+**1. What do the words tell me?**
+
+- "wavelength at which it radiates most" → Wien
+
+**2. Which idea, and why?** **$\lambda_mT=b$.**
+
+📖 **Not clear yet? Read:** [Lesson 11: The colour of hot things](./00-learn.md#l11)
+
+</details>
+
+<details><summary>✅ <b>Solution</b> (try it first)</summary>
+
+![B13 solution](./assets/cards/b13-solution.webp)
+
+**Step 1.** $\lambda_m=\dfrac{2.9\times10^{-3}}{5800}=5\times10^{-7}$ m $=500$ nm.
 
 **✅ Answer.** $5\times10^{-7}$ m $=500$ nm
+
+**🔍 Does it make sense?** Green-blue, in the middle of visible light. Our eyes fit the Sun. ✓
 
 </details>
 
@@ -257,13 +571,37 @@ Related: [Concepts](./01-concepts.md) · [Practice Range](./03-practice.md) · [
 
 ![B14 Radiating plate](./assets/cards/b14.webp)
 
-<details><summary>📝 Text version (copy / search)</summary>
+<details><summary>📝 Question as text</summary>
 
-> ❓ **Question.** Find the power that $1$ m² of a black surface radiates at $300$ K.
+Find the power that $1$ m² of a black surface radiates at $300$ K.
 
-**Step 1.** $\sigma AT^4=5.67\times10^{-8}\cdot8.1\times10^9$.
+</details>
+
+<details><summary>🧭 <b>Strategy: how to think</b> (open this first, the answer is not inside)</summary>
+
+![B14 how to think](./assets/cards/b14-think.webp)
+
+**1. What do the words tell me?**
+
+- "black surface radiates" → $\sigma AT^4$
+
+**2. Which idea, and why?** **Stefan's law.**
+
+📖 **Not clear yet? Read:** [Lesson 10: Heat without any matter](./00-learn.md#l10)
+
+</details>
+
+<details><summary>✅ <b>Solution</b> (try it first)</summary>
+
+![B14 solution](./assets/cards/b14-solution.webp)
+
+**Step 1.** $300^4=8.1\times10^9$.
+
+**Step 2.** $P=5.67\times10^{-8}(1)(8.1\times10^9)=460$ W.
 
 **✅ Answer.** $460$ W
+
+**🔍 Does it make sense?** We do not freeze in a room, because the walls radiate back almost as much. ✓
 
 </details>
 
@@ -274,13 +612,35 @@ Related: [Concepts](./01-concepts.md) · [Practice Range](./03-practice.md) · [
 
 ![B15 Waterfall](./assets/cards/b15.webp)
 
-<details><summary>📝 Text version (copy / search)</summary>
+<details><summary>📝 Question as text</summary>
 
-> ❓ **Question.** Water falls $84$ m. By how much can it get warmer at the bottom? ($g=10$ m/s²)
+Water falls $84$ m. By how much can it get warmer at the bottom? ($g=10$ m/s²)
 
-**Step 1.** $mgh=mc\Delta T$: $\Delta T=\dfrac{840}{4200}$.
+</details>
+
+<details><summary>🧭 <b>Strategy: how to think</b> (open this first, the answer is not inside)</summary>
+
+![B15 how to think](./assets/cards/b15-think.webp)
+
+**1. What do the words tell me?**
+
+- "falls", "warmer" → height energy becomes heat
+
+**2. Which idea, and why?** **Energy:** $mgh=mc\Delta T$. The mass cancels.
+
+📖 **Not clear yet? Read:** [Lesson 4: How much heat for one degree?](./00-learn.md#l4)
+
+</details>
+
+<details><summary>✅ <b>Solution</b> (try it first)</summary>
+
+![B15 solution](./assets/cards/b15-solution.webp)
+
+**Step 1.** $\Delta T=\dfrac{gh}c=\dfrac{10(84)}{4200}=0.2$ K.
 
 **✅ Answer.** $0.2$ K
+
+**🔍 Does it make sense?** Hardly measurable. $c$ of water is large. ✓
 
 </details>
 
@@ -294,21 +654,45 @@ Related: [Concepts](./01-concepts.md) · [Practice Range](./03-practice.md) · [
 
 ![M1 Clock in summer](./assets/cards/m1.webp)
 
-<details><summary>📝 Text version (copy / search)</summary>
+<details><summary>📝 Question as text</summary>
 
-> ❓ **Question.** A clock with a steel pendulum is right at $20\ ^\circ\text{C}$. How much does it lose per day at $30\ ^\circ\text{C}$? ($\alpha=1.2\times10^{-5}$ per K)
+A clock with a steel pendulum is right at $20\ ^\circ\text{C}$. How much does it lose per day at $30\ ^\circ\text{C}$? ($\alpha=1.2\times10^{-5}$ per K)
 
-> [!TIP]
-> 🧭 **Think first.** $T\propto\sqrt L$, so $\dfrac{\Delta T}T=\dfrac12\alpha\Delta\theta$.
+</details>
 
-**Step 1.** $\dfrac12\cdot1.2\times10^{-5}\cdot10=6\times10^{-5}$.
+<details><summary>🧭 <b>Strategy: how to think</b> (open this first, the answer is not inside)</summary>
 
-**Step 2.** Times $86400$ s.
+![M1 how to think](./assets/cards/m1-think.webp)
+
+**1. What do the words tell me?**
+
+- "pendulum" → $T\propto\sqrt L$: half the relative change
+- "per day" → times $86400$ s
+- "loses" → longer pendulum, slower clock
+
+**2. Which idea, and why?** **Expansion + root law:** $\dfrac{\Delta T}T=\tfrac12\dfrac{\Delta L}L$.
+
+**3. My strategy.** Relative change of $L$, half of it for the period, times the seconds of a day.
+
+📖 **Not clear yet? Read:** [Lesson 2: Hot bodies grow](./00-learn.md#l2)
+
+</details>
+
+<details><summary>✅ <b>Solution</b> (try it first)</summary>
+
+![M1 solution](./assets/cards/m1-solution.webp)
+
+**Step 1.** $\dfrac{\Delta L}L=1.2\times10^{-5}(10)=1.2\times10^{-4}$.
+
+**Step 2.** Period: half: $6\times10^{-5}$.
+
+**Step 3.** $6\times10^{-5}(86400)=5.2$ s.
 
 **✅ Answer.** $5.2$ s per day
 
-> [!WARNING]
-> **Trap.** Forgetting the factor $\dfrac12$. Warm means longer, so the clock goes **slow**.
+**🔍 Does it make sense?** Warm: longer, slower, it loses. ✓
+
+**🩺 Where students slip.** Forgetting the factor $\dfrac12$. Warm means longer, so the clock goes **slow**.
 
 </details>
 
@@ -319,19 +703,42 @@ Related: [Concepts](./01-concepts.md) · [Practice Range](./03-practice.md) · [
 
 ![M2 Steel tape](./assets/cards/m2.webp)
 
-<details><summary>📝 Text version (copy / search)</summary>
+<details><summary>📝 Question as text</summary>
 
-> ❓ **Question.** A steel tape is right at $20\ ^\circ\text{C}$. At $40\ ^\circ\text{C}$ it shows $100.000$ m for a distance. Find the true distance. ($\alpha=1.2\times10^{-5}$ per K)
+A steel tape is right at $20\ ^\circ\text{C}$. At $40\ ^\circ\text{C}$ it shows $100.000$ m for a distance. Find the true distance. ($\alpha=1.2\times10^{-5}$ per K)
 
-> [!TIP]
-> 🧭 **Think first.** The marks are too far apart: the tape shows too **little**.
+</details>
 
-**Step 1.** True $=100(1+\alpha\Delta T)=100(1+2.4\times10^{-4})$.
+<details><summary>🧭 <b>Strategy: how to think</b> (open this first, the answer is not inside)</summary>
+
+![M2 how to think](./assets/cards/m2-think.webp)
+
+**1. What do the words tell me?**
+
+- "right at $20\ °$C", used at $40\ °$C → the marks have moved apart
+- "shows $100.000$ m" → $100$ marks, each longer than $1$ m
+
+**2. Which idea, and why?** **The ruler itself grows.** One "metre" of the warm tape is a little more than $1$ m.
+
+**3. My strategy.** Reading × $(1+\alpha\Delta T)$.
+
+📖 **Not clear yet? Read:** [Lesson 2: Hot bodies grow](./00-learn.md#l2)
+
+</details>
+
+<details><summary>✅ <b>Solution</b> (try it first)</summary>
+
+![M2 solution](./assets/cards/m2-solution.webp)
+
+**Step 1.** Factor: $1+1.2\times10^{-5}(20)=1.00024$.
+
+**Step 2.** True: $100(1.00024)=100.024$ m.
 
 **✅ Answer.** $100.024$ m
 
-> [!WARNING]
-> **Trap.** Subtracting instead of adding.
+**🔍 Does it make sense?** The tape shows too little, so the truth is more. ✓
+
+**🩺 Where students slip.** Subtracting instead of adding.
 
 </details>
 
@@ -342,19 +749,42 @@ Related: [Concepts](./01-concepts.md) · [Practice Range](./03-practice.md) · [
 
 ![M3 Overflow](./assets/cards/m3.webp)
 
-<details><summary>📝 Text version (copy / search)</summary>
+<details><summary>📝 Question as text</summary>
 
-> ❓ **Question.** A glass flask of $1000$ cm³ is full of mercury and is heated by $50$ K. How much flows out? ($\gamma_{Hg}=1.8\times10^{-4}$, $\alpha_{glass}=9\times10^{-6}$ per K)
+A glass flask of $1000$ cm³ is full of mercury and is heated by $50$ K. How much flows out? ($\gamma_{Hg}=1.8\times10^{-4}$, $\alpha_{glass}=9\times10^{-6}$ per K)
 
-> [!TIP]
-> 🧭 **Think first.** The flask grows too: use $\gamma_{liquid}-3\alpha$.
+</details>
 
-**Step 1.** $\Delta V=V(1.8\times10^{-4}-0.27\times10^{-4})\Delta T$.
+<details><summary>🧭 <b>Strategy: how to think</b> (open this first, the answer is not inside)</summary>
+
+![M3 how to think](./assets/cards/m3-think.webp)
+
+**1. What do the words tell me?**
+
+- "flask is full" → the liquid grows **and** the flask grows
+- $\alpha$ of glass → volume $3\alpha$
+
+**2. Which idea, and why?** **Apparent expansion** $=\gamma_{liquid}-3\alpha_{glass}$.
+
+**3. My strategy.** Difference of both volume changes.
+
+📖 **Not clear yet? Read:** [Lesson 3: Liquids, and the strange water](./00-learn.md#l3)
+
+</details>
+
+<details><summary>✅ <b>Solution</b> (try it first)</summary>
+
+![M3 solution](./assets/cards/m3-solution.webp)
+
+**Step 1.** $3\alpha=0.27\times10^{-4}$.
+
+**Step 2.** $\Delta V=1000(1.8-0.27)\times10^{-4}(50)=7.7\ \mathrm{cm^3}$.
 
 **✅ Answer.** $7.7$ cm³
 
-> [!WARNING]
-> **Trap.** Forgetting that the flask becomes larger ($9$ cm³).
+**🔍 Does it make sense?** A bit less than the $9\ \mathrm{cm^3}$ of mercury alone. ✓
+
+**🩺 Where students slip.** Forgetting that the flask becomes larger ($9$ cm³).
 
 </details>
 
@@ -365,19 +795,41 @@ Related: [Concepts](./01-concepts.md) · [Practice Range](./03-practice.md) · [
 
 ![M4 Constant difference](./assets/cards/m4.webp)
 
-<details><summary>📝 Text version (copy / search)</summary>
+<details><summary>📝 Question as text</summary>
 
-> ❓ **Question.** A steel rod ($\alpha=1.2\times10^{-5}$) and a brass rod ($1.8\times10^{-5}$ per K) shall differ by $10$ cm at every temperature. Find their lengths.
+A steel rod ($\alpha=1.2\times10^{-5}$) and a brass rod ($1.8\times10^{-5}$ per K) shall differ by $10$ cm at every temperature. Find their lengths.
 
-> [!TIP]
-> 🧭 **Think first.** Both must grow by the same amount: $\alpha_1L_1=\alpha_2L_2$.
+</details>
 
-**Step 1.** $L_{steel}:L_{brass}=3:2$, difference $10$ cm.
+<details><summary>🧭 <b>Strategy: how to think</b> (open this first, the answer is not inside)</summary>
+
+![M4 how to think](./assets/cards/m4-think.webp)
+
+**1. What do the words tell me?**
+
+- "at every temperature" → both grow by the same length
+
+**2. Which idea, and why?** **Equal growth:** $\alpha_1L_1=\alpha_2L_2$.
+
+**3. My strategy.** Ratio of lengths from the $\alpha$, then the difference $10$ cm.
+
+📖 **Not clear yet? Read:** [Lesson 2: Hot bodies grow](./00-learn.md#l2)
+
+</details>
+
+<details><summary>✅ <b>Solution</b> (try it first)</summary>
+
+![M4 solution](./assets/cards/m4-solution.webp)
+
+**Step 1.** $1.2L_s=1.8L_b$, $L_s:L_b=3:2$.
+
+**Step 2.** One part is $10$ cm: steel $30$ cm, brass $20$ cm.
 
 **✅ Answer.** Steel $30$ cm, brass $20$ cm
 
-> [!WARNING]
-> **Trap.** Making the brass rod the longer one.
+**🔍 Does it make sense?** $1.2(30)=36=1.8(20)$. ✓
+
+**🩺 Where students slip.** Making the brass rod the longer one. The rod that grows more easily must be the **shorter** one.
 
 </details>
 
@@ -388,23 +840,46 @@ Related: [Concepts](./01-concepts.md) · [Practice Range](./03-practice.md) · [
 
 ![M5 Ice into water](./assets/cards/m5.webp)
 
-<details><summary>📝 Text version (copy / search)</summary>
+<details><summary>📝 Question as text</summary>
 
-> ❓ **Question.** $100$ g of ice at $-10\ ^\circ\text{C}$ is put into $200$ g of water at $50\ ^\circ\text{C}$. Find the final temperature. (Ice: $2100$ J/(kg K))
+$100$ g of ice at $-10\ ^\circ\text{C}$ is put into $200$ g of water at $50\ ^\circ\text{C}$. Find the final temperature. (Ice: $2100$ J/(kg K))
 
-> [!TIP]
-> 🧭 **Think first.** First check whether the water can melt all the ice.
+</details>
 
-**Step 1.** Water cooled to $0\ ^\circ\text{C}$ gives $42000$ J.
+<details><summary>🧭 <b>Strategy: how to think</b> (open this first, the answer is not inside)</summary>
 
-**Step 2.** Ice needs $2100+33600=35700$ J: all melts.
+![M5 how to think](./assets/cards/m5-think.webp)
 
-**Step 3.** Rest $6300$ J warms $300$ g.
+**1. What do the words tell me?**
+
+- ice **below** $0\ °$C → first warm it, then melt it
+- "final temperature" → first test: does all the ice melt?
+
+**2. Which idea, and why?** **Lost = gained**, in stages.
+
+**3. My strategy.** Heat the water can give down to $0\ °$C, against the heat the ice needs. Share out the rest.
+
+📖 **Not clear yet? Read:** [Lesson 6: Mixing: what one loses the other gains](./00-learn.md#l6)
+
+</details>
+
+<details><summary>✅ <b>Solution</b> (try it first)</summary>
+
+![M5 solution](./assets/cards/m5-solution.webp)
+
+**Step 1.** Water to $0\ °$C: $0.2(4200)(50)=42000$ J.
+
+**Step 2.** Ice: $0.1(2100)(10)+0.1(3.36\times10^5)=2100+33600=35700$ J. All melts.
+
+**Step 3.** Rest: $6300$ J for $0.3$ kg: $\Delta T=\dfrac{6300}{0.3(4200)}=5$ K.
+
+**Step 4.** End: $5\ °$C.
 
 **✅ Answer.** $5\ ^\circ\text{C}$
 
-> [!WARNING]
-> **Trap.** Forgetting to warm the melted ice as well.
+**🔍 Does it make sense?** Water gives $0.2(4200)(45)=37800$; ice takes $35700+0.1(4200)(5)=37800$. ✓
+
+**🩺 Where students slip.** Forgetting to warm the melted ice as well.
 
 </details>
 
@@ -415,21 +890,46 @@ Related: [Concepts](./01-concepts.md) · [Practice Range](./03-practice.md) · [
 
 ![M6 Not all melts](./assets/cards/m6.webp)
 
-<details><summary>📝 Text version (copy / search)</summary>
+<details><summary>📝 Question as text</summary>
 
-> ❓ **Question.** $100$ g of ice at $0\ ^\circ\text{C}$ is put into $100$ g of water at $40\ ^\circ\text{C}$. What do you find at the end?
+$100$ g of ice at $0\ ^\circ\text{C}$ is put into $100$ g of water at $40\ ^\circ\text{C}$. What do you find at the end?
 
-> [!TIP]
-> 🧭 **Think first.** Compare the available heat with $mL_f$.
+</details>
 
-**Step 1.** Available: $0.1\cdot4200\cdot40=16800$ J. Needed: $33600$ J.
+<details><summary>🧭 <b>Strategy: how to think</b> (open this first, the answer is not inside)</summary>
 
-**Step 2.** Melted: $\dfrac{16800}{336}$ g.
+![M6 how to think](./assets/cards/m6-think.webp)
+
+**1. What do the words tell me?**
+
+- much ice, little warm water → test if it all melts
+- "what do you find" → a mixture is possible
+
+**2. Which idea, and why?** **Compare heats.** As long as ice is left, the temperature is $0\ °$C.
+
+**3. My strategy.** Available heat ÷ $L_f$ = melted mass.
+
+📖 **Not clear yet? Read:** [Lesson 6: Mixing: what one loses the other gains](./00-learn.md#l6)
+
+</details>
+
+<details><summary>✅ <b>Solution</b> (try it first)</summary>
+
+![M6 solution](./assets/cards/m6-solution.webp)
+
+**Step 1.** Available: $0.1(4200)(40)=16800$ J.
+
+**Step 2.** Needed for all: $0.1(3.36\times10^5)=33600$ J. Not enough.
+
+**Step 3.** Melted: $\dfrac{16800}{3.36\times10^5}=0.05$ kg.
+
+**Step 4.** End: $0\ °$C, $50$ g ice, $150$ g water.
 
 **✅ Answer.** $0\ ^\circ\text{C}$ with $50$ g ice and $150$ g water
 
-> [!WARNING]
-> **Trap.** Writing one equation for $T$ and getting a negative temperature.
+**🔍 Does it make sense?** Exactly half of the needed heat, half of the ice. ✓
+
+**🩺 Where students slip.** Writing one equation for $T$ and getting a negative temperature.
 
 </details>
 
@@ -440,21 +940,44 @@ Related: [Concepts](./01-concepts.md) · [Practice Range](./03-practice.md) · [
 
 ![M7 Steam into water](./assets/cards/m7.webp)
 
-<details><summary>📝 Text version (copy / search)</summary>
+<details><summary>📝 Question as text</summary>
 
-> ❓ **Question.** $10$ g of steam at $100\ ^\circ\text{C}$ is led into $200$ g of water at $20\ ^\circ\text{C}$. Find the final temperature.
+$10$ g of steam at $100\ ^\circ\text{C}$ is led into $200$ g of water at $20\ ^\circ\text{C}$. Find the final temperature.
 
-> [!TIP]
-> 🧭 **Think first.** Steam first condenses, then the new water cools.
+</details>
 
-**Step 1.** $22600+42(100-T)=840(T-20)$.
+<details><summary>🧭 <b>Strategy: how to think</b> (open this first, the answer is not inside)</summary>
 
-**Step 2.** $882T=43600$.
+![M7 how to think](./assets/cards/m7-think.webp)
+
+**1. What do the words tell me?**
+
+- "steam at $100\ °$C" → condenses first, $mL_v$
+- the new water still has $100\ °$C → it cools to $T$
+
+**2. Which idea, and why?** **Lost = gained**, with two parts for the steam.
+
+**3. My strategy.** $m_sL_v+m_sc(100-T)=m_wc(T-20)$.
+
+📖 **Not clear yet? Read:** [Lesson 5: Melting and boiling: heat without getting warmer](./00-learn.md#l5)
+
+</details>
+
+<details><summary>✅ <b>Solution</b> (try it first)</summary>
+
+![M7 solution](./assets/cards/m7-solution.webp)
+
+**Step 1.** $0.01(2.26\times10^6)=22600$ J.
+
+**Step 2.** $22600+42(100-T)=840(T-20)$.
+
+**Step 3.** $22600+4200+16800=882T$, $T=49\ °$C.
 
 **✅ Answer.** $49\ ^\circ\text{C}$
 
-> [!WARNING]
-> **Trap.** Forgetting the second term.
+**🔍 Does it make sense?** Only $10$ g warm $200$ g by $29$ K: steam carries much heat. ✓
+
+**🩺 Where students slip.** Forgetting the second term.
 
 </details>
 
@@ -465,21 +988,42 @@ Related: [Concepts](./01-concepts.md) · [Practice Range](./03-practice.md) · [
 
 ![M8 Kettle](./assets/cards/m8.webp)
 
-<details><summary>📝 Text version (copy / search)</summary>
+<details><summary>📝 Question as text</summary>
 
-> ❓ **Question.** A kettle ($2$ kW, no loss) contains $1.5$ kg of water at $20\ ^\circ\text{C}$. After which time does it boil? How long would it take to boil all the water away?
+A kettle ($2$ kW, no loss) contains $1.5$ kg of water at $20\ ^\circ\text{C}$. After which time does it boil? How long would it take to boil all the water away?
 
-> [!TIP]
-> 🧭 **Think first.** $Pt=Q$.
+</details>
 
-**Step 1.** $\dfrac{1.5\cdot4200\cdot80}{2000}$.
+<details><summary>🧭 <b>Strategy: how to think</b> (open this first, the answer is not inside)</summary>
 
-**Step 2.** $\dfrac{1.5\cdot2.26\times10^6}{2000}$.
+![M8 how to think](./assets/cards/m8-think.webp)
+
+**1. What do the words tell me?**
+
+- power given → $Pt=Q$
+- "boil all the water away" → $mL_v$
+
+**2. Which idea, and why?** **Energy = power × time**, once for warming, once for evaporating.
+
+**3. My strategy.** Two heats, each divided by $2000$ W.
+
+📖 **Not clear yet? Read:** [Lesson 4: How much heat for one degree?](./00-learn.md#l4)
+
+</details>
+
+<details><summary>✅ <b>Solution</b> (try it first)</summary>
+
+![M8 solution](./assets/cards/m8-solution.webp)
+
+**Step 1.** Warming: $\dfrac{1.5(4200)(80)}{2000}=252$ s.
+
+**Step 2.** Evaporating: $\dfrac{1.5(2.26\times10^6)}{2000}=1695$ s, about $28$ min.
 
 **✅ Answer.** $252$ s; another $1700$ s ($28$ min)
 
-> [!WARNING]
-> **Trap.** Thinking that boiling away takes about as long as heating up.
+**🔍 Does it make sense?** $L_v$ is almost $7$ times $c\cdot80$ K. So is the time. ✓
+
+**🩺 Where students slip.** Thinking that boiling away takes about as long as heating up.
 
 </details>
 
@@ -490,19 +1034,40 @@ Related: [Concepts](./01-concepts.md) · [Practice Range](./03-practice.md) · [
 
 ![M9 Bullet](./assets/cards/m9.webp)
 
-<details><summary>📝 Text version (copy / search)</summary>
+<details><summary>📝 Question as text</summary>
 
-> ❓ **Question.** A lead bullet ($c=130$ J/(kg K)) hits a wall with $200$ m/s. Half of the energy stays in the bullet as heat. By how much does it warm up?
+A lead bullet ($c=130$ J/(kg K)) hits a wall with $200$ m/s. Half of the energy stays in the bullet as heat. By how much does it warm up?
 
-> [!TIP]
-> 🧭 **Think first.** The mass cancels.
+</details>
 
-**Step 1.** $\dfrac12\cdot\dfrac{v^2}2=c\Delta T$.
+<details><summary>🧭 <b>Strategy: how to think</b> (open this first, the answer is not inside)</summary>
+
+![M9 how to think](./assets/cards/m9-think.webp)
+
+**1. What do the words tell me?**
+
+- "half of the energy stays" → factor $\tfrac12$
+- no mass given → it cancels
+
+**2. Which idea, and why?** **Kinetic energy becomes heat.**
+
+**3. My strategy.** $\tfrac12\cdot\tfrac12mv^2=mc\Delta T$.
+
+📖 **Not clear yet? Read:** [Lesson 4: How much heat for one degree?](./00-learn.md#l4)
+
+</details>
+
+<details><summary>✅ <b>Solution</b> (try it first)</summary>
+
+![M9 solution](./assets/cards/m9-solution.webp)
+
+**Step 1.** $\Delta T=\dfrac{v^2}{4c}=\dfrac{40000}{4(130)}=77$ K.
 
 **✅ Answer.** $77$ K
 
-> [!WARNING]
-> **Trap.** Using the whole kinetic energy.
+**🔍 Does it make sense?** With the whole energy $154$ K. Lead would still not melt. ✓
+
+**🩺 Where students slip.** Using the whole kinetic energy.
 
 </details>
 
@@ -513,21 +1078,44 @@ Related: [Concepts](./01-concepts.md) · [Practice Range](./03-practice.md) · [
 
 ![M10 Two layers](./assets/cards/m10.webp)
 
-<details><summary>📝 Text version (copy / search)</summary>
+<details><summary>📝 Question as text</summary>
 
-> ❓ **Question.** Two plates of equal thickness and area have $K_1=2K_2$. The outer sides are at $100\ ^\circ\text{C}$ (at plate $1$) and $0\ ^\circ\text{C}$. Find the temperature between them.
+Two plates of equal thickness and area have $K_1=2K_2$. The outer sides are at $100\ ^\circ\text{C}$ (at plate $1$) and $0\ ^\circ\text{C}$. Find the temperature between them.
 
-> [!TIP]
-> 🧭 **Think first.** Same heat flow: the drops are like the resistances.
+</details>
 
-**Step 1.** $R_1:R_2=1:2$.
+<details><summary>🧭 <b>Strategy: how to think</b> (open this first, the answer is not inside)</summary>
 
-**Step 2.** Drop in plate 1: $\dfrac13\cdot100$.
+![M10 how to think](./assets/cards/m10-think.webp)
+
+**1. What do the words tell me?**
+
+- "equal thickness and area" → resistance $\propto\dfrac1K$
+- two plates, one after the other → same heat flow
+
+**2. Which idea, and why?** **Drops of temperature are like the resistances.**
+
+**3. My strategy.** Ratio of the resistances, then split $100$ K.
+
+📖 **Not clear yet? Read:** [Lesson 8: Walls in a row and side by side](./00-learn.md#l8)
+
+</details>
+
+<details><summary>✅ <b>Solution</b> (try it first)</summary>
+
+![M10 solution](./assets/cards/m10-solution.webp)
+
+**Step 1.** $R_1:R_2=\dfrac1{K_1}:\dfrac1{K_2}=1:2$.
+
+**Step 2.** Drop in plate 1: $\tfrac13(100)=33.3$ K.
+
+**Step 3.** Between: $66.7\ °$C.
 
 **✅ Answer.** $66.7\ ^\circ\text{C}$
 
-> [!WARNING]
-> **Trap.** The better conductor has the **smaller** drop, not the larger one.
+**🔍 Does it make sense?** The larger drop is in the worse conductor. ✓
+
+**🩺 Where students slip.** The better conductor has the **smaller** drop, not the larger one.
 
 </details>
 
@@ -538,21 +1126,42 @@ Related: [Concepts](./01-concepts.md) · [Practice Range](./03-practice.md) · [
 
 ![M11 Behind or beside each other](./assets/cards/m11.webp)
 
-<details><summary>📝 Text version (copy / search)</summary>
+<details><summary>📝 Question as text</summary>
 
-> ❓ **Question.** Two equal rods have $K=100$ and $300$ W/(m K). Find $K$ of the pair (a) side by side (b) end to end.
+Two equal rods have $K=100$ and $300$ W/(m K). Find $K$ of the pair (a) side by side (b) end to end.
 
-> [!TIP]
-> 🧭 **Think first.** Side by side: heat flows add. End to end: resistances add.
+</details>
 
-**Step 1.** (a) $\dfrac{K_1+K_2}2$.
+<details><summary>🧭 <b>Strategy: how to think</b> (open this first, the answer is not inside)</summary>
 
-**Step 2.** (b) $\dfrac{2K_1K_2}{K_1+K_2}$.
+![M11 how to think](./assets/cards/m11-think.webp)
+
+**1. What do the words tell me?**
+
+- "side by side" → same temperatures, flows add
+- "end to end" → same flow, resistances add
+
+**2. Which idea, and why?** **Like resistors** in parallel and in series.
+
+**3. My strategy.** (a) mean of the $K$. (b) $\dfrac{2L}{KA}=\dfrac L{K_1A}+\dfrac L{K_2A}$.
+
+📖 **Not clear yet? Read:** [Lesson 8: Walls in a row and side by side](./00-learn.md#l8)
+
+</details>
+
+<details><summary>✅ <b>Solution</b> (try it first)</summary>
+
+![M11 solution](./assets/cards/m11-solution.webp)
+
+**Step 1.** (a) $K=\dfrac{100+300}2=200$.
+
+**Step 2.** (b) $\dfrac2K=\dfrac1{100}+\dfrac1{300}=\dfrac4{300}$, $K=150$.
 
 **✅ Answer.** (a) $200$ (b) $150$ W/(m K)
 
-> [!WARNING]
-> **Trap.** Exchanging the two formulas.
+**🔍 Does it make sense?** End to end the poor conductor decides more: $150\lt 200$. ✓
+
+**🩺 Where students slip.** Exchanging the two formulas.
 
 </details>
 
@@ -563,19 +1172,42 @@ Related: [Concepts](./01-concepts.md) · [Practice Range](./03-practice.md) · [
 
 ![M12 Three rods meet](./assets/cards/m12.webp)
 
-<details><summary>📝 Text version (copy / search)</summary>
+<details><summary>📝 Question as text</summary>
 
-> ❓ **Question.** Three equal rods meet at a point. Their free ends are kept at $100\ ^\circ\text{C}$, $40\ ^\circ\text{C}$ and $10\ ^\circ\text{C}$. Find the temperature of the junction.
+Three equal rods meet at a point. Their free ends are kept at $100\ ^\circ\text{C}$, $40\ ^\circ\text{C}$ and $10\ ^\circ\text{C}$. Find the temperature of the junction.
 
-> [!TIP]
-> 🧭 **Think first.** No heat collects at the junction: sum of the inflows zero.
+</details>
+
+<details><summary>🧭 <b>Strategy: how to think</b> (open this first, the answer is not inside)</summary>
+
+![M12 how to think](./assets/cards/m12-think.webp)
+
+**1. What do the words tell me?**
+
+- "meet at a point" → like a junction in a circuit
+- "equal rods" → resistances cancel
+
+**2. Which idea, and why?** **No heat collects** at the junction in the steady state.
+
+**3. My strategy.** Sum of all inflows $=0$.
+
+📖 **Not clear yet? Read:** [Lesson 8: Walls in a row and side by side](./00-learn.md#l8)
+
+</details>
+
+<details><summary>✅ <b>Solution</b> (try it first)</summary>
+
+![M12 solution](./assets/cards/m12-solution.webp)
 
 **Step 1.** $(100-T)+(40-T)+(10-T)=0$.
 
+**Step 2.** $3T=150$, $T=50\ °$C.
+
 **✅ Answer.** $50\ ^\circ\text{C}$
 
-> [!WARNING]
-> **Trap.** Taking the mean of the highest and the lowest.
+**🔍 Does it make sense?** Inflow $50$, outflows $10$ and $40$. ✓
+
+**🩺 Where students slip.** Taking the mean of the highest and the lowest.
 
 </details>
 
@@ -586,21 +1218,44 @@ Related: [Concepts](./01-concepts.md) · [Practice Range](./03-practice.md) · [
 
 ![M13 Cup of tea](./assets/cards/m13.webp)
 
-<details><summary>📝 Text version (copy / search)</summary>
+<details><summary>📝 Question as text</summary>
 
-> ❓ **Question.** Tea cools from $60\ ^\circ\text{C}$ to $50\ ^\circ\text{C}$ in $10$ min. The room has $25\ ^\circ\text{C}$. Find its temperature after another $10$ min.
+Tea cools from $60\ ^\circ\text{C}$ to $50\ ^\circ\text{C}$ in $10$ min. The room has $25\ ^\circ\text{C}$. Find its temperature after another $10$ min.
 
-> [!TIP]
-> 🧭 **Think first.** The **excess** over the room falls by the same factor in equal times.
+</details>
 
-**Step 1.** Excess $35\to25$: factor $\dfrac57$.
+<details><summary>🧭 <b>Strategy: how to think</b> (open this first, the answer is not inside)</summary>
 
-**Step 2.** $25\cdot\dfrac57=17.9$.
+![M13 how to think](./assets/cards/m13-think.webp)
+
+**1. What do the words tell me?**
+
+- "cools in the room" → Newton: look at the **excess** over $25\ °$C
+- "another $10$ min" → the same factor again
+
+**2. Which idea, and why?** **Exponential law:** in equal times the excess falls by the same factor.
+
+**3. My strategy.** Excess before and after, factor, once more.
+
+📖 **Not clear yet? Read:** [Lesson 12: Cooling: fast first, slow later](./00-learn.md#l12)
+
+</details>
+
+<details><summary>✅ <b>Solution</b> (try it first)</summary>
+
+![M13 solution](./assets/cards/m13-solution.webp)
+
+**Step 1.** Excess: $35\to25$ K, factor $\dfrac57$.
+
+**Step 2.** Next: $25\cdot\dfrac57=17.9$ K.
+
+**Step 3.** $T=25+17.9=42.9\ °$C.
 
 **✅ Answer.** $42.9\ ^\circ\text{C}$
 
-> [!WARNING]
-> **Trap.** Answering $40\ ^\circ\text{C}$.
+**🔍 Does it make sense?** It falls by $7$ K now, less than the $10$ K before. ✓
+
+**🩺 Where students slip.** Answering $40\ ^\circ\text{C}$. That would be the same fall again, although the tea is cooler now.
 
 </details>
 
@@ -611,19 +1266,43 @@ Related: [Concepts](./01-concepts.md) · [Practice Range](./03-practice.md) · [
 
 ![M14 Two stars](./assets/cards/m14.webp)
 
-<details><summary>📝 Text version (copy / search)</summary>
+<details><summary>📝 Question as text</summary>
 
-> ❓ **Question.** Two black spheres have the radii $1:2$ and the absolute temperatures $2:1$. Find the ratio of their radiated powers.
+Two black spheres have the radii $1:2$ and the absolute temperatures $2:1$. Find the ratio of their radiated powers.
 
-> [!TIP]
-> 🧭 **Think first.** $P=4\pi r^2\sigma T^4$.
+</details>
 
-**Step 1.** $\dfrac14\cdot16$.
+<details><summary>🧭 <b>Strategy: how to think</b> (open this first, the answer is not inside)</summary>
+
+![M14 how to think](./assets/cards/m14-think.webp)
+
+**1. What do the words tell me?**
+
+- "radii", "absolute temperatures" → $P\propto r^2T^4$
+
+**2. Which idea, and why?** **Stefan's law** with the surface of a ball.
+
+**3. My strategy.** Multiply both factors.
+
+📖 **Not clear yet? Read:** [Lesson 11: The colour of hot things](./00-learn.md#l11)
+
+</details>
+
+<details><summary>✅ <b>Solution</b> (try it first)</summary>
+
+![M14 solution](./assets/cards/m14-solution.webp)
+
+**Step 1.** Surface: $\left(\tfrac12\right)^2=\tfrac14$.
+
+**Step 2.** Temperature: $2^4=16$.
+
+**Step 3.** $\tfrac14\cdot16=4$.
 
 **✅ Answer.** $4:1$
 
-> [!WARNING]
-> **Trap.** Using $r^3$ or $T^2$.
+**🔍 Does it make sense?** The fourth power beats the size. ✓
+
+**🩺 Where students slip.** Using $r^3$ or $T^2$.
 
 </details>
 
@@ -634,21 +1313,42 @@ Related: [Concepts](./01-concepts.md) · [Practice Range](./03-practice.md) · [
 
 ![M15 Hot blue star](./assets/cards/m15.webp)
 
-<details><summary>📝 Text version (copy / search)</summary>
+<details><summary>📝 Question as text</summary>
 
-> ❓ **Question.** A star radiates most at $290$ nm. Find its surface temperature. How many times more power per square metre does it radiate than the Sun ($5800$ K)?
+A star radiates most at $290$ nm. Find its surface temperature. How many times more power per square metre does it radiate than the Sun ($5800$ K)?
 
-> [!TIP]
-> 🧭 **Think first.** Wien for $T$, Stefan for the power.
+</details>
 
-**Step 1.** $T=\dfrac{2.9\times10^{-3}}{2.9\times10^{-7}}$.
+<details><summary>🧭 <b>Strategy: how to think</b> (open this first, the answer is not inside)</summary>
 
-**Step 2.** $\left(\dfrac{10000}{5800}\right)^4$.
+![M15 how to think](./assets/cards/m15-think.webp)
+
+**1. What do the words tell me?**
+
+- "radiates most at $290$ nm" → Wien gives $T$
+- "power per square metre" → Stefan, no radius
+
+**2. Which idea, and why?** **Two laws in a row.**
+
+**3. My strategy.** $T=\dfrac b{\lambda_m}$, then the ratio to the fourth power.
+
+📖 **Not clear yet? Read:** [Lesson 11: The colour of hot things](./00-learn.md#l11)
+
+</details>
+
+<details><summary>✅ <b>Solution</b> (try it first)</summary>
+
+![M15 solution](./assets/cards/m15-solution.webp)
+
+**Step 1.** $T=\dfrac{2.9\times10^{-3}}{2.9\times10^{-7}}=10^4$ K.
+
+**Step 2.** $\left(\dfrac{10000}{5800}\right)^4=(1.724)^4=8.8$.
 
 **✅ Answer.** $10^4$ K; $8.8$ times
 
-> [!WARNING]
-> **Trap.** Thinking that blue means cooler.
+**🔍 Does it make sense?** Shorter wavelength, hotter star. ✓
+
+**🩺 Where students slip.** Thinking that blue means cooler.
 
 </details>
 
@@ -662,23 +1362,51 @@ Related: [Concepts](./01-concepts.md) · [Practice Range](./03-practice.md) · [
 
 ![A1 Ice on a pond](./assets/cards/a1.webp)
 
-<details><summary>📝 Text version (copy / search)</summary>
+<details><summary>📝 Question as text</summary>
 
-> ❓ **Question.** *(Numerical)* The air above a pond has $-10\ ^\circ\text{C}$, the water $0\ ^\circ\text{C}$. Find the time until the ice is $10$ cm thick, and the time for the next $10$ cm. (Ice: $900$ kg/m³, $K=2.1$ W/(m K))
+*(Numerical)* The air above a pond has $-10\ ^\circ\text{C}$, the water $0\ ^\circ\text{C}$. Find the time until the ice is $10$ cm thick, and the time for the next $10$ cm. (Ice: $900$ kg/m³, $K=2.1$ W/(m K))
 
-> [!TIP]
-> 🧭 **Think first.** The heat set free by freezing must pass through the ice that is already there.
+</details>
 
-**Step 1.** $\rho L\dfrac{dx}{dt}=\dfrac{K\theta}x$.
+<details><summary>🧭 <b>Strategy: how to think</b> (open this first, the answer is not inside)</summary>
 
-**Step 2.** $t=\dfrac{\rho Lx^2}{2K\theta}=\dfrac{900\cdot3.36\times10^5\cdot0.01}{2\cdot2.1\cdot10}$.
+![A1 how to think](./assets/cards/a1-think.webp)
 
-**Step 3.** $t\propto x^2$: for $20$ cm four times as long.
+**1. What is happening?** Water freezes at the lower side of the ice. Its heat must go up through the ice. The thicker the ice, the slower this is.
+
+**2. What do the words tell me?**
+
+- "time until the ice is $10$ cm" → growth is not even
+- air and water temperatures fixed → the drop over the ice is $10$ K
+
+**3. What do I want, and what is my plan?**
+
+- I want: Two times.
+- **My strategy:** Heat set free by $dx$ = heat conducted in $dt$. Integrate.
+
+**4. Which idea, and why?** **Conduction with growing thickness:** $H=\dfrac{KA\theta}x$.
+
+📖 **Not clear yet? Read:** [Lesson 9: When the area changes, and ice on a pond](./00-learn.md#l9)
+
+</details>
+
+<details><summary>✅ <b>Solution</b> (try it first)</summary>
+
+![A1 solution](./assets/cards/a1-solution.webp)
+
+**Step 1.** $\rho AL_f\thinspace dx=\dfrac{KA\theta}x\thinspace dt$.
+
+**Step 2.** Integrate: $\rho L_f\dfrac{x^2}2=K\theta t$, so $t=\dfrac{\rho L_fx^2}{2K\theta}$.
+
+**Step 3.** $t=\dfrac{900(3.36\times10^5)(0.01)}{2(2.1)(10)}=7.2\times10^4$ s $=20$ h.
+
+**Step 4.** $20$ cm: four times, $80$ h. So the next $10$ cm take $60$ h.
 
 **✅ Answer.** $7.2\times10^4$ s $=20$ h; then $60$ h
 
-> [!WARNING]
-> **Trap.** Thinking that the thickness grows evenly.
+**🔍 Does it make sense?** Ice protects the water below it. ✓
+
+**🩺 Where students slip.** Thinking that the thickness grows evenly.
 
 </details>
 
@@ -689,21 +1417,48 @@ Related: [Concepts](./01-concepts.md) · [Practice Range](./03-practice.md) · [
 
 ![A2 Heat through a hollow ball](./assets/cards/a2.webp)
 
-<details><summary>📝 Text version (copy / search)</summary>
+<details><summary>📝 Question as text</summary>
 
-> ❓ **Question.** *(Numerical)* A hollow ball ($K=0.5$ W/(m K), radii $10$ cm and $20$ cm) is $50$ K hotter inside than outside. Find the heat flow.
+*(Numerical)* A hollow ball ($K=0.5$ W/(m K), radii $10$ cm and $20$ cm) is $50$ K hotter inside than outside. Find the heat flow.
 
-> [!TIP]
-> 🧭 **Think first.** The area grows with $r$: integrate the resistance of thin shells.
+</details>
 
-**Step 1.** $R=\displaystyle\int_{r_1}^{r_2}\dfrac{dr}{4\pi Kr^2}=\dfrac{r_2-r_1}{4\pi Kr_1r_2}$.
+<details><summary>🧭 <b>Strategy: how to think</b> (open this first, the answer is not inside)</summary>
 
-**Step 2.** $H=\dfrac{4\pi\cdot0.5\cdot0.02\cdot50}{0.1}$.
+![A2 how to think](./assets/cards/a2-think.webp)
+
+**1. What is happening?** Heat flows from the inside of a ball to the outside. The way gets wider and wider.
+
+**2. What do the words tell me?**
+
+- "hollow ball" → the area $4\pi r^2$ changes
+
+**3. What do I want, and what is my plan?**
+
+- I want: The heat flow.
+- **My strategy:** Resistance of a thin shell, add all shells, then $H=\dfrac{\Delta T}R$.
+
+**4. Which idea, and why?** **Layers in a row:** same $H$ through every shell.
+
+📖 **Not clear yet? Read:** [Lesson 9: When the area changes, and ice on a pond](./00-learn.md#l9)
+
+</details>
+
+<details><summary>✅ <b>Solution</b> (try it first)</summary>
+
+![A2 solution](./assets/cards/a2-solution.webp)
+
+**Step 1.** $dR=\dfrac{dr}{4\pi Kr^2}$.
+
+**Step 2.** $R=\dfrac1{4\pi K}\left(\dfrac1{r_1}-\dfrac1{r_2}\right)=\dfrac{r_2-r_1}{4\pi Kr_1r_2}$.
+
+**Step 3.** $H=\dfrac{4\pi(0.5)(0.1)(0.2)(50)}{0.1}=63$ W.
 
 **✅ Answer.** $63$ W
 
-> [!WARNING]
-> **Trap.** Using the area at the mean radius.
+**🔍 Does it make sense?** The effective area is $4\pi r_1r_2$, between the inner and the outer surface. ✓
+
+**🩺 Where students slip.** Using the area at the mean radius.
 
 </details>
 
@@ -714,21 +1469,47 @@ Related: [Concepts](./01-concepts.md) · [Practice Range](./03-practice.md) · [
 
 ![A3 Pipe with insulation](./assets/cards/a3.webp)
 
-<details><summary>📝 Text version (copy / search)</summary>
+<details><summary>📝 Question as text</summary>
 
-> ❓ **Question.** *(Numerical)* A pipe of length $L$ has the inner radius $r_1$ and the outer radius $r_2$. Find its thermal resistance. By which factor does the resistance grow if $\dfrac{r_2}{r_1}$ changes from $2$ to $4$?
+*(Numerical)* A pipe of length $L$ has the inner radius $r_1$ and the outer radius $r_2$. Find its thermal resistance. By which factor does the resistance grow if $\dfrac{r_2}{r_1}$ changes from $2$ to $4$?
 
-> [!TIP]
-> 🧭 **Think first.** Thin tubes with the area $2\pi rL$.
+</details>
 
-**Step 1.** $R=\displaystyle\int_{r_1}^{r_2}\dfrac{dr}{2\pi KLr}$.
+<details><summary>🧭 <b>Strategy: how to think</b> (open this first, the answer is not inside)</summary>
 
-**Step 2.** $\dfrac{\ln4}{\ln2}$.
+![A3 how to think](./assets/cards/a3-think.webp)
+
+**1. What is happening?** Heat leaks out of a hot pipe through its insulation.
+
+**2. What do the words tell me?**
+
+- "pipe", $r_1$ and $r_2$ → area $2\pi rL$ changes
+- "by which factor" → only the logarithm matters
+
+**3. What do I want, and what is my plan?**
+
+- I want: $R$, and the ratio.
+- **My strategy:** Add thin tubes. Then compare $\ln4$ with $\ln2$.
+
+**4. Which idea, and why?** **Layers in a row**, here with the area $2\pi rL$.
+
+📖 **Not clear yet? Read:** [Lesson 9: When the area changes, and ice on a pond](./00-learn.md#l9)
+
+</details>
+
+<details><summary>✅ <b>Solution</b> (try it first)</summary>
+
+![A3 solution](./assets/cards/a3-solution.webp)
+
+**Step 1.** $R=\displaystyle\int_{r_1}^{r_2}\dfrac{dr}{2\pi KLr}=\dfrac{\ln(r_2/r_1)}{2\pi KL}$.
+
+**Step 2.** $\dfrac{\ln4}{\ln2}=2$.
 
 **✅ Answer.** $R=\dfrac{\ln(r_2/r_1)}{2\pi KL}$; factor $2$
 
-> [!WARNING]
-> **Trap.** Using $\dfrac{r_2-r_1}{KA}$ for a thick wall.
+**🔍 Does it make sense?** More insulation helps less and less, as the logarithm grows slowly. ✓
+
+**🩺 Where students slip.** Using $\dfrac{r_2-r_1}{KA}$ for a thick wall.
 
 </details>
 
@@ -739,19 +1520,49 @@ Related: [Concepts](./01-concepts.md) · [Practice Range](./03-practice.md) · [
 
 ![A4 Tapered rod](./assets/cards/a4.webp)
 
-<details><summary>📝 Text version (copy / search)</summary>
+<details><summary>📝 Question as text</summary>
 
-> ❓ **Question.** *(Numerical)* A rod of length $L$ gets evenly thinner from the radius $r_1$ to $r_2$. Its side is insulated, the ends differ by $\Delta T$. Find the heat flow.
+*(Numerical)* A rod of length $L$ gets evenly thinner from the radius $r_1$ to $r_2$. Its side is insulated, the ends differ by $\Delta T$. Find the heat flow.
 
-> [!TIP]
-> 🧭 **Think first.** The same integral as for the stretched tapered rod in Chapter 7.
+</details>
 
-**Step 1.** $R=\displaystyle\int_0^L\dfrac{dx}{K\pi r(x)^2}=\dfrac L{\pi Kr_1r_2}$.
+<details><summary>🧭 <b>Strategy: how to think</b> (open this first, the answer is not inside)</summary>
+
+![A4 how to think](./assets/cards/a4-think.webp)
+
+**1. What is happening?** Heat flows along a rod that gets thinner. In the thin part it needs a larger drop of temperature.
+
+**2. What do the words tell me?**
+
+- "side insulated" → the same $H$ everywhere
+- "evenly thinner" → radius linear in $x$
+
+**3. What do I want, and what is my plan?**
+
+- I want: $H$.
+- **My strategy:** Add thin discs, as for the stretched rod.
+
+**4. Which idea, and why?** **Resistances in a row:** $dR=\dfrac{dx}{K\pi r^2}$.
+
+📖 **Not clear yet? Read:** [Lesson 9: When the area changes, and ice on a pond](./00-learn.md#l9)
+
+</details>
+
+<details><summary>✅ <b>Solution</b> (try it first)</summary>
+
+![A4 solution](./assets/cards/a4-solution.webp)
+
+**Step 1.** $r=r_1+\dfrac{r_2-r_1}Lx$, $dx=\dfrac L{r_2-r_1}dr$.
+
+**Step 2.** $R=\dfrac L{\pi K(r_2-r_1)}\left(\dfrac1{r_1}-\dfrac1{r_2}\right)=\dfrac L{\pi Kr_1r_2}$.
+
+**Step 3.** $H=\dfrac{\Delta T}R=\dfrac{\pi Kr_1r_2\Delta T}L$.
 
 **✅ Answer.** $H=\dfrac{\pi Kr_1r_2\Delta T}L$
 
-> [!WARNING]
-> **Trap.** Using the mean of the two areas.
+**🔍 Does it make sense?** $r_1=r_2$: $\dfrac{KA\Delta T}L$. ✓
+
+**🩺 Where students slip.** Using the mean of the two areas.
 
 </details>
 
@@ -762,23 +1573,51 @@ Related: [Concepts](./01-concepts.md) · [Practice Range](./03-practice.md) · [
 
 ![A5 Solid and hollow ball](./assets/cards/a5.webp)
 
-<details><summary>📝 Text version (copy / search)</summary>
+<details><summary>📝 Question as text</summary>
 
-> ❓ **Question.** *(One or more correct)* A solid and a hollow ball are made of the same metal, have the same outer radius and surface, and the same temperature. They hang in a cold room.<br>(A) At the start both lose the same power.<br>(B) The hollow ball cools faster.<br>(C) Both temperatures fall equally fast.<br>(D) At the end both have the room temperature.
+*(One or more correct)* A solid and a hollow ball are made of the same metal, have the same outer radius and surface, and the same temperature. They hang in a cold room.<br>(A) At the start both lose the same power.<br>(B) The hollow ball cools faster.<br>(C) Both temperatures fall equally fast.<br>(D) At the end both have the room temperature.
 
-> [!TIP]
-> 🧭 **Think first.** Power depends on the surface, the change of temperature also on $mc$.
+</details>
 
-**Step 1.** **(A) true.** Same surface and temperature.
+<details><summary>🧭 <b>Strategy: how to think</b> (open this first, the answer is not inside)</summary>
 
-**Step 2.** **(B) true, (C) false.** $\dfrac{dT}{dt}=-\dfrac P{mc}$ with a smaller $m$.
+![A5 how to think](./assets/cards/a5-think.webp)
 
-**Step 3.** **(D) true.**
+**1. What is happening?** Two balls look the same, but one is hollow. They cool in a cold room.
+
+**2. What do the words tell me?**
+
+- "same outer radius and surface" → same radiated power
+- "hollow" → less mass
+
+**3. What do I want, and what is my plan?**
+
+- I want: True or false.
+- **My strategy:** Power from the surface. Fall of temperature from $\dfrac P{mc}$.
+
+**4. Which idea, and why?** **Two different questions:** how much heat per second, and how fast the temperature falls.
+
+📖 **Not clear yet? Read:** [Lesson 12: Cooling: fast first, slow later](./00-learn.md#l12)
+
+</details>
+
+<details><summary>✅ <b>Solution</b> (try it first)</summary>
+
+![A5 solution](./assets/cards/a5-solution.webp)
+
+**Step 1.** Same surface and temperature: same power. **(A) true.**
+
+**Step 2.** $\dfrac{dT}{dt}=-\dfrac P{mc}$: smaller $m$, faster. **(B) true.**
+
+**Step 3.** So not equally fast. **(C) false.**
+
+**Step 4.** In the end both are as warm as the room. **(D) true.**
 
 **✅ Answer.** (A), (B), (D)
 
-> [!WARNING]
-> **Trap.** Mixing up lost power and fall of temperature.
+**🔍 Does it make sense?** An empty pan cools faster than a full one. ✓
+
+**🩺 Where students slip.** Mixing up lost power and fall of temperature.
 
 </details>
 
@@ -789,26 +1628,58 @@ Related: [Concepts](./01-concepts.md) · [Practice Range](./03-practice.md) · [
 
 ![A6 Matching: powers](./assets/cards/a6.webp)
 
-<details><summary>📝 Text version (copy / search)</summary>
+<details><summary>📝 Question as text</summary>
 
-> ❓ **Question.** *(Matching)* Match the quantity with its dependence.
->
-> | Quantity | Proportional to |
-> |---|---|
-> | (P) power of a black body with $T$ | (1) $T^{-1}$ |
-> | (Q) wavelength of the maximum with $T$ | (2) $t^{1/2}$ |
-> | (R) heat loss with a small excess $\Delta T$ | (3) $T^4$ |
-> | (S) thickness of ice with the time $t$ | (4) $\Delta T$ |
+*(Matching)* Match the quantity with its dependence.
 
-> [!TIP]
-> 🧭 **Think first.** Stefan, Wien, Newton, pond.
+| Quantity | Proportional to |
+|---|---|
+| (P) power of a black body with $T$ | (1) $T^{-1}$ |
+| (Q) wavelength of the maximum with $T$ | (2) $t^{1/2}$ |
+| (R) heat loss with a small excess $\Delta T$ | (3) $T^4$ |
+| (S) thickness of ice with the time $t$ | (4) $\Delta T$ |
 
-**Step 1.** S: $t\propto x^2$.
+</details>
+
+<details><summary>🧭 <b>Strategy: how to think</b> (open this first, the answer is not inside)</summary>
+
+![A6 how to think](./assets/cards/a6-think.webp)
+
+**1. What is happening?** Four laws of this chapter, each with its own power.
+
+**2. What do the words tell me?**
+
+- "black body", "maximum" → Stefan and Wien
+- "small excess" → Newton; "ice" => pond
+
+**3. What do I want, and what is my plan?**
+
+- I want: The right power for each.
+- **My strategy:** Name the law first, then read the power.
+
+**4. Which idea, and why?** **Each law has one characteristic power.**
+
+📖 **Not clear yet? Read:** [Lesson 11: The colour of hot things](./00-learn.md#l11)
+
+</details>
+
+<details><summary>✅ <b>Solution</b> (try it first)</summary>
+
+![A6 solution](./assets/cards/a6-solution.webp)
+
+**Step 1.** P: $P\propto T^4$ → 3.
+
+**Step 2.** Q: $\lambda_m\propto T^{-1}$ → 1.
+
+**Step 3.** R: $\propto\Delta T$ → 4.
+
+**Step 4.** S: $t\propto x^2$, so $x\propto t^{1/2}$ → 2.
 
 **✅ Answer.** P→3, Q→1, R→4, S→2
 
-> [!WARNING]
-> **Trap.** Using $T^4$ for a small excess. There $T^4-T_0^4\approx4T_0^3\Delta T$.
+**🔍 Does it make sense?** Each number is used once. ✓
+
+**🩺 Where students slip.** Using $T^4$ for a small excess. There $T^4-T_0^4\approx4T_0^3\Delta T$.
 
 </details>
 
@@ -819,19 +1690,49 @@ Related: [Concepts](./01-concepts.md) · [Practice Range](./03-practice.md) · [
 
 ![A7 Two columns](./assets/cards/a7.webp)
 
-<details><summary>📝 Text version (copy / search)</summary>
+<details><summary>📝 Question as text</summary>
 
-> ❓ **Question.** *(Numerical)* A U-tube contains a liquid. One arm is kept at $0\ ^\circ\text{C}$, the other at $100\ ^\circ\text{C}$. The columns are $100.0$ cm and $102.0$ cm high. Find the true $\gamma$ of the liquid.
+*(Numerical)* A U-tube contains a liquid. One arm is kept at $0\ ^\circ\text{C}$, the other at $100\ ^\circ\text{C}$. The columns are $100.0$ cm and $102.0$ cm high. Find the true $\gamma$ of the liquid.
 
-> [!TIP]
-> 🧭 **Think first.** Equal pressure at the bottom: $\rho_0h_0=\rho_th_t$. The width of the tube does not matter.
+</details>
 
-**Step 1.** $\rho_t=\dfrac{\rho_0}{1+\gamma t}$, so $1+\gamma t=\dfrac{102}{100}$.
+<details><summary>🧭 <b>Strategy: how to think</b> (open this first, the answer is not inside)</summary>
+
+![A7 how to think](./assets/cards/a7-think.webp)
+
+**1. What is happening?** One arm is cold, the other hot. The hot liquid is lighter and stands higher.
+
+**2. What do the words tell me?**
+
+- "U-tube" → equal pressure at the bottom
+- "true $\gamma$" → of the liquid itself
+
+**3. What do I want, and what is my plan?**
+
+- I want: $\gamma$.
+- **My strategy:** $\rho_0h_0=\rho_th_t$ with $\rho_t=\dfrac{\rho_0}{1+\gamma t}$.
+
+**4. Which idea, and why?** **Pressure depends only on height and density**, not on the width of the tube.
+
+📖 **Not clear yet? Read:** [Lesson 3: Liquids, and the strange water](./00-learn.md#l3)
+
+</details>
+
+<details><summary>✅ <b>Solution</b> (try it first)</summary>
+
+![A7 solution](./assets/cards/a7-solution.webp)
+
+**Step 1.** $\dfrac{h_t}{h_0}=\dfrac{\rho_0}{\rho_t}=1+\gamma t$.
+
+**Step 2.** $1+100\gamma=1.02$.
+
+**Step 3.** $\gamma=2\times10^{-4}$ per K.
 
 **✅ Answer.** $2\times10^{-4}$ per K
 
-> [!WARNING]
-> **Trap.** Correcting for the expansion of the glass. Here it is not needed.
+**🔍 Does it make sense?** Close to mercury ($1.8\times10^{-4}$). ✓
+
+**🩺 Where students slip.** Correcting for the expansion of the glass. Here it is not needed.
 
 </details>
 
@@ -842,21 +1743,50 @@ Related: [Concepts](./01-concepts.md) · [Practice Range](./03-practice.md) · [
 
 ![A8 Flowing water](./assets/cards/a8.webp)
 
-<details><summary>📝 Text version (copy / search)</summary>
+<details><summary>📝 Question as text</summary>
 
-> ❓ **Question.** *(Numerical)* Water flows through a tube with an electric heater. At $22$ W and $1$ g/s it gets $5$ K warmer. At $2$ g/s the heater needs $43$ W for the same $5$ K. Find the specific heat and the heat loss.
+*(Numerical)* Water flows through a tube with an electric heater. At $22$ W and $1$ g/s it gets $5$ K warmer. At $2$ g/s the heater needs $43$ W for the same $5$ K. Find the specific heat and the heat loss.
 
-> [!TIP]
-> 🧭 **Think first.** Same temperatures, so the same loss $h$ in both runs.
+</details>
 
-**Step 1.** $22=10^{-3}c\cdot5+h$, $43=2\times10^{-3}c\cdot5+h$.
+<details><summary>🧭 <b>Strategy: how to think</b> (open this first, the answer is not inside)</summary>
 
-**Step 2.** Subtract: $21=5\times10^{-3}c$.
+![A8 how to think](./assets/cards/a8-think.webp)
+
+**1. What is happening?** Water is heated while it flows. A part of the heater's power is lost to the air.
+
+**2. What do the words tell me?**
+
+- two runs with the same temperatures → the same loss
+
+**3. What do I want, and what is my plan?**
+
+- I want: $c$ and the loss $h$.
+- **My strategy:** Energy balance for both runs, then subtract.
+
+**4. Which idea, and why?** **Power in = power for the water + loss.** The unknown loss drops out in the difference.
+
+📖 **Not clear yet? Read:** [Lesson 8: Walls in a row and side by side](./00-learn.md#l8)
+
+</details>
+
+<details><summary>✅ <b>Solution</b> (try it first)</summary>
+
+![A8 solution](./assets/cards/a8-solution.webp)
+
+**Step 1.** $22=10^{-3}c(5)+h$.
+
+**Step 2.** $43=2\times10^{-3}c(5)+h$.
+
+**Step 3.** Subtract: $21=5\times10^{-3}c$, $c=4200$ J/(kg K).
+
+**Step 4.** $h=22-21=1$ W.
 
 **✅ Answer.** $4200$ J/(kg K); $1$ W
 
-> [!WARNING]
-> **Trap.** Using one run only and forgetting the loss.
+**🔍 Does it make sense?** The known value of water. ✓
+
+**🩺 Where students slip.** Using one run only and forgetting the loss.
 
 </details>
 
@@ -867,19 +1797,46 @@ Related: [Concepts](./01-concepts.md) · [Practice Range](./03-practice.md) · [
 
 ![A9 Very cold solid](./assets/cards/a9.webp)
 
-<details><summary>📝 Text version (copy / search)</summary>
+<details><summary>📝 Question as text</summary>
 
-> ❓ **Question.** *(Numerical)* Near absolute zero the specific heat of a solid follows $c=aT^3$ with $a=0.02$ J/(kg K⁴). Find the heat that warms $1$ kg from $10$ K to $20$ K.
+*(Numerical)* Near absolute zero the specific heat of a solid follows $c=aT^3$ with $a=0.02$ J/(kg K⁴). Find the heat that warms $1$ kg from $10$ K to $20$ K.
 
-> [!TIP]
-> 🧭 **Think first.** $c$ is not constant: integrate.
+</details>
 
-**Step 1.** $Q=\displaystyle\int_{10}^{20}aT^3dT=\dfrac a4(20^4-10^4)=0.005\cdot150000$.
+<details><summary>🧭 <b>Strategy: how to think</b> (open this first, the answer is not inside)</summary>
+
+![A9 how to think](./assets/cards/a9-think.webp)
+
+**1. What is happening?** Near absolute zero a solid takes up heat more easily the warmer it is.
+
+**2. What do the words tell me?**
+
+- $c=aT^3$ → not constant: integrate
+
+**3. What do I want, and what is my plan?**
+
+- I want: The heat from $10$ to $20$ K.
+- **My strategy:** $Q=\displaystyle\int mc\thinspace dT$.
+
+**4. Which idea, and why?** **Small steps:** in each step $dT$ the value of $c$ is fixed.
+
+📖 **Not clear yet? Read:** [Lesson 6: Mixing: what one loses the other gains](./00-learn.md#l6)
+
+</details>
+
+<details><summary>✅ <b>Solution</b> (try it first)</summary>
+
+![A9 solution](./assets/cards/a9-solution.webp)
+
+**Step 1.** $Q=\displaystyle\int_{10}^{20}0.02T^3\thinspace dT=\dfrac{0.02}4(20^4-10^4)$.
+
+**Step 2.** $=0.005(160000-10000)=750$ J.
 
 **✅ Answer.** $750$ J
 
-> [!WARNING]
-> **Trap.** Using $c$ at $15$ K: $675$ J.
+**🔍 Does it make sense?** With $c$ at $10$ K: $200$ J, at $20$ K: $1600$ J. $750$ lies between. ✓
+
+**🩺 Where students slip.** Using $c$ at $15$ K: $675$ J.
 
 </details>
 
@@ -890,21 +1847,49 @@ Related: [Concepts](./01-concepts.md) · [Practice Range](./03-practice.md) · [
 
 ![A10 Temperature of the Earth](./assets/cards/a10.webp)
 
-<details><summary>📝 Text version (copy / search)</summary>
+<details><summary>📝 Question as text</summary>
 
-> ❓ **Question.** *(Numerical)* Sunlight brings $1360$ W per m² (at right angles) to the Earth. $30\thinspace \%$ is reflected. Find the temperature at which the Earth radiates as much as it takes in (black body for heat radiation).
+*(Numerical)* Sunlight brings $1360$ W per m² (at right angles) to the Earth. $30\thinspace \%$ is reflected. Find the temperature at which the Earth radiates as much as it takes in (black body for heat radiation).
 
-> [!TIP]
-> 🧭 **Think first.** It catches light with the disc $\pi R^2$ and radiates from the whole surface $4\pi R^2$.
+</details>
 
-**Step 1.** $0.7\cdot1360\cdot\pi R^2=4\pi R^2\sigma T^4$.
+<details><summary>🧭 <b>Strategy: how to think</b> (open this first, the answer is not inside)</summary>
 
-**Step 2.** $T^4=\dfrac{952}{4\cdot5.67\times10^{-8}}$.
+![A10 how to think](./assets/cards/a10-think.webp)
+
+**1. What is happening?** The Sun warms one side of the Earth. The whole Earth radiates heat into space. In balance both are equal.
+
+**2. What do the words tell me?**
+
+- "$30\%$ is reflected" → $70\%$ is absorbed
+- light comes from one side → it hits the disc $\pi R^2$
+
+**3. What do I want, and what is my plan?**
+
+- I want: The balance temperature.
+- **My strategy:** Power in = power out. $R$ cancels.
+
+**4. Which idea, and why?** **Heat balance** with Stefan's law.
+
+📖 **Not clear yet? Read:** [Lesson 13: Balance: why the Earth has 15 °C](./00-learn.md#l13)
+
+</details>
+
+<details><summary>✅ <b>Solution</b> (try it first)</summary>
+
+![A10 solution](./assets/cards/a10-solution.webp)
+
+**Step 1.** $0.7(1360)\pi R^2=4\pi R^2\sigma T^4$.
+
+**Step 2.** $T^4=\dfrac{952}{4(5.67\times10^{-8})}=4.2\times10^9$.
+
+**Step 3.** $T=255$ K $=-18\ °$C.
 
 **✅ Answer.** $255$ K $=-18\ ^\circ\text{C}$
 
-> [!WARNING]
-> **Trap.** Forgetting the factor $4$. The real mean is $+15\ ^\circ\text{C}$: our air keeps heat back (greenhouse effect).
+**🔍 Does it make sense?** Really $+15\ °$C: the greenhouse effect of our air adds the rest. ✓
+
+**🩺 Where students slip.** Forgetting the factor $4$. The real mean is $+15\ ^\circ\text{C}$: our air keeps heat back (greenhouse effect).
 
 </details>
 
@@ -915,21 +1900,39 @@ Related: [Concepts](./01-concepts.md) · [Practice Range](./03-practice.md) · [
 
 ![A11 Heat shield](./assets/cards/a11.webp)
 
-<details><summary>📝 Text version (copy / search)</summary>
+<details><summary>📝 Question as text</summary>
 
-> ❓ **Question.** *(Numerical)* Two large black plates have $600$ K and $300$ K. A thin black sheet is put between them. Find its temperature and the factor by which the heat flow falls.
+*(Numerical)* Two large black plates have $600$ K and $300$ K. A thin black sheet is put between them. Find its temperature and the factor by which the heat flow falls.
 
-> [!TIP]
-> 🧭 **Think first.** In balance the sheet takes in as much as it gives on both sides.
+</details>
 
-**Step 1.** $T_1^4-T^4=T^4-T_2^4$: $T^4=\dfrac{600^4+300^4}2$.
+<details><summary>🧭 <b>One hint</b> (build the strategy yourself)</summary>
 
-**Step 2.** Flow now: $\sigma(T_1^4-T^4)=\dfrac12\sigma(T_1^4-T_2^4)$.
+![A11 hint](./assets/cards/a11-think.webp)
+
+In the steady state the sheet neither warms nor cools. Write its balance with $T^4$.
+
+📖 **Not clear yet? Read:** [Lesson 13: Balance: why the Earth has 15 °C](./00-learn.md#l13)
+
+</details>
+
+<details><summary>✅ <b>Solution</b> (try it first)</summary>
+
+![A11 solution](./assets/cards/a11-solution.webp)
+
+> **Compare with your strategy.** Inflow from the hot side = outflow to the cold side. Then compare the flow with and without the sheet.
+
+**Step 1.** $T_1^4-T^4=T^4-T_2^4$, $T^4=\dfrac{600^4+300^4}2=6.9\times10^{10}$.
+
+**Step 2.** $T=512$ K.
+
+**Step 3.** Flow now: $\sigma(T_1^4-T^4)=\tfrac12\sigma(T_1^4-T_2^4)$: half.
 
 **✅ Answer.** $512$ K; half
 
-> [!WARNING]
-> **Trap.** Taking the mean temperature $450$ K.
+**🔍 Does it make sense?** $n$ sheets would leave $\dfrac1{n+1}$. Space blankets work like this. ✓
+
+**🩺 Where students slip.** Taking the mean temperature $450$ K.
 
 </details>
 
@@ -940,21 +1943,39 @@ Related: [Concepts](./01-concepts.md) · [Practice Range](./03-practice.md) · [
 
 ![A12 Ball in space](./assets/cards/a12.webp)
 
-<details><summary>📝 Text version (copy / search)</summary>
+<details><summary>📝 Question as text</summary>
 
-> ❓ **Question.** *(Numerical)* A black iron ball ($r=5$ cm, $7800$ kg/m³, $450$ J/(kg K)) cools in empty, very cold space. Find the time from $600$ K to $300$ K.
+*(Numerical)* A black iron ball ($r=5$ cm, $7800$ kg/m³, $450$ J/(kg K)) cools in empty, very cold space. Find the time from $600$ K to $300$ K.
 
-> [!TIP]
-> 🧭 **Think first.** Newton's law is not allowed here. Use $T^4$.
+</details>
 
-**Step 1.** $\dfrac43\pi r^3\rho c\dfrac{dT}{dt}=-4\pi r^2\sigma T^4$.
+<details><summary>🧭 <b>One hint</b> (build the strategy yourself)</summary>
 
-**Step 2.** $t=\dfrac{\rho cr}{9\sigma}\left(\dfrac1{300^3}-\dfrac1{600^3}\right)=3.44\times10^{11}\cdot3.24\times10^{-8}$.
+![A12 hint](./assets/cards/a12-think.webp)
+
+What is the cooling power at the temperature $T$? It changes all the time, so write an equation for $dT$ in the time $dt$.
+
+📖 **Not clear yet? Read:** [Lesson 13: Balance: why the Earth has 15 °C](./00-learn.md#l13)
+
+</details>
+
+<details><summary>✅ <b>Solution</b> (try it first)</summary>
+
+![A12 solution](./assets/cards/a12-solution.webp)
+
+> **Compare with your strategy.** $mc\dfrac{dT}{dt}=-\sigma AT^4$, separate, integrate $T^{-4}$.
+
+**Step 1.** $\tfrac43\pi r^3\rho c\dfrac{dT}{dt}=-4\pi r^2\sigma T^4$, so $dt=-\dfrac{\rho cr}{3\sigma}\dfrac{dT}{T^4}$.
+
+**Step 2.** $t=\dfrac{\rho cr}{9\sigma}\left(\dfrac1{300^3}-\dfrac1{600^3}\right)$.
+
+**Step 3.** $=\dfrac{7800(450)(0.05)}{9(5.67\times10^{-8})}(3.24\times10^{-8})=1.1\times10^4$ s.
 
 **✅ Answer.** $1.1\times10^4$ s (about $3$ h)
 
-> [!WARNING]
-> **Trap.** Using a constant power.
+**🔍 Does it make sense?** With the full starting power it would be only $2400$ s. Radiation gets weak when it cools. ✓
+
+**🩺 Where students slip.** Using a constant power.
 
 </details>
 
@@ -965,21 +1986,39 @@ Related: [Concepts](./01-concepts.md) · [Practice Range](./03-practice.md) · [
 
 ![A13 Cube of rods](./assets/cards/a13.webp)
 
-<details><summary>📝 Text version (copy / search)</summary>
+<details><summary>📝 Question as text</summary>
 
-> ❓ **Question.** *(Numerical)* Twelve equal rods, each with the thermal resistance $12$ K/W, form a cube. Two opposite corners (space diagonal) are kept at $100\ ^\circ\text{C}$ and $0\ ^\circ\text{C}$. Find the heat flow.
+*(Numerical)* Twelve equal rods, each with the thermal resistance $12$ K/W, form a cube. Two opposite corners (space diagonal) are kept at $100\ ^\circ\text{C}$ and $0\ ^\circ\text{C}$. Find the heat flow.
 
-> [!TIP]
-> 🧭 **Think first.** By symmetry the flow splits into $3$, $6$, $3$ equal parts.
+</details>
 
-**Step 1.** Drop: $\dfrac H3R+\dfrac H6R+\dfrac H3R=\dfrac56HR$.
+<details><summary>🧭 <b>One hint</b> (build the strategy yourself)</summary>
 
-**Step 2.** $R_{total}=10$ K/W.
+![A13 hint](./assets/cards/a13-think.webp)
+
+Three rods leave the hot corner and they are all equal. How does the heat flow $H$ split there, and at the next corners?
+
+📖 **Not clear yet? Read:** [Lesson 8: Walls in a row and side by side](./00-learn.md#l8)
+
+</details>
+
+<details><summary>✅ <b>Solution</b> (try it first)</summary>
+
+![A13 solution](./assets/cards/a13-solution.webp)
+
+> **Compare with your strategy.** Follow one path: $\dfrac H3,\dfrac H6,\dfrac H3$. Add the drops.
+
+**Step 1.** Drop along a path: $\dfrac H3R+\dfrac H6R+\dfrac H3R=\dfrac56HR$.
+
+**Step 2.** $R_{total}=\dfrac56(12)=10$ K/W.
+
+**Step 3.** $H=\dfrac{100}{10}=10$ W.
 
 **✅ Answer.** $10$ W
 
-> [!WARNING]
-> **Trap.** Adding only three rods in a row.
+**🔍 Does it make sense?** The same as for twelve equal resistors in a cube. ✓
+
+**🩺 Where students slip.** Adding only three rods in a row.
 
 </details>
 
@@ -990,21 +2029,39 @@ Related: [Concepts](./01-concepts.md) · [Practice Range](./03-practice.md) · [
 
 ![A14 Flame under a rod](./assets/cards/a14.webp)
 
-<details><summary>📝 Text version (copy / search)</summary>
+<details><summary>📝 Question as text</summary>
 
-> ❓ **Question.** *(Numerical)* A rod of $1$ m touches melting ice ($0\ ^\circ\text{C}$) at one end and boiling water ($100\ ^\circ\text{C}$) at the other. One point is kept at $400\ ^\circ\text{C}$. Where must it be so that equal masses of ice melt and of water evaporate per second?
+*(Numerical)* A rod of $1$ m touches melting ice ($0\ ^\circ\text{C}$) at one end and boiling water ($100\ ^\circ\text{C}$) at the other. One point is kept at $400\ ^\circ\text{C}$. Where must it be so that equal masses of ice melt and of water evaporate per second?
 
-> [!TIP]
-> 🧭 **Think first.** Heat flows from the hot point to both sides. Compare $H$ with $L_f$ and $L_v$.
+</details>
 
-**Step 1.** $\dfrac{400}x:\dfrac{300}{1-x}=L_f:L_v=3.36:22.6$.
+<details><summary>🧭 <b>One hint</b> (build the strategy yourself)</summary>
 
-**Step 2.** $400(1-x)=0.149\cdot300x$.
+![A14 hint](./assets/cards/a14-think.webp)
+
+Heat flows from the hot point to **both** ends. "Equal masses" gives the ratio of the two heat flows.
+
+📖 **Not clear yet? Read:** [Lesson 8: Walls in a row and side by side](./00-learn.md#l8)
+
+</details>
+
+<details><summary>✅ <b>Solution</b> (try it first)</summary>
+
+![A14 solution](./assets/cards/a14-solution.webp)
+
+> **Compare with your strategy.** $H_1:H_2=L_f:L_v$ with $H=\dfrac{KA\Delta T}{\text{length}}$.
+
+**Step 1.** To the ice: $\dfrac{400}x$. To the water: $\dfrac{400-100}{1-x}$.
+
+**Step 2.** $\dfrac{400(1-x)}{300x}=\dfrac{3.36}{22.6}=0.149$.
+
+**Step 3.** $400-400x=44.6x$, $x=0.90$ m.
 
 **✅ Answer.** $x=0.90$ m from the ice
 
-> [!WARNING]
-> **Trap.** Setting both heat flows equal.
+**🔍 Does it make sense?** Evaporating needs much more heat, so the hot point is near the boiling water. ✓
+
+**🩺 Where students slip.** Setting both heat flows equal.
 
 </details>
 
@@ -1015,21 +2072,39 @@ Related: [Concepts](./01-concepts.md) · [Practice Range](./03-practice.md) · [
 
 ![A15 How hot is the Sun?](./assets/cards/a15.webp)
 
-<details><summary>📝 Text version (copy / search)</summary>
+<details><summary>📝 Question as text</summary>
 
-> ❓ **Question.** *(Numerical)* At the Earth ($1.5\times10^{11}$ m away) sunlight has $1360$ W/m². The Sun has the radius $7\times10^8$ m. Find its surface temperature.
+*(Numerical)* At the Earth ($1.5\times10^{11}$ m away) sunlight has $1360$ W/m². The Sun has the radius $7\times10^8$ m. Find its surface temperature.
 
-> [!TIP]
-> 🧭 **Think first.** The same power passes through the surface of the Sun and through a sphere with our distance.
+</details>
 
-**Step 1.** $\sigma T^4R^2=Sd^2$.
+<details><summary>🧭 <b>One hint</b> (build the strategy yourself)</summary>
 
-**Step 2.** $T^4=\dfrac{1360}{5.67\times10^{-8}}\left(\dfrac{1.5\times10^{11}}{7\times10^8}\right)^2=1.1\times10^{15}$.
+![A15 hint](./assets/cards/a15-think.webp)
+
+All the light that leaves the Sun also passes through a huge sphere with our distance as radius.
+
+📖 **Not clear yet? Read:** [Lesson 11: The colour of hot things](./00-learn.md#l11)
+
+</details>
+
+<details><summary>✅ <b>Solution</b> (try it first)</summary>
+
+![A15 solution](./assets/cards/a15-solution.webp)
+
+> **Compare with your strategy.** $\sigma T^4\cdot4\pi R^2=S\cdot4\pi d^2$, solve for $T$.
+
+**Step 1.** $T^4=\dfrac S\sigma\left(\dfrac dR\right)^2$.
+
+**Step 2.** $\left(\dfrac{1.5\times10^{11}}{7\times10^8}\right)^2=(214)^2=4.6\times10^4$.
+
+**Step 3.** $T^4=\dfrac{1360(4.6\times10^4)}{5.67\times10^{-8}}=1.1\times10^{15}$, $T\approx5800$ K.
 
 **✅ Answer.** About $5800$ K
 
-> [!WARNING]
-> **Trap.** Forgetting to square the ratio of the distances.
+**🔍 Does it make sense?** The same as from Wien's law with $500$ nm. ✓
+
+**🩺 Where students slip.** Forgetting to square the ratio of the distances.
 
 </details>
 

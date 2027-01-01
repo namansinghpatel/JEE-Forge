@@ -1,7 +1,8 @@
 # Oscillations — Solved Numericals
 
 > **45 worked problems**: 🟢 Basic (15) · 🟡 Medium (15, JEE Main level) · 🔴 Advanced (15, two or three ideas in one problem).
-> Cover the solution, try for 5 minutes (10 for Advanced), then read **Think first** before the steps.
+> Each problem has three parts: the **question**, the **🧭 Strategy** and the **✅ Solution**. Try 5 minutes alone (10 for Advanced). Stuck? Open the Strategy. The answer is not inside.
+> **The help gets smaller on purpose:** Basic shows which idea and why, Medium gives a short strategy, Advanced A1 to A10 the full strategy. In **A11 to A15 you get one hint** and build the strategy yourself, as in the exam.
 > **Print it in colour:** [solved-numericals.pdf](./assets/solved-numericals.pdf)
 
 > **Convention:** $g=10$ m/s² (or $\pi^2$ where stated). $x$ is measured from the **centre** (rest position). Angles in radian. Swings of pendulums are small, and there is no friction unless stated.
@@ -32,15 +33,37 @@ Related: [Concepts](./01-concepts.md) · [Practice Range](./03-practice.md) · [
 
 ![B1 Spring and block](./assets/cards/b1.webp)
 
-<details><summary>📝 Text version (copy / search)</summary>
+<details><summary>📝 Question as text</summary>
 
-> ❓ **Question.** A block of $0.5$ kg hangs on a spring with $k=200$ N/m. Find $\omega$ and the period.
+A block of $0.5$ kg hangs on a spring with $k=200$ N/m. Find $\omega$ and the period.
 
-**Step 1.** $\omega=\sqrt{\dfrac km}=\sqrt{400}$.
+</details>
 
-**Step 2.** $T=\dfrac{2\pi}\omega$.
+<details><summary>🧭 <b>Strategy: how to think</b> (open this first, the answer is not inside)</summary>
+
+![B1 how to think](./assets/cards/b1-think.webp)
+
+**1. What do the words tell me?**
+
+- spring and mass → $\omega=\sqrt{\dfrac km}$
+
+**2. Which idea, and why?** **Spring force** $-kx=ma$, so $a=-\dfrac kmx$.
+
+📖 **Not clear yet? Read:** [Lesson 1: Why does it swing at all?](./00-learn.md#l1)
+
+</details>
+
+<details><summary>✅ <b>Solution</b> (try it first)</summary>
+
+![B1 solution](./assets/cards/b1-solution.webp)
+
+**Step 1.** $\omega=\sqrt{\dfrac{200}{0.5}}=20$ rad/s.
+
+**Step 2.** $T=\dfrac{2\pi}{20}=0.31$ s.
 
 **✅ Answer.** $20$ rad/s; $0.31$ s
+
+**🔍 Does it make sense?** Stiff spring, light block: quick. ✓
 
 </details>
 
@@ -51,15 +74,39 @@ Related: [Concepts](./01-concepts.md) · [Practice Range](./03-practice.md) · [
 
 ![B2 Reading an equation](./assets/cards/b2.webp)
 
-<details><summary>📝 Text version (copy / search)</summary>
+<details><summary>📝 Question as text</summary>
 
-> ❓ **Question.** $x=5\sin\left(4\pi t+\dfrac\pi6\right)$ in cm and s. Find amplitude, period, frequency and the position at $t=0$.
+$x=5\sin\left(4\pi t+\dfrac\pi6\right)$ in cm and s. Find amplitude, period, frequency and the position at $t=0$.
 
-**Step 1.** $\omega=4\pi$: $T=\dfrac{2\pi}{4\pi}$.
+</details>
 
-**Step 2.** $x(0)=5\sin30^\circ$.
+<details><summary>🧭 <b>Strategy: how to think</b> (open this first, the answer is not inside)</summary>
+
+![B2 how to think](./assets/cards/b2-think.webp)
+
+**1. What do the words tell me?**
+
+- $5\sin(4\pi t+\dfrac\pi6)$ → compare with $A\sin(\omega t+\varphi)$
+
+**2. Which idea, and why?** **Each place in the equation has a name:** amplitude, $\omega$, start phase.
+
+📖 **Not clear yet? Read:** [Lesson 2: The circle behind it](./00-learn.md#l2)
+
+</details>
+
+<details><summary>✅ <b>Solution</b> (try it first)</summary>
+
+![B2 solution](./assets/cards/b2-solution.webp)
+
+**Step 1.** $A=5$ cm, $\omega=4\pi$ rad/s.
+
+**Step 2.** $T=\dfrac{2\pi}{4\pi}=0.5$ s, $f=\dfrac1T=2$ Hz.
+
+**Step 3.** $x(0)=5\sin30°=2.5$ cm.
 
 **✅ Answer.** $5$ cm; $0.5$ s; $2$ Hz; $2.5$ cm
+
+**🔍 Does it make sense?** $|x(0)|$ is not larger than $A$. ✓
 
 </details>
 
@@ -70,13 +117,37 @@ Related: [Concepts](./01-concepts.md) · [Practice Range](./03-practice.md) · [
 
 ![B3 Greatest values](./assets/cards/b3.webp)
 
-<details><summary>📝 Text version (copy / search)</summary>
+<details><summary>📝 Question as text</summary>
 
-> ❓ **Question.** A body oscillates with $A=0.1$ m and $\omega=10$ rad/s. Find its greatest speed and greatest acceleration.
+A body oscillates with $A=0.1$ m and $\omega=10$ rad/s. Find its greatest speed and greatest acceleration.
 
-**Step 1.** $v_{\max}=A\omega$, $a_{\max}=A\omega^2$.
+</details>
+
+<details><summary>🧭 <b>Strategy: how to think</b> (open this first, the answer is not inside)</summary>
+
+![B3 how to think](./assets/cards/b3-think.webp)
+
+**1. What do the words tell me?**
+
+- "greatest speed", "greatest acceleration" → $A\omega$, $A\omega^2$
+
+**2. Which idea, and why?** The circle behind it: speed $A\omega$ and acceleration $A\omega^2$ of the point on the circle.
+
+📖 **Not clear yet? Read:** [Lesson 3: Fast in the middle, pushed at the ends](./00-learn.md#l3)
+
+</details>
+
+<details><summary>✅ <b>Solution</b> (try it first)</summary>
+
+![B3 solution](./assets/cards/b3-solution.webp)
+
+**Step 1.** $v_{max}=0.1(10)=1$ m/s.
+
+**Step 2.** $a_{max}=0.1(100)=10\ \mathrm{m/s^2}$.
 
 **✅ Answer.** $1$ m/s; $10$ m/s²
+
+**🔍 Does it make sense?** Each step brings one more factor $\omega$. ✓
 
 </details>
 
@@ -87,13 +158,39 @@ Related: [Concepts](./01-concepts.md) · [Practice Range](./03-practice.md) · [
 
 ![B4 Speed at a place](./assets/cards/b4.webp)
 
-<details><summary>📝 Text version (copy / search)</summary>
+<details><summary>📝 Question as text</summary>
 
-> ❓ **Question.** $A=5$ cm, $\omega=8$ rad/s. Find the speed at $x=3$ cm.
+$A=5$ cm, $\omega=8$ rad/s. Find the speed at $x=3$ cm.
 
-**Step 1.** $v=\omega\sqrt{A^2-x^2}=8\cdot4$ cm/s.
+</details>
+
+<details><summary>🧭 <b>Strategy: how to think</b> (open this first, the answer is not inside)</summary>
+
+![B4 how to think](./assets/cards/b4-think.webp)
+
+**1. What do the words tell me?**
+
+- "speed at $x=3$ cm" → no time given: $v=\omega\sqrt{A^2-x^2}$
+
+**2. Which idea, and why?** **Energy** links place and speed.
+
+📖 **Not clear yet? Read:** [Lesson 3: Fast in the middle, pushed at the ends](./00-learn.md#l3)
+
+</details>
+
+<details><summary>✅ <b>Solution</b> (try it first)</summary>
+
+![B4 solution](./assets/cards/b4-solution.webp)
+
+**Step 1.** $\sqrt{25-9}=4$ cm.
+
+**Step 2.** $v=8(4)=32$ cm/s.
 
 **✅ Answer.** $32$ cm/s
+
+**🔍 Does it make sense?** Less than $v_{max}=40$ cm/s. ✓
+
+**🩺 Where students slip.** Using $\omega(A-x)=16$.
 
 </details>
 
@@ -104,13 +201,36 @@ Related: [Concepts](./01-concepts.md) · [Practice Range](./03-practice.md) · [
 
 ![B5 Seconds pendulum](./assets/cards/b5.webp)
 
-<details><summary>📝 Text version (copy / search)</summary>
+<details><summary>📝 Question as text</summary>
 
-> ❓ **Question.** Find the period of a pendulum of $1$ m (take $g=\pi^2$ m/s²).
+Find the period of a pendulum of $1$ m (take $g=\pi^2$ m/s²).
 
-**Step 1.** $T=2\pi\sqrt{\dfrac Lg}$.
+</details>
+
+<details><summary>🧭 <b>Strategy: how to think</b> (open this first, the answer is not inside)</summary>
+
+![B5 how to think](./assets/cards/b5-think.webp)
+
+**1. What do the words tell me?**
+
+- "pendulum of $1$ m" → $T=2\pi\sqrt{\dfrac Lg}$
+- $g=\pi^2$ → $\pi$ will cancel
+
+**2. Which idea, and why?** The pull back is $mg\dfrac xL$: harmonic with $\omega^2=\dfrac gL$.
+
+📖 **Not clear yet? Read:** [Lesson 8: The pendulum](./00-learn.md#l8)
+
+</details>
+
+<details><summary>✅ <b>Solution</b> (try it first)</summary>
+
+![B5 solution](./assets/cards/b5-solution.webp)
+
+**Step 1.** $T=2\pi\sqrt{\dfrac1{\pi^2}}=2\pi\cdot\dfrac1\pi=2$ s.
 
 **✅ Answer.** $2$ s
+
+**🔍 Does it make sense?** One second to each side: hence "seconds pendulum". ✓
 
 </details>
 
@@ -121,13 +241,39 @@ Related: [Concepts](./01-concepts.md) · [Practice Range](./03-practice.md) · [
 
 ![B6 On the Moon](./assets/cards/b6.webp)
 
-<details><summary>📝 Text version (copy / search)</summary>
+<details><summary>📝 Question as text</summary>
 
-> ❓ **Question.** The same pendulum is taken to the Moon ($g/6$). Find its period.
+The same pendulum is taken to the Moon ($g/6$). Find its period.
 
-**Step 1.** $T\propto\dfrac1{\sqrt g}$: factor $\sqrt6$.
+</details>
+
+<details><summary>🧭 <b>Strategy: how to think</b> (open this first, the answer is not inside)</summary>
+
+![B6 how to think](./assets/cards/b6-think.webp)
+
+**1. What do the words tell me?**
+
+- "$g/6$" → only the factor matters
+
+**2. Which idea, and why?** **$T\propto\dfrac1{\sqrt g}$:** weaker pull, slower swing.
+
+📖 **Not clear yet? Read:** [Lesson 8: The pendulum](./00-learn.md#l8)
+
+</details>
+
+<details><summary>✅ <b>Solution</b> (try it first)</summary>
+
+![B6 solution](./assets/cards/b6-solution.webp)
+
+**Step 1.** Factor $\sqrt6=2.45$.
+
+**Step 2.** $T=2(2.45)=4.9$ s.
 
 **✅ Answer.** $4.9$ s
+
+**🔍 Does it make sense?** Slower on the Moon. ✓
+
+**🩺 Where students slip.** Answering $12$ s without the root.
 
 </details>
 
@@ -138,15 +284,40 @@ Related: [Concepts](./01-concepts.md) · [Practice Range](./03-practice.md) · [
 
 ![B7 Energy](./assets/cards/b7.webp)
 
-<details><summary>📝 Text version (copy / search)</summary>
+<details><summary>📝 Question as text</summary>
 
-> ❓ **Question.** A spring ($k=80$ N/m) oscillates with $A=5$ cm. Find the total energy, and both kinds of energy at $x=3$ cm.
+A spring ($k=80$ N/m) oscillates with $A=5$ cm. Find the total energy, and both kinds of energy at $x=3$ cm.
 
-**Step 1.** $E=\dfrac12kA^2=40\cdot0.0025$.
+</details>
 
-**Step 2.** $U=40\cdot0.0009$, $K=E-U$.
+<details><summary>🧭 <b>Strategy: how to think</b> (open this first, the answer is not inside)</summary>
+
+![B7 how to think](./assets/cards/b7-think.webp)
+
+**1. What do the words tell me?**
+
+- "total energy" → at the turning point all is spring energy
+- cm → change to metres
+
+**2. Which idea, and why?** **$E=\tfrac12kA^2$** stays constant, $U=\tfrac12kx^2$.
+
+📖 **Not clear yet? Read:** [Lesson 6: Energy to and fro](./00-learn.md#l6)
+
+</details>
+
+<details><summary>✅ <b>Solution</b> (try it first)</summary>
+
+![B7 solution](./assets/cards/b7-solution.webp)
+
+**Step 1.** $E=40(0.05)^2=0.1$ J.
+
+**Step 2.** $U=40(0.03)^2=0.036$ J.
+
+**Step 3.** $K=0.1-0.036=0.064$ J.
 
 **✅ Answer.** $0.1$ J; $U=0.036$ J, $K=0.064$ J
+
+**🔍 Does it make sense?** $\dfrac UE=\left(\dfrac35\right)^2=0.36$. ✓
 
 </details>
 
@@ -157,13 +328,39 @@ Related: [Concepts](./01-concepts.md) · [Practice Range](./03-practice.md) · [
 
 ![B8 Half and half](./assets/cards/b8.webp)
 
-<details><summary>📝 Text version (copy / search)</summary>
+<details><summary>📝 Question as text</summary>
 
-> ❓ **Question.** At which place is the kinetic energy equal to the potential energy?
+At which place is the kinetic energy equal to the potential energy?
 
-**Step 1.** $\dfrac12kx^2=\dfrac12\cdot\dfrac12kA^2$.
+</details>
+
+<details><summary>🧭 <b>Strategy: how to think</b> (open this first, the answer is not inside)</summary>
+
+![B8 how to think](./assets/cards/b8-think.webp)
+
+**1. What do the words tell me?**
+
+- "kinetic = potential" → each is half of the total
+
+**2. Which idea, and why?** **Energy:** $U=\dfrac E2$.
+
+📖 **Not clear yet? Read:** [Lesson 6: Energy to and fro](./00-learn.md#l6)
+
+</details>
+
+<details><summary>✅ <b>Solution</b> (try it first)</summary>
+
+![B8 solution](./assets/cards/b8-solution.webp)
+
+**Step 1.** $\tfrac12kx^2=\tfrac12\cdot\tfrac12kA^2$.
+
+**Step 2.** $x^2=\dfrac{A^2}2$, $x=\pm\dfrac A{\sqrt2}=\pm0.71A$.
 
 **✅ Answer.** $x=\pm\dfrac A{\sqrt2}$
+
+**🔍 Does it make sense?** Farther out than half way, because $U$ grows slowly at first. ✓
+
+**🩺 Where students slip.** Answering $\dfrac A2$.
 
 </details>
 
@@ -174,15 +371,38 @@ Related: [Concepts](./01-concepts.md) · [Practice Range](./03-practice.md) · [
 
 ![B9 Two springs](./assets/cards/b9.webp)
 
-<details><summary>📝 Text version (copy / search)</summary>
+<details><summary>📝 Question as text</summary>
 
-> ❓ **Question.** Two springs with $100$ N/m each carry a block of $0.5$ kg (a) side by side (b) end to end. Find the periods.
+Two springs with $100$ N/m each carry a block of $0.5$ kg (a) side by side (b) end to end. Find the periods.
 
-**Step 1.** (a) $k=200$ (b) $k=50$ N/m.
+</details>
 
-**Step 2.** $T=2\pi\sqrt{\dfrac mk}$.
+<details><summary>🧭 <b>Strategy: how to think</b> (open this first, the answer is not inside)</summary>
+
+![B9 how to think](./assets/cards/b9-think.webp)
+
+**1. What do the words tell me?**
+
+- "side by side" → both pull: stiffer
+- "end to end" → both stretch: softer
+
+**2. Which idea, and why?** First replace the two springs by **one** $k$.
+
+📖 **Not clear yet? Read:** [Lesson 7: Two springs, one block](./00-learn.md#l7)
+
+</details>
+
+<details><summary>✅ <b>Solution</b> (try it first)</summary>
+
+![B9 solution](./assets/cards/b9-solution.webp)
+
+**Step 1.** (a) $k=100+100=200$ N/m: $T=2\pi\sqrt{\dfrac{0.5}{200}}=0.31$ s.
+
+**Step 2.** (b) $k=\dfrac{100}2=50$ N/m: $T=2\pi\sqrt{\dfrac{0.5}{50}}=0.63$ s.
 
 **✅ Answer.** (a) $0.31$ s (b) $0.63$ s
+
+**🔍 Does it make sense?** $k$ is $4$ times smaller, $T$ twice as long. ✓
 
 </details>
 
@@ -193,13 +413,39 @@ Related: [Concepts](./01-concepts.md) · [Practice Range](./03-practice.md) · [
 
 ![B10 Half a spring](./assets/cards/b10.webp)
 
-<details><summary>📝 Text version (copy / search)</summary>
+<details><summary>📝 Question as text</summary>
 
-> ❓ **Question.** A spring is cut into two equal halves. A block oscillates on one half. How does its period change?
+A spring is cut into two equal halves. A block oscillates on one half. How does its period change?
 
-**Step 1.** Half the length is twice as stiff: $2k$.
+</details>
+
+<details><summary>🧭 <b>Strategy: how to think</b> (open this first, the answer is not inside)</summary>
+
+![B10 how to think](./assets/cards/b10-think.webp)
+
+**1. What do the words tell me?**
+
+- "cut into two equal halves" → half the length, double $k$
+
+**2. Which idea, and why?** Each half stretches only half as much under the same force.
+
+📖 **Not clear yet? Read:** [Lesson 7: Two springs, one block](./00-learn.md#l7)
+
+</details>
+
+<details><summary>✅ <b>Solution</b> (try it first)</summary>
+
+![B10 solution](./assets/cards/b10-solution.webp)
+
+**Step 1.** $k'=2k$.
+
+**Step 2.** $T'=2\pi\sqrt{\dfrac m{2k}}=\dfrac T{\sqrt2}$.
 
 **✅ Answer.** $\dfrac T{\sqrt2}$
+
+**🔍 Does it make sense?** Stiffer, so quicker. ✓
+
+**🩺 Where students slip.** Thinking $k$ is halved too.
 
 </details>
 
@@ -210,15 +456,38 @@ Related: [Concepts](./01-concepts.md) · [Practice Range](./03-practice.md) · [
 
 ![B11 From the extension](./assets/cards/b11.webp)
 
-<details><summary>📝 Text version (copy / search)</summary>
+<details><summary>📝 Question as text</summary>
 
-> ❓ **Question.** A block stretches a spring by $10$ cm when it hangs at rest. Find the period of its oscillation. ($g=10$ m/s²)
+A block stretches a spring by $10$ cm when it hangs at rest. Find the period of its oscillation. ($g=10$ m/s²)
 
-**Step 1.** $\dfrac mk=\dfrac{\Delta L}g$.
+</details>
 
-**Step 2.** $T=2\pi\sqrt{\dfrac{0.1}{10}}$.
+<details><summary>🧭 <b>Strategy: how to think</b> (open this first, the answer is not inside)</summary>
+
+![B11 how to think](./assets/cards/b11-think.webp)
+
+**1. What do the words tell me?**
+
+- "stretches by $10$ cm at rest" → $k\Delta L=mg$: gives $\dfrac mk$
+- neither $m$ nor $k$ is given → only their ratio is needed
+
+**2. Which idea, and why?** **The extension at rest** already contains $\dfrac mk=\dfrac{\Delta L}g$.
+
+📖 **Not clear yet? Read:** [Lesson 5: How long is one swing? It does not matter how far](./00-learn.md#l5)
+
+</details>
+
+<details><summary>✅ <b>Solution</b> (try it first)</summary>
+
+![B11 solution](./assets/cards/b11-solution.webp)
+
+**Step 1.** $\dfrac mk=\dfrac{0.1}{10}=0.01\ \mathrm{s^2}$.
+
+**Step 2.** $T=2\pi\sqrt{0.01}=0.63$ s.
 
 **✅ Answer.** $0.63$ s
+
+**🔍 Does it make sense?** The same as a pendulum with the length $\Delta L$. ✓
 
 </details>
 
@@ -229,15 +498,37 @@ Related: [Concepts](./01-concepts.md) · [Practice Range](./03-practice.md) · [
 
 ![B12 Not at half time](./assets/cards/b12.webp)
 
-<details><summary>📝 Text version (copy / search)</summary>
+<details><summary>📝 Question as text</summary>
 
-> ❓ **Question.** How long does a body need from the centre to $\dfrac A2$, and from there to $A$?
+How long does a body need from the centre to $\dfrac A2$, and from there to $A$?
 
-**Step 1.** $\sin\omega t=\dfrac12$: $\omega t=30^\circ$ of $360^\circ$.
+</details>
 
-**Step 2.** The rest up to $90^\circ$: $60^\circ$.
+<details><summary>🧭 <b>Strategy: how to think</b> (open this first, the answer is not inside)</summary>
+
+![B12 how to think](./assets/cards/b12-think.webp)
+
+**1. What do the words tell me?**
+
+- "how long from ... to ..." → angle on the circle
+
+**2. Which idea, and why?** **The circle turns evenly**, the body does not move evenly.
+
+📖 **Not clear yet? Read:** [Lesson 2: The circle behind it](./00-learn.md#l2)
+
+</details>
+
+<details><summary>✅ <b>Solution</b> (try it first)</summary>
+
+![B12 solution](./assets/cards/b12-solution.webp)
+
+**Step 1.** Centre to $\dfrac A2$: $\sin\omega t=\tfrac12$, $30°$: $\dfrac{30}{360}T=\dfrac T{12}$.
+
+**Step 2.** To $A$: from $30°$ to $90°$, $60°$: $\dfrac T6$.
 
 **✅ Answer.** $\dfrac T{12}$; $\dfrac T6$
+
+**🔍 Does it make sense?** Together $\dfrac T4$. The second half takes twice as long, as it gets slower. ✓
 
 </details>
 
@@ -248,13 +539,37 @@ Related: [Concepts](./01-concepts.md) · [Practice Range](./03-practice.md) · [
 
 ![B13 Is it harmonic?](./assets/cards/b13.webp)
 
-<details><summary>📝 Text version (copy / search)</summary>
+<details><summary>📝 Question as text</summary>
 
-> ❓ **Question.** Which of these is a simple harmonic motion: (a) $a=-4x$ (b) $a=+4x$ (c) $a=-4x^2$? Find its period.
+Which of these is a simple harmonic motion: (a) $a=-4x$ (b) $a=+4x$ (c) $a=-4x^2$? Find its period.
 
-**Step 1.** Needed: $a=-\omega^2x$. Only (a), $\omega=2$.
+</details>
+
+<details><summary>🧭 <b>Strategy: how to think</b> (open this first, the answer is not inside)</summary>
+
+![B13 how to think](./assets/cards/b13-think.webp)
+
+**1. What do the words tell me?**
+
+- "simple harmonic" → $a=-(\text{positive number})\cdot x$
+
+**2. Which idea, and why?** The acceleration must point **back** and be in proportion to $x$.
+
+📖 **Not clear yet? Read:** [Lesson 1: Why does it swing at all?](./00-learn.md#l1)
+
+</details>
+
+<details><summary>✅ <b>Solution</b> (try it first)</summary>
+
+![B13 solution](./assets/cards/b13-solution.webp)
+
+**Step 1.** (a) $-4x$: yes. (b) $+4x$: points away. (c) $-4x^2$: not in proportion to $x$.
+
+**Step 2.** $\omega^2=4$, $\omega=2$, $T=\dfrac{2\pi}2=\pi$ s.
 
 **✅ Answer.** (a), $T=\pi$ s
+
+**🔍 Does it make sense?** (c) on the left side ($x\lt 0$) still pushes left: no swing. ✓
 
 </details>
 
@@ -265,13 +580,37 @@ Related: [Concepts](./01-concepts.md) · [Practice Range](./03-practice.md) · [
 
 ![B14 Phase](./assets/cards/b14.webp)
 
-<details><summary>📝 Text version (copy / search)</summary>
+<details><summary>📝 Question as text</summary>
 
-> ❓ **Question.** $x_1=A\sin\omega t$ and $x_2=A\cos\omega t$. Find the phase difference.
+$x_1=A\sin\omega t$ and $x_2=A\cos\omega t$. Find the phase difference.
 
-**Step 1.** $\cos\omega t=\sin(\omega t+90^\circ)$.
+</details>
+
+<details><summary>🧭 <b>Strategy: how to think</b> (open this first, the answer is not inside)</summary>
+
+![B14 how to think](./assets/cards/b14-think.webp)
+
+**1. What do the words tell me?**
+
+- sine and cosine → write both with the same function
+
+**2. Which idea, and why?** **Phase** can be compared only between equal functions.
+
+📖 **Not clear yet? Read:** [Lesson 4: Who is ahead? The phase](./00-learn.md#l4)
+
+</details>
+
+<details><summary>✅ <b>Solution</b> (try it first)</summary>
+
+![B14 solution](./assets/cards/b14-solution.webp)
+
+**Step 1.** $\cos\omega t=\sin(\omega t+90°)$.
+
+**Step 2.** $x_2$ is $90°$ ahead.
 
 **✅ Answer.** $90^\circ$, $x_2$ is ahead
+
+**🔍 Does it make sense?** At $t=0$: $x_2$ is already at the top, $x_1$ only at the centre. ✓
 
 </details>
 
@@ -282,13 +621,39 @@ Related: [Concepts](./01-concepts.md) · [Practice Range](./03-practice.md) · [
 
 ![B15 Twice the amplitude](./assets/cards/b15.webp)
 
-<details><summary>📝 Text version (copy / search)</summary>
+<details><summary>📝 Question as text</summary>
 
-> ❓ **Question.** The amplitude of a spring oscillator is doubled. What happens to $T$, $v_{\max}$ and $E$?
+The amplitude of a spring oscillator is doubled. What happens to $T$, $v_{\max}$ and $E$?
 
-**Step 1.** $T$ has no $A$. $v_{\max}=A\omega$. $E\propto A^2$.
+</details>
+
+<details><summary>🧭 <b>Strategy: how to think</b> (open this first, the answer is not inside)</summary>
+
+![B15 how to think](./assets/cards/b15-think.webp)
+
+**1. What do the words tell me?**
+
+- "amplitude is doubled" → look where $A$ appears
+
+**2. Which idea, and why?** $T$ contains only $m$ and $k$.
+
+📖 **Not clear yet? Read:** [Lesson 5: How long is one swing? It does not matter how far](./00-learn.md#l5)
+
+</details>
+
+<details><summary>✅ <b>Solution</b> (try it first)</summary>
+
+![B15 solution](./assets/cards/b15-solution.webp)
+
+**Step 1.** $T=2\pi\sqrt{\dfrac mk}$: unchanged.
+
+**Step 2.** $v_{max}=A\omega$: doubled.
+
+**Step 3.** $E=\tfrac12kA^2$: four times.
 
 **✅ Answer.** $T$ stays; $2v_{\max}$; $4E$
+
+**🔍 Does it make sense?** Double way with double speed: same time. ✓
 
 </details>
 
@@ -302,21 +667,44 @@ Related: [Concepts](./01-concepts.md) · [Practice Range](./03-practice.md) · [
 
 ![M1 From the start values](./assets/cards/m1.webp)
 
-<details><summary>📝 Text version (copy / search)</summary>
+<details><summary>📝 Question as text</summary>
 
-> ❓ **Question.** A body with $\omega=10$ rad/s is at $x=3$ cm at $t=0$ and moves with $-40$ cm/s. Find $x(t)=A\cos(\omega t+\varphi)$.
+A body with $\omega=10$ rad/s is at $x=3$ cm at $t=0$ and moves with $-40$ cm/s. Find $x(t)=A\cos(\omega t+\varphi)$.
 
-> [!TIP]
-> 🧭 **Think first.** $x_0=A\cos\varphi$, $v_0=-A\omega\sin\varphi$.
+</details>
 
-**Step 1.** $A=\sqrt{x_0^2+\dfrac{v_0^2}{\omega^2}}=\sqrt{9+16}$.
+<details><summary>🧭 <b>Strategy: how to think</b> (open this first, the answer is not inside)</summary>
 
-**Step 2.** $\cos\varphi=0.6$, $\sin\varphi=+0.8$.
+![M1 how to think](./assets/cards/m1-think.webp)
+
+**1. What do the words tell me?**
+
+- place **and** velocity at $t=0$ → two equations for $A$ and $\varphi$
+- velocity negative → decides the quadrant
+
+**2. Which idea, and why?** $x_0=A\cos\varphi$, $v_0=-A\omega\sin\varphi$.
+
+**3. My strategy.** Square and add for $A$. Then use $\cos\varphi$ **and** the sign of $\sin\varphi$.
+
+📖 **Not clear yet? Read:** [Lesson 4: Who is ahead? The phase](./00-learn.md#l4)
+
+</details>
+
+<details><summary>✅ <b>Solution</b> (try it first)</summary>
+
+![M1 solution](./assets/cards/m1-solution.webp)
+
+**Step 1.** $\dfrac{v_0}\omega=-4$ cm. $A=\sqrt{3^2+4^2}=5$ cm.
+
+**Step 2.** $\cos\varphi=\dfrac35$, $\sin\varphi=-\dfrac{-4}5=+0.8$.
+
+**Step 3.** $\varphi=53°=0.93$: $x=5\cos(10t+0.93)$ cm.
 
 **✅ Answer.** $x=5\cos(10t+0.93)$ cm
 
-> [!WARNING]
-> **Trap.** Taking only $\tan\varphi$ and landing in the wrong quadrant.
+**🔍 Does it make sense?** $x(0)=5(0.6)=3$. ✓
+
+**🩺 Where students slip.** Taking only $\tan\varphi$ and landing in the wrong quadrant.
 
 </details>
 
@@ -327,21 +715,43 @@ Related: [Concepts](./01-concepts.md) · [Practice Range](./03-practice.md) · [
 
 ![M2 Two speeds](./assets/cards/m2.webp)
 
-<details><summary>📝 Text version (copy / search)</summary>
+<details><summary>📝 Question as text</summary>
 
-> ❓ **Question.** A body has $8$ cm/s at $x=3$ cm and $6$ cm/s at $x=4$ cm. Find amplitude and period.
+A body has $8$ cm/s at $x=3$ cm and $6$ cm/s at $x=4$ cm. Find amplitude and period.
 
-> [!TIP]
-> 🧭 **Think first.** $v^2=\omega^2(A^2-x^2)$ twice.
+</details>
 
-**Step 1.** $64-36=\omega^2(16-9)$: $\omega=2$ rad/s.
+<details><summary>🧭 <b>Strategy: how to think</b> (open this first, the answer is not inside)</summary>
 
-**Step 2.** $A^2=9+\dfrac{64}4$.
+![M2 how to think](./assets/cards/m2-think.webp)
+
+**1. What do the words tell me?**
+
+- two places, two speeds → two times $v^2=\omega^2(A^2-x^2)$
+
+**2. Which idea, and why?** **Energy** at two places.
+
+**3. My strategy.** Subtract: $A$ drops out and gives $\omega$. Then $A$.
+
+📖 **Not clear yet? Read:** [Lesson 3: Fast in the middle, pushed at the ends](./00-learn.md#l3)
+
+</details>
+
+<details><summary>✅ <b>Solution</b> (try it first)</summary>
+
+![M2 solution](./assets/cards/m2-solution.webp)
+
+**Step 1.** $64-36=\omega^2(16-9)$, $\omega^2=4$, $\omega=2$ rad/s.
+
+**Step 2.** $A^2=9+\dfrac{64}4=25$, $A=5$ cm.
+
+**Step 3.** $T=\dfrac{2\pi}2=\pi$ s.
 
 **✅ Answer.** $5$ cm; $\pi$ s
 
-> [!WARNING]
-> **Trap.** Assuming that the speed falls evenly with $x$.
+**🔍 Does it make sense?** At $4$ cm: $2\sqrt{25-16}=6$. ✓
+
+**🩺 Where students slip.** Assuming that the speed falls evenly with $x$.
 
 </details>
 
@@ -352,21 +762,46 @@ Related: [Concepts](./01-concepts.md) · [Practice Range](./03-practice.md) · [
 
 ![M3 A lump falls on the block](./assets/cards/m3.webp)
 
-<details><summary>📝 Text version (copy / search)</summary>
+<details><summary>📝 Question as text</summary>
 
-> ❓ **Question.** A block of $3$ kg oscillates on a spring with the amplitude $A$. A lump of $1$ kg falls on it from above and sticks (a) when it passes the centre (b) when it is at the turning point. Find the new amplitude.
+A block of $3$ kg oscillates on a spring with the amplitude $A$. A lump of $1$ kg falls on it from above and sticks (a) when it passes the centre (b) when it is at the turning point. Find the new amplitude.
 
-> [!TIP]
-> 🧭 **Think first.** Horizontal momentum is kept, not energy.
+</details>
 
-**Step 1.** (a) $v'=\dfrac34v$, $\omega'=\omega\sqrt{\dfrac34}$: $A'=\dfrac{v'}{\omega'}$.
+<details><summary>🧭 <b>Strategy: how to think</b> (open this first, the answer is not inside)</summary>
 
-**Step 2.** (b) Speed zero: nothing is lost.
+![M3 how to think](./assets/cards/m3-think.webp)
+
+**1. What do the words tell me?**
+
+- "falls from above and sticks" → horizontal momentum is kept
+- new mass $4$ kg → new $\omega$ as well
+
+**2. Which idea, and why?** **Something changes:** ask for the speed just after, and for the new $\omega$.
+
+**3. My strategy.** (a) $v'$ from momentum, then $A'=\dfrac{v'}{\omega'}$. (b) speed zero, nothing to lose.
+
+📖 **Not clear yet? Read:** [Lesson 13: Something changes on the way](./00-learn.md#l13)
+
+</details>
+
+<details><summary>✅ <b>Solution</b> (try it first)</summary>
+
+![M3 solution](./assets/cards/m3-solution.webp)
+
+**Step 1.** (a) $3v=4v'$, $v'=\tfrac34v$.
+
+**Step 2.** $\omega'=\sqrt{\dfrac k4}=\omega\sqrt{\dfrac34}$.
+
+**Step 3.** $A'=\dfrac{\frac34v}{\omega\sqrt{3/4}}=\sqrt{\dfrac34}A=\dfrac{\sqrt3}2A$.
+
+**Step 4.** (b) $v=0$: amplitude stays $A$.
 
 **✅ Answer.** (a) $\dfrac{\sqrt3}2A$ (b) $A$
 
-> [!WARNING]
-> **Trap.** Forgetting that $\omega$ changes as well.
+**🔍 Does it make sense?** Energy in (a): $\tfrac34$ of the old one, so $A^2$ also $\tfrac34$. ✓
+
+**🩺 Where students slip.** Forgetting that $\omega$ changes as well.
 
 </details>
 
@@ -377,19 +812,40 @@ Related: [Concepts](./01-concepts.md) · [Practice Range](./03-practice.md) · [
 
 ![M4 Box on a shaking table](./assets/cards/m4.webp)
 
-<details><summary>📝 Text version (copy / search)</summary>
+<details><summary>📝 Question as text</summary>
 
-> ❓ **Question.** A table moves to and fro with $\omega=10$ rad/s. The friction coefficient between box and table is $0.4$. Up to which amplitude does the box not slip?
+A table moves to and fro with $\omega=10$ rad/s. The friction coefficient between box and table is $0.4$. Up to which amplitude does the box not slip?
 
-> [!TIP]
-> 🧭 **Think first.** Friction must give the greatest acceleration.
+</details>
 
-**Step 1.** $\omega^2A\le\mu g$.
+<details><summary>🧭 <b>Strategy: how to think</b> (open this first, the answer is not inside)</summary>
+
+![M4 how to think](./assets/cards/m4-think.webp)
+
+**1. What do the words tell me?**
+
+- "does not slip" → friction must accelerate the box
+- "up to which amplitude" → greatest acceleration at the limit
+
+**2. Which idea, and why?** The box has the acceleration $\omega^2A$ at the ends. Friction gives at most $\mu g$.
+
+**3. My strategy.** $\omega^2A=\mu g$.
+
+📖 **Not clear yet? Read:** [Lesson 13: Something changes on the way](./00-learn.md#l13)
+
+</details>
+
+<details><summary>✅ <b>Solution</b> (try it first)</summary>
+
+![M4 solution](./assets/cards/m4-solution.webp)
+
+**Step 1.** $A=\dfrac{0.4(10)}{100}=0.04$ m $=4$ cm.
 
 **✅ Answer.** $4$ cm
 
-> [!WARNING]
-> **Trap.** Using the greatest speed.
+**🔍 Does it make sense?** Faster shaking allows less amplitude. ✓
+
+**🩺 Where students slip.** Using the greatest speed.
 
 </details>
 
@@ -400,19 +856,42 @@ Related: [Concepts](./01-concepts.md) · [Practice Range](./03-practice.md) · [
 
 ![M5 Coin on a platform](./assets/cards/m5.webp)
 
-<details><summary>📝 Text version (copy / search)</summary>
+<details><summary>📝 Question as text</summary>
 
-> ❓ **Question.** A platform moves up and down with $A=10$ cm. From which frequency does a coin on it lose contact? Where does it happen?
+A platform moves up and down with $A=10$ cm. From which frequency does a coin on it lose contact? Where does it happen?
 
-> [!TIP]
-> 🧭 **Think first.** Contact force $N=m(g+a)$ becomes zero for $a=-g$.
+</details>
 
-**Step 1.** $\omega^2A=g$: $\omega=10$ rad/s.
+<details><summary>🧭 <b>Strategy: how to think</b> (open this first, the answer is not inside)</summary>
+
+![M5 how to think](./assets/cards/m5-think.webp)
+
+**1. What do the words tell me?**
+
+- "up and down", "loses contact" → $N=0$
+- "where" → where the acceleration points down most strongly
+
+**2. Which idea, and why?** $N=m(g+a)$ with $a$ upward. Zero when the platform falls away with $g$.
+
+**3. My strategy.** Downward acceleration is largest at the top: $\omega^2A=g$.
+
+📖 **Not clear yet? Read:** [Lesson 13: Something changes on the way](./00-learn.md#l13)
+
+</details>
+
+<details><summary>✅ <b>Solution</b> (try it first)</summary>
+
+![M5 solution](./assets/cards/m5-solution.webp)
+
+**Step 1.** $\omega^2=\dfrac{10}{0.1}=100$, $\omega=10$ rad/s.
+
+**Step 2.** $f=\dfrac{10}{2\pi}=1.6$ Hz, at the highest point.
 
 **✅ Answer.** $1.6$ Hz, at the **highest** point
 
-> [!WARNING]
-> **Trap.** Looking at the lowest point. There the coin is pressed hardest.
+**🔍 Does it make sense?** On a swing you feel light at the top, heavy at the bottom. ✓
+
+**🩺 Where students slip.** Looking at the lowest point. There the coin is pressed hardest.
 
 </details>
 
@@ -423,21 +902,45 @@ Related: [Concepts](./01-concepts.md) · [Practice Range](./03-practice.md) · [
 
 ![M6 Pendulum on the move](./assets/cards/m6.webp)
 
-<details><summary>📝 Text version (copy / search)</summary>
+<details><summary>📝 Question as text</summary>
 
-> ❓ **Question.** A pendulum has $T=2$ s at rest. Find its period (a) in a lift that accelerates upwards with $2.5$ m/s² (b) in a car with $7.5$ m/s² (c) in a freely falling lift.
+A pendulum has $T=2$ s at rest. Find its period (a) in a lift that accelerates upwards with $2.5$ m/s² (b) in a car with $7.5$ m/s² (c) in a freely falling lift.
 
-> [!TIP]
-> 🧭 **Think first.** Use the effective gravity.
+</details>
 
-**Step 1.** (a) $12.5$ m/s² (b) $\sqrt{10^2+7.5^2}=12.5$ m/s².
+<details><summary>🧭 <b>Strategy: how to think</b> (open this first, the answer is not inside)</summary>
 
-**Step 2.** $T=2\sqrt{\dfrac{10}{12.5}}$.
+![M6 how to think](./assets/cards/m6-think.webp)
+
+**1. What do the words tell me?**
+
+- "accelerates upwards" → $g+a$
+- "car" → sideways: $\sqrt{g^2+a^2}$
+- "freely falling" → no effective gravity
+
+**2. Which idea, and why?** **Effective gravity** replaces $g$ in the formula.
+
+**3. My strategy.** $g_{eff}$ for each case, then $T\propto\dfrac1{\sqrt{g_{eff}}}$.
+
+📖 **Not clear yet? Read:** [Lesson 9: A pendulum in a lift, a bus, on a slope](./00-learn.md#l9)
+
+</details>
+
+<details><summary>✅ <b>Solution</b> (try it first)</summary>
+
+![M6 solution](./assets/cards/m6-solution.webp)
+
+**Step 1.** (a) $12.5$, (b) $\sqrt{100+56.25}=12.5\ \mathrm{m/s^2}$.
+
+**Step 2.** $T=2\sqrt{\dfrac{10}{12.5}}=1.79$ s in both.
+
+**Step 3.** (c) $g_{eff}=0$: no swing.
 
 **✅ Answer.** (a), (b) $1.79$ s (c) it does not swing
 
-> [!WARNING]
-> **Trap.** Adding $g$ and $a$ in the car like numbers.
+**🔍 Does it make sense?** Stronger pull, shorter period. ✓
+
+**🩺 Where students slip.** Adding $g$ and $a$ in the car like numbers.
 
 </details>
 
@@ -448,19 +951,41 @@ Related: [Concepts](./01-concepts.md) · [Practice Range](./03-practice.md) · [
 
 ![M7 Swinging rod](./assets/cards/m7.webp)
 
-<details><summary>📝 Text version (copy / search)</summary>
+<details><summary>📝 Question as text</summary>
 
-> ❓ **Question.** A thin rod of $1.5$ m swings about one end. Find the period of small swings.
+A thin rod of $1.5$ m swings about one end. Find the period of small swings.
 
-> [!TIP]
-> 🧭 **Think first.** $T=2\pi\sqrt{\dfrac I{mgd}}$, $d$ = distance from the axis to the centre of mass.
+</details>
 
-**Step 1.** $I=\dfrac{mL^2}3$, $d=\dfrac L2$: $T=2\pi\sqrt{\dfrac{2L}{3g}}$.
+<details><summary>🧭 <b>Strategy: how to think</b> (open this first, the answer is not inside)</summary>
+
+![M7 how to think](./assets/cards/m7-think.webp)
+
+**1. What do the words tell me?**
+
+- "thin rod about one end" → not a point mass
+
+**2. Which idea, and why?** **Swinging body:** $T=2\pi\sqrt{\dfrac I{mgd}}$.
+
+**3. My strategy.** $I$ about the end, $d$ to the middle.
+
+📖 **Not clear yet? Read:** [Lesson 10: Find the period of anything](./00-learn.md#l10)
+
+</details>
+
+<details><summary>✅ <b>Solution</b> (try it first)</summary>
+
+![M7 solution](./assets/cards/m7-solution.webp)
+
+**Step 1.** $I=\tfrac13mL^2$, $d=\dfrac L2$.
+
+**Step 2.** $T=2\pi\sqrt{\dfrac{2L}{3g}}=2\pi\sqrt{\dfrac{3}{30}}=1.99$ s.
 
 **✅ Answer.** $2.0$ s
 
-> [!WARNING]
-> **Trap.** Using $L$ or $\dfrac L2$ in the formula of the simple pendulum.
+**🔍 Does it make sense?** Like a pendulum of $\tfrac23L=1$ m, and this has $2$ s. ✓
+
+**🩺 Where students slip.** Using $L$ or $\dfrac L2$ in the formula of the simple pendulum.
 
 </details>
 
@@ -471,21 +996,44 @@ Related: [Concepts](./01-concepts.md) · [Practice Range](./03-practice.md) · [
 
 ![M8 Two blocks on a spring](./assets/cards/m8.webp)
 
-<details><summary>📝 Text version (copy / search)</summary>
+<details><summary>📝 Question as text</summary>
 
-> ❓ **Question.** Blocks of $1$ kg and $3$ kg are joined by a spring ($300$ N/m) on a smooth table. They are pulled apart and released. Find $\omega$ and the ratio of the amplitudes.
+Blocks of $1$ kg and $3$ kg are joined by a spring ($300$ N/m) on a smooth table. They are pulled apart and released. Find $\omega$ and the ratio of the amplitudes.
 
-> [!TIP]
-> 🧭 **Think first.** Both move, the centre of mass rests: reduced mass.
+</details>
 
-**Step 1.** $\mu=\dfrac{1\cdot3}{1+3}=0.75$ kg, $\omega=\sqrt{\dfrac{300}{0.75}}$.
+<details><summary>🧭 <b>Strategy: how to think</b> (open this first, the answer is not inside)</summary>
 
-**Step 2.** $m_1A_1=m_2A_2$.
+![M8 how to think](./assets/cards/m8-think.webp)
+
+**1. What do the words tell me?**
+
+- both blocks are free → both move
+- "smooth table" → centre of mass at rest
+
+**2. Which idea, and why?** **Reduced mass** replaces the two masses by one.
+
+**3. My strategy.** $\mu$, then $\omega$. Amplitudes from $m_1A_1=m_2A_2$.
+
+📖 **Not clear yet? Read:** [Lesson 7: Two springs, one block](./00-learn.md#l7)
+
+</details>
+
+<details><summary>✅ <b>Solution</b> (try it first)</summary>
+
+![M8 solution](./assets/cards/m8-solution.webp)
+
+**Step 1.** $\mu=\dfrac{1(3)}4=0.75$ kg.
+
+**Step 2.** $\omega=\sqrt{\dfrac{300}{0.75}}=20$ rad/s.
+
+**Step 3.** $A_1:A_2=3:1$.
 
 **✅ Answer.** $20$ rad/s; $3:1$
 
-> [!WARNING]
-> **Trap.** Using the sum of the masses.
+**🔍 Does it make sense?** The light block moves farther. ✓
+
+**🩺 Where students slip.** Using the sum of the masses.
 
 </details>
 
@@ -496,21 +1044,42 @@ Related: [Concepts](./01-concepts.md) · [Practice Range](./03-practice.md) · [
 
 ![M9 Adding two oscillations](./assets/cards/m9.webp)
 
-<details><summary>📝 Text version (copy / search)</summary>
+<details><summary>📝 Question as text</summary>
 
-> ❓ **Question.** Find amplitude and phase of (a) $3\sin\omega t+4\cos\omega t$ (b) $A\sin\omega t+A\sin(\omega t+60^\circ)$.
+Find amplitude and phase of (a) $3\sin\omega t+4\cos\omega t$ (b) $A\sin\omega t+A\sin(\omega t+60^\circ)$.
 
-> [!TIP]
-> 🧭 **Think first.** Add arrows (phasors) with the phase as the angle.
+</details>
 
-**Step 1.** (a) at right angles: $\sqrt{9+16}$, $\tan\varphi=\dfrac43$.
+<details><summary>🧭 <b>Strategy: how to think</b> (open this first, the answer is not inside)</summary>
 
-**Step 2.** (b) $2A\cos30^\circ$, in the middle.
+![M9 how to think](./assets/cards/m9-think.webp)
+
+**1. What do the words tell me?**
+
+- same $\omega$ in both parts → one oscillation results
+- phase difference $90°$ or $60°$ → angle between the arrows
+
+**2. Which idea, and why?** **Arrows (phasors):** length = amplitude, angle = phase.
+
+**3. My strategy.** (a) right-angled triangle. (b) two equal arrows: the sum lies in the middle.
+
+📖 **Not clear yet? Read:** [Lesson 11: Two swings at once: add the arrows](./00-learn.md#l11)
+
+</details>
+
+<details><summary>✅ <b>Solution</b> (try it first)</summary>
+
+![M9 solution](./assets/cards/m9-solution.webp)
+
+**Step 1.** (a) $\cos$ is $90°$ ahead: $\sqrt{3^2+4^2}=5$, $\tan\varphi=\dfrac43$, $\varphi=53°$.
+
+**Step 2.** (b) $2A\cos30°=\sqrt3A$, phase $30°$.
 
 **✅ Answer.** (a) $5$, $53^\circ$ (b) $\sqrt3A$, $30^\circ$
 
-> [!WARNING]
-> **Trap.** Adding the amplitudes.
+**🔍 Does it make sense?** The sum is less than $7$ and less than $2A$. ✓
+
+**🩺 Where students slip.** Adding the amplitudes.
 
 </details>
 
@@ -521,21 +1090,42 @@ Related: [Concepts](./01-concepts.md) · [Practice Range](./03-practice.md) · [
 
 ![M10 Spring on a slope](./assets/cards/m10.webp)
 
-<details><summary>📝 Text version (copy / search)</summary>
+<details><summary>📝 Question as text</summary>
 
-> ❓ **Question.** A block on a smooth slope of $30^\circ$ hangs on a spring ($m=1$ kg, $k=100$ N/m). Find the extension at rest and the period.
+A block on a smooth slope of $30^\circ$ hangs on a spring ($m=1$ kg, $k=100$ N/m). Find the extension at rest and the period.
 
-> [!TIP]
-> 🧭 **Think first.** A constant force only shifts the centre.
+</details>
 
-**Step 1.** $k\Delta L=mg\sin30^\circ$.
+<details><summary>🧭 <b>Strategy: how to think</b> (open this first, the answer is not inside)</summary>
 
-**Step 2.** $T=2\pi\sqrt{\dfrac mk}$.
+![M10 how to think](./assets/cards/m10-think.webp)
+
+**1. What do the words tell me?**
+
+- "slope" → the constant pull $mg\sin30°$
+- "period" → only $m$ and $k$
+
+**2. Which idea, and why?** **A constant force shifts the centre**, nothing else.
+
+**3. My strategy.** Extension from the balance. Period as for every spring.
+
+📖 **Not clear yet? Read:** [Lesson 5: How long is one swing? It does not matter how far](./00-learn.md#l5)
+
+</details>
+
+<details><summary>✅ <b>Solution</b> (try it first)</summary>
+
+![M10 solution](./assets/cards/m10-solution.webp)
+
+**Step 1.** $100\Delta L=1(10)(0.5)$, $\Delta L=0.05$ m.
+
+**Step 2.** $T=2\pi\sqrt{\dfrac1{100}}=0.63$ s.
 
 **✅ Answer.** $5$ cm; $0.63$ s
 
-> [!WARNING]
-> **Trap.** Putting $g\sin\theta$ into the period of the spring.
+**🔍 Does it make sense?** Hanging straight down: other extension, same period. ✓
+
+**🩺 Where students slip.** Putting $g\sin\theta$ into the period of the spring.
 
 </details>
 
@@ -546,19 +1136,42 @@ Related: [Concepts](./01-concepts.md) · [Practice Range](./03-practice.md) · [
 
 ![M11 Meeting again](./assets/cards/m11.webp)
 
-<details><summary>📝 Text version (copy / search)</summary>
+<details><summary>📝 Question as text</summary>
 
-> ❓ **Question.** Two pendulums have the lengths $100$ cm and $121$ cm. They start together. After how many swings of the shorter one do they start together again?
+Two pendulums have the lengths $100$ cm and $121$ cm. They start together. After how many swings of the shorter one do they start together again?
 
-> [!TIP]
-> 🧭 **Think first.** $T\propto\sqrt L$: $10:11$.
+</details>
 
-**Step 1.** $n\cdot10=(n-1)\cdot11$.
+<details><summary>🧭 <b>Strategy: how to think</b> (open this first, the answer is not inside)</summary>
+
+![M11 how to think](./assets/cards/m11-think.webp)
+
+**1. What do the words tell me?**
+
+- "start together again" → whole numbers of swings in the same time
+- lengths $100$ and $121$ → perfect squares
+
+**2. Which idea, and why?** $T\propto\sqrt L$, so $10:11$.
+
+**3. My strategy.** The longer one makes exactly one swing less.
+
+📖 **Not clear yet? Read:** [Lesson 2: The circle behind it](./00-learn.md#l2)
+
+</details>
+
+<details><summary>✅ <b>Solution</b> (try it first)</summary>
+
+![M11 solution](./assets/cards/m11-solution.webp)
+
+**Step 1.** $10n=11(n-1)$.
+
+**Step 2.** $n=11$.
 
 **✅ Answer.** $11$
 
-> [!WARNING]
-> **Trap.** Using the ratio of the lengths.
+**🔍 Does it make sense?** $11\cdot10=10\cdot11=110$. ✓
+
+**🩺 Where students slip.** Using the ratio of the lengths.
 
 </details>
 
@@ -569,19 +1182,42 @@ Related: [Concepts](./01-concepts.md) · [Practice Range](./03-practice.md) · [
 
 ![M12 Dying away](./assets/cards/m12.webp)
 
-<details><summary>📝 Text version (copy / search)</summary>
+<details><summary>📝 Question as text</summary>
 
-> ❓ **Question.** The amplitude of a swing falls to half in $10$ s. What remains after $30$ s of the amplitude and of the energy?
+The amplitude of a swing falls to half in $10$ s. What remains after $30$ s of the amplitude and of the energy?
 
-> [!TIP]
-> 🧭 **Think first.** Same factor in equal times. $E\propto A^2$.
+</details>
 
-**Step 1.** $\left(\dfrac12\right)^3$ and its square.
+<details><summary>🧭 <b>Strategy: how to think</b> (open this first, the answer is not inside)</summary>
+
+![M12 how to think](./assets/cards/m12-think.webp)
+
+**1. What do the words tell me?**
+
+- "falls to half in $10$ s" → factor $\tfrac12$ every $10$ s
+- amplitude **and** energy → $E\propto A^2$
+
+**2. Which idea, and why?** **Exponential law:** equal factors in equal times.
+
+**3. My strategy.** $30$ s are three steps. Square for the energy.
+
+📖 **Not clear yet? Read:** [Lesson 12: Dying away and being pushed](./00-learn.md#l12)
+
+</details>
+
+<details><summary>✅ <b>Solution</b> (try it first)</summary>
+
+![M12 solution](./assets/cards/m12-solution.webp)
+
+**Step 1.** Amplitude: $\left(\tfrac12\right)^3=\tfrac18$.
+
+**Step 2.** Energy: $\left(\tfrac18\right)^2=\tfrac1{64}$.
 
 **✅ Answer.** $\dfrac18$ and $\dfrac1{64}$
 
-> [!WARNING]
-> **Trap.** Letting the energy fall like the amplitude.
+**🔍 Does it make sense?** The energy dies twice as fast. ✓
+
+**🩺 Where students slip.** Letting the energy fall like the amplitude.
 
 </details>
 
@@ -592,19 +1228,43 @@ Related: [Concepts](./01-concepts.md) · [Practice Range](./03-practice.md) · [
 
 ![M13 Sine squared](./assets/cards/m13.webp)
 
-<details><summary>📝 Text version (copy / search)</summary>
+<details><summary>📝 Question as text</summary>
 
-> ❓ **Question.** A body moves with $x=A\sin^2\omega t$. Is this simple harmonic? Find centre, amplitude and period.
+A body moves with $x=A\sin^2\omega t$. Is this simple harmonic? Find centre, amplitude and period.
 
-> [!TIP]
-> 🧭 **Think first.** $\sin^2\alpha=\dfrac{1-\cos2\alpha}2$.
+</details>
+
+<details><summary>🧭 <b>Strategy: how to think</b> (open this first, the answer is not inside)</summary>
+
+![M13 how to think](./assets/cards/m13-think.webp)
+
+**1. What do the words tell me?**
+
+- $\sin^2$ → change it into $\cos$ of the double angle
+
+**2. Which idea, and why?** A harmonic motion may have a **shifted centre**.
+
+**3. My strategy.** $\sin^2\alpha=\dfrac{1-\cos2\alpha}2$, then read centre, amplitude, $\omega$.
+
+📖 **Not clear yet? Read:** [Lesson 6: Energy to and fro](./00-learn.md#l6)
+
+</details>
+
+<details><summary>✅ <b>Solution</b> (try it first)</summary>
+
+![M13 solution](./assets/cards/m13-solution.webp)
 
 **Step 1.** $x=\dfrac A2-\dfrac A2\cos2\omega t$.
 
+**Step 2.** Centre $\dfrac A2$, amplitude $\dfrac A2$.
+
+**Step 3.** $T=\dfrac{2\pi}{2\omega}=\dfrac\pi\omega$.
+
 **✅ Answer.** Yes: centre $\dfrac A2$, amplitude $\dfrac A2$, period $\dfrac\pi\omega$
 
-> [!WARNING]
-> **Trap.** Answering $\dfrac{2\pi}\omega$.
+**🔍 Does it make sense?** $x$ runs from $0$ to $A$. ✓
+
+**🩺 Where students slip.** Answering $\dfrac{2\pi}\omega$.
 
 </details>
 
@@ -615,21 +1275,43 @@ Related: [Concepts](./01-concepts.md) · [Practice Range](./03-practice.md) · [
 
 ![M14 From the potential energy](./assets/cards/m14.webp)
 
-<details><summary>📝 Text version (copy / search)</summary>
+<details><summary>📝 Question as text</summary>
 
-> ❓ **Question.** A particle of $1$ kg has $U=4(1-\cos2x)$ (J, m). Find the period of small oscillations.
+A particle of $1$ kg has $U=4(1-\cos2x)$ (J, m). Find the period of small oscillations.
 
-> [!TIP]
-> 🧭 **Think first.** Near the lowest point: $U\approx\dfrac12kx^2$, or $k=U''(x_0)$.
+</details>
 
-**Step 1.** $1-\cos2x\approx2x^2$, so $U\approx8x^2$.
+<details><summary>🧭 <b>Strategy: how to think</b> (open this first, the answer is not inside)</summary>
 
-**Step 2.** $k=16$ N/m, $\omega=4$ rad/s.
+![M14 how to think](./assets/cards/m14-think.webp)
+
+**1. What do the words tell me?**
+
+- $U(x)$ given, "small oscillations" → lowest point, parabola there
+
+**2. Which idea, and why?** Near the bottom every valley looks like $\tfrac12kx^2$.
+
+**3. My strategy.** Approximate the cosine, compare with $\tfrac12kx^2$.
+
+📖 **Not clear yet? Read:** [Lesson 10: Find the period of anything](./00-learn.md#l10)
+
+</details>
+
+<details><summary>✅ <b>Solution</b> (try it first)</summary>
+
+![M14 solution](./assets/cards/m14-solution.webp)
+
+**Step 1.** $1-\cos2x\approx\dfrac{(2x)^2}2=2x^2$, $U\approx8x^2$.
+
+**Step 2.** $\tfrac12k=8$, $k=16$ N/m.
+
+**Step 3.** $\omega=\sqrt{16}=4$, $T=\dfrac{2\pi}4=1.6$ s.
 
 **✅ Answer.** $\dfrac\pi2=1.6$ s
 
-> [!WARNING]
-> **Trap.** Taking $k=8$.
+**🔍 Does it make sense?** $U''(0)=4\cdot4\cos0=16$. ✓
+
+**🩺 Where students slip.** Taking $k=8$.
 
 </details>
 
@@ -640,19 +1322,41 @@ Related: [Concepts](./01-concepts.md) · [Practice Range](./03-practice.md) · [
 
 ![M15 Liquid in a U-tube](./assets/cards/m15.webp)
 
-<details><summary>📝 Text version (copy / search)</summary>
+<details><summary>📝 Question as text</summary>
 
-> ❓ **Question.** A liquid column of the total length $0.8$ m swings in a U-tube. Find the period.
+A liquid column of the total length $0.8$ m swings in a U-tube. Find the period.
 
-> [!TIP]
-> 🧭 **Think first.** If one side is $x$ higher, the other is $x$ lower: difference $2x$.
+</details>
 
-**Step 1.** $\rho AL\ddot x=-\rho Ag\cdot2x$: $T=2\pi\sqrt{\dfrac L{2g}}$.
+<details><summary>🧭 <b>Strategy: how to think</b> (open this first, the answer is not inside)</summary>
+
+![M15 how to think](./assets/cards/m15-think.webp)
+
+**1. What do the words tell me?**
+
+- "U-tube" → one side up by $x$, the other down by $x$
+
+**2. Which idea, and why?** The weight of the extra column of height $2x$ pulls **all** the liquid back.
+
+**3. My strategy.** Force $-\rho Ag(2x)$, mass $\rho AL$.
+
+📖 **Not clear yet? Read:** [Lesson 10: Find the period of anything](./00-learn.md#l10)
+
+</details>
+
+<details><summary>✅ <b>Solution</b> (try it first)</summary>
+
+![M15 solution](./assets/cards/m15-solution.webp)
+
+**Step 1.** $\rho AL\ddot x=-2\rho Agx$, $\omega^2=\dfrac{2g}L$.
+
+**Step 2.** $T=2\pi\sqrt{\dfrac{0.8}{20}}=1.26$ s.
 
 **✅ Answer.** $1.26$ s
 
-> [!WARNING]
-> **Trap.** Using $x$ instead of $2x$.
+**🔍 Does it make sense?** Like a pendulum of half the length, $0.4$ m. ✓
+
+**🩺 Where students slip.** Using $x$ instead of $2x$.
 
 </details>
 
@@ -666,21 +1370,49 @@ Related: [Concepts](./01-concepts.md) · [Practice Range](./03-practice.md) · [
 
 ![A1 Pendulum and wall](./assets/cards/a1.webp)
 
-<details><summary>📝 Text version (copy / search)</summary>
+<details><summary>📝 Question as text</summary>
 
-> ❓ **Question.** *(Numerical)* A pendulum ($T=2$ s) is released at the small angle $\beta$. On the other side it hits a wall elastically at the angle $\dfrac\beta2$. Find the new period.
+*(Numerical)* A pendulum ($T=2$ s) is released at the small angle $\beta$. On the other side it hits a wall elastically at the angle $\dfrac\beta2$. Find the new period.
 
-> [!TIP]
-> 🧭 **Think first.** The missing part of the swing takes no time. Use the circle.
+</details>
 
-**Step 1.** Released side: half a period, $\dfrac T2$.
+<details><summary>🧭 <b>Strategy: how to think</b> (open this first, the answer is not inside)</summary>
 
-**Step 2.** From the centre to $\dfrac\beta2$: $\dfrac T{12}$, and back again.
+![A1 how to think](./assets/cards/a1-think.webp)
+
+**1. What is happening?** The pendulum swings out on one side as usual. On the other side a wall stops it half way and sends it back.
+
+**2. What do the words tell me?**
+
+- "elastically" → it returns with the same speed: the missing part is just cut out
+- "at $\dfrac\beta2$" → time from the circle
+
+**3. What do I want, and what is my plan?**
+
+- I want: The new period.
+- **My strategy:** Add the times: free side and short side.
+
+**4. Which idea, and why?** **Circle:** centre to half the amplitude is $30°$.
+
+📖 **Not clear yet? Read:** [Lesson 13: Something changes on the way](./00-learn.md#l13)
+
+</details>
+
+<details><summary>✅ <b>Solution</b> (try it first)</summary>
+
+![A1 solution](./assets/cards/a1-solution.webp)
+
+**Step 1.** Free side, out and back: $\dfrac T2=1$ s.
+
+**Step 2.** Centre to $\dfrac\beta2$: $\dfrac T{12}$, and back: together $\dfrac T6$.
+
+**Step 3.** $\dfrac T2+\dfrac T6=\dfrac23T=1.33$ s.
 
 **✅ Answer.** $\dfrac T2+\dfrac T6=\dfrac23T=1.33$ s
 
-> [!WARNING]
-> **Trap.** Taking $\dfrac T8$ for the way to $\dfrac\beta2$. The body is fast near the centre.
+**🔍 Does it make sense?** Between $\dfrac T2$ and $T$. ✓
+
+**🩺 Where students slip.** Taking $\dfrac T8$ for the way to $\dfrac\beta2$. The body is fast near the centre.
 
 </details>
 
@@ -691,21 +1423,52 @@ Related: [Concepts](./01-concepts.md) · [Practice Range](./03-practice.md) · [
 
 ![A2 Bullet into the block](./assets/cards/a2.webp)
 
-<details><summary>📝 Text version (copy / search)</summary>
+<details><summary>📝 Question as text</summary>
 
-> ❓ **Question.** *(Numerical)* A bullet of $10$ g with $200$ m/s sticks in a block of $0.99$ kg that rests on a smooth table at a spring with $100$ N/m. Find the amplitude and the time until the greatest compression.
+*(Numerical)* A bullet of $10$ g with $200$ m/s sticks in a block of $0.99$ kg that rests on a smooth table at a spring with $100$ N/m. Find the amplitude and the time until the greatest compression.
 
-> [!TIP]
-> 🧭 **Think first.** Momentum in the hit, then energy of the spring.
+</details>
 
-**Step 1.** $v=\dfrac{0.01\cdot200}1=2$ m/s.
+<details><summary>🧭 <b>Strategy: how to think</b> (open this first, the answer is not inside)</summary>
 
-**Step 2.** $\omega=10$ rad/s, $A=\dfrac v\omega$.
+![A2 how to think](./assets/cards/a2-think.webp)
+
+**1. What is happening?** A bullet sticks in the block. Then the block runs against the spring.
+
+**2. What do the words tell me?**
+
+- "sticks" → momentum, energy is lost
+- "amplitude", starts at the centre → $A=\dfrac v\omega$
+- "time until the greatest compression" → $\dfrac T4$
+
+**3. What do I want, and what is my plan?**
+
+- I want: $A$ and the time.
+- **My strategy:** Hit first, then the oscillation with the total mass.
+
+**4. Which idea, and why?** **Two stages:** momentum for the hit, harmonic motion afterwards.
+
+📖 **Not clear yet? Read:** [Lesson 13: Something changes on the way](./00-learn.md#l13)
+
+</details>
+
+<details><summary>✅ <b>Solution</b> (try it first)</summary>
+
+![A2 solution](./assets/cards/a2-solution.webp)
+
+**Step 1.** $0.01(200)=1\cdot v$, $v=2$ m/s.
+
+**Step 2.** $\omega=\sqrt{\dfrac{100}1}=10$ rad/s.
+
+**Step 3.** $A=\dfrac2{10}=0.2$ m.
+
+**Step 4.** $\dfrac T4=\dfrac{2\pi}{40}=0.16$ s.
 
 **✅ Answer.** $0.2$ m; $\dfrac T4=0.16$ s
 
-> [!WARNING]
-> **Trap.** Using the energy of the bullet for the spring.
+**🔍 Does it make sense?** $\tfrac12(1)(4)=2=\tfrac12(100)(0.04)$ J. ✓
+
+**🩺 Where students slip.** Using the energy of the bullet for the spring.
 
 </details>
 
@@ -716,21 +1479,51 @@ Related: [Concepts](./01-concepts.md) · [Practice Range](./03-practice.md) · [
 
 ![A3 Ball in a bowl](./assets/cards/a3.webp)
 
-<details><summary>📝 Text version (copy / search)</summary>
+<details><summary>📝 Question as text</summary>
 
-> ❓ **Question.** *(Numerical)* A small solid ball rolls without slipping at the bottom of a round bowl. $R-r=0.5$ m. Find the period of small oscillations.
+*(Numerical)* A small solid ball rolls without slipping at the bottom of a round bowl. $R-r=0.5$ m. Find the period of small oscillations.
 
-> [!TIP]
-> 🧭 **Think first.** Energy: the rolling ball has $\dfrac7{10}mv^2$.
+</details>
 
-**Step 1.** With $s$ along the path: $U=mg\dfrac{s^2}{2(R-r)}$.
+<details><summary>🧭 <b>Strategy: how to think</b> (open this first, the answer is not inside)</summary>
 
-**Step 2.** $\omega^2=\dfrac{5g}{7(R-r)}$.
+![A3 how to think](./assets/cards/a3-think.webp)
+
+**1. What is happening?** A ball rolls to and fro at the bottom of a bowl. It swings like a pendulum but must also spin.
+
+**2. What do the words tell me?**
+
+- "rolls without slipping" → $K=\tfrac7{10}mv^2$
+- $R-r$ → the centre of the ball moves on this circle
+
+**3. What do I want, and what is my plan?**
+
+- I want: The period.
+- **My strategy:** Energy method: read the effective mass and the effective $k$.
+
+**4. Which idea, and why?** **Energy** avoids the unknown friction force.
+
+📖 **Not clear yet? Read:** [Lesson 10: Find the period of anything](./00-learn.md#l10)
+
+</details>
+
+<details><summary>✅ <b>Solution</b> (try it first)</summary>
+
+![A3 solution](./assets/cards/a3-solution.webp)
+
+**Step 1.** Height for the path $s$: $\dfrac{s^2}{2(R-r)}$.
+
+**Step 2.** $E=\tfrac7{10}mv^2+\dfrac{mg}{2(R-r)}s^2$.
+
+**Step 3.** $\omega^2=\dfrac{mg/(R-r)}{\frac75m}=\dfrac{5g}{7(R-r)}$.
+
+**Step 4.** $T=2\pi\sqrt{\dfrac{7(0.5)}{50}}=1.66$ s.
 
 **✅ Answer.** $2\pi\sqrt{\dfrac{7(R-r)}{5g}}=1.66$ s
 
-> [!WARNING]
-> **Trap.** Using the pendulum formula with $R-r$ and forgetting the spin.
+**🔍 Does it make sense?** Sliding without friction: $1.40$ s. Spin makes it slower. ✓
+
+**🩺 Where students slip.** Using the pendulum formula with $R-r$ and forgetting the spin.
 
 </details>
 
@@ -741,21 +1534,49 @@ Related: [Concepts](./01-concepts.md) · [Practice Range](./03-practice.md) · [
 
 ![A4 Rolling cylinder and spring](./assets/cards/a4.webp)
 
-<details><summary>📝 Text version (copy / search)</summary>
+<details><summary>📝 Question as text</summary>
 
-> ❓ **Question.** *(Numerical)* A solid cylinder of $4$ kg rolls without slipping on a horizontal floor. A spring ($600$ N/m) is fixed to its axis. Find the period.
+*(Numerical)* A solid cylinder of $4$ kg rolls without slipping on a horizontal floor. A spring ($600$ N/m) is fixed to its axis. Find the period.
 
-> [!TIP]
-> 🧭 **Think first.** Total energy $\dfrac12kx^2+\dfrac34mv^2$ is constant.
+</details>
 
-**Step 1.** Effective mass $\dfrac32m=6$ kg.
+<details><summary>🧭 <b>Strategy: how to think</b> (open this first, the answer is not inside)</summary>
 
-**Step 2.** $\omega=\sqrt{\dfrac{600}6}$.
+![A4 how to think](./assets/cards/a4-think.webp)
+
+**1. What is happening?** A cylinder on a spring rolls to and fro. The spring pulls, and friction makes it turn.
+
+**2. What do the words tell me?**
+
+- "rolls without slipping" → $K=\tfrac34mv^2$
+- "fixed to its axis" → spring extension = way of the centre
+
+**3. What do I want, and what is my plan?**
+
+- I want: The period.
+- **My strategy:** Energy method: effective mass $\tfrac32m$.
+
+**4. Which idea, and why?** **Energy:** static friction does no work.
+
+📖 **Not clear yet? Read:** [Lesson 10: Find the period of anything](./00-learn.md#l10)
+
+</details>
+
+<details><summary>✅ <b>Solution</b> (try it first)</summary>
+
+![A4 solution](./assets/cards/a4-solution.webp)
+
+**Step 1.** $E=\tfrac12kx^2+\tfrac34mv^2=\tfrac12kx^2+\tfrac12\left(\tfrac32m\right)v^2$.
+
+**Step 2.** $m_{eff}=6$ kg, $\omega=\sqrt{\dfrac{600}6}=10$ rad/s.
+
+**Step 3.** $T=0.63$ s.
 
 **✅ Answer.** $0.63$ s
 
-> [!WARNING]
-> **Trap.** Using $\sqrt{\dfrac km}$: this forgets the friction force.
+**🔍 Does it make sense?** Without rolling $\omega=12.2$. Rolling is slower. ✓
+
+**🩺 Where students slip.** Using $\sqrt{\dfrac km}$: this forgets the friction force.
 
 </details>
 
@@ -766,25 +1587,51 @@ Related: [Concepts](./01-concepts.md) · [Practice Range](./03-practice.md) · [
 
 ![A5 Statements about harmonic motion](./assets/cards/a5.webp)
 
-<details><summary>📝 Text version (copy / search)</summary>
+<details><summary>📝 Question as text</summary>
 
-> ❓ **Question.** *(One or more correct)* For $x=A\sin\omega t$:<br>(A) Velocity is $90^\circ$ ahead of the displacement.<br>(B) $K$ and $U$ change with the frequency $2f$.<br>(C) The mean of $K$ over a period equals the mean of $U$.<br>(D) The body spends half of the time between $-\frac A2$ and $+\frac A2$.
+*(One or more correct)* For $x=A\sin\omega t$:<br>(A) Velocity is $90^\circ$ ahead of the displacement.<br>(B) $K$ and $U$ change with the frequency $2f$.<br>(C) The mean of $K$ over a period equals the mean of $U$.<br>(D) The body spends half of the time between $-\frac A2$ and $+\frac A2$.
 
-> [!TIP]
-> 🧭 **Think first.** Go through them with the circle.
+</details>
 
-**Step 1.** **(A) true.** $v=A\omega\cos\omega t$.
+<details><summary>🧭 <b>Strategy: how to think</b> (open this first, the answer is not inside)</summary>
 
-**Step 2.** **(B) true.** $\sin^2$ and $\cos^2$ contain $\cos2\omega t$.
+![A5 how to think](./assets/cards/a5-think.webp)
 
-**Step 3.** **(C) true.** Both $\dfrac E2$.
+**1. What is happening?** Four statements about one and the same harmonic motion.
 
-**Step 4.** **(D) false.** $4\cdot\dfrac T{12}=\dfrac T3$.
+**2. What do the words tell me?**
+
+- "mean", "frequency $2f$" → $\sin^2$ and $\cos^2$
+- "half of the time" → circle
+
+**3. What do I want, and what is my plan?**
+
+- I want: True or false.
+- **My strategy:** Write $v$, $K$, $U$. For (D) use the angles.
+
+**4. Which idea, and why?** **$K=E\cos^2\omega t$, $U=E\sin^2\omega t$.**
+
+📖 **Not clear yet? Read:** [Lesson 13: Something changes on the way](./00-learn.md#l13)
+
+</details>
+
+<details><summary>✅ <b>Solution</b> (try it first)</summary>
+
+![A5 solution](./assets/cards/a5-solution.webp)
+
+**Step 1.** $v=A\omega\cos\omega t$: $90°$ ahead. **(A) true.**
+
+**Step 2.** $\sin^2$ and $\cos^2$ contain $\cos2\omega t$. **(B) true.**
+
+**Step 3.** Both have the mean $\dfrac E2$. **(C) true.**
+
+**Step 4.** Between $\pm\dfrac A2$: $4\cdot\dfrac T{12}=\dfrac T3$. **(D) false.**
 
 **✅ Answer.** (A), (B), (C)
 
-> [!WARNING]
-> **Trap.** Thinking in equal distances in (D).
+**🔍 Does it make sense?** It hurries through the middle, so less than half the time. ✓
+
+**🩺 Where students slip.** Thinking in equal distances in (D).
 
 </details>
 
@@ -795,26 +1642,57 @@ Related: [Concepts](./01-concepts.md) · [Practice Range](./03-practice.md) · [
 
 ![A6 Matching: periods](./assets/cards/a6.webp)
 
-<details><summary>📝 Text version (copy / search)</summary>
+<details><summary>📝 Question as text</summary>
 
-> ❓ **Question.** *(Matching)* Match the oscillation with its period.
->
-> | Oscillation | $T$ |
-> |---|---|
-> | (P) simple pendulum, length $L$ | (1) $2\pi\sqrt{\frac{3R}{2g}}$ |
-> | (Q) rod, length $L$, about its end | (2) $2\pi\sqrt{\frac Lg}$ |
-> | (R) disc, radius $R$, about its rim (in its own plane) | (3) $2\pi\sqrt{\frac L{2g}}$ |
-> | (S) liquid of length $L$ in a U-tube | (4) $2\pi\sqrt{\frac{2L}{3g}}$ |
+*(Matching)* Match the oscillation with its period.
 
-> [!TIP]
-> 🧭 **Think first.** $T=2\pi\sqrt{\dfrac I{mgd}}$.
+| Oscillation | $T$ |
+|---|---|
+| (P) simple pendulum, length $L$ | (1) $2\pi\sqrt{\frac{3R}{2g}}$ |
+| (Q) rod, length $L$, about its end | (2) $2\pi\sqrt{\frac Lg}$ |
+| (R) disc, radius $R$, about its rim (in its own plane) | (3) $2\pi\sqrt{\frac L{2g}}$ |
+| (S) liquid of length $L$ in a U-tube | (4) $2\pi\sqrt{\frac{2L}{3g}}$ |
 
-**Step 1.** Disc: $I=\dfrac32mR^2$, $d=R$.
+</details>
+
+<details><summary>🧭 <b>Strategy: how to think</b> (open this first, the answer is not inside)</summary>
+
+![A6 how to think](./assets/cards/a6-think.webp)
+
+**1. What is happening?** Four things that swing, each with its own shape.
+
+**2. What do the words tell me?**
+
+- point, rod, disc, liquid → different $I$ and $d$
+
+**3. What do I want, and what is my plan?**
+
+- I want: The fitting period.
+- **My strategy:** $T=2\pi\sqrt{\dfrac I{mgd}}$ for P, Q, R. The force method for S.
+
+**4. Which idea, and why?** **Swinging body**, $I$ about the axis.
+
+📖 **Not clear yet? Read:** [Lesson 10: Find the period of anything](./00-learn.md#l10)
+
+</details>
+
+<details><summary>✅ <b>Solution</b> (try it first)</summary>
+
+![A6 solution](./assets/cards/a6-solution.webp)
+
+**Step 1.** P: $I=mL^2$, $d=L$ → 2.
+
+**Step 2.** Q: $\tfrac13mL^2$, $\dfrac L2$ → 4.
+
+**Step 3.** R: $\tfrac12mR^2+mR^2=\tfrac32mR^2$, $d=R$ → 1.
+
+**Step 4.** S: $\omega^2=\dfrac{2g}L$ → 3.
 
 **✅ Answer.** P→2, Q→4, R→1, S→3
 
-> [!WARNING]
-> **Trap.** Using $I$ about the centre of mass.
+**🔍 Does it make sense?** Each number is used once. ✓
+
+**🩺 Where students slip.** Using $I$ about the centre of mass.
 
 </details>
 
@@ -825,21 +1703,51 @@ Related: [Concepts](./01-concepts.md) · [Practice Range](./03-practice.md) · [
 
 ![A7 Rod between springs](./assets/cards/a7.webp)
 
-<details><summary>📝 Text version (copy / search)</summary>
+<details><summary>📝 Question as text</summary>
 
-> ❓ **Question.** *(Numerical)* A horizontal rod ($m$, $L$) can turn about its fixed middle. At each end there is an upright spring $k$ to the floor. Find $\omega$ of small oscillations. ($m=0.6$ kg, $k=40$ N/m)
+*(Numerical)* A horizontal rod ($m$, $L$) can turn about its fixed middle. At each end there is an upright spring $k$ to the floor. Find $\omega$ of small oscillations. ($m=0.6$ kg, $k=40$ N/m)
 
-> [!TIP]
-> 🧭 **Think first.** Torque $=-(\ldots)\theta$, then $I\ddot\theta$.
+</details>
 
-**Step 1.** Torque: $2\cdot k\dfrac L2\theta\cdot\dfrac L2=\dfrac{kL^2}2\theta$.
+<details><summary>🧭 <b>Strategy: how to think</b> (open this first, the answer is not inside)</summary>
 
-**Step 2.** $I=\dfrac{mL^2}{12}$: $\omega^2=\dfrac{6k}m$.
+![A7 how to think](./assets/cards/a7-think.webp)
+
+**1. What is happening?** A rod like a seesaw on two springs. Tilt it a little and both springs push it back.
+
+**2. What do the words tell me?**
+
+- "turn about its fixed middle" → torque and $I$
+- spring at each end → arm $\dfrac L2$, change of length $\dfrac L2\theta$
+
+**3. What do I want, and what is my plan?**
+
+- I want: $\omega$.
+- **My strategy:** Torque for a small angle, divide by $I$.
+
+**4. Which idea, and why?** **$I\ddot\theta=-(\ldots)\theta$** is harmonic in the angle.
+
+📖 **Not clear yet? Read:** [Lesson 7: Two springs, one block](./00-learn.md#l7)
+
+</details>
+
+<details><summary>✅ <b>Solution</b> (try it first)</summary>
+
+![A7 solution](./assets/cards/a7-solution.webp)
+
+**Step 1.** One spring: force $k\dfrac L2\theta$, torque $k\dfrac{L^2}4\theta$.
+
+**Step 2.** Both: $\dfrac{kL^2}2\theta$.
+
+**Step 3.** $\omega^2=\dfrac{kL^2/2}{mL^2/12}=\dfrac{6k}m=\dfrac{240}{0.6}=400$.
+
+**Step 4.** $\omega=20$ rad/s.
 
 **✅ Answer.** $20$ rad/s
 
-> [!WARNING]
-> **Trap.** Using $2k$ and $m$ as for a block.
+**🔍 Does it make sense?** The length has cancelled. ✓
+
+**🩺 Where students slip.** Using $2k$ and $m$ as for a block.
 
 </details>
 
@@ -850,21 +1758,49 @@ Related: [Concepts](./01-concepts.md) · [Practice Range](./03-practice.md) · [
 
 ![A8 Force for a short time](./assets/cards/a8.webp)
 
-<details><summary>📝 Text version (copy / search)</summary>
+<details><summary>📝 Question as text</summary>
 
-> ❓ **Question.** *(Numerical)* A block at rest on a smooth table is fixed to a spring ($100$ N/m). A constant force of $10$ N suddenly acts for exactly half a period and then stops. Find the amplitude afterwards.
+*(Numerical)* A block at rest on a smooth table is fixed to a spring ($100$ N/m). A constant force of $10$ N suddenly acts for exactly half a period and then stops. Find the amplitude afterwards.
 
-> [!TIP]
-> 🧭 **Think first.** A constant force shifts the centre to $\dfrac Fk$.
+</details>
 
-**Step 1.** New centre $0.1$ m, start at rest at $0$: amplitude $0.1$ m.
+<details><summary>🧭 <b>Strategy: how to think</b> (open this first, the answer is not inside)</summary>
 
-**Step 2.** After $\dfrac T2$: at rest at $0.2$ m. Now the centre is again $0$.
+![A8 how to think](./assets/cards/a8-think.webp)
+
+**1. What is happening?** A constant force pulls the block to a new centre. Just at the far end the force stops.
+
+**2. What do the words tell me?**
+
+- "constant force" → centre shifts to $\dfrac Fk$
+- "exactly half a period" → it is at the far turning point, at rest
+
+**3. What do I want, and what is my plan?**
+
+- I want: The amplitude afterwards.
+- **My strategy:** Two phases, each with its own centre. Start values of the second = end values of the first.
+
+**4. Which idea, and why?** **Something changes:** new centre, place and speed at the change.
+
+📖 **Not clear yet? Read:** [Lesson 13: Something changes on the way](./00-learn.md#l13)
+
+</details>
+
+<details><summary>✅ <b>Solution</b> (try it first)</summary>
+
+![A8 solution](./assets/cards/a8-solution.webp)
+
+**Step 1.** Phase 1: centre $\dfrac{10}{100}=0.1$ m, starts at rest at $0$: amplitude $0.1$ m.
+
+**Step 2.** After $\dfrac T2$: at $0.2$ m, at rest.
+
+**Step 3.** Phase 2: centre $0$, start at rest at $0.2$ m: amplitude $0.2$ m.
 
 **✅ Answer.** $0.2$ m
 
-> [!WARNING]
-> **Trap.** Answering $0.1$ m, or thinking that the block returns to rest.
+**🔍 Does it make sense?** Energy: $10(0.2)=2$ J $=\tfrac12(100)(0.04)$. ✓
+
+**🩺 Where students slip.** Answering $0.1$ m, or thinking that the block returns to rest.
 
 </details>
 
@@ -875,23 +1811,51 @@ Related: [Concepts](./01-concepts.md) · [Practice Range](./03-practice.md) · [
 
 ![A9 Oscillation with dry friction](./assets/cards/a9.webp)
 
-<details><summary>📝 Text version (copy / search)</summary>
+<details><summary>📝 Question as text</summary>
 
-> ❓ **Question.** *(Numerical)* A block ($1$ kg, $k=100$ N/m, $\mu=0.1$) is pulled $9$ cm from the relaxed position and released. Where does it stop, after which time and which total distance?
+*(Numerical)* A block ($1$ kg, $k=100$ N/m, $\mu=0.1$) is pulled $9$ cm from the relaxed position and released. Where does it stop, after which time and which total distance?
 
-> [!TIP]
-> 🧭 **Think first.** In each half swing the friction is constant: the centre is shifted by $\dfrac{\mu mg}k=1$ cm.
+</details>
 
-**Step 1.** Turning points: $9\to-7\to5\to-3\to1$ cm.
+<details><summary>🧭 <b>Strategy: how to think</b> (open this first, the answer is not inside)</summary>
 
-**Step 2.** At $1$ cm the spring pulls with $1$ N, not more than the greatest friction.
+![A9 how to think](./assets/cards/a9-think.webp)
 
-**Step 3.** $4$ half swings, $T=0.628$ s.
+**1. What is happening?** The block swings, but dry friction takes the same bite from each half swing.
+
+**2. What do the words tell me?**
+
+- dry friction → constant size, direction against the motion
+- "where does it stop" → at a turning point where the spring is too weak
+
+**3. What do I want, and what is my plan?**
+
+- I want: Place, time and total way.
+- **My strategy:** Each half swing has a centre shifted by $\dfrac{\mu mg}k$. List the turning points.
+
+**4. Which idea, and why?** **Constant force shifts the centre**, each half swing to the other side.
+
+📖 **Not clear yet? Read:** [Lesson 12: Dying away and being pushed](./00-learn.md#l12)
+
+</details>
+
+<details><summary>✅ <b>Solution</b> (try it first)</summary>
+
+![A9 solution](./assets/cards/a9-solution.webp)
+
+**Step 1.** Shift: $\dfrac{0.1(1)(10)}{100}=1$ cm. So the distance shrinks by $2$ cm per half swing.
+
+**Step 2.** $9\to-7\to5\to-3\to1$ cm.
+
+**Step 3.** At $1$ cm: spring $1$ N, friction up to $1$ N: it stays.
+
+**Step 4.** Time: $4\cdot\dfrac T2=2(0.628)=1.26$ s. Way: $16+12+8+4=40$ cm.
 
 **✅ Answer.** At $+1$ cm; $1.26$ s; $40$ cm
 
-> [!WARNING]
-> **Trap.** Letting the amplitude fall exponentially. That belongs to friction $\propto v$.
+**🔍 Does it make sense?** Energy: $\tfrac12(100)(0.09^2-0.01^2)=0.4$ J $=1(0.4)$. ✓
+
+**🩺 Where students slip.** Letting the amplitude fall exponentially. That belongs to friction $\propto v$.
 
 </details>
 
@@ -902,21 +1866,49 @@ Related: [Concepts](./01-concepts.md) · [Practice Range](./03-practice.md) · [
 
 ![A10 Gas as a spring](./assets/cards/a10.webp)
 
-<details><summary>📝 Text version (copy / search)</summary>
+<details><summary>📝 Question as text</summary>
 
-> ❓ **Question.** *(Numerical)* A piston ($1.4$ kg, $0.01$ m²) closes a horizontal cylinder with $0.01$ m³ of air at $10^5$ Pa. Outside there is the same pressure. Find $\omega$ of small, fast oscillations ($\gamma=1.4$).
+*(Numerical)* A piston ($1.4$ kg, $0.01$ m²) closes a horizontal cylinder with $0.01$ m³ of air at $10^5$ Pa. Outside there is the same pressure. Find $\omega$ of small, fast oscillations ($\gamma=1.4$).
 
-> [!TIP]
-> 🧭 **Think first.** Adiabatic: $dp=-\gamma\dfrac pVdV$.
+</details>
+
+<details><summary>🧭 <b>Strategy: how to think</b> (open this first, the answer is not inside)</summary>
+
+![A10 how to think](./assets/cards/a10-think.webp)
+
+**1. What is happening?** The air in the cylinder works like a spring for the piston.
+
+**2. What do the words tell me?**
+
+- "fast" → no time for heat: adiabatic
+- same pressure outside → rest position at the start
+
+**3. What do I want, and what is my plan?**
+
+- I want: $\omega$.
+- **My strategy:** Push by $x$, find the change of pressure, then the force.
+
+**4. Which idea, and why?** **Adiabat for small changes:** $dp=-\gamma\dfrac pV\thinspace dV$ with $dV=Ax$.
+
+📖 **Not clear yet? Read:** [Lesson 10: Find the period of anything](./00-learn.md#l10)
+
+</details>
+
+<details><summary>✅ <b>Solution</b> (try it first)</summary>
+
+![A10 solution](./assets/cards/a10-solution.webp)
 
 **Step 1.** $F=A\thinspace dp=-\dfrac{\gamma pA^2}Vx$.
 
-**Step 2.** $\omega^2=\dfrac{1.4\cdot10^5\cdot10^{-4}}{1.4\cdot0.01}=1000$.
+**Step 2.** $\omega^2=\dfrac{\gamma pA^2}{mV}=\dfrac{1.4(10^5)(10^{-4})}{1.4(0.01)}=1000$.
+
+**Step 3.** $\omega=32$ rad/s, about $5$ Hz.
 
 **✅ Answer.** $32$ rad/s
 
-> [!WARNING]
-> **Trap.** Using $\gamma=1$. The changes are fast.
+**🔍 Does it make sense?** Less air (smaller $V$) gives a stiffer spring. ✓
+
+**🩺 Where students slip.** Using $\gamma=1$. The changes are fast.
 
 </details>
 
@@ -927,23 +1919,39 @@ Related: [Concepts](./01-concepts.md) · [Practice Range](./03-practice.md) · [
 
 ![A11 Motion in two directions](./assets/cards/a11.webp)
 
-<details><summary>📝 Text version (copy / search)</summary>
+<details><summary>📝 Question as text</summary>
 
-> ❓ **Question.** *(Numerical)* $x=4\sin\omega t$, $y=3\cos\omega t$ (cm). Find the path, the greatest and least speed and the angular momentum about the centre for the mass $m$.
+*(Numerical)* $x=4\sin\omega t$, $y=3\cos\omega t$ (cm). Find the path, the greatest and least speed and the angular momentum about the centre for the mass $m$.
 
-> [!TIP]
-> 🧭 **Think first.** $\sin^2+\cos^2=1$.
+</details>
 
-**Step 1.** $\dfrac{x^2}{16}+\dfrac{y^2}9=1$.
+<details><summary>🧭 <b>One hint</b> (build the strategy yourself)</summary>
 
-**Step 2.** $v^2=\omega^2(16\cos^2\omega t+9\sin^2\omega t)$.
+![A11 hint](./assets/cards/a11-think.webp)
 
-**Step 3.** $L=m\lvert x\dot y-y\dot x\rvert=12m\omega$, constant.
+Get rid of the time: what do $\dfrac x4$ and $\dfrac y3$ give when you square and add them?
+
+📖 **Not clear yet? Read:** [Lesson 11: Two swings at once: add the arrows](./00-learn.md#l11)
+
+</details>
+
+<details><summary>✅ <b>Solution</b> (try it first)</summary>
+
+![A11 solution](./assets/cards/a11-solution.webp)
+
+> **Compare with your strategy.** Path from $\sin^2+\cos^2=1$. Speed from the derivatives. $L=m|x\dot y-y\dot x|$.
+
+**Step 1.** $\dfrac{x^2}{16}+\dfrac{y^2}9=1$: an ellipse.
+
+**Step 2.** $v^2=\omega^2(16\cos^2\omega t+9\sin^2\omega t)$: between $9\omega^2$ and $16\omega^2$, so $3\omega$ to $4\omega$.
+
+**Step 3.** $x\dot y-y\dot x=-12\omega(\sin^2\omega t+\cos^2\omega t)=-12\omega$: $L=12m\omega$, constant.
 
 **✅ Answer.** Ellipse; $4\omega$ and $3\omega$; $12m\omega$
 
-> [!WARNING]
-> **Trap.** Thinking that the speed is constant as on a circle.
+**🔍 Does it make sense?** The force points to the centre, so $L$ must be constant. ✓
+
+**🩺 Where students slip.** Thinking that the speed is constant as on a circle.
 
 </details>
 
@@ -954,21 +1962,39 @@ Related: [Concepts](./01-concepts.md) · [Practice Range](./03-practice.md) · [
 
 ![A12 Clock with large swings](./assets/cards/a12.webp)
 
-<details><summary>📝 Text version (copy / search)</summary>
+<details><summary>📝 Question as text</summary>
 
-> ❓ **Question.** *(Numerical)* For a pendulum with the amplitude $\theta_0$ (radian) $T\approx T_0\left(1+\dfrac{\theta_0^2}{16}\right)$. How many seconds per day does a clock with $\theta_0=10^\circ$ lose compared with very small swings?
+*(Numerical)* For a pendulum with the amplitude $\theta_0$ (radian) $T\approx T_0\left(1+\dfrac{\theta_0^2}{16}\right)$. How many seconds per day does a clock with $\theta_0=10^\circ$ lose compared with very small swings?
 
-> [!TIP]
-> 🧭 **Think first.** $10^\circ=0.1745$ rad.
+</details>
 
-**Step 1.** $\dfrac{0.0305}{16}=1.9\times10^{-3}$.
+<details><summary>🧭 <b>One hint</b> (build the strategy yourself)</summary>
 
-**Step 2.** Times $86400$ s.
+![A12 hint](./assets/cards/a12-think.webp)
+
+The formula needs the angle in **radian**. Then it is only a relative change, times the seconds of a day.
+
+📖 **Not clear yet? Read:** [Lesson 8: The pendulum](./00-learn.md#l8)
+
+</details>
+
+<details><summary>✅ <b>Solution</b> (try it first)</summary>
+
+![A12 solution](./assets/cards/a12-solution.webp)
+
+> **Compare with your strategy.** $\dfrac{\theta_0^2}{16}\times86400$ s.
+
+**Step 1.** $10°=0.1745$ rad, squared $0.0305$.
+
+**Step 2.** $\dfrac{0.0305}{16}=1.9\times10^{-3}$.
+
+**Step 3.** $1.9\times10^{-3}(86400)=165$ s.
 
 **✅ Answer.** About $165$ s per day
 
-> [!WARNING]
-> **Trap.** Putting $10$ for $\theta_0$.
+**🔍 Does it make sense?** Good clocks swing only $2°$ to $3°$. ✓
+
+**🩺 Where students slip.** Putting $10$ for $\theta_0$.
 
 </details>
 
@@ -979,21 +2005,39 @@ Related: [Concepts](./01-concepts.md) · [Practice Range](./03-practice.md) · [
 
 ![A13 The string is cut](./assets/cards/a13.webp)
 
-<details><summary>📝 Text version (copy / search)</summary>
+<details><summary>📝 Question as text</summary>
 
-> ❓ **Question.** *(Numerical)* Two blocks of $1$ kg each hang one below the other on a spring ($100$ N/m). The string between them is cut. Find amplitude and greatest speed of the upper block.
+*(Numerical)* Two blocks of $1$ kg each hang one below the other on a spring ($100$ N/m). The string between them is cut. Find amplitude and greatest speed of the upper block.
 
-> [!TIP]
-> 🧭 **Think first.** Old rest position: extension $\dfrac{2mg}k$. New centre: $\dfrac{mg}k$.
+</details>
 
-**Step 1.** $A=\dfrac{mg}k=0.1$ m, start at rest.
+<details><summary>🧭 <b>One hint</b> (build the strategy yourself)</summary>
 
-**Step 2.** $\omega=10$ rad/s.
+![A13 hint](./assets/cards/a13-think.webp)
+
+At the moment of cutting the spring is stretched for **two** blocks. Where is the new centre for one block?
+
+📖 **Not clear yet? Read:** [Lesson 9: A pendulum in a lift, a bus, on a slope](./00-learn.md#l9)
+
+</details>
+
+<details><summary>✅ <b>Solution</b> (try it first)</summary>
+
+![A13 solution](./assets/cards/a13-solution.webp)
+
+> **Compare with your strategy.** Distance old rest position – new centre is the amplitude, since it starts at rest.
+
+**Step 1.** Old extension $\dfrac{2mg}k=0.2$ m. New centre $\dfrac{mg}k=0.1$ m.
+
+**Step 2.** Starts at rest: $A=0.1$ m.
+
+**Step 3.** $\omega=\sqrt{\dfrac{100}1}=10$ rad/s, $v_{max}=A\omega=1$ m/s.
 
 **✅ Answer.** $10$ cm; $1$ m/s
 
-> [!WARNING]
-> **Trap.** Taking the relaxed spring as the centre.
+**🔍 Does it make sense?** The highest point is just the relaxed spring. ✓
+
+**🩺 Where students slip.** Taking the relaxed spring as the centre.
 
 </details>
 
@@ -1004,21 +2048,39 @@ Related: [Concepts](./01-concepts.md) · [Practice Range](./03-practice.md) · [
 
 ![A14 Passing each other](./assets/cards/a14.webp)
 
-<details><summary>📝 Text version (copy / search)</summary>
+<details><summary>📝 Question as text</summary>
 
-> ❓ **Question.** *(Numerical)* Two particles oscillate on the same line with equal $A$ and $T$. They pass each other at $x=\dfrac A2$, moving in opposite directions. Find the phase difference. After which time do they pass each other again?
+*(Numerical)* Two particles oscillate on the same line with equal $A$ and $T$. They pass each other at $x=\dfrac A2$, moving in opposite directions. Find the phase difference. After which time do they pass each other again?
 
-> [!TIP]
-> 🧭 **Think first.** On the circle: two points with the same $x$, one above, one below the axis.
+</details>
 
-**Step 1.** With $x=A\cos\alpha$: $\alpha=+60^\circ$ and $-60^\circ$.
+<details><summary>🧭 <b>One hint</b> (build the strategy yourself)</summary>
 
-**Step 2.** Both turn on. Same $x$ again after half a turn.
+![A14 hint](./assets/cards/a14-think.webp)
+
+Draw the circle. Two points have the same $x=\dfrac A2$. Which one moves left, which one right?
+
+📖 **Not clear yet? Read:** [Lesson 2: The circle behind it](./00-learn.md#l2)
+
+</details>
+
+<details><summary>✅ <b>Solution</b> (try it first)</summary>
+
+![A14 solution](./assets/cards/a14-solution.webp)
+
+> **Compare with your strategy.** Angles of the two points, their difference. Then turn both on until the $x$ are equal again.
+
+**Step 1.** $\cos\alpha=\tfrac12$: $\alpha=\pm60°$.
+
+**Step 2.** Phase difference: $120°$.
+
+**Step 3.** Equal $x$ again when they lie symmetric to the axis again: after $180°$, $\dfrac T2$, at $-\dfrac A2$.
 
 **✅ Answer.** $120^\circ$; $\dfrac T2$ (at $x=-\dfrac A2$)
 
-> [!WARNING]
-> **Trap.** Answering $60^\circ$.
+**🔍 Does it make sense?** After half a period every $x$ has changed its sign, for both. ✓
+
+**🩺 Where students slip.** Answering $60^\circ$.
 
 </details>
 
@@ -1029,19 +2091,39 @@ Related: [Concepts](./01-concepts.md) · [Practice Range](./03-practice.md) · [
 
 ![A15 A vibrating molecule](./assets/cards/a15.webp)
 
-<details><summary>📝 Text version (copy / search)</summary>
+<details><summary>📝 Question as text</summary>
 
-> ❓ **Question.** *(Numerical)* The atoms of HCl are bound like by a spring with $480$ N/m. The reduced mass is $1.63\times10^{-27}$ kg. Find the frequency and the wavelength of the light that belongs to it.
+*(Numerical)* The atoms of HCl are bound like by a spring with $480$ N/m. The reduced mass is $1.63\times10^{-27}$ kg. Find the frequency and the wavelength of the light that belongs to it.
 
-> [!TIP]
-> 🧭 **Think first.** $\omega=\sqrt{\dfrac k\mu}$, then $\lambda=\dfrac cf$.
+</details>
 
-**Step 1.** $\omega=5.4\times10^{14}$ rad/s, $f=8.6\times10^{13}$ Hz.
+<details><summary>🧭 <b>One hint</b> (build the strategy yourself)</summary>
+
+![A15 hint](./assets/cards/a15-think.webp)
+
+The two atoms swing against each other. Which single mass replaces both? It is already given.
+
+📖 **Not clear yet? Read:** [Lesson 7: Two springs, one block](./00-learn.md#l7)
+
+</details>
+
+<details><summary>✅ <b>Solution</b> (try it first)</summary>
+
+![A15 solution](./assets/cards/a15-solution.webp)
+
+> **Compare with your strategy.** $\omega=\sqrt{\dfrac k\mu}$, $f=\dfrac\omega{2\pi}$, $\lambda=\dfrac cf$.
+
+**Step 1.** $\omega=\sqrt{\dfrac{480}{1.63\times10^{-27}}}=5.4\times10^{14}$ rad/s.
+
+**Step 2.** $f=\dfrac{5.4\times10^{14}}{6.28}=8.6\times10^{13}$ Hz.
+
+**Step 3.** $\lambda=\dfrac{3\times10^8}{8.6\times10^{13}}=3.5\times10^{-6}$ m: infrared.
 
 **✅ Answer.** $8.6\times10^{13}$ Hz; $3.5\ \mu\text{m}$ (infrared)
 
-> [!WARNING]
-> **Trap.** Forgetting to divide $\omega$ by $2\pi$.
+**🔍 Does it make sense?** Visible light is below $0.8\ \mu$m. Molecules absorb heat radiation. ✓
+
+**🩺 Where students slip.** Forgetting to divide $\omega$ by $2\pi$.
 
 </details>
 

@@ -4,11 +4,13 @@
 > **Prerequisites:** forces and energy (Chapters 3 and 4), rotation (Chapter 5), derivatives of sine and cosine
 > **JEE weightage:** Very high: one or two questions in every JEE Main paper. In Advanced often mixed with rotation, collisions or friction.
 
-> 🌱 **New to this chapter? Start with [Learn It Step by Step](./00-learn.md).** This page is for revision.
+> 🌱 **New to this chapter? Start with [Learn It Step by Step](./00-learn.md).** This page is the bridge from learning to solving: open **🧭 Use it** in every section.
 
 > 🖨️ **Print it in colour:** [concepts.pdf](./assets/concepts.pdf)
 
 ## 📑 Index
+
+**Stuck on a question? Start here:** [🧭 Which idea do I need?](#which-idea)
 
 1. [What is a harmonic motion?](#1-what-is-a-harmonic-motion)
 2. [The equation and the phase](#2-the-equation-and-the-phase)
@@ -39,6 +41,34 @@ Related: [Solved Numericals](./02-solved-numericals.md) · [Practice Range](./03
 
 ---
 
+<a id="which-idea"></a>
+## 🧭 Which idea do I need?
+
+![Which idea do I need?](./assets/cards/which-idea.webp)
+
+<details><summary>📝 Text version (with links)</summary>
+
+| The question says | Think of | Section |
+|---|---|---|
+| "is it simple harmonic?" | can you write $a=-\omega^2x$? | [1](#1-what-is-a-harmonic-motion) |
+| an equation $x=A\sin(\omega t+\varphi)$ | read $A$, $\omega$, $\varphi$ | [2](#2-the-equation-and-the-phase) |
+| "greatest speed", "speed at $x=...$" | $A\omega$, $\omega\sqrt{A^2-x^2}$ | [3](#3-velocity-and-acceleration) |
+| "how long from ... to ..." | angle on the circle | [4](#4-the-circle-behind-it) |
+| "energy", "kinetic = potential" | $\frac12kA^2$, $U=\frac12kx^2$ | [5](#5-energy) |
+| springs joined, a spring cut | find the one $k$ that replaces them | [6](#6-springs) |
+| pendulum, clock, Moon | $T=2\pi\sqrt{\frac Lg}$ | [7](#7-simple-pendulum) |
+| pendulum in a lift or car | effective gravity | [8](#8-pendulum-in-a-lift-car-or-li) |
+| "dies away", "falls to half in" | same factor in equal times | [9](#9-damping) |
+| "pushed with a frequency", "resonance" | driver frequency against own frequency | [10](#10-forced-oscillation-and-reson) |
+| "find the period of small oscillations" of anything | push by $x$, find the force back | [11](#11-finding-the-period-of-any-sy) |
+| swinging rod, rolling ball | $\frac{I}{mgd}$, or energy with spin | [12](#12-bodies-that-swing-turn-and-r) |
+| $\sin$ plus $\cos$, two oscillations | add arrows | [13](#13-adding-two-oscillations) |
+| lump falls on, string cut, wall, friction | new centre, new $\omega$, new start values | [14](#14-when-something-changes-on-th) |
+
+</details>
+
+---
+
 <a id="1-what-is-a-harmonic-motion"></a>
 ## 1. What is a harmonic motion?
 
@@ -60,6 +90,35 @@ $$\omega=\sqrt{\frac km},\qquad T=\frac{2\pi}\omega,\qquad f=\frac1T$$
 > Test: write $a$ as a function of $x$. Only $a=-(\text{positive number})\cdot x$ is harmonic. The number is $\omega^2$.
 
 </details>
+
+<details><summary>🧭 <b>Use it:</b> when, when not, small example, 30-second question</summary>
+
+![1. How to use it](./assets/cards/c1-use.webp)
+
+**When do I use it?**
+
+- The question is whether a motion is harmonic, or how large $\omega$ is.
+- Method: push by $x$, write the force. If it is $-(\text{number})\cdot x$, it is harmonic.
+
+**When does it fail?** Coming back again and again is not enough. A bouncing ball is periodic but not harmonic.
+
+**Do not mix it up with.** $a=-\omega^2x$: the number in front is $\omega^2$, not $\omega$.
+
+**Small example.** $a=-25x$. Period?
+
+$\omega=5$, $T=\dfrac{2\pi}5=1.26$ s.
+
+**30-second question.** $a=-25x+50$. Still harmonic?
+
+<details><summary>Answer</summary>
+
+Yes, with the centre at $x=2$.
+
+</details>
+
+</details>
+
+📖 [Lesson 1: Why does it swing at all?](./00-learn.md#l1) · ✏️ [B13](./02-solved-numericals.md#b13) [M13](./02-solved-numericals.md#m13) · 🎓 [JM4](./06-iit-jee.md#jm4)
 
 ---
 
@@ -89,6 +148,34 @@ $$A=\sqrt{x_0^2+\frac{v_0^2}{\omega^2}}$$
 
 </details>
 
+<details><summary>🧭 <b>Use it:</b> when, when not, small example, 30-second question</summary>
+
+![2. How to use it](./assets/cards/c2-use.webp)
+
+**When do I use it?**
+
+- An equation is given, or $x(t)$ must be written from the start values.
+
+**When does it fail?** $\varphi$ from $\tan\varphi$ alone may land in the wrong quadrant.
+
+**Do not mix it up with.** $\omega$ is in rad/s. $f=\dfrac\omega{2\pi}$ is in Hz.
+
+**Small example.** $x=4\cos(\pi t)$ cm. Period and start?
+
+$T=2$ s, starts at $+4$ cm at rest.
+
+**30-second question.** Starts at the centre: sine or cosine?
+
+<details><summary>Answer</summary>
+
+Sine.
+
+</details>
+
+</details>
+
+📖 [Lesson 4: Who is ahead? The phase](./00-learn.md#l4) · ✏️ [B2](./02-solved-numericals.md#b2) [B14](./02-solved-numericals.md#b14) [M1](./02-solved-numericals.md#m1)
+
 ---
 
 <a id="3-velocity-and-acceleration"></a>
@@ -115,6 +202,34 @@ $$\boxed{v=\pm\omega\sqrt{A^2-x^2}}$$
 - $v$ against $x$: an ellipse. $a$ against $x$: a falling straight line, slope $-\omega^2$
 
 </details>
+
+<details><summary>🧭 <b>Use it:</b> when, when not, small example, 30-second question</summary>
+
+![3. How to use it](./assets/cards/c3-use.webp)
+
+**When do I use it?**
+
+- Speed or acceleration at a place, or their greatest values.
+
+**When does it fail?** $v=\omega r$ is for circles. Here $v$ changes all the time.
+
+**Do not mix it up with.** Speed greatest in the **centre**, acceleration greatest at the **ends**.
+
+**Small example.** $A=10$ cm, $\omega=5$. Speed at $6$ cm?
+
+$5\sqrt{100-36}=40$ cm/s.
+
+**30-second question.** Where is $a=0$?
+
+<details><summary>Answer</summary>
+
+In the centre.
+
+</details>
+
+</details>
+
+📖 [Lesson 3: Fast in the middle, pushed at the ends](./00-learn.md#l3) · ✏️ [B3](./02-solved-numericals.md#b3) [B4](./02-solved-numericals.md#b4) [M2](./02-solved-numericals.md#m2) [M4](./02-solved-numericals.md#m4) [M5](./02-solved-numericals.md#m5) · 🎓 [JM1](./06-iit-jee.md#jm1) [JM2](./06-iit-jee.md#jm2) [JM10](./06-iit-jee.md#jm10)
 
 ---
 
@@ -144,6 +259,34 @@ A point runs with constant speed on a circle of radius $A$. Its shadow on a diam
 
 </details>
 
+<details><summary>🧭 <b>Use it:</b> when, when not, small example, 30-second question</summary>
+
+![4. How to use it](./assets/cards/c4-use.webp)
+
+**When do I use it?**
+
+- A **time** between two places is asked.
+
+**When does it fail?** Half the way does not take half the time.
+
+**Do not mix it up with.** Start at the centre: use $\sin$. Start at the end: use $\cos$.
+
+**Small example.** From the end $A$ to $\dfrac A2$?
+
+$\cos\omega t=\tfrac12$, $60°$: $\dfrac T6$.
+
+**30-second question.** From the centre to $\dfrac A{\sqrt2}$?
+
+<details><summary>Answer</summary>
+
+$45°$: $\dfrac T8$.
+
+</details>
+
+</details>
+
+📖 [Lesson 2: The circle behind it](./00-learn.md#l2), [Lesson 4: Who is ahead? The phase](./00-learn.md#l4) · ✏️ [B12](./02-solved-numericals.md#b12) [A1](./02-solved-numericals.md#a1) [A14](./02-solved-numericals.md#a14) · 🎓 [JM1](./06-iit-jee.md#jm1) [JA4](./06-iit-jee.md#ja4) [JA5](./06-iit-jee.md#ja5)
+
 ---
 
 <a id="5-energy"></a>
@@ -167,6 +310,34 @@ $$U=\frac12kx^2,\qquad K=\frac12k(A^2-x^2)$$
 - mean values: both $\dfrac E2$
 
 </details>
+
+<details><summary>🧭 <b>Use it:</b> when, when not, small example, 30-second question</summary>
+
+![5. How to use it](./assets/cards/c5-use.webp)
+
+**When do I use it?**
+
+- Amplitude, speed and place are linked without time.
+
+**When does it fail?** With friction the total energy falls.
+
+**Do not mix it up with.** $K$ and $U$ change with **twice** the frequency.
+
+**Small example.** $E=0.2$ J. $U$ at $x=\dfrac A2$?
+
+A quarter: $0.05$ J.
+
+**30-second question.** And $K$ there?
+
+<details><summary>Answer</summary>
+
+$0.15$ J.
+
+</details>
+
+</details>
+
+📖 [Lesson 6: Energy to and fro](./00-learn.md#l6) · ✏️ [B7](./02-solved-numericals.md#b7) [B8](./02-solved-numericals.md#b8) [B15](./02-solved-numericals.md#b15) [A5](./02-solved-numericals.md#a5) · 🎓 [JM2](./06-iit-jee.md#jm2) [JM3](./06-iit-jee.md#jm3) [JM6](./06-iit-jee.md#jm6)
 
 ---
 
@@ -195,6 +366,34 @@ $$T=2\pi\sqrt{\frac{\Delta L}g}$$
 
 </details>
 
+<details><summary>🧭 <b>Use it:</b> when, when not, small example, 30-second question</summary>
+
+![6. How to use it](./assets/cards/c6-use.webp)
+
+**When do I use it?**
+
+- One or more springs hold a body.
+
+**When does it fail?** Gravity does not change the period. It only shifts the centre.
+
+**Do not mix it up with.** Side by side: $k$ **adds**. End to end: softer.
+
+**Small example.** $300$ and $600$ N/m end to end. $k$?
+
+$\dfrac{300(600)}{900}=200$ N/m.
+
+**30-second question.** A body is between two springs, one on each side. Which case?
+
+<details><summary>Answer</summary>
+
+Side by side: $k_1+k_2$.
+
+</details>
+
+</details>
+
+📖 [Lesson 7: Two springs, one block](./00-learn.md#l7) · ✏️ [B1](./02-solved-numericals.md#b1) [B9](./02-solved-numericals.md#b9) [B10](./02-solved-numericals.md#b10) [B11](./02-solved-numericals.md#b11) [M8](./02-solved-numericals.md#m8) [M10](./02-solved-numericals.md#m10) · 🎓 [JM7](./06-iit-jee.md#jm7) [JM9](./06-iit-jee.md#jm9) [JA1](./06-iit-jee.md#ja1)
+
 ---
 
 <a id="7-simple-pendulum"></a>
@@ -217,6 +416,34 @@ $L$ from the axis to the **centre** of the bob. No $m$, and no amplitude (up to 
 > Larger swings take a little longer: at $30^\circ$ about $1.7\thinspace \%$.
 
 </details>
+
+<details><summary>🧭 <b>Use it:</b> when, when not, small example, 30-second question</summary>
+
+![7. How to use it](./assets/cards/c7-use.webp)
+
+**When do I use it?**
+
+- A small body on a thread swings a little.
+
+**When does it fail?** Only for small angles, and only if the thread is light.
+
+**Do not mix it up with.** The mass does not matter, $L$ is measured to the **centre** of the ball.
+
+**Small example.** $T$ doubles. $L$?
+
+Four times as long.
+
+**30-second question.** A pendulum clock goes slow. Make the pendulum longer or shorter?
+
+<details><summary>Answer</summary>
+
+Shorter.
+
+</details>
+
+</details>
+
+📖 [Lesson 8: The pendulum](./00-learn.md#l8) · ✏️ [B5](./02-solved-numericals.md#b5) [B6](./02-solved-numericals.md#b6) [M11](./02-solved-numericals.md#m11) [A12](./02-solved-numericals.md#a12) · 🎓 [JM8](./06-iit-jee.md#jm8) [JA8](./06-iit-jee.md#ja8) [JA10](./06-iit-jee.md#ja10)
 
 ---
 
@@ -244,6 +471,34 @@ $$T=2\pi\sqrt{\frac L{g_{\text{eff}}}}$$
 
 </details>
 
+<details><summary>🧭 <b>Use it:</b> when, when not, small example, 30-second question</summary>
+
+![8. How to use it](./assets/cards/c8-use.webp)
+
+**When do I use it?**
+
+- The point where it hangs accelerates, or the ball swings in a liquid.
+
+**When does it fail?** Constant velocity changes nothing.
+
+**Do not mix it up with.** Lift: add or subtract. Car: Pythagoras.
+
+**Small example.** Lift going down with $a=\dfrac g2$. $T$?
+
+$g_{eff}=\dfrac g2$: $\sqrt2$ times longer.
+
+**30-second question.** A **spring** oscillator in the same lift?
+
+<details><summary>Answer</summary>
+
+Its period does not change.
+
+</details>
+
+</details>
+
+📖 [Lesson 9: A pendulum in a lift, a bus, on a slope](./00-learn.md#l9) · ✏️ [M6](./02-solved-numericals.md#m6) · 🎓 [JM8](./06-iit-jee.md#jm8)
+
 ---
 
 <a id="9-damping"></a>
@@ -266,6 +521,34 @@ $$\omega'=\sqrt{\frac km-\gamma^2}$$
 > Weak damping hardly changes the period.
 
 </details>
+
+<details><summary>🧭 <b>Use it:</b> when, when not, small example, 30-second question</summary>
+
+![9. How to use it](./assets/cards/c9-use.webp)
+
+**When do I use it?**
+
+- Clue words: "amplitude falls", "dies away".
+
+**When does it fail?** For dry friction the amplitude falls by equal **steps**, not by a factor.
+
+**Do not mix it up with.** The energy falls as the **square** of the amplitude.
+
+**Small example.** Amplitude $\to\dfrac13$ in $5$ s. After $10$ s?
+
+$\dfrac19$.
+
+**30-second question.** And the energy after $5$ s?
+
+<details><summary>Answer</summary>
+
+$\dfrac19$.
+
+</details>
+
+</details>
+
+📖 [Lesson 12: Dying away and being pushed](./00-learn.md#l12) · ✏️ [M12](./02-solved-numericals.md#m12) [A9](./02-solved-numericals.md#a9) · 🎓 [JM7](./06-iit-jee.md#jm7) [JA7](./06-iit-jee.md#ja7)
 
 ---
 
@@ -290,6 +573,34 @@ $$A=\frac{F_0/m}{\sqrt{(\omega_0^2-\omega^2)^2+4\gamma^2\omega^2}}$$
 - soldiers do not march in step on a bridge
 
 </details>
+
+<details><summary>🧭 <b>Use it:</b> when, when not, small example, 30-second question</summary>
+
+![10. How to use it](./assets/cards/c10-use.webp)
+
+**When do I use it?**
+
+- Something outside pushes with its own rhythm.
+
+**When does it fail?** After a while the body swings with the frequency of the **driver**, not with its own.
+
+**Do not mix it up with.** Resonance: both frequencies (almost) equal. Little friction: high, narrow peak.
+
+**Small example.** A bridge has $2$ Hz. Steps of soldiers at which rate are dangerous?
+
+$2$ steps per second.
+
+**30-second question.** How do you push a swing best?
+
+<details><summary>Answer</summary>
+
+In its own rhythm, in the direction of motion.
+
+</details>
+
+</details>
+
+📖 [Lesson 12: Dying away and being pushed](./00-learn.md#l12) · ✏️ [M12](./02-solved-numericals.md#m12) · 🎓 [JM7](./06-iit-jee.md#jm7) [JA7](./06-iit-jee.md#ja7)
 
 ---
 
@@ -316,6 +627,35 @@ $$A=\frac{F_0/m}{\sqrt{(\omega_0^2-\omega^2)^2+4\gamma^2\omega^2}}$$
 | tunnel through the Earth | $2\pi\sqrt{R/g}$ |
 
 </details>
+
+<details><summary>🧭 <b>Use it:</b> when, when not, small example, 30-second question</summary>
+
+![11. How to use it](./assets/cards/c11-use.webp)
+
+**When do I use it?**
+
+- Any system: floating body, liquid, gas piston, a valley in $U(x)$.
+- Force method or energy method. Energy is easier when something rolls.
+
+**When does it fail?** Only for small $x$, where the force is in proportion to $x$.
+
+**Do not mix it up with.** From energy: $\tfrac12m_{eff}v^2+\tfrac12k_{eff}x^2$: read both numbers.
+
+**Small example.** $U=3x^2$, $m=1.5$ kg. $\omega$?
+
+$k=U''=6$, $\omega=\sqrt4=2$ rad/s.
+
+**30-second question.** How do you find $k$ from a curve $U(x)$?
+
+<details><summary>Answer</summary>
+
+Second derivative at the lowest point.
+
+</details>
+
+</details>
+
+📖 [Lesson 10: Find the period of anything](./00-learn.md#l10) · ✏️ [M14](./02-solved-numericals.md#m14) [M15](./02-solved-numericals.md#m15) [A7](./02-solved-numericals.md#a7) [A10](./02-solved-numericals.md#a10) [A15](./02-solved-numericals.md#a15) · 🎓 [JM4](./06-iit-jee.md#jm4) [JM6](./06-iit-jee.md#jm6) [JM9](./06-iit-jee.md#jm9)
 
 ---
 
@@ -344,6 +684,34 @@ $$\boxed{T=2\pi\sqrt{\frac I{mgd}}}$$
 
 </details>
 
+<details><summary>🧭 <b>Use it:</b> when, when not, small example, 30-second question</summary>
+
+![12. How to use it](./assets/cards/c12-use.webp)
+
+**When do I use it?**
+
+- The swinging body is not a point.
+
+**When does it fail?** $T=2\pi\sqrt{\dfrac Lg}$ is for a point mass, not for a rod.
+
+**Do not mix it up with.** $I$ about the **axis**, $d$ from the axis to the centre of mass.
+
+**Small example.** Ring of radius $R$ hung on a nail. Period?
+
+$I=2mR^2$, $d=R$: $T=2\pi\sqrt{\dfrac{2R}g}$.
+
+**30-second question.** Rolling without slipping: which energy must you add?
+
+<details><summary>Answer</summary>
+
+The spin, $\tfrac12I\omega^2$.
+
+</details>
+
+</details>
+
+📖 [Lesson 10: Find the period of anything](./00-learn.md#l10) · ✏️ [M7](./02-solved-numericals.md#m7) [A3](./02-solved-numericals.md#a3) [A4](./02-solved-numericals.md#a4) [A6](./02-solved-numericals.md#a6) · 🎓 [JM4](./06-iit-jee.md#jm4) [JM6](./06-iit-jee.md#jm6) [JM9](./06-iit-jee.md#jm9)
+
 ---
 
 <a id="13-adding-two-oscillations"></a>
@@ -368,6 +736,34 @@ $$A=\sqrt{A_1^2+A_2^2+2A_1A_2\cos\varphi},\qquad\tan\alpha=\frac{A_2\sin\varphi}
 
 </details>
 
+<details><summary>🧭 <b>Use it:</b> when, when not, small example, 30-second question</summary>
+
+![13. How to use it](./assets/cards/c13-use.webp)
+
+**When do I use it?**
+
+- Two oscillations act on one body.
+
+**When does it fail?** Arrows work only for equal frequencies.
+
+**Do not mix it up with.** Along one line: add arrows. At right angles: an ellipse.
+
+**Small example.** $6\sin\omega t+8\cos\omega t$. Amplitude?
+
+$\sqrt{36+64}=10$.
+
+**30-second question.** Two equal amplitudes cancel. Phase difference?
+
+<details><summary>Answer</summary>
+
+$180°$.
+
+</details>
+
+</details>
+
+📖 [Lesson 11: Two swings at once: add the arrows](./00-learn.md#l11) · ✏️ [M9](./02-solved-numericals.md#m9) [A11](./02-solved-numericals.md#a11) · 🎓 [JA7](./06-iit-jee.md#ja7)
+
 ---
 
 <a id="14-when-something-changes-on-th"></a>
@@ -390,6 +786,35 @@ $$A_{new}=\sqrt{x^2+\frac{v^2}{\omega_{new}^2}}$$
 > Collision: energy is not kept. Do the momentum step first.
 
 </details>
+
+<details><summary>🧭 <b>Use it:</b> when, when not, small example, 30-second question</summary>
+
+![14. How to use it](./assets/cards/c14-use.webp)
+
+**When do I use it?**
+
+- During the motion something changes: mass, force, spring, a wall.
+- Always three questions: new centre? new $\omega$? place and speed at this moment?
+
+**When does it fail?** Do not keep the old amplitude.
+
+**Do not mix it up with.** A lump sticks: momentum is kept, **energy** is not.
+
+**Small example.** Mass is added gently to a swinging block just at its turning point. Amplitude?
+
+Speed zero there, same centre: unchanged.
+
+**30-second question.** And the period?
+
+<details><summary>Answer</summary>
+
+Longer, as $m$ is larger.
+
+</details>
+
+</details>
+
+📖 [Lesson 13: Something changes on the way](./00-learn.md#l13) · ✏️ [M3](./02-solved-numericals.md#m3) [A2](./02-solved-numericals.md#a2) [A8](./02-solved-numericals.md#a8) [A9](./02-solved-numericals.md#a9) [A13](./02-solved-numericals.md#a13) · 🎓 [JM3](./06-iit-jee.md#jm3) [JM10](./06-iit-jee.md#jm10) [JA4](./06-iit-jee.md#ja4)
 
 ---
 

@@ -4,11 +4,13 @@
 > **Prerequisites:** forces and torque (Chapters 3 and 5), energy of a spring (Chapter 4)
 > **JEE weightage:** Medium: about one question in JEE Main, mostly on $\Delta L=\frac{FL}{AY}$, energy or thermal stress.
 
-> 🌱 **New to this chapter? Start with [Learn It Step by Step](./00-learn.md).** This page is for revision.
+> 🌱 **New to this chapter? Start with [Learn It Step by Step](./00-learn.md).** This page is the bridge from learning to solving: open **🧭 Use it** in every section.
 
 > 🖨️ **Print it in colour:** [concepts.pdf](./assets/concepts.pdf)
 
 ## 📑 Index
+
+**Stuck on a question? Start here:** [🧭 Which idea do I need?](#which-idea)
 
 1. [Stress](#1-stress)
 2. [Strain](#2-strain)
@@ -39,6 +41,33 @@ Related: [Solved Numericals](./02-solved-numericals.md) · [Practice Range](./03
 
 ---
 
+<a id="which-idea"></a>
+## 🧭 Which idea do I need?
+
+![Which idea do I need?](./assets/cards/which-idea.webp)
+
+<details><summary>📝 Text version (with links)</summary>
+
+| The question says | Think of | Section |
+|---|---|---|
+| "stress", "breaking force", "cross-section" | force ÷ area; breaking stress belongs to the material | [1](#1-stress) |
+| "how much longer", wire and load | $\Delta L=\frac{FL}{AY}$ | [3](#3-hooke-s-law-and-young-s-modu) |
+| two wires, one after the other | same force, add the extensions | [4](#4-a-wire-is-a-stiff-spring) |
+| two wires side by side | same extension, add the forces | [4](#4-a-wire-is-a-stiff-spring) |
+| a curve stress–strain | slope = $Y$, highest point = strength | [5](#5-stress-strain-curve) |
+| "extra pressure", "volume shrinks" | bulk modulus | [6](#6-pressure-from-all-sides) |
+| force **along** a face, "punched" | shear | [7](#7-shear) |
+| "thinner", "diameter changes" | Poisson's ratio | [8](#8-poisson-s-ratio) |
+| "work", "stored energy" | $\frac12F\Delta L$ | [9](#9-energy-in-a-stretched-wire) |
+| own weight, rotating rod, pulled at one end | tension changes: add small pieces | [11](#11-when-the-tension-is-not-the) |
+| "heated", "rigid walls" | heat stress | [12](#12-heat-stress) |
+| a bar on several wires | forces **and** geometry | [13](#13-wires-that-share-a-load) |
+| "suddenly", "falls on", "sags" | energy, or second-order extension | [14](#14-sudden-loads-and-sagging-wir) |
+
+</details>
+
+---
+
 <a id="1-stress"></a>
 ## 1. Stress
 
@@ -63,6 +92,34 @@ Unit: N/m² = Pa.
 
 </details>
 
+<details><summary>🧭 <b>Use it:</b> when, when not, small example, 30-second question</summary>
+
+![1. How to use it](./assets/cards/c1-use.webp)
+
+**When do I use it?**
+
+- A force acts on a cross-section. First ask: at right angles, or along the area?
+
+**When does it fail?** Stress is not the same as pressure: a wire can be **pulled**.
+
+**Do not mix it up with.** Double thickness of a wire means four times the area.
+
+**Small example.** $200$ N on $4\ \mathrm{mm^2}$. Stress?
+
+$\dfrac{200}{4\times10^{-6}}=5\times10^7$ Pa.
+
+**30-second question.** How many $\mathrm{m^2}$ are $1\ \mathrm{mm^2}$?
+
+<details><summary>Answer</summary>
+
+$10^{-6}$.
+
+</details>
+
+</details>
+
+📖 [Lesson 1: Inside a solid: millions of springs](./00-learn.md#l1) · ✏️ [B1](./02-solved-numericals.md#b1) [B11](./02-solved-numericals.md#b11)
+
 ---
 
 <a id="2-strain"></a>
@@ -86,6 +143,34 @@ The shear angle $\theta$ is the angle by which the **upright** edge tilts.
 > $\theta$ is measured from the old upright edge, not from the ground.
 
 </details>
+
+<details><summary>🧭 <b>Use it:</b> when, when not, small example, 30-second question</summary>
+
+![2. How to use it](./assets/cards/c2-use.webp)
+
+**When do I use it?**
+
+- You compare the change with the original size.
+
+**When does it fail?** Strain is not a length. It has no unit.
+
+**Do not mix it up with.** $0.1\%$ means a strain of $10^{-3}$.
+
+**Small example.** $5$ m become $5.01$ m. Strain?
+
+$\dfrac{0.01}5=2\times10^{-3}$.
+
+**30-second question.** Two wires get the same strain, $1$ m and $3$ m long. Which one gets longer by more?
+
+<details><summary>Answer</summary>
+
+The $3$ m one, three times as much.
+
+</details>
+
+</details>
+
+📖 [Lesson 2: Strain, and Young's modulus](./00-learn.md#l2) · ✏️ [B2](./02-solved-numericals.md#b2) · 🎓 [JM1](./06-iit-jee.md#jm1) [JM2](./06-iit-jee.md#jm2) [JM4](./06-iit-jee.md#jm4)
 
 ---
 
@@ -114,6 +199,35 @@ $Y$ belongs to the **material**. It does not depend on length or thickness.
 
 </details>
 
+<details><summary>🧭 <b>Use it:</b> when, when not, small example, 30-second question</summary>
+
+![3. How to use it](./assets/cards/c3-use.webp)
+
+**When do I use it?**
+
+- Load, length, thickness and material of a wire appear together.
+- Comparison of two wires: use only the factors, $\Delta L\propto\dfrac{FL}{r^2Y}$.
+
+**When does it fail?** Only in the straight part of the curve.
+
+**Do not mix it up with.** $Y$ belongs to the material. A thicker wire has the same $Y$.
+
+**Small example.** Same wire, double the load and half the length. $\Delta L$?
+
+$2\cdot\tfrac12=1$: the same.
+
+**30-second question.** A large $Y$: is the material stiff or soft?
+
+<details><summary>Answer</summary>
+
+Stiff. It needs much stress for a small strain.
+
+</details>
+
+</details>
+
+📖 [Lesson 2: Strain, and Young's modulus](./00-learn.md#l2) · ✏️ [B3](./02-solved-numericals.md#b3) [B4](./02-solved-numericals.md#b4) [B5](./02-solved-numericals.md#b5) [M13](./02-solved-numericals.md#m13) · 🎓 [JM1](./06-iit-jee.md#jm1) [JM2](./06-iit-jee.md#jm2) [JM4](./06-iit-jee.md#jm4)
+
 ---
 
 <a id="4-a-wire-is-a-stiff-spring"></a>
@@ -136,6 +250,34 @@ Everything you know about springs now works for wires.
 
 </details>
 
+<details><summary>🧭 <b>Use it:</b> when, when not, small example, 30-second question</summary>
+
+![4. How to use it](./assets/cards/c4-use.webp)
+
+**When do I use it?**
+
+- Several wires are joined, or a wire acts like a spring.
+
+**When does it fail?** In a row the force is **not** shared. Each wire carries all of it.
+
+**Do not mix it up with.** In a row: same force. Side by side: same extension.
+
+**Small example.** $k=10^5$ N/m. The wire is cut into four equal parts. $k$ of one part?
+
+$4\times10^5$ N/m.
+
+**30-second question.** Two equal wires side by side. How large is $k$ together?
+
+<details><summary>Answer</summary>
+
+Twice as large.
+
+</details>
+
+</details>
+
+📖 [Lesson 3: A wire is a stiff spring](./00-learn.md#l3) · ✏️ [B12](./02-solved-numericals.md#b12) [B15](./02-solved-numericals.md#b15) [M3](./02-solved-numericals.md#m3) [M4](./02-solved-numericals.md#m4) · 🎓 [JM1](./06-iit-jee.md#jm1) [JM7](./06-iit-jee.md#jm7) [JA2](./06-iit-jee.md#ja2)
+
 ---
 
 <a id="5-stress-strain-curve"></a>
@@ -157,6 +299,34 @@ Everything you know about springs now works for wires.
 > Hooke's law holds up to A, not up to B. Many notes mix up these two points.
 
 </details>
+
+<details><summary>🧭 <b>Use it:</b> when, when not, small example, 30-second question</summary>
+
+![5. How to use it](./assets/cards/c5-use.webp)
+
+**When do I use it?**
+
+- A graph or the words "elastic limit", "ductile", "brittle" appear.
+
+**When does it fail?** Hooke's law ends at the proportional limit, a little before the elastic limit.
+
+**Do not mix it up with.** **Stiff** = steep slope. **Strong** = high top. **Ductile** = long curved part.
+
+**Small example.** Glass breaks right after the straight part. Ductile or brittle?
+
+Brittle.
+
+**30-second question.** A wire was pulled beyond the elastic limit and released. What is different now?
+
+<details><summary>Answer</summary>
+
+It stays a little longer.
+
+</details>
+
+</details>
+
+📖 [Lesson 4: Pull until it breaks](./00-learn.md#l4) · ✏️ [B4](./02-solved-numericals.md#b4) [B14](./02-solved-numericals.md#b14) [M14](./02-solved-numericals.md#m14) · 🎓 [JM6](./06-iit-jee.md#jm6) [JA8](./06-iit-jee.md#ja8)
 
 ---
 
@@ -185,6 +355,34 @@ $p$ is the **extra** pressure. The minus makes $K$ positive.
 
 </details>
 
+<details><summary>🧭 <b>Use it:</b> when, when not, small example, 30-second question</summary>
+
+![6. How to use it](./assets/cards/c6-use.webp)
+
+**When do I use it?**
+
+- Pressure acts from **all** sides: deep water, a gas, a sphere in a liquid.
+
+**When does it fail?** For a pulled wire use $Y$, not $K$.
+
+**Do not mix it up with.** $p$ is the **extra** pressure, not the total one.
+
+**Small example.** $K=10^9$ Pa, extra pressure $10^6$ Pa. Change of volume?
+
+$\dfrac{10^6}{10^9}=0.1\%$ smaller.
+
+**30-second question.** Large compressibility: is the body easy or hard to press together?
+
+<details><summary>Answer</summary>
+
+Easy. $\beta=\dfrac1K$.
+
+</details>
+
+</details>
+
+📖 [Lesson 5: Pressed from all sides](./00-learn.md#l5) · ✏️ [B6](./02-solved-numericals.md#b6) [B13](./02-solved-numericals.md#b13) [M9](./02-solved-numericals.md#m9) [A11](./02-solved-numericals.md#a11) [A15](./02-solved-numericals.md#a15) · 🎓 [JM3](./06-iit-jee.md#jm3) [JM5](./06-iit-jee.md#jm5) [JA3](./06-iit-jee.md#ja3)
+
 ---
 
 <a id="7-shear"></a>
@@ -204,6 +402,34 @@ $A$ is the area **along** which the force acts.
 **Punching a hole:** the sheared area is the side $\pi d\cdot t$, not the circle.
 
 </details>
+
+<details><summary>🧭 <b>Use it:</b> when, when not, small example, 30-second question</summary>
+
+![7. How to use it](./assets/cards/c7-use.webp)
+
+**When do I use it?**
+
+- The force acts **along** a surface: glue, scissors, a punch.
+
+**When does it fail?** Liquids at rest have no shear modulus.
+
+**Do not mix it up with.** Punched hole: the area is the **side** of the small cylinder.
+
+**Small example.** A square hole with side $a$ in a sheet of thickness $t$. Sheared area?
+
+Four sides: $4at$.
+
+**30-second question.** Shear angle $10^{-3}$, height $20$ cm. Shift of the top?
+
+<details><summary>Answer</summary>
+
+$0.2$ mm.
+
+</details>
+
+</details>
+
+📖 [Lesson 6: Pushed sideways: shear](./00-learn.md#l6) · ✏️ [B7](./02-solved-numericals.md#b7) [M15](./02-solved-numericals.md#m15) · 🎓 [JM9](./06-iit-jee.md#jm9)
 
 ---
 
@@ -230,6 +456,34 @@ $$\frac9Y=\frac3G+\frac1K$$
 
 </details>
 
+<details><summary>🧭 <b>Use it:</b> when, when not, small example, 30-second question</summary>
+
+![8. How to use it](./assets/cards/c8-use.webp)
+
+**When do I use it?**
+
+- Length **and** diameter change, or two moduli are given and a third is wanted.
+
+**When does it fail?** The links between $Y$, $G$, $K$ need a material that is equal in all directions.
+
+**Do not mix it up with.** $2G(1+\nu)$ and $3K(1-2\nu)$: do not exchange the brackets.
+
+**Small example.** $\nu=0.5$. Change of volume?
+
+$(1-2\nu)\varepsilon=0$.
+
+**30-second question.** Length $+1\%$, $\nu=0.3$. Diameter?
+
+<details><summary>Answer</summary>
+
+$-0.3\%$.
+
+</details>
+
+</details>
+
+📖 [Lesson 7: Longer means thinner](./00-learn.md#l7) · ✏️ [B8](./02-solved-numericals.md#b8) [M10](./02-solved-numericals.md#m10) [M11](./02-solved-numericals.md#m11) · 🎓 [JM8](./06-iit-jee.md#jm8)
+
 ---
 
 <a id="9-energy-in-a-stretched-wire"></a>
@@ -251,6 +505,34 @@ It is the area under the stress–strain curve.
 
 </details>
 
+<details><summary>🧭 <b>Use it:</b> when, when not, small example, 30-second question</summary>
+
+![9. How to use it](./assets/cards/c9-use.webp)
+
+**When do I use it?**
+
+- Clue words: "work done", "stored energy", "energy per volume".
+
+**When does it fail?** $F\Delta L$ is wrong: the force grows from zero.
+
+**Do not mix it up with.** Work for the second millimetre is not the work for the first one.
+
+**Small example.** $200$ N stretch a wire by $2$ mm. Energy?
+
+$\tfrac12(200)(0.002)=0.2$ J.
+
+**30-second question.** The load is doubled. How does the energy change?
+
+<details><summary>Answer</summary>
+
+Four times as much.
+
+</details>
+
+</details>
+
+📖 [Lesson 8: Energy in a stretched wire](./00-learn.md#l8) · ✏️ [B9](./02-solved-numericals.md#b9) [B10](./02-solved-numericals.md#b10) [M12](./02-solved-numericals.md#m12) [A12](./02-solved-numericals.md#a12) · 🎓 [JM7](./06-iit-jee.md#jm7) [JM8](./06-iit-jee.md#jm8) [JA10](./06-iit-jee.md#ja10)
+
 ---
 
 <a id="10-breaking"></a>
@@ -269,6 +551,34 @@ Breaking **stress** belongs to the material. Breaking **force** $=\sigma A$.
 Engineers stay far below: safety factor $=\dfrac{\text{breaking stress}}{\text{allowed stress}}$.
 
 </details>
+
+<details><summary>🧭 <b>Use it:</b> when, when not, small example, 30-second question</summary>
+
+![10. How to use it](./assets/cards/c10-use.webp)
+
+**When do I use it?**
+
+- "Which load breaks it", "how long can it be".
+
+**When does it fail?** The length does not matter, unless the wire's own weight does.
+
+**Do not mix it up with.** Breaking **stress**: material. Breaking **force**: also the thickness.
+
+**Small example.** A wire breaks at $100$ N. One with double radius?
+
+$4(100)=400$ N.
+
+**30-second question.** Why does a thicker rope not allow a greater length?
+
+<details><summary>Answer</summary>
+
+Its weight grows with the area, just like its strength.
+
+</details>
+
+</details>
+
+📖 [Lesson 4: Pull until it breaks](./00-learn.md#l4), [Lesson 9: The rope carries itself](./00-learn.md#l9) · ✏️ [B11](./02-solved-numericals.md#b11) [B12](./02-solved-numericals.md#b12) [M2](./02-solved-numericals.md#m2) [M6](./02-solved-numericals.md#m6) · 🎓 [JM6](./06-iit-jee.md#jm6) [JA8](./06-iit-jee.md#ja8) [JA9](./06-iit-jee.md#ja9)
 
 ---
 
@@ -294,6 +604,35 @@ Cut at the point $x$, find $T(x)$, then add: $\Delta L=\displaystyle\int\frac{T(
 
 </details>
 
+<details><summary>🧭 <b>Use it:</b> when, when not, small example, 30-second question</summary>
+
+![11. How to use it](./assets/cards/c11-use.webp)
+
+**When do I use it?**
+
+- Each point of the body carries a different tension.
+- Cut at $x$: which part must this cut hold or move?
+
+**When does it fail?** $\dfrac{FL}{AY}$ with the greatest tension is too large.
+
+**Do not mix it up with.** Pulled at one end: half the extension of a rod pulled at **both** ends.
+
+**Small example.** A rod on a smooth table is pulled with $F$ at one end. Tension in the middle?
+
+It moves half of the rod: $\dfrac F2$.
+
+**30-second question.** A rope hangs by its own weight. Where is the tension zero?
+
+<details><summary>Answer</summary>
+
+At the lower end.
+
+</details>
+
+</details>
+
+📖 [Lesson 9: The rope carries itself](./00-learn.md#l9), [Lesson 10: Moving bodies pull themselves apart](./00-learn.md#l10) · ✏️ [M1](./02-solved-numericals.md#m1) [A2](./02-solved-numericals.md#a2) [A3](./02-solved-numericals.md#a3) [A4](./02-solved-numericals.md#a4) · 🎓 [JA9](./06-iit-jee.md#ja9)
+
 ---
 
 <a id="12-heat-stress"></a>
@@ -318,6 +657,34 @@ $$(\alpha_1L_1+\alpha_2L_2)\Delta T=F\left(\frac{L_1}{A_1Y_1}+\frac{L_2}{A_2Y_2}
 
 </details>
 
+<details><summary>🧭 <b>Use it:</b> when, when not, small example, 30-second question</summary>
+
+![12. How to use it](./assets/cards/c12-use.webp)
+
+**When do I use it?**
+
+- A body is heated or cooled but cannot change its length freely.
+
+**When does it fail?** A free body gets longer without any stress.
+
+**Do not mix it up with.** End to end: **sum** of the $\alpha$. Joined side by side: **difference**.
+
+**Small example.** Steel, $\Delta T=10$ K, rigid walls. Stress?
+
+$2\times10^{11}(1.2\times10^{-5})(10)=2.4\times10^7$ Pa.
+
+**30-second question.** The rod is twice as long. Stress?
+
+<details><summary>Answer</summary>
+
+The same.
+
+</details>
+
+</details>
+
+📖 [Lesson 11: Heated, but not allowed to grow](./00-learn.md#l11) · ✏️ [M7](./02-solved-numericals.md#m7) [A8](./02-solved-numericals.md#a8) [A9](./02-solved-numericals.md#a9) · 🎓 [JA5](./06-iit-jee.md#ja5) [JA7](./06-iit-jee.md#ja7) [JA10](./06-iit-jee.md#ja10)
+
 ---
 
 <a id="13-wires-that-share-a-load"></a>
@@ -339,6 +706,34 @@ Three steps:
 > Forces alone are not enough. The missing equation comes from the geometry.
 
 </details>
+
+<details><summary>🧭 <b>Use it:</b> when, when not, small example, 30-second question</summary>
+
+![13. How to use it](./assets/cards/c13-use.webp)
+
+**When do I use it?**
+
+- More wires than equations: the forces alone do not decide.
+
+**When does it fail?** Equal wires do not always carry equal loads.
+
+**Do not mix it up with.** **Geometry** links the extensions, **Hooke** turns them into forces.
+
+**Small example.** A level bar on two wires with $k$ and $3k$. How do they share $400$ N?
+
+Same extension: $1:3$, so $100$ N and $300$ N.
+
+**30-second question.** Which wire carries more, the stiff one or the soft one?
+
+<details><summary>Answer</summary>
+
+The stiff one.
+
+</details>
+
+</details>
+
+📖 [Lesson 12: Sharing a load, and the sagging wire](./00-learn.md#l12) · ✏️ [M4](./02-solved-numericals.md#m4) [M5](./02-solved-numericals.md#m5) [A13](./02-solved-numericals.md#a13) · 🎓 [JM4](./06-iit-jee.md#jm4) [JM10](./06-iit-jee.md#jm10) [JA6](./06-iit-jee.md#ja6)
 
 ---
 
@@ -363,6 +758,34 @@ $$\text{strain}\approx\frac{x^2}{2\ell^2},\qquad W=YA\frac{x^3}{\ell^3}$$
 > Here the sag is not proportional to the load: $x\propto W^{1/3}$.
 
 </details>
+
+<details><summary>🧭 <b>Use it:</b> when, when not, small example, 30-second question</summary>
+
+![14. How to use it](./assets/cards/c14-use.webp)
+
+**When do I use it?**
+
+- A load falls or is put on at once, or a level wire carries a load in its middle.
+
+**When does it fail?** At the lowest point the forces are **not** in balance, so $mg=kx$ is wrong.
+
+**Do not mix it up with.** Slow load: $x$. Sudden load: $2x$.
+
+**Small example.** A load stretches a wire slowly by $0.5$ mm. And suddenly?
+
+$1$ mm.
+
+**30-second question.** Sagging wire, eight times the load. Sag?
+
+<details><summary>Answer</summary>
+
+Only twice as large, $x\propto W^{1/3}$.
+
+</details>
+
+</details>
+
+📖 [Lesson 8: Energy in a stretched wire](./00-learn.md#l8), [Lesson 12: Sharing a load, and the sagging wire](./00-learn.md#l12) · ✏️ [A1](./02-solved-numericals.md#a1) [A5](./02-solved-numericals.md#a5) · 🎓 [JM7](./06-iit-jee.md#jm7) [JM8](./06-iit-jee.md#jm8) [JA10](./06-iit-jee.md#ja10)
 
 ---
 

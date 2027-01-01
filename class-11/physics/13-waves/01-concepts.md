@@ -4,11 +4,13 @@
 > **Prerequisites:** oscillations and phase (Chapter 12), tension, gases ($\gamma$, Chapters 10 and 11)
 > **JEE weightage:** High: one question in nearly every JEE Main paper (strings, pipes, beats, Doppler) and a regular in Advanced.
 
-> 🌱 **New to this chapter? Start with [Learn It Step by Step](./00-learn.md).** This page is for revision.
+> 🌱 **New to this chapter? Start with [Learn It Step by Step](./00-learn.md).** This page is the bridge from learning to solving: open **🧭 Use it** in every section.
 
 > 🖨️ **Print it in colour:** [concepts.pdf](./assets/concepts.pdf)
 
 ## 📑 Index
+
+**Stuck on a question? Start here:** [🧭 Which idea do I need?](#which-idea)
 
 1. [What is a wave?](#1-what-is-a-wave)
 2. [Equation of a running wave](#2-equation-of-a-running-wave)
@@ -38,6 +40,36 @@ Related: [Solved Numericals](./02-solved-numericals.md) · [Practice Range](./03
 ## 🗺️ Concept map
 
 ![Waves concept map](./assets/cards/c0.webp)
+
+---
+
+<a id="which-idea"></a>
+## 🧭 Which idea do I need?
+
+![Which idea do I need?](./assets/cards/which-idea.webp)
+
+<details><summary>📝 Text version (with links)</summary>
+
+| The question says | Think of | Section |
+|---|---|---|
+| "find the wavelength", $f$ given | $v=f\lambda$ | [1](#1-what-is-a-wave) |
+| an equation $y=A\sin(kx-\omega t)$ | read $k$, $\omega$, the sign | [2](#2-equation-of-a-running-wave) |
+| "speed of a particle", "phase difference" | $A\omega$; $\frac{2\pi}\lambda\Delta x$ | [3](#3-phase-and-particle-speed) |
+| string, gas or rod, speed asked | stiffness ÷ inertia under a root | [4](#4-speed-of-waves) |
+| "decibel", "how loud", "farther away" | $I\propto\frac1{r^2}$, $10\lg$ | [5](#5-intensity-and-loudness) |
+| two waves meet, "greatest and least intensity" | add amplitudes, then square | [6](#6-superposition-and-interferen) |
+| a pulse at an end or a joint | reflection, upside down or not | [7](#7-reflection) |
+| $\sin kx\cos\omega t$, "nodes" | standing wave, node distance $\frac\lambda2$ | [8](#8-standing-waves) |
+| string fixed at both ends | $f_n=\frac{nv}{2L}$ | [9](#9-strings) |
+| pipe open or closed | node at the closed, antinode at the open end | [10](#10-pipes) |
+| "beats per second" | $|f_1-f_2|$, then decide which is higher | [11](#11-beats) |
+| source or listener moves | Doppler, towards makes it higher | [12](#12-doppler-effect) |
+| hanging rope, load on a rope | $v$ changes: $f$ stays | [13](#13-ropes-that-change) |
+| "energy of a vibrating string", part that goes on | $\propto A^2\omega^2$ | [14](#14-energy-of-waves) |
+| echo from a wall, wind, circle, passing by | Doppler in steps | [15](#15-doppler-effect-harder-cases) |
+| "faster than sound" | cone, $\sin\theta=\frac v{v_s}$ | [16](#16-sound-as-pressure-shock-wave) |
+
+</details>
 
 ---
 
@@ -72,6 +104,34 @@ $$\boxed{v=f\lambda=\frac\lambda T}$$
 
 </details>
 
+<details><summary>🧭 <b>Use it:</b> when, when not, small example, 30-second question</summary>
+
+![1. How to use it](./assets/cards/c1-use.webp)
+
+**When do I use it?**
+
+- $v$, $f$, $\lambda$: two are given.
+
+**When does it fail?** The matter does not travel with the wave, only the pattern and the energy.
+
+**Do not mix it up with.** $f$ is set by the **source**, $v$ by the **medium**, $\lambda$ follows.
+
+**Small example.** $f=100$ Hz, $v=20$ m/s. $\lambda$?
+
+$0.2$ m.
+
+**30-second question.** Sound goes from air into water ($v$ is four times larger). $f$ and $\lambda$?
+
+<details><summary>Answer</summary>
+
+$f$ stays, $\lambda$ becomes four times as long.
+
+</details>
+
+</details>
+
+📖 [Lesson 1: Something runs, but nobody runs](./00-learn.md#l1) · ✏️ [B1](./02-solved-numericals.md#b1) [B15](./02-solved-numericals.md#b15)
+
 ---
 
 <a id="2-equation-of-a-running-wave"></a>
@@ -99,6 +159,34 @@ Two pictures: $y$ against $x$ is a **photo** (distance of peaks $\lambda$). $y$ 
 
 </details>
 
+<details><summary>🧭 <b>Use it:</b> when, when not, small example, 30-second question</summary>
+
+![2. How to use it](./assets/cards/c2-use.webp)
+
+**When do I use it?**
+
+- A wave is given as a formula, or you must write one.
+
+**When does it fail?** $y$ must depend on $x\pm vt$. $\sin(x^2-t)$ is no wave of fixed shape.
+
+**Do not mix it up with.** Minus sign: to the **right**. Plus sign: to the **left**.
+
+**Small example.** $y=3\sin(4x+8t)$. Speed and direction?
+
+$v=\dfrac84=2$ m/s, to the left.
+
+**30-second question.** What is $k$ if $\lambda=0.5$ m?
+
+<details><summary>Answer</summary>
+
+$4\pi$ per metre.
+
+</details>
+
+</details>
+
+📖 [Lesson 2: A photo and a film](./00-learn.md#l2) · ✏️ [B2](./02-solved-numericals.md#b2) [M1](./02-solved-numericals.md#m1) [A13](./02-solved-numericals.md#a13)
+
 ---
 
 <a id="3-phase-and-particle-speed"></a>
@@ -121,6 +209,34 @@ $$\boxed{v_p=-v\thinspace\frac{\partial y}{\partial x}}$$
 > Which way does a particle move next? Shift the photo a little in the direction of the wave and look.
 
 </details>
+
+<details><summary>🧭 <b>Use it:</b> when, when not, small example, 30-second question</summary>
+
+![3. How to use it](./assets/cards/c3-use.webp)
+
+**When do I use it?**
+
+- Two points, two moments, or the motion of one particle.
+
+**When does it fail?** The particle speed has nothing to do with $\sqrt{T/\mu}$.
+
+**Do not mix it up with.** **Wave speed** is constant. **Particle speed** changes, up to $A\omega$.
+
+**Small example.** Two points $\dfrac\lambda4$ apart. Phase difference?
+
+$90°$.
+
+**30-second question.** Where is a particle fastest?
+
+<details><summary>Answer</summary>
+
+When it passes its rest position.
+
+</details>
+
+</details>
+
+📖 [Lesson 3: Two speeds, do not mix them up](./00-learn.md#l3) · ✏️ [B3](./02-solved-numericals.md#b3) [B5](./02-solved-numericals.md#b5) · 🎓 [JM2](./06-iit-jee.md#jm2)
 
 ---
 
@@ -151,6 +267,34 @@ $$\boxed{\text{string: }v=\sqrt{\frac T\mu}\qquad\text{sound: }v=\sqrt{\frac B\r
 
 </details>
 
+<details><summary>🧭 <b>Use it:</b> when, when not, small example, 30-second question</summary>
+
+![4. How to use it](./assets/cards/c4-use.webp)
+
+**When do I use it?**
+
+- The speed follows from the medium: string, wire, gas.
+
+**When does it fail?** Shaking faster does **not** make the wave faster.
+
+**Do not mix it up with.** Waves **on** the wire: $\sqrt{\dfrac T\mu}$. Sound **in** the wire: $\sqrt{\dfrac Y\rho}$.
+
+**Small example.** Tension four times. Speed?
+
+Twice.
+
+**30-second question.** Does the pressure of the air change the speed of sound?
+
+<details><summary>Answer</summary>
+
+No, if $T$ stays the same. $\dfrac p\rho$ stays.
+
+</details>
+
+</details>
+
+📖 [Lesson 4: What makes a wave fast?](./00-learn.md#l4) · ✏️ [B4](./02-solved-numericals.md#b4) [B6](./02-solved-numericals.md#b6) [M4](./02-solved-numericals.md#m4) [M14](./02-solved-numericals.md#m14) · 🎓 [JM4](./06-iit-jee.md#jm4) [JM7](./06-iit-jee.md#jm7) [JM8](./06-iit-jee.md#jm8)
+
 ---
 
 <a id="5-intensity-and-loudness"></a>
@@ -176,6 +320,34 @@ $$\boxed{\beta=10\lg\frac{I}{I_0}}$$
 > Add intensities, never decibels.
 
 </details>
+
+<details><summary>🧭 <b>Use it:</b> when, when not, small example, 30-second question</summary>
+
+![5. How to use it](./assets/cards/c5-use.webp)
+
+**When do I use it?**
+
+- Distance from a source, decibel, loudness.
+
+**When does it fail?** $\dfrac1{r^2}$ is for a small source in the open, not in a tube.
+
+**Do not mix it up with.** $+10$ dB means **ten** times the intensity, $+3$ dB about twice.
+
+**Small example.** $40$ dB. Intensity?
+
+$10^{-12}\cdot10^4=10^{-8}\ \mathrm{W/m^2}$.
+
+**30-second question.** Ten times as far. Change of level?
+
+<details><summary>Answer</summary>
+
+$-20$ dB.
+
+</details>
+
+</details>
+
+📖 [Lesson 5: Loud and far away](./00-learn.md#l5) · ✏️ [B13](./02-solved-numericals.md#b13) [B14](./02-solved-numericals.md#b14) [M15](./02-solved-numericals.md#m15) · 🎓 [JM1](./06-iit-jee.md#jm1)
 
 ---
 
@@ -203,6 +375,34 @@ $$\frac{I_{\max}}{I_{\min}}=\left(\frac{A_1+A_2}{A_1-A_2}\right)^2$$
 
 </details>
 
+<details><summary>🧭 <b>Use it:</b> when, when not, small example, 30-second question</summary>
+
+![6. How to use it](./assets/cards/c6-use.webp)
+
+**When do I use it?**
+
+- Two waves of the same frequency meet.
+
+**When does it fail?** Intensities may be added only if the sources are **not** in step.
+
+**Do not mix it up with.** Path difference $n\lambda$: loud. $\left(n+\tfrac12\right)\lambda$: soft.
+
+**Small example.** Equal waves, path difference $\dfrac\lambda2$. Result?
+
+They cancel.
+
+**30-second question.** Two equal waves in step: intensity?
+
+<details><summary>Answer</summary>
+
+Four times that of one.
+
+</details>
+
+</details>
+
+📖 [Lesson 6: Waves go through each other](./00-learn.md#l6), [Lesson 7: Loud here, soft there](./00-learn.md#l7) · ✏️ [M2](./02-solved-numericals.md#m2) [M12](./02-solved-numericals.md#m12) · 🎓 [JM3](./06-iit-jee.md#jm3) [JA1](./06-iit-jee.md#ja1) [JM10](./06-iit-jee.md#jm10)
+
 ---
 
 <a id="7-reflection"></a>
@@ -229,6 +429,34 @@ The transmitted pulse is always upright.
 > A free end swings with twice the amplitude of the pulse.
 
 </details>
+
+<details><summary>🧭 <b>Use it:</b> when, when not, small example, 30-second question</summary>
+
+![7. How to use it](./assets/cards/c7-use.webp)
+
+**When do I use it?**
+
+- A pulse comes to an end or to another rope.
+
+**When does it fail?** The frequency never changes at a joint.
+
+**Do not mix it up with.** Fixed end or **heavier** rope: upside down. Free end or lighter rope: upright.
+
+**Small example.** Pulse from a thick to a thin rope: reflected pulse?
+
+Upright.
+
+**30-second question.** And the pulse that goes on?
+
+<details><summary>Answer</summary>
+
+Always upright.
+
+</details>
+
+</details>
+
+📖 [Lesson 8: At the end of the rope](./00-learn.md#l8) · ✏️ [A1](./02-solved-numericals.md#a1) · 🎓 [JA3](./06-iit-jee.md#ja3)
 
 ---
 
@@ -258,6 +486,34 @@ $$\boxed{y=2A\sin kx\cos\omega t}$$
 
 </details>
 
+<details><summary>🧭 <b>Use it:</b> when, when not, small example, 30-second question</summary>
+
+![8. How to use it](./assets/cards/c8-use.webp)
+
+**When do I use it?**
+
+- $x$ and $t$ stand in separate factors, or a wave meets its own echo.
+
+**When does it fail?** It carries no energy along.
+
+**Do not mix it up with.** Node to node $\dfrac\lambda2$. Node to antinode $\dfrac\lambda4$.
+
+**Small example.** Nodes every $10$ cm, $f=50$ Hz. Wave speed?
+
+$\lambda=20$ cm, $v=10$ m/s.
+
+**30-second question.** $y=6\sin kx\cos\omega t$: amplitude of each single wave?
+
+<details><summary>Answer</summary>
+
+$3$.
+
+</details>
+
+</details>
+
+📖 [Lesson 9: A wave that stands still](./00-learn.md#l9) · ✏️ [M5](./02-solved-numericals.md#m5) [A6](./02-solved-numericals.md#a6) · 🎓 [JA2](./06-iit-jee.md#ja2)
+
 ---
 
 <a id="9-strings"></a>
@@ -279,6 +535,34 @@ with $n=1,2,3,\dots$
 > $n$-th harmonic: $n$ loops, $n+1$ nodes with the ends.
 
 </details>
+
+<details><summary>🧭 <b>Use it:</b> when, when not, small example, 30-second question</summary>
+
+![9. How to use it](./assets/cards/c9-use.webp)
+
+**When do I use it?**
+
+- String fixed at both ends, guitar, two wires joined.
+
+**When does it fail?** With a free end other formulas hold.
+
+**Do not mix it up with.** Overtone number = harmonic number − 1.
+
+**Small example.** $L=1$ m, $v=200$ m/s. Third harmonic?
+
+$\dfrac{3(200)}2=300$ Hz.
+
+**30-second question.** Half the length, same tension. Frequency?
+
+<details><summary>Answer</summary>
+
+Twice: one octave higher.
+
+</details>
+
+</details>
+
+📖 [Lesson 10: The guitar string](./00-learn.md#l10) · ✏️ [B7](./02-solved-numericals.md#b7) [M6](./02-solved-numericals.md#m6) [M13](./02-solved-numericals.md#m13) [A3](./02-solved-numericals.md#a3) · 🎓 [JM4](./06-iit-jee.md#jm4) [JA2](./06-iit-jee.md#ja2) [JA9](./06-iit-jee.md#ja9)
 
 ---
 
@@ -302,6 +586,34 @@ $$\boxed{\text{open: }f_n=\frac{nv}{2L}\qquad\text{closed: }f_n=\frac{nv}{4L}\ (
 > Neighbouring resonances: difference $=2f_1$ (closed) or $f_1$ (open).
 
 </details>
+
+<details><summary>🧭 <b>Use it:</b> when, when not, small example, 30-second question</summary>
+
+![10. How to use it](./assets/cards/c10-use.webp)
+
+**When do I use it?**
+
+- Pipes, flutes, resonance tubes.
+
+**When does it fail?** A closed pipe has only **odd** harmonics.
+
+**Do not mix it up with.** Closed: $\dfrac v{4L}$. Open: $\dfrac v{2L}$.
+
+**Small example.** Closed pipe, lowest tone $150$ Hz. Next tone?
+
+$450$ Hz.
+
+**30-second question.** You open the closed end. Lowest tone?
+
+<details><summary>Answer</summary>
+
+$300$ Hz.
+
+</details>
+
+</details>
+
+📖 [Lesson 11: Air in a pipe](./00-learn.md#l11) · ✏️ [B8](./02-solved-numericals.md#b8) [B9](./02-solved-numericals.md#b9) [M8](./02-solved-numericals.md#m8) [M9](./02-solved-numericals.md#m9) [A7](./02-solved-numericals.md#a7) · 🎓 [JM5](./06-iit-jee.md#jm5) [JM8](./06-iit-jee.md#jm8) [JA5](./06-iit-jee.md#ja5)
 
 ---
 
@@ -334,6 +646,34 @@ You hear the **mean** frequency, and it gets loud and soft.
 
 </details>
 
+<details><summary>🧭 <b>Use it:</b> when, when not, small example, 30-second question</summary>
+
+![11. How to use it](./assets/cards/c11-use.webp)
+
+**When do I use it?**
+
+- Two tones of nearly equal frequency.
+
+**When does it fail?** The beats give only the **difference**, not which one is higher.
+
+**Do not mix it up with.** Wax: lower. Filing: higher. More tension: higher.
+
+**Small example.** $300$ Hz and $5$ beats. Possible frequencies?
+
+$295$ or $305$ Hz.
+
+**30-second question.** The unknown string is tightened, the beats get faster. Was it above or below?
+
+<details><summary>Answer</summary>
+
+Above.
+
+</details>
+
+</details>
+
+📖 [Lesson 12: Two tones that nearly agree](./00-learn.md#l12) · ✏️ [B10](./02-solved-numericals.md#b10) [M6](./02-solved-numericals.md#m6) [M7](./02-solved-numericals.md#m7) [A12](./02-solved-numericals.md#a12) · 🎓 [JM6](./06-iit-jee.md#jm6) [JM9](./06-iit-jee.md#jm9) [JA7](./06-iit-jee.md#ja7)
+
 ---
 
 <a id="12-doppler-effect"></a>
@@ -365,6 +705,35 @@ $$\boxed{f'=f\thinspace\frac{v\pm v_o}{v\mp v_s}}$$
 
 </details>
 
+<details><summary>🧭 <b>Use it:</b> when, when not, small example, 30-second question</summary>
+
+![12. How to use it](./assets/cards/c12-use.webp)
+
+**When do I use it?**
+
+- Source or listener moves along the joining line.
+- Test at the end: coming nearer must give a **higher** tone.
+
+**When does it fail?** The relative speed alone is not enough for sound.
+
+**Do not mix it up with.** Listener on **top**, source **below**.
+
+**Small example.** Source moves away with $\dfrac v4$. Frequency?
+
+$\dfrac f{1+\frac14}=0.8f$.
+
+**30-second question.** Both drive in the same direction with equal speed. Change?
+
+<details><summary>Answer</summary>
+
+None.
+
+</details>
+
+</details>
+
+📖 [Lesson 13: The passing siren](./00-learn.md#l13) · ✏️ [B11](./02-solved-numericals.md#b11) [B12](./02-solved-numericals.md#b12) [M11](./02-solved-numericals.md#m11) · 🎓 [JM9](./06-iit-jee.md#jm9) [JA4](./06-iit-jee.md#ja4) [JA5](./06-iit-jee.md#ja5)
+
 ---
 
 <a id="13-ropes-that-change"></a>
@@ -387,6 +756,34 @@ $$\boxed{A_r=\frac{v_2-v_1}{v_2+v_1}A,\qquad A_t=\frac{2v_2}{v_1+v_2}A}$$
 **Two wires in a row, node at the joint:** same $f$, whole numbers of loops: $\dfrac{n_1v_1}{2L_1}=\dfrac{n_2v_2}{2L_2}$.
 
 </details>
+
+<details><summary>🧭 <b>Use it:</b> when, when not, small example, 30-second question</summary>
+
+![13. How to use it](./assets/cards/c13-use.webp)
+
+**When do I use it?**
+
+- The tension or the mass per length is not the same everywhere.
+
+**When does it fail?** $t=\dfrac Lv$ needs a constant $v$.
+
+**Do not mix it up with.** $f$ stays, $\lambda$ changes with $v$.
+
+**Small example.** Rope without load, $v$ at $0.4$ m above the lower end?
+
+$\sqrt{10(0.4)}=2$ m/s.
+
+**30-second question.** Does the pulse move evenly upward?
+
+<details><summary>Answer</summary>
+
+No, it gets faster.
+
+</details>
+
+</details>
+
+📖 [Lesson 4: What makes a wave fast?](./00-learn.md#l4), [Lesson 14: Putting it together](./00-learn.md#l14) · ✏️ [M3](./02-solved-numericals.md#m3) [A2](./02-solved-numericals.md#a2) · 🎓 [JM4](./06-iit-jee.md#jm4) [JM7](./06-iit-jee.md#jm7) [JM8](./06-iit-jee.md#jm8)
 
 ---
 
@@ -413,6 +810,34 @@ $$E=\frac14\mu L\omega^2A^2$$
 
 </details>
 
+<details><summary>🧭 <b>Use it:</b> when, when not, small example, 30-second question</summary>
+
+![14. How to use it](./assets/cards/c14-use.webp)
+
+**When do I use it?**
+
+- Energy or power of a wave.
+
+**When does it fail?** In a standing wave not every point has the amplitude $A$.
+
+**Do not mix it up with.** Energy grows with $A^2$ **and** with $f^2$.
+
+**Small example.** Amplitude double, frequency half. Energy?
+
+$4\cdot\tfrac14=1$: the same.
+
+**30-second question.** Where is the energy when the string is straight?
+
+<details><summary>Answer</summary>
+
+All of it is kinetic.
+
+</details>
+
+</details>
+
+📖 [Lesson 5: Loud and far away](./00-learn.md#l5) · ✏️ [A1](./02-solved-numericals.md#a1) [A14](./02-solved-numericals.md#a14) · 🎓 [JM1](./06-iit-jee.md#jm1)
+
 ---
 
 <a id="15-doppler-effect-harder-cases"></a>
@@ -436,6 +861,35 @@ Away: longer waves (red shift).
 
 </details>
 
+<details><summary>🧭 <b>Use it:</b> when, when not, small example, 30-second question</summary>
+
+![15. How to use it](./assets/cards/c15-use.webp)
+
+**When do I use it?**
+
+- Echoes, wind, motion on a circle or past the listener.
+- Do it in steps: source → wall, then wall → listener.
+
+**When does it fail?** Wind alone, with source and listener at rest, changes nothing.
+
+**Do not mix it up with.** Only the velocity part **along the joining line** counts.
+
+**Small example.** $f$ reaches a wall that is at rest from a moving source, the listener is at rest. Echo?
+
+The same as the tone the wall receives.
+
+**30-second question.** Echo from a moving car: how often do you use Doppler?
+
+<details><summary>Answer</summary>
+
+Twice.
+
+</details>
+
+</details>
+
+📖 [Lesson 13: The passing siren](./00-learn.md#l13) · ✏️ [M10](./02-solved-numericals.md#m10) [A4](./02-solved-numericals.md#a4) [A5](./02-solved-numericals.md#a5) [A9](./02-solved-numericals.md#a9) [A11](./02-solved-numericals.md#a11) · 🎓 [JM9](./06-iit-jee.md#jm9) [JA4](./06-iit-jee.md#ja4) [JA5](./06-iit-jee.md#ja5)
+
 ---
 
 <a id="16-sound-as-pressure-shock-wave"></a>
@@ -457,6 +911,34 @@ $$\sin\theta=\frac v{v_s}=\frac1{\text{Mach number}}$$
 > The bang is not made only at the moment of "breaking the sound barrier". The cone follows the aircraft all the time.
 
 </details>
+
+<details><summary>🧭 <b>Use it:</b> when, when not, small example, 30-second question</summary>
+
+![16. How to use it](./assets/cards/c16-use.webp)
+
+**When do I use it?**
+
+- "Shock wave", "faster than sound", pressure in a sound wave.
+
+**When does it fail?** The Doppler formula fails for $v_s\ge v$.
+
+**Do not mix it up with.** Where the displacement has a node, the **pressure** has an antinode.
+
+**Small example.** $\sin\theta=\tfrac12$. How fast is the jet?
+
+Twice the speed of sound.
+
+**30-second question.** Does the bang happen only once, when it breaks the barrier?
+
+<details><summary>Answer</summary>
+
+No, the cone travels with it all the time.
+
+</details>
+
+</details>
+
+📖 [Lesson 14: Putting it together](./00-learn.md#l14) · ✏️ [A10](./02-solved-numericals.md#a10) · 🎓 [JM7](./06-iit-jee.md#jm7) [JA9](./06-iit-jee.md#ja9)
 
 ---
 
