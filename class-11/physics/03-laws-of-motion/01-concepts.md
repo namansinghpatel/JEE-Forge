@@ -4,11 +4,13 @@
 > **Prerequisites:** [Kinematics](../02-kinematics/01-concepts.md) (acceleration, vectors), resolving vectors
 > **JEE weightage:** Very high. Almost every later mechanics chapter uses these ideas.
 
-> 🌱 **New to this chapter? Start with [Learn It Step by Step](./00-learn.md).** This page is for revision.
+> 🌱 **New to this chapter? Start with [Learn It Step by Step](./00-learn.md).** This page is the bridge from learning to solving: open **🧭 Use it** in every section.
 
 > 🖨️ **Print it in colour:** [concepts.pdf](./assets/concepts.pdf)
 
 ## 📑 Index
+
+**Stuck on a question? Start here:** [🧭 Which idea do I need?](#which-idea)
 
 1. [Force, inertia and Newton's first law](#1-first-law)
 2. [Momentum, impulse and Newton's second law](#2-second-law)
@@ -37,6 +39,33 @@ Related: [Solved Numericals](./02-solved-numericals.md) · [Practice Range](./03
 
 ---
 
+<a id="which-idea"></a>
+## 🧭 Which idea do I need?
+
+![Which idea do I need?](./assets/cards/which-idea.webp)
+
+<details><summary>📝 Text version (with links)</summary>
+
+| The question says | Think of | Section |
+|---|---|---|
+| "constant velocity", "at rest" | net force is zero | [1](#1-first-law) |
+| "hits", "rebounds", "contact lasts" | impulse = change of momentum | [2](#2-second-law) |
+| "recoil", "explodes" | total momentum stays the same | [3](#3-third-law) |
+| "find the reaction", "partner force" | same type, two different bodies | [3](#3-third-law) |
+| one block, several forces | draw it alone, choose axes | [4](#4-free-body-diagrams) |
+| "rough", "just about to move" | needed friction against $\mu_sN$ | [5](#5-friction) |
+| strings, pulleys, blocks in contact | first all together for $a$, then one alone | [6](#6-connected-bodies) |
+| "turns", "curve", "circle" | which real force points inward? | [7](#7-circular-motion) |
+| lift, car or wedge that **accelerates** | pseudo force, or look from the ground | [8](#8-pseudo-forces) |
+| block on block, "least force", "range of $F$" | two limits: friction either way | [9](#9-friction-advanced) |
+| banked road, conical pendulum, bridge, dip | forces towards the centre $=\frac{mv^2}r$ | [10](#10-circular-advanced) |
+| movable pulley, free wedge, rod | length is fixed: link the accelerations | [11](#11-constraints) |
+| rocket, rain into a cart, leaking sand | velocity of the mass **relative to the body** | [12](#12-variable-mass) |
+
+</details>
+
+---
+
 <a id="1-first-law"></a>
 ## 1. Force, inertia and Newton's first law
 
@@ -47,7 +76,7 @@ Related: [Solved Numericals](./02-solved-numericals.md) · [Practice Range](./03
 **Newton's first law:** a body stays at rest, or keeps moving in a straight line at constant speed, unless a **net external force** acts on it.
 $$\boxed{\vec F_{net} = 0 \iff \vec v = \text{constant}}$$
 
-- **Force** is a push or a pull. It is a vector, measured in newton ($1$ N $= 1\ \mathrm{kg\,m/s^2}$).
+- **Force** is a push or a pull. It is a vector, measured in newton ($1$ N $= 1\ \mathrm{kg\thinspace m/s^2}$).
 - **Inertia** is the tendency of a body to resist a change in its velocity. **Mass** measures it.
 - A frame in which the first law holds is an **inertial frame**. The ground is treated as one in this chapter.
 
@@ -55,6 +84,35 @@ $$\boxed{\vec F_{net} = 0 \iff \vec v = \text{constant}}$$
 > "No net force" does not mean "no forces". It also does not mean "at rest". A car moving at a steady $60$ km/h on a straight road has zero net force on it.
 
 </details>
+
+<details><summary>🧭 <b>Use it:</b> when, when not, small example, 30-second question</summary>
+
+![1. How to use it](./assets/cards/c1-use.webp)
+
+**When do I use it?**
+
+- The body is at rest or moves with constant velocity.
+- Clue words: "steady", "uniform velocity", "does not move".
+
+**When does it fail?** Constant **speed** on a curve is not constant velocity. There the net force is not zero.
+
+**Do not mix it up with.** "Net force zero" does not mean "no forces". They only cancel.
+
+**Small example.** A box is pulled at a steady $2$ m/s with $30$ N. How large is the friction?
+
+Steady velocity: net force zero. Friction $=30$ N backward.
+
+**30-second question.** The engine of a spaceship far from all stars is switched off. What does the ship do?
+
+<details><summary>Answer</summary>
+
+It goes on with the same velocity in a straight line.
+
+</details>
+
+</details>
+
+📖 [Lesson 1: Why does a rolling ball stop?](./00-learn.md#l1) · ✏️ [B2](./02-solved-numericals.md#b2)
 
 ---
 
@@ -69,7 +127,7 @@ $$\boxed{\vec F_{net} = 0 \iff \vec v = \text{constant}}$$
 $$\boxed{\vec F_{net} = \frac{d\vec p}{dt} = m\vec a \quad (\text{constant mass})}$$
 
 **Impulse** is force × time, and it equals the change in momentum:
-$$\vec J = \int\vec F\,dt = \Delta\vec p = \vec F_{avg}\,\Delta t$$
+$$\vec J = \int\vec F\thinspace dt = \Delta\vec p = \vec F_{avg}\thinspace \Delta t$$
 
 It is the **area under the F–t graph**. For the same change in momentum, a longer time means a smaller force. That is why you pull your hands back while catching a fast ball.
 
@@ -78,6 +136,35 @@ It is the **area under the F–t graph**. For the same change in momentum, a lon
 > For bodies that gain or lose mass, do not write $F = m\dfrac{dv}{dt}+v\dfrac{dm}{dt}$ blindly. See Section 12.
 
 </details>
+
+<details><summary>🧭 <b>Use it:</b> when, when not, small example, 30-second question</summary>
+
+![2. How to use it](./assets/cards/c2-use.webp)
+
+**When do I use it?**
+
+- A force acts for a short time, or momentum changes.
+- Clue words: "impulse", "average force", "rebounds", "force–time graph".
+
+**When does it fail?** $F=ma$ with one constant $m$ is not valid for rockets and carts that fill up. See Section 12.
+
+**Do not mix it up with.** **Impulse** is force × time. **Work** is force × distance. Do not exchange them.
+
+**Small example.** A $0.1$ kg ball at $10$ m/s is caught in $0.05$ s. Find the average force.
+
+$\Delta p=0.1(10)=1$ kg m/s. $F=\dfrac1{0.05}=20$ N.
+
+**30-second question.** The ball is not caught but bounces back with $10$ m/s in the same time. What is the force now?
+
+<details><summary>Answer</summary>
+
+$\Delta p=0.1[10-(-10)]=2$, so $40$ N. Twice as much.
+
+</details>
+
+</details>
+
+📖 [Lesson 2: How much does it change? Force and mass](./00-learn.md#l2), [Lesson 3: A long soft push or a short hard one](./00-learn.md#l3) · ✏️ [B3](./02-solved-numericals.md#b3) [B4](./02-solved-numericals.md#b4) [M7](./02-solved-numericals.md#m7) [M14](./02-solved-numericals.md#m14) · 🎓 [JM6](./06-iit-jee.md#jm6) [JA5](./06-iit-jee.md#ja5) [JA8](./06-iit-jee.md#ja8)
 
 ---
 
@@ -104,6 +191,35 @@ If no net external force acts on a system, internal pairs add to zero and the **
 
 </details>
 
+<details><summary>🧭 <b>Use it:</b> when, when not, small example, 30-second question</summary>
+
+![3. How to use it](./assets/cards/c3-use.webp)
+
+**When do I use it?**
+
+- Two bodies push or pull each other, or a system breaks apart.
+- Clue words: "recoil", "reaction", "partner".
+
+**When does it fail?** Momentum stays constant only without a net **outside** force.
+
+**Do not mix it up with.** Weight and normal force on a book are equal but **not** a pair. Both act on the same body.
+
+**Small example.** A $60$ kg boy on ice pushes a $40$ kg girl. She moves at $3$ m/s. And he?
+
+Total momentum zero: $60v=40(3)$, $v=2$ m/s the other way.
+
+**30-second question.** A truck hits a small car. Which one feels the bigger force?
+
+<details><summary>Answer</summary>
+
+Both feel the same force. The car only gets the bigger acceleration.
+
+</details>
+
+</details>
+
+📖 [Lesson 4: Forces come in pairs](./00-learn.md#l4) · ✏️ [B12](./02-solved-numericals.md#b12) [B14](./02-solved-numericals.md#b14)
+
 ---
 
 <a id="4-free-body-diagrams"></a>
@@ -129,6 +245,35 @@ $$\sum F_x = 0, \qquad \sum F_y = 0$$
 > If the body slides along an incline, take axes **along and perpendicular to the slope**. If it accelerates **horizontally** (wedge, banked road), take axes horizontal and vertical. Choose one axis along the acceleration.
 
 </details>
+
+<details><summary>🧭 <b>Use it:</b> when, when not, small example, 30-second question</summary>
+
+![4. How to use it](./assets/cards/c4-use.webp)
+
+**When do I use it?**
+
+- Always. It is the first step of every problem with forces.
+- Ask for the chosen body: who touches me? Each contact gives a force. Then add gravity.
+
+**When does it fail?** Do not draw "$ma$", "centripetal force" or the force the body itself exerts on others.
+
+**Do not mix it up with.** $N=mg$ only on a level floor without other vertical forces. $N=mg\cos\theta$ only if nothing accelerates perpendicular to the slope.
+
+**Small example.** A $2$ kg lamp hangs from two strings, each $60°$ from the vertical. Find the tension.
+
+Vertical: $2T\cos60°=20$, so $T=20$ N.
+
+**30-second question.** Which axes do you take for a car on a banked road?
+
+<details><summary>Answer</summary>
+
+Horizontal and vertical, because the acceleration is horizontal.
+
+</details>
+
+</details>
+
+📖 [Lesson 5: Draw the body alone](./00-learn.md#l5), [Lesson 7: The slope: gravity in two parts](./00-learn.md#l7) · ✏️ [B1](./02-solved-numericals.md#b1) [B7](./02-solved-numericals.md#b7) [B8](./02-solved-numericals.md#b8) · 🎓 [JA5](./06-iit-jee.md#ja5) [JA7](./06-iit-jee.md#ja7) [JA9](./06-iit-jee.md#ja9)
 
 ---
 
@@ -159,6 +304,35 @@ Usually $\mu_k < \mu_s$. To a good approximation friction does not depend on the
 
 </details>
 
+<details><summary>🧭 <b>Use it:</b> when, when not, small example, 30-second question</summary>
+
+![5. How to use it](./assets/cards/c5-use.webp)
+
+**When do I use it?**
+
+- The surface is rough. First question: does it slide or not?
+- At rest: find the friction that is **needed**, compare with $\mu_sN$. Sliding: $\mu_kN$.
+
+**When does it fail?** $f=\mu_sN$ is wrong for a body that rests quietly. It is only the **largest** possible value.
+
+**Do not mix it up with.** Friction opposes **sliding between the surfaces**, not always the motion of the body.
+
+**Small example.** A $4$ kg block, $\mu_s=0.5$, is pushed with $8$ N. Find the friction.
+
+Limit $0.5(40)=20$ N. Needed: $8$ N. It rests, friction $=8$ N.
+
+**30-second question.** A box lies on a truck that speeds up. In which direction does friction act on the box?
+
+<details><summary>Answer</summary>
+
+Forward. Friction takes the box along.
+
+</details>
+
+</details>
+
+📖 [Lesson 8: Friction adjusts itself](./00-learn.md#l8) · ✏️ [B6](./02-solved-numericals.md#b6) [B9](./02-solved-numericals.md#b9) [M3](./02-solved-numericals.md#m3) [A14](./02-solved-numericals.md#a14) · 🎓 [JM2](./06-iit-jee.md#jm2) [JM3](./06-iit-jee.md#jm3) [JM4](./06-iit-jee.md#jm4)
+
 ---
 
 <a id="6-connected-bodies"></a>
@@ -188,6 +362,35 @@ $$a = \frac{(m_2-m_1)g}{m_1+m_2}, \qquad T = \frac{2m_1m_2g}{m_1+m_2}$$
 
 </details>
 
+<details><summary>🧭 <b>Use it:</b> when, when not, small example, 30-second question</summary>
+
+![6. How to use it](./assets/cards/c6-use.webp)
+
+**When do I use it?**
+
+- Several bodies move together with the same size of acceleration.
+- Whole system for $a$. Then cut: one part alone gives the tension or the contact force.
+
+**When does it fail?** Equal tension on both sides needs a **light** string and a **light, smooth** pulley.
+
+**Do not mix it up with.** The tension is not the weight of the hanging mass, unless the system is at rest.
+
+**Small example.** $1$ kg on a smooth table is tied to a hanging $1$ kg. Find $a$ and $T$.
+
+Together: $a=\dfrac{10}2=5\ \mathrm{m/s^2}$. Table block alone: $T=1(5)=5$ N.
+
+**30-second question.** In this example $T=5$ N, but the hanging weight is $10$ N. Why?
+
+<details><summary>Answer</summary>
+
+The hanging block accelerates down, so its weight must be larger than $T$.
+
+</details>
+
+</details>
+
+📖 [Lesson 9: Tied together: strings and pulleys](./00-learn.md#l9) · ✏️ [B10](./02-solved-numericals.md#b10) [B11](./02-solved-numericals.md#b11) [M8](./02-solved-numericals.md#m8) · 🎓 [JM2](./06-iit-jee.md#jm2) [JM7](./06-iit-jee.md#jm7) [JA9](./06-iit-jee.md#ja9)
+
 ---
 
 <a id="7-circular-motion"></a>
@@ -215,6 +418,35 @@ $$a = \sqrt{a_c^2+a_t^2}$$
 
 </details>
 
+<details><summary>🧭 <b>Use it:</b> when, when not, small example, 30-second question</summary>
+
+![7. How to use it](./assets/cards/c7-use.webp)
+
+**When do I use it?**
+
+- The path is a circle or a part of it.
+- Ask: which **real** forces have a part towards the centre? Their sum is $\dfrac{mv^2}r$.
+
+**When does it fail?** If the speed also changes, there is a second part $ma_t$ along the path.
+
+**Do not mix it up with.** Centripetal force is a **name for the sum**, not one more force in the drawing.
+
+**Small example.** A $0.2$ kg stone on a $0.5$ m string moves at $5$ m/s on a smooth table. Find $T$.
+
+$T=\dfrac{0.2(25)}{0.5}=10$ N.
+
+**30-second question.** The speed is doubled. What happens to the needed inward force?
+
+<details><summary>Answer</summary>
+
+It becomes four times as large.
+
+</details>
+
+</details>
+
+📖 [Lesson 11: Round a curve: who pulls inward?](./00-learn.md#l11) · ✏️ [B13](./02-solved-numericals.md#b13) [B15](./02-solved-numericals.md#b15) [A15](./02-solved-numericals.md#a15) · 🎓 [JM9](./06-iit-jee.md#jm9) [JA10](./06-iit-jee.md#ja10)
+
 ---
 
 <a id="8-pseudo-forces"></a>
@@ -236,6 +468,35 @@ $$\boxed{\vec F_{real} - m\vec a_0 = m\vec a_{rel}}$$
 > Pseudo forces have no third-law partner. Use them only inside the accelerating frame. In the ground frame they must not appear.
 
 </details>
+
+<details><summary>🧭 <b>Use it:</b> when, when not, small example, 30-second question</summary>
+
+![8. How to use it](./assets/cards/c8-use.webp)
+
+**When do I use it?**
+
+- The observer, the lift, the car or the wedge itself accelerates.
+- Clue words: "reading of the scale", "relative to the wedge", "apparent weight".
+
+**When does it fail?** Never use a pseudo force in the ground frame.
+
+**Do not mix it up with.** The direction of **motion** does not matter, only the direction of **acceleration**.
+
+**Small example.** A $50$ kg girl stands on a scale in a lift that goes up and slows down at $2\ \mathrm{m/s^2}$. Reading?
+
+Slowing while going up: acceleration is down. $N=50(10-2)=400$ N.
+
+**30-second question.** The cable breaks. What does the scale show?
+
+<details><summary>Answer</summary>
+
+Zero. Girl and scale fall together.
+
+</details>
+
+</details>
+
+📖 [Lesson 6: Heavier in a lift?](./00-learn.md#l6), [Lesson 12: Seen from a moving seat: pseudo force](./00-learn.md#l12) · ✏️ [B5](./02-solved-numericals.md#b5) [M9](./02-solved-numericals.md#m9) [A1](./02-solved-numericals.md#a1) [A10](./02-solved-numericals.md#a10) · 🎓 [JM1](./06-iit-jee.md#jm1) [JA5](./06-iit-jee.md#ja5) [JM4](./06-iit-jee.md#jm4)
 
 ---
 
@@ -263,13 +524,42 @@ $$F_{min} = \frac{\mu_smg}{\sqrt{1+\mu_s^2}} \quad\text{pulling at}\quad \tan\th
 
 | Force on | Move together up to |
 |---|---|
-| top block $m$ | $F = \mu_smg\,\dfrac{m+M}{M}$ |
+| top block $m$ | $F = \mu_smg\thinspace \dfrac{m+M}{M}$ |
 | bottom block $M$ | $F = \mu_s(m+M)g$ |
 
 > [!TIP]
 > **Assume, check, correct.** Assume no slipping, find the friction needed, compare with $\mu_sN$. If it is too much, the surfaces slip: start again with $\mu_kN$.
 
 </details>
+
+<details><summary>🧭 <b>Use it:</b> when, when not, small example, 30-second question</summary>
+
+![9. How to use it](./assets/cards/c9-use.webp)
+
+**When do I use it?**
+
+- Block on block, a slanted force on a rough floor, or a "range" for rest.
+- Clue words: "least", "greatest", "between which values", "move together".
+
+**When does it fail?** $F=\mu_s(m+M)g$ holds only on a **smooth** floor with the force on the bottom block.
+
+**Do not mix it up with.** "Range" always means **two** limits: about to slip down and about to slip up.
+
+**Small example.** $1$ kg lies on $3$ kg, smooth floor, $\mu=0.2$ between them. The lower one is pulled. Greatest $F$ for moving together?
+
+The top block is moved by friction only: $a\le0.2(10)=2$. $F=4(2)=8$ N.
+
+**30-second question.** Why does a pull slightly upward need less force than a level pull?
+
+<details><summary>Answer</summary>
+
+It lifts the block a little. $N$ gets smaller, and so does the friction.
+
+</details>
+
+</details>
+
+📖 [Lesson 8: Friction adjusts itself](./00-learn.md#l8), [Lesson 10: Block on block: together or not?](./00-learn.md#l10) · ✏️ [M1](./02-solved-numericals.md#m1) [M2](./02-solved-numericals.md#m2) [M4](./02-solved-numericals.md#m4) [M6](./02-solved-numericals.md#m6) [A2](./02-solved-numericals.md#a2) [A12](./02-solved-numericals.md#a12) · 🎓 [JM2](./06-iit-jee.md#jm2) [JM3](./06-iit-jee.md#jm3) [JM4](./06-iit-jee.md#jm4)
 
 ---
 
@@ -281,7 +571,7 @@ $$F_{min} = \frac{\mu_smg}{\sqrt{1+\mu_s^2}} \quad\text{pulling at}\quad \tan\th
 <details><summary>📝 Text version (copy / search, clickable links)</summary>
 
 **Banked road** at angle $\theta$:
-$$v_0 = \sqrt{rg\tan\theta}, \qquad v_{max} = \sqrt{rg\,\frac{\tan\theta+\mu_s}{1-\mu_s\tan\theta}}, \qquad v_{min} = \sqrt{rg\,\frac{\tan\theta-\mu_s}{1+\mu_s\tan\theta}}$$
+$$v_0 = \sqrt{rg\tan\theta}, \qquad v_{max} = \sqrt{rg\thinspace \frac{\tan\theta+\mu_s}{1-\mu_s\tan\theta}}, \qquad v_{min} = \sqrt{rg\thinspace \frac{\tan\theta-\mu_s}{1+\mu_s\tan\theta}}$$
 
 At $v_0$ no friction is needed. $v_{max}$ exists only if $\mu_s\tan\theta < 1$, and $v_{min}$ only if $\tan\theta > \mu_s$.
 
@@ -300,6 +590,35 @@ $$\omega = \sqrt{\frac{g}{L\cos\theta}}, \qquad \text{time period} = 2\pi\sqrt{\
 > One method for all: net force **towards the centre** $= \dfrac{mv^2}{r}$, net force **along the tangent** $= ma_t$. If the speed changes with height, get $v$ from [energy conservation](../04-work-energy-power/01-concepts.md).
 
 </details>
+
+<details><summary>🧭 <b>Use it:</b> when, when not, small example, 30-second question</summary>
+
+![10. How to use it](./assets/cards/c10-use.webp)
+
+**When do I use it?**
+
+- Banked road, conical pendulum, bridge, dip, rotor, vertical circle.
+- Find the centre first. Is it beside, above or below the body?
+
+**When does it fail?** $v_{min}$ on a bank exists only if $\tan\theta\gt \mu_s$. Otherwise the car can even stand still.
+
+**Do not mix it up with.** Conical pendulum: $T\cos\theta=mg$. Simple pendulum at its extreme point: $T=mg\cos\theta$.
+
+**Small example.** At what speed does a car feel weightless on top of a bridge with $r=10$ m?
+
+$N=0$: $mg=\dfrac{mv^2}r$, $v=\sqrt{10(10)}=10$ m/s.
+
+**30-second question.** In a dip, is the road force larger or smaller than the weight?
+
+<details><summary>Answer</summary>
+
+Larger. The centre is above, so the net force must point up.
+
+</details>
+
+</details>
+
+📖 [Lesson 11: Round a curve: who pulls inward?](./00-learn.md#l11) · ✏️ [M11](./02-solved-numericals.md#m11) [M12](./02-solved-numericals.md#m12) [M13](./02-solved-numericals.md#m13) [M15](./02-solved-numericals.md#m15) [A4](./02-solved-numericals.md#a4) · 🎓 [JM9](./06-iit-jee.md#jm9) [JA10](./06-iit-jee.md#ja10)
 
 ---
 
@@ -326,6 +645,35 @@ $$a_{free} = 2a_{load}, \qquad \text{pull on the load} = 2T$$
 
 </details>
 
+<details><summary>🧭 <b>Use it:</b> when, when not, small example, 30-second question</summary>
+
+![11. How to use it](./assets/cards/c11-use.webp)
+
+**When do I use it?**
+
+- Bodies are connected but move with **different** accelerations.
+- Clue words: "movable pulley", "free to move", "light rigid rod".
+
+**When does it fail?** The rule "equal acceleration along the rod" is only right at the moment of release.
+
+**Do not mix it up with.** The side with **double** the way has **half** the force.
+
+**Small example.** A load hangs on a movable pulley. You pull the rope $4$ m. How far does the load rise?
+
+Two rope parts must get shorter: each by $2$ m. The load rises $2$ m.
+
+**30-second question.** The load moves at $3$ m/s. How fast is the free end?
+
+<details><summary>Answer</summary>
+
+$6$ m/s.
+
+</details>
+
+</details>
+
+📖 [Lesson 9: Tied together: strings and pulleys](./00-learn.md#l9), [Lesson 13: Putting it together: will it move, and where to?](./00-learn.md#l13) · ✏️ [M5](./02-solved-numericals.md#m5) [A3](./02-solved-numericals.md#a3) [A11](./02-solved-numericals.md#a11) · 🎓 [JM2](./06-iit-jee.md#jm2) [JM7](./06-iit-jee.md#jm7) [JA9](./06-iit-jee.md#ja9)
+
 ---
 
 <a id="12-variable-mass"></a>
@@ -351,6 +699,35 @@ Rocket rising vertically from rest with constant $g$: $\;v = u\ln\dfrac{m_0}{m}-
 > $F = \dfrac{d(mv)}{dt} = m\dfrac{dv}{dt}+v\dfrac{dm}{dt}$ for the body alone is correct only when the added (or lost) mass has **zero velocity in your frame**, like rain falling straight down. It is wrong for a rocket and for a leaking cart.
 
 </details>
+
+<details><summary>🧭 <b>Use it:</b> when, when not, small example, 30-second question</summary>
+
+![12. How to use it](./assets/cards/c12-use.webp)
+
+**When do I use it?**
+
+- Mass joins or leaves the body during the motion.
+- Ask: with which velocity, **relative to the body**, does the mass come or go?
+
+**When does it fail?** Do not use $F=\dfrac{d(mv)}{dt}$ for a rocket or a leaking cart.
+
+**Do not mix it up with.** Rain falling in slows the cart. Sand leaking out does **not** push it.
+
+**Small example.** Sand falls at $5$ kg/s on a belt moving at $2$ m/s. Which extra force is needed?
+
+$v\dfrac{dm}{dt}=2(5)=10$ N.
+
+**30-second question.** A rocket burns $10$ kg/s, gas speed $3000$ m/s. What is the thrust?
+
+<details><summary>Answer</summary>
+
+$3000(10)=30000$ N.
+
+</details>
+
+</details>
+
+📖 [Lesson 3: A long soft push or a short hard one](./00-learn.md#l3) · ✏️ [A8](./02-solved-numericals.md#a8) [A9](./02-solved-numericals.md#a9) · 🎓 [JA8](./06-iit-jee.md#ja8)
 
 ---
 

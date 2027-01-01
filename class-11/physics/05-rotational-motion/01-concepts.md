@@ -4,11 +4,13 @@
 > **Prerequisites:** [Laws of Motion](../03-laws-of-motion/01-concepts.md), [Work, Energy & Power](../04-work-energy-power/01-concepts.md), vectors
 > **JEE weightage:** Very high. One of the most important mechanics chapters in Main and Advanced.
 
-> 🌱 **New to this chapter? Start with [Learn It Step by Step](./00-learn.md).** This page is for revision.
+> 🌱 **New to this chapter? Start with [Learn It Step by Step](./00-learn.md).** This page is the bridge from learning to solving: open **🧭 Use it** in every section.
 
 > 🖨️ **Print it in colour:** [concepts.pdf](./assets/concepts.pdf)
 
 ## 📑 Index
+
+**Stuck on a question? Start here:** [🧭 Which idea do I need?](#which-idea)
 
 1. [Centre of mass](#1-centre-of-mass)
 2. [Motion of the centre of mass](#2-motion-of-com)
@@ -34,6 +36,33 @@ Related: [Solved Numericals](./02-solved-numericals.md) · [Practice Range](./03
 ## 🗺️ Concept map
 
 ![Rotational Motion concept map](./assets/cards/c0.webp)
+
+---
+
+<a id="which-idea"></a>
+## 🧭 Which idea do I need?
+
+![Which idea do I need?](./assets/cards/which-idea.webp)
+
+<details><summary>📝 Text version (with links)</summary>
+
+| The question says | Think of | Section |
+|---|---|---|
+| "where is the centre of mass", a hole is cut out | weighted mean; a hole is a negative mass | [1](#1-centre-of-mass) |
+| "walks on a boat", "bursts in the air" | follow the centre of mass | [2](#2-motion-of-com) |
+| "rpm", "number of turns" | the three equations with $\theta,\omega,\alpha$ | [3](#3-angular-kinematics) |
+| "does not turn", beam, ladder at rest | torque about the point with most unknown forces | [4](#4-torque) |
+| "moment of inertia about ..." | known axis + parallel or perpendicular axis theorem | [5](#5-moment-of-inertia) |
+| heavy pulley, flywheel, "angular acceleration" | $\tau=I\alpha$, tensions are different | [6](#6-second-law) |
+| a rod swings, "angular velocity when vertical" | energy, centre of mass falls | [6](#6-second-law) |
+| "pulls in", "drops on", "sticks" and turns | $L$ stays the same | [7](#7-angular-momentum) |
+| "rolls without slipping" | $v=R\omega$; energy factor $1+\frac{k^2}{R^2}$ | [8](#8-rolling) |
+| thread, spool, "starts to roll" | torque about the contact point | [9](#9-rolling-advanced) |
+| "force at the hinge" | $\alpha$ first, then $F=Ma$ for the centre | [10](#10-hinged) |
+| a hit on a rod | free or hinged? | [11](#11-collisions) |
+| "topples", "slides or topples" | normal force at the edge | [12](#12-toppling) |
+
+</details>
 
 ---
 
@@ -69,6 +98,35 @@ $$x_{cm} = \frac{M_{whole}x_1-m_{hole}x_2}{M_{whole}-m_{hole}}$$
 
 </details>
 
+<details><summary>🧭 <b>Use it:</b> when, when not, small example, 30-second question</summary>
+
+![1. How to use it](./assets/cards/c1-use.webp)
+
+**When do I use it?**
+
+- Several masses, or a body made of parts, must be replaced by one point.
+- Clue words: "centre of mass", "a disc is cut out".
+
+**When does it fail?** It is not the middle, unless the masses are equal and the body is symmetric.
+
+**Do not mix it up with.** With a hole, divide by the mass that is **left**, not by the full mass.
+
+**Small example.** $1$ kg at $x=0$ and $4$ kg at $x=5$ m. Centre of mass?
+
+$\dfrac{1(0)+4(5)}5=4$ m.
+
+**30-second question.** Can the centre of mass lie outside the body?
+
+<details><summary>Answer</summary>
+
+Yes. For a ring it lies in the empty middle.
+
+</details>
+
+</details>
+
+📖 [Lesson 1: One special point](./00-learn.md#l1) · ✏️ [B1](./02-solved-numericals.md#b1) [B2](./02-solved-numericals.md#b2) [M1](./02-solved-numericals.md#m1)
+
 ---
 
 <a id="2-motion-of-com"></a>
@@ -94,6 +152,35 @@ $$\boxed{\vec F_{ext} = M\vec a_{cm}}$$
 > The kinetic energy of a system splits into two parts: $K = \tfrac12Mv_{cm}^2+K_{\text{relative to COM}}$. Internal forces can change only the second part.
 
 </details>
+
+<details><summary>🧭 <b>Use it:</b> when, when not, small example, 30-second question</summary>
+
+![2. How to use it](./assets/cards/c2-use.webp)
+
+**When do I use it?**
+
+- Parts of a system move against each other, but nothing from **outside** pushes along that direction.
+- Clue words: "smooth floor", "boat at rest", "explodes".
+
+**When does it fail?** If there is an outside force (friction, a hinge), the centre of mass is accelerated.
+
+**Do not mix it up with.** Distances "on the boat" and distances "from the shore" are different.
+
+**Small example.** $2$ kg moves at $3$ m/s, $1$ kg is at rest. Velocity of the centre of mass?
+
+$\dfrac{2(3)+0}3=2$ m/s.
+
+**30-second question.** The two bodies now stick together. What is the velocity of the centre of mass after that?
+
+<details><summary>Answer</summary>
+
+Still $2$ m/s. Forces inside the system do not change it.
+
+</details>
+
+</details>
+
+📖 [Lesson 2: Only outside forces can move it](./00-learn.md#l2) · ✏️ [B3](./02-solved-numericals.md#b3) [M2](./02-solved-numericals.md#m2) [M3](./02-solved-numericals.md#m3)
 
 ---
 
@@ -127,6 +214,35 @@ Direction of $\vec\omega$: curl the fingers of the right hand along the rotation
 
 </details>
 
+<details><summary>🧭 <b>Use it:</b> when, when not, small example, 30-second question</summary>
+
+![3. How to use it](./assets/cards/c3-use.webp)
+
+**When do I use it?**
+
+- A body turns about a fixed axis and the angular acceleration is constant.
+- Clue words: "revolutions", "rpm", "comes to rest in ... turns".
+
+**When does it fail?** $v=\omega r$ needs $\omega$ in rad/s, never in rpm.
+
+**Do not mix it up with.** $a_t=r\alpha$ changes the speed. $a_c=\omega^2r$ is there even at constant speed.
+
+**Small example.** A wheel starts from rest with $\alpha=2\ \mathrm{rad/s^2}$. Angle after $5$ s?
+
+$\theta=\tfrac12(2)(25)=25$ rad, about $4$ turns.
+
+**30-second question.** Two points on a turning disc, one at $r$, one at $2r$. Compare $\omega$ and $v$.
+
+<details><summary>Answer</summary>
+
+Same $\omega$. The outer one has twice the $v$.
+
+</details>
+
+</details>
+
+📖 [Lesson 3: Same angle, different speeds](./00-learn.md#l3) · ✏️ [B4](./02-solved-numericals.md#b4) [B5](./02-solved-numericals.md#b5) · 🎓 [JA6](./06-iit-jee.md#ja6)
+
 ---
 
 <a id="4-torque"></a>
@@ -156,6 +272,35 @@ $$\sum\vec F = 0 \qquad \sum\vec\tau = 0$$
 > Torque and work both have the unit N m, but only work is written in joules.
 
 </details>
+
+<details><summary>🧭 <b>Use it:</b> when, when not, small example, 30-second question</summary>
+
+![4. How to use it](./assets/cards/c4-use.webp)
+
+**When do I use it?**
+
+- Something turns, or something must **not** turn.
+- Torque = force × perpendicular distance from the axis to the line of the force.
+
+**When does it fail?** A force whose line goes through the axis has no torque about it.
+
+**Do not mix it up with.** For balance you need **both**: forces add to zero and torques add to zero.
+
+**Small example.** A $30$ kg child sits $2$ m from the middle of a seesaw. Where must a $40$ kg child sit?
+
+$300(2)=400x$, $x=1.5$ m.
+
+**30-second question.** Why do you take the torque about the hinge or the foot?
+
+<details><summary>Answer</summary>
+
+Unknown forces at that point drop out of the equation.
+
+</details>
+
+</details>
+
+📖 [Lesson 4: What makes a body turn?](./00-learn.md#l4), [Lesson 5: When nothing turns](./00-learn.md#l5) · ✏️ [B6](./02-solved-numericals.md#b6) [B7](./02-solved-numericals.md#b7) [M13](./02-solved-numericals.md#m13) [M15](./02-solved-numericals.md#m15) · 🎓 [JM5](./06-iit-jee.md#jm5) [JM10](./06-iit-jee.md#jm10) [JA3](./06-iit-jee.md#ja3)
 
 ---
 
@@ -198,6 +343,35 @@ $$\boxed{I_z = I_x+I_y}$$
 
 </details>
 
+<details><summary>🧭 <b>Use it:</b> when, when not, small example, 30-second question</summary>
+
+![5. How to use it](./assets/cards/c5-use.webp)
+
+**When do I use it?**
+
+- A rotating body appears. First ask: which body, and which **axis**?
+- Known formula for the centre, then move the axis.
+
+**When does it fail?** $I=I_{cm}+Md^2$ works only **from the centre of mass**. You cannot jump from one end to another point directly.
+
+**Do not mix it up with.** $I_z=I_x+I_y$ is only for **flat** bodies.
+
+**Small example.** A ring has $MR^2$ about its centre axis. And about a tangent parallel to it?
+
+$MR^2+MR^2=2MR^2$.
+
+**30-second question.** Same mass and radius: ring or disc, which is harder to turn?
+
+<details><summary>Answer</summary>
+
+The ring. All its mass is far from the axis.
+
+</details>
+
+</details>
+
+📖 [Lesson 6: What resists turning?](./00-learn.md#l6), [Lesson 7: Rings, discs, rods: one idea instead of a table](./00-learn.md#l7) · ✏️ [B8](./02-solved-numericals.md#b8) [B9](./02-solved-numericals.md#b9) [B10](./02-solved-numericals.md#b10) [A13](./02-solved-numericals.md#a13) · 🎓 [JM2](./06-iit-jee.md#jm2) [JA4](./06-iit-jee.md#ja4)
+
 ---
 
 <a id="6-second-law"></a>
@@ -228,6 +402,35 @@ For masses $m_1<m_2$ over a disc of mass $M$: $\thickspace a = \dfrac{(m_2-m_1)g
 
 </details>
 
+<details><summary>🧭 <b>Use it:</b> when, when not, small example, 30-second question</summary>
+
+![6. How to use it](./assets/cards/c6-use.webp)
+
+**When do I use it?**
+
+- A torque changes the rotation about a fixed axis.
+- Time or force wanted: $\tau=I\alpha$. Speed after an angle or a height wanted: energy.
+
+**When does it fail?** A pulley **with mass** has different tensions on its two sides.
+
+**Do not mix it up with.** The string turns the pulley with the **tension**, not with the weight of the block.
+
+**Small example.** $10$ N pulls on a string round a disc, $M=4$ kg, $R=0.5$ m. Find $\alpha$.
+
+$I=\tfrac12(4)(0.25)=0.5$. $\tau=5$ N m. $\alpha=10\ \mathrm{rad/s^2}$.
+
+**30-second question.** A $1$ kg block now hangs there instead of the $10$ N pull. Is $\alpha$ the same?
+
+<details><summary>Answer</summary>
+
+No, smaller. The block accelerates, so the tension is less than $10$ N.
+
+</details>
+
+</details>
+
+📖 [Lesson 8: The law of turning](./00-learn.md#l8), [Lesson 9: Energy in a turning body](./00-learn.md#l9) · ✏️ [B11](./02-solved-numericals.md#b11) [B12](./02-solved-numericals.md#b12) [M4](./02-solved-numericals.md#m4) [M5](./02-solved-numericals.md#m5) [M7](./02-solved-numericals.md#m7) · 🎓 [JM3](./06-iit-jee.md#jm3) [JM5](./06-iit-jee.md#jm5) [JA2](./06-iit-jee.md#ja2)
+
 ---
 
 <a id="7-angular-momentum"></a>
@@ -256,6 +459,35 @@ $$I_1\omega_1 = I_2\omega_2$$
 > A particle moving in a **straight line** has angular momentum about any point not on that line.
 
 </details>
+
+<details><summary>🧭 <b>Use it:</b> when, when not, small example, 30-second question</summary>
+
+![7. How to use it](./assets/cards/c7-use.webp)
+
+**When do I use it?**
+
+- The shape or the mass changes while nothing outside turns the system.
+- Clue words: "pulls in her arms", "dropped on a disc", "walks to the centre".
+
+**When does it fail?** Two discs on **different** axles: the axles push, so $I_1\omega_1+I_2\omega_2$ is not conserved.
+
+**Do not mix it up with.** $L$ stays the same, kinetic energy usually does not.
+
+**Small example.** $I$ falls from $4$ to $1\ \mathrm{kg\thinspace m^2}$, $\omega$ was $3$ rad/s. New $\omega$?
+
+$4(3)=1\cdot\omega$, $\omega=12$ rad/s.
+
+**30-second question.** What happened to the kinetic energy?
+
+<details><summary>Answer</summary>
+
+From $18$ J to $72$ J. The muscles did $54$ J of work.
+
+</details>
+
+</details>
+
+📖 [Lesson 12: The thing that stays: angular momentum](./00-learn.md#l12) · ✏️ [B13](./02-solved-numericals.md#b13) [B14](./02-solved-numericals.md#b14) [M9](./02-solved-numericals.md#m9) [M10](./02-solved-numericals.md#m10) [A15](./02-solved-numericals.md#a15) · 🎓 [JM8](./06-iit-jee.md#jm8) [JM9](./06-iit-jee.md#jm9) [JA3](./06-iit-jee.md#ja3)
 
 ---
 
@@ -294,6 +526,35 @@ $$\boxed{a = \frac{g\sin\theta}{1+\frac{k^2}{R^2}} \qquad v = \sqrt{\frac{2gh}{1
 
 </details>
 
+<details><summary>🧭 <b>Use it:</b> when, when not, small example, 30-second question</summary>
+
+![8. How to use it](./assets/cards/c8-use.webp)
+
+**When do I use it?**
+
+- A round body moves and turns without slipping.
+- Energy is conserved, static friction does no work. $K=\tfrac12Mv^2\left(1+\dfrac{k^2}{R^2}\right)$.
+
+**When does it fail?** While it slips, $v\ne R\omega$ and energy is lost.
+
+**Do not mix it up with.** Friction is $f\le\mu N$, as large as needed. It is not automatically $\mu N$.
+
+**Small example.** A ring rolls at $2$ m/s, $M=1$ kg. Kinetic energy?
+
+$\tfrac12(1)(4)(1+1)=4$ J.
+
+**30-second question.** Full can or empty can of the same shape: which one rolls down faster?
+
+<details><summary>Answer</summary>
+
+The full (solid) one. A smaller share of its energy goes into turning.
+
+</details>
+
+</details>
+
+📖 [Lesson 10: Rolling is moving plus turning](./00-learn.md#l10), [Lesson 11: The race down the slope](./00-learn.md#l11) · ✏️ [B15](./02-solved-numericals.md#b15) [M6](./02-solved-numericals.md#m6) [M8](./02-solved-numericals.md#m8) [M14](./02-solved-numericals.md#m14) [A12](./02-solved-numericals.md#a12) · 🎓 [JM1](./06-iit-jee.md#jm1) [JM4](./06-iit-jee.md#jm4) [JM5](./06-iit-jee.md#jm5)
+
 ---
 
 <a id="9-rolling-advanced"></a>
@@ -326,6 +587,35 @@ Thrown without spin: $v_f = \dfrac{v_0}{1+k^2/R^2}$. A solid sphere keeps $\tfra
 > On a **moving** plank, pure rolling means that the contact point has the velocity of the plank, not zero.
 
 </details>
+
+<details><summary>🧭 <b>Use it:</b> when, when not, small example, 30-second question</summary>
+
+![9. How to use it](./assets/cards/c9-use.webp)
+
+**When do I use it?**
+
+- A rolling or slipping body is pulled by a thread, or starts with the wrong spin.
+- Take the torque about the **contact point**: friction drops out.
+
+**When does it fail?** Friction does not always point backward. Let the equation tell its sign.
+
+**Do not mix it up with.** The point where the thread leaves the top moves at $2v$, not at $v$.
+
+**Small example.** A solid cylinder ($M$) is pulled at its **centre** with $F$, no slipping. Find $a$.
+
+About the contact point: $FR=\tfrac32MR^2\alpha$, so $a=\dfrac{2F}{3M}$.
+
+**30-second question.** A ball is thrown without spin at $v_0$. Which part of $v_0$ is left when it rolls?
+
+<details><summary>Answer</summary>
+
+$\tfrac57v_0$, for every $\mu$.
+
+</details>
+
+</details>
+
+📖 [Lesson 10: Rolling is moving plus turning](./00-learn.md#l10) · ✏️ [M11](./02-solved-numericals.md#m11) [M12](./02-solved-numericals.md#m12) [A3](./02-solved-numericals.md#a3) [A4](./02-solved-numericals.md#a4) [A8](./02-solved-numericals.md#a8) · 🎓 [JM1](./06-iit-jee.md#jm1) [JM4](./06-iit-jee.md#jm4) [JM5](./06-iit-jee.md#jm5)
 
 ---
 
@@ -360,6 +650,35 @@ At release the free end accelerates at $\tfrac32g$, **more than $g$**.
 
 </details>
 
+<details><summary>🧭 <b>Use it:</b> when, when not, small example, 30-second question</summary>
+
+![10. How to use it](./assets/cards/c10-use.webp)
+
+**When do I use it?**
+
+- A rod turns about a hinge and the **force at the hinge** is wanted.
+- Torque about the hinge → $\alpha$. Energy → $\omega$. Then $F=Ma$ for the centre of mass.
+
+**When does it fail?** The torque equation about the hinge can never give the hinge force. It has no arm there.
+
+**Do not mix it up with.** The hinge force is not simply $Mg$: the centre of mass accelerates.
+
+**Small example.** A rod of $1$ kg is held level by a hinge at one end and a thread at the other. Hinge force?
+
+At rest: thread and hinge share the weight, $5$ N each.
+
+**30-second question.** The thread is cut. Does the hinge force stay at $5$ N at once?
+
+<details><summary>Answer</summary>
+
+No. It falls to $\dfrac{Mg}4=2.5$ N.
+
+</details>
+
+</details>
+
+📖 [Lesson 13: Putting it together: one rod, six questions](./00-learn.md#l13) · ✏️ [M7](./02-solved-numericals.md#m7) [A1](./02-solved-numericals.md#a1) [A5](./02-solved-numericals.md#a5) · 🎓 [JM7](./06-iit-jee.md#jm7) [JM9](./06-iit-jee.md#jm9)
+
 ---
 
 <a id="11-collisions"></a>
@@ -390,6 +709,35 @@ $$J = Mv_{cm} \qquad Jx = I_{cm}\omega$$
 
 </details>
 
+<details><summary>🧭 <b>Use it:</b> when, when not, small example, 30-second question</summary>
+
+![11. How to use it](./assets/cards/c11-use.webp)
+
+**When do I use it?**
+
+- A body is hit for a very short time.
+- Hinged: $L$ about the hinge. Free: $\vec p$ **and** $L$ about the centre of mass.
+
+**When does it fail?** Linear momentum is not conserved for a hinged rod. The hinge gives a jerk.
+
+**Do not mix it up with.** After "sticks", the free body turns about the **new** centre of mass.
+
+**Small example.** A bullet with $L=2\ \mathrm{kg\thinspace m^2/s}$ about the hinge stays in a rod, total $I=0.5$. Find $\omega$.
+
+$2=0.5\omega$, $\omega=4$ rad/s.
+
+**30-second question.** Is the swing after the hit also solved with $L$?
+
+<details><summary>Answer</summary>
+
+No. Gravity gives a torque then. Use energy.
+
+</details>
+
+</details>
+
+📖 [Lesson 12: The thing that stays: angular momentum](./00-learn.md#l12), [Lesson 13: Putting it together: one rod, six questions](./00-learn.md#l13) · ✏️ [A2](./02-solved-numericals.md#a2) [A5](./02-solved-numericals.md#a5) [A6](./02-solved-numericals.md#a6) [A11](./02-solved-numericals.md#a11) · 🎓 [JM8](./06-iit-jee.md#jm8) [JM9](./06-iit-jee.md#jm9) [JA3](./06-iit-jee.md#ja3)
+
 ---
 
 <a id="12-toppling"></a>
@@ -419,6 +767,35 @@ A person climbing higher makes $N_{wall}$ grow, so the ladder is most likely to 
 > A lower centre of mass and a wider base make a body harder to topple. That is why racing cars are low and wide.
 
 </details>
+
+<details><summary>🧭 <b>Use it:</b> when, when not, small example, 30-second question</summary>
+
+![12. How to use it](./assets/cards/c12-use.webp)
+
+**When do I use it?**
+
+- A tall body is tilted or pushed, or a ladder may slip.
+- Clue words: "topple", "tip over", "just about to".
+
+**When does it fail?** The normal force does not always act in the middle of the base. It moves towards the lower edge.
+
+**Do not mix it up with.** Sliding needs force $\gt \mu N$. Toppling needs torque beyond the edge. Check both, the smaller one wins.
+
+**Small example.** A box $0.3$ m wide and $0.6$ m high on a slope. At which angle does it topple?
+
+$\tan\theta=\dfrac{0.3}{0.6}=0.5$, $\theta=26.6°$.
+
+**30-second question.** $\mu=0.4$ for this box. What happens first?
+
+<details><summary>Answer</summary>
+
+It slides, at $\tan\theta=0.4$.
+
+</details>
+
+</details>
+
+📖 [Lesson 5: When nothing turns](./00-learn.md#l5) · ✏️ [M13](./02-solved-numericals.md#m13) [A9](./02-solved-numericals.md#a9) [A14](./02-solved-numericals.md#a14) · 🎓 [JM10](./06-iit-jee.md#jm10) [JA1](./06-iit-jee.md#ja1) [JA5](./06-iit-jee.md#ja5)
 
 ---
 

@@ -4,11 +4,13 @@
 > **Prerequisites:** circular motion (Chapter 3), work and energy (Chapter 4), angular momentum (Chapter 5)
 > **JEE weightage:** High: one or two questions in nearly every JEE Main paper, often mixed with energy and angular momentum in Advanced.
 
-> 🌱 **New to this chapter? Start with [Learn It Step by Step](./00-learn.md).** This page is for revision.
+> 🌱 **New to this chapter? Start with [Learn It Step by Step](./00-learn.md).** This page is the bridge from learning to solving: open **🧭 Use it** in every section.
 
 > 🖨️ **Print it in colour:** [concepts.pdf](./assets/concepts.pdf)
 
 ## 📑 Index
+
+**Stuck on a question? Start here:** [🧭 Which idea do I need?](#which-idea)
 
 1. [Newton's law of gravitation](#1-newton-s-law-of-gravitation)
 2. [Field and shell theorem](#2-field-and-shell-theorem)
@@ -39,6 +41,35 @@ Related: [Solved Numericals](./02-solved-numericals.md) · [Practice Range](./03
 
 ---
 
+<a id="which-idea"></a>
+## 🧭 Which idea do I need?
+
+![Which idea do I need?](./assets/cards/which-idea.webp)
+
+<details><summary>📝 Text version (with links)</summary>
+
+| The question says | Think of | Section |
+|---|---|---|
+| force between two bodies | $F=\frac{Gm_1m_2}{r^2}$, $r$ between the **centres** | [1](#1-newton-s-law-of-gravitation) |
+| several masses, "where is the field zero" | add vectors | [2](#2-field-and-shell-theorem) |
+| "inside a shell", a hole in a sphere | only the mass below you; full − removed | [2](#2-field-and-shell-theorem) |
+| "at the height", "at the depth" | is $h$ small? If not, exact formula | [3](#3-changes-of-g-with-height-and) |
+| "at the equator", "if the day were shorter" | part of gravity is used for the circle | [4](#4-spin-of-the-earth) |
+| "potential at" | numbers, just add | [5](#5-gravitational-potential) |
+| thrown very high, falls from far away | energy with $-\frac{GMm}r$, not $mgh$ | [6](#6-potential-energy) |
+| "never comes back", "escapes" | total energy zero | [7](#7-escape-speed) |
+| satellite in a circle | gravity = centripetal force | [8](#8-satellites-in-circular-orbit) |
+| "energy needed to move to another orbit" | $E=-\frac{GMm}{2r}$ | [9](#9-energy-of-a-satellite) |
+| "period of a planet", "nearest and farthest" | $T^2\propto a^3$; $v_1r_1=v_2r_2$ | [10](#10-kepler-s-laws) |
+| ellipse, "launched at an angle" | energy **and** angular momentum | [11](#11-elliptical-orbits) |
+| two stars, two bodies fall together | common centre of mass, reduced mass | [12](#12-double-stars-and-two-free-bo) |
+| ring, rod | all parts at the same distance? Then potential first | [13](#13-rings-rods-and-holes) |
+| tunnel through the Earth | simple harmonic motion | [14](#14-tunnel-through-the-earth) |
+
+</details>
+
+---
+
 <a id="1-newton-s-law-of-gravitation"></a>
 ## 1. Newton's law of gravitation
 
@@ -60,6 +91,35 @@ $$\boxed{F=\frac{Gm_1m_2}{r^2}}$$
 > $G$ is the same everywhere. $g$ changes from place to place.
 
 </details>
+
+<details><summary>🧭 <b>Use it:</b> when, when not, small example, 30-second question</summary>
+
+![1. How to use it](./assets/cards/c1-use.webp)
+
+**When do I use it?**
+
+- Two bodies attract each other and the distance matters.
+- Clue words: "force between", "distance is doubled".
+
+**When does it fail?** For bodies of other shapes $r$ is not simply the distance of the centres.
+
+**Do not mix it up with.** $G$ is the same everywhere. $g$ belongs to one place.
+
+**Small example.** The force between two balls is $8$ N. The distance is doubled. New force?
+
+$\dfrac8{2^2}=2$ N.
+
+**30-second question.** The Earth pulls an apple with $1$ N. With which force does the apple pull the Earth?
+
+<details><summary>Answer</summary>
+
+With $1$ N. Third law.
+
+</details>
+
+</details>
+
+📖 [Lesson 1: The apple and the Moon](./00-learn.md#l1) · ✏️ [B1](./02-solved-numericals.md#b1) [B2](./02-solved-numericals.md#b2) [M1](./02-solved-numericals.md#m1) · 🎓 [JM1](./06-iit-jee.md#jm1) [JA1](./06-iit-jee.md#ja1) [JA6](./06-iit-jee.md#ja6)
 
 ---
 
@@ -84,6 +144,35 @@ $$\boxed{F=\frac{Gm_1m_2}{r^2}}$$
 
 </details>
 
+<details><summary>🧭 <b>Use it:</b> when, when not, small example, 30-second question</summary>
+
+![2. How to use it](./assets/cards/c2-use.webp)
+
+**When do I use it?**
+
+- You want force per kilogram at a place, or there are several masses.
+- Shells and spheres: outside like a point, inside a shell zero.
+
+**When does it fail?** "Put all the mass in the centre" is wrong for a body with an off-centre hole.
+
+**Do not mix it up with.** Inside a **shell** $g=0$. Inside a **solid** sphere $g$ grows with $r$.
+
+**Small example.** A shell of mass $M$ and radius $R$. Field at $\dfrac R2$ and at $2R$?
+
+Inside: $0$. Outside: $\dfrac{GM}{4R^2}$.
+
+**30-second question.** Does zero field mean zero potential?
+
+<details><summary>Answer</summary>
+
+No. Inside the shell $V=-\dfrac{GM}R$ everywhere.
+
+</details>
+
+</details>
+
+📖 [Lesson 1: The apple and the Moon](./00-learn.md#l1), [Lesson 3: Up the mountain, down the mine](./00-learn.md#l3) · ✏️ [B8](./02-solved-numericals.md#b8) [B9](./02-solved-numericals.md#b9) [M13](./02-solved-numericals.md#m13) [A8](./02-solved-numericals.md#a8) · 🎓 [JM1](./06-iit-jee.md#jm1) [JA1](./06-iit-jee.md#ja1) [JA6](./06-iit-jee.md#ja6)
+
 ---
 
 <a id="3-changes-of-g-with-height-and"></a>
@@ -107,6 +196,35 @@ $g$ is greatest at the surface. At the centre it is $0$.
 
 </details>
 
+<details><summary>🧭 <b>Use it:</b> when, when not, small example, 30-second question</summary>
+
+![3. How to use it](./assets/cards/c3-use.webp)
+
+**When do I use it?**
+
+- Clue words: "at the height", "at the depth", "on another planet".
+- Planet: compare with the Earth by factors, $g\propto\dfrac M{R^2}$.
+
+**When does it fail?** $g\left(1-\dfrac{2h}R\right)$ only for $h\ll R$.
+
+**Do not mix it up with.** Height: factor **squared**. Depth: simple straight line.
+
+**Small example.** $g$ at the height $2R$?
+
+Distance from the centre $3R$: $\dfrac g9$.
+
+**30-second question.** Where is $g$ larger: $100$ km up or $100$ km down?
+
+<details><summary>Answer</summary>
+
+Down. It falls by $\dfrac dR$ there, but by $\dfrac{2h}R$ upward.
+
+</details>
+
+</details>
+
+📖 [Lesson 2: Weighing the Earth with a stone](./00-learn.md#l2), [Lesson 3: Up the mountain, down the mine](./00-learn.md#l3) · ✏️ [B3](./02-solved-numericals.md#b3) [B4](./02-solved-numericals.md#b4) [B5](./02-solved-numericals.md#b5) [B6](./02-solved-numericals.md#b6) [M2](./02-solved-numericals.md#m2) · 🎓 [JM9](./06-iit-jee.md#jm9) [JA9](./06-iit-jee.md#ja9) [JA10](./06-iit-jee.md#ja10)
+
 ---
 
 <a id="4-spin-of-the-earth"></a>
@@ -128,6 +246,35 @@ The Earth is also a little flat: the poles are nearer to the centre. Both effect
 **Weightless at the equator** for $\omega=\sqrt{\dfrac gR}$: a day of $1.4$ h.
 
 </details>
+
+<details><summary>🧭 <b>Use it:</b> when, when not, small example, 30-second question</summary>
+
+![4. How to use it](./assets/cards/c4-use.webp)
+
+**When do I use it?**
+
+- The turning of the Earth matters: equator, poles, latitude.
+- Clue words: "apparent weight", "length of the day".
+
+**When does it fail?** Gravity itself does not change. Only the force on the scale does.
+
+**Do not mix it up with.** $\cos^2\lambda$, not $\cos\lambda$.
+
+**Small example.** Where on the Earth does the spin have no effect?
+
+At the poles: they lie on the axis, the circle has radius zero.
+
+**30-second question.** The Earth stops spinning. Does a man at the equator weigh more or less on his scale?
+
+<details><summary>Answer</summary>
+
+A little more, by $0.3\%$.
+
+</details>
+
+</details>
+
+📖 [Lesson 4: The turning Earth makes you lighter](./00-learn.md#l4) · ✏️ [M6](./02-solved-numericals.md#m6) [M7](./02-solved-numericals.md#m7)
 
 ---
 
@@ -156,6 +303,35 @@ $$\boxed{V=-\frac{GM}r}$$
 
 </details>
 
+<details><summary>🧭 <b>Use it:</b> when, when not, small example, 30-second question</summary>
+
+![5. How to use it](./assets/cards/c5-use.webp)
+
+**When do I use it?**
+
+- You want the energy per kilogram at a place.
+- Several bodies: add numbers, no directions.
+
+**When does it fail?** The formula $-\dfrac{GM}r$ is for outside. Inside a solid sphere it is different.
+
+**Do not mix it up with.** **Field** is a vector and may cancel. **Potential** is always negative here and never cancels.
+
+**Small example.** Potential in the middle between two masses $M$ at distance $2a$?
+
+$-\dfrac{GM}a-\dfrac{GM}a=-\dfrac{2GM}a$.
+
+**30-second question.** And the field there?
+
+<details><summary>Answer</summary>
+
+Zero.
+
+</details>
+
+</details>
+
+📖 [Lesson 6: A map with heights: the potential](./00-learn.md#l6) · ✏️ [B9](./02-solved-numericals.md#b9) [A8](./02-solved-numericals.md#a8) [A9](./02-solved-numericals.md#a9) · 🎓 [JM4](./06-iit-jee.md#jm4) [JM10](./06-iit-jee.md#jm10) [JA4](./06-iit-jee.md#ja4)
+
 ---
 
 <a id="6-potential-energy"></a>
@@ -182,6 +358,35 @@ $$\Delta U=\frac{mgh}{1+\frac hR}$$
 
 </details>
 
+<details><summary>🧭 <b>Use it:</b> when, when not, small example, 30-second question</summary>
+
+![6. How to use it](./assets/cards/c6-use.webp)
+
+**When do I use it?**
+
+- A body moves up or down so far that $g$ changes.
+- Energy: $\tfrac12mv^2-\dfrac{GMm}r$ stays the same.
+
+**When does it fail?** $mgh$ is only for $h\ll R$.
+
+**Do not mix it up with.** $r$ is measured from the **centre**. The height is $r-R$.
+
+**Small example.** Energy to lift $m$ from the surface to the height $R$?
+
+$-\dfrac{mgR}2-(-mgR)=\dfrac{mgR}2$.
+
+**30-second question.** Why is this less than $mgR$?
+
+<details><summary>Answer</summary>
+
+Gravity gets weaker on the way up.
+
+</details>
+
+</details>
+
+📖 [Lesson 5: The gravity well](./00-learn.md#l5) · ✏️ [M3](./02-solved-numericals.md#m3) [M5](./02-solved-numericals.md#m5) [A10](./02-solved-numericals.md#a10) · 🎓 [JM5](./06-iit-jee.md#jm5) [JM6](./06-iit-jee.md#jm6) [JA2](./06-iit-jee.md#ja2)
+
 ---
 
 <a id="7-escape-speed"></a>
@@ -205,6 +410,35 @@ $$\boxed{v_e=\sqrt{\frac{2GM}R}=\sqrt{2gR}=11.2\text{ km/s}}$$
 - $k\gt1$: speed far away $\sqrt{v^2-v_e^2}$
 
 </details>
+
+<details><summary>🧭 <b>Use it:</b> when, when not, small example, 30-second question</summary>
+
+![7. How to use it](./assets/cards/c7-use.webp)
+
+**When do I use it?**
+
+- Clue words: "escapes", "never returns", "reaches infinity".
+- Least case: speed zero at infinity, so $E=0$.
+
+**When does it fail?** With a second body nearby, or from an orbit, calculate the energy again.
+
+**Do not mix it up with.** $v_e=\sqrt2\thinspace v_o$ at the **same** distance. Do not exchange the two.
+
+**Small example.** Planet with $2M$ and $2R$. Escape speed?
+
+$\sqrt{\dfrac{2M}{2R}}$: the same factor, $11.2$ km/s.
+
+**30-second question.** Does a heavy rocket need a higher escape speed than a light one?
+
+<details><summary>Answer</summary>
+
+No, the mass cancels. It needs more energy.
+
+</details>
+
+</details>
+
+📖 [Lesson 7: Never to come back: escape speed](./00-learn.md#l7) · ✏️ [B10](./02-solved-numericals.md#b10) [B11](./02-solved-numericals.md#b11) [M4](./02-solved-numericals.md#m4) [M12](./02-solved-numericals.md#m12) · 🎓 [JM5](./06-iit-jee.md#jm5) [JM6](./06-iit-jee.md#jm6) [JA2](./06-iit-jee.md#ja2)
 
 ---
 
@@ -231,6 +465,35 @@ $$\boxed{v=\sqrt{\frac{GM}r}\qquad T=2\pi\sqrt{\frac{r^3}{GM}}}$$
 
 </details>
 
+<details><summary>🧭 <b>Use it:</b> when, when not, small example, 30-second question</summary>
+
+![8. How to use it](./assets/cards/c8-use.webp)
+
+**When do I use it?**
+
+- A body circles a planet with no engine running.
+- Clue words: "satellite", "orbit", "geostationary".
+
+**When does it fail?** Only for **circles**. On an ellipse $v\ne\sqrt{\dfrac{GM}r}$.
+
+**Do not mix it up with.** $r=R+h$. A question may give the height or ask for it.
+
+**Small example.** Two satellites, $10$ kg and $1000$ kg, in the same orbit. Which one is faster?
+
+Equal speed. $v=\sqrt{\dfrac{GM}r}$ does not contain the satellite's mass.
+
+**30-second question.** A higher orbit: is $v$ larger or smaller?
+
+<details><summary>Answer</summary>
+
+Smaller, and the period is longer.
+
+</details>
+
+</details>
+
+📖 [Lesson 8: A satellite is always falling](./00-learn.md#l8) · ✏️ [B12](./02-solved-numericals.md#b12) [M8](./02-solved-numericals.md#m8) [M11](./02-solved-numericals.md#m11) [M14](./02-solved-numericals.md#m14) [A6](./02-solved-numericals.md#a6) · 🎓 [JM1](./06-iit-jee.md#jm1) [JM7](./06-iit-jee.md#jm7) [JM8](./06-iit-jee.md#jm8)
+
 ---
 
 <a id="9-energy-of-a-satellite"></a>
@@ -250,6 +513,35 @@ $$\boxed{K=\frac{GMm}{2r}\qquad U=-2K\qquad E=-K=-\frac{GMm}{2r}}$$
 > To go **up** you add energy, but the satellite ends up **slower**. The potential energy takes twice as much as the kinetic energy loses.
 
 </details>
+
+<details><summary>🧭 <b>Use it:</b> when, when not, small example, 30-second question</summary>
+
+![9. How to use it](./assets/cards/c9-use.webp)
+
+**When do I use it?**
+
+- Energy of an orbit, change of an orbit, launch into an orbit.
+- Know one of $K$, $U$, $E$: you know all three.
+
+**When does it fail?** $E=-K$ is for circular orbits only.
+
+**Do not mix it up with.** Going up needs energy, although the satellite gets **slower**.
+
+**Small example.** $E=-5$ GJ. Find $K$ and $U$.
+
+$K=5$ GJ, $U=-10$ GJ.
+
+**30-second question.** How much energy sets this satellite free?
+
+<details><summary>Answer</summary>
+
+$5$ GJ: it needs $E=0$.
+
+</details>
+
+</details>
+
+📖 [Lesson 9: Brake, and you get faster](./00-learn.md#l9) · ✏️ [B14](./02-solved-numericals.md#b14) [M9](./02-solved-numericals.md#m9) [M10](./02-solved-numericals.md#m10) [A5](./02-solved-numericals.md#a5) · 🎓 [JM8](./06-iit-jee.md#jm8)
 
 ---
 
@@ -274,6 +566,35 @@ $$\frac{dA}{dt}=\frac L{2m}$$
 
 </details>
 
+<details><summary>🧭 <b>Use it:</b> when, when not, small example, 30-second question</summary>
+
+![10. How to use it](./assets/cards/c10-use.webp)
+
+**When do I use it?**
+
+- Two planets of the **same** sun are compared, or one planet at two points.
+- Clue words: "period", "semi-major axis", "nearest and farthest".
+
+**When does it fail?** $T^2=a^3$ in years and AU is only for our Sun.
+
+**Do not mix it up with.** $v_1r_1=v_2r_2$ holds at the nearest and farthest point. Elsewhere use the perpendicular part.
+
+**Small example.** A planet has $a=9$ AU. Period?
+
+$9^{3/2}=27$ years.
+
+**30-second question.** When is the Earth faster, near the Sun or far away?
+
+<details><summary>Answer</summary>
+
+Near the Sun. Equal areas in equal times.
+
+</details>
+
+</details>
+
+📖 [Lesson 10: Kepler: equal areas](./00-learn.md#l10) · ✏️ [B13](./02-solved-numericals.md#b13) [B15](./02-solved-numericals.md#b15) [A14](./02-solved-numericals.md#a14) [A15](./02-solved-numericals.md#a15) · 🎓 [JM3](./06-iit-jee.md#jm3) [JM7](./06-iit-jee.md#jm7) [JA7](./06-iit-jee.md#ja7)
+
 ---
 
 <a id="11-elliptical-orbits"></a>
@@ -297,6 +618,35 @@ $$v_1=\sqrt{\frac{2GM}{r_1}\cdot\frac{r_2}{r_1+r_2}}$$
 
 </details>
 
+<details><summary>🧭 <b>Use it:</b> when, when not, small example, 30-second question</summary>
+
+![11. How to use it](./assets/cards/c11-use.webp)
+
+**When do I use it?**
+
+- The orbit is not a circle, or a body is launched at an angle.
+- Two equations: energy and angular momentum.
+
+**When does it fail?** The speed at the farthest point is **not** zero, unless it was thrown straight up.
+
+**Do not mix it up with.** The energy contains $2a$, the whole long axis, not $r$.
+
+**Small example.** $r_1=R$, $r_2=3R$. Find $a$ and $E$.
+
+$a=2R$, $E=-\dfrac{GMm}{4R}$.
+
+**30-second question.** Circle with radius $2R$: what is its energy compared with this ellipse?
+
+<details><summary>Answer</summary>
+
+The same, because $a$ is the same. The period too.
+
+</details>
+
+</details>
+
+📖 [Lesson 11: On an ellipse: two laws are enough](./00-learn.md#l11) · ✏️ [A1](./02-solved-numericals.md#a1) [A4](./02-solved-numericals.md#a4) [A11](./02-solved-numericals.md#a11) · 🎓 [JM3](./06-iit-jee.md#jm3) [JA7](./06-iit-jee.md#ja7)
+
 ---
 
 <a id="12-double-stars-and-two-free-bo"></a>
@@ -319,6 +669,35 @@ $$r_1=\frac{m_2}{m_1+m_2}d,\qquad\boxed{\omega^2=\frac{G(m_1+m_2)}{d^3}}$$
 > Force: distance $d$. Centripetal acceleration: own radius $r_1$ or $r_2$.
 
 </details>
+
+<details><summary>🧭 <b>Use it:</b> when, when not, small example, 30-second question</summary>
+
+![12. How to use it](./assets/cards/c12-use.webp)
+
+**When do I use it?**
+
+- Both bodies are free to move.
+- Clue words: "double star", "both at rest, attract each other".
+
+**When does it fail?** If one body is much heavier, you may treat it as fixed.
+
+**Do not mix it up with.** Force: full distance $d$. Circle: own radius.
+
+**Small example.** Two equal stars $M$ at distance $d$. Speed?
+
+$\dfrac{GM^2}{d^2}=\dfrac{Mv^2}{d/2}$, $v=\sqrt{\dfrac{GM}{2d}}$.
+
+**30-second question.** Which of two unequal stars moves on the larger circle?
+
+<details><summary>Answer</summary>
+
+The lighter one.
+
+</details>
+
+</details>
+
+📖 [Lesson 12: Two stars dance](./00-learn.md#l12) · ✏️ [A2](./02-solved-numericals.md#a2) [A7](./02-solved-numericals.md#a7) [M1](./02-solved-numericals.md#m1) · 🎓 [JM2](./06-iit-jee.md#jm2) [JM10](./06-iit-jee.md#jm10) [JA3](./06-iit-jee.md#ja3)
 
 ---
 
@@ -345,6 +724,35 @@ The field on the axis of a ring is greatest at $x=\dfrac R{\sqrt2}$.
 
 </details>
 
+<details><summary>🧭 <b>Use it:</b> when, when not, small example, 30-second question</summary>
+
+![13. How to use it](./assets/cards/c13-use.webp)
+
+**When do I use it?**
+
+- The mass is spread over a ring, a rod or a body with a hole.
+- Ring, on the axis: every part is equally far away.
+
+**When does it fail?** You cannot put the mass of a ring at its centre, except for points far away.
+
+**Do not mix it up with.** In the centre of a ring the field is zero, the potential is not.
+
+**Small example.** Ring $M$, $R$. Potential on the axis at $x=R$?
+
+All parts are $\sqrt2R$ away: $-\dfrac{GM}{\sqrt2R}$.
+
+**30-second question.** How do you get the field from this potential?
+
+<details><summary>Answer</summary>
+
+$g=-\dfrac{dV}{dx}$.
+
+</details>
+
+</details>
+
+📖 [Lesson 6: A map with heights: the potential](./00-learn.md#l6) · ✏️ [A9](./02-solved-numericals.md#a9) [M13](./02-solved-numericals.md#m13) · 🎓 [JM4](./06-iit-jee.md#jm4) [JM10](./06-iit-jee.md#jm10) [JA4](./06-iit-jee.md#ja4)
+
 ---
 
 <a id="14-tunnel-through-the-earth"></a>
@@ -365,6 +773,35 @@ $$\boxed{T=2\pi\sqrt{\frac Rg}=85\text{ min}}$$
 - the same period as a satellite just above the ground
 
 </details>
+
+<details><summary>🧭 <b>Use it:</b> when, when not, small example, 30-second question</summary>
+
+![14. How to use it](./assets/cards/c14-use.webp)
+
+**When do I use it?**
+
+- A body falls or slides **inside** a uniform Earth.
+- There $g\propto r$: the force grows with the distance from the middle, as in a spring.
+
+**When does it fail?** Outside the Earth it is not simple harmonic motion.
+
+**Do not mix it up with.** The time does not depend on the tunnel. The greatest speed does.
+
+**Small example.** A stone is dropped from half-way, $r=\dfrac R2$, in a tunnel through the centre. Greatest speed?
+
+Amplitude $\dfrac R2$: $v=\omega\dfrac R2=\tfrac12\sqrt{gR}$.
+
+**30-second question.** How long does it need to the other side of its swing?
+
+<details><summary>Answer</summary>
+
+Again $42$ minutes.
+
+</details>
+
+</details>
+
+📖 [Lesson 13: Through the Earth: everything together](./00-learn.md#l13) · ✏️ [M15](./02-solved-numericals.md#m15) [A3](./02-solved-numericals.md#a3) · 🎓 [JM9](./06-iit-jee.md#jm9) [JA9](./06-iit-jee.md#ja9)
 
 ---
 

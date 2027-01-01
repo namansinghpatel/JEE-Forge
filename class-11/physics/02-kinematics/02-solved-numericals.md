@@ -108,7 +108,7 @@ A boy walks along a semicircle of radius $7$ m from one end of the diameter to t
 
 **✅ Answer.** $22$ m and $14$ m
 
-**🔍 Does it make sense?** Distance $\ge$ displacement: $22>14$. ✓
+**🔍 Does it make sense?** Distance $\ge$ displacement: $22\gt 14$. ✓
 
 </details>
 
@@ -834,7 +834,7 @@ A boat's engine is switched off at $10$ m/s. After that $a=-0.5v$ (SI). Find the
 
 **Step 2.** $t=\dfrac{0.693}{0.5}=1.39$ s.
 
-**Step 3.** Distance: $v\dfrac{dv}{dx}=-0.5v$, so $dv=-0.5\,dx$.
+**Step 3.** Distance: $v\dfrac{dv}{dx}=-0.5v$, so $dv=-0.5\thinspace dx$.
 
 **Step 4.** From $10$ to $0$: $-10=-0.5x$, so $x=20$ m.
 
@@ -870,7 +870,7 @@ A particle passes $x=0$ at $10$ m/s with $a=-4x$ (SI). Find its speed at $x=3$ m
 
 **2. Which idea, and why?** $a=v\dfrac{dv}{dx}$ connects $v$ and $x$ directly. Time is neither given nor wanted.
 
-**3. My strategy.** Integrate $v\,dv=-4x\,dx$ once, from the start to a general $x$. Use the result twice.
+**3. My strategy.** Integrate $v\thinspace dv=-4x\thinspace dx$ once, from the start to a general $x$. Use the result twice.
 
 📖 **Not clear yet? Read:** [Lesson 11: When the acceleration changes](./00-learn.md#l11)
 
@@ -880,7 +880,7 @@ A particle passes $x=0$ at $10$ m/s with $a=-4x$ (SI). Find its speed at $x=3$ m
 
 ![M4 solution](./assets/cards/m4-solution.webp)
 
-**Step 1.** $\displaystyle\int_{10}^vv\,dv=-\int_0^x4x\,dx$ gives $\dfrac{v^2-100}2=-2x^2$, so $v^2=100-4x^2$.
+**Step 1.** $\displaystyle\int_{10}^vv\thinspace dv=-\int_0^x4x\thinspace dx$ gives $\dfrac{v^2-100}2=-2x^2$, so $v^2=100-4x^2$.
 
 **Step 2.** $x=3$: $v=\sqrt{100-36}=8$ m/s.
 
@@ -1276,7 +1276,7 @@ A river $120$ m wide flows at $3$ m/s. A boat moves at $5$ m/s in still water. C
 
 **✅ Answer.** $24$ s with $72$ m drift; $30$ s with no drift, heading $37°$ upstream
 
-**🔍 Does it make sense?** The quickest one takes less time, $24<30$ s, but it lands downstream. ✓
+**🔍 Does it make sense?** The quickest one takes less time, $24\lt 30$ s, but it lands downstream. ✓
 
 **🩺 Where students slip.** Saying the shortest path takes the shortest time.
 
@@ -1417,11 +1417,11 @@ A girl walks up a stopped escalator in $90$ s. Standing on it while it moves up,
 
 **Step 2.** Together: $\dfrac1{90}+\dfrac1{60}=\dfrac{2+3}{180}=\dfrac1{36}$. Time $36$ s.
 
-**Step 3.** Moving down: $\dfrac1{90}-\dfrac1{60}<0$. She is carried down.
+**Step 3.** Moving down: $\dfrac1{90}-\dfrac1{60}\lt 0$. She is carried down.
 
 **✅ Answer.** $36$ s; no, it carries her down faster than she climbs
 
-**🔍 Does it make sense?** With both helping, it must be faster than the faster one alone: $36<60$. ✓
+**🔍 Does it make sense?** With both helping, it must be faster than the faster one alone: $36\lt 60$. ✓
 
 **🩺 Where students slip.** Taking the average of the two times. The average is $75$ s, slower than just standing.
 
@@ -1526,7 +1526,7 @@ A girl walks up a stopped escalator in $90$ s. Standing on it while it moves up,
 
 **Step 1.** $k=\dfrac{10}{400}=0.025\ \mathrm{m^{-1}}$.
 
-**Step 2.** Up: $v\dfrac{dv}{dx}=-(g+kv^2)$. So $H=\displaystyle\int_0^{20}\dfrac{v\,dv}{g+kv^2}=\dfrac1{2k}\ln\left(1+\dfrac{ku^2}g\right)=20\ln2=13.9$ m.
+**Step 2.** Up: $v\dfrac{dv}{dx}=-(g+kv^2)$. So $H=\displaystyle\int_0^{20}\dfrac{v\thinspace dv}{g+kv^2}=\dfrac1{2k}\ln\left(1+\dfrac{ku^2}g\right)=20\ln2=13.9$ m.
 
 **Step 3.** Down: $v\dfrac{dv}{dx}=g-kv^2$. So $v^2=\dfrac gk\left(1-e^{-2kH}\right)$.
 
@@ -1787,7 +1787,7 @@ A girl walks up a stopped escalator in $90$ s. Standing on it while it moves up,
 
 **2. What do the words tell me?**
 
-- $5>3$ → zero drift is impossible
+- $5\gt 3$ → zero drift is impossible
 - "as little as possible" → minimum: write the drift as a function of the angle
 - swimming more upstream → less sideways speed, but a longer time
 
@@ -1806,7 +1806,7 @@ A girl walks up a stopped escalator in $90$ s. Standing on it while it moves up,
 
 ![A7 solution](./assets/cards/a7-solution.webp)
 
-**Step 1.** $t=\dfrac{60}{3\cos\theta}$. Drift $D=(5-3\sin\theta)\,t=20\cdot\dfrac{5-3\sin\theta}{\cos\theta}$.
+**Step 1.** $t=\dfrac{60}{3\cos\theta}$. Drift $D=(5-3\sin\theta)\thinspace t=20\cdot\dfrac{5-3\sin\theta}{\cos\theta}$.
 
 **Step 2.** $\dfrac{dD}{d\theta}=0$: $-3\cos^2\theta+(5-3\sin\theta)\sin\theta=0$. So $5\sin\theta=3$ and $\sin\theta=\dfrac35$.
 
@@ -1924,7 +1924,7 @@ A girl walks up a stopped escalator in $90$ s. Standing on it while it moves up,
 
 **Step 2.** Equal: $\dfrac{t^2}2=2$, so $t=2$ s.
 
-**Step 3.** Distance $=\displaystyle\int_0^22t\,dt=4$ m.
+**Step 3.** Distance $=\displaystyle\int_0^22t\thinspace dt=4$ m.
 
 **Step 4.** $a=\sqrt{2^2+2^2}=2.83\ \mathrm{m/s^2}$.
 
@@ -2022,7 +2022,7 @@ Turn your paper: choose axes **along** and **perpendicular** to the slope. Which
 
 **Step 2.** Perpendicular: $g\cos30°$ pulls it back. $t=\dfrac{2v\cos30°}{g\cos30°}=\dfrac{2v}g$.
 
-**Step 3.** Along: $s=v\sin30°\,t+\tfrac12g\sin30°\,t^2=\dfrac{2v^2\sin30°}g+\dfrac{2v^2\sin30°}g=\dfrac{4v^2\sin30°}g$.
+**Step 3.** Along: $s=v\sin30°\thinspace t+\tfrac12g\sin30°\thinspace t^2=\dfrac{2v^2\sin30°}g+\dfrac{2v^2\sin30°}g=\dfrac{4v^2\sin30°}g$.
 
 **Step 4.** With $v^2=20$: $s=\dfrac{4(20)(0.5)}{10}=4$ m.
 
@@ -2112,7 +2112,7 @@ Make a small sign table for $v$ and for $a$ between the zeros. All four answers 
 
 **Step 2.** $x(0)=0$, $x(1)=5$, $x(2)=4$. Distance $=5+1=6$ m. **(B) true.**
 
-**Step 3.** Between $1.5$ and $2$ s: $a=12t-18>0$, but $v<0$. Opposite signs: slowing down. **(C) false.**
+**Step 3.** Between $1.5$ and $2$ s: $a=12t-18\gt 0$, but $v\lt 0$. Opposite signs: slowing down. **(C) false.**
 
 **Step 4.** Average velocity $=\dfrac{4-0}2=2$ m/s. **(D) true.**
 

@@ -1130,7 +1130,7 @@ The period $T$ of a pendulum may depend on its length $\ell$, on $g$ and on the 
 
 **Step 3.** T: $1=-2y$, so $y=-\tfrac12$. L: $0=x+y$, so $x=\tfrac12$.
 
-**Step 4.** $T=k\,\ell^{1/2}g^{-1/2}=k\sqrt{\dfrac\ell g}$.
+**Step 4.** $T=k\thinspace \ell^{1/2}g^{-1/2}=k\sqrt{\dfrac\ell g}$.
 
 **✅ Answer.** $T=k\sqrt{\dfrac{\ell}{g}}$, independent of mass
 
@@ -1481,7 +1481,7 @@ Two rods are $(5.0\pm0.1)$ cm and $(4.8\pm0.1)$ cm long. Find the percentage err
 
 **Step 2.** Differentiate $\dfrac1R=\dfrac1{R_1}+\dfrac1{R_2}$: $\dfrac{\Delta R}{R^2}=\dfrac{\Delta R_1}{R_1^2}+\dfrac{\Delta R_2}{R_2^2}$.
 
-**Step 3.** $\Delta R=(66.7)^2\left(\dfrac3{100^2}+\dfrac4{200^2}\right)=4444\,(3\times10^{-4}+1\times10^{-4})=1.8\ \Omega$.
+**Step 3.** $\Delta R=(66.7)^2\left(\dfrac3{100^2}+\dfrac4{200^2}\right)=4444\thinspace (3\times10^{-4}+1\times10^{-4})=1.8\ \Omega$.
 
 **Step 4.** In percent: $\dfrac{1.8}{66.7}=2.7\%$.
 
@@ -1538,7 +1538,7 @@ Two rods are $(5.0\pm0.1)$ cm and $(4.8\pm0.1)$ cm long. Find the percentage err
 
 **Step 2.** $\Delta f=f^2\left(\dfrac{\Delta u}{u^2}+\dfrac{\Delta v}{v^2}\right)=204\left(\dfrac{0.5}{2500}+\dfrac{0.2}{400}\right)$.
 
-**Step 3.** $=204\,(0.0002+0.0005)=0.14$ cm, rounded to $0.1$ cm.
+**Step 3.** $=204\thinspace (0.0002+0.0005)=0.14$ cm, rounded to $0.1$ cm.
 
 **✅ Answer.** $(14.3\pm0.1)$ cm
 
@@ -1643,7 +1643,7 @@ Two rods are $(5.0\pm0.1)$ cm and $(4.8\pm0.1)$ cm long. Find the percentage err
 
 ![A4 solution](./assets/cards/a4-solution.webp)
 
-**Step 1.** $C_1$: the 6th line is at $x+6(0.9)=x+5.4$. For $34<x<35$ it lies between $39.4$ and $40.4$. So it is $40$.
+**Step 1.** $C_1$: the 6th line is at $x+6(0.9)=x+5.4$. For $34\lt x\lt 35$ it lies between $39.4$ and $40.4$. So it is $40$.
 
 **Step 2.** $x=40-5.4=34.6$ mm.
 
@@ -1808,7 +1808,7 @@ Two rods are $(5.0\pm0.1)$ cm and $(4.8\pm0.1)$ cm long. Find the percentage err
 
 **Step 1.** $\ln Q=2\ln A-\alpha t$.
 
-**Step 2.** Differentiate, all terms positive: $\dfrac{\Delta Q}Q=2\dfrac{\Delta A}A+\alpha\,\Delta t$.
+**Step 2.** Differentiate, all terms positive: $\dfrac{\Delta Q}Q=2\dfrac{\Delta A}A+\alpha\thinspace \Delta t$.
 
 **Step 3.** $\Delta t=2\%\times5=0.1$ s.
 
@@ -1865,7 +1865,7 @@ Two rods are $(5.0\pm0.1)$ cm and $(4.8\pm0.1)$ cm long. Find the percentage err
 
 **Step 2.** T: $1=-2z$, so $z=-\tfrac12$. M: $0=y-z$, so $y=-\tfrac12$. L: $0=x+3z$, so $x=\tfrac32$.
 
-**Step 3.** $T=k\,r^{3/2}M^{-1/2}G^{-1/2}=k\sqrt{\dfrac{r^3}{GM}}$.
+**Step 3.** $T=k\thinspace r^{3/2}M^{-1/2}G^{-1/2}=k\sqrt{\dfrac{r^3}{GM}}$.
 
 **Step 4.** $\dfrac{T_2}{T_1}=4^{3/2}=(\sqrt4)^3=8$.
 
@@ -2076,7 +2076,7 @@ Which constants have to do with **temperature**? This splits the table in two ha
 
 **Step 3.** R: $h=\dfrac E\nu$: $[\mathrm{ML^2T^{-1}}]$ → 1.
 
-**Step 4.** S: $\kappa=\dfrac Qt\cdot\dfrac d{A\,\Delta\theta}$: $\dfrac{[\mathrm{ML^2T^{-3}}][\mathrm L]}{[\mathrm{L^2}][\mathrm K]}=[\mathrm{MLT^{-3}K^{-1}}]$ → 2.
+**Step 4.** S: $\kappa=\dfrac Qt\cdot\dfrac d{A\thinspace \Delta\theta}$: $\dfrac{[\mathrm{ML^2T^{-3}}][\mathrm L]}{[\mathrm{L^2}][\mathrm K]}=[\mathrm{MLT^{-3}K^{-1}}]$ → 2.
 
 **✅ Answer.** P→3, Q→4, R→1, S→2
 

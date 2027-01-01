@@ -591,11 +591,11 @@ Write the number as $a\times10^b$ with $1\le a<10$. This is **scientific notatio
 
 **When does it fail?** Never use it to choose between options that are close to each other.
 
-**Do not mix it up with.** NCERT rule: $a\le5$ gives $b$, $a>5$ gives $b+1$. So $6\times10^3$ has order $4$, not $3$.
+**Do not mix it up with.** NCERT rule: $a\le5$ gives $b$, $a\gt 5$ gives $b+1$. So $6\times10^3$ has order $4$, not $3$.
 
 **Small example.** Order of magnitude of the seconds in one day?
 
-$86400=8.64\times10^4$. Since $8.64>5$, the order is $5$.
+$86400=8.64\times10^4$. Since $8.64\gt 5$, the order is $5$.
 
 **30-second question.** Order of magnitude of $0.0003$?
 

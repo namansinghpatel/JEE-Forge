@@ -8,11 +8,13 @@
 
 ---
 
-> 🌱 **New to this chapter? Start with [Learn It Step by Step](./00-learn.md).** This page is for revision.
+> 🌱 **New to this chapter? Start with [Learn It Step by Step](./00-learn.md).** This page is the bridge from learning to solving: open **🧭 Use it** in every section.
 
 > 🖨️ **Print it in colour:** [concepts.pdf](./assets/concepts.pdf)
 
 ## 📑 Index
+
+**Stuck on a question? Start here:** [🧭 Which idea do I need?](#which-idea)
 
 1. [Work done by a force](#1-work)
 2. [Kinetic energy and the work–energy theorem](#2-work-energy-theorem)
@@ -37,6 +39,33 @@ Related: [Solved Numericals](./02-solved-numericals.md) · [Practice Range](./03
 ## 🗺️ Concept map
 
 ![Work, Energy & Power concept map](./assets/cards/c0.webp)
+
+---
+
+<a id="which-idea"></a>
+## 🧭 Which idea do I need?
+
+![Which idea do I need?](./assets/cards/which-idea.webp)
+
+<details><summary>📝 Text version (with links)</summary>
+
+| The question says | Think of | Section |
+|---|---|---|
+| force and displacement given as vectors | dot product | [1](#1-work) |
+| "find the speed after ... metres" | net work = change of $K$ | [2](#2-work-energy-theorem) |
+| "how high", "how far compressed", smooth | energy at the start = energy at the end | [5](#5-conservation) |
+| a force that changes with $x$, or a graph $F$–$x$ | area, $\int F\thinspace dx$ | [8](#8-variable-force) |
+| $U(x)$ is given | $F=-\frac{dU}{dx}$; valley or hill | [8](#8-variable-force) |
+| "rough", "heat produced" | missing energy = friction × sliding distance | [4](#4-conservative) |
+| "power", "per second", "top speed" | $P=Fv$; at top speed the net force is zero | [6](#6-power) |
+| "collides", "sticks", "explodes" | momentum first, energy only if elastic | [7](#7-collisions) |
+| $e$ is given | separation speed = $e$ × approach speed | [7](#7-collisions) |
+| vertical circle, loop, "string goes slack" | energy **and** circle equation | [9](#9-energy-method) |
+| "maximum compression" between two moving blocks | both have the same speed | [10](#10-collisions-advanced) |
+| collision not along one line | split along and across the contact line | [10](#10-collisions-advanced) |
+| "as seen from the truck", movable wedge | displacement depends on the frame | [11](#11-frames) |
+
+</details>
 
 ---
 
@@ -68,6 +97,35 @@ where $\theta$ is the angle between force and displacement. Work is a **scalar**
 
 </details>
 
+<details><summary>🧭 <b>Use it:</b> when, when not, small example, 30-second question</summary>
+
+![1. How to use it](./assets/cards/c1-use.webp)
+
+**When do I use it?**
+
+- A force and a displacement are given, or a force acts along a known way.
+- Clue words: "work done by", "force $3\hat i+4\hat j$".
+
+**When does it fail?** $W=Fd\cos\theta$ needs a **constant** force. If it changes, use the area (Section 8).
+
+**Do not mix it up with.** "Work done by gravity" and "work done against gravity" have opposite signs.
+
+**Small example.** You carry a $10$ kg bag $5$ m along a level floor at constant speed. Work of your upward force?
+
+Force up, displacement level: $\cos90°=0$. So $W=0$.
+
+**30-second question.** A box slides $3$ m against a friction of $4$ N. Work of friction?
+
+<details><summary>Answer</summary>
+
+$-12$ J. Force and displacement are opposite.
+
+</details>
+
+</details>
+
+📖 [Lesson 1: What is work?](./00-learn.md#l1) · ✏️ [B1](./02-solved-numericals.md#b1) [B2](./02-solved-numericals.md#b2) · 🎓 [JM7](./06-iit-jee.md#jm7) [JA3](./06-iit-jee.md#ja3)
+
 ---
 
 <a id="2-work-energy-theorem"></a>
@@ -89,6 +147,35 @@ $$\boxed{W_{\text{net}} = \Delta K = \tfrac12 m v^2 - \tfrac12 m u^2}$$
 > work of **all** forces added together (or the work of the net force).
 
 </details>
+
+<details><summary>🧭 <b>Use it:</b> when, when not, small example, 30-second question</summary>
+
+![2. How to use it](./assets/cards/c2-use.webp)
+
+**When do I use it?**
+
+- You know the forces and the way, and want a **speed** (or the other way round). Time does not appear.
+- Clue words: "speed after", "stopping distance", "same kinetic energy".
+
+**When does it fail?** It must be the **net** work, of all forces together. One force alone is not enough.
+
+**Do not mix it up with.** $K=\dfrac{p^2}{2m}$. Equal $K$ does not mean equal momentum.
+
+**Small example.** A $2$ kg body at rest is pulled $5$ m with a net force of $20$ N. Find $v$.
+
+$20(5)=\tfrac12(2)v^2$, $v=10$ m/s.
+
+**30-second question.** The speed is doubled. How do $p$ and $K$ change?
+
+<details><summary>Answer</summary>
+
+$p$ doubles, $K$ becomes four times as large.
+
+</details>
+
+</details>
+
+📖 [Lesson 2: Work makes speed](./00-learn.md#l2) · ✏️ [B3](./02-solved-numericals.md#b3) [B4](./02-solved-numericals.md#b4) [B6](./02-solved-numericals.md#b6) [B7](./02-solved-numericals.md#b7) · 🎓 [JM2](./06-iit-jee.md#jm2) [JM4](./06-iit-jee.md#jm4) [JA2](./06-iit-jee.md#ja2)
 
 ---
 
@@ -115,6 +202,35 @@ $$\boxed{W_{\text{net}} = \Delta K = \tfrac12 m v^2 - \tfrac12 m u^2}$$
 
 </details>
 
+<details><summary>🧭 <b>Use it:</b> when, when not, small example, 30-second question</summary>
+
+![3. How to use it](./assets/cards/c3-use.webp)
+
+**When do I use it?**
+
+- A height or a spring is involved.
+- $mgh$ for a height, $\tfrac12kx^2$ for a spring measured from its **natural length**.
+
+**When does it fail?** $\tfrac12k(x_2-x_1)^2$ is wrong for stretching further. Use $\tfrac12k(x_2^2-x_1^2)$.
+
+**Do not mix it up with.** The zero of $U$ is your free choice. Only **differences** have a meaning.
+
+**Small example.** A spring $k=400$ N/m is compressed by $10$ cm. Energy?
+
+$\tfrac12(400)(0.1)^2=2$ J.
+
+**30-second question.** The compression is doubled. How much energy now?
+
+<details><summary>Answer</summary>
+
+Four times as much: $8$ J.
+
+</details>
+
+</details>
+
+📖 [Lesson 4: Energy that waits: potential energy](./00-learn.md#l4) · ✏️ [B5](./02-solved-numericals.md#b5) [M5](./02-solved-numericals.md#m5) · 🎓 [JM8](./06-iit-jee.md#jm8) [JA3](./06-iit-jee.md#ja3)
+
 ---
 
 <a id="4-conservative"></a>
@@ -139,6 +255,35 @@ $$W_{\text{conservative}} = -\Delta U$$
 
 </details>
 
+<details><summary>🧭 <b>Use it:</b> when, when not, small example, 30-second question</summary>
+
+![4. How to use it](./assets/cards/c4-use.webp)
+
+**When do I use it?**
+
+- The question asks whether the work depends on the path, or where the energy has gone.
+- Clue words: "heat produced", "along every path".
+
+**When does it fail?** Friction has no potential energy. What it takes does not come back.
+
+**Do not mix it up with.** A zero total work on **one** closed path proves nothing. It must be zero on every closed path.
+
+**Small example.** A block starts with $30$ J and slides $4$ m against $5$ N. What is left?
+
+Heat $=5(4)=20$ J. Left: $10$ J.
+
+**30-second question.** You lift a box by stairs or by ladder, same height. Is the work of gravity different?
+
+<details><summary>Answer</summary>
+
+No. Gravity is conservative: only the height counts.
+
+</details>
+
+</details>
+
+📖 [Lesson 5: Energy only changes its clothes](./00-learn.md#l5), [Lesson 6: Where does friction take it?](./00-learn.md#l6) · ✏️ [B15](./02-solved-numericals.md#b15) [M7](./02-solved-numericals.md#m7) [A15](./02-solved-numericals.md#a15) · 🎓 [JA4](./06-iit-jee.md#ja4) [JA7](./06-iit-jee.md#ja7)
+
 ---
 
 <a id="5-conservation"></a>
@@ -152,7 +297,7 @@ When **only conservative forces** do work, total mechanical energy $E = K + U$ i
 $$\boxed{K_1 + U_1 = K_2 + U_2}$$
 
 If non-conservative forces (friction) also act, they account for the change:
-$$\Delta(K + U) = W_{\text{non-conservative}} \ (= -\,\text{energy lost to friction})$$
+$$\Delta(K + U) = W_{\text{non-conservative}} \ (= -\thinspace \text{energy lost to friction})$$
 
 > [!TIP]
 > Energy conservation turns many two-step force problems into a one-line equation: **"initial KE + initial
@@ -160,6 +305,35 @@ $$\Delta(K + U) = W_{\text{non-conservative}} \ (= -\,\text{energy lost to frict
 > all collapse to this, provided you include every form of energy and any friction loss.
 
 </details>
+
+<details><summary>🧭 <b>Use it:</b> when, when not, small example, 30-second question</summary>
+
+![5. How to use it](./assets/cards/c5-use.webp)
+
+**When do I use it?**
+
+- Only gravity and springs do work.
+- Choose two moments: one where you know everything, one where you want something.
+
+**When does it fail?** With friction, an engine or a push, add their work: $K_1+U_1+W=K_2+U_2$.
+
+**Do not mix it up with.** At the greatest height of a **projectile** the speed is not zero. At the turning point of a pendulum it is.
+
+**Small example.** A ball is dropped from $20$ m. Speed at $15$ m height?
+
+It has fallen $5$ m: $v^2=2(10)(5)$, $v=10$ m/s.
+
+**30-second question.** Two smooth slides of different shape have the same height. On which one are you faster at the end?
+
+<details><summary>Answer</summary>
+
+Equally fast. Only the time is different.
+
+</details>
+
+</details>
+
+📖 [Lesson 5: Energy only changes its clothes](./00-learn.md#l5) · ✏️ [B11](./02-solved-numericals.md#b11) [M6](./02-solved-numericals.md#m6) [A13](./02-solved-numericals.md#a13) · 🎓 [JA4](./06-iit-jee.md#ja4) [JA7](./06-iit-jee.md#ja7)
 
 ---
 
@@ -193,6 +367,35 @@ $$v = \sqrt{\frac{2Pt}{m}}, \qquad x = \sqrt{\frac{8P}{9m}}\;t^{3/2}, \qquad v =
 
 </details>
 
+<details><summary>🧭 <b>Use it:</b> when, when not, small example, 30-second question</summary>
+
+![6. How to use it](./assets/cards/c6-use.webp)
+
+**When do I use it?**
+
+- Clue words: "per second", "constant power", "pump", "top speed".
+- $P=Fv$ for a moment, $P=\dfrac Wt$ for an average.
+
+**When does it fail?** At **constant power** the acceleration is not constant. Do not use $v=u+at$.
+
+**Do not mix it up with.** Top speed does not mean "no force". It means driving force = resistance.
+
+**Small example.** A motor lifts $50$ kg at a steady $2$ m/s. Power?
+
+$P=Fv=500(2)=1000$ W.
+
+**30-second question.** A car has constant power. When is its acceleration larger, at low or at high speed?
+
+<details><summary>Answer</summary>
+
+At low speed, because $F=\dfrac Pv$.
+
+</details>
+
+</details>
+
+📖 [Lesson 7: How quickly? Power](./00-learn.md#l7) · ✏️ [B9](./02-solved-numericals.md#b9) [B10](./02-solved-numericals.md#b10) [M1](./02-solved-numericals.md#m1) [M3](./02-solved-numericals.md#m3) [A9](./02-solved-numericals.md#a9) · 🎓 [JM3](./06-iit-jee.md#jm3) [JM5](./06-iit-jee.md#jm5) [JA2](./06-iit-jee.md#ja2)
+
 ---
 
 <a id="7-collisions"></a>
@@ -219,7 +422,7 @@ may not be.
 $$v_1 = \frac{(m_1-m_2)u_1 + 2m_2 u_2}{m_1+m_2}, \qquad v_2 = \frac{(m_2-m_1)u_2 + 2m_1 u_1}{m_1+m_2}$$
 
 **Any head-on collision** with restitution $e$:
-$$v_1 = \frac{(m_1-em_2)u_1+(1+e)m_2u_2}{m_1+m_2}, \qquad \text{KE lost} = \tfrac12\,\frac{m_1m_2}{m_1+m_2}\,(1-e^2)\,(u_1-u_2)^2$$
+$$v_1 = \frac{(m_1-em_2)u_1+(1+e)m_2u_2}{m_1+m_2}, \qquad \text{KE lost} = \tfrac12\thinspace \frac{m_1m_2}{m_1+m_2}\thinspace (1-e^2)\thinspace (u_1-u_2)^2$$
 
 For equal masses with one at rest: $v_1 = \dfrac{(1-e)u}{2}$ and $v_2 = \dfrac{(1+e)u}{2}$.
 
@@ -230,6 +433,35 @@ For equal masses with one at rest: $v_1 = \dfrac{(1-e)u}{2}$ and $v_2 = \dfrac{(
 > condition ($e$ or KE) as the second equation.
 
 </details>
+
+<details><summary>🧭 <b>Use it:</b> when, when not, small example, 30-second question</summary>
+
+![7. How to use it](./assets/cards/c7-use.webp)
+
+**When do I use it?**
+
+- Two bodies meet for a very short time.
+- Always write momentum. Second equation: elastic, $e$, or "stick together".
+
+**When does it fail?** Energy of motion is conserved **only** in elastic collisions.
+
+**Do not mix it up with.** $e$ multiplies the **speed**. The height is multiplied by $e^2$.
+
+**Small example.** $1$ kg at $4$ m/s sticks to $3$ kg at rest. Common speed?
+
+$4=4v$, $v=1$ m/s.
+
+**30-second question.** Two equal balls collide head-on and elastically, one was at rest. What happens?
+
+<details><summary>Answer</summary>
+
+They exchange their velocities.
+
+</details>
+
+</details>
+
+📖 [Lesson 10: Crash and stick together](./00-learn.md#l10), [Lesson 11: Bounce: ride with the centre of mass](./00-learn.md#l11) · ✏️ [B12](./02-solved-numericals.md#b12) [B13](./02-solved-numericals.md#b13) [B14](./02-solved-numericals.md#b14) [M8](./02-solved-numericals.md#m8) [M9](./02-solved-numericals.md#m9) [M10](./02-solved-numericals.md#m10) · 🎓 [JM9](./06-iit-jee.md#jm9) [JM10](./06-iit-jee.md#jm10) [JA4](./06-iit-jee.md#ja4)
 
 ---
 
@@ -243,9 +475,9 @@ For equal masses with one at rest: $v_1 = \dfrac{(1-e)u}{2}$ and $v_2 = \dfrac{(
 <details><summary>📝 Text version (copy / search, clickable links)</summary>
 
 For a force that varies with position, work is the **area under the force–displacement graph**:
-$$W = \int_{x_1}^{x_2} F(x)\,dx$$
+$$W = \int_{x_1}^{x_2} F(x)\thinspace dx$$
 
-This is how spring PE comes out: $W = \int_0^x (-kx')\,dx' = -\tfrac12 kx^2$ (work by the spring), so the
+This is how spring PE comes out: $W = \int_0^x (-kx')\thinspace dx' = -\tfrac12 kx^2$ (work by the spring), so the
 PE **stored** is $+\tfrac12 kx^2$.
 
 For an **inverse-square** force $F = k/x^2$ (gravity, electrostatics) the same integral gives
@@ -262,6 +494,35 @@ Equilibrium is where $F=0$, i.e. $dU/dx = 0$: a **minimum** of $U$ is stable, a 
 > (SHM sits in the bottom of a potential well, where $U \approx \tfrac12 k x^2$).
 
 </details>
+
+<details><summary>🧭 <b>Use it:</b> when, when not, small example, 30-second question</summary>
+
+![8. How to use it](./assets/cards/c8-use.webp)
+
+**When do I use it?**
+
+- The force changes along the way, or $U(x)$ is given.
+- From $F$ to work: integrate. From $U$ to force: differentiate, with a **minus**.
+
+**When does it fail?** The slope of $U$ gives the force, not the value of $U$. $U=0$ does not mean $F=0$.
+
+**Do not mix it up with.** Valley of $U$: stable. Top of a hill: unstable. In both the force is zero.
+
+**Small example.** $F=6x$ N. Work from $x=0$ to $2$ m?
+
+$\displaystyle\int_0^26x\thinspace dx=3(4)=12$ J.
+
+**30-second question.** $U=4x$ J. What is the force?
+
+<details><summary>Answer</summary>
+
+$F=-4$ N, the same everywhere, towards smaller $x$.
+
+</details>
+
+</details>
+
+📖 [Lesson 3: When the force changes: the area](./00-learn.md#l3), [Lesson 8: The energy landscape](./00-learn.md#l8) · ✏️ [B7](./02-solved-numericals.md#b7) [B8](./02-solved-numericals.md#b8) [M2](./02-solved-numericals.md#m2) [M15](./02-solved-numericals.md#m15) [A10](./02-solved-numericals.md#a10) · 🎓 [JM1](./06-iit-jee.md#jm1) [JM7](./06-iit-jee.md#jm7) [JA10](./06-iit-jee.md#ja10)
 
 ---
 
@@ -309,6 +570,35 @@ natural length. It stops for good where $kx \le \mu_s mg$.
 
 </details>
 
+<details><summary>🧭 <b>Use it:</b> when, when not, small example, 30-second question</summary>
+
+![9. How to use it](./assets/cards/c9-use.webp)
+
+**When do I use it?**
+
+- A body moves on a vertical circle, or a spring and a height act together.
+- Energy connects two points. The circle equation gives the force at **one** point.
+
+**When does it fail?** $5g\ell$ is for a string or a track. A rod can push, so it needs only $4g\ell$.
+
+**Do not mix it up with.** Maximum speed is where the **net force** is zero, not where the spring is first touched.
+
+**Small example.** A bob on a string just completes the circle, $\ell=2$ m. Speed at the bottom?
+
+$u=\sqrt{5(10)(2)}=10$ m/s.
+
+**30-second question.** How does the tension at the bottom compare with the top in a full circle?
+
+<details><summary>Answer</summary>
+
+It is larger by $6mg$.
+
+</details>
+
+</details>
+
+📖 [Lesson 9: The loop: energy and circle together](./00-learn.md#l9) · ✏️ [M6](./02-solved-numericals.md#m6) [M13](./02-solved-numericals.md#m13) [A3](./02-solved-numericals.md#a3) [A5](./02-solved-numericals.md#a5) [A14](./02-solved-numericals.md#a14) · 🎓 [JM10](./06-iit-jee.md#jm10) [JA1](./06-iit-jee.md#ja1) [JA5](./06-iit-jee.md#ja5)
+
 ---
 
 <a id="10-collisions-advanced"></a>
@@ -336,6 +626,35 @@ $\sin\theta_{max} = \dfrac{m_2}{m_1}$ (see solved problem [A11](./02-solved-nume
 
 </details>
 
+<details><summary>🧭 <b>Use it:</b> when, when not, small example, 30-second question</summary>
+
+![10. How to use it](./assets/cards/c10-use.webp)
+
+**When do I use it?**
+
+- Two bodies move and only forces **between** them act. Ride with the centre of mass.
+- Clue words: "not head-on", "maximum compression", "greatest deflection".
+
+**When does it fail?** The $90°$ rule is only for equal masses, elastic, one at rest.
+
+**Do not mix it up with.** At maximum compression the blocks are **not** at rest. They have equal velocities.
+
+**Small example.** $1$ kg at $6$ m/s meets a spring on $2$ kg at rest. Speed at maximum compression?
+
+$6=3v$, $v=2$ m/s for both.
+
+**30-second question.** Which part of the energy can be stored in the spring?
+
+<details><summary>Answer</summary>
+
+Only the part of the relative motion, $\tfrac12\mu v_{rel}^2$. The motion of the centre of mass stays.
+
+</details>
+
+</details>
+
+📖 [Lesson 11: Bounce: ride with the centre of mass](./00-learn.md#l11), [Lesson 12: Two bodies, one spring: split the energy](./00-learn.md#l12) · ✏️ [M11](./02-solved-numericals.md#m11) [M12](./02-solved-numericals.md#m12) [A2](./02-solved-numericals.md#a2) [A11](./02-solved-numericals.md#a11) · 🎓 [JA1](./06-iit-jee.md#ja1) [JA6](./06-iit-jee.md#ja6) [JA10](./06-iit-jee.md#ja10)
+
 ---
 
 <a id="11-frames"></a>
@@ -361,6 +680,35 @@ $$\text{Heat} = f_k \times (\text{distance slid relative to each other})$$
 > **negative** work on the block and an equal **positive** work on the wedge. Only the total is zero.
 
 </details>
+
+<details><summary>🧭 <b>Use it:</b> when, when not, small example, 30-second question</summary>
+
+![11. How to use it](./assets/cards/c11-use.webp)
+
+**When do I use it?**
+
+- The surface that pushes or rubs is moving itself.
+- Clue words: "on a truck", "free wedge", "on a plank".
+
+**When does it fail?** "Normal force does no work" is true only if the surface is at **rest**.
+
+**Do not mix it up with.** Heat = friction × **relative** sliding distance, not × the way over the ground.
+
+**Small example.** A box rides on a truck that speeds up, no slipping. Does friction do work, seen from the ground?
+
+Yes, positive work: force forward, displacement forward. Heat: zero, because nothing slides.
+
+**30-second question.** Can kinetic energy differ for two observers?
+
+<details><summary>Answer</summary>
+
+Yes. Speed depends on the observer, so $K$ does too.
+
+</details>
+
+</details>
+
+📖 [Lesson 1: What is work?](./00-learn.md#l1), [Lesson 13: Which tool? Force, energy or momentum](./00-learn.md#l13) · ✏️ [M14](./02-solved-numericals.md#m14) [A4](./02-solved-numericals.md#a4) [A12](./02-solved-numericals.md#a12) · 🎓 [JM7](./06-iit-jee.md#jm7) [JA3](./06-iit-jee.md#ja3) [JM9](./06-iit-jee.md#jm9)
 
 ---
 

@@ -551,7 +551,7 @@ Put the starting and final values as **limits** of the integral.
 
 **Small example.** $a=6t$, start from rest. Find $v$ at $t=2$ s.
 
-$v=\displaystyle\int_0^26t\,dt=3(2)^2=12$ m/s.
+$v=\displaystyle\int_0^26t\thinspace dt=3(2)^2=12$ m/s.
 
 **30-second question.** $v=3x$. What is $a$ at $x=2$ m?
 
