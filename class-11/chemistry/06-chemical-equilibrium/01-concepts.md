@@ -4,11 +4,13 @@
 > **Prerequisites:** [Mole Concept](../01-mole-concept/01-concepts.md) and [Thermodynamics](../05-thermodynamics/01-concepts.md) (for $\Delta G$ and $K$)
 > **JEE weightage:** High. $K_p$, $K_c$ and $\alpha$ are asked almost every year. [Ionic equilibrium](../06b-ionic-equilibrium/01-concepts.md), the second half of the chapter, is built on this one.
 
-> 🌱 **New to this chapter? Start with [Learn It Step by Step](./00-learn.md).** This page is for revision.
+> 🌱 **New to this chapter? Start with [Learn It Step by Step](./00-learn.md).** This page is the bridge from learning to solving: open **🧭 Use it** in every section.
 
 > 🖨️ **Print it in colour:** [concepts.pdf](./assets/concepts.pdf)
 
 ## 📑 Index
+
+**Stuck on a question? Start here:** [🧭 Which idea do I need?](#which-idea)
 
 1. [Dynamic equilibrium](#1-dynamic)
 2. [The equilibrium constant](#2-kc)
@@ -34,6 +36,32 @@ Related: [Solved Numericals](./02-solved-numericals.md) · [Practice Range](./03
 ## 🗺️ Concept map
 
 ![Chemical equilibrium concept map](./assets/cards/c0.webp)
+
+---
+
+<a id="which-idea"></a>
+## 🧭 Which idea do I need?
+
+![Which idea do I need?](./assets/cards/which-idea.webp)
+
+<details><summary>📝 Text version (with links)</summary>
+
+| The question says | Think of | Section |
+|---|---|---|
+| "at equilibrium", rate constants, catalyst | both rates equal | [1](#1-dynamic) |
+| "write $K_c$", amounts at equilibrium | products over reactants, with powers | [2](#2-kc) |
+| "find $K_p$ from $K_c$" | $(RT)^{\Delta n_g}$ | [3](#3-kp) |
+| the equation is reversed, halved, added | $\frac1K$, root, product | [4](#4-rules) |
+| "which way does it go" | compare $Q$ with $K$ | [5](#5-q) |
+| start amounts and $K$ given | ICE table with one $x$ | [6](#6-ice) |
+| "$25\%$ dissociated", $\alpha$ | start with $1$ mol, total $1+\alpha$ | [7](#7-alpha) |
+| volume, temperature or amount is changed | Le Chatelier, check with $Q$ | [8](#8-le-chatelier) |
+| a solid and its gas | the solid is not written | [9](#9-solids) |
+| "argon is added", constant volume or pressure | do the partial pressures change? | [10](#10-inert) |
+| $\Delta G^\circ$, two temperatures | $\Delta G^\circ=-RT\ln K$; van 't Hoff | [11](#11-gibbs) |
+| density of a mixture, two reactions in one vessel | average $M$; one value for the common gas | [12](#12-density) |
+
+</details>
 
 ---
 
@@ -68,6 +96,34 @@ $$\boxed{\text{rate forward} = \text{rate backward} \neq 0}$$
 
 </details>
 
+<details><summary>🧭 <b>Use it:</b> when, when not, small example, 30-second question</summary>
+
+![1. How to use it](./assets/cards/c1-use.webp)
+
+**When do I use it?**
+
+- "Dynamic", "rate constants", "catalyst".
+
+**When does it fail?** Equal **rates**, not equal amounts.
+
+**Do not mix it up with.** A catalyst changes the time, never the place of the equilibrium.
+
+**Small example.** $k_f=6$, $k_b=2$. $K$?
+
+$3$.
+
+**30-second question.** Do the molecules stop reacting?
+
+<details><summary>Answer</summary>
+
+No, both ways go on at equal speed.
+
+</details>
+
+</details>
+
+📖 [Lesson 1: It never stops: it only looks so](./00-learn.md#l1) · ✏️ [B8](./02-solved-numericals.md#b8) [B15](./02-solved-numericals.md#b15) · 🎓 [JA1](./06-iit-jee.md#ja1) [JA10](./06-iit-jee.md#ja10)
+
 ---
 
 <a id="2-kc"></a>
@@ -98,6 +154,34 @@ $$\boxed{K_c = \frac{[\mathrm C]^c[\mathrm D]^d}{[\mathrm A]^a[\mathrm B]^b}}$$
 
 </details>
 
+<details><summary>🧭 <b>Use it:</b> when, when not, small example, 30-second question</summary>
+
+![2. How to use it](./assets/cards/c2-use.webp)
+
+**When do I use it?**
+
+- Concentrations **at equilibrium** are given or wanted.
+
+**When does it fail?** Starting amounts must not be put into $K$.
+
+**Do not mix it up with.** Coefficients become **powers**, not factors.
+
+**Small example.** $\mathrm{A\rightleftharpoons2B}$, $[A]=2$, $[B]=4$?
+
+$K=\dfrac{16}2=8$ M.
+
+**30-second question.** What alone changes $K$?
+
+<details><summary>Answer</summary>
+
+The temperature.
+
+</details>
+
+</details>
+
+📖 [Lesson 2: One number for every mixture](./00-learn.md#l2) · ✏️ [B1](./02-solved-numericals.md#b1) [B2](./02-solved-numericals.md#b2) · 🎓 [JM4](./06-iit-jee.md#jm4) [JA1](./06-iit-jee.md#ja1)
+
 ---
 
 <a id="3-kp"></a>
@@ -125,6 +209,34 @@ $\Delta n_g$ = moles of gas on the right − moles of gas on the left.
 
 </details>
 
+<details><summary>🧭 <b>Use it:</b> when, when not, small example, 30-second question</summary>
+
+![3. How to use it](./assets/cards/c3-use.webp)
+
+**When do I use it?**
+
+- Pressures and concentrations meet.
+
+**When does it fail?** Count only **gases** in $\Delta n_g$.
+
+**Do not mix it up with.** $R$ must fit: $0.0821$ for atm, $0.0831$ for bar.
+
+**Small example.** $\Delta n_g=-1$, $RT=50$, $K_c=100$?
+
+$K_p=\dfrac{100}{50}=2$.
+
+**30-second question.** When is $K_p=K_c$?
+
+<details><summary>Answer</summary>
+
+$\Delta n_g=0$.
+
+</details>
+
+</details>
+
+📖 [Lesson 3: With pressures instead of concentrations](./00-learn.md#l3) · ✏️ [B3](./02-solved-numericals.md#b3) [B4](./02-solved-numericals.md#b4) [B11](./02-solved-numericals.md#b11) [M5](./02-solved-numericals.md#m5) [A9](./02-solved-numericals.md#a9) · 🎓 [JM3](./06-iit-jee.md#jm3) [JA5](./06-iit-jee.md#ja5)
+
 ---
 
 <a id="4-rules"></a>
@@ -150,6 +262,34 @@ $\Delta n_g$ = moles of gas on the right − moles of gas on the left.
 
 </details>
 
+<details><summary>🧭 <b>Use it:</b> when, when not, small example, 30-second question</summary>
+
+![4. How to use it](./assets/cards/c4-use.webp)
+
+**When do I use it?**
+
+- The equation is written in another way.
+
+**When does it fail?** Halving the equation does not halve $K$.
+
+**Do not mix it up with.** Add **equations**: multiply $K$. Subtract: divide.
+
+**Small example.** $K=9$. For half the equation?
+
+$3$.
+
+**30-second question.** Reverse and double?
+
+<details><summary>Answer</summary>
+
+$\dfrac1{81}$.
+
+</details>
+
+</details>
+
+📖 [Lesson 4: Rewrite the equation, and K changes](./00-learn.md#l4) · ✏️ [B5](./02-solved-numericals.md#b5) [B6](./02-solved-numericals.md#b6) [M6](./02-solved-numericals.md#m6) [A14](./02-solved-numericals.md#a14) · 🎓 [JM1](./06-iit-jee.md#jm1) [JM2](./06-iit-jee.md#jm2)
+
 ---
 
 <a id="5-q"></a>
@@ -171,6 +311,34 @@ $Q$ always moves toward $K$.
 > If one product is missing at the start, $Q = 0$ and the reaction must go forward.
 
 </details>
+
+<details><summary>🧭 <b>Use it:</b> when, when not, small example, 30-second question</summary>
+
+![5. How to use it](./assets/cards/c5-use.webp)
+
+**When do I use it?**
+
+- A mixture is given that may not be in equilibrium.
+
+**When does it fail?** Do not guess the direction from the amounts.
+
+**Do not mix it up with.** $Q\lt K$: forward. $Q\gt K$: backward.
+
+**Small example.** $K=10$, $Q=40$?
+
+Backward.
+
+**30-second question.** Only reactants in the vessel: $Q$?
+
+<details><summary>Answer</summary>
+
+Zero, so forward.
+
+</details>
+
+</details>
+
+📖 [Lesson 5: Q: which way now?](./00-learn.md#l5) · ✏️ [B7](./02-solved-numericals.md#b7) [A7](./02-solved-numericals.md#a7) [A10](./02-solved-numericals.md#a10) · 🎓 [JA6](./06-iit-jee.md#ja6)
 
 ---
 
@@ -202,6 +370,34 @@ Total moles: $4-2x$. For $K_c$ divide each by $V$. For $K_p$ use mole fraction �
 
 </details>
 
+<details><summary>🧭 <b>Use it:</b> when, when not, small example, 30-second question</summary>
+
+![6. How to use it](./assets/cards/c6-use.webp)
+
+**When do I use it?**
+
+- You know the start and $K$.
+
+**When does it fail?** $x$ may be neglected only if it is small: check afterwards.
+
+**Do not mix it up with.** Use moles for the table, concentrations for $K$.
+
+**Small example.** $\mathrm{A\rightleftharpoons B}$, $K=4$, $1$ M A?
+
+$\dfrac x{1-x}=4$, $x=0.8$.
+
+**30-second question.** When can you take the square root?
+
+<details><summary>Answer</summary>
+
+When both sides are perfect squares.
+
+</details>
+
+</details>
+
+📖 [Lesson 6: The table that solves everything](./00-learn.md#l6) · ✏️ [B9](./02-solved-numericals.md#b9) [M1](./02-solved-numericals.md#m1) [M4](./02-solved-numericals.md#m4) [M11](./02-solved-numericals.md#m11) [M14](./02-solved-numericals.md#m14) [A1](./02-solved-numericals.md#a1) [A2](./02-solved-numericals.md#a2) · 🎓 [JM6](./06-iit-jee.md#jm6) [JM7](./06-iit-jee.md#jm7) [JM8](./06-iit-jee.md#jm8)
+
 ---
 
 <a id="7-alpha"></a>
@@ -228,6 +424,34 @@ $\alpha$ = the fraction of the molecules that is broken.
 > When the pressure changes, $\alpha$ changes and $K_p$ does **not**.
 
 </details>
+
+<details><summary>🧭 <b>Use it:</b> when, when not, small example, 30-second question</summary>
+
+![7. How to use it](./assets/cards/c7-use.webp)
+
+**When do I use it?**
+
+- "Degree of dissociation", "% breaks up".
+
+**When does it fail?** $K_p=\dfrac{\alpha^2P}{1-\alpha^2}$ only for A ⇌ B + C.
+
+**Do not mix it up with.** A ⇌ 2B has $4\alpha^2$ instead.
+
+**Small example.** $2$ mol A, $\alpha=0.3$, A ⇌ B + C. Total?
+
+$2(1.3)=2.6$ mol.
+
+**30-second question.** Lower pressure: $\alpha$?
+
+<details><summary>Answer</summary>
+
+Larger, if moles of gas grow.
+
+</details>
+
+</details>
+
+📖 [Lesson 7: Which part breaks up?](./00-learn.md#l7) · ✏️ [B10](./02-solved-numericals.md#b10) [M2](./02-solved-numericals.md#m2) [M3](./02-solved-numericals.md#m3) [A15](./02-solved-numericals.md#a15) · 🎓 [JA5](./06-iit-jee.md#ja5)
 
 ---
 
@@ -264,6 +488,34 @@ $700$ K is a compromise: at low temperature the yield is high, but the reaction 
 
 </details>
 
+<details><summary>🧭 <b>Use it:</b> when, when not, small example, 30-second question</summary>
+
+![8. How to use it](./assets/cards/c8-use.webp)
+
+**When do I use it?**
+
+- "What happens if".
+
+**When does it fail?** The change is made smaller, not undone.
+
+**Do not mix it up with.** Concentration and pressure shift the **position**. Only temperature changes $K$.
+
+**Small example.** $\mathrm{2SO_2+O_2\rightleftharpoons2SO_3}$, more pressure?
+
+Forward: $3\to2$.
+
+**30-second question.** Endothermic, heated: $K$?
+
+<details><summary>Answer</summary>
+
+Grows.
+
+</details>
+
+</details>
+
+📖 [Lesson 8: Push it, and it gives way](./00-learn.md#l8), [Lesson 9: Heat, and the helper that does not shift](./00-learn.md#l9) · ✏️ [B13](./02-solved-numericals.md#b13) [B14](./02-solved-numericals.md#b14) [A8](./02-solved-numericals.md#a8) · 🎓 [JM9](./06-iit-jee.md#jm9) [JM10](./06-iit-jee.md#jm10) [JA7](./06-iit-jee.md#ja7)
+
 ---
 
 <a id="9-solids"></a>
@@ -296,6 +548,34 @@ At a given temperature the pressure is **fixed**, as long as some of each solid 
 
 </details>
 
+<details><summary>🧭 <b>Use it:</b> when, when not, small example, 30-second question</summary>
+
+![9. How to use it](./assets/cards/c9-use.webp)
+
+**When do I use it?**
+
+- "(s)" or a pure liquid in the equation.
+
+**When does it fail?** Some solid must still be there.
+
+**Do not mix it up with.** More solid changes nothing. More of the **gas** does.
+
+**Small example.** $\mathrm{A(s)\rightleftharpoons2B(g)}$, $p=3$ atm?
+
+$K_p=9\ \mathrm{atm^2}$.
+
+**30-second question.** $\mathrm{Ag_2O(s)\rightleftharpoons2Ag(s)+\frac12O_2(g)}$: $K_p$?
+
+<details><summary>Answer</summary>
+
+$\sqrt{p(\mathrm{O_2})}$.
+
+</details>
+
+</details>
+
+📖 [Lesson 10: Solids stay out](./00-learn.md#l10) · ✏️ [B12](./02-solved-numericals.md#b12) [M9](./02-solved-numericals.md#m9) [M10](./02-solved-numericals.md#m10) [M15](./02-solved-numericals.md#m15) [A4](./02-solved-numericals.md#a4) [A6](./02-solved-numericals.md#a6) · 🎓 [JM8](./06-iit-jee.md#jm8) [JM10](./06-iit-jee.md#jm10) [JA2](./06-iit-jee.md#ja2)
+
 ---
 
 <a id="10-inert"></a>
@@ -323,6 +603,34 @@ Ask one question: **do the partial pressures of the reacting gases change?**
 
 </details>
 
+<details><summary>🧭 <b>Use it:</b> when, when not, small example, 30-second question</summary>
+
+![10. How to use it](./assets/cards/c10-use.webp)
+
+**When do I use it?**
+
+- A gas that does not react is added.
+
+**When does it fail?** The higher total pressure alone does nothing.
+
+**Do not mix it up with.** **Constant volume:** no shift. **Constant pressure:** like a larger volume.
+
+**Small example.** Helium at constant $P$, $\mathrm{N_2O_4\rightleftharpoons2NO_2}$?
+
+Forward.
+
+**30-second question.** And for $\mathrm{H_2+I_2\rightleftharpoons2HI}$?
+
+<details><summary>Answer</summary>
+
+No shift in both cases.
+
+</details>
+
+</details>
+
+📖 [Lesson 11: Argon: does a stranger matter?](./00-learn.md#l11) · ✏️ [M8](./02-solved-numericals.md#m8) [A8](./02-solved-numericals.md#a8)
+
 ---
 
 <a id="11-gibbs"></a>
@@ -349,6 +657,34 @@ $$\ln\frac{K_2}{K_1} = \frac{\Delta H^\circ}R\left(\frac1{T_1}-\frac1{T_2}\right
 
 </details>
 
+<details><summary>🧭 <b>Use it:</b> when, when not, small example, 30-second question</summary>
+
+![11. How to use it](./assets/cards/c11-use.webp)
+
+**When do I use it?**
+
+- Energy or two temperatures appear with $K$.
+
+**When does it fail?** A large $K$ does not mean a fast reaction.
+
+**Do not mix it up with.** Slope of $\ln K$ against $\dfrac1T$: $-\dfrac{\Delta H^\circ}R$.
+
+**Small example.** $\Delta G^\circ=0$?
+
+$K=1$.
+
+**30-second question.** Exothermic: does $K$ grow on heating?
+
+<details><summary>Answer</summary>
+
+No, it falls.
+
+</details>
+
+</details>
+
+📖 [Lesson 12: K, energy and temperature](./00-learn.md#l12) · ✏️ [M12](./02-solved-numericals.md#m12) [M13](./02-solved-numericals.md#m13) [A7](./02-solved-numericals.md#a7) [A13](./02-solved-numericals.md#a13) · 🎓 [JM5](./06-iit-jee.md#jm5) [JA4](./06-iit-jee.md#ja4) [JA6](./06-iit-jee.md#ja6)
+
 ---
 
 <a id="12-density"></a>
@@ -374,6 +710,34 @@ $$p_C = p_A+p_B = \sqrt{K_1+K_2} \qquad P_{total} = 2\sqrt{K_1+K_2}$$
 > Count atoms or charges to check the table. In [A5](./02-solved-numericals.md#a5--two-steps-one-oxygen) the nitrogen must add up at the end.
 
 </details>
+
+<details><summary>🧭 <b>Use it:</b> when, when not, small example, 30-second question</summary>
+
+![12. How to use it](./assets/cards/c12-use.webp)
+
+**When do I use it?**
+
+- "Vapour density", "density of the mixture", two solids, two steps.
+
+**When does it fail?** $M=2\times$ vapour density: use the same kind of quantity on both sides.
+
+**Do not mix it up with.** One gas has **one** pressure, even if two reactions make it.
+
+**Small example.** $M=100$ alone, mixture $80$ (A ⇌ B + C)?
+
+$1+\alpha=1.25$, $\alpha=0.25$.
+
+**30-second question.** Does the total mass change?
+
+<details><summary>Answer</summary>
+
+No, only the number of moles.
+
+</details>
+
+</details>
+
+📖 [Lesson 13: Weighing the gas, and two balances at once](./00-learn.md#l13) · ✏️ [M7](./02-solved-numericals.md#m7) [A3](./02-solved-numericals.md#a3) [A5](./02-solved-numericals.md#a5) [A11](./02-solved-numericals.md#a11)
 
 ---
 

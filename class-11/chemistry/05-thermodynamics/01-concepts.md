@@ -4,11 +4,13 @@
 > **Prerequisites:** [Mole Concept](../01-mole-concept/01-concepts.md); gas laws and $C_V$, $C_P$ from [Kinetic Theory](../../physics/11-Kinetic-Theory-of-Gases/01-concepts.md)
 > **JEE weightage:** Very high. Work, enthalpy cycles and $\Delta G$ are asked every year. Equilibrium and Electrochemistry build on this chapter.
 
-> 🌱 **New to this chapter? Start with [Learn It Step by Step](./00-learn.md).** This page is for revision.
+> 🌱 **New to this chapter? Start with [Learn It Step by Step](./00-learn.md).** This page is the bridge from learning to solving: open **🧭 Use it** in every section.
 
 > 🖨️ **Print it in colour:** [concepts.pdf](./assets/concepts.pdf)
 
 ## 📑 Index
+
+**Stuck on a question? Start here:** [🧭 Which idea do I need?](#which-idea)
 
 1. [System and state functions](#1-system)
 2. [The first law and its signs](#2-first-law)
@@ -34,6 +36,32 @@ Related: [Solved Numericals](./02-solved-numericals.md) · [Practice Range](./03
 ## 🗺️ Concept map
 
 ![Thermodynamics concept map](./assets/cards/c0.webp)
+
+---
+
+<a id="which-idea"></a>
+## 🧭 Which idea do I need?
+
+![Which idea do I need?](./assets/cards/which-idea.webp)
+
+<details><summary>📝 Text version (with links)</summary>
+
+| The question says | Think of | Section |
+|---|---|---|
+| "state function", "intensive" | does it depend on the way? on the size? | [1](#1-system) |
+| "absorbs", "does work" | $\Delta U=q+w$, signs from the system | [2](#2-first-law) |
+| "expands from ... to ..." | $-P_{ext}\Delta V$, or $-nRT\ln\frac{V_2}{V_1}$ if slow | [3](#3-work) |
+| $\Delta H$ and $\Delta U$, warming, mixing | $\Delta n_gRT$; $nC\Delta T$ | [4](#4-enthalpy) |
+| enthalpies of other reactions are given | Hess: add, turn, multiply | [5](#5-hess) |
+| bond enthalpies | broken − formed | [6](#6-bond) |
+| "more disorder", sign of $\Delta S$ | count moles of gas | [7](#7-entropy) |
+| "spontaneous", "above which temperature" | $\Delta G=\Delta H-T\Delta S$ | [8](#8-gibbs) |
+| "insulated", "adiabatic", closed loop | $q=0$; or $\Delta U=0$ | [9](#9-adiabatic) |
+| $\Delta G^\circ$ and $K$ | $\Delta G^\circ=-RT\ln K$ | [10](#10-dg-k) |
+| lattice, solution, benzene | round trip with one unknown | [11](#11-cycles) |
+| "find $\Delta S$", entropy of the universe | reversible detour; surroundings separately | [12](#12-entropy-calc) |
+
+</details>
 
 ---
 
@@ -63,6 +91,34 @@ The **system** is what we study. Everything else is the **surroundings**.
 
 </details>
 
+<details><summary>🧭 <b>Use it:</b> when, when not, small example, 30-second question</summary>
+
+![1. How to use it](./assets/cards/c1-use.webp)
+
+**When do I use it?**
+
+- "Which is a state function", "intensive or extensive".
+
+**When does it fail?** $q$ and $w$ alone are not state functions, but their sum is.
+
+**Do not mix it up with.** **State:** how it is. **Path:** how it came there.
+
+**Small example.** Up a hill by two roads: what is equal?
+
+The height, not the length of the way.
+
+**30-second question.** $\Delta H$ for a full cycle?
+
+<details><summary>Answer</summary>
+
+Zero.
+
+</details>
+
+</details>
+
+📖 [Lesson 1: The account, seen from the system](./00-learn.md#l1) · ✏️ [B4](./02-solved-numericals.md#b4) [B5](./02-solved-numericals.md#b5) [A2](./02-solved-numericals.md#a2) · 🎓 [JM2](./06-iit-jee.md#jm2)
+
 ---
 
 <a id="2-first-law"></a>
@@ -91,6 +147,34 @@ $$\boxed{\Delta U = q+w}$$
 > Everything is seen from the **system**. What it receives is $+$, what it gives away is $-$.
 
 </details>
+
+<details><summary>🧭 <b>Use it:</b> when, when not, small example, 30-second question</summary>
+
+![2. How to use it](./assets/cards/c2-use.webp)
+
+**When do I use it?**
+
+- Heat and work are given in words.
+
+**When does it fail?** Physics often writes $w$ with the other sign. Here work done **by** the gas is negative.
+
+**Do not mix it up with.** Into the system: $+$. Out of it: $-$.
+
+**Small example.** Gives $50$ J of heat, $80$ J of work is done on it. $\Delta U$?
+
+$-50+80=+30$ J.
+
+**30-second question.** Cycle: $\Delta U=0$. $q$?
+
+<details><summary>Answer</summary>
+
+$-w$.
+
+</details>
+
+</details>
+
+📖 [Lesson 1: The account, seen from the system](./00-learn.md#l1) · ✏️ [B1](./02-solved-numericals.md#b1) [B3](./02-solved-numericals.md#b3) · 🎓 [JM2](./06-iit-jee.md#jm2)
 
 ---
 
@@ -126,6 +210,34 @@ $$\text{Units:}\quad 1\ \text{L atm} = 101.3\ \text{J} \qquad 1\ \text{L bar} = 
 
 </details>
 
+<details><summary>🧭 <b>Use it:</b> when, when not, small example, 30-second question</summary>
+
+![3. How to use it](./assets/cards/c3-use.webp)
+
+**When do I use it?**
+
+- A gas changes its volume.
+
+**When does it fail?** $nRT\ln\dfrac{V_2}{V_1}$ only if **slow** (reversible) **and** $T$ constant.
+
+**Do not mix it up with.** $P_{ext}$ is the pressure outside, not that of the gas.
+
+**Small example.** $1$ L → $3$ L against $2$ atm?
+
+$w=-4$ L atm.
+
+**30-second question.** Into vacuum?
+
+<details><summary>Answer</summary>
+
+Zero.
+
+</details>
+
+</details>
+
+📖 [Lesson 2: Work: pushing the air away](./00-learn.md#l2), [Lesson 3: In one step or in many](./00-learn.md#l3) · ✏️ [B2](./02-solved-numericals.md#b2) [B3](./02-solved-numericals.md#b3) [M1](./02-solved-numericals.md#m1) [M2](./02-solved-numericals.md#m2) [A1](./02-solved-numericals.md#a1) [A15](./02-solved-numericals.md#a15) · 🎓 [JM1](./06-iit-jee.md#jm1) [JA1](./06-iit-jee.md#ja1) [JA5](./06-iit-jee.md#ja5)
+
 ---
 
 <a id="4-enthalpy"></a>
@@ -159,6 +271,34 @@ $$q_{reaction} = -C_{cal}\thinspace \Delta T$$
 
 </details>
 
+<details><summary>🧭 <b>Use it:</b> when, when not, small example, 30-second question</summary>
+
+![4. How to use it](./assets/cards/c4-use.webp)
+
+**When do I use it?**
+
+- "Constant pressure", "calorimeter", "warms from ... to".
+
+**When does it fail?** In a closed steel vessel the heat is $\Delta U$, not $\Delta H$.
+
+**Do not mix it up with.** $\Delta H=\Delta U+\Delta n_gRT$: count only **gases**.
+
+**Small example.** $\mathrm{2SO_2+O_2\to2SO_3}$ (gases). $\Delta n_g$?
+
+$2-3=-1$.
+
+**30-second question.** $\Delta n_g=0$. Then?
+
+<details><summary>Answer</summary>
+
+$\Delta H=\Delta U$.
+
+</details>
+
+</details>
+
+📖 [Lesson 4: Enthalpy: heat at open air](./00-learn.md#l4), [Lesson 5: Measuring heat](./00-learn.md#l5) · ✏️ [B6](./02-solved-numericals.md#b6) [B7](./02-solved-numericals.md#b7) [M3](./02-solved-numericals.md#m3) [M4](./02-solved-numericals.md#m4) [M8](./02-solved-numericals.md#m8) [M12](./02-solved-numericals.md#m12) [M13](./02-solved-numericals.md#m13) [A10](./02-solved-numericals.md#a10) · 🎓 [JM7](./06-iit-jee.md#jm7) [JA2](./06-iit-jee.md#ja2) [JM4](./06-iit-jee.md#jm4)
+
 ---
 
 <a id="5-hess"></a>
@@ -188,6 +328,34 @@ $$\Delta_rH^\circ = \sum\Delta_cH^\circ(\text{reactants})-\sum\Delta_cH^\circ(\t
 > Look at the state: $\mathrm{H_2O(l)}$ $-285.8$, $\mathrm{H_2O(g)}$ $-241.8$ kJ/mol. The difference, $44$ kJ, is the vaporisation at $298$ K.
 
 </details>
+
+<details><summary>🧭 <b>Use it:</b> when, when not, small example, 30-second question</summary>
+
+![5. How to use it](./assets/cards/c5-use.webp)
+
+**When do I use it?**
+
+- Several reactions with $\Delta H$, or a table of $\Delta_fH^\circ$.
+
+**When does it fail?** $\Delta_fH^\circ=0$ only for elements in their normal form.
+
+**Do not mix it up with.** **Formation:** products − reactants. **Combustion:** reactants − products.
+
+**Small example.** $\mathrm{A\to B}$: $+10$, $\mathrm{C\to B}$: $+4$. $\mathrm{A\to C}$?
+
+$10-4=+6$ kJ.
+
+**30-second question.** You reverse an equation. What happens to $\Delta H$?
+
+<details><summary>Answer</summary>
+
+The sign changes.
+
+</details>
+
+</details>
+
+📖 [Lesson 6: Hess: the way does not matter](./00-learn.md#l6) · ✏️ [B8](./02-solved-numericals.md#b8) [B9](./02-solved-numericals.md#b9) [B10](./02-solved-numericals.md#b10) [M5](./02-solved-numericals.md#m5) [M6](./02-solved-numericals.md#m6) [M15](./02-solved-numericals.md#m15) · 🎓 [JM3](./06-iit-jee.md#jm3) [JM8](./06-iit-jee.md#jm8) [JA4](./06-iit-jee.md#ja4)
 
 ---
 
@@ -222,6 +390,34 @@ $$\Delta_{sub}H = \Delta_{fus}H+\Delta_{vap}H$$
 
 </details>
 
+<details><summary>🧭 <b>Use it:</b> when, when not, small example, 30-second question</summary>
+
+![6. How to use it](./assets/cards/c6-use.webp)
+
+**When do I use it?**
+
+- "Bond enthalpy", "neutralisation", "atomisation".
+
+**When does it fail?** Bond enthalpies are for **gases** and are mean values.
+
+**Do not mix it up with.** Breaking costs $(+)$, forming pays $(-)$.
+
+**Small example.** Broken $700$, formed $900$?
+
+$\Delta H=-200$ kJ.
+
+**30-second question.** Is energy stored in bonds set free by breaking them?
+
+<details><summary>Answer</summary>
+
+No, breaking always costs.
+
+</details>
+
+</details>
+
+📖 [Lesson 7: Bonds: breaking costs, forming pays](./00-learn.md#l7) · ✏️ [B11](./02-solved-numericals.md#b11) [B12](./02-solved-numericals.md#b12) [M7](./02-solved-numericals.md#m7) [M14](./02-solved-numericals.md#m14) · 🎓 [JM9](./06-iit-jee.md#jm9)
+
 ---
 
 <a id="7-entropy"></a>
@@ -250,6 +446,34 @@ $$\Delta S_{total} = \Delta S_{sys}+\Delta S_{surr}>0 \qquad \Delta S_{surr} = -
 > For a change of state at its equilibrium temperature: $\Delta S = \dfrac{\Delta H}T$. Many liquids have $\Delta_{vap}S$ near $88$ J/(K mol). Water has $109$, because of its hydrogen bonds.
 
 </details>
+
+<details><summary>🧭 <b>Use it:</b> when, when not, small example, 30-second question</summary>
+
+![7. How to use it](./assets/cards/c7-use.webp)
+
+**When do I use it?**
+
+- The sign of $\Delta S$, or melting and boiling at the right temperature.
+
+**When does it fail?** $\dfrac{\Delta H}T$ only in equilibrium.
+
+**Do not mix it up with.** Entropy of the **system** may fall. That of the universe never falls.
+
+**Small example.** $\mathrm{NH_4Cl(s)\to NH_3(g)+HCl(g)}$: sign?
+
+$+$: two moles of gas.
+
+**30-second question.** Freezing: sign for the water?
+
+<details><summary>Answer</summary>
+
+$-$.
+
+</details>
+
+</details>
+
+📖 [Lesson 9: Entropy: how many ways](./00-learn.md#l9) · ✏️ [B13](./02-solved-numericals.md#b13) [B15](./02-solved-numericals.md#b15) · 🎓 [JA3](./06-iit-jee.md#ja3) [JA7](./06-iit-jee.md#ja7)
 
 ---
 
@@ -284,6 +508,34 @@ From tables: $\Delta_rG^\circ = \sum\Delta_fG^\circ(\text{products})-\sum\Delta_
 
 </details>
 
+<details><summary>🧭 <b>Use it:</b> when, when not, small example, 30-second question</summary>
+
+![8. How to use it](./assets/cards/c8-use.webp)
+
+**When do I use it?**
+
+- "By itself", "spontaneous", "above which temperature".
+
+**When does it fail?** Spontaneous does not mean fast.
+
+**Do not mix it up with.** $\Delta H$ in kJ, $\Delta S$ in J: change one of them.
+
+**Small example.** $\Delta H=+30$ kJ, $\Delta S=+100$ J/K. Turning point?
+
+$300$ K.
+
+**30-second question.** $\Delta H\lt 0$, $\Delta S\gt 0$: when spontaneous?
+
+<details><summary>Answer</summary>
+
+Always.
+
+</details>
+
+</details>
+
+📖 [Lesson 10: Gibbs: one number decides](./00-learn.md#l10) · ✏️ [B14](./02-solved-numericals.md#b14) [M9](./02-solved-numericals.md#m9) [M10](./02-solved-numericals.md#m10) · 🎓 [JM5](./06-iit-jee.md#jm5) [JM6](./06-iit-jee.md#jm6) [JA3](./06-iit-jee.md#ja3)
+
 ---
 
 <a id="9-adiabatic"></a>
@@ -314,6 +566,34 @@ $$\boxed{w = \Delta U = nC_V(T_2-T_1) = \frac{P_2V_2-P_1V_1}{\gamma-1}}$$
 
 </details>
 
+<details><summary>🧭 <b>Use it:</b> when, when not, small example, 30-second question</summary>
+
+![9. How to use it](./assets/cards/c9-use.webp)
+
+**When do I use it?**
+
+- "Insulated", "adiabatic", "rectangle on a $P$–$V$ diagram".
+
+**When does it fail?** $PV^\gamma$ is constant only in a **slow** adiabatic change.
+
+**Do not mix it up with.** Fast: use only $nC_V\Delta T=-P_{ext}\Delta V$.
+
+**Small example.** Monatomic gas, slow, volume $\times8$: $T$?
+
+A quarter.
+
+**30-second question.** Gas does work without heat. Temperature?
+
+<details><summary>Answer</summary>
+
+It falls.
+
+</details>
+
+</details>
+
+📖 [Lesson 12: Without heat: slow and sudden](./00-learn.md#l12) · ✏️ [A2](./02-solved-numericals.md#a2) [A3](./02-solved-numericals.md#a3) [A4](./02-solved-numericals.md#a4) [A9](./02-solved-numericals.md#a9) · 🎓 [JM10](./06-iit-jee.md#jm10) [JA5](./06-iit-jee.md#ja5) [JA6](./06-iit-jee.md#ja6)
+
 ---
 
 <a id="10-dg-k"></a>
@@ -343,6 +623,34 @@ $$\ln\frac{K_2}{K_1} = \frac{\Delta H^\circ}{R}\left(\frac1{T_1}-\frac1{T_2}\rig
 > $\Delta G^\circ>0$ does not mean that nothing happens. Some product always forms, until $Q = K$.
 
 </details>
+
+<details><summary>🧭 <b>Use it:</b> when, when not, small example, 30-second question</summary>
+
+![10. How to use it](./assets/cards/c10-use.webp)
+
+**When do I use it?**
+
+- $K$ and $\Delta G^\circ$ in one question.
+
+**When does it fail?** $\Delta G^\circ\gt 0$ does not mean "no reaction". It means $K\lt 1$.
+
+**Do not mix it up with.** $\Delta G=0$: equilibrium. $\Delta G^\circ=0$: $K=1$.
+
+**Small example.** $\Delta G^\circ=-11.42$ kJ at $298$ K?
+
+$\log K=2$, $K=100$.
+
+**30-second question.** At equilibrium: $\Delta G$?
+
+<details><summary>Answer</summary>
+
+Zero.
+
+</details>
+
+</details>
+
+📖 [Lesson 11: The valley: how far does it go?](./00-learn.md#l11) · ✏️ [M11](./02-solved-numericals.md#m11) [A11](./02-solved-numericals.md#a11) · 🎓 [JA8](./06-iit-jee.md#ja8) [JA9](./06-iit-jee.md#ja9)
 
 ---
 
@@ -375,6 +683,34 @@ $$\Delta H_2 = \Delta H_1+\Delta C_P(T_2-T_1)$$
 
 </details>
 
+<details><summary>🧭 <b>Use it:</b> when, when not, small example, 30-second question</summary>
+
+![11. How to use it](./assets/cards/c11-use.webp)
+
+**When do I use it?**
+
+- A value cannot be measured directly.
+
+**When does it fail?** Take half of the bond enthalpy for **one** Cl atom.
+
+**Do not mix it up with.** Write both ways, set them equal.
+
+**Small example.** Lattice $+780$, hydration $-776$. Solution?
+
+$+4$ kJ/mol.
+
+**30-second question.** Benzene gives less heat than expected. Is it more stable?
+
+<details><summary>Answer</summary>
+
+Yes, it lies lower.
+
+</details>
+
+</details>
+
+📖 [Lesson 8: Round trips: crystals, solutions, resonance](./00-learn.md#l8) · ✏️ [A5](./02-solved-numericals.md#a5) [A6](./02-solved-numericals.md#a6) [A14](./02-solved-numericals.md#a14)
+
 ---
 
 <a id="12-entropy-calc"></a>
@@ -406,6 +742,34 @@ $$\Delta H_2 = \Delta H_1+\Delta C_P(T_2-T_1)$$
 > Isentropic ($\Delta S = 0$) is only the **reversible** adiabatic change. A fast adiabatic expansion has $q = 0$, but $\Delta S>0$.
 
 </details>
+
+<details><summary>🧭 <b>Use it:</b> when, when not, small example, 30-second question</summary>
+
+![12. How to use it](./assets/cards/c12-use.webp)
+
+**When do I use it?**
+
+- $\Delta S$ has to be calculated, or "of the universe".
+
+**When does it fail?** $q$ in $\dfrac qT$ must be the **reversible** heat for the system.
+
+**Do not mix it up with.** Surroundings: always the **real** heat, with opposite sign.
+
+**Small example.** $1$ mol gas, volume $\times2$, $T$ constant?
+
+$R\ln2=5.76$ J/K.
+
+**30-second question.** Reversible: $\Delta S$ of the universe?
+
+<details><summary>Answer</summary>
+
+Zero.
+
+</details>
+
+</details>
+
+📖 [Lesson 13: Calculating entropy: find a slow detour](./00-learn.md#l13) · ✏️ [A7](./02-solved-numericals.md#a7) [A8](./02-solved-numericals.md#a8) [A13](./02-solved-numericals.md#a13) · 🎓 [JA10](./06-iit-jee.md#ja10)
 
 ---
 

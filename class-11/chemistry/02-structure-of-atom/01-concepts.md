@@ -4,11 +4,13 @@
 > **Prerequisites:** [Mole Concept](../01-mole-concept/01-concepts.md), powers of ten
 > **JEE weightage:** Very high. Bohr's model, photoelectric effect, quantum numbers and configurations are asked every year.
 
-> 🌱 **New to this chapter? Start with [Learn It Step by Step](./00-learn.md).** This page is for revision.
+> 🌱 **New to this chapter? Start with [Learn It Step by Step](./00-learn.md).** This page is the bridge from learning to solving: open **🧭 Use it** in every section.
 
 > 🖨️ **Print it in colour:** [concepts.pdf](./assets/concepts.pdf)
 
 ## 📑 Index
+
+**Stuck on a question? Start here:** [🧭 Which idea do I need?](#which-idea)
 
 1. [Inside the atom: the discoveries](#1-discoveries)
 2. [Light and photons](#2-light)
@@ -34,6 +36,32 @@ Related: [Solved Numericals](./02-solved-numericals.md) · [Practice Range](./03
 ## 🗺️ Concept map
 
 ![Structure of Atom concept map](./assets/cards/c0.webp)
+
+---
+
+<a id="which-idea"></a>
+## 🧭 Which idea do I need?
+
+![Which idea do I need?](./assets/cards/which-idea.webp)
+
+<details><summary>📝 Text version (with links)</summary>
+
+| The question says | Think of | Section |
+|---|---|---|
+| "how many protons, neutrons, electrons", ions | $Z$, $A-Z$, charge | [1](#1-discoveries) |
+| wavelength or frequency of light, energy of a photon | $E=\frac{1240}{\lambda}$ eV ($\lambda$ in nm) | [2](#2-light) |
+| one electron, "orbit", "energy of the level" | Bohr: $-13.6\frac{Z^2}{n^2}$ | [3](#3-bohr) |
+| "series", "line", "jump" | difference of two levels | [4](#4-spectrum) |
+| "wavelength of an electron", "uncertainty" | $\lambda=\frac hp$; $\Delta x\thinspace \Delta p\ge\frac h{4\pi}$ | [5](#5-waves) |
+| $(n,l,m_l,m_s)$, "how many electrons can have" | rules, then count orbitals | [6](#6-quantum-numbers) |
+| "nodes", shape of an orbital | angular $l$, radial $n-l-1$ | [7](#7-shapes) |
+| configuration of an atom or ion | $(n+l)$ rule; ions lose $4s$ first | [8](#8-filling) |
+| "work function", "stopping potential", "threshold" | $h\nu=W_0+K$ | [9](#9-photoelectric) |
+| $K$ and $U$ in an orbit, another mass, unknown ion | scaling with $Z$, $n$, $m$ | [10](#10-bohr-advanced) |
+| $\psi$ or $r^2\psi^2$ is given | node: $\psi=0$; most likely: derivative zero | [11](#11-graphs) |
+| "unpaired electrons", "magnetic moment", Cr, Cu | $\sqrt{n(n+2)}$, exchange | [12](#12-exchange) |
+
+</details>
 
 ---
 
@@ -68,6 +96,34 @@ Thomson measured $\dfrac em$ of the electron. Millikan's oil drops gave its char
 
 </details>
 
+<details><summary>🧭 <b>Use it:</b> when, when not, small example, 30-second question</summary>
+
+![1. How to use it](./assets/cards/c1-use.webp)
+
+**When do I use it?**
+
+- Particles of an atom or an ion are counted.
+
+**When does it fail?** The mass number is not the atomic mass from the periodic table.
+
+**Do not mix it up with.** Positive ion: electrons are **missing**. Negative ion: **extra** electrons.
+
+**Small example.** $\mathrm{^{19}_{9}F^-}$: count.
+
+$9$ protons, $10$ neutrons, $10$ electrons.
+
+**30-second question.** Two atoms, same $Z$, different $A$. What are they?
+
+<details><summary>Answer</summary>
+
+Isotopes.
+
+</details>
+
+</details>
+
+📖 [Lesson 1: The atom is nearly empty](./00-learn.md#l1) · ✏️ [B1](./02-solved-numericals.md#b1) [M14](./02-solved-numericals.md#m14)
+
 ---
 
 <a id="2-light"></a>
@@ -101,6 +157,34 @@ $$h\nu = W_0+K_{max} \qquad W_0 = h\nu_0$$
 
 </details>
 
+<details><summary>🧭 <b>Use it:</b> when, when not, small example, 30-second question</summary>
+
+![2. How to use it](./assets/cards/c2-use.webp)
+
+**When do I use it?**
+
+- Light is given by wavelength, frequency or energy.
+
+**When does it fail?** $1240$ works only with nm and eV.
+
+**Do not mix it up with.** Long wavelength means **small** energy.
+
+**Small example.** $310$ nm. Energy of a photon?
+
+$\dfrac{1240}{310}=4$ eV.
+
+**30-second question.** Red or blue: whose photons have more energy?
+
+<details><summary>Answer</summary>
+
+Blue.
+
+</details>
+
+</details>
+
+📖 [Lesson 2: Light comes in portions](./00-learn.md#l2) · ✏️ [B2](./02-solved-numericals.md#b2) [B3](./02-solved-numericals.md#b3) [M12](./02-solved-numericals.md#m12) [A12](./02-solved-numericals.md#a12)
+
 ---
 
 <a id="3-bohr"></a>
@@ -129,6 +213,34 @@ $$\boxed{E_n = -13.6\frac{Z^2}{n^2}\ \text{eV} \qquad r_n = 0.529\frac{n^2}{Z}\ 
 > Bohr's model also cannot explain the fine splitting of lines, the effect of a magnetic field (Zeeman) or of an electric field (Stark), nor why atoms form bonds.
 
 </details>
+
+<details><summary>🧭 <b>Use it:</b> when, when not, small example, 30-second question</summary>
+
+![3. How to use it](./assets/cards/c3-use.webp)
+
+**When do I use it?**
+
+- Exactly **one** electron: H, $\mathrm{He^+}$, $\mathrm{Li^{2+}}$.
+
+**When does it fail?** Not for He or other atoms with several electrons.
+
+**Do not mix it up with.** Energy $\propto\dfrac{Z^2}{n^2}$, radius $\propto\dfrac{n^2}Z$, speed $\propto\dfrac Zn$.
+
+**Small example.** $\mathrm{He^+}$, $n=2$. Energy?
+
+$-13.6\cdot\dfrac44=-13.6$ eV.
+
+**30-second question.** Why is the energy negative?
+
+<details><summary>Answer</summary>
+
+The electron is bound. You must pay to set it free.
+
+</details>
+
+</details>
+
+📖 [Lesson 4: A ladder of energies](./00-learn.md#l4) · ✏️ [B4](./02-solved-numericals.md#b4) [B5](./02-solved-numericals.md#b5) [B6](./02-solved-numericals.md#b6) [M11](./02-solved-numericals.md#m11) · 🎓 [JM1](./06-iit-jee.md#jm1) [JM4](./06-iit-jee.md#jm4) [JM5](./06-iit-jee.md#jm5)
 
 ---
 
@@ -162,6 +274,34 @@ $$\boxed{\frac1\lambda = RZ^2\left(\frac1{n_1^2}-\frac1{n_2^2}\right) \qquad R =
 
 </details>
 
+<details><summary>🧭 <b>Use it:</b> when, when not, small example, 30-second question</summary>
+
+![4. How to use it](./assets/cards/c4-use.webp)
+
+**When do I use it?**
+
+- Clue words: "line", "Lyman", "Balmer", "emits".
+
+**When does it fail?** $\dfrac{n(n-1)}2$ counts the lines of **many** atoms.
+
+**Do not mix it up with.** Shortest wavelength: from $\infty$. Longest: from the next level.
+
+**Small example.** Energy of $2\to1$ in hydrogen?
+
+$13.6-3.4=10.2$ eV.
+
+**30-second question.** Which series is visible?
+
+<details><summary>Answer</summary>
+
+Balmer (to $n=2$).
+
+</details>
+
+</details>
+
+📖 [Lesson 5: Reading the lines](./00-learn.md#l5) · ✏️ [B7](./02-solved-numericals.md#b7) [B8](./02-solved-numericals.md#b8) [M2](./02-solved-numericals.md#m2) [M3](./02-solved-numericals.md#m3) [M5](./02-solved-numericals.md#m5) · 🎓 [JA2](./06-iit-jee.md#ja2)
+
 ---
 
 <a id="5-waves"></a>
@@ -192,6 +332,34 @@ For an electron in an atom $\Delta v$ is about $10^6$ m/s, as large as its speed
 > The uncertainty is not a fault of our instruments. It is a property of nature. For a cricket ball it is far too small to matter.
 
 </details>
+
+<details><summary>🧭 <b>Use it:</b> when, when not, small example, 30-second question</summary>
+
+![5. How to use it](./assets/cards/c5-use.webp)
+
+**When do I use it?**
+
+- A particle is treated as a wave, or position and speed are limited.
+
+**When does it fail?** $E=\dfrac{hc}\lambda$ is for light only, not for electrons.
+
+**Do not mix it up with.** Same voltage: $\lambda\propto\dfrac1{\sqrt m}$. Same speed: $\lambda\propto\dfrac1m$.
+
+**Small example.** Electron through $25$ V. Wavelength?
+
+$\dfrac{12.27}5=2.45$ Å.
+
+**30-second question.** Why do we not see the wave of a ball?
+
+<details><summary>Answer</summary>
+
+Its wavelength is far too small.
+
+</details>
+
+</details>
+
+📖 [Lesson 6: Why steps? The electron is a wave](./00-learn.md#l6), [Lesson 7: No path, only a cloud](./00-learn.md#l7) · ✏️ [B9](./02-solved-numericals.md#b9) [B10](./02-solved-numericals.md#b10) [M4](./02-solved-numericals.md#m4) [M7](./02-solved-numericals.md#m7) [M15](./02-solved-numericals.md#m15) · 🎓 [JM10](./06-iit-jee.md#jm10) [JA3](./06-iit-jee.md#ja3)
 
 ---
 
@@ -226,6 +394,34 @@ Schrödinger's equation gives wave functions $\psi$, called **orbitals**. $\psi^
 
 </details>
 
+<details><summary>🧭 <b>Use it:</b> when, when not, small example, 30-second question</summary>
+
+![6. How to use it](./assets/cards/c6-use.webp)
+
+**When do I use it?**
+
+- Sets of quantum numbers or "the greatest number of electrons with".
+
+**When does it fail?** $l$ can never be equal to $n$.
+
+**Do not mix it up with.** $n$ shell, $l$ shape, $m_l$ direction, $m_s$ spin.
+
+**Small example.** Orbitals with $n=3$?
+
+$1+3+5=9$.
+
+**30-second question.** Electrons with $n=3$ and $m_s=+\tfrac12$?
+
+<details><summary>Answer</summary>
+
+At most $9$.
+
+</details>
+
+</details>
+
+📖 [Lesson 8: The address of an electron](./00-learn.md#l8) · ✏️ [B11](./02-solved-numericals.md#b11) [B12](./02-solved-numericals.md#b12) [M8](./02-solved-numericals.md#m8) · 🎓 [JM3](./06-iit-jee.md#jm3) [JM7](./06-iit-jee.md#jm7) [JM8](./06-iit-jee.md#jm8)
+
 ---
 
 <a id="7-shapes"></a>
@@ -256,6 +452,34 @@ Radial nodes are spheres. Angular nodes are planes through the nucleus (two cone
 
 </details>
 
+<details><summary>🧭 <b>Use it:</b> when, when not, small example, 30-second question</summary>
+
+![7. How to use it](./assets/cards/c7-use.webp)
+
+**When do I use it?**
+
+- "Nodes", "shape", "probability zero".
+
+**When does it fail?** $r=0$ and $r=\infty$ are not counted as nodes.
+
+**Do not mix it up with.** **Angular** nodes are planes or cones, **radial** ones are spheres.
+
+**Small example.** $5d$: nodes?
+
+Angular $2$, radial $5-2-1=2$.
+
+**30-second question.** Which orbitals have no radial node?
+
+<details><summary>Answer</summary>
+
+$1s$, $2p$, $3d$, $4f$.
+
+</details>
+
+</details>
+
+📖 [Lesson 9: Shapes with holes: nodes](./00-learn.md#l9) · ✏️ [B13](./02-solved-numericals.md#b13) [A6](./02-solved-numericals.md#a6) · 🎓 [JM2](./06-iit-jee.md#jm2) [JM9](./06-iit-jee.md#jm9) [JA8](./06-iit-jee.md#ja8)
+
 ---
 
 <a id="8-filling"></a>
@@ -285,6 +509,34 @@ $$\mathrm{Fe:\ [Ar]\thinspace 3d^6\thinspace 4s^2 \qquad Fe^{2+}:\ [Ar]\thinspac
 
 </details>
 
+<details><summary>🧭 <b>Use it:</b> when, when not, small example, 30-second question</summary>
+
+![8. How to use it](./assets/cards/c8-use.webp)
+
+**When do I use it?**
+
+- A configuration must be written.
+
+**When does it fail?** Filling order is not the order of leaving: $4s$ goes in first **and** leaves first.
+
+**Do not mix it up with.** Equal $n+l$: smaller $n$ first.
+
+**Small example.** $\mathrm{Fe^{2+}}$?
+
+$\mathrm{[Ar]\thinspace 3d^6}$.
+
+**30-second question.** Which is filled first, $5s$ or $4d$?
+
+<details><summary>Answer</summary>
+
+$5s$: $5\lt 6$.
+
+</details>
+
+</details>
+
+📖 [Lesson 10: Why 4s comes before 3d](./00-learn.md#l10), [Lesson 11: Filling the boxes](./00-learn.md#l11) · ✏️ [B14](./02-solved-numericals.md#b14) [M9](./02-solved-numericals.md#m9) [M10](./02-solved-numericals.md#m10) [M13](./02-solved-numericals.md#m13) · 🎓 [JM3](./06-iit-jee.md#jm3) [JA4](./06-iit-jee.md#ja4) [JA7](./06-iit-jee.md#ja7)
+
 ---
 
 <a id="9-photoelectric"></a>
@@ -313,6 +565,34 @@ $$\frac{P}{h\nu} = \frac{P\lambda}{hc}$$
 > $K_{max}$ is **not** proportional to $\nu$. Doubling $\nu$ **more than** doubles $K_{max}$, because $W_0$ is subtracted only once.
 
 </details>
+
+<details><summary>🧭 <b>Use it:</b> when, when not, small example, 30-second question</summary>
+
+![9. How to use it](./assets/cards/c9-use.webp)
+
+**When do I use it?**
+
+- Light ejects electrons from a metal.
+
+**When does it fail?** Brighter light gives **more** electrons, not faster ones.
+
+**Do not mix it up with.** Frequency → energy of each electron. Intensity → number.
+
+**Small example.** $W_0=2$ eV, photons $5$ eV. Stopping potential?
+
+$3$ V.
+
+**30-second question.** Photons of $1.9$ eV on this metal, very bright. Electrons?
+
+<details><summary>Answer</summary>
+
+None.
+
+</details>
+
+</details>
+
+📖 [Lesson 3: One photon, one electron](./00-learn.md#l3) · ✏️ [B15](./02-solved-numericals.md#b15) [M1](./02-solved-numericals.md#m1) [A1](./02-solved-numericals.md#a1) [A2](./02-solved-numericals.md#a2)
 
 ---
 
@@ -348,6 +628,34 @@ $$2\pi r_n = n\lambda$$
 
 </details>
 
+<details><summary>🧭 <b>Use it:</b> when, when not, small example, 30-second question</summary>
+
+![10. How to use it](./assets/cards/c10-use.webp)
+
+**When do I use it?**
+
+- Total energy is given, or the electron is replaced, or $Z$ and $n$ are unknown.
+
+**When does it fail?** Only Bohr-like systems.
+
+**Do not mix it up with.** $K=-E$, $U=2E$: $K$ is positive, $U$ negative.
+
+**Small example.** $E=-1.51$ eV. $K$ and $U$?
+
+$+1.51$ and $-3.02$ eV.
+
+**30-second question.** The particle is twice as heavy. Radius?
+
+<details><summary>Answer</summary>
+
+Half.
+
+</details>
+
+</details>
+
+📖 [Lesson 4: A ladder of energies](./00-learn.md#l4), [Lesson 13: Putting it together: follow the energy](./00-learn.md#l13) · ✏️ [M6](./02-solved-numericals.md#m6) [A3](./02-solved-numericals.md#a3) [A5](./02-solved-numericals.md#a5) [A11](./02-solved-numericals.md#a11) [A15](./02-solved-numericals.md#a15) · 🎓 [JM1](./06-iit-jee.md#jm1) [JM4](./06-iit-jee.md#jm4) [JM5](./06-iit-jee.md#jm5)
+
 ---
 
 <a id="11-graphs"></a>
@@ -377,6 +685,34 @@ $$2\pi r_n = n\lambda$$
 > For $l = 1, 2, 3$ the function $\psi$ is **zero** at the nucleus. Only s electrons touch it.
 
 </details>
+
+<details><summary>🧭 <b>Use it:</b> when, when not, small example, 30-second question</summary>
+
+![11. How to use it](./assets/cards/c11-use.webp)
+
+**When do I use it?**
+
+- A wave function or a probability curve is given.
+
+**When does it fail?** The most likely **distance** is not where $\psi^2$ is greatest.
+
+**Do not mix it up with.** $\psi^2$: chance at a point. $4\pi r^2\psi^2$: chance in a whole shell.
+
+**Small example.** $\psi\propto(6-r)e^{-r}$. Node?
+
+$r=6$.
+
+**30-second question.** Where is $4\pi r^2\psi^2$ for $1s$ of H greatest?
+
+<details><summary>Answer</summary>
+
+At $a_0=0.529$ Å.
+
+</details>
+
+</details>
+
+📖 [Lesson 9: Shapes with holes: nodes](./00-learn.md#l9) · ✏️ [A7](./02-solved-numericals.md#a7) [A8](./02-solved-numericals.md#a8) · 🎓 [JM2](./06-iit-jee.md#jm2) [JM9](./06-iit-jee.md#jm9) [JA8](./06-iit-jee.md#ja8)
 
 ---
 
@@ -413,6 +749,34 @@ $$\boxed{\mu = \sqrt{n(n+2)}\ \text{BM}}$$
 > More exceptions: Mo, Ag and Au follow Cr and Cu. Pd is $\mathrm{[Kr]\thinspace 4d^{10}}$ with an empty $5s$. But W is $\mathrm{5d^4\thinspace 6s^2}$: the rule is not perfect.
 
 </details>
+
+<details><summary>🧭 <b>Use it:</b> when, when not, small example, 30-second question</summary>
+
+![12. How to use it](./assets/cards/c12-use.webp)
+
+**When do I use it?**
+
+- "Magnetic moment", "paramagnetic", chromium, copper.
+
+**When does it fail?** Spin-only formula: unpaired electrons, not all electrons.
+
+**Do not mix it up with.** Half-filled ($d^5$) and filled ($d^{10}$) gain exchange energy.
+
+**Small example.** $n=2$ unpaired. Moment?
+
+$\sqrt8=2.83$ BM.
+
+**30-second question.** $\mathrm{Zn^{2+}}$: paramagnetic?
+
+<details><summary>Answer</summary>
+
+No, $3d^{10}$ has no unpaired electron.
+
+</details>
+
+</details>
+
+📖 [Lesson 12: Half full is a good place](./00-learn.md#l12) · ✏️ [M9](./02-solved-numericals.md#m9) [M13](./02-solved-numericals.md#m13) [A9](./02-solved-numericals.md#a9) · 🎓 [JM6](./06-iit-jee.md#jm6)
 
 ---
 

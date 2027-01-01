@@ -4,11 +4,13 @@
 > **Prerequisites:** ratios and percentages; [significant figures](../../physics/01-units-measurements/01-concepts.md) (Physics, Chapter 1)
 > **JEE weightage:** High. Direct questions every year, and almost every numerical in Physical Chemistry begins here.
 
-> 🌱 **New to this chapter? Start with [Learn It Step by Step](./00-learn.md).** This page is for revision.
+> 🌱 **New to this chapter? Start with [Learn It Step by Step](./00-learn.md).** This page is the bridge from learning to solving: open **🧭 Use it** in every section.
 
 > 🖨️ **Print it in colour:** [concepts.pdf](./assets/concepts.pdf)
 
 ## 📑 Index
+
+**Stuck on a question? Start here:** [🧭 Which idea do I need?](#which-idea)
 
 1. [Matter and the laws of combination](#1-laws)
 2. [Atomic and molecular mass](#2-masses)
@@ -34,6 +36,33 @@ Related: [Solved Numericals](./02-solved-numericals.md) · [Practice Range](./03
 ## 🗺️ Concept map
 
 ![Mole Concept concept map](./assets/cards/c0.webp)
+
+---
+
+<a id="which-idea"></a>
+## 🧭 Which idea do I need?
+
+![Which idea do I need?](./assets/cards/which-idea.webp)
+
+<details><summary>📝 Text version (with links)</summary>
+
+| The question says | Think of | Section |
+|---|---|---|
+| "show that they obey the law of ..." | fix the mass of one element, compare the other | [1](#1-laws) |
+| isotopes, "average atomic mass" | weighted mean | [2](#2-masses) |
+| "how many molecules, atoms, ions" | moles first, then count inside one molecule | [3](#3-mole) |
+| grams, litres of gas and numbers mixed | cross the mole bridge | [4](#4-bridge) |
+| "% of an element", "find the formula" | per cent → moles → ratio | [5](#5-formulae) |
+| a reaction and one amount | moles and coefficients | [6](#6-stoichiometry) |
+| two amounts are given | limiting reagent: moles ÷ coefficient | [7](#7-limiting) |
+| "impure", "yield" | pure part first; real ÷ possible | [7](#7-limiting) |
+| "molarity", "diluted", "mixed" | moles of solute, volume of **solution** | [8](#8-concentration) |
+| % by mass and density | take exactly $1$ L | [9](#9-converting) |
+| many steps, ore to acid | follow one kind of atom | [10](#10-atoms) |
+| "needs ... mL of", acid left over | titration, mole ratio of the equation | [11](#11-titration) |
+| gas exploded in a tube, oleum, "volume strength" | read what each step removes | [12](#12-special) |
+
+</details>
 
 ---
 
@@ -64,6 +93,34 @@ Related: [Solved Numericals](./02-solved-numericals.md) · [Practice Range](./03
 
 </details>
 
+<details><summary>🧭 <b>Use it:</b> when, when not, small example, 30-second question</summary>
+
+![1. How to use it](./assets/cards/c1-use.webp)
+
+**When do I use it?**
+
+- "Show that", two oxides, masses of elements that combine.
+
+**When does it fail?** The laws are about **mass**. They do not count atoms directly.
+
+**Do not mix it up with.** **Multiple proportions:** two elements, several compounds. **Definite proportions:** one compound.
+
+**Small example.** $12$ g C join $16$ g O in one oxide and $32$ g O in another. Ratio?
+
+For the same carbon: $16:32=1:2$.
+
+**30-second question.** Which law lets you check every equation with a balance?
+
+<details><summary>Answer</summary>
+
+Conservation of mass.
+
+</details>
+
+</details>
+
+📖 [Lesson 1: Atoms only change partners](./00-learn.md#l1) · ✏️ [B14](./02-solved-numericals.md#b14) · 🎓 [JA10](./06-iit-jee.md#ja10)
+
 ---
 
 <a id="2-masses"></a>
@@ -89,6 +146,34 @@ $$\boxed{\bar A = x_1A_1+x_2A_2+\cdots \qquad x_1+x_2+\cdots = 1}$$
 > No single chlorine atom has a mass of $35.5$ u. It is an average, like "$2.3$ children per family".
 
 </details>
+
+<details><summary>🧭 <b>Use it:</b> when, when not, small example, 30-second question</summary>
+
+![2. How to use it](./assets/cards/c2-use.webp)
+
+**When do I use it?**
+
+- Isotopes with percentages, or the mass of a single atom.
+
+**When does it fail?** The simple mean is right only for $50:50$.
+
+**Do not mix it up with.** $18$ u is one molecule. $18$ g is one mole.
+
+**Small example.** $90\%$ with $20$ u, $10\%$ with $22$ u. Average?
+
+$0.9(20)+0.1(22)=20.2$ u.
+
+**30-second question.** The average is near $20$. Which isotope is more common?
+
+<details><summary>Answer</summary>
+
+The one with $20$ u.
+
+</details>
+
+</details>
+
+📖 [Lesson 2: How heavy is an atom?](./00-learn.md#l2) · ✏️ [B4](./02-solved-numericals.md#b4) [M10](./02-solved-numericals.md#m10) · 🎓 [JM2](./06-iit-jee.md#jm2)
 
 ---
 
@@ -120,6 +205,34 @@ $$1\ \text{g} = N_A\ \text{u}$$
 > Older books define the mole by "$12$ g of carbon-12". Since $2019$ it is defined by the exact number $6.02214076\times10^{23}$. Your calculations do not change.
 
 </details>
+
+<details><summary>🧭 <b>Use it:</b> when, when not, small example, 30-second question</summary>
+
+![3. How to use it](./assets/cards/c3-use.webp)
+
+**When do I use it?**
+
+- "How many" particles of any kind.
+
+**When does it fail?** First ask: molecules, atoms, ions or electrons?
+
+**Do not mix it up with.** Moles of **molecules** × atoms per molecule = moles of **atoms**.
+
+**Small example.** Atoms in $0.5$ mol of $\mathrm{NH_3}$?
+
+$0.5(4)=2$ mol $=1.2\times10^{24}$.
+
+**30-second question.** Ions in $1$ mol of $\mathrm{Na_2SO_4}$?
+
+<details><summary>Answer</summary>
+
+$3$ mol.
+
+</details>
+
+</details>
+
+📖 [Lesson 3: The mole: counting by weighing](./00-learn.md#l3) · ✏️ [B1](./02-solved-numericals.md#b1) [B2](./02-solved-numericals.md#b2) [B5](./02-solved-numericals.md#b5) [A7](./02-solved-numericals.md#a7) [A8](./02-solved-numericals.md#a8)
 
 ---
 
@@ -153,6 +266,34 @@ $$\rho = \frac{PM}{RT} \qquad M = 2\times\text{vapour density}$$
 
 </details>
 
+<details><summary>🧭 <b>Use it:</b> when, when not, small example, 30-second question</summary>
+
+![4. How to use it](./assets/cards/c4-use.webp)
+
+**When do I use it?**
+
+- You must go from grams to litres or to numbers, or back.
+
+**When does it fail?** $22.4$ L only for **gases** at $0\ °$C and $1$ atm.
+
+**Do not mix it up with.** Grams ÷ $M$. Litres ÷ $22.4$. Number ÷ $N_A$.
+
+**Small example.** $11.2$ L of $\mathrm{O_2}$ at STP. Mass?
+
+$0.5$ mol, $16$ g.
+
+**30-second question.** Volume of $18$ g of water at STP?
+
+<details><summary>Answer</summary>
+
+Not $22.4$ L: it is not a gas. About $18$ mL.
+
+</details>
+
+</details>
+
+📖 [Lesson 4: The mole is a bridge](./00-learn.md#l4) · ✏️ [B1](./02-solved-numericals.md#b1) [B3](./02-solved-numericals.md#b3) [M13](./02-solved-numericals.md#m13) · 🎓 [JA1](./06-iit-jee.md#ja1)
+
 ---
 
 <a id="5-formulae"></a>
@@ -181,6 +322,34 @@ $$m_C = \tfrac{12}{44}m(\mathrm{CO_2}) \qquad m_H = \tfrac{2}{18}m(\mathrm{H_2O}
 > Never round $1.5$ to $2$ or $1.33$ to $1$. Multiply. Only values such as $1.98$ or $3.02$ may be rounded.
 
 </details>
+
+<details><summary>🧭 <b>Use it:</b> when, when not, small example, 30-second question</summary>
+
+![5. How to use it](./assets/cards/c5-use.webp)
+
+**When do I use it?**
+
+- Percentages, burning analysis, water of crystallisation.
+
+**When does it fail?** Percentages by mass are not ratios of atoms. Divide by the atomic masses first.
+
+**Do not mix it up with.** **Empirical** = simplest ratio. **Molecular** = real number, needs $M$.
+
+**Small example.** $75\%$ C, $25\%$ H. Empirical formula?
+
+$\dfrac{75}{12}:\dfrac{25}1=6.25:25=1:4$, $\mathrm{CH_4}$.
+
+**30-second question.** Ratio $1:1.5$. What next?
+
+<details><summary>Answer</summary>
+
+Multiply by $2$: $2:3$.
+
+</details>
+
+</details>
+
+📖 [Lesson 5: From per cent to a formula](./00-learn.md#l5) · ✏️ [B6](./02-solved-numericals.md#b6) [B7](./02-solved-numericals.md#b7) [M1](./02-solved-numericals.md#m1) [M6](./02-solved-numericals.md#m6) [M15](./02-solved-numericals.md#m15) · 🎓 [JM7](./06-iit-jee.md#jm7) [JM9](./06-iit-jee.md#jm9)
 
 ---
 
@@ -212,6 +381,34 @@ $$\boxed{\frac{n_A}{a} = \frac{n_B}{b} = \frac{n_C}{c}}$$
 
 </details>
 
+<details><summary>🧭 <b>Use it:</b> when, when not, small example, 30-second question</summary>
+
+![6. How to use it](./assets/cards/c6-use.webp)
+
+**When do I use it?**
+
+- A reaction is given and one amount is known.
+
+**When does it fail?** The coefficients are ratios of **moles**, not of grams.
+
+**Do not mix it up with.** For gases at equal $T$ and $P$ they are also ratios of volumes.
+
+**Small example.** $\mathrm{2H_2+O_2\to2H_2O}$: $\mathrm{O_2}$ for $3$ mol $\mathrm{H_2}$?
+
+$1.5$ mol.
+
+**30-second question.** Is the number of moles the same before and after?
+
+<details><summary>Answer</summary>
+
+Not always. Only mass and atoms are.
+
+</details>
+
+</details>
+
+📖 [Lesson 6: A balanced equation is a recipe](./00-learn.md#l6) · ✏️ [B8](./02-solved-numericals.md#b8) [M4](./02-solved-numericals.md#m4) [M9](./02-solved-numericals.md#m9) [M14](./02-solved-numericals.md#m14) · 🎓 [JM6](./06-iit-jee.md#jm6)
+
 ---
 
 <a id="7-limiting"></a>
@@ -241,6 +438,34 @@ $$\%\ \text{yield} = \frac{\text{actual}}{\text{possible}}\times100 \qquad \%\ \
 > If moles ÷ coefficient is the **same** for all reactants, nothing is left over and there is no single limiting reagent.
 
 </details>
+
+<details><summary>🧭 <b>Use it:</b> when, when not, small example, 30-second question</summary>
+
+![7. How to use it](./assets/cards/c7-use.webp)
+
+**When do I use it?**
+
+- Amounts of **two** starting materials, or "impure", "yield".
+
+**When does it fail?** The one with fewer grams is not always the limiting one.
+
+**Do not mix it up with.** Divide the moles by the **coefficient** before comparing.
+
+**Small example.** $2$ mol $\mathrm{N_2}$ and $3$ mol $\mathrm{H_2}$ for ammonia. Limiting?
+
+$\dfrac21$ and $\dfrac33=1$: hydrogen.
+
+**30-second question.** How much $\mathrm{NH_3}$ is possible?
+
+<details><summary>Answer</summary>
+
+$2$ mol.
+
+</details>
+
+</details>
+
+📖 [Lesson 7: Which one runs out first?](./00-learn.md#l7), [Lesson 8: Dirt and losses](./00-learn.md#l8) · ✏️ [B9](./02-solved-numericals.md#b9) [M4](./02-solved-numericals.md#m4) [M5](./02-solved-numericals.md#m5) · 🎓 [JM5](./06-iit-jee.md#jm5) [JM6](./06-iit-jee.md#jm6) [JA1](./06-iit-jee.md#ja1)
 
 ---
 
@@ -274,6 +499,34 @@ $$\boxed{M_1V_1 = M_2V_2 \qquad M = \frac{M_1V_1+M_2V_2}{V_{final}}}$$
 
 </details>
 
+<details><summary>🧭 <b>Use it:</b> when, when not, small example, 30-second question</summary>
+
+![8. How to use it](./assets/cards/c8-use.webp)
+
+**When do I use it?**
+
+- Clue words: "M", "molality", "mole fraction", "ppm".
+
+**When does it fail?** Molarity uses the volume of the **solution**, not of the water.
+
+**Do not mix it up with.** **Molarity:** per litre of solution. **Molality:** per kilogram of solvent.
+
+**Small example.** $0.2$ mol in $400$ mL. Molarity?
+
+$0.5$ M.
+
+**30-second question.** Which of the two changes on heating?
+
+<details><summary>Answer</summary>
+
+Molarity: the volume grows.
+
+</details>
+
+</details>
+
+📖 [Lesson 9: How strong is a solution?](./00-learn.md#l9) · ✏️ [B10](./02-solved-numericals.md#b10) [B11](./02-solved-numericals.md#b11) [B12](./02-solved-numericals.md#b12) [B13](./02-solved-numericals.md#b13) [B15](./02-solved-numericals.md#b15) [M7](./02-solved-numericals.md#m7) · 🎓 [JM1](./06-iit-jee.md#jm1) [JM3](./06-iit-jee.md#jm3) [JA5](./06-iit-jee.md#ja5)
+
 ---
 
 <a id="9-converting"></a>
@@ -305,6 +558,34 @@ Here $x$ is the mole fraction of the **solute**.
 
 </details>
 
+<details><summary>🧭 <b>Use it:</b> when, when not, small example, 30-second question</summary>
+
+![9. How to use it](./assets/cards/c9-use.webp)
+
+**When do I use it?**
+
+- Per cent and density are given, another unit is wanted.
+
+**When does it fail?** $1$ L of solution does not have a mass of $1000$ g.
+
+**Do not mix it up with.** Mass of **solvent** = solution − solute.
+
+**Small example.** $20\%$ NaOH, $1.2$ g/mL. Molarity?
+
+$1$ L: $1200$ g, $240$ g NaOH, $6$ M.
+
+**30-second question.** Mass of water in this litre?
+
+<details><summary>Answer</summary>
+
+$960$ g.
+
+</details>
+
+</details>
+
+📖 [Lesson 10: From one unit to another](./00-learn.md#l10) · ✏️ [M2](./02-solved-numericals.md#m2) [M3](./02-solved-numericals.md#m3) [A12](./02-solved-numericals.md#a12) · 🎓 [JM4](./06-iit-jee.md#jm4) [JM8](./06-iit-jee.md#jm8) [JA3](./06-iit-jee.md#ja3)
+
 ---
 
 <a id="10-atoms"></a>
@@ -333,6 +614,34 @@ $$\boxed{(\text{atoms of X in A})\times n_A = (\text{atoms of X in B})\times n_B
 > Use only an element that goes **completely** into the product you count. If some of it escapes or ends elsewhere, the method fails.
 
 </details>
+
+<details><summary>🧭 <b>Use it:</b> when, when not, small example, 30-second question</summary>
+
+![10. How to use it](./assets/cards/c10-use.webp)
+
+**When do I use it?**
+
+- Long chains of reactions, or incomplete equations.
+
+**When does it fail?** Only for an element that goes completely into the product.
+
+**Do not mix it up with.** Count how many of these atoms one unit contains, on both sides.
+
+**Small example.** How much $\mathrm{H_2SO_4}$ from $32$ g of sulphur?
+
+$1$ mol S gives $1$ mol acid: $98$ g.
+
+**30-second question.** Which equation in the middle do you need?
+
+<details><summary>Answer</summary>
+
+None.
+
+</details>
+
+</details>
+
+📖 [Lesson 11: Follow one atom, solve mixtures](./00-learn.md#l11) · ✏️ [A2](./02-solved-numericals.md#a2) [A3](./02-solved-numericals.md#a3) [A11](./02-solved-numericals.md#a11) [A15](./02-solved-numericals.md#a15) · 🎓 [JM7](./06-iit-jee.md#jm7) [JA5](./06-iit-jee.md#ja5) [JA6](./06-iit-jee.md#ja6)
 
 ---
 
@@ -369,6 +678,34 @@ $$\text{used by the sample} = \text{taken}-\text{left}$$
 
 </details>
 
+<details><summary>🧭 <b>Use it:</b> when, when not, small example, 30-second question</summary>
+
+![11. How to use it](./assets/cards/c11-use.webp)
+
+**When do I use it?**
+
+- "Is neutralised by", "needs ... mL of $\mathrm{KMnO_4}$".
+
+**When does it fail?** $M_1V_1=M_2V_2$ only for a $1:1$ reaction.
+
+**Do not mix it up with.** **Back titration:** used = taken − left.
+
+**Small example.** $20$ mL of $0.1$ M $\mathrm{H_2SO_4}$: how much $0.1$ M NaOH?
+
+$2(2)=4$ mmol: $40$ mL.
+
+**30-second question.** M × mL gives which unit?
+
+<details><summary>Answer</summary>
+
+Millimoles.
+
+</details>
+
+</details>
+
+📖 [Lesson 12: Titration: counting by dripping](./00-learn.md#l12) · ✏️ [M8](./02-solved-numericals.md#m8) [A4](./02-solved-numericals.md#a4) [A10](./02-solved-numericals.md#a10) [A13](./02-solved-numericals.md#a13) · 🎓 [JA2](./06-iit-jee.md#ja2) [JA3](./06-iit-jee.md#ja3)
+
 ---
 
 <a id="12-special"></a>
@@ -395,6 +732,34 @@ $$\text{molarity} = \frac{\text{volume strength}}{11.2} \qquad \%\thinspace \tex
 > The number $11.2$ belongs to STP at $1$ atm. At $1$ bar it is $11.35$.
 
 </details>
+
+<details><summary>🧭 <b>Use it:</b> when, when not, small example, 30-second question</summary>
+
+![12. How to use it](./assets/cards/c12-use.webp)
+
+**When do I use it?**
+
+- Explosion in a gas tube, "$109\%$ oleum", "$10$ volume $\mathrm{H_2O_2}$".
+
+**When does it fail?** After cooling, water is liquid and counts as zero volume.
+
+**Do not mix it up with.** KOH takes away $\mathrm{CO_2}$. Alkaline pyrogallol takes away $\mathrm{O_2}$.
+
+**Small example.** Oleum $118\%$. Free $\mathrm{SO_3}$?
+
+$18$ g water = $1$ mol, so $80$ g: $80\%$.
+
+**30-second question.** $1$ M $\mathrm{H_2O_2}$: volume strength at $0\ °$C, $1$ atm?
+
+<details><summary>Answer</summary>
+
+$11.2$.
+
+</details>
+
+</details>
+
+📖 [Lesson 13: Gas tubes, oleum, volume strength](./00-learn.md#l13) · ✏️ [A1](./02-solved-numericals.md#a1) [A5](./02-solved-numericals.md#a5) [A6](./02-solved-numericals.md#a6) · 🎓 [JM10](./06-iit-jee.md#jm10)
 
 ---
 

@@ -4,11 +4,13 @@
 > **Prerequisites:** [Organic Basics](../08-organic-basic-principles/01-concepts.md) (names, carbocations and radicals, resonance, isomers)
 > **JEE weightage:** High: at least one question in every JEE Main paper, and the reactions return in all of Class 12 organic chemistry.
 
-> 🌱 **New to this chapter? Start with [Learn It Step by Step](./00-learn.md).** This page is for revision.
+> 🌱 **New to this chapter? Start with [Learn It Step by Step](./00-learn.md).** This page is the bridge from learning to solving: open **🧭 Use it** in every section.
 
 > 🖨️ **Print it in colour:** [concepts.pdf](./assets/concepts.pdf)
 
 ## 📑 Index
+
+**Stuck on a question? Start here:** [🧭 Which idea do I need?](#which-idea)
 
 1. [The four families](#1-the-four-families)
 2. [Making alkanes](#2-making-alkanes)
@@ -40,6 +42,35 @@ Related: [Solved Numericals](./02-solved-numericals.md) · [Practice Range](./03
 
 ---
 
+<a id="which-idea"></a>
+## 🧭 Which idea do I need?
+
+![Which idea do I need?](./assets/cards/which-idea.webp)
+
+<details><summary>📝 Text version (with links)</summary>
+
+| The question says | Think of | Section |
+|---|---|---|
+| only a formula is given | general formula, $DU$ | [1](#1-the-four-families) |
+| "sodium in ether", "soda lime", "electrolysed" | count carbons: double, one less, join | [2](#2-making-alkanes) |
+| "most stable conformation" | staggered, large groups far apart | [3](#3-conformations) |
+| "$\mathrm{Cl_2}$ in light" | radical: number of H × rate per H | [4](#4-halogenation-of-alkanes) |
+| "alcoholic KOH", "conc. $\mathrm{H_2SO_4}$, hot" | elimination, Saytzeff | [5](#5-making-alkenes) |
+| HBr, $\mathrm{H_2O/H^+}$, peroxide | more stable cation (or radical) decides | [6](#6-addition-to-alkenes) |
+| $\mathrm{O_3}$, $\mathrm{KMnO_4}$ | cut the double bond; cold: only add | [7](#7-oxidation-of-alkenes) |
+| "terminal alkyne", $\mathrm{NaNH_2}$, $\mathrm{AgNO_3}$ | acidic H on $sp$ carbon | [8](#8-alkynes-making-and-acidity) |
+| alkyne with $\mathrm{H_2}$, water, HBr | cis or trans; ketone; twice | [9](#9-reactions-of-alkynes) |
+| "aromatic", "resonance energy" | $4n+2$; compare with three C=C | [10](#10-benzene) |
+| $\mathrm{FeCl_3}$, $\mathrm{AlCl_3}$, nitration | electrophile, then substitution | [11](#11-electrophilic-substitution) |
+| a shift, meso or racemic | cation first; syn or anti | [12](#12-rearrangement-and-stereochem) |
+| second group on the ring, order of steps | the group that is there directs | [13](#13-directing-groups) |
+| side chain of a ring, diene | light: side chain; 1,2 or 1,4 | [14](#14-side-chains-and-dienes) |
+| "find the compound" | collect hints, build backwards | [15](#15-finding-a-structure) |
+
+</details>
+
+---
+
 <a id="1-the-four-families"></a>
 ## 1. The four families
 
@@ -61,6 +92,34 @@ Related: [Solved Numericals](./02-solved-numericals.md) · [Practice Range](./03
 > $\pi$ electrons lie open above and below the bond. Everything that looks for electrons goes there first.
 
 </details>
+
+<details><summary>🧭 <b>Use it:</b> when, when not, small example, 30-second question</summary>
+
+![1. How to use it](./assets/cards/c1-use.webp)
+
+**When do I use it?**
+
+- "Which family", a formula without structure.
+
+**When does it fail?** $\mathrm{C_nH_{2n}}$ may also be a ring.
+
+**Do not mix it up with.** Alkyne and diene have the same formula.
+
+**Small example.** $\mathrm{C_6H_{10}}$: $DU$?
+
+$7-5=2$.
+
+**30-second question.** Which test tells alkene from cycloalkane?
+
+<details><summary>Answer</summary>
+
+Cold $\mathrm{KMnO_4}$ or bromine water.
+
+</details>
+
+</details>
+
+📖 [Lesson 1: Four families, one idea](./00-learn.md#l1) · ✏️ [B1](./02-solved-numericals.md#b1)
 
 ---
 
@@ -86,6 +145,34 @@ Related: [Solved Numericals](./02-solved-numericals.md) · [Practice Range](./03
 **Boiling point:** longer chain higher, more branches lower.
 
 </details>
+
+<details><summary>🧭 <b>Use it:</b> when, when not, small example, 30-second question</summary>
+
+![2. How to use it](./assets/cards/c2-use.webp)
+
+**When do I use it?**
+
+- A salt or a halide becomes an alkane.
+
+**When does it fail?** Wurtz with two different halides gives a mixture.
+
+**Do not mix it up with.** **Wurtz, Kolbe:** chains join. **Soda lime:** one C less.
+
+**Small example.** Kolbe with sodium propanoate?
+
+$\mathrm{C_2H_5{-}C_2H_5}$: butane.
+
+**30-second question.** Can Wurtz make methane?
+
+<details><summary>Answer</summary>
+
+No.
+
+</details>
+
+</details>
+
+📖 [Lesson 4: Making alkanes: count the carbon](./00-learn.md#l4) · ✏️ [B2](./02-solved-numericals.md#b2) [B3](./02-solved-numericals.md#b3) [B4](./02-solved-numericals.md#b4) · 🎓 [JM5](./06-iit-jee.md#jm5) [JA3](./06-iit-jee.md#ja3)
 
 ---
 
@@ -115,6 +202,34 @@ Ethane: staggered to eclipsed $12.5$ kJ/mol.
 > At room temperature the molecules turn billions of times per second. So conformations are not isomers that you can separate.
 
 </details>
+
+<details><summary>🧭 <b>Use it:</b> when, when not, small example, 30-second question</summary>
+
+![3. How to use it](./assets/cards/c3-use.webp)
+
+**When do I use it?**
+
+- Rotation about C–C.
+
+**When does it fail?** Conformations are not isomers that can be separated.
+
+**Do not mix it up with.** Staggered is low, eclipsed is high. In butane anti is the lowest.
+
+**Small example.** Butane: angle between the $\mathrm{CH_3}$ groups in anti?
+
+$180°$.
+
+**30-second question.** Angle in gauche?
+
+<details><summary>Answer</summary>
+
+$60°$.
+
+</details>
+
+</details>
+
+📖 [Lesson 3: Turning round a single bond](./00-learn.md#l3) · ✏️ [B7](./02-solved-numericals.md#b7) · 🎓 [JM2](./06-iit-jee.md#jm2)
 
 ---
 
@@ -151,6 +266,34 @@ $$\boxed{\text{part of a product}\propto\text{number of H}\times\text{rate per H
 
 </details>
 
+<details><summary>🧭 <b>Use it:</b> when, when not, small example, 30-second question</summary>
+
+![4. How to use it](./assets/cards/c4-use.webp)
+
+**When do I use it?**
+
+- "In light", "monochloro products", relative rates.
+
+**When does it fail?** The most reactive H does not always give the main product.
+
+**Do not mix it up with.** **Chlorine** chooses little, **bromine** chooses well.
+
+**Small example.** Propane, rates $1:3.8$: 2-chloro?
+
+$\dfrac{7.6}{6+7.6}=56\%$.
+
+**30-second question.** How many kinds of H has propane?
+
+<details><summary>Answer</summary>
+
+Two.
+
+</details>
+
+</details>
+
+📖 [Lesson 5: The radical chain](./00-learn.md#l5) · ✏️ [B8](./02-solved-numericals.md#b8) [M3](./02-solved-numericals.md#m3) [M4](./02-solved-numericals.md#m4) [A12](./02-solved-numericals.md#a12) · 🎓 [JM3](./06-iit-jee.md#jm3) [JM4](./06-iit-jee.md#jm4) [JA2](./06-iit-jee.md#ja2)
+
 ---
 
 <a id="5-making-alkenes"></a>
@@ -177,6 +320,34 @@ Reason: hyperconjugation. Proof: the more stable alkene gives **less** heat with
 > Speed of the loss of water from alcohols: tertiary > secondary > primary. A cation forms, so it can **rearrange**.
 
 </details>
+
+<details><summary>🧭 <b>Use it:</b> when, when not, small example, 30-second question</summary>
+
+![5. How to use it](./assets/cards/c5-use.webp)
+
+**When do I use it?**
+
+- HBr or water is taken away.
+
+**When does it fail?** Aqueous KOH mainly replaces, alcoholic KOH eliminates.
+
+**Do not mix it up with.** H leaves from the **neighbour** of the C with Br.
+
+**Small example.** 2-Bromopropane with alcoholic KOH?
+
+Propene.
+
+**30-second question.** Which alkene forms more?
+
+<details><summary>Answer</summary>
+
+The more substituted one.
+
+</details>
+
+</details>
+
+📖 [Lesson 6: Making a double bond](./00-learn.md#l6) · ✏️ [B9](./02-solved-numericals.md#b9) [M1](./02-solved-numericals.md#m1) [M2](./02-solved-numericals.md#m2) [A13](./02-solved-numericals.md#a13) · 🎓 [JM6](./06-iit-jee.md#jm6) [JA3](./06-iit-jee.md#ja3) [JA7](./06-iit-jee.md#ja7)
 
 ---
 
@@ -215,6 +386,34 @@ $\mathrm{Br^\bullet}$ adds first, and the more stable **radical** decides.
 
 </details>
 
+<details><summary>🧭 <b>Use it:</b> when, when not, small example, 30-second question</summary>
+
+![6. How to use it](./assets/cards/c6-use.webp)
+
+**When do I use it?**
+
+- HX or water adds to C=C.
+
+**When does it fail?** The peroxide effect is only for HBr.
+
+**Do not mix it up with.** Without peroxide: cation. With: radical, so Br adds first.
+
+**Small example.** 2-Methylpropene + HCl?
+
+2-Chloro-2-methylpropane.
+
+**30-second question.** Same alkene, HBr and peroxide?
+
+<details><summary>Answer</summary>
+
+1-Bromo-2-methylpropane.
+
+</details>
+
+</details>
+
+📖 [Lesson 7: Adding to the double bond: the cation decides](./00-learn.md#l7), [Lesson 8: HBr with peroxide: turned round](./00-learn.md#l8) · ✏️ [B10](./02-solved-numericals.md#b10) [A7](./02-solved-numericals.md#a7) [A8](./02-solved-numericals.md#a8) [A9](./02-solved-numericals.md#a9) · 🎓 [JM6](./06-iit-jee.md#jm6) [JM9](./06-iit-jee.md#jm9) [JA8](./06-iit-jee.md#ja8)
+
 ---
 
 <a id="7-oxidation-of-alkenes"></a>
@@ -238,6 +437,34 @@ $\mathrm{Br^\bullet}$ adds first, and the more stable **radical** decides.
 > Backwards: write the products with their O facing each other, delete the O, draw C=C.
 
 </details>
+
+<details><summary>🧭 <b>Use it:</b> when, when not, small example, 30-second question</summary>
+
+![7. How to use it](./assets/cards/c7-use.webp)
+
+**When do I use it?**
+
+- Ozone or permanganate.
+
+**When does it fail?** Ozone with Zn stops at the aldehyde, hot $\mathrm{KMnO_4}$ goes to the acid.
+
+**Do not mix it up with.** **Cold** permanganate: diol. **Hot:** cuts.
+
+**Small example.** Propene with $\mathrm{O_3}$, Zn?
+
+Ethanal and methanal.
+
+**30-second question.** $\mathrm{{=}CH_2}$ with hot $\mathrm{KMnO_4}$?
+
+<details><summary>Answer</summary>
+
+$\mathrm{CO_2}$.
+
+</details>
+
+</details>
+
+📖 [Lesson 10: Cutting the double bond](./00-learn.md#l10) · ✏️ [B11](./02-solved-numericals.md#b11) [B12](./02-solved-numericals.md#b12) [M5](./02-solved-numericals.md#m5) [M6](./02-solved-numericals.md#m6) [A4](./02-solved-numericals.md#a4) [A5](./02-solved-numericals.md#a5) · 🎓 [JA5](./06-iit-jee.md#ja5)
 
 ---
 
@@ -265,6 +492,34 @@ $$\mathrm{HC{\equiv}CH+NaNH_2\to HC{\equiv}CNa+NH_3}$$
 > Only terminal alkynes ($\mathrm{RC{\equiv}CH}$) do this. NaOH is too weak a base for it.
 
 </details>
+
+<details><summary>🧭 <b>Use it:</b> when, when not, small example, 30-second question</summary>
+
+![8. How to use it](./assets/cards/c8-use.webp)
+
+**When do I use it?**
+
+- "Terminal", making an alkyne longer.
+
+**When does it fail?** NaOH is too weak for this proton.
+
+**Do not mix it up with.** Precipitate with $\mathrm{Ag^+}$: **terminal** only.
+
+**Small example.** Propyne + Na: gas?
+
+$\mathrm{H_2}$.
+
+**30-second question.** Propyne from ethyne?
+
+<details><summary>Answer</summary>
+
+$\mathrm{NaNH_2}$, then $\mathrm{CH_3Br}$.
+
+</details>
+
+</details>
+
+📖 [Lesson 11: Alkynes: twice, and a little acid](./00-learn.md#l11) · ✏️ [B13](./02-solved-numericals.md#b13) [M7](./02-solved-numericals.md#m7) [M8](./02-solved-numericals.md#m8) [M11](./02-solved-numericals.md#m11) · 🎓 [JM8](./06-iit-jee.md#jm8) [JA6](./06-iit-jee.md#ja6) [JA7](./06-iit-jee.md#ja7)
 
 ---
 
@@ -297,6 +552,34 @@ $$\mathrm{3C_2H_2\to C_6H_6}$$
 
 </details>
 
+<details><summary>🧭 <b>Use it:</b> when, when not, small example, 30-second question</summary>
+
+![9. How to use it](./assets/cards/c9-use.webp)
+
+**When do I use it?**
+
+- An alkyne takes up $\mathrm{H_2}$, water, HX.
+
+**When does it fail?** The enol is not the final product.
+
+**Do not mix it up with.** **Lindlar:** cis. **Na/$\mathrm{NH_3}$:** trans.
+
+**Small example.** But-2-yne + water ($\mathrm{Hg^{2+}}$)?
+
+Butan-2-one.
+
+**30-second question.** Three ethyne at $873$ K?
+
+<details><summary>Answer</summary>
+
+Benzene.
+
+</details>
+
+</details>
+
+📖 [Lesson 9: Same side or opposite side?](./00-learn.md#l9), [Lesson 11: Alkynes: twice, and a little acid](./00-learn.md#l11) · ✏️ [B14](./02-solved-numericals.md#b14) [M9](./02-solved-numericals.md#m9) [M10](./02-solved-numericals.md#m10) [M12](./02-solved-numericals.md#m12) · 🎓 [JA4](./06-iit-jee.md#ja4) [JA9](./06-iit-jee.md#ja9) [JM8](./06-iit-jee.md#jm8)
+
 ---
 
 <a id="10-benzene"></a>
@@ -319,6 +602,34 @@ $$\boxed{4n+2\ \pi\text{ electrons}}$$
 > Benzene does **not** decolourise bromine water or cold $\mathrm{KMnO_4}$. It prefers **substitution**, because then the ring stays aromatic.
 
 </details>
+
+<details><summary>🧭 <b>Use it:</b> when, when not, small example, 30-second question</summary>
+
+![10. How to use it](./assets/cards/c10-use.webp)
+
+**When do I use it?**
+
+- "Aromatic", stability of benzene.
+
+**When does it fail?** The simple drawing with three C=C is not the real molecule.
+
+**Do not mix it up with.** Count **one** lone pair of O or S in a ring, not two.
+
+**Small example.** Pyrrole?
+
+$4+2=6$: aromatic.
+
+**30-second question.** C–C length in benzene?
+
+<details><summary>Answer</summary>
+
+$139$ pm, all equal.
+
+</details>
+
+</details>
+
+📖 [Lesson 12: Benzene: the quiet ring](./00-learn.md#l12) · ✏️ [M14](./02-solved-numericals.md#m14) [A14](./02-solved-numericals.md#a14)
 
 ---
 
@@ -347,6 +658,34 @@ $$\boxed{4n+2\ \pi\text{ electrons}}$$
 > Only sulphonation is easily reversed: steam takes $\mathrm{SO_3H}$ off again.
 
 </details>
+
+<details><summary>🧭 <b>Use it:</b> when, when not, small example, 30-second question</summary>
+
+![11. How to use it](./assets/cards/c11-use.webp)
+
+**When do I use it?**
+
+- Benzene with a catalyst.
+
+**When does it fail?** Benzene does not add bromine like an alkene.
+
+**Do not mix it up with.** Alkylation can rearrange. Acylation does not.
+
+**Small example.** Benzene + $\mathrm{CH_3COCl}$, $\mathrm{AlCl_3}$?
+
+Acetophenone.
+
+**30-second question.** What makes $\mathrm{NO_2^+}$?
+
+<details><summary>Answer</summary>
+
+$\mathrm{HNO_3}$ with $\mathrm{H_2SO_4}$.
+
+</details>
+
+</details>
+
+📖 [Lesson 12: Benzene: the quiet ring](./00-learn.md#l12) · ✏️ [B15](./02-solved-numericals.md#b15) [M15](./02-solved-numericals.md#m15)
 
 ---
 
@@ -381,6 +720,34 @@ $$\boxed{4n+2\ \pi\text{ electrons}}$$
 
 </details>
 
+<details><summary>🧭 <b>Use it:</b> when, when not, small example, 30-second question</summary>
+
+![12. How to use it](./assets/cards/c12-use.webp)
+
+**When do I use it?**
+
+- A cation with a better neighbour place, or "which stereoisomers".
+
+**When does it fail?** Hydroboration and oxymercuration do not rearrange.
+
+**Do not mix it up with.** $\mathrm{Br_2}$: **anti**. Cold $\mathrm{KMnO_4}$: **syn**.
+
+**Small example.** trans alkene + $\mathrm{Br_2}$?
+
+Meso (TAM).
+
+**30-second question.** cis alkene + cold $\mathrm{KMnO_4}$?
+
+<details><summary>Answer</summary>
+
+Meso.
+
+</details>
+
+</details>
+
+📖 [Lesson 7: Adding to the double bond: the cation decides](./00-learn.md#l7), [Lesson 9: Same side or opposite side?](./00-learn.md#l9) · ✏️ [A1](./02-solved-numericals.md#a1) [A2](./02-solved-numericals.md#a2) [A3](./02-solved-numericals.md#a3) [A7](./02-solved-numericals.md#a7) · 🎓 [JM6](./06-iit-jee.md#jm6) [JM9](./06-iit-jee.md#jm9) [JA8](./06-iit-jee.md#ja8)
+
 ---
 
 <a id="13-directing-groups"></a>
@@ -409,6 +776,34 @@ $$\boxed{4n+2\ \pi\text{ electrons}}$$
 > Halogens are the exception: they slow the reaction ($-I$), but still direct to ortho and para (lone pair).
 
 </details>
+
+<details><summary>🧭 <b>Use it:</b> when, when not, small example, 30-second question</summary>
+
+![13. How to use it](./assets/cards/c13-use.webp)
+
+**When do I use it?**
+
+- A ring with one group gets a second one.
+
+**When does it fail?** Halogens are slow **and** ortho/para.
+
+**Do not mix it up with.** Pushing groups: ortho, para. Pulling: meta.
+
+**Small example.** Nitration of benzoic acid?
+
+Meta.
+
+**30-second question.** Sulphonation of phenol?
+
+<details><summary>Answer</summary>
+
+Ortho and para.
+
+</details>
+
+</details>
+
+📖 [Lesson 13: Where does the second one go?](./00-learn.md#l13) · ✏️ [M13](./02-solved-numericals.md#m13) [A10](./02-solved-numericals.md#a10) · 🎓 [JM10](./06-iit-jee.md#jm10)
 
 ---
 
@@ -439,6 +834,34 @@ $$\boxed{4n+2\ \pi\text{ electrons}}$$
 
 </details>
 
+<details><summary>🧭 <b>Use it:</b> when, when not, small example, 30-second question</summary>
+
+![14. How to use it](./assets/cards/c14-use.webp)
+
+**When do I use it?**
+
+- Alkylbenzenes, conjugated dienes.
+
+**When does it fail?** A chain whose first C has no H is not oxidised.
+
+**Do not mix it up with.** **Light:** side chain. **$\mathrm{FeBr_3}$:** ring.
+
+**Small example.** Toluene with hot $\mathrm{KMnO_4}$?
+
+Benzoic acid.
+
+**30-second question.** Diene + HBr, warm: which product?
+
+<details><summary>Answer</summary>
+
+1,4.
+
+</details>
+
+</details>
+
+📖 [Lesson 13: Where does the second one go?](./00-learn.md#l13) · ✏️ [A6](./02-solved-numericals.md#a6) [A15](./02-solved-numericals.md#a15) · 🎓 [JM10](./06-iit-jee.md#jm10)
+
 ---
 
 <a id="15-finding-a-structure"></a>
@@ -467,6 +890,34 @@ $$\boxed{4n+2\ \pi\text{ electrons}}$$
 > Always count the carbons of all pieces. The sum must be the number in the start substance.
 
 </details>
+
+<details><summary>🧭 <b>Use it:</b> when, when not, small example, 30-second question</summary>
+
+![15. How to use it](./assets/cards/c15-use.webp)
+
+**When do I use it?**
+
+- "Find the compound", several hints.
+
+**When does it fail?** Do not guess after the first hint.
+
+**Do not mix it up with.** Formula → $DU$ → tests → pieces → join.
+
+**Small example.** $\mathrm{C_4H_8}$, ozone gives only ethanal?
+
+But-2-ene.
+
+**30-second question.** One product only: what does it say?
+
+<details><summary>Answer</summary>
+
+The alkene is symmetric.
+
+</details>
+
+</details>
+
+📖 [Lesson 14: Detective work: find the molecule](./00-learn.md#l14) · ✏️ [M5](./02-solved-numericals.md#m5) [A4](./02-solved-numericals.md#a4) [A11](./02-solved-numericals.md#a11) · 🎓 [JM3](./06-iit-jee.md#jm3) [JA10](./06-iit-jee.md#ja10)
 
 ---
 

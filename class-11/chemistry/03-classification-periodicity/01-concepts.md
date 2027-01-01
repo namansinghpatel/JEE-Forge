@@ -4,11 +4,13 @@
 > **Prerequisites:** [Structure of Atom](../02-structure-of-atom/01-concepts.md) (configurations and shells)
 > **JEE weightage:** Medium by itself, but all of inorganic chemistry uses it. "Arrange in order" questions come every year.
 
-> 🌱 **New to this chapter? Start with [Learn It Step by Step](./00-learn.md).** This page is for revision.
+> 🌱 **New to this chapter? Start with [Learn It Step by Step](./00-learn.md).** This page is the bridge from learning to solving: open **🧭 Use it** in every section.
 
 > 🖨️ **Print it in colour:** [concepts.pdf](./assets/concepts.pdf)
 
 ## 📑 Index
+
+**Stuck on a question? Start here:** [🧭 Which idea do I need?](#which-idea)
 
 1. [From triads to atomic number](#1-history)
 2. [Periods, groups and blocks](#2-blocks)
@@ -38,6 +40,33 @@ Related: [Solved Numericals](./02-solved-numericals.md) · [Practice Range](./03
 
 ---
 
+<a id="which-idea"></a>
+## 🧭 Which idea do I need?
+
+![Which idea do I need?](./assets/cards/which-idea.webp)
+
+<details><summary>📝 Text version (with links)</summary>
+
+| The question says | Think of | Section |
+|---|---|---|
+| three similar elements, X-ray frequencies | triads; Moseley: $\sqrt\nu\propto Z-1$ | [1](#1-history) |
+| "how many elements in a period" | which subshells are filled | [2](#2-blocks) |
+| "find the period, block, group" | configuration, or count back from a noble gas | [3](#3-place) |
+| "why is it held more tightly" | $Z_{eff}$ = protons − screening | [4](#4-zeff) |
+| "arrange by size", ions | shells, then protons | [5](#5-size) |
+| "ionisation enthalpy", successive values | dips at $13$ and $16$; big jump = new shell | [6](#6-ionisation) |
+| "electron gain enthalpy" | group $17$; Cl before F | [7](#7-electron-gain) |
+| "polar", "pull in a bond" | electronegativity: right and up | [8](#8-electronegativity) |
+| oxides, acid or base, formula | metal left and down; valence | [9](#9-oxides) |
+| "find $Z_{eff}$" with numbers | Slater: $0.35$, $0.85$, $1.00$ | [10](#10-slater) |
+| Ga and Al alike, Hf and Zr alike, $\mathrm{Tl^+}$ | $d$ and $f$ electrons screen badly | [11](#11-contraction) |
+| Li like Mg, first member is different | charge and size of the ion | [12](#12-diagonal) |
+| Pauling, Mulliken, Allred–Rochow | put numbers into the right formula | [13](#13-scales) |
+
+</details>
+
+---
+
 <a id="1-history"></a>
 ## 1. From triads to atomic number
 
@@ -60,6 +89,34 @@ Related: [Solved Numericals](./02-solved-numericals.md) · [Practice Range](./03
 > Mendeleev predicted eka-aluminium (gallium) and eka-silicon (germanium), with their masses and densities, years before they were found.
 
 </details>
+
+<details><summary>🧭 <b>Use it:</b> when, when not, small example, 30-second question</summary>
+
+![1. How to use it](./assets/cards/c1-use.webp)
+
+**When do I use it?**
+
+- Triads, Mendeleev, Moseley's X-rays.
+
+**When does it fail?** Atomic mass does not order the table. Atomic number does.
+
+**Do not mix it up with.** $\sqrt\nu$ is proportional to $Z-1$ ($K_\alpha$), not to $Z$.
+
+**Small example.** Triad Li ($7$), Na, K ($39$). Estimate Na.
+
+$\dfrac{7+39}2=23$ u.
+
+**30-second question.** Ar is heavier than K but stands before it. Why?
+
+<details><summary>Answer</summary>
+
+It has fewer protons ($18\lt 19$).
+
+</details>
+
+</details>
+
+📖 [Lesson 1: Finding the right order](./00-learn.md#l1) · ✏️ [B3](./02-solved-numericals.md#b3) [A1](./02-solved-numericals.md#a1)
 
 ---
 
@@ -93,6 +150,34 @@ Similar elements follow each other after $8$, $8$, $18$, $18$, $32$ places.
 
 </details>
 
+<details><summary>🧭 <b>Use it:</b> when, when not, small example, 30-second question</summary>
+
+![2. How to use it](./assets/cards/c2-use.webp)
+
+**When do I use it?**
+
+- "How many elements", "which subshells are filled".
+
+**When does it fail?** Period $n$ does not simply hold $2n^2$ elements.
+
+**Do not mix it up with.** Period $4$ fills $4s,3d,4p$: $18$, not $32$.
+
+**Small example.** Elements in period $2$?
+
+$2s,2p$: $2+6=8$.
+
+**30-second question.** Why are there $14$ elements in an $f$ row?
+
+<details><summary>Answer</summary>
+
+$7$ orbitals with $2$ electrons each.
+
+</details>
+
+</details>
+
+📖 [Lesson 2: Shells make the rows](./00-learn.md#l2) · ✏️ [B4](./02-solved-numericals.md#b4) [A4](./02-solved-numericals.md#a4)
+
 ---
 
 <a id="3-place"></a>
@@ -123,6 +208,34 @@ Similar elements follow each other after $8$, $8$, $18$, $18$, $32$ places.
 
 </details>
 
+<details><summary>🧭 <b>Use it:</b> when, when not, small example, 30-second question</summary>
+
+![3. How to use it](./assets/cards/c3-use.webp)
+
+**When do I use it?**
+
+- You get a configuration or a $Z$.
+
+**When does it fail?** Helium ($1s^2$) is in group $18$, not $2$.
+
+**Do not mix it up with.** $s$ block: group = electrons. $p$ block: $10$ + valence electrons. $d$ block: $d+s$.
+
+**Small example.** $[\mathrm{Ar}]\thinspace 3d^54s^2$?
+
+Period $4$, $d$ block, group $7$.
+
+**30-second question.** $Z=17$. Group?
+
+<details><summary>Answer</summary>
+
+One before Ar: group $17$.
+
+</details>
+
+</details>
+
+📖 [Lesson 3: The address of an element](./00-learn.md#l3) · ✏️ [B1](./02-solved-numericals.md#b1) [B2](./02-solved-numericals.md#b2) [B13](./02-solved-numericals.md#b13) [M10](./02-solved-numericals.md#m10) [A13](./02-solved-numericals.md#a13) · 🎓 [JM4](./06-iit-jee.md#jm4) [JM8](./06-iit-jee.md#jm8) [JA4](./06-iit-jee.md#ja4)
+
 ---
 
 <a id="4-zeff"></a>
@@ -148,6 +261,34 @@ $$\boxed{Z_{eff} = Z-\sigma}$$
 > All trends of this chapter come from two questions: **how strong is the pull** ($Z_{eff}$) and **how far away is the electron** ($n$)?
 
 </details>
+
+<details><summary>🧭 <b>Use it:</b> when, when not, small example, 30-second question</summary>
+
+![4. How to use it](./assets/cards/c4-use.webp)
+
+**When do I use it?**
+
+- Explaining any trend.
+
+**When does it fail?** Protons alone are not enough. Look at the screening too.
+
+**Do not mix it up with.** **Inner** electrons screen well, electrons of the **same** shell badly.
+
+**Small example.** From Na to Cl: what grows?
+
+$+6$ protons, little more screening: $Z_{eff}$ grows.
+
+**30-second question.** So where is the atom smaller?
+
+<details><summary>Answer</summary>
+
+Cl.
+
+</details>
+
+</details>
+
+📖 [Lesson 4: Pull and shield](./00-learn.md#l4) · ✏️ [B6](./02-solved-numericals.md#b6) [B8](./02-solved-numericals.md#b8) [M9](./02-solved-numericals.md#m9)
 
 ---
 
@@ -181,6 +322,34 @@ $$\boxed{\mathrm{N^{3-}>O^{2-}>F^->Na^+>Mg^{2+}>Al^{3+}}}$$
 
 </details>
 
+<details><summary>🧭 <b>Use it:</b> when, when not, small example, 30-second question</summary>
+
+![5. How to use it](./assets/cards/c5-use.webp)
+
+**When do I use it?**
+
+- "Arrange by size", "larger or smaller".
+
+**When does it fail?** Sizes of ions with different charges: first count the electrons.
+
+**Do not mix it up with.** Cation smaller than its atom, anion larger.
+
+**Small example.** $\mathrm{F^-}$, $\mathrm{Na^+}$, $\mathrm{Mg^{2+}}$?
+
+$10$ electrons each: $\mathrm{F^-\gt Na^+\gt Mg^{2+}}$.
+
+**30-second question.** Which ion of the three has the most protons?
+
+<details><summary>Answer</summary>
+
+$\mathrm{Mg^{2+}}$: the smallest.
+
+</details>
+
+</details>
+
+📖 [Lesson 5: How large is an atom?](./00-learn.md#l5), [Lesson 6: Ions: take one away, add one](./00-learn.md#l6) · ✏️ [B5](./02-solved-numericals.md#b5) [B6](./02-solved-numericals.md#b6) [B7](./02-solved-numericals.md#b7) [M3](./02-solved-numericals.md#m3) · 🎓 [JM1](./06-iit-jee.md#jm1) [JA5](./06-iit-jee.md#ja5) [JM2](./06-iit-jee.md#jm2)
+
 ---
 
 <a id="6-ionisation"></a>
@@ -209,6 +378,34 @@ $$\boxed{\mathrm{Li<B<Be<C<O<N<F<Ne}}$$
 > For the **second** ionisation enthalpy write the configuration of the $+1$ ion first. $\mathrm{Na^+}$ is like neon, so sodium has a huge $IE_2$.
 
 </details>
+
+<details><summary>🧭 <b>Use it:</b> when, when not, small example, 30-second question</summary>
+
+![6. How to use it](./assets/cards/c6-use.webp)
+
+**When do I use it?**
+
+- "Ionisation enthalpy", or a list of successive values.
+
+**When does it fail?** The rise across a period is not smooth.
+
+**Do not mix it up with.** **First** electron and **second** electron have different orders.
+
+**Small example.** $496$, $4562$, $6910$. Group?
+
+Jump after the first: group $1$.
+
+**30-second question.** Why is O below N?
+
+<details><summary>Answer</summary>
+
+$2p^4$ has a pair that repels. $2p^3$ is half full.
+
+</details>
+
+</details>
+
+📖 [Lesson 7: Taking an electron away](./00-learn.md#l7), [Lesson 8: Peeling: the big jump](./00-learn.md#l8) · ✏️ [B8](./02-solved-numericals.md#b8) [B9](./02-solved-numericals.md#b9) [B10](./02-solved-numericals.md#b10) [M4](./02-solved-numericals.md#m4) [M5](./02-solved-numericals.md#m5) [M7](./02-solved-numericals.md#m7) · 🎓 [JM7](./06-iit-jee.md#jm7) [JM8](./06-iit-jee.md#jm8) [JA1](./06-iit-jee.md#ja1)
 
 ---
 
@@ -245,6 +442,34 @@ The **second** electron always costs energy: $\mathrm{O^-+e^-\to O^{2-}}$ needs 
 
 </details>
 
+<details><summary>🧭 <b>Use it:</b> when, when not, small example, 30-second question</summary>
+
+![7. How to use it](./assets/cards/c7-use.webp)
+
+**When do I use it?**
+
+- "An electron is added".
+
+**When does it fail?** Most electronegative does not mean most negative electron gain enthalpy.
+
+**Do not mix it up with.** The **second** electron always costs energy.
+
+**Small example.** More negative: O or S?
+
+S: the small O repels the new electron.
+
+**30-second question.** Neon: sign?
+
+<details><summary>Answer</summary>
+
+Positive.
+
+</details>
+
+</details>
+
+📖 [Lesson 9: Giving an electron to an atom](./00-learn.md#l9) · ✏️ [B11](./02-solved-numericals.md#b11) [M6](./02-solved-numericals.md#m6) [M8](./02-solved-numericals.md#m8) [A10](./02-solved-numericals.md#a10) · 🎓 [JM9](./06-iit-jee.md#jm9) [JA9](./06-iit-jee.md#ja9)
+
 ---
 
 <a id="8-electronegativity"></a>
@@ -271,6 +496,34 @@ It grows also with
 > Order to know by heart: $\mathrm{F>O>N\approx Cl>Br>C\approx S\approx I>P\approx H}$.
 
 </details>
+
+<details><summary>🧭 <b>Use it:</b> when, when not, small example, 30-second question</summary>
+
+![8. How to use it](./assets/cards/c8-use.webp)
+
+**When do I use it?**
+
+- Atoms **in a bond**, polarity.
+
+**When does it fail?** It is a number on a scale, not an energy.
+
+**Do not mix it up with.** Electron gain: free atom. Electronegativity: bound atom.
+
+**Small example.** Which bond is more polar, C–H or O–H?
+
+O–H: $1.4$ against $0.4$.
+
+**30-second question.** Most electronegative element?
+
+<details><summary>Answer</summary>
+
+Fluorine.
+
+</details>
+
+</details>
+
+📖 [Lesson 10: Tug of war in a bond](./00-learn.md#l10) · ✏️ [A11](./02-solved-numericals.md#a11) [A7](./02-solved-numericals.md#a7) · 🎓 [JM4](./06-iit-jee.md#jm4) [JA4](./06-iit-jee.md#ja4)
 
 ---
 
@@ -299,6 +552,34 @@ It grows also with
 > The most reactive elements are at the **lower left** (Cs) and at the **upper right** (F), without the noble gases.
 
 </details>
+
+<details><summary>🧭 <b>Use it:</b> when, when not, small example, 30-second question</summary>
+
+![9. How to use it](./assets/cards/c9-use.webp)
+
+**When do I use it?**
+
+- "Acidic, basic, amphoteric", "metallic", "likely formula".
+
+**When does it fail?** Amphoteric does not mean neutral: it reacts with acids **and** bases.
+
+**Do not mix it up with.** Metal oxide: basic. Non-metal oxide: acidic.
+
+**Small example.** Group $2$ with group $17$?
+
+$\mathrm{XY_2}$.
+
+**30-second question.** Is $\mathrm{MgO}$ acidic or basic?
+
+<details><summary>Answer</summary>
+
+Basic.
+
+</details>
+
+</details>
+
+📖 [Lesson 11: Metals, oxides, acids](./00-learn.md#l11) · ✏️ [B12](./02-solved-numericals.md#b12) [B14](./02-solved-numericals.md#b14) [B15](./02-solved-numericals.md#b15) [M14](./02-solved-numericals.md#m14) [M15](./02-solved-numericals.md#m15) · 🎓 [JM5](./06-iit-jee.md#jm5) [JA3](./06-iit-jee.md#ja3) [JA6](./06-iit-jee.md#ja6)
 
 ---
 
@@ -331,6 +612,34 @@ Each step to the right adds $1-0.35 = 0.65$.
 
 </details>
 
+<details><summary>🧭 <b>Use it:</b> when, when not, small example, 30-second question</summary>
+
+![10. How to use it](./assets/cards/c10-use.webp)
+
+**When do I use it?**
+
+- A number for $Z_{eff}$ is wanted.
+
+**When does it fail?** For $d$ and $f$ electrons everything to the left counts $1.00$.
+
+**Do not mix it up with.** $ns,np$: same shell $0.35$, shell $n-1$ $0.85$, deeper $1.00$.
+
+**Small example.** F ($Z=9$), outer electron?
+
+$\sigma=6(0.35)+2(0.85)=3.8$, $Z_{eff}=5.2$.
+
+**30-second question.** Do you count the electron itself?
+
+<details><summary>Answer</summary>
+
+No.
+
+</details>
+
+</details>
+
+📖 [Lesson 12: Slater: calculate the shield](./00-learn.md#l12) · ✏️ [M1](./02-solved-numericals.md#m1) [M2](./02-solved-numericals.md#m2) [M3](./02-solved-numericals.md#m3) [A12](./02-solved-numericals.md#a12)
+
 ---
 
 <a id="11-contraction"></a>
@@ -354,6 +663,34 @@ $$\text{Group 13:}\quad \mathrm{B>Tl>Ga>Al>In}\ \text{(first ionisation enthalpy
 > Before you use "larger down the group", ask: does a $d$ or $f$ row lie in between?
 
 </details>
+
+<details><summary>🧭 <b>Use it:</b> when, when not, small example, 30-second question</summary>
+
+![11. How to use it](./assets/cards/c11-use.webp)
+
+**When do I use it?**
+
+- A trend down a group breaks.
+
+**When does it fail?** Only where $d$ or $f$ electrons lie in between.
+
+**Do not mix it up with.** $3d$: gallium. $4f$: hafnium and after (lanthanoid contraction).
+
+**Small example.** Nb and Ta: radii?
+
+Nearly equal.
+
+**30-second question.** Why does Tl like $+1$?
+
+<details><summary>Answer</summary>
+
+Its $6s^2$ pair is held tightly: inert pair.
+
+</details>
+
+</details>
+
+📖 [Lesson 13: The odd ones and their reasons](./00-learn.md#l13) · ✏️ [M9](./02-solved-numericals.md#m9) [A5](./02-solved-numericals.md#a5) [A8](./02-solved-numericals.md#a8) [A15](./02-solved-numericals.md#a15) · 🎓 [JM7](./06-iit-jee.md#jm7) [JM10](./06-iit-jee.md#jm10) [JA2](./06-iit-jee.md#ja2)
 
 ---
 
@@ -383,6 +720,34 @@ The first element of each group is unusual, because
 
 </details>
 
+<details><summary>🧭 <b>Use it:</b> when, when not, small example, 30-second question</summary>
+
+![12. How to use it](./assets/cards/c12-use.webp)
+
+**When do I use it?**
+
+- "Anomalous behaviour", "diagonal relationship".
+
+**When does it fail?** It is no family: Li and Mg are in different groups.
+
+**Do not mix it up with.** Li–Mg, Be–Al, B–Si.
+
+**Small example.** Which chloride is covalent like $\mathrm{AlCl_3}$?
+
+$\mathrm{BeCl_2}$.
+
+**30-second question.** Why can C form only $4$ bonds?
+
+<details><summary>Answer</summary>
+
+No $d$ orbitals in shell $2$.
+
+</details>
+
+</details>
+
+📖 [Lesson 13: The odd ones and their reasons](./00-learn.md#l13) · ✏️ [M11](./02-solved-numericals.md#m11) · 🎓 [JM7](./06-iit-jee.md#jm7) [JM10](./06-iit-jee.md#jm10) [JA2](./06-iit-jee.md#ja2)
+
 ---
 
 <a id="13-scales"></a>
@@ -407,6 +772,34 @@ With kJ/mol, Mulliken becomes $\chi\approx\dfrac{IE+EA}{540}$. Here $EA = -\Delt
 > X–O–H: if X is not electronegative, the X–O bond breaks: a **base** (NaOH). If X is electronegative, the O–H bond breaks: an **acid** (HOCl).
 
 </details>
+
+<details><summary>🧭 <b>Use it:</b> when, when not, small example, 30-second question</summary>
+
+![13. How to use it](./assets/cards/c13-use.webp)
+
+**When do I use it?**
+
+- A formula for electronegativity is given.
+
+**When does it fail?** Do not mix units: each formula wants its own.
+
+**Do not mix it up with.** **Pauling:** bond energies. **Mulliken:** IE and EA. **Allred–Rochow:** $\dfrac{Z_{eff}}{r^2}$.
+
+**Small example.** $IE=1251$, $EA=349$: Mulliken?
+
+$\dfrac{1600}{540}=2.96$ (Cl).
+
+**30-second question.** $\Delta_{eg}H=-349$. What is $EA$?
+
+<details><summary>Answer</summary>
+
+$+349$.
+
+</details>
+
+</details>
+
+📖 [Lesson 10: Tug of war in a bond](./00-learn.md#l10), [Lesson 12: Slater: calculate the shield](./00-learn.md#l12) · ✏️ [M12](./02-solved-numericals.md#m12) [M13](./02-solved-numericals.md#m13) [A9](./02-solved-numericals.md#a9) · 🎓 [JM4](./06-iit-jee.md#jm4) [JA4](./06-iit-jee.md#ja4)
 
 ---
 

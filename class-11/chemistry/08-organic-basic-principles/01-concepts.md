@@ -4,11 +4,13 @@
 > **Prerequisites:** [Chemical Bonding](../04-chemical-bonding/01-concepts.md) (hybridisation, resonance) and [Mole Concept](../01-mole-concept/01-concepts.md) (simplest formula)
 > **JEE weightage:** Very high. About a third of JEE Chemistry is organic, and every organic chapter of Class 11 and 12 uses these ideas.
 
-> 🌱 **New to this chapter? Start with [Learn It Step by Step](./00-learn.md).** This page is for revision.
+> 🌱 **New to this chapter? Start with [Learn It Step by Step](./00-learn.md).** This page is the bridge from learning to solving: open **🧭 Use it** in every section.
 
 > 🖨️ **Print it in colour:** [concepts.pdf](./assets/concepts.pdf)
 
 ## 📑 Index
+
+**Stuck on a question? Start here:** [🧭 Which idea do I need?](#which-idea)
 
 1. [Carbon and the degree of unsaturation](#1-carbon)
 2. [Functional groups and homologous series](#2-groups)
@@ -35,6 +37,33 @@ Related: [Solved Numericals](./02-solved-numericals.md) · [Practice Range](./03
 ## 🗺️ Concept map
 
 ![Organic chemistry basics concept map](./assets/cards/c0.webp)
+
+---
+
+<a id="which-idea"></a>
+## 🧭 Which idea do I need?
+
+![Which idea do I need?](./assets/cards/which-idea.webp)
+
+<details><summary>📝 Text version (with links)</summary>
+
+| The question says | Think of | Section |
+|---|---|---|
+| "how many rings or double bonds", hybrid carbon | $DU$; count $\sigma$ bonds | [1](#1-carbon) |
+| which group gives the ending | rank: acid > aldehyde > ketone > alcohol > C=C | [2](#2-groups) |
+| "name", "write the structure" | main group, longest chain, lowest numbers, alphabet | [3](#3-names) |
+| "how many isomers", cis and trans | $DU$, then skeletons one by one | [4](#4-isomerism) |
+| nucleophile, electrophile, how a bond breaks | who has the pair? | [5](#5-fission) |
+| Cl, $\mathrm{NO_2}$, $\mathrm{CH_3}$ near the reactive place | inductive effect, fades with distance | [6](#6-inductive) |
+| lone pair or C=C next to a charge | resonance: draw the structures | [7](#7-resonance) |
+| "most stable cation, radical, alkene" | count $\alpha$ hydrogens, resonance first | [8](#8-stability) |
+| "which type of reaction" | compare start and product | [9](#9-reactions) |
+| grams of $\mathrm{CO_2}$, mL of $\mathrm{N_2}$, "how do you purify" | analysis formulas | [10](#10-analysis) |
+| ring, flat, conjugated | count $\pi$ electrons: $4n+2$ | [11](#11-aromatic) |
+| "stronger acid", "stronger base" | look at the ion that stays; how free is the pair | [12](#12-acids) |
+| a cation next to a branched carbon; $2^n$ | shift of H or $\mathrm{CH_3}$; look for meso | [13](#13-rearrangement) |
+
+</details>
 
 ---
 
@@ -68,6 +97,34 @@ $X$ = halogens. O and S do not count.
 
 </details>
 
+<details><summary>🧭 <b>Use it:</b> when, when not, small example, 30-second question</summary>
+
+![1. How to use it](./assets/cards/c1-use.webp)
+
+**When do I use it?**
+
+- A formula is given and a structure is wanted.
+
+**When does it fail?** $DU$ does not tell whether it is a ring or a double bond.
+
+**Do not mix it up with.** O does not count. N counts $+1$, halogens like H.
+
+**Small example.** $\mathrm{C_7H_7Cl}$?
+
+$8-\dfrac{8}2=4$: a benzene ring.
+
+**30-second question.** $DU=0$. What is excluded?
+
+<details><summary>Answer</summary>
+
+Rings, double and triple bonds.
+
+</details>
+
+</details>
+
+📖 [Lesson 1: Reading the zigzag](./00-learn.md#l1) · ✏️ [B1](./02-solved-numericals.md#b1) [B2](./02-solved-numericals.md#b2) · 🎓 [JM6](./06-iit-jee.md#jm6)
+
 ---
 
 <a id="2-groups"></a>
@@ -100,6 +157,34 @@ The **functional group** decides the chemistry. A **homologous series** has the 
 > C=C and C≡C are not in this list. They change the middle of the name: **-en-**, **-yn-**.
 
 </details>
+
+<details><summary>🧭 <b>Use it:</b> when, when not, small example, 30-second question</summary>
+
+![2. How to use it](./assets/cards/c2-use.webp)
+
+**When do I use it?**
+
+- Several groups stand in one molecule.
+
+**When does it fail?** Only **one** group gives the ending.
+
+**Do not mix it up with.** The losers become prefixes: hydroxy, oxo, amino.
+
+**Small example.** COOH and OH: ending?
+
+-oic acid, with hydroxy.
+
+**30-second question.** Next member after $\mathrm{CH_3OH}$?
+
+<details><summary>Answer</summary>
+
+$\mathrm{C_2H_5OH}$: $+\mathrm{CH_2}$.
+
+</details>
+
+</details>
+
+📖 [Lesson 2: Giving a molecule its name](./00-learn.md#l2) · ✏️ [M1](./02-solved-numericals.md#m1) [A13](./02-solved-numericals.md#a13) · 🎓 [JM5](./06-iit-jee.md#jm5) [JM6](./06-iit-jee.md#jm6) [JA4](./06-iit-jee.md#ja4)
 
 ---
 
@@ -135,6 +220,34 @@ Roots: meth, eth, prop, but, pent, hex, hept, oct, non, dec.
 
 </details>
 
+<details><summary>🧭 <b>Use it:</b> when, when not, small example, 30-second question</summary>
+
+![3. How to use it](./assets/cards/c3-use.webp)
+
+**When do I use it?**
+
+- "Name", "IUPAC".
+
+**When does it fail?** The longest straight line on paper is not always the longest chain.
+
+**Do not mix it up with.** First numbers: main group. Then C=C. Then branches. Alphabet only for ties.
+
+**Small example.** $\mathrm{CH_3CH(CH_3)CH_2OH}$?
+
+2-Methylpropan-1-ol.
+
+**30-second question.** Does "di" count for the alphabet?
+
+<details><summary>Answer</summary>
+
+No.
+
+</details>
+
+</details>
+
+📖 [Lesson 2: Giving a molecule its name](./00-learn.md#l2) · ✏️ [B3](./02-solved-numericals.md#b3) [B4](./02-solved-numericals.md#b4) [B5](./02-solved-numericals.md#b5) [M1](./02-solved-numericals.md#m1) [M2](./02-solved-numericals.md#m2) [M3](./02-solved-numericals.md#m3) [A13](./02-solved-numericals.md#a13) · 🎓 [JM5](./06-iit-jee.md#jm5) [JM6](./06-iit-jee.md#jm6) [JA4](./06-iit-jee.md#ja4)
+
 ---
 
 <a id="4-isomerism"></a>
@@ -167,6 +280,34 @@ Same molecular formula, different molecules.
 
 </details>
 
+<details><summary>🧭 <b>Use it:</b> when, when not, small example, 30-second question</summary>
+
+![4. How to use it](./assets/cards/c4-use.webp)
+
+**When do I use it?**
+
+- "Isomers", "how many", "cis and trans".
+
+**When does it fail?** Turning a drawing round gives no new molecule.
+
+**Do not mix it up with.** Same formula, other bonds: **structural**. Same bonds, other in space: **stereo**.
+
+**Small example.** Isomers of $\mathrm{C_3H_8O}$?
+
+$3$: two alcohols, one ether.
+
+**30-second question.** Condition for cis/trans?
+
+<details><summary>Answer</summary>
+
+Two different groups on **each** C of C=C.
+
+</details>
+
+</details>
+
+📖 [Lesson 3: Same formula, different molecule](./00-learn.md#l3), [Lesson 4: Same bonds, different in space](./00-learn.md#l4) · ✏️ [B6](./02-solved-numericals.md#b6) [B7](./02-solved-numericals.md#b7) [M4](./02-solved-numericals.md#m4) [M5](./02-solved-numericals.md#m5) [A2](./02-solved-numericals.md#a2) [A3](./02-solved-numericals.md#a3) · 🎓 [JM5](./06-iit-jee.md#jm5) [JM10](./06-iit-jee.md#jm10) [JA6](./06-iit-jee.md#ja6)
+
 ---
 
 <a id="5-fission"></a>
@@ -197,6 +338,34 @@ Same molecular formula, different molecules.
 
 </details>
 
+<details><summary>🧭 <b>Use it:</b> when, when not, small example, 30-second question</summary>
+
+![5. How to use it](./assets/cards/c5-use.webp)
+
+**When do I use it?**
+
+- "Nucleophile", "electrophile", "how does the bond break".
+
+**When does it fail?** $\mathrm{NH_4^+}$ has a plus but no room for a pair.
+
+**Do not mix it up with.** **Homolysis:** one electron each. **Heterolysis:** both to one.
+
+**Small example.** $\mathrm{H_2O}$: which one?
+
+Nucleophile: lone pairs.
+
+**30-second question.** Where does the curved arrow start?
+
+<details><summary>Answer</summary>
+
+At the electron pair.
+
+</details>
+
+</details>
+
+📖 [Lesson 5: The curved arrow: follow the electrons](./00-learn.md#l5) · ✏️ [B8](./02-solved-numericals.md#b8) [B9](./02-solved-numericals.md#b9)
+
 ---
 
 <a id="6-inductive"></a>
@@ -223,6 +392,34 @@ H is the zero point.
 
 </details>
 
+<details><summary>🧭 <b>Use it:</b> when, when not, small example, 30-second question</summary>
+
+![6. How to use it](./assets/cards/c6-use.webp)
+
+**When do I use it?**
+
+- Electronegative or alkyl groups along single bonds.
+
+**When does it fail?** After about three bonds it is nearly gone.
+
+**Do not mix it up with.** $-I$ pulls: acids stronger. $+I$ pushes: cations better.
+
+**Small example.** $\mathrm{FCH_2COOH}$ or $\mathrm{ClCH_2COOH}$ stronger?
+
+$\mathrm{FCH_2COOH}$.
+
+**30-second question.** Effect of three Cl against one?
+
+<details><summary>Answer</summary>
+
+Much stronger: they add.
+
+</details>
+
+</details>
+
+📖 [Lesson 6: Pulling along the chain: the inductive effect](./00-learn.md#l6) · ✏️ [B11](./02-solved-numericals.md#b11) [B12](./02-solved-numericals.md#b12) [M8](./02-solved-numericals.md#m8)
+
 ---
 
 <a id="7-resonance"></a>
@@ -247,6 +444,34 @@ $$\boxed{\text{resonance acts only on the ortho and para places of the ring}}$$
 > OH and $\mathrm{NH_2}$: $+R$ is much stronger than $-I$ → they push. Halogens: $-I$ is stronger than $+R$ → they pull, but still guide to ortho and para.
 
 </details>
+
+<details><summary>🧭 <b>Use it:</b> when, when not, small example, 30-second question</summary>
+
+![7. How to use it](./assets/cards/c7-use.webp)
+
+**When do I use it?**
+
+- A pair, a charge or an empty orbital stands next to C=C.
+
+**When does it fail?** Atoms do not move, only $\pi$ and lone pairs.
+
+**Do not mix it up with.** $+R$ gives into the ring ($\mathrm{OH}$, $\mathrm{NH_2}$). $-R$ takes ($\mathrm{NO_2}$, CHO).
+
+**Small example.** Allyl cation: structures?
+
+Two, charge on C1 or C3.
+
+**30-second question.** Which ring places feel R effects?
+
+<details><summary>Answer</summary>
+
+Ortho and para.
+
+</details>
+
+</details>
+
+📖 [Lesson 7: Electrons with room to move: resonance](./00-learn.md#l7) · ✏️ [M9](./02-solved-numericals.md#m9) [M11](./02-solved-numericals.md#m11) [A7](./02-solved-numericals.md#a7) [A15](./02-solved-numericals.md#a15) · 🎓 [JM2](./06-iit-jee.md#jm2) [JM4](./06-iit-jee.md#jm4) [JA1](./06-iit-jee.md#ja1)
 
 ---
 
@@ -279,6 +504,34 @@ $$\text{alkenes, cations and radicals:}\quad \boxed{\text{more }\alpha\text{ hyd
 
 </details>
 
+<details><summary>🧭 <b>Use it:</b> when, when not, small example, 30-second question</summary>
+
+![8. How to use it](./assets/cards/c8-use.webp)
+
+**When do I use it?**
+
+- "Order of stability" of cations, radicals, alkenes.
+
+**When does it fail?** Carbanions run the other way.
+
+**Do not mix it up with.** Resonance beats hyperconjugation in most cases.
+
+**Small example.** $\alpha$ hydrogens of $\mathrm{CH_3CH_2^+}$?
+
+$3$.
+
+**30-second question.** More heat of hydrogenation: more stable?
+
+<details><summary>Answer</summary>
+
+No, less.
+
+</details>
+
+</details>
+
+📖 [Lesson 8: Positive carbon: who can bear it?](./00-learn.md#l8) · ✏️ [B10](./02-solved-numericals.md#b10) [M6](./02-solved-numericals.md#m6) [M12](./02-solved-numericals.md#m12) [A6](./02-solved-numericals.md#a6) [A10](./02-solved-numericals.md#a10) [A14](./02-solved-numericals.md#a14) · 🎓 [JM3](./06-iit-jee.md#jm3) [JM4](./06-iit-jee.md#jm4) [JA1](./06-iit-jee.md#ja1)
+
 ---
 
 <a id="9-reactions"></a>
@@ -304,6 +557,34 @@ $$\text{alkenes, cations and radicals:}\quad \boxed{\text{more }\alpha\text{ hyd
 > Oxidation in organic chemistry: more bonds to O or fewer to H. Alcohol → aldehyde → acid.
 
 </details>
+
+<details><summary>🧭 <b>Use it:</b> when, when not, small example, 30-second question</summary>
+
+![9. How to use it](./assets/cards/c9-use.webp)
+
+**When do I use it?**
+
+- Start and product are given.
+
+**When does it fail?** A reaction can have several steps, each with its own type.
+
+**Do not mix it up with.** **Substitution:** one in, one out. **Addition:** one in. **Elimination:** one out.
+
+**Small example.** $\mathrm{C_2H_4+Br_2\to C_2H_4Br_2}$?
+
+Addition.
+
+**30-second question.** $\mathrm{CH_3CH_2OH\to C_2H_4+H_2O}$?
+
+<details><summary>Answer</summary>
+
+Elimination.
+
+</details>
+
+</details>
+
+📖 [Lesson 5: The curved arrow: follow the electrons](./00-learn.md#l5), [Lesson 14: Putting it together: predict the product](./00-learn.md#l14) · ✏️ [B9](./02-solved-numericals.md#b9) [A1](./02-solved-numericals.md#a1) · 🎓 [JA10](./06-iit-jee.md#ja10)
 
 ---
 
@@ -340,6 +621,34 @@ $$\text{alkenes, cations and radicals:}\quad \boxed{\text{more }\alpha\text{ hyd
 
 </details>
 
+<details><summary>🧭 <b>Use it:</b> when, when not, small example, 30-second question</summary>
+
+![10. How to use it](./assets/cards/c10-use.webp)
+
+**When do I use it?**
+
+- A mixture to separate, or masses from an analysis.
+
+**When does it fail?** Subtract the water vapour when a gas is collected over water.
+
+**Do not mix it up with.** Dumas measures $\mathrm{N_2}$ ($28$). Kjeldahl measures $\mathrm{NH_3}$ ($14$ g N per mole).
+
+**Small example.** $44$ mg $\mathrm{CO_2}$: mg of C?
+
+$12$ mg.
+
+**30-second question.** Two liquids with close boiling points?
+
+<details><summary>Answer</summary>
+
+Fractional distillation.
+
+</details>
+
+</details>
+
+📖 [Lesson 13: What is in my sample?](./00-learn.md#l13) · ✏️ [B14](./02-solved-numericals.md#b14) [B15](./02-solved-numericals.md#b15) [M13](./02-solved-numericals.md#m13) [M14](./02-solved-numericals.md#m14) [M15](./02-solved-numericals.md#m15) [A9](./02-solved-numericals.md#a9) [A11](./02-solved-numericals.md#a11) [A12](./02-solved-numericals.md#a12)
+
 ---
 
 <a id="11-aromatic"></a>
@@ -367,6 +676,34 @@ $$\boxed{4n+2\ \pi\text{ electrons}:\quad 2, 6, 10, 14,\dots}$$
 > A molecule goes far to become aromatic: cyclopentadiene gives off $\mathrm{H^+}$ easily, and bromocycloheptatriene is a **salt**, $\mathrm{C_7H_7^+Br^-}$.
 
 </details>
+
+<details><summary>🧭 <b>Use it:</b> when, when not, small example, 30-second question</summary>
+
+![11. How to use it](./assets/cards/c11-use.webp)
+
+**When do I use it?**
+
+- "Aromatic", "Hückel", very stable ion.
+
+**When does it fail?** One $sp^3$ carbon in the ring breaks the circle.
+
+**Do not mix it up with.** Plus charge: $0$ electrons. Minus charge: $2$.
+
+**Small example.** Furan?
+
+$4+2=6$: aromatic.
+
+**30-second question.** $4$ $\pi$ electrons in a flat ring?
+
+<details><summary>Answer</summary>
+
+Antiaromatic.
+
+</details>
+
+</details>
+
+📖 [Lesson 12: The magic ring: aromatic](./00-learn.md#l12) · ✏️ [B13](./02-solved-numericals.md#b13) [A4](./02-solved-numericals.md#a4) [A5](./02-solved-numericals.md#a5)
 
 ---
 
@@ -402,6 +739,34 @@ $$\text{in water:}\quad \mathrm{(CH_3)_2NH>CH_3NH_2>(CH_3)_3N>NH_3>C_6H_5NH_2}$$
 
 </details>
 
+<details><summary>🧭 <b>Use it:</b> when, when not, small example, 30-second question</summary>
+
+![12. How to use it](./assets/cards/c12-use.webp)
+
+**When do I use it?**
+
+- $\mathrm pK_a$, "stronger acid", "stronger base".
+
+**When does it fail?** Do not look at the acid itself. Look at its **anion**.
+
+**Do not mix it up with.** Small $\mathrm pK_a$: strong acid. Small $\mathrm pK_b$: strong base.
+
+**Small example.** Ethanol or phenol?
+
+Phenol: charge spread in the ring.
+
+**30-second question.** Why is an amide hardly basic?
+
+<details><summary>Answer</summary>
+
+The pair of N is shared with C=O.
+
+</details>
+
+</details>
+
+📖 [Lesson 10: Strong or weak acid? Look at what stays behind](./00-learn.md#l10), [Lesson 11: Bases: how free is the lone pair?](./00-learn.md#l11) · ✏️ [B12](./02-solved-numericals.md#b12) [M7](./02-solved-numericals.md#m7) [M8](./02-solved-numericals.md#m8) [M9](./02-solved-numericals.md#m9) [M10](./02-solved-numericals.md#m10) [A5](./02-solved-numericals.md#a5) [A7](./02-solved-numericals.md#a7) [A8](./02-solved-numericals.md#a8) [A14](./02-solved-numericals.md#a14) · 🎓 [JM1](./06-iit-jee.md#jm1)
+
 ---
 
 <a id="13-rearrangement"></a>
@@ -432,6 +797,34 @@ Tartaric acid: $n=2$: $2+1=3$.
 > A chiral molecule can also exist without a chiral carbon: allenes with two different groups at each end ([P31](./03-practice.md#p31--chiral-without-a-chiral-carbon)).
 
 </details>
+
+<details><summary>🧭 <b>Use it:</b> when, when not, small example, 30-second question</summary>
+
+![13. How to use it](./assets/cards/c13-use.webp)
+
+**When do I use it?**
+
+- A cation forms beside a better place, or several chiral carbons.
+
+**When does it fail?** $2^n$ is the **greatest** number.
+
+**Do not mix it up with.** The group moves **with** its pair to the positive neighbour.
+
+**Small example.** $\mathrm{(CH_3)_2CH{-}CH_2^+}$?
+
+H moves: tertiary cation.
+
+**30-second question.** Meso: optically active?
+
+<details><summary>Answer</summary>
+
+No.
+
+</details>
+
+</details>
+
+📖 [Lesson 4: Same bonds, different in space](./00-learn.md#l4), [Lesson 9: The cation moves to a better place](./00-learn.md#l9) · ✏️ [A1](./02-solved-numericals.md#a1) [A2](./02-solved-numericals.md#a2) · 🎓 [JM7](./06-iit-jee.md#jm7) [JM8](./06-iit-jee.md#jm8) [JM9](./06-iit-jee.md#jm9)
 
 ---
 

@@ -4,11 +4,13 @@
 > **Prerequisites:** [Chemical Equilibrium](../06-chemical-equilibrium/01-concepts.md) (this is the second half of Chapter 6) and logarithms
 > **JEE weightage:** Very high: at least one question in almost every JEE Main paper. Buffers and $K_{sp}$ also come in Advanced.
 
-> 🌱 **New to this chapter? Start with [Learn It Step by Step](./00-learn.md).** This page is for revision.
+> 🌱 **New to this chapter? Start with [Learn It Step by Step](./00-learn.md).** This page is the bridge from learning to solving: open **🧭 Use it** in every section.
 
 > 🖨️ **Print it in colour:** [concepts.pdf](./assets/concepts.pdf)
 
 ## 📑 Index
+
+**Stuck on a question? Start here:** [🧭 Which idea do I need?](#which-idea)
 
 1. [What is an acid, what is a base?](#1-what-is-an-acid-what-is-a-ba)
 2. [Water and pH](#2-water-and-ph)
@@ -39,6 +41,34 @@ Related: [Solved Numericals](./02-solved-numericals.md) · [Practice Range](./03
 
 ---
 
+<a id="which-idea"></a>
+## 🧭 Which idea do I need?
+
+![Which idea do I need?](./assets/cards/which-idea.webp)
+
+<details><summary>📝 Text version (with links)</summary>
+
+| The question says | Think of | Section |
+|---|---|---|
+| "conjugate", "Lewis acid" | who gives, who takes a proton or a pair | [1](#1-what-is-an-acid-what-is-a-ba) |
+| "pure water", another temperature | $[\mathrm{H^+}]=[\mathrm{OH^-}]=\sqrt{K_w}$ | [2](#2-water-and-ph) |
+| HCl, NaOH, $\mathrm{Ba(OH)_2}$ | strong: just count ions | [3](#3-strong-acids-and-bases) |
+| $K_a$ of a weak acid and $c$ | $[\mathrm{H^+}]\approx\sqrt{K_ac}$ | [4](#4-weak-acids) |
+| $\mathrm{NH_3}$, or "$K_a$ from $K_b$" | mirror with $[\mathrm{OH^-}]$; $K_aK_b=K_w$ | [5](#5-weak-bases-and-partners) |
+| the same ion comes from elsewhere | common ion pushes back | [6](#6-the-common-ion-effect) |
+| a salt in water | which ion is a weak acid or base? | [7](#7-salts-in-water) |
+| weak acid **and** its salt | $\mathrm{pH}=\mathrm pK_a+\log\frac{\text{salt}}{\text{acid}}$ | [8](#8-buffers) |
+| "titrated", "indicator" | which region of the curve? | [9](#9-titration-curves-and-indicat) |
+| $K_{sp}$, "precipitate" | $Q$ against $K_{sp}$; $s^2$ or $4s^3$ | [10](#10-solubility-product) |
+| $K_1$, $K_2$ | first step makes the pH; middle ion: mean of both p$K$ | [11](#11-acids-with-several-steps) |
+| two acids or acid and base mixed | react first, then who wins | [12](#12-mixtures) |
+| two salts, pH and solubility, selective precipitation | one value for the common ion | [13](#13-solubility-harder-cases) |
+| a solid dissolves in ammonia | $K=K_{sp}K_f$ | [14](#14-complex-ions) |
+
+</details>
+
+---
+
 <a id="1-what-is-an-acid-what-is-a-ba"></a>
 ## 1. What is an acid, what is a base?
 
@@ -63,6 +93,34 @@ $$\mathrm{NH_3+H_2O\rightleftharpoons NH_4^++OH^-}$$
 > $\mathrm{BF_3}$ and $\mathrm{Al^{3+}}$ are only Lewis acids. They have no proton to give.
 
 </details>
+
+<details><summary>🧭 <b>Use it:</b> when, when not, small example, 30-second question</summary>
+
+![1. How to use it](./assets/cards/c1-use.webp)
+
+**When do I use it?**
+
+- "Conjugate", "Lewis".
+
+**When does it fail?** A conjugate pair differs by exactly **one** $\mathrm{H^+}$.
+
+**Do not mix it up with.** **Brønsted:** proton. **Lewis:** electron pair.
+
+**Small example.** Conjugate base of $\mathrm{H_2PO_4^-}$?
+
+$\mathrm{HPO_4^{2-}}$.
+
+**30-second question.** Strong acid: its conjugate base?
+
+<details><summary>Answer</summary>
+
+Very weak.
+
+</details>
+
+</details>
+
+📖 [Lesson 1: An acid gives a proton away](./00-learn.md#l1) · ✏️ [B1](./02-solved-numericals.md#b1) [B2](./02-solved-numericals.md#b2)
 
 ---
 
@@ -93,6 +151,34 @@ $$\boxed{\mathrm{pH}=-\log\mathrm{[H^+]},\qquad\mathrm{pH+pOH}=14}$$
 
 </details>
 
+<details><summary>🧭 <b>Use it:</b> when, when not, small example, 30-second question</summary>
+
+![2. How to use it](./assets/cards/c2-use.webp)
+
+**When do I use it?**
+
+- Neutral, pH, $K_w$, temperature.
+
+**When does it fail?** pH $7$ is neutral only at $25\ °$C.
+
+**Do not mix it up with.** Neutral means $[\mathrm{H^+}]=[\mathrm{OH^-}]$.
+
+**Small example.** $[\mathrm{OH^-}]=10^{-4}$ at $25\ °$C. pH?
+
+$14-4=10$.
+
+**30-second question.** pH falls by $1$. $[\mathrm{H^+}]$?
+
+<details><summary>Answer</summary>
+
+Ten times larger.
+
+</details>
+
+</details>
+
+📖 [Lesson 2: Water splits itself: the pH scale](./00-learn.md#l2) · ✏️ [B5](./02-solved-numericals.md#b5) [B6](./02-solved-numericals.md#b6) [A7](./02-solved-numericals.md#a7) · 🎓 [JM1](./06-iit-jee.md#jm1) [JM4](./06-iit-jee.md#jm4) [JA1](./06-iit-jee.md#ja1)
+
 ---
 
 <a id="3-strong-acids-and-bases"></a>
@@ -118,6 +204,34 @@ $$\mathrm{[H^+]}=\frac{c+\sqrt{c^2+4K_w}}2$$
 > $10^{-8}$ M HCl has pH $6.98$, not $8$. An acid never gives a basic solution.
 
 </details>
+
+<details><summary>🧭 <b>Use it:</b> when, when not, small example, 30-second question</summary>
+
+![3. How to use it](./assets/cards/c3-use.webp)
+
+**When do I use it?**
+
+- HCl, $\mathrm{HNO_3}$, NaOH, KOH, $\mathrm{Ba(OH)_2}$.
+
+**When does it fail?** Below about $10^{-6}$ M the water counts too.
+
+**Do not mix it up with.** $\mathrm{Ba(OH)_2}$ gives **two** $\mathrm{OH^-}$.
+
+**Small example.** $0.02$ M HCl?
+
+$-\log0.02=1.7$.
+
+**30-second question.** $10^{-8}$ M NaOH: pH above or below $7$?
+
+<details><summary>Answer</summary>
+
+Slightly above.
+
+</details>
+
+</details>
+
+📖 [Lesson 3: Strong acids and bases: just count](./00-learn.md#l3) · ✏️ [B3](./02-solved-numericals.md#b3) [B4](./02-solved-numericals.md#b4) [M1](./02-solved-numericals.md#m1) [M2](./02-solved-numericals.md#m2) · 🎓 [JM1](./06-iit-jee.md#jm1) [JM2](./06-iit-jee.md#jm2) [JM5](./06-iit-jee.md#jm5)
 
 ---
 
@@ -148,6 +262,34 @@ $$\mathrm{pH}=\frac12(\mathrm pK_a-\log c)$$
 
 </details>
 
+<details><summary>🧭 <b>Use it:</b> when, when not, small example, 30-second question</summary>
+
+![4. How to use it](./assets/cards/c4-use.webp)
+
+**When do I use it?**
+
+- Only a weak acid in water.
+
+**When does it fail?** The root is good only for small $\alpha$ (below about $5\%$).
+
+**Do not mix it up with.** Dilution: $\alpha$ **grows**, $[\mathrm{H^+}]$ **falls**.
+
+**Small example.** $c=0.01$, $K_a=10^{-6}$?
+
+$[\mathrm{H^+}]=10^{-4}$, pH $4$.
+
+**30-second question.** Does $K_a$ change on dilution?
+
+<details><summary>Answer</summary>
+
+No.
+
+</details>
+
+</details>
+
+📖 [Lesson 4: Weak acids: most stay together](./00-learn.md#l4) · ✏️ [B7](./02-solved-numericals.md#b7) [M3](./02-solved-numericals.md#m3) [A14](./02-solved-numericals.md#a14) · 🎓 [JM3](./06-iit-jee.md#jm3) [JA1](./06-iit-jee.md#ja1)
+
 ---
 
 <a id="5-weak-bases-and-partners"></a>
@@ -173,6 +315,34 @@ $$\boxed{K_a\cdot K_b=K_w,\qquad\mathrm pK_a+\mathrm pK_b=14}$$
 > It is only a coincidence that acetic acid and ammonia have the same number. They are not partners.
 
 </details>
+
+<details><summary>🧭 <b>Use it:</b> when, when not, small example, 30-second question</summary>
+
+![5. How to use it](./assets/cards/c5-use.webp)
+
+**When do I use it?**
+
+- Ammonia or the partner of a weak acid.
+
+**When does it fail?** The root gives $[\mathrm{OH^-}]$: one step more to the pH.
+
+**Do not mix it up with.** $K_aK_b=K_w$ only for **partners**.
+
+**Small example.** $K_a=10^{-5}$. $K_b$ of its anion?
+
+$10^{-9}$.
+
+**30-second question.** pOH $3$: pH?
+
+<details><summary>Answer</summary>
+
+$11$.
+
+</details>
+
+</details>
+
+📖 [Lesson 5: The mirror: weak bases, and partners](./00-learn.md#l5) · ✏️ [B8](./02-solved-numericals.md#b8) [B9](./02-solved-numericals.md#b9) · 🎓 [JM4](./06-iit-jee.md#jm4)
 
 ---
 
@@ -201,6 +371,34 @@ $$\alpha\approx\frac{K_a}{c'}$$
 
 </details>
 
+<details><summary>🧭 <b>Use it:</b> when, when not, small example, 30-second question</summary>
+
+![6. How to use it](./assets/cards/c6-use.webp)
+
+**When do I use it?**
+
+- A weak acid with its salt or with a strong acid.
+
+**When does it fail?** $\sqrt{K_ac}$ fails, since $\mathrm{H^+}$ and the anion are not equal.
+
+**Do not mix it up with.** $K_a$ stays, $\alpha$ falls.
+
+**Small example.** $0.1$ M acid, $K_a=10^{-5}$, with $0.01$ M HCl. $\alpha$?
+
+$\dfrac{10^{-5}}{0.01}=10^{-3}$.
+
+**30-second question.** AgCl in NaCl solution?
+
+<details><summary>Answer</summary>
+
+Less soluble.
+
+</details>
+
+</details>
+
+📖 [Lesson 6: Pushed back: the common ion](./00-learn.md#l6) · ✏️ [B10](./02-solved-numericals.md#b10) [M4](./02-solved-numericals.md#m4) [M12](./02-solved-numericals.md#m12) [A4](./02-solved-numericals.md#a4) · 🎓 [JM9](./06-iit-jee.md#jm9) [JA5](./06-iit-jee.md#ja5) [JA6](./06-iit-jee.md#ja6)
+
 ---
 
 <a id="7-salts-in-water"></a>
@@ -225,6 +423,34 @@ $$\mathrm{CH_3COO^-+H_2O\rightleftharpoons CH_3COOH+OH^-},\qquad K_h=\frac{K_w}{
 > Do not learn the table. The ion is a weak base with $K_b=\dfrac{K_w}{K_a}$, and you know how to do weak bases.
 
 </details>
+
+<details><summary>🧭 <b>Use it:</b> when, when not, small example, 30-second question</summary>
+
+![7. How to use it](./assets/cards/c7-use.webp)
+
+**When do I use it?**
+
+- "pH of a salt solution".
+
+**When does it fail?** Ions of strong acids and bases do nothing.
+
+**Do not mix it up with.** Weak acid's anion: basic. Weak base's cation: acidic.
+
+**Small example.** KCN?
+
+Basic: HCN is weak.
+
+**30-second question.** $\mathrm{FeCl_3}$ solution?
+
+<details><summary>Answer</summary>
+
+Acidic.
+
+</details>
+
+</details>
+
+📖 [Lesson 7: Salt water that is not neutral](./00-learn.md#l7) · ✏️ [B11](./02-solved-numericals.md#b11) [M5](./02-solved-numericals.md#m5) [M6](./02-solved-numericals.md#m6) [M7](./02-solved-numericals.md#m7) [A8](./02-solved-numericals.md#a8) · 🎓 [JA10](./06-iit-jee.md#ja10)
 
 ---
 
@@ -255,6 +481,34 @@ $$\boxed{\mathrm{pH}=\mathrm pK_a+\log\frac{\text{base}}{\text{acid}}}$$
 
 </details>
 
+<details><summary>🧭 <b>Use it:</b> when, when not, small example, 30-second question</summary>
+
+![8. How to use it](./assets/cards/c8-use.webp)
+
+**When do I use it?**
+
+- Weak acid and its salt, or strong base added in too small amount.
+
+**When does it fail?** HCl with NaCl is no buffer.
+
+**Do not mix it up with.** Use **moles** in the ratio: the volume cancels.
+
+**Small example.** Salt to acid $10:1$, $\mathrm pK_a=5$?
+
+pH $6$.
+
+**30-second question.** Best buffer at which pH?
+
+<details><summary>Answer</summary>
+
+At pH $=\mathrm pK_a$.
+
+</details>
+
+</details>
+
+📖 [Lesson 8: The buffer: a pH that does not move](./00-learn.md#l8) · ✏️ [B12](./02-solved-numericals.md#b12) [B13](./02-solved-numericals.md#b13) [M8](./02-solved-numericals.md#m8) [M9](./02-solved-numericals.md#m9) [M10](./02-solved-numericals.md#m10) [A6](./02-solved-numericals.md#a6) · 🎓 [JM6](./06-iit-jee.md#jm6) [JM7](./06-iit-jee.md#jm7) [JM8](./06-iit-jee.md#jm8)
+
 ---
 
 <a id="9-titration-curves-and-indicat"></a>
@@ -283,6 +537,34 @@ $$\boxed{\mathrm{pH}=\mathrm pK_a+\log\frac{\text{base}}{\text{acid}}}$$
 > Methyl orange $3.1$ to $4.4$ (red to yellow). Phenolphthalein $8.2$ to $10$ (colourless to pink).
 
 </details>
+
+<details><summary>🧭 <b>Use it:</b> when, when not, small example, 30-second question</summary>
+
+![9. How to use it](./assets/cards/c9-use.webp)
+
+**When do I use it?**
+
+- "Titrated", "after ... mL", "which indicator".
+
+**When does it fail?** The equivalence point is not always at $7$.
+
+**Do not mix it up with.** Start: weak acid. Middle: buffer. Equivalence: salt. After: strong base.
+
+**Small example.** Half way: pH?
+
+$\mathrm pK_a$.
+
+**30-second question.** Weak acid with strong base: indicator?
+
+<details><summary>Answer</summary>
+
+Phenolphthalein.
+
+</details>
+
+</details>
+
+📖 [Lesson 9: Drop by drop: the titration curve](./00-learn.md#l9) · ✏️ [M15](./02-solved-numericals.md#m15) [A5](./02-solved-numericals.md#a5) [A15](./02-solved-numericals.md#a15) · 🎓 [JA3](./06-iit-jee.md#ja3)
 
 ---
 
@@ -319,6 +601,34 @@ $$\boxed{K_{sp}=[\text{cation}]^m[\text{anion}]^n}$$
 
 </details>
 
+<details><summary>🧭 <b>Use it:</b> when, when not, small example, 30-second question</summary>
+
+![10. How to use it](./assets/cards/c10-use.webp)
+
+**When do I use it?**
+
+- "Solubility", "saturated", "falls out".
+
+**When does it fail?** Compare $K_{sp}$ directly only for the same type of formula.
+
+**Do not mix it up with.** AB: $s^2$. $\mathrm{A_2B}$: $4s^3$.
+
+**Small example.** $K_{sp}=4\times10^{-12}$, type $\mathrm{AB_2}$?
+
+$s^3=10^{-12}$, $s=10^{-4}$ M.
+
+**30-second question.** $Q\lt K_{sp}$?
+
+<details><summary>Answer</summary>
+
+Nothing falls out.
+
+</details>
+
+</details>
+
+📖 [Lesson 10: How much of a solid dissolves?](./00-learn.md#l10) · ✏️ [B14](./02-solved-numericals.md#b14) [B15](./02-solved-numericals.md#b15) [M11](./02-solved-numericals.md#m11) [M12](./02-solved-numericals.md#m12) [M13](./02-solved-numericals.md#m13) [M14](./02-solved-numericals.md#m14) · 🎓 [JA5](./06-iit-jee.md#ja5) [JA6](./06-iit-jee.md#ja6) [JA9](./06-iit-jee.md#ja9)
+
 ---
 
 <a id="11-acids-with-several-steps"></a>
@@ -346,6 +656,34 @@ nearly without influence of $c$.
 
 </details>
 
+<details><summary>🧭 <b>Use it:</b> when, when not, small example, 30-second question</summary>
+
+![11. How to use it](./assets/cards/c11-use.webp)
+
+**When do I use it?**
+
+- $\mathrm{H_2CO_3}$, $\mathrm{H_2S}$, $\mathrm{H_2SO_4}$, $\mathrm{NaHCO_3}$.
+
+**When does it fail?** The second step is not always negligible: see $\mathrm{H_2SO_4}$.
+
+**Do not mix it up with.** Middle ion: $\dfrac{\mathrm pK_1+\mathrm pK_2}2$.
+
+**Small example.** $\mathrm pK_1=4$, $\mathrm pK_2=8$: salt NaHA?
+
+pH $6$.
+
+**30-second question.** Why is $K_2\lt K_1$?
+
+<details><summary>Answer</summary>
+
+$\mathrm{H^+}$ must leave a negative ion.
+
+</details>
+
+</details>
+
+📖 [Lesson 12: Acids that give twice](./00-learn.md#l12) · ✏️ [A1](./02-solved-numericals.md#a1) [A2](./02-solved-numericals.md#a2) [A8](./02-solved-numericals.md#a8) [A13](./02-solved-numericals.md#a13) · 🎓 [JM10](./06-iit-jee.md#jm10) [JA2](./06-iit-jee.md#ja2) [JA9](./06-iit-jee.md#ja9)
+
 ---
 
 <a id="12-mixtures"></a>
@@ -371,6 +709,34 @@ nearly without influence of $c$.
 > Always do the reaction first, as if it went to the end. Only then think about equilibrium.
 
 </details>
+
+<details><summary>🧭 <b>Use it:</b> when, when not, small example, 30-second question</summary>
+
+![12. How to use it](./assets/cards/c12-use.webp)
+
+**When do I use it?**
+
+- Two solutions are mixed, or two acids are in one.
+
+**When does it fail?** Do not add pH values.
+
+**Do not mix it up with.** First the **reaction** in moles, then the equilibrium.
+
+**Small example.** Strong $0.1$ M with weak acid?
+
+The strong one alone gives the pH.
+
+**30-second question.** Two weak acids?
+
+<details><summary>Answer</summary>
+
+$\sqrt{K_1c_1+K_2c_2}$.
+
+</details>
+
+</details>
+
+📖 [Lesson 14: Which case is it? The big decision](./00-learn.md#l14) · ✏️ [M1](./02-solved-numericals.md#m1) [M8](./02-solved-numericals.md#m8) [A3](./02-solved-numericals.md#a3) [A4](./02-solved-numericals.md#a4) · 🎓 [JM6](./06-iit-jee.md#jm6) [JA10](./06-iit-jee.md#ja10)
 
 ---
 
@@ -400,6 +766,34 @@ $$\frac{\mathrm{[Br^-]}}{\mathrm{[Cl^-]}}=\frac{K_{sp}(\mathrm{AgBr})}{K_{sp}(\m
 
 </details>
 
+<details><summary>🧭 <b>Use it:</b> when, when not, small example, 30-second question</summary>
+
+![13. How to use it](./assets/cards/c13-use.webp)
+
+**When do I use it?**
+
+- Two salts with a common ion, or pH decides what falls out.
+
+**When does it fail?** $\sqrt{K_{sp}}$ of the less soluble salt is wrong here.
+
+**Do not mix it up with.** One solution has **one** $[\mathrm{Ag^+}]$ for both salts.
+
+**Small example.** $K_1=9\times10^{-10}$, $K_2=16\times10^{-10}$ (type AB). $[\mathrm{Ag^+}]$?
+
+$\sqrt{25\times10^{-10}}=5\times10^{-5}$ M.
+
+**30-second question.** Acid added to CuS or FeS: which dissolves?
+
+<details><summary>Answer</summary>
+
+FeS: larger $K_{sp}$.
+
+</details>
+
+</details>
+
+📖 [Lesson 11: Who falls out first?](./00-learn.md#l11), [Lesson 13: How to dissolve a stubborn salt](./00-learn.md#l13) · ✏️ [A2](./02-solved-numericals.md#a2) [A9](./02-solved-numericals.md#a9) [A10](./02-solved-numericals.md#a10) [A12](./02-solved-numericals.md#a12) · 🎓 [JA4](./06-iit-jee.md#ja4) [JA7](./06-iit-jee.md#ja7) [JA8](./06-iit-jee.md#ja8)
+
 ---
 
 <a id="14-complex-ions"></a>
@@ -427,6 +821,34 @@ $$\boxed{\frac s{c-2s}=\sqrt{K_{sp}K_f}}$$
 > Too much of a common ion can also **dissolve** a salt: AgCl in strong HCl forms $\mathrm{[AgCl_2]^-}$.
 
 </details>
+
+<details><summary>🧭 <b>Use it:</b> when, when not, small example, 30-second question</summary>
+
+![14. How to use it](./assets/cards/c14-use.webp)
+
+**When do I use it?**
+
+- Ammonia or cyanide with a solid.
+
+**When does it fail?** The free ligand is less than at the start: $2$ per metal ion are used.
+
+**Do not mix it up with.** Add the equations: multiply $K_{sp}$ and $K_f$.
+
+**Small example.** $K_{sp}=10^{-10}$, $K_f=10^{8}$?
+
+$K=10^{-2}$.
+
+**30-second question.** AgI ($8\times10^{-17}$) in ammonia?
+
+<details><summary>Answer</summary>
+
+Hardly dissolves.
+
+</details>
+
+</details>
+
+📖 [Lesson 13: How to dissolve a stubborn salt](./00-learn.md#l13) · ✏️ [A11](./02-solved-numericals.md#a11) · 🎓 [JA4](./06-iit-jee.md#ja4) [JA7](./06-iit-jee.md#ja7) [JA8](./06-iit-jee.md#ja8)
 
 ---
 

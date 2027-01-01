@@ -1062,7 +1062,8 @@ A Carnot engine works between $900$ K and $T$, a second one uses its waste heat 
 **1. What do the words tell me?**
 
 - "uses its waste heat" → the heat $Q$ at $T$ is the same for both
-- "equal efficiencies" → equal ratios; "equal work" => equal differences
+- "equal efficiencies" → equal ratios
+- "equal work" → equal differences
 
 **2. Which idea, and why?** **Carnot:** $Q\propto T$, so $W\propto T_1-T_2$.
 

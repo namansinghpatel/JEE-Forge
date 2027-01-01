@@ -4,11 +4,13 @@
 > **Prerequisites:** [Mole Concept](../01-mole-concept/01-concepts.md) and [Chemical Bonding](../04-chemical-bonding/01-concepts.md) (electronegativity)
 > **JEE weightage:** Medium as a chapter, high as a tool: oxidation numbers and n-factors are needed in mole concept, p-block, d-block and electrochemistry.
 
-> 🌱 **New to this chapter? Start with [Learn It Step by Step](./00-learn.md).** This page is for revision.
+> 🌱 **New to this chapter? Start with [Learn It Step by Step](./00-learn.md).** This page is the bridge from learning to solving: open **🧭 Use it** in every section.
 
 > 🖨️ **Print it in colour:** [concepts.pdf](./assets/concepts.pdf)
 
 ## 📑 Index
+
+**Stuck on a question? Start here:** [🧭 Which idea do I need?](#which-idea)
 
 1. [Oxidation and reduction](#1-oxidation-and-reduction)
 2. [Rules for oxidation numbers](#2-rules-for-oxidation-numbers)
@@ -36,6 +38,34 @@ Related: [Solved Numericals](./02-solved-numericals.md) · [Practice Range](./03
 ## 🗺️ Concept map
 
 ![Redox Reactions concept map](./assets/cards/c0.webp)
+
+---
+
+<a id="which-idea"></a>
+## 🧭 Which idea do I need?
+
+![Which idea do I need?](./assets/cards/which-idea.webp)
+
+<details><summary>📝 Text version (with links)</summary>
+
+| The question says | Think of | Section |
+|---|---|---|
+| "oxidised", "reduced" | who loses electrons? | [1](#1-oxidation-and-reduction) |
+| "find the oxidation number" | safe ones first (F, H, O), sum = charge | [2](#2-rules-for-oxidation-numbers) |
+| ions, several elements | one equation for $x$ | [3](#3-finding-oxidation-numbers) |
+| "name the agents" | the taker is the oxidising agent | [4](#4-oxidising-and-reducing-agent) |
+| "which type", "is it redox" | does a number change? | [5](#5-types-of-redox-reactions) |
+| one element goes up **and** down | disproportionation; the reverse | [6](#6-one-element-two-directions) |
+| "balance" with formulas of salts | cross the electron numbers | [7](#7-balancing-with-oxidation-num) |
+| "in acid" | O, $\mathrm{H_2O}$, $\mathrm{H^+}$, electrons | [8](#8-half-reactions-in-acid) |
+| "in a base" | as in acid, then add $\mathrm{OH^-}$ on both sides | [9](#9-half-reactions-in-a-base) |
+| zinc and copper, wire | oxidation at the anode | [10](#10-the-daniell-cell) |
+| a number too high, a fraction | draw the molecule: O–O, S–S | [11](#11-when-the-formula-misleads) |
+| "electrons per formula", equivalent mass | n-factor: add all atoms that change | [12](#12-the-n-factor) |
+| "needs ... mL of $\mathrm{KMnO_4}$", iodine, thiosulphate | electrons given = electrons taken | [13](#13-redox-titrations) |
+| $E^\circ$ values, "does it react" | $E^\circ_{cell}\gt 0$ | [14](#14-will-the-reaction-run) |
+
+</details>
 
 ---
 
@@ -67,6 +97,34 @@ $$\boxed{\text{electrons lost}=\text{electrons gained}}$$
 
 </details>
 
+<details><summary>🧭 <b>Use it:</b> when, when not, small example, 30-second question</summary>
+
+![1. How to use it](./assets/cards/c1-use.webp)
+
+**When do I use it?**
+
+- "Oxidised", "reduced", "transferred electrons".
+
+**When does it fail?** Oxidation does not need oxygen.
+
+**Do not mix it up with.** **Loses** electrons: oxidised. **Gains**: reduced.
+
+**Small example.** $\mathrm{2Na+Cl_2\to2NaCl}$: who is oxidised?
+
+Na: $0\to+1$.
+
+**30-second question.** Can one happen without the other?
+
+<details><summary>Answer</summary>
+
+Never.
+
+</details>
+
+</details>
+
+📖 [Lesson 1: Electrons change their owner](./00-learn.md#l1) · ✏️ [B1](./02-solved-numericals.md#b1) [B8](./02-solved-numericals.md#b8) · 🎓 [JA7](./06-iit-jee.md#ja7)
+
 ---
 
 <a id="2-rules-for-oxidation-numbers"></a>
@@ -97,6 +155,34 @@ $$\boxed{\text{sum of all oxidation numbers}=\text{charge}}$$
 
 </details>
 
+<details><summary>🧭 <b>Use it:</b> when, when not, small example, 30-second question</summary>
+
+![2. How to use it](./assets/cards/c2-use.webp)
+
+**When do I use it?**
+
+- An oxidation number is asked.
+
+**When does it fail?** O is not always $-2$, H not always $+1$.
+
+**Do not mix it up with.** Order: F, then metals of groups $1$ and $2$, then H, then O.
+
+**Small example.** O in $\mathrm{Na_2O_2}$?
+
+$2+2x=0$: $-1$.
+
+**30-second question.** H in $\mathrm{CaH_2}$?
+
+<details><summary>Answer</summary>
+
+$-1$.
+
+</details>
+
+</details>
+
+📖 [Lesson 2: The oxidation number: keeping the books](./00-learn.md#l2) · ✏️ [B2](./02-solved-numericals.md#b2) [B5](./02-solved-numericals.md#b5) [B6](./02-solved-numericals.md#b6) · 🎓 [JM1](./06-iit-jee.md#jm1) [JM2](./06-iit-jee.md#jm2) [JM10](./06-iit-jee.md#jm10)
+
 ---
 
 <a id="3-finding-oxidation-numbers"></a>
@@ -123,6 +209,34 @@ Call the unknown $x$ and use the sum.
 
 </details>
 
+<details><summary>🧭 <b>Use it:</b> when, when not, small example, 30-second question</summary>
+
+![3. How to use it](./assets/cards/c3-use.webp)
+
+**When do I use it?**
+
+- A formula with one unknown.
+
+**When does it fail?** In an ion the sum is the **charge**, not zero.
+
+**Do not mix it up with.** The result is for **one** atom.
+
+**Small example.** P in $\mathrm{HPO_4^{2-}}$?
+
+$1+x-8=-2$: $+5$.
+
+**30-second question.** Cr in $\mathrm{CrO_4^{2-}}$?
+
+<details><summary>Answer</summary>
+
+$+6$.
+
+</details>
+
+</details>
+
+📖 [Lesson 2: The oxidation number: keeping the books](./00-learn.md#l2) · ✏️ [B3](./02-solved-numericals.md#b3) [B4](./02-solved-numericals.md#b4) [M9](./02-solved-numericals.md#m9) · 🎓 [JM1](./06-iit-jee.md#jm1) [JM2](./06-iit-jee.md#jm2) [JM10](./06-iit-jee.md#jm10)
+
 ---
 
 <a id="4-oxidising-and-reducing-agent"></a>
@@ -148,6 +262,34 @@ Call the unknown $x$ and use the sum.
 > This looks only at the named element. The $\mathrm{H^+}$ of $\mathrm{H_2S}$ could still take electrons from a metal.
 
 </details>
+
+<details><summary>🧭 <b>Use it:</b> when, when not, small example, 30-second question</summary>
+
+![4. How to use it](./assets/cards/c4-use.webp)
+
+**When do I use it?**
+
+- "Agent", "stronger".
+
+**When does it fail?** The oxidising agent is itself **reduced**.
+
+**Do not mix it up with.** Highest number: only oxidising. Lowest: only reducing. Between: both.
+
+**Small example.** $\mathrm{H_2S}$: oxidising or reducing?
+
+S is $-2$, lowest: reducing.
+
+**30-second question.** $\mathrm{SO_2}$?
+
+<details><summary>Answer</summary>
+
+Both are possible.
+
+</details>
+
+</details>
+
+📖 [Lesson 4: Takers and givers](./00-learn.md#l4) · ✏️ [B8](./02-solved-numericals.md#b8) [M14](./02-solved-numericals.md#m14) [A10](./02-solved-numericals.md#a10) · 🎓 [JA6](./06-iit-jee.md#ja6)
 
 ---
 
@@ -181,6 +323,34 @@ Call the unknown $x$ and use the sum.
 
 </details>
 
+<details><summary>🧭 <b>Use it:</b> when, when not, small example, 30-second question</summary>
+
+![5. How to use it](./assets/cards/c5-use.webp)
+
+**When do I use it?**
+
+- "Name the type", "redox or not".
+
+**When does it fail?** Acid with base and most precipitations are no redox reactions.
+
+**Do not mix it up with.** An element on one side only: surely redox.
+
+**Small example.** $\mathrm{AgNO_3+NaCl\to AgCl+NaNO_3}$?
+
+No number changes: not redox.
+
+**30-second question.** $\mathrm{2KClO_3\to2KCl+3O_2}$?
+
+<details><summary>Answer</summary>
+
+Redox, decomposition.
+
+</details>
+
+</details>
+
+📖 [Lesson 5: Up, down, both at once](./00-learn.md#l5) · ✏️ [B7](./02-solved-numericals.md#b7) [B9](./02-solved-numericals.md#b9) · 🎓 [JM4](./06-iit-jee.md#jm4)
+
 ---
 
 <a id="6-one-element-two-directions"></a>
@@ -206,6 +376,34 @@ Call the unknown $x$ and use the sum.
 
 </details>
 
+<details><summary>🧭 <b>Use it:</b> when, when not, small example, 30-second question</summary>
+
+![6. How to use it](./assets/cards/c6-use.webp)
+
+**When do I use it?**
+
+- The same element stands in two products or two reactants.
+
+**When does it fail?** The element must have a middle number to disproportionate.
+
+**Do not mix it up with.** **Dis**proportionation: one → two. **Com**proportionation: two → one.
+
+**Small example.** $\mathrm{2H_2S+SO_2\to3S+2H_2O}$?
+
+$-2$ and $+4\to0$: comproportionation.
+
+**30-second question.** Can $\mathrm{F_2}$ disproportionate?
+
+<details><summary>Answer</summary>
+
+No, F has no positive number.
+
+</details>
+
+</details>
+
+📖 [Lesson 5: Up, down, both at once](./00-learn.md#l5) · ✏️ [B11](./02-solved-numericals.md#b11) [M4](./02-solved-numericals.md#m4) [M8](./02-solved-numericals.md#m8) [A4](./02-solved-numericals.md#a4) · 🎓 [JM4](./06-iit-jee.md#jm4)
+
 ---
 
 <a id="7-balancing-with-oxidation-num"></a>
@@ -228,6 +426,34 @@ $$\mathrm{3Cu+8HNO_3\to3Cu(NO_3)_2+2NO+4H_2O}$$
 > Count the electrons for the whole formula: $\mathrm{Cr_2O_7^{2-}}$ takes $2\cdot3=6$, $\mathrm{C_2O_4^{2-}}$ gives $2\cdot1=2$.
 
 </details>
+
+<details><summary>🧭 <b>Use it:</b> when, when not, small example, 30-second question</summary>
+
+![7. How to use it](./assets/cards/c7-use.webp)
+
+**When do I use it?**
+
+- Balancing with full formulas.
+
+**When does it fail?** Count **all** atoms of the element in the formula.
+
+**Do not mix it up with.** Electrons lost = electrons gained. Then the rest: metals, O, H.
+
+**Small example.** Up by $2$, down by $3$. Factors?
+
+$3$ and $2$.
+
+**30-second question.** Why does nitric acid need extra molecules?
+
+<details><summary>Answer</summary>
+
+Some only give nitrate for the salt.
+
+</details>
+
+</details>
+
+📖 [Lesson 6: Balance by crossing](./00-learn.md#l6) · ✏️ [B13](./02-solved-numericals.md#b13) [M5](./02-solved-numericals.md#m5) [M6](./02-solved-numericals.md#m6) [A5](./02-solved-numericals.md#a5) · 🎓 [JA8](./06-iit-jee.md#ja8)
 
 ---
 
@@ -259,6 +485,34 @@ $$\mathrm{MnO_4^-+5Fe^{2+}+8H^+\to Mn^{2+}+5Fe^{3+}+4H_2O}$$
 
 </details>
 
+<details><summary>🧭 <b>Use it:</b> when, when not, small example, 30-second question</summary>
+
+![8. How to use it](./assets/cards/c8-use.webp)
+
+**When do I use it?**
+
+- "In acid", ions.
+
+**When does it fail?** Electrons are placed by the **charge**, as the last step.
+
+**Do not mix it up with.** O with $\mathrm{H_2O}$, H with $\mathrm{H^+}$.
+
+**Small example.** $\mathrm{NO_3^-\to NO}$?
+
+$\mathrm{NO_3^-+4H^++3e^-\to NO+2H_2O}$.
+
+**30-second question.** How do you check at the end?
+
+<details><summary>Answer</summary>
+
+Atoms **and** charge.
+
+</details>
+
+</details>
+
+📖 [Lesson 7: Half reactions: always the same five steps](./00-learn.md#l7) · ✏️ [B10](./02-solved-numericals.md#b10) [B12](./02-solved-numericals.md#b12) [M1](./02-solved-numericals.md#m1) [M2](./02-solved-numericals.md#m2) [M7](./02-solved-numericals.md#m7) [A7](./02-solved-numericals.md#a7) · 🎓 [JM5](./06-iit-jee.md#jm5) [JA7](./06-iit-jee.md#ja7) [JA9](./06-iit-jee.md#ja9)
+
 ---
 
 <a id="9-half-reactions-in-a-base"></a>
@@ -286,6 +540,34 @@ $$\mathrm{2MnO_4^-+6I^-+4H_2O\to2MnO_2+3I_2+8OH^-}$$
 > A finished equation for a base contains no $\mathrm{H^+}$. One for acid contains no $\mathrm{OH^-}$.
 
 </details>
+
+<details><summary>🧭 <b>Use it:</b> when, when not, small example, 30-second question</summary>
+
+![9. How to use it](./assets/cards/c9-use.webp)
+
+**When do I use it?**
+
+- "Basic", "alkaline".
+
+**When does it fail?** No $\mathrm{H^+}$ may stand in the final equation.
+
+**Do not mix it up with.** $\mathrm{H^++OH^-}$ becomes $\mathrm{H_2O}$; cancel water on both sides.
+
+**Small example.** $\mathrm{...+4H^+\to...+2H_2O}$: change it.
+
+$\mathrm{...+2H_2O\to...+4OH^-}$.
+
+**30-second question.** Product of $\mathrm{MnO_4^-}$ in weak base?
+
+<details><summary>Answer</summary>
+
+$\mathrm{MnO_2}$.
+
+</details>
+
+</details>
+
+📖 [Lesson 8: In a base: one step more](./00-learn.md#l8) · ✏️ [M3](./02-solved-numericals.md#m3) [M4](./02-solved-numericals.md#m4) [M8](./02-solved-numericals.md#m8) [M13](./02-solved-numericals.md#m13) · 🎓 [JM6](./06-iit-jee.md#jm6) [JA5](./06-iit-jee.md#ja5)
 
 ---
 
@@ -326,6 +608,34 @@ Keep the two half reactions apart, and the electrons must run through a wire.
 
 </details>
 
+<details><summary>🧭 <b>Use it:</b> when, when not, small example, 30-second question</summary>
+
+![10. How to use it](./assets/cards/c10-use.webp)
+
+**When do I use it?**
+
+- "Cell", "wire", "salt bridge".
+
+**When does it fail?** Ions, not electrons, move in the solution.
+
+**Do not mix it up with.** **Anode:** oxidation, minus pole here. **Cathode:** reduction.
+
+**Small example.** Zn–Ag cell: which electrode gets heavier?
+
+Silver: cathode.
+
+**30-second question.** What does the salt bridge do?
+
+<details><summary>Answer</summary>
+
+It keeps both solutions neutral.
+
+</details>
+
+</details>
+
+📖 [Lesson 12: Electricity from a redox reaction](./00-learn.md#l12) · ✏️ [B14](./02-solved-numericals.md#b14)
+
 ---
 
 <a id="11-when-the-formula-misleads"></a>
@@ -352,6 +662,34 @@ Draw the structure. Bonds between **equal** atoms count zero.
 > A fraction is always an average. The electrons themselves are counted right with the average, too, if you multiply by the number of atoms.
 
 </details>
+
+<details><summary>🧭 <b>Use it:</b> when, when not, small example, 30-second question</summary>
+
+![11. How to use it](./assets/cards/c11-use.webp)
+
+**When do I use it?**
+
+- The rule gives more than the outer electrons allow, or a fraction.
+
+**When does it fail?** A fraction is an **average**, not the number of one atom.
+
+**Do not mix it up with.** O–O: each $-1$. S–S: zero for the bond.
+
+**Small example.** $\mathrm{Mn_3O_4}$?
+
+Average $\dfrac83$: $\mathrm{MnO\cdot Mn_2O_3}$.
+
+**30-second question.** Highest number for S?
+
+<details><summary>Answer</summary>
+
+$+6$.
+
+</details>
+
+</details>
+
+📖 [Lesson 3: When the rule lies: draw the molecule](./00-learn.md#l3) · ✏️ [M9](./02-solved-numericals.md#m9) [A1](./02-solved-numericals.md#a1) [A2](./02-solved-numericals.md#a2) [A3](./02-solved-numericals.md#a3) · 🎓 [JM3](./06-iit-jee.md#jm3) [JA1](./06-iit-jee.md#ja1) [JA2](./06-iit-jee.md#ja2)
 
 ---
 
@@ -383,6 +721,34 @@ Equivalent mass $=\dfrac Mn$. The coefficients of the equation are the n-factors
 > In a disproportionation only a part of the molecules is oxidised. For $\mathrm{3Br_2}$ with $5$ electrons: $n=\dfrac53$.
 
 </details>
+
+<details><summary>🧭 <b>Use it:</b> when, when not, small example, 30-second question</summary>
+
+![12. How to use it](./assets/cards/c12-use.webp)
+
+**When do I use it?**
+
+- "n-factor", "equivalent mass", "electrons per formula".
+
+**When does it fail?** The n-factor depends on the **product**, not only on the substance.
+
+**Do not mix it up with.** Acid–base: count H. Redox: count electrons.
+
+**Small example.** $\mathrm{FeC_2O_4}$ with permanganate?
+
+$1+2=3$.
+
+**30-second question.** $\mathrm{Na_2S_2O_3}$ with iodine?
+
+<details><summary>Answer</summary>
+
+$1$.
+
+</details>
+
+</details>
+
+📖 [Lesson 9: The n-factor: electrons per formula](./00-learn.md#l9) · ✏️ [B10](./02-solved-numericals.md#b10) [M13](./02-solved-numericals.md#m13) [A5](./02-solved-numericals.md#a5) [A7](./02-solved-numericals.md#a7) [A11](./02-solved-numericals.md#a11) · 🎓 [JM7](./06-iit-jee.md#jm7) [JM8](./06-iit-jee.md#jm8) [JM9](./06-iit-jee.md#jm9)
 
 ---
 
@@ -416,6 +782,34 @@ $$\mathrm{I_2+2S_2O_3^{2-}\to2I^-+S_4O_6^{2-}}$$
 
 </details>
 
+<details><summary>🧭 <b>Use it:</b> when, when not, small example, 30-second question</summary>
+
+![13. How to use it](./assets/cards/c13-use.webp)
+
+**When do I use it?**
+
+- mL of permanganate, dichromate or thiosulphate.
+
+**When does it fail?** $M_1V_1=M_2V_2$ without n-factors is wrong here.
+
+**Do not mix it up with.** $n_1M_1V_1=n_2M_2V_2$, with $n$ = electrons.
+
+**Small example.** $10$ mL $0.02$ M $\mathrm{KMnO_4}$ (acid): mmol electrons?
+
+$0.2(5)=1$.
+
+**30-second question.** Why does $\mathrm{KMnO_4}$ need no indicator?
+
+<details><summary>Answer</summary>
+
+It is violet itself.
+
+</details>
+
+</details>
+
+📖 [Lesson 10: Titration with a colour of its own](./00-learn.md#l10), [Lesson 11: Iodine as a messenger, and what is left over](./00-learn.md#l11) · ✏️ [M10](./02-solved-numericals.md#m10) [M11](./02-solved-numericals.md#m11) [M12](./02-solved-numericals.md#m12) [A6](./02-solved-numericals.md#a6) [A8](./02-solved-numericals.md#a8) [A9](./02-solved-numericals.md#a9) [A12](./02-solved-numericals.md#a12) [A13](./02-solved-numericals.md#a13) [A15](./02-solved-numericals.md#a15) · 🎓 [JM7](./06-iit-jee.md#jm7) [JM8](./06-iit-jee.md#jm8) [JA10](./06-iit-jee.md#ja10)
+
 ---
 
 <a id="14-will-the-reaction-run"></a>
@@ -443,6 +837,34 @@ $$E^\circ_{3}=\frac{n_1E^\circ_1+n_2E^\circ_2}{n_1+n_2}$$
 > $\mathrm{Fe^{3+}}$ and Fe comproportionate: $\mathrm{2Fe^{3+}+Fe\to3Fe^{2+}}$. An iron nail keeps an $\mathrm{Fe^{2+}}$ solution fresh.
 
 </details>
+
+<details><summary>🧭 <b>Use it:</b> when, when not, small example, 30-second question</summary>
+
+![14. How to use it](./assets/cards/c14-use.webp)
+
+**When do I use it?**
+
+- $E^\circ$ values are given.
+
+**When does it fail?** Never multiply $E^\circ$ by coefficients.
+
+**Do not mix it up with.** Higher $E^\circ$ **takes** electrons.
+
+**Small example.** Zn ($-0.76$) in $\mathrm{Fe^{2+}}$ ($-0.44$)?
+
+$+0.32$ V: runs.
+
+**30-second question.** New couple from two others: what do you add?
+
+<details><summary>Answer</summary>
+
+$nE^\circ$, not $E^\circ$.
+
+</details>
+
+</details>
+
+📖 [Lesson 13: Will it run by itself?](./00-learn.md#l13) · ✏️ [B15](./02-solved-numericals.md#b15) [M14](./02-solved-numericals.md#m14) [M15](./02-solved-numericals.md#m15) [A14](./02-solved-numericals.md#a14)
 
 ---
 

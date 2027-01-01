@@ -1650,7 +1650,8 @@ A star radiates most at $290$ nm. Find its surface temperature. How many times m
 **2. What do the words tell me?**
 
 - "black body", "maximum" → Stefan and Wien
-- "small excess" → Newton; "ice" => pond
+- "small excess" → Newton
+- "ice" → pond
 
 **3. What do I want, and what is my plan?**
 
