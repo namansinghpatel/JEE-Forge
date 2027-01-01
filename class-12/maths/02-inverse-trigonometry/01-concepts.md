@@ -4,11 +4,13 @@
 > **Prerequisites:** trigonometry (Class 11, Ch 8), inverse of a function (Class 12, Ch 1)
 > **JEE weightage:** High: one question in almost every JEE Main paper (domain, sum of a series, equation). In Advanced often inside limits, integrals and range questions.
 
-> 🌱 **New to this chapter? Start with [Learn It Step by Step](./00-learn.md).** This page is for revision.
+> 🌱 **New to this chapter? Start with [Learn It Step by Step](./00-learn.md).** This page is the bridge from learning to solving: open **🧭 Use it** in every section.
 
 > 🖨️ **Print it in colour:** [concepts.pdf](./assets/concepts.pdf)
 
 ## 📑 Index
+
+**Stuck on a question? Start here:** [🧭 Which idea do I need?](#which-idea)
 
 1. [What is it?](#1-what-is-it)
 2. [Domain and range](#2-domain-and-range)
@@ -41,6 +43,36 @@ Related: [Solved Numericals](./02-solved-numericals.md) · [Practice Range](./03
 
 ---
 
+<a id="which-idea"></a>
+## 🧭 Which idea do I need?
+
+![Which idea do I need?](./assets/cards/which-idea.webp)
+
+<details><summary>📝 Text version (with links)</summary>
+
+| The question says | Think of | Section |
+|---|---|---|
+| "find $\sin^{-1}\ldots$" | which angle **in the range** has this value? | [1](#1-what-is-it) |
+| domain | input between $-1$ and $1$ (sine, cosine) | [2](#2-domain-and-range) |
+| a negative input | minus in front, or $\pi-\ldots$ (cos, cot, sec) | [3](#3-negative-inputs) |
+| $\sin^{-1}(\sin\ldots)$, angle too large | bring it back into the range | [4](#4-there-and-back) |
+| $\sin^{-1}x$ and $\cos^{-1}x$ together | $\frac\pi2$ | [5](#5-partners-that-add-to-90) |
+| cosec, sec, cot | turn the input over | [6](#6-one-over-x) |
+| $\tan(\cos^{-1}\ldots)$ | draw the triangle | [7](#7-changing-the-function-draw-t) |
+| two arctangents | $\frac{x+y}{1-xy}$; $xy\gt1$: $+\pi$ | [8](#8-adding-two-arctangents) |
+| $2\tan^{-1}x$, $\frac{2x}{1+x^2}$ | double angle; check $\lvert x\rvert$ against $1$ | [9](#9-double-angles) |
+| roots like $\sqrt{1-x^2}$, $\sqrt{1+x^2}$ | $x=\sin\theta$, $x=\tan\theta$ | [10](#10-simplify-by-substitution) |
+| "how many solutions" with $\sin^{-1}(\sin x)$ | draw the zigzag | [11](#11-zigzag-graphs) |
+| $x$ beyond $1$ | correction with $\pi$ | [12](#12-outside-the-usual-range) |
+| two arcsines | $\sin(A+B)$ with two triangles; is $A+B\gt\frac\pi2$? | [13](#13-adding-sines-and-cosines) |
+| three arctangents | sum $\pi$: $x+y+z=xyz$ | [14](#14-three-angles) |
+| equation | solve, then **test** every value | [15](#15-equations) |
+| long sum of arctangents | write as a difference, it collapses | [16](#16-telescoping-series) |
+
+</details>
+
+---
+
 <a id="1-what-is-it"></a>
 ## 1. What is it?
 
@@ -60,6 +92,34 @@ $\sin\theta=\frac12$ has endless solutions. For a function we may keep only **on
 > $\sin^{-1}x\ne\dfrac1{\sin x}$. The $-1$ means "back", as in $f^{-1}$.
 
 </details>
+
+<details><summary>🧭 <b>Use it:</b> when, when not, small example, 30-second question</summary>
+
+![1. How to use it](./assets/cards/c1-use.webp)
+
+**When do I use it?**
+
+- A plain value.
+
+**When does it fail?** $\sin^{-1}x$ is no fraction $\dfrac1{\sin x}$.
+
+**Do not mix it up with.** Input: number. Output: angle.
+
+**Small example.** $\cos^{-1}0$?
+
+$\dfrac\pi2$.
+
+**30-second question.** $\sin^{-1}2$?
+
+<details><summary>Answer</summary>
+
+Does not exist.
+
+</details>
+
+</details>
+
+📖 [Lesson 1: Which angle has this sine?](./00-learn.md#l1) · ✏️ [B1](./02-solved-numericals.md#b1) · 🎓 [JA1](./06-iit-jee.md#ja1)
 
 ---
 
@@ -84,6 +144,34 @@ $\sin\theta=\frac12$ has endless solutions. For a function we may keep only **on
 
 </details>
 
+<details><summary>🧭 <b>Use it:</b> when, when not, small example, 30-second question</summary>
+
+![2. How to use it](./assets/cards/c2-use.webp)
+
+**When do I use it?**
+
+- Domain or range.
+
+**When does it fail?** $\cos^{-1}$ gives no negative angles.
+
+**Do not mix it up with.** $\sin^{-1},\tan^{-1}$: $-\dfrac\pi2$ to $\dfrac\pi2$. $\cos^{-1},\cot^{-1}$: $0$ to $\pi$.
+
+**Small example.** Domain of $\cos^{-1}(x-1)$?
+
+$[0,2]$.
+
+**30-second question.** Largest value of $\sin^{-1}$?
+
+<details><summary>Answer</summary>
+
+$\dfrac\pi2$.
+
+</details>
+
+</details>
+
+📖 [Lesson 2: Six functions, two families](./00-learn.md#l2) · ✏️ [B4](./02-solved-numericals.md#b4) [M1](./02-solved-numericals.md#m1) [M14](./02-solved-numericals.md#m14) [A9](./02-solved-numericals.md#a9) · 🎓 [JM1](./06-iit-jee.md#jm1) [JM8](./06-iit-jee.md#jm8) [JA1](./06-iit-jee.md#ja1)
+
 ---
 
 <a id="3-negative-inputs"></a>
@@ -101,6 +189,34 @@ $$\boxed{\sin^{-1}(-x)=-\sin^{-1}x\qquad\cos^{-1}(-x)=\pi-\cos^{-1}x}$$
 **Example:** $\cos^{-1}\left(-\frac12\right)=\pi-\frac\pi3=\frac{2\pi}3$.
 
 </details>
+
+<details><summary>🧭 <b>Use it:</b> when, when not, small example, 30-second question</summary>
+
+![3. How to use it](./assets/cards/c3-use.webp)
+
+**When do I use it?**
+
+- Minus inside.
+
+**When does it fail?** $\cos^{-1}(-x)\ne-\cos^{-1}x$.
+
+**Do not mix it up with.** sin, tan, cosec: $-$. cos, cot, sec: $\pi-$.
+
+**Small example.** $\cos^{-1}\left(-\dfrac12\right)$?
+
+$\dfrac{2\pi}3$.
+
+**30-second question.** $\tan^{-1}(-\sqrt3)$?
+
+<details><summary>Answer</summary>
+
+$-\dfrac\pi3$.
+
+</details>
+
+</details>
+
+📖 [Lesson 3: Negative inputs](./00-learn.md#l3) · ✏️ [B2](./02-solved-numericals.md#b2) [B3](./02-solved-numericals.md#b3) [A2](./02-solved-numericals.md#a2) · 🎓 [JM7](./06-iit-jee.md#jm7) [JA7](./06-iit-jee.md#ja7)
 
 ---
 
@@ -129,6 +245,34 @@ Otherwise look for the angle **with the same sine inside the range**.
 
 </details>
 
+<details><summary>🧭 <b>Use it:</b> when, when not, small example, 30-second question</summary>
+
+![4. How to use it](./assets/cards/c4-use.webp)
+
+**When do I use it?**
+
+- A function and its inverse meet.
+
+**When does it fail?** $\sin^{-1}(\sin x)=x$ only inside the range.
+
+**Do not mix it up with.** sin: $\pi-x$. cos: $2\pi-x$. tan: $x-\pi$.
+
+**Small example.** $\sin^{-1}\left(\sin\dfrac{2\pi}3\right)$?
+
+$\dfrac\pi3$.
+
+**30-second question.** $\sin(\sin^{-1}x)$?
+
+<details><summary>Answer</summary>
+
+Always $x$.
+
+</details>
+
+</details>
+
+📖 [Lesson 4: There and back: the zigzag](./00-learn.md#l4) · ✏️ [B5](./02-solved-numericals.md#b5) [B6](./02-solved-numericals.md#b6) [M2](./02-solved-numericals.md#m2) [M3](./02-solved-numericals.md#m3) [A6](./02-solved-numericals.md#a6) · 🎓 [JM9](./06-iit-jee.md#jm9) [JA5](./06-iit-jee.md#ja5) [JA6](./06-iit-jee.md#ja6)
+
 ---
 
 <a id="5-partners-that-add-to-90"></a>
@@ -147,6 +291,34 @@ True for every $x$ of the domain. In a right triangle: sine of one acute angle =
 
 </details>
 
+<details><summary>🧭 <b>Use it:</b> when, when not, small example, 30-second question</summary>
+
+![5. How to use it](./assets/cards/c5-use.webp)
+
+**When do I use it?**
+
+- Sine and cosine partner.
+
+**When does it fail?** The same $x$ must stand in both.
+
+**Do not mix it up with.** Also tan with cot, sec with cosec.
+
+**Small example.** $\sin^{-1}x=\dfrac\pi5$: $\cos^{-1}x$?
+
+$\dfrac{3\pi}{10}$.
+
+**30-second question.** Sum of squares given?
+
+<details><summary>Answer</summary>
+
+$u$ and $\dfrac\pi2-u$.
+
+</details>
+
+</details>
+
+📖 [Lesson 5: Partners that make 90°](./00-learn.md#l5) · ✏️ [B7](./02-solved-numericals.md#b7) [B15](./02-solved-numericals.md#b15) [M4](./02-solved-numericals.md#m4) [A4](./02-solved-numericals.md#a4) [A5](./02-solved-numericals.md#a5) [A10](./02-solved-numericals.md#a10) · 🎓 [JM6](./06-iit-jee.md#jm6) [JM8](./06-iit-jee.md#jm8) [JA2](./06-iit-jee.md#ja2)
+
 ---
 
 <a id="6-one-over-x"></a>
@@ -162,6 +334,34 @@ True for every $x$ of the domain. In a right triangle: sine of one acute angle =
 $$\boxed{\tan^{-1}x+\tan^{-1}\frac1x=\begin{cases}\ \ \frac\pi2&x\gt0\\-\frac\pi2&x\lt0\end{cases}}$$
 
 </details>
+
+<details><summary>🧭 <b>Use it:</b> when, when not, small example, 30-second question</summary>
+
+![6. How to use it](./assets/cards/c6-use.webp)
+
+**When do I use it?**
+
+- $\sec^{-1}$, $\mathrm{cosec}^{-1}$, $\cot^{-1}$.
+
+**When does it fail?** $\cot^{-1}x=\tan^{-1}\dfrac1x$ only for $x\gt0$.
+
+**Do not mix it up with.** $\sec^{-1}x=\cos^{-1}\dfrac1x$.
+
+**Small example.** $\sec^{-1}2$?
+
+$\dfrac\pi3$.
+
+**30-second question.** $x\lt0$, cot?
+
+<details><summary>Answer</summary>
+
+$\pi+\tan^{-1}\dfrac1x$.
+
+</details>
+
+</details>
+
+📖 [Lesson 2: Six functions, two families](./00-learn.md#l2) · ✏️ [B3](./02-solved-numericals.md#b3) · 🎓 [JM1](./06-iit-jee.md#jm1) [JM8](./06-iit-jee.md#jm8) [JA1](./06-iit-jee.md#ja1)
 
 ---
 
@@ -186,6 +386,34 @@ $$\sin^{-1}x=\cos^{-1}\sqrt{1-x^2}=\tan^{-1}\frac x{\sqrt{1-x^2}}$$
 > $\sin^{-1}x=\cos^{-1}\sqrt{1-x^2}$ fails for negative $x$: left negative, right positive.
 
 </details>
+
+<details><summary>🧭 <b>Use it:</b> when, when not, small example, 30-second question</summary>
+
+![7. How to use it](./assets/cards/c7-use.webp)
+
+**When do I use it?**
+
+- One function of another inverse one.
+
+**When does it fail?** The sign comes from the quadrant, not from the triangle.
+
+**Do not mix it up with.** From inside to outside.
+
+**Small example.** $\sin\left(\cos^{-1}\dfrac35\right)$?
+
+$\dfrac45$.
+
+**30-second question.** $\cos(\tan^{-1}x)$?
+
+<details><summary>Answer</summary>
+
+$\dfrac1{\sqrt{1+x^2}}$.
+
+</details>
+
+</details>
+
+📖 [Lesson 6: One triangle, all functions](./00-learn.md#l6) · ✏️ [B8](./02-solved-numericals.md#b8) [B9](./02-solved-numericals.md#b9) [M5](./02-solved-numericals.md#m5) [M6](./02-solved-numericals.md#m6) · 🎓 [JM2](./06-iit-jee.md#jm2) [JM3](./06-iit-jee.md#jm3) [JA5](./06-iit-jee.md#ja5)
 
 ---
 
@@ -213,6 +441,34 @@ $xy=1$: the sum is $\pm\frac\pi2$.
 
 </details>
 
+<details><summary>🧭 <b>Use it:</b> when, when not, small example, 30-second question</summary>
+
+![8. How to use it](./assets/cards/c8-use.webp)
+
+**When do I use it?**
+
+- $\tan^{-1}x\pm\tan^{-1}y$.
+
+**When does it fail?** First look at $xy$.
+
+**Do not mix it up with.** $xy\lt1$: formula. $xy\gt1$, both positive: $+\pi$.
+
+**Small example.** $\tan^{-1}1+\tan^{-1}1$?
+
+$\dfrac\pi2$: $xy=1$.
+
+**30-second question.** Difference?
+
+<details><summary>Answer</summary>
+
+$\dfrac{x-y}{1+xy}$.
+
+</details>
+
+</details>
+
+📖 [Lesson 7: Adding two arctangents](./00-learn.md#l7) · ✏️ [B11](./02-solved-numericals.md#b11) [B12](./02-solved-numericals.md#b12) [M7](./02-solved-numericals.md#m7) [M8](./02-solved-numericals.md#m8) [M12](./02-solved-numericals.md#m12) [A12](./02-solved-numericals.md#a12) · 🎓 [JM4](./06-iit-jee.md#jm4) [JM5](./06-iit-jee.md#jm5) [JM7](./06-iit-jee.md#jm7)
+
 ---
 
 <a id="9-double-angles"></a>
@@ -233,6 +489,34 @@ $$2\tan^{-1}x=\cos^{-1}\frac{1-x^2}{1+x^2}\quad(x\ge0)$$
 
 </details>
 
+<details><summary>🧭 <b>Use it:</b> when, when not, small example, 30-second question</summary>
+
+![9. How to use it](./assets/cards/c9-use.webp)
+
+**When do I use it?**
+
+- Twice an inverse.
+
+**When does it fail?** $2\tan^{-1}x\ne\tan^{-1}2x$.
+
+**Do not mix it up with.** $\cos2\theta=1-2\sin^2\theta$.
+
+**Small example.** $\cos(2\cos^{-1}0.6)$?
+
+$-0.28$.
+
+**30-second question.** $\sin^{-1}\dfrac{2x}{1+x^2}$ for $\lvert x\rvert\lt1$?
+
+<details><summary>Answer</summary>
+
+$2\tan^{-1}x$.
+
+</details>
+
+</details>
+
+📖 [Lesson 8: Double angles, and what happens beyond x = 1](./00-learn.md#l8) · ✏️ [B10](./02-solved-numericals.md#b10) [M8](./02-solved-numericals.md#m8) [A3](./02-solved-numericals.md#a3) [A11](./02-solved-numericals.md#a11) · 🎓 [JM2](./06-iit-jee.md#jm2) [JA3](./06-iit-jee.md#ja3) [JA5](./06-iit-jee.md#ja5)
+
 ---
 
 <a id="10-simplify-by-substitution"></a>
@@ -252,6 +536,34 @@ $$2\tan^{-1}x=\cos^{-1}\frac{1-x^2}{1+x^2}\quad(x\ge0)$$
 **Example:** $\tan^{-1}\dfrac{\cos x}{1-\sin x}=\dfrac\pi4+\dfrac x2$ for $-\frac{3\pi}2\lt x\lt\frac\pi2$.
 
 </details>
+
+<details><summary>🧭 <b>Use it:</b> when, when not, small example, 30-second question</summary>
+
+![10. How to use it](./assets/cards/c10-use.webp)
+
+**When do I use it?**
+
+- "Simplify".
+
+**When does it fail?** At the end check that the angle lies in the range.
+
+**Do not mix it up with.** $\sqrt{a^2}=\lvert a\rvert$.
+
+**Small example.** $1-x^2$?
+
+$x=\sin\theta$.
+
+**30-second question.** $1-\cos x$?
+
+<details><summary>Answer</summary>
+
+$2\sin^2\dfrac x2$.
+
+</details>
+
+</details>
+
+📖 [Lesson 9: Simplify with the right substitution](./00-learn.md#l9) · ✏️ [B13](./02-solved-numericals.md#b13) [B14](./02-solved-numericals.md#b14) [M9](./02-solved-numericals.md#m9) [M10](./02-solved-numericals.md#m10) · 🎓 [JM9](./06-iit-jee.md#jm9)
 
 ---
 
@@ -278,6 +590,34 @@ $$2\tan^{-1}x=\cos^{-1}\frac{1-x^2}{1+x^2}\quad(x\ge0)$$
 
 </details>
 
+<details><summary>🧭 <b>Use it:</b> when, when not, small example, 30-second question</summary>
+
+![11. How to use it](./assets/cards/c11-use.webp)
+
+**When do I use it?**
+
+- Solutions are counted.
+
+**When does it fail?** Do not miss the peaks.
+
+**Do not mix it up with.** Height of the zigzag of sine: $\dfrac\pi2$.
+
+**Small example.** $\cos^{-1}(\cos x)$: range?
+
+$[0,\pi]$.
+
+**30-second question.** Period?
+
+<details><summary>Answer</summary>
+
+$2\pi$.
+
+</details>
+
+</details>
+
+📖 [Lesson 4: There and back: the zigzag](./00-learn.md#l4) · ✏️ [A1](./02-solved-numericals.md#a1) · 🎓 [JM9](./06-iit-jee.md#jm9) [JA5](./06-iit-jee.md#ja5) [JA6](./06-iit-jee.md#ja6)
+
 ---
 
 <a id="12-outside-the-usual-range"></a>
@@ -301,6 +641,34 @@ $$\cos^{-1}\frac{1-x^2}{1+x^2}=2|\tan^{-1}x|$$
 
 </details>
 
+<details><summary>🧭 <b>Use it:</b> when, when not, small example, 30-second question</summary>
+
+![12. How to use it](./assets/cards/c12-use.webp)
+
+**When do I use it?**
+
+- $\lvert x\rvert\gt1$ in the double formulas.
+
+**When does it fail?** The sum can then be a constant.
+
+**Do not mix it up with.** $x\gt1$: $\pi-2\tan^{-1}x$.
+
+**Small example.** $2\tan^{-1}3+\sin^{-1}\dfrac6{10}$?
+
+$\pi$.
+
+**30-second question.** $x\lt-1$?
+
+<details><summary>Answer</summary>
+
+$-\pi-2\tan^{-1}x$.
+
+</details>
+
+</details>
+
+📖 [Lesson 8: Double angles, and what happens beyond x = 1](./00-learn.md#l8) · ✏️ [A3](./02-solved-numericals.md#a3) · 🎓 [JM2](./06-iit-jee.md#jm2) [JA3](./06-iit-jee.md#ja3) [JA5](./06-iit-jee.md#ja5)
+
 ---
 
 <a id="13-adding-sines-and-cosines"></a>
@@ -320,6 +688,34 @@ If $x,y\gt0$ and $x^2+y^2\gt1$: the sum is above $\frac\pi2$, and it is $\pi-\si
 > Safer: change both to $\tan^{-1}$ with triangles, then add.
 
 </details>
+
+<details><summary>🧭 <b>Use it:</b> when, when not, small example, 30-second question</summary>
+
+![13. How to use it](./assets/cards/c13-use.webp)
+
+**When do I use it?**
+
+- Two arcsines or arccosines.
+
+**When does it fail?** Do not add the inputs.
+
+**Do not mix it up with.** $x^2+y^2\gt1$ (both positive): the sum is above $\dfrac\pi2$.
+
+**Small example.** $\sin^{-1}\dfrac35+\sin^{-1}\dfrac45$?
+
+$\dfrac\pi2$.
+
+**30-second question.** Difference of arccosines?
+
+<details><summary>Answer</summary>
+
+$\cos(A-B)$.
+
+</details>
+
+</details>
+
+📖 [Lesson 11: Two sines, three angles, extreme values](./00-learn.md#l11) · ✏️ [M5](./02-solved-numericals.md#m5) [M13](./02-solved-numericals.md#m13) [A8](./02-solved-numericals.md#a8) · 🎓 [JM6](./06-iit-jee.md#jm6) [JM8](./06-iit-jee.md#jm8)
 
 ---
 
@@ -343,6 +739,34 @@ $\sin^{-1}x+\sin^{-1}y+\sin^{-1}z=\dfrac{3\pi}2$: each has its **maximum**, so $
 
 </details>
 
+<details><summary>🧭 <b>Use it:</b> when, when not, small example, 30-second question</summary>
+
+![14. How to use it](./assets/cards/c14-use.webp)
+
+**When do I use it?**
+
+- Three angles with a given sum.
+
+**When does it fail?** Sum $\pi$ and sum $\dfrac\pi2$ have different rules.
+
+**Do not mix it up with.** $\dfrac\pi2$: $xy+yz+zx=1$.
+
+**Small example.** $1,2,3$?
+
+$1+2+3=1\cdot2\cdot3$.
+
+**30-second question.** How to get it?
+
+<details><summary>Answer</summary>
+
+Two on one side, one on the other, tangent.
+
+</details>
+
+</details>
+
+📖 [Lesson 11: Two sines, three angles, extreme values](./00-learn.md#l11) · ✏️ [M7](./02-solved-numericals.md#m7) [A7](./02-solved-numericals.md#a7) · 🎓 [JM6](./06-iit-jee.md#jm6) [JM8](./06-iit-jee.md#jm8)
+
 ---
 
 <a id="15-equations"></a>
@@ -363,6 +787,34 @@ $\sin^{-1}x+\sin^{-1}y+\sin^{-1}z=\dfrac{3\pi}2$: each has its **maximum**, so $
 > This last step is where most marks are lost.
 
 </details>
+
+<details><summary>🧭 <b>Use it:</b> when, when not, small example, 30-second question</summary>
+
+![15. How to use it](./assets/cards/c15-use.webp)
+
+**When do I use it?**
+
+- "Solve".
+
+**When does it fail?** Taking tan or sin can bring false solutions.
+
+**Do not mix it up with.** Test sign and range.
+
+**Small example.** $\tan^{-1}x+\tan^{-1}2x=\dfrac{3\pi}4$, $x=-\dfrac12$?
+
+No: both negative.
+
+**30-second question.** First look at?
+
+<details><summary>Answer</summary>
+
+The domain.
+
+</details>
+
+</details>
+
+📖 [Lesson 10: Equations: solve, then test](./00-learn.md#l10) · ✏️ [B15](./02-solved-numericals.md#b15) [M11](./02-solved-numericals.md#m11) [M12](./02-solved-numericals.md#m12) [A13](./02-solved-numericals.md#a13) · 🎓 [JM3](./06-iit-jee.md#jm3) [JM4](./06-iit-jee.md#jm4) [JA2](./06-iit-jee.md#ja2)
 
 ---
 
@@ -386,6 +838,34 @@ $$\boxed{\tan^{-1}\frac{b-a}{1+ab}=\tan^{-1}b-\tan^{-1}a}$$
 > First make the denominator $1+\ldots$. Then split the rest into two factors whose difference is the numerator.
 
 </details>
+
+<details><summary>🧭 <b>Use it:</b> when, when not, small example, 30-second question</summary>
+
+![16. How to use it](./assets/cards/c16-use.webp)
+
+**When do I use it?**
+
+- Infinite sums.
+
+**When does it fail?** The first term stays.
+
+**Do not mix it up with.** $\dfrac{a-b}{1+ab}$: difference of two arctangents.
+
+**Small example.** $\dfrac1{1+2\cdot3}$?
+
+$\tan^{-1}3-\tan^{-1}2$.
+
+**30-second question.** Limit of $\tan^{-1}N$?
+
+<details><summary>Answer</summary>
+
+$\dfrac\pi2$.
+
+</details>
+
+</details>
+
+📖 [Lesson 12: Long sums that collapse](./00-learn.md#l12) · ✏️ [M15](./02-solved-numericals.md#m15) [A14](./02-solved-numericals.md#a14) · 🎓 [JM5](./06-iit-jee.md#jm5) [JM10](./06-iit-jee.md#jm10) [JA3](./06-iit-jee.md#ja3)
 
 ---
 

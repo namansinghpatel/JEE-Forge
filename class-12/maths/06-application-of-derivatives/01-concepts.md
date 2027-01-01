@@ -4,11 +4,13 @@
 > **Prerequisites:** all rules of differentiation (Class 12, Ch 5), straight lines and conics (Class 11), graphs of $e^x$, $\ln x$, $\sin x$
 > **JEE weightage:** Very high: one or two questions in every JEE Main paper (rising and falling, maxima and minima, a parameter). Tangents, normals, Rolle and Lagrange are asked in JEE Advanced: number of roots, inequalities, several correct statements.
 
-> 🌱 **New to this chapter? Start with [Learn It Step by Step](./00-learn.md).** This page is for revision.
+> 🌱 **New to this chapter? Start with [Learn It Step by Step](./00-learn.md).** This page is the bridge from learning to solving: open **🧭 Use it** in every section.
 
 > 🖨️ **Print it in colour:** [concepts.pdf](./assets/concepts.pdf)
 
 ## 📑 Index
+
+**Stuck on a question? Start here:** [🧭 Which idea do I need?](#which-idea)
 
 1. [Rate of change](#1-rate-of-change)
 2. [Connected rates](#2-connected-rates)
@@ -43,6 +45,38 @@ Related: [Solved Numericals](./02-solved-numericals.md) · [Practice Range](./03
 
 ---
 
+<a id="which-idea"></a>
+## 🧭 Which idea do I need?
+
+![Which idea do I need?](./assets/cards/which-idea.webp)
+
+<details><summary>📝 Text version (with links)</summary>
+
+| The question says | Think of | Section |
+|---|---|---|
+| "how fast does the area grow" | derive by time, then put in numbers | [1](#1-rate-of-change) |
+| two changing lengths, water in a cone, shadow | one equation, derive it by $t$ | [2](#2-connected-rates) |
+| tangent, normal | slope $f'(a)$, normal $-\frac1{f'(a)}$ | [3](#3-tangent-and-normal) |
+| "angle between curves", "right angles" | both slopes at the **same** point; $m_1m_2=-1$ | [4](#4-angle-between-curves) |
+| estimate $\sqrt{25.3}$, small error | $\Delta y\approx f'(x)\Delta x$ | [5](#5-small-changes-and-errors) |
+| rising, falling | sign of $f'$ | [6](#6-rising-and-falling) |
+| local extrema | zeros of $f'$; does the sign change? | [7](#7-critical-points-and-first-te) |
+| second test | $f''\gt0$ valley, $\lt0$ top, $=0$ silent | [8](#8-second-test) |
+| largest value on $[a,b]$ | critical points **and** both ends | [9](#9-largest-and-smallest-value) |
+| best window, cone in a ball | one letter, derive | [10](#10-word-problems) |
+| inflection | $f''$ changes its sign | [11](#11-bending) |
+| "for which $k$ three roots" | free $k$, draw the other side | [12](#12-how-many-roots) |
+| prove an inequality | difference, start value, slope | [13](#13-proving-inequalities) |
+| "rising everywhere", find $a$ | $f'\ge0$ for the worst $x$ | [14](#14-conditions-with-a-parameter) |
+| nearest point | square of the distance; parameter | [15](#15-shortest-distance) |
+| sum fixed, product largest | means, equal shares | [16](#16-clever-maxima) |
+| "there is a $c$ with ..." | a helper function for Rolle | [17](#17-rolle-and-lagrange-at-work) |
+| read or sketch | zeros, $f'$, $f''$, ends | [18](#18-sketching-a-curve) |
+
+</details>
+
+---
+
 <a id="1-rate-of-change"></a>
 ## 1. Rate of change
 
@@ -64,6 +98,34 @@ $$\boxed{\frac{dy}{dx}=\text{how much }y\text{ changes for each unit of }x}$$
 > "Decreases at $3$ cm/s" means $-3$.
 
 </details>
+
+<details><summary>🧭 <b>Use it:</b> when, when not, small example, 30-second question</summary>
+
+![1. How to use it](./assets/cards/c1-use.webp)
+
+**When do I use it?**
+
+- Speed of one quantity.
+
+**When does it fail?** Put numbers in only **after** deriving.
+
+**Do not mix it up with.** $v=\dot s$, $a=\dot v$.
+
+**Small example.** Square, side $3$, grows $2$ per s: area?
+
+$12$ per s.
+
+**30-second question.** Growing or falling?
+
+<details><summary>Answer</summary>
+
+The sign tells.
+
+</details>
+
+</details>
+
+📖 [Lesson 1: How fast does it grow?](./00-learn.md#l1) · ✏️ [B1](./02-solved-numericals.md#b1) [B2](./02-solved-numericals.md#b2) · 🎓 [JM10](./06-iit-jee.md#jm10)
 
 ---
 
@@ -89,6 +151,34 @@ $$x^2+y^2=L^2\ \Rightarrow\ x\dot x+y\dot y=0$$
 
 </details>
 
+<details><summary>🧭 <b>Use it:</b> when, when not, small example, 30-second question</summary>
+
+![2. How to use it](./assets/cards/c2-use.webp)
+
+**When do I use it?**
+
+- One thing moves, another follows.
+
+**When does it fail?** Do not treat a changing length as a constant.
+
+**Do not mix it up with.** Shadow length and tip: two speeds.
+
+**Small example.** $x^2+y^2=25$, $x=3$, $\dot x=4$?
+
+$\dot y=-3$.
+
+**30-second question.** Water in a cone: first step?
+
+<details><summary>Answer</summary>
+
+$r$ by $h$.
+
+</details>
+
+</details>
+
+📖 [Lesson 2: One equation, two speeds](./00-learn.md#l2) · ✏️ [B3](./02-solved-numericals.md#b3) [B4](./02-solved-numericals.md#b4) [M1](./02-solved-numericals.md#m1) [M2](./02-solved-numericals.md#m2) [A1](./02-solved-numericals.md#a1)
+
 ---
 
 <a id="3-tangent-and-normal"></a>
@@ -111,6 +201,34 @@ $$\boxed{y-y_1=m(x-x_1),\ m=f'(x_1)\qquad\text{normal: slope }-\frac1m}$$
 
 </details>
 
+<details><summary>🧭 <b>Use it:</b> when, when not, small example, 30-second question</summary>
+
+![3. How to use it](./assets/cards/c3-use.webp)
+
+**When do I use it?**
+
+- A line touches a curve.
+
+**When does it fail?** Point from outside: first find the point of contact.
+
+**Do not mix it up with.** Parallel: equal slopes.
+
+**Small example.** $y=x^2$ at $3$?
+
+$y=6x-9$.
+
+**30-second question.** Normal of slope $2$?
+
+<details><summary>Answer</summary>
+
+$-\dfrac12$.
+
+</details>
+
+</details>
+
+📖 [Lesson 3: Tangent and normal](./00-learn.md#l3) · ✏️ [B5](./02-solved-numericals.md#b5) [B6](./02-solved-numericals.md#b6) [M3](./02-solved-numericals.md#m3) [A2](./02-solved-numericals.md#a2) [A3](./02-solved-numericals.md#a3)
+
 ---
 
 <a id="4-angle-between-curves"></a>
@@ -127,6 +245,34 @@ $m_1,m_2$: slopes at the **common point**. Right angle: $m_1m_2=-1$. Touching: $
 $\frac{x^2}{a}+\frac{y^2}{b}=1$ and $\frac{x^2}{c}+\frac{y^2}{d}=1$ cut at right angles if $a-b=c-d$.
 
 </details>
+
+<details><summary>🧭 <b>Use it:</b> when, when not, small example, 30-second question</summary>
+
+![4. How to use it](./assets/cards/c4-use.webp)
+
+**When do I use it?**
+
+- Two curves cut.
+
+**When does it fail?** Both slopes at one common point.
+
+**Do not mix it up with.** Touch: equal slopes.
+
+**Small example.** Slopes $2$ and $-\dfrac12$?
+
+$90^\circ$.
+
+**30-second question.** Formula?
+
+<details><summary>Answer</summary>
+
+$\tan\theta=\left\lvert\dfrac{m_1-m_2}{1+m_1m_2}\right\rvert$.
+
+</details>
+
+</details>
+
+📖 [Lesson 3: Tangent and normal](./00-learn.md#l3) · ✏️ [B7](./02-solved-numericals.md#b7) [M4](./02-solved-numericals.md#m4)
 
 ---
 
@@ -145,6 +291,34 @@ $$\boxed{f(x+h)\approx f(x)+h\thinspace f'(x)}$$
 The tangent replaces the curve. The mistake is about $\frac12f''h^2$.
 
 </details>
+
+<details><summary>🧭 <b>Use it:</b> when, when not, small example, 30-second question</summary>
+
+![5. How to use it](./assets/cards/c5-use.webp)
+
+**When do I use it?**
+
+- "Approximately", "error".
+
+**When does it fail?** Good only for small steps.
+
+**Do not mix it up with.** Relative error of $x^n$: $n$ times.
+
+**Small example.** $3.01^2$?
+
+$9.06$.
+
+**30-second question.** Ball, $r$ wrong by $1\%$: volume?
+
+<details><summary>Answer</summary>
+
+$3\%$.
+
+</details>
+
+</details>
+
+📖 [Lesson 4: Small steps: the tangent instead of the curve](./00-learn.md#l4) · ✏️ [B8](./02-solved-numericals.md#b8)
 
 ---
 
@@ -170,6 +344,34 @@ $$\boxed{f'\gt0:\ \text{rising}\qquad f'\lt0:\ \text{falling}}$$
 
 </details>
 
+<details><summary>🧭 <b>Use it:</b> when, when not, small example, 30-second question</summary>
+
+![6. How to use it](./assets/cards/c6-use.webp)
+
+**When do I use it?**
+
+- Intervals are asked.
+
+**When does it fail?** A single zero of $f'$ does not stop the rise.
+
+**Do not mix it up with.** Factor $f'$, then a sign line.
+
+**Small example.** $f'=(x-1)(x-4)$?
+
+Falls on $(1,4)$.
+
+**30-second question.** $f'\gt0$?
+
+<details><summary>Answer</summary>
+
+Rising.
+
+</details>
+
+</details>
+
+📖 [Lesson 5: Rising and falling](./00-learn.md#l5) · ✏️ [B9](./02-solved-numericals.md#b9) [B10](./02-solved-numericals.md#b10) [M5](./02-solved-numericals.md#m5) [M12](./02-solved-numericals.md#m12) · 🎓 [JM1](./06-iit-jee.md#jm1) [JM4](./06-iit-jee.md#jm4) [JM5](./06-iit-jee.md#jm5)
+
 ---
 
 <a id="7-critical-points-and-first-te"></a>
@@ -192,6 +394,34 @@ A local maximum or minimum inside can only be where $f'=0$ or $f'$ does not exis
 
 </details>
 
+<details><summary>🧭 <b>Use it:</b> when, when not, small example, 30-second question</summary>
+
+![7. How to use it](./assets/cards/c7-use.webp)
+
+**When do I use it?**
+
+- Local tops and valleys.
+
+**When does it fail?** $f'=0$ alone is not enough.
+
+**Do not mix it up with.** Even power of a factor in $f'$: no change.
+
+**Small example.** $f'=(x-2)^2$ at $2$?
+
+No extremum.
+
+**30-second question.** Where else can one be?
+
+<details><summary>Answer</summary>
+
+Where $f'$ is missing.
+
+</details>
+
+</details>
+
+📖 [Lesson 6: Tops and valleys](./00-learn.md#l6) · ✏️ [B11](./02-solved-numericals.md#b11) [B12](./02-solved-numericals.md#b12) [M6](./02-solved-numericals.md#m6) [A4](./02-solved-numericals.md#a4) [A10](./02-solved-numericals.md#a10) · 🎓 [JM3](./06-iit-jee.md#jm3) [JM6](./06-iit-jee.md#jm6) [JM7](./06-iit-jee.md#jm7)
+
 ---
 
 <a id="8-second-test"></a>
@@ -213,6 +443,34 @@ $x^3$: neither. $x^4$: minimum. $-x^4$: maximum.
 
 </details>
 
+<details><summary>🧭 <b>Use it:</b> when, when not, small example, 30-second question</summary>
+
+![8. How to use it](./assets/cards/c8-use.webp)
+
+**When do I use it?**
+
+- $f''$ is easy.
+
+**When does it fail?** $f''=0$ decides nothing.
+
+**Do not mix it up with.** Then use the sign of $f'$.
+
+**Small example.** $x^4$ at $0$?
+
+Minimum, although $f''=0$.
+
+**30-second question.** $f''(a)=-3$, $f'(a)=0$?
+
+<details><summary>Answer</summary>
+
+Maximum.
+
+</details>
+
+</details>
+
+📖 [Lesson 7: Bending: the second derivative](./00-learn.md#l7) · ✏️ [B11](./02-solved-numericals.md#b11) [B12](./02-solved-numericals.md#b12) [A4](./02-solved-numericals.md#a4) · 🎓 [JM1](./06-iit-jee.md#jm1) [JM5](./06-iit-jee.md#jm5) [JA4](./06-iit-jee.md#ja4)
+
 ---
 
 <a id="9-largest-and-smallest-value"></a>
@@ -231,6 +489,34 @@ On an open interval or on $\mathbb R$: also look at the limits at the ends. A la
 > Exactly **one** critical point on an interval, and it is a local maximum: then it is also the largest value.
 
 </details>
+
+<details><summary>🧭 <b>Use it:</b> when, when not, small example, 30-second question</summary>
+
+![9. How to use it](./assets/cards/c9-use.webp)
+
+**When do I use it?**
+
+- Closed interval.
+
+**When does it fail?** Do not forget the ends and the corners.
+
+**Do not mix it up with.** Local top is not always the largest value.
+
+**Small example.** $x^2$ on $[-1,2]$: largest?
+
+$4$.
+
+**30-second question.** Test needed?
+
+<details><summary>Answer</summary>
+
+No: only compare values.
+
+</details>
+
+</details>
+
+📖 [Lesson 8: The largest value on an interval](./00-learn.md#l8) · ✏️ [B13](./02-solved-numericals.md#b13) [M7](./02-solved-numericals.md#m7) [M14](./02-solved-numericals.md#m14) [A13](./02-solved-numericals.md#a13) · 🎓 [JM2](./06-iit-jee.md#jm2) [JA2](./06-iit-jee.md#ja2) [JA7](./06-iit-jee.md#ja7)
 
 ---
 
@@ -262,6 +548,34 @@ On an open interval or on $\mathbb R$: also look at the limits at the ends. A la
 
 </details>
 
+<details><summary>🧭 <b>Use it:</b> when, when not, small example, 30-second question</summary>
+
+![10. How to use it](./assets/cards/c10-use.webp)
+
+**When do I use it?**
+
+- "Largest area", "least material".
+
+**When does it fail?** First bring it to **one** variable.
+
+**Do not mix it up with.** Main formula and side condition.
+
+**Small example.** Sum $10$, largest product?
+
+$5\cdot5$.
+
+**30-second question.** Is it a maximum?
+
+<details><summary>Answer</summary>
+
+Check sign, or the ends.
+
+</details>
+
+</details>
+
+📖 [Lesson 9: The best shape](./00-learn.md#l9) · ✏️ [B14](./02-solved-numericals.md#b14) [M8](./02-solved-numericals.md#m8) [M9](./02-solved-numericals.md#m9) [A5](./02-solved-numericals.md#a5) [A6](./02-solved-numericals.md#a6) · 🎓 [JM8](./06-iit-jee.md#jm8) [JA2](./06-iit-jee.md#ja2)
+
 ---
 
 <a id="11-bending"></a>
@@ -283,6 +597,34 @@ On an open interval or on $\mathbb R$: also look at the limits at the ends. A la
 > $f''(c)=0$ is not enough: $x^4$ has no point of inflection at $0$.
 
 </details>
+
+<details><summary>🧭 <b>Use it:</b> when, when not, small example, 30-second question</summary>
+
+![11. How to use it](./assets/cards/c11-use.webp)
+
+**When do I use it?**
+
+- Bending.
+
+**When does it fail?** $f''=0$ must also change its sign.
+
+**Do not mix it up with.** $f''\gt0$: valley shape.
+
+**Small example.** $x^3$?
+
+Inflection at $0$.
+
+**30-second question.** $x^4$?
+
+<details><summary>Answer</summary>
+
+None.
+
+</details>
+
+</details>
+
+📖 [Lesson 7: Bending: the second derivative](./00-learn.md#l7) · ✏️ [B15](./02-solved-numericals.md#b15) [A4](./02-solved-numericals.md#a4) [A15](./02-solved-numericals.md#a15) · 🎓 [JM1](./06-iit-jee.md#jm1) [JM5](./06-iit-jee.md#jm5) [JA4](./06-iit-jee.md#ja4)
 
 ---
 
@@ -306,6 +648,34 @@ Roots of $f(x)=k$: cut the graph of $f$ with the line $y=k$.
 
 </details>
 
+<details><summary>🧭 <b>Use it:</b> when, when not, small example, 30-second question</summary>
+
+![12. How to use it](./assets/cards/c12-use.webp)
+
+**When do I use it?**
+
+- Roots are counted.
+
+**When does it fail?** At the top value two roots fall together.
+
+**Do not mix it up with.** Line $y=k$ against a fixed curve.
+
+**Small example.** $x^2=k$?
+
+$2$, $1$ or $0$ roots.
+
+**30-second question.** Odd degree?
+
+<details><summary>Answer</summary>
+
+At least one root.
+
+</details>
+
+</details>
+
+📖 [Lesson 10: How many solutions?](./00-learn.md#l10) · ✏️ [M10](./02-solved-numericals.md#m10) [A7](./02-solved-numericals.md#a7) [A15](./02-solved-numericals.md#a15) · 🎓 [JM9](./06-iit-jee.md#jm9) [JA1](./06-iit-jee.md#ja1) [JA3](./06-iit-jee.md#ja3)
+
 ---
 
 <a id="13-proving-inequalities"></a>
@@ -326,6 +696,34 @@ Worth knowing, for $x\gt0$:
 
 </details>
 
+<details><summary>🧭 <b>Use it:</b> when, when not, small example, 30-second question</summary>
+
+![13. How to use it](./assets/cards/c13-use.webp)
+
+**When do I use it?**
+
+- "Prove for $x\gt0$".
+
+**When does it fail?** Slope alone is not enough: the start counts.
+
+**Do not mix it up with.** Start $0$ and rising: positive.
+
+**Small example.** $e^x\gt1+x$ for $x\gt0$?
+
+Slope $e^x-1\gt0$, start $0$.
+
+**30-second question.** $a^b$ or $b^a$?
+
+<details><summary>Answer</summary>
+
+$\dfrac{\ln x}x$.
+
+</details>
+
+</details>
+
+📖 [Lesson 11: Inequalities, and conditions for a parameter](./00-learn.md#l11) · ✏️ [M11](./02-solved-numericals.md#m11) [A9](./02-solved-numericals.md#a9) · 🎓 [JA7](./06-iit-jee.md#ja7) [JA9](./06-iit-jee.md#ja9) [JA10](./06-iit-jee.md#ja10)
+
 ---
 
 <a id="14-conditions-with-a-parameter"></a>
@@ -343,6 +741,34 @@ Worth knowing, for $x\gt0$:
 > "No extremum" for a cubic: $D\le0$. "Maximum and minimum": $D\gt0$.
 
 </details>
+
+<details><summary>🧭 <b>Use it:</b> when, when not, small example, 30-second question</summary>
+
+![14. How to use it](./assets/cards/c14-use.webp)
+
+**When do I use it?**
+
+- A letter shall be found.
+
+**When does it fail?** "For all $x$" means: for the worst $x$.
+
+**Do not mix it up with.** Quadratic $f'$: $D\le0$.
+
+**Small example.** $x^3+ax$ rising everywhere?
+
+$a\ge0$.
+
+**30-second question.** $a\ge-2x$ on $[1,2]$?
+
+<details><summary>Answer</summary>
+
+$a\ge-2$.
+
+</details>
+
+</details>
+
+📖 [Lesson 11: Inequalities, and conditions for a parameter](./00-learn.md#l11) · ✏️ [M12](./02-solved-numericals.md#m12) [A8](./02-solved-numericals.md#a8) [A10](./02-solved-numericals.md#a10) · 🎓 [JA7](./06-iit-jee.md#ja7) [JA9](./06-iit-jee.md#ja9) [JA10](./06-iit-jee.md#ja10)
 
 ---
 
@@ -365,6 +791,34 @@ The shortest way from a point to a curve runs along the **normal**.
 
 </details>
 
+<details><summary>🧭 <b>Use it:</b> when, when not, small example, 30-second question</summary>
+
+![15. How to use it](./assets/cards/c15-use.webp)
+
+**When do I use it?**
+
+- Shortest distance.
+
+**When does it fail?** Work with the square, not with the root.
+
+**Do not mix it up with.** The shortest way is along the normal.
+
+**Small example.** Point on $y^2=4x$: form?
+
+$(t^2,2t)$.
+
+**30-second question.** Two curves, mirror images?
+
+<details><summary>Answer</summary>
+
+Tangents parallel to the mirror.
+
+</details>
+
+</details>
+
+📖 [Lesson 12: The nearest point](./00-learn.md#l12) · ✏️ [M13](./02-solved-numericals.md#m13) [A11](./02-solved-numericals.md#a11)
+
 ---
 
 <a id="16-clever-maxima"></a>
@@ -381,6 +835,34 @@ The shortest way from a point to a curve runs along the **normal**.
 - $\max|f|$: compare all critical values **and** the ends
 
 </details>
+
+<details><summary>🧭 <b>Use it:</b> when, when not, small example, 30-second question</summary>
+
+![16. How to use it](./assets/cards/c16-use.webp)
+
+**When do I use it?**
+
+- Sum or product is fixed.
+
+**When does it fail?** The means hold only for positive numbers.
+
+**Do not mix it up with.** $x^ay^b$: shares $a:b$.
+
+**Small example.** $x+y=9$, $xy^2$?
+
+$3$ and $6$.
+
+**30-second question.** $x+\dfrac9x$, $x\gt0$?
+
+<details><summary>Answer</summary>
+
+At least $6$.
+
+</details>
+
+</details>
+
+📖 [Lesson 13: Clever tools: means, Rolle, Lagrange, sketch](./00-learn.md#l13) · ✏️ [M14](./02-solved-numericals.md#m14) [A12](./02-solved-numericals.md#a12) [A13](./02-solved-numericals.md#a13) · 🎓 [JA3](./06-iit-jee.md#ja3) [JA6](./06-iit-jee.md#ja6)
 
 ---
 
@@ -401,6 +883,34 @@ $m\le f'\le M$ on $[a,b]$: $m(b-a)\le f(b)-f(a)\le M(b-a)$.
 
 </details>
 
+<details><summary>🧭 <b>Use it:</b> when, when not, small example, 30-second question</summary>
+
+![17. How to use it](./assets/cards/c17-use.webp)
+
+**When do I use it?**
+
+- A place shall exist.
+
+**When does it fail?** Not every problem needs the place itself.
+
+**Do not mix it up with.** $f'=f$: $fe^{-x}$. $xf'+f$: $xf$.
+
+**Small example.** $f(0)=f(2)$?
+
+$f'(c)=0$ inside.
+
+**30-second question.** Zeros of $f'$?
+
+<details><summary>Answer</summary>
+
+One between each two zeros of $f$.
+
+</details>
+
+</details>
+
+📖 [Lesson 13: Clever tools: means, Rolle, Lagrange, sketch](./00-learn.md#l13) · ✏️ [M15](./02-solved-numericals.md#m15) [A14](./02-solved-numericals.md#a14) · 🎓 [JA3](./06-iit-jee.md#ja3) [JA6](./06-iit-jee.md#ja6)
+
 ---
 
 <a id="18-sketching-a-curve"></a>
@@ -419,6 +929,34 @@ $m\le f'\le M$ on $[a,b]$: $m(b-a)\le f(b)-f(a)\le M(b-a)$.
 **Example** $\dfrac{\ln x}x$: domain $x\gt0$, zero at $1$, top $\left(e,\frac1e\right)$, inflection at $e^{3/2}$, then slowly down to $0$.
 
 </details>
+
+<details><summary>🧭 <b>Use it:</b> when, when not, small example, 30-second question</summary>
+
+![18. How to use it](./assets/cards/c18-use.webp)
+
+**When do I use it?**
+
+- A picture or statements about a curve.
+
+**When does it fail?** Look at the ends, too.
+
+**Do not mix it up with.** Zeros, rise, bend, limits.
+
+**Small example.** $xe^{-x}$ for large $x$?
+
+Towards $0$.
+
+**30-second question.** Largest value?
+
+<details><summary>Answer</summary>
+
+At $x=1$.
+
+</details>
+
+</details>
+
+📖 [Lesson 13: Clever tools: means, Rolle, Lagrange, sketch](./00-learn.md#l13) · ✏️ [A4](./02-solved-numericals.md#a4) [A15](./02-solved-numericals.md#a15) · 🎓 [JA3](./06-iit-jee.md#ja3) [JA6](./06-iit-jee.md#ja6)
 
 ---
 

@@ -4,11 +4,13 @@
 > **Prerequisites:** matrices (Chapter 3), straight lines (Class 11, Ch 9). For the hard tools: derivatives (Chapter 5), complex cube roots of unity (Class 11, Ch 4)
 > **JEE weightage:** Very high together with Matrices: two or three questions in every JEE Main paper (systems with $\lambda,\mu$, $\lvert\mathrm{adj}\thinspace A\rvert$, values). In Advanced: adjoints, parameters, statements.
 
-> 🌱 **New to this chapter? Start with [Learn It Step by Step](./00-learn.md).** This page is for revision.
+> 🌱 **New to this chapter? Start with [Learn It Step by Step](./00-learn.md).** This page is the bridge from learning to solving: open **🧭 Use it** in every section.
 
 > 🖨️ **Print it in colour:** [concepts.pdf](./assets/concepts.pdf)
 
 ## 📑 Index
+
+**Stuck on a question? Start here:** [🧭 Which idea do I need?](#which-idea)
 
 1. [The value](#1-the-value)
 2. [Minors and cofactors](#2-minors-and-cofactors)
@@ -41,6 +43,36 @@ Related: [Solved Numericals](./02-solved-numericals.md) · [Practice Range](./03
 
 ---
 
+<a id="which-idea"></a>
+## 🧭 Which idea do I need?
+
+![Which idea do I need?](./assets/cards/which-idea.webp)
+
+<details><summary>📝 Text version (with links)</summary>
+
+| The question says | Think of | Section |
+|---|---|---|
+| a value is asked | $ad-bc$; order $3$: row with most zeros | [1](#1-the-value) |
+| minor, cofactor | cross out; sign $(-1)^{i+j}$ | [2](#2-minors-and-cofactors) |
+| "$\lvert2A\rvert$", swap, add rows | $k^n$; swap: minus; adding a multiple: no change | [3](#3-properties) |
+| equal sums, equal rows | look first, make zeros | [4](#4-fast) |
+| $\lvert AB\rvert$, $\lvert A^{-1}\rvert$ | multiply, $\frac1{\lvert A\rvert}$ | [5](#5-products) |
+| triangle, three points, line | $\frac12\lvert\ldots\rvert$; on one line: $0$ | [6](#6-area) |
+| adj$A$, inverse | cofactors turned over, divided by $\lvert A\rvert$ | [7](#7-adjoint-and-inverse) |
+| $\lvert\mathrm{adj}A\rvert$ | $\lvert A\rvert^{n-1}$ | [8](#8-rules-for-the-adjoint) |
+| equations with letters: one, none, many | $\Delta\ne0$; $\Delta=0$: test the rest | [9](#9-linear-systems) |
+| right side zero, "more than the zero solution" | $\Delta=0$ | [10](#10-right-side-zero) |
+| $1,a,a^2$; $a,b,c$ in a circle | known products | [11](#11-standard-determinants) |
+| sums like $1+\alpha^k+\beta^k$, cosines of differences | a product of two determinants | [12](#12-reading-a-product) |
+| skew of odd order | $0$ | [13](#13-skew-and-complex) |
+| letters $x$ inside, limit, derivative | simplify, or derive row by row | [14](#14-a-determinant-that-moves) |
+| adj(adj…), numbers inside | each number leaves with a power | [15](#15-adjoint-chains) |
+| $\lambda$ and $\mu$ | third row as a mixture of the others | [16](#16-systems-with-two-parameters) |
+
+</details>
+
+---
+
 <a id="1-the-value"></a>
 ## 1. The value
 
@@ -59,6 +91,34 @@ Order $3$, along the first row: $a_1\begin{vmatrix}b_2&b_3\cr c_2&c_3\end{vmatri
 Only square tables. Along **any** row or column: always the same value.
 
 </details>
+
+<details><summary>🧭 <b>Use it:</b> when, when not, small example, 30-second question</summary>
+
+![1. How to use it](./assets/cards/c1-use.webp)
+
+**When do I use it?**
+
+- Just a value.
+
+**When does it fail?** The sign pattern is $+-+$.
+
+**Do not mix it up with.** Bars: a number. Brackets: a table.
+
+**Small example.** $\begin{vmatrix}3&1\cr2&4\end{vmatrix}$?
+
+$10$.
+
+**30-second question.** Triangular?
+
+<details><summary>Answer</summary>
+
+Product of the diagonal.
+
+</details>
+
+</details>
+
+📖 [Lesson 1: One number for a table](./00-learn.md#l1) · ✏️ [B1](./02-solved-numericals.md#b1) [B2](./02-solved-numericals.md#b2) [B3](./02-solved-numericals.md#b3) [M8](./02-solved-numericals.md#m8) [A4](./02-solved-numericals.md#a4) · 🎓 [JM10](./06-iit-jee.md#jm10) [JA1](./06-iit-jee.md#ja1) [JA9](./06-iit-jee.md#ja9)
 
 ---
 
@@ -79,6 +139,34 @@ $M_{ij}$: cross out row $i$ and column $j$. $A_{ij}=(-1)^{i+j}M_{ij}$.
 - row times the cofactors of **another** row: $0$
 
 </details>
+
+<details><summary>🧭 <b>Use it:</b> when, when not, small example, 30-second question</summary>
+
+![2. How to use it](./assets/cards/c2-use.webp)
+
+**When do I use it?**
+
+- Minor or cofactor.
+
+**When does it fail?** Cofactor $=$ minor with its sign.
+
+**Do not mix it up with.** Row with its **own** cofactors: $\Delta$. With strange ones: $0$.
+
+**Small example.** Sign at $(3,2)$?
+
+Minus.
+
+**30-second question.** $a_{11}A_{21}+a_{12}A_{22}+a_{13}A_{23}$?
+
+<details><summary>Answer</summary>
+
+$0$.
+
+</details>
+
+</details>
+
+📖 [Lesson 2: The finger that crosses out](./00-learn.md#l2) · ✏️ [B4](./02-solved-numericals.md#b4) [B5](./02-solved-numericals.md#b5) · 🎓 [JM3](./06-iit-jee.md#jm3) [JA1](./06-iit-jee.md#ja1) [JA3](./06-iit-jee.md#ja3)
 
 ---
 
@@ -106,6 +194,34 @@ The same for columns. Triangular: product of the diagonal.
 
 </details>
 
+<details><summary>🧭 <b>Use it:</b> when, when not, small example, 30-second question</summary>
+
+![3. How to use it](./assets/cards/c3-use.webp)
+
+**When do I use it?**
+
+- Rows are changed.
+
+**When does it fail?** $\lvert2A\rvert\ne2\lvert A\rvert$.
+
+**Do not mix it up with.** $R_1\to R_1+kR_2$: same. $R_1\to kR_1$: times $k$.
+
+**Small example.** Order $2$, $\lvert A\rvert=3$: $\lvert5A\rvert$?
+
+$75$.
+
+**30-second question.** Two equal rows?
+
+<details><summary>Answer</summary>
+
+$0$.
+
+</details>
+
+</details>
+
+📖 [Lesson 3: What may you do with the rows?](./00-learn.md#l3) · ✏️ [B6](./02-solved-numericals.md#b6) [B14](./02-solved-numericals.md#b14) [M12](./02-solved-numericals.md#m12) [M15](./02-solved-numericals.md#m15) · 🎓 [JM1](./06-iit-jee.md#jm1) [JM6](./06-iit-jee.md#jm6) [JA4](./06-iit-jee.md#ja4)
+
 ---
 
 <a id="4-fast"></a>
@@ -121,6 +237,34 @@ The same for columns. Triangular: product of the diagonal.
 
 </details>
 
+<details><summary>🧭 <b>Use it:</b> when, when not, small example, 30-second question</summary>
+
+![4. How to use it](./assets/cards/c4-use.webp)
+
+**When do I use it?**
+
+- Letters, many equal elements.
+
+**When does it fail?** Take a factor out of **one** row, not of all.
+
+**Do not mix it up with.** First add, then take out, then make zeros.
+
+**Small example.** Every row has the sum $0$?
+
+$\Delta=0$.
+
+**30-second question.** Root known?
+
+<details><summary>Answer</summary>
+
+Its factor comes out.
+
+</details>
+
+</details>
+
+📖 [Lesson 4: The number you can see](./00-learn.md#l4), [Lesson 5: Fast hands](./00-learn.md#l5) · ✏️ [B14](./02-solved-numericals.md#b14) [B15](./02-solved-numericals.md#b15) [M1](./02-solved-numericals.md#m1) [M7](./02-solved-numericals.md#m7) [M11](./02-solved-numericals.md#m11) [A8](./02-solved-numericals.md#a8) · 🎓 [JM8](./06-iit-jee.md#jm8) [JA6](./06-iit-jee.md#ja6) [JA4](./06-iit-jee.md#ja4)
+
 ---
 
 <a id="5-products"></a>
@@ -135,6 +279,34 @@ $$\boxed{\lvert AB\rvert=\lvert A\rvert\lvert B\rvert,\quad\lvert kA\rvert=k^n\l
 $\lvert A+B\rvert\ne\lvert A\rvert+\lvert B\rvert$.
 
 </details>
+
+<details><summary>🧭 <b>Use it:</b> when, when not, small example, 30-second question</summary>
+
+![5. How to use it](./assets/cards/c5-use.webp)
+
+**When do I use it?**
+
+- Products, powers, inverse.
+
+**When does it fail?** $\lvert A+B\rvert\ne\lvert A\rvert+\lvert B\rvert$.
+
+**Do not mix it up with.** $\lvert AB\rvert=\lvert A\rvert\lvert B\rvert$.
+
+**Small example.** $\lvert A\rvert=2$: $\lvert A^5\rvert$?
+
+$32$.
+
+**30-second question.** $\lvert A^T\rvert$?
+
+<details><summary>Answer</summary>
+
+$\lvert A\rvert$.
+
+</details>
+
+</details>
+
+📖 [Lesson 5: Fast hands](./00-learn.md#l5) · ✏️ [B6](./02-solved-numericals.md#b6) [M4](./02-solved-numericals.md#m4) [A10](./02-solved-numericals.md#a10) · 🎓 [JA4](./06-iit-jee.md#ja4) [JA5](./06-iit-jee.md#ja5) [JA7](./06-iit-jee.md#ja7)
 
 ---
 
@@ -155,6 +327,34 @@ $0$: three points on one line. Line through two points: put $(x,y)$ in the first
 
 </details>
 
+<details><summary>🧭 <b>Use it:</b> when, when not, small example, 30-second question</summary>
+
+![6. How to use it](./assets/cards/c6-use.webp)
+
+**When do I use it?**
+
+- Points in the plane.
+
+**When does it fail?** Area given: both signs.
+
+**Do not mix it up with.** Zero area: one line.
+
+**Small example.** $(0,0),(1,1),(2,2)$?
+
+$0$.
+
+**30-second question.** Line through two points?
+
+<details><summary>Answer</summary>
+
+Third row $x,y,1$.
+
+</details>
+
+</details>
+
+📖 [Lesson 6: Three points](./00-learn.md#l6) · ✏️ [B7](./02-solved-numericals.md#b7) [B8](./02-solved-numericals.md#b8) [B9](./02-solved-numericals.md#b9) [A11](./02-solved-numericals.md#a11)
+
 ---
 
 <a id="7-adjoint-and-inverse"></a>
@@ -172,6 +372,34 @@ $\lvert A\rvert=0$: singular, no inverse. $2\times2$: $\mathrm{adj}\begin{pmatri
 
 </details>
 
+<details><summary>🧭 <b>Use it:</b> when, when not, small example, 30-second question</summary>
+
+![7. How to use it](./assets/cards/c7-use.webp)
+
+**When do I use it?**
+
+- Inverse of a $3\times3$.
+
+**When does it fail?** Do not forget to turn over.
+
+**Do not mix it up with.** $A\thinspace \mathrm{adj}A=\lvert A\rvert I$.
+
+**Small example.** $\lvert A\rvert=1$?
+
+$A^{-1}=\mathrm{adj}A$.
+
+**30-second question.** $\lvert A\rvert=0$?
+
+<details><summary>Answer</summary>
+
+No inverse.
+
+</details>
+
+</details>
+
+📖 [Lesson 7: The inverse from cofactors](./00-learn.md#l7) · ✏️ [B10](./02-solved-numericals.md#b10) [B11](./02-solved-numericals.md#b11) [M9](./02-solved-numericals.md#m9) · 🎓 [JM2](./06-iit-jee.md#jm2) [JA2](./06-iit-jee.md#ja2)
+
 ---
 
 <a id="8-rules-for-the-adjoint"></a>
@@ -184,6 +412,34 @@ $\lvert A\rvert=0$: singular, no inverse. $2\times2$: $\mathrm{adj}\begin{pmatri
 $$\boxed{\lvert\mathrm{adj}\thinspace A\rvert=\lvert A\rvert^{n-1},\quad\mathrm{adj}(kA)=k^{n-1}\mathrm{adj}\thinspace A,\quad\mathrm{adj}(AB)=\mathrm{adj}B\thinspace \mathrm{adj}A}$$
 
 </details>
+
+<details><summary>🧭 <b>Use it:</b> when, when not, small example, 30-second question</summary>
+
+![8. How to use it](./assets/cards/c8-use.webp)
+
+**When do I use it?**
+
+- Values of adjoints.
+
+**When does it fail?** Order $3$: power $2$, not $3$.
+
+**Do not mix it up with.** $\mathrm{adj}(AB)=\mathrm{adj}B\thinspace \mathrm{adj}A$.
+
+**Small example.** Order $2$: $\lvert\mathrm{adj}A\rvert$?
+
+$\lvert A\rvert$.
+
+**30-second question.** $\lvert\mathrm{adj}A\rvert=9$, order $3$?
+
+<details><summary>Answer</summary>
+
+$\lvert A\rvert=\pm3$.
+
+</details>
+
+</details>
+
+📖 [Lesson 8: Adjoint of the adjoint](./00-learn.md#l8) · ✏️ [M4](./02-solved-numericals.md#m4) [M13](./02-solved-numericals.md#m13) [A3](./02-solved-numericals.md#a3) · 🎓 [JM1](./06-iit-jee.md#jm1) [JM2](./06-iit-jee.md#jm2) [JM7](./06-iit-jee.md#jm7)
 
 ---
 
@@ -208,6 +464,34 @@ $AX=B$. Cramer: $x=\frac{\Delta_1}\Delta$, $y=\frac{\Delta_2}\Delta$, $z=\frac{\
 
 </details>
 
+<details><summary>🧭 <b>Use it:</b> when, when not, small example, 30-second question</summary>
+
+![9. How to use it](./assets/cards/c9-use.webp)
+
+**When do I use it?**
+
+- Systems.
+
+**When does it fail?** $\Delta=0$ alone does not mean "none".
+
+**Do not mix it up with.** Cramer needs $\Delta\ne0$.
+
+**Small example.** $0\cdot z=5$?
+
+None.
+
+**30-second question.** $0\cdot z=0$?
+
+<details><summary>Answer</summary>
+
+Infinitely many.
+
+</details>
+
+</details>
+
+📖 [Lesson 9: Equations: one, none, many](./00-learn.md#l9), [Lesson 10: Letters in the equations](./00-learn.md#l10) · ✏️ [B12](./02-solved-numericals.md#b12) [B13](./02-solved-numericals.md#b13) [M5](./02-solved-numericals.md#m5) [M14](./02-solved-numericals.md#m14) [A15](./02-solved-numericals.md#a15) · 🎓 [JM3](./06-iit-jee.md#jm3) [JM5](./06-iit-jee.md#jm5) [JM9](./06-iit-jee.md#jm9)
+
 ---
 
 <a id="10-right-side-zero"></a>
@@ -220,6 +504,34 @@ $AX=B$. Cramer: $x=\frac{\Delta_1}\Delta$, $y=\frac{\Delta_2}\Delta$, $z=\frac{\
 $AX=O$ always has $(0,0,0)$. Another solution exists $\iff\boxed{\Delta=0}$.
 
 </details>
+
+<details><summary>🧭 <b>Use it:</b> when, when not, small example, 30-second question</summary>
+
+![10. How to use it](./assets/cards/c10-use.webp)
+
+**When do I use it?**
+
+- All right sides are zero.
+
+**When does it fail?** The zero solution always exists.
+
+**Do not mix it up with.** $\Delta\ne0$: only zero.
+
+**Small example.** $x+y=0$, $2x+2y=0$?
+
+Infinitely many.
+
+**30-second question.** Ratio $x:y:z$?
+
+<details><summary>Answer</summary>
+
+From two of the equations.
+
+</details>
+
+</details>
+
+📖 [Lesson 10: Letters in the equations](./00-learn.md#l10) · ✏️ [M6](./02-solved-numericals.md#m6) [A6](./02-solved-numericals.md#a6) · 🎓 [JM4](./06-iit-jee.md#jm4) [JM5](./06-iit-jee.md#jm5) [JM6](./06-iit-jee.md#jm6)
 
 ---
 
@@ -241,6 +553,34 @@ $$\boxed{\begin{vmatrix}1&a&a^2\cr 1&b&b^2\cr 1&c&c^2\end{vmatrix}=(a-b)(b-c)(c-
 
 </details>
 
+<details><summary>🧭 <b>Use it:</b> when, when not, small example, 30-second question</summary>
+
+![11. How to use it](./assets/cards/c11-use.webp)
+
+**When do I use it?**
+
+- Known patterns.
+
+**When does it fail?** Look at the order of the factors: sign.
+
+**Do not mix it up with.** $1,a,a^2$: $(a-b)(b-c)(c-a)$.
+
+**Small example.** $a=b$?
+
+$0$.
+
+**30-second question.** $a,b,c$ in a circle?
+
+<details><summary>Answer</summary>
+
+$-(a^3+b^3+c^3-3abc)$.
+
+</details>
+
+</details>
+
+📖 [Lesson 11: Zeros tell the factors](./00-learn.md#l11) · ✏️ [M2](./02-solved-numericals.md#m2) [M3](./02-solved-numericals.md#m3) [M10](./02-solved-numericals.md#m10) [A11](./02-solved-numericals.md#a11) · 🎓 [JA7](./06-iit-jee.md#ja7)
+
 ---
 
 <a id="12-reading-a-product"></a>
@@ -254,6 +594,34 @@ Elements like $\cos(A-P)$ or $1+\alpha^i\beta^j$ are sums of products: write $\D
 
 </details>
 
+<details><summary>🧭 <b>Use it:</b> when, when not, small example, 30-second question</summary>
+
+![12. How to use it](./assets/cards/c12-use.webp)
+
+**When do I use it?**
+
+- Every element is a sum of products.
+
+**When does it fail?** Do not expand.
+
+**Do not mix it up with.** Row times column gives each element.
+
+**Small example.** Two summands, order $3$?
+
+$0$: a zero column.
+
+**30-second question.** $\lvert M\rvert\lvert M^T\rvert$?
+
+<details><summary>Answer</summary>
+
+$\lvert M\rvert^2$.
+
+</details>
+
+</details>
+
+📖 [Lesson 12: Hidden products](./00-learn.md#l12) · ✏️ [A2](./02-solved-numericals.md#a2) [A12](./02-solved-numericals.md#a12) · 🎓 [JM8](./06-iit-jee.md#jm8)
+
 ---
 
 <a id="13-skew-and-complex"></a>
@@ -266,6 +634,34 @@ Elements like $\cos(A-P)$ or $1+\alpha^i\beta^j$ are sums of products: write $\D
 Skew, **odd** order: $\Delta=0$. Even order: a perfect square. With $\omega$: use $1+\omega+\omega^2=0$: add the columns.
 
 </details>
+
+<details><summary>🧭 <b>Use it:</b> when, when not, small example, 30-second question</summary>
+
+![13. How to use it](./assets/cards/c13-use.webp)
+
+**When do I use it?**
+
+- Skew, or complex numbers.
+
+**When does it fail?** Even order: a square, not zero.
+
+**Do not mix it up with.** $1+\omega+\omega^2=0$, $\omega^3=1$.
+
+**Small example.** Skew $3\times3$?
+
+$0$.
+
+**30-second question.** $\omega^7$?
+
+<details><summary>Answer</summary>
+
+$\omega$.
+
+</details>
+
+</details>
+
+📖 [Lesson 3: What may you do with the rows?](./00-learn.md#l3) · ✏️ [A5](./02-solved-numericals.md#a5) [A9](./02-solved-numericals.md#a9) · 🎓 [JM1](./06-iit-jee.md#jm1) [JM6](./06-iit-jee.md#jm6) [JA4](./06-iit-jee.md#ja4)
 
 ---
 
@@ -286,6 +682,34 @@ Skew, **odd** order: $\Delta=0$. Even order: a perfect square. With $\omega$: us
 
 </details>
 
+<details><summary>🧭 <b>Use it:</b> when, when not, small example, 30-second question</summary>
+
+![14. How to use it](./assets/cards/c14-use.webp)
+
+**When do I use it?**
+
+- $x$ inside the determinant.
+
+**When does it fail?** Do not derive all rows at the same time.
+
+**Do not mix it up with.** Constant rows give nothing.
+
+**Small example.** Only row $1$ has $x$: $\Delta'$?
+
+Derive row $1$ only.
+
+**30-second question.** Limit $x\to0$?
+
+<details><summary>Answer</summary>
+
+First make it simple.
+
+</details>
+
+</details>
+
+📖 [Lesson 13: Determinants in motion](./00-learn.md#l13) · ✏️ [M8](./02-solved-numericals.md#m8) [A1](./02-solved-numericals.md#a1) [A7](./02-solved-numericals.md#a7) · 🎓 [JM4](./06-iit-jee.md#jm4) [JA6](./06-iit-jee.md#ja6)
+
 ---
 
 <a id="15-adjoint-chains"></a>
@@ -299,6 +723,34 @@ $\mathrm{adj}(\mathrm{adj}\thinspace A)=\lvert A\rvert^{n-2}A$, $\lvert\mathrm{a
 
 </details>
 
+<details><summary>🧭 <b>Use it:</b> when, when not, small example, 30-second question</summary>
+
+![15. How to use it](./assets/cards/c15-use.webp)
+
+**When do I use it?**
+
+- adj inside adj.
+
+**When does it fail?** $\mathrm{adj}(kA)=k^{n-1}\mathrm{adj}A$.
+
+**Do not mix it up with.** $\lvert\mathrm{adj}(\mathrm{adj}A)\rvert=\lvert A\rvert^{(n-1)^2}$.
+
+**Small example.** $\mathrm{adj}(2A)$, order $3$?
+
+$4\thinspace \mathrm{adj}A$.
+
+**30-second question.** Work from?
+
+<details><summary>Answer</summary>
+
+Outside to inside.
+
+</details>
+
+</details>
+
+📖 [Lesson 8: Adjoint of the adjoint](./00-learn.md#l8) · ✏️ [M4](./02-solved-numericals.md#m4) [A3](./02-solved-numericals.md#a3) · 🎓 [JM1](./06-iit-jee.md#jm1) [JM2](./06-iit-jee.md#jm2) [JM7](./06-iit-jee.md#jm7)
+
 ---
 
 <a id="16-systems-with-two-parameters"></a>
@@ -311,6 +763,34 @@ $\mathrm{adj}(\mathrm{adj}\thinspace A)=\lvert A\rvert^{n-2}A$, $\lvert\mathrm{a
 First $\Delta=0$: gives $\lambda$. Then put it in and compare the equations: gives $\mu$.
 
 </details>
+
+<details><summary>🧭 <b>Use it:</b> when, when not, small example, 30-second question</summary>
+
+![16. How to use it](./assets/cards/c16-use.webp)
+
+**When do I use it?**
+
+- Two parameters.
+
+**When does it fail?** First $\lambda$ from $\Delta=0$, then $\mu$.
+
+**Do not mix it up with.** Left and right must be the **same** mixture.
+
+**Small example.** Third row = sum of two?
+
+Right side, too: many.
+
+**30-second question.** Right side not?
+
+<details><summary>Answer</summary>
+
+None.
+
+</details>
+
+</details>
+
+📖 [Lesson 10: Letters in the equations](./00-learn.md#l10) · ✏️ [M5](./02-solved-numericals.md#m5) [A13](./02-solved-numericals.md#a13) [A14](./02-solved-numericals.md#a14) · 🎓 [JM4](./06-iit-jee.md#jm4) [JM5](./06-iit-jee.md#jm5) [JM6](./06-iit-jee.md#jm6)
 
 ---
 

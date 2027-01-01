@@ -4,11 +4,13 @@
 > **Prerequisites:** straight lines (Class 11, Ch 10), linear inequalities (Class 11, Ch 6)
 > **JEE weightage:** Board exam: one long question every year. JEE Main: not in the present syllabus as its own chapter (check the syllabus of your exam year), but regions and corners help with area, maxima and inequalities. Short chapter: easy marks.
 
-> 🌱 **New to this chapter? Start with [Learn It Step by Step](./00-learn.md).** This page is for revision.
+> 🌱 **New to this chapter? Start with [Learn It Step by Step](./00-learn.md).** This page is the bridge from learning to solving: open **🧭 Use it** in every section.
 
 > 🖨️ **Print it in colour:** [concepts.pdf](./assets/concepts.pdf)
 
 ## 📑 Index
+
+**Stuck on a question? Start here:** [🧭 Which idea do I need?](#which-idea)
 
 1. [From words to signs](#1-from-words-to-signs)
 2. [A line cuts the plane](#2-a-line-cuts-the-plane)
@@ -39,6 +41,34 @@ Related: [Solved Numericals](./02-solved-numericals.md) · [Practice Range](./03
 
 ---
 
+<a id="which-idea"></a>
+## 🧭 Which idea do I need?
+
+![Which idea do I need?](./assets/cards/which-idea.webp)
+
+<details><summary>📝 Text version (with links)</summary>
+
+| The question says | Think of | Section |
+|---|---|---|
+| "at most", "at least", "how many of each" | letters and signs $\le$, $\ge$ | [1](#1-from-words-to-signs) |
+| which side of the line | put in $(0,0)$ | [2](#2-a-line-cuts-the-plane) |
+| several conditions together | draw all, mark the common part | [3](#3-the-feasible-region) |
+| largest or smallest value | compare the corners | [4](#4-corner-theorem) |
+| slope of $Z$ | slide the line $Z=$ const. | [5](#5-why-slide-the-line) |
+| the same value at two corners | the whole edge is best | [6](#6-a-whole-edge) |
+| "$\ge$" conditions, open region | test if better points exist | [7](#7-open-unbounded-region) |
+| conditions against each other | no common point, no solution | [8](#8-empty-region) |
+| diet, machines, transport | table first, same units | [9](#9-real-problems) |
+| "for which $a$", "best at this corner" | compare slopes | [10](#10-which-corner-wins) |
+| lamps, trips, whole numbers | do not round, test whole points | [11](#11-whole-numbers) |
+| $x^2+y^2$, slope, area over a region | look at the shape of the goal | [12](#12-other-goals-over-a-region) |
+| "show without a picture" | multiply the conditions and add | [13](#13-proof-by-adding) |
+| two goals, three unknowns | both equal; remove one unknown | [14](#14-two-goals-three-unknowns) |
+
+</details>
+
+---
+
 <a id="1-from-words-to-signs"></a>
 ## 1. From words to signs
 
@@ -55,6 +85,34 @@ All must be **linear**: no $xy$, no $x^2$.
 
 </details>
 
+<details><summary>🧭 <b>Use it:</b> when, when not, small example, 30-second question</summary>
+
+![1. How to use it](./assets/cards/c1-use.webp)
+
+**When do I use it?**
+
+- Words become conditions.
+
+**When does it fail?** "At least" is $\ge$, not $\le$.
+
+**Do not mix it up with.** $x,y\ge0$ is nearly always needed.
+
+**Small example.** At least $3$ times as many $y$ as $x$?
+
+$y\ge3x$.
+
+**30-second question.** $xy$ in the goal?
+
+<details><summary>Answer</summary>
+
+Not linear.
+
+</details>
+
+</details>
+
+📖 [Lesson 1: From words to signs](./00-learn.md#l1) · ✏️ [B1](./02-solved-numericals.md#b1) [B3](./02-solved-numericals.md#b3) [M7](./02-solved-numericals.md#m7) [M12](./02-solved-numericals.md#m12) [M13](./02-solved-numericals.md#m13)
+
 ---
 
 <a id="2-a-line-cuts-the-plane"></a>
@@ -67,6 +125,34 @@ All must be **linear**: no $xy$, no $x^2$.
 Draw $ax+by=c$. Test one point, best $(0,0)$: true: this side; false: the other side. With $\le,\ge$ the line belongs to it.
 
 </details>
+
+<details><summary>🧭 <b>Use it:</b> when, when not, small example, 30-second question</summary>
+
+![2. How to use it](./assets/cards/c2-use.webp)
+
+**When do I use it?**
+
+- One condition is drawn.
+
+**When does it fail?** $\ge$ does not always mean "above".
+
+**Do not mix it up with.** Test with $(0,0)$; if the line goes through it, take another point.
+
+**Small example.** $x-y\le2$: $(0,0)$?
+
+Yes: $0\le2$.
+
+**30-second question.** Is the line itself allowed?
+
+<details><summary>Answer</summary>
+
+Yes, for $\le$ and $\ge$.
+
+</details>
+
+</details>
+
+📖 [Lesson 2: One line cuts the world](./00-learn.md#l2) · ✏️ [B2](./02-solved-numericals.md#b2) [B15](./02-solved-numericals.md#b15)
 
 ---
 
@@ -85,6 +171,34 @@ All conditions **together**. Points in it: feasible. It has straight borders and
 
 </details>
 
+<details><summary>🧭 <b>Use it:</b> when, when not, small example, 30-second question</summary>
+
+![3. How to use it](./assets/cards/c3-use.webp)
+
+**When do I use it?**
+
+- All conditions together.
+
+**When does it fail?** A crossing point is not always a corner.
+
+**Do not mix it up with.** Each corner must obey **all** conditions.
+
+**Small example.** $x\le3$, $y\le4$, $x+y\le5$: is $(3,4)$ a corner?
+
+No: $7\gt5$.
+
+**30-second question.** Region bulges in?
+
+<details><summary>Answer</summary>
+
+Never: it is convex.
+
+</details>
+
+</details>
+
+📖 [Lesson 3: All laws together](./00-learn.md#l3) · ✏️ [B11](./02-solved-numericals.md#b11) [M2](./02-solved-numericals.md#m2) [M4](./02-solved-numericals.md#m4) [M5](./02-solved-numericals.md#m5)
+
 ---
 
 <a id="4-corner-theorem"></a>
@@ -101,6 +215,34 @@ $$\boxed{\text{the best value is at a corner}}$$
 - a crossing point is a corner only if it obeys **all** conditions
 
 </details>
+
+<details><summary>🧭 <b>Use it:</b> when, when not, small example, 30-second question</summary>
+
+![4. How to use it](./assets/cards/c4-use.webp)
+
+**When do I use it?**
+
+- Largest or smallest linear value.
+
+**When does it fail?** In an open region a corner need not be the answer.
+
+**Do not mix it up with.** Table: corner, $Z$.
+
+**Small example.** $Z$ at the corners $3,7,5$ (closed): max?
+
+$7$.
+
+**30-second question.** Inside better?
+
+<details><summary>Answer</summary>
+
+Never, for a linear $Z$.
+
+</details>
+
+</details>
+
+📖 [Lesson 4: Slide to the last corner](./00-learn.md#l4) · ✏️ [B4](./02-solved-numericals.md#b4) [B5](./02-solved-numericals.md#b5) [B6](./02-solved-numericals.md#b6) [B10](./02-solved-numericals.md#b10) [M2](./02-solved-numericals.md#m2) [M3](./02-solved-numericals.md#m3) [M4](./02-solved-numericals.md#m4)
 
 ---
 
@@ -119,6 +261,34 @@ $ax+by=Z$: parallel lines, slope $-\frac ab$. With $a,b\gt0$: away from the orig
 
 </details>
 
+<details><summary>🧭 <b>Use it:</b> when, when not, small example, 30-second question</summary>
+
+![5. How to use it](./assets/cards/c5-use.webp)
+
+**When do I use it?**
+
+- Why is it a corner?
+
+**When does it fail?** $Z$ grows towards $(a,b)$, not always upwards.
+
+**Do not mix it up with.** Slope of $ax+by=Z$: $-\dfrac ab$.
+
+**Small example.** $Z=2x+y$: slope?
+
+$-2$.
+
+**30-second question.** Last contact?
+
+<details><summary>Answer</summary>
+
+A corner or an edge.
+
+</details>
+
+</details>
+
+📖 [Lesson 4: Slide to the last corner](./00-learn.md#l4) · ✏️ [B14](./02-solved-numericals.md#b14)
+
 ---
 
 <a id="6-a-whole-edge"></a>
@@ -131,6 +301,34 @@ $ax+by=Z$: parallel lines, slope $-\frac ab$. With $a,b\gt0$: away from the orig
 Two neighbour corners with the same best $Z$: **every point** between them is best. The line $Z$ is parallel to this edge.
 
 </details>
+
+<details><summary>🧭 <b>Use it:</b> when, when not, small example, 30-second question</summary>
+
+![6. How to use it](./assets/cards/c6-use.webp)
+
+**When do I use it?**
+
+- Two corners have the same best value.
+
+**When does it fail?** Not only these two points: all between, too.
+
+**Do not mix it up with.** $Z$ is parallel to this edge.
+
+**Small example.** $Z=x+y$ on $x+y\le4$?
+
+Every point of the edge.
+
+**30-second question.** Corners opposite each other equal?
+
+<details><summary>Answer</summary>
+
+Only if $Z$ is constant everywhere.
+
+</details>
+
+</details>
+
+📖 [Lesson 5: A whole edge is best](./00-learn.md#l5) · ✏️ [B7](./02-solved-numericals.md#b7) [B12](./02-solved-numericals.md#b12) [M8](./02-solved-numericals.md#m8) [M14](./02-solved-numericals.md#m14)
 
 ---
 
@@ -149,6 +347,34 @@ Smallest corner value $m$: is there a feasible point with $ax+by\lt m$? **No:** 
 
 </details>
 
+<details><summary>🧭 <b>Use it:</b> when, when not, small example, 30-second question</summary>
+
+![7. How to use it](./assets/cards/c7-use.webp)
+
+**When do I use it?**
+
+- The region goes on for ever.
+
+**When does it fail?** The best corner value alone is no proof.
+
+**Do not mix it up with.** Test: does $Z\lt m$ have a feasible point?
+
+**Small example.** $x+y\ge2$, max of $x+y$?
+
+None.
+
+**30-second question.** Goal and limits all positive, minimum?
+
+<details><summary>Answer</summary>
+
+It exists.
+
+</details>
+
+</details>
+
+📖 [Lesson 6: The open field](./00-learn.md#l6) · ✏️ [B8](./02-solved-numericals.md#b8) [M1](./02-solved-numericals.md#m1) [M3](./02-solved-numericals.md#m3) [M9](./02-solved-numericals.md#m9)
+
 ---
 
 <a id="8-empty-region"></a>
@@ -161,6 +387,34 @@ Smallest corner value $m$: is there a feasible point with $ax+by\lt m$? **No:** 
 Conditions against each other: no feasible point, no solution.
 
 </details>
+
+<details><summary>🧭 <b>Use it:</b> when, when not, small example, 30-second question</summary>
+
+![8. How to use it](./assets/cards/c8-use.webp)
+
+**When do I use it?**
+
+- Conditions fight each other.
+
+**When does it fail?** Do not calculate corners of nothing.
+
+**Do not mix it up with.** Empty is not the same as unbounded.
+
+**Small example.** $x+y\le2$, $x\ge3$, $y\ge0$?
+
+Empty.
+
+**30-second question.** Answer then?
+
+<details><summary>Answer</summary>
+
+No solution.
+
+</details>
+
+</details>
+
+📖 [Lesson 3: All laws together](./00-learn.md#l3) · ✏️ [B9](./02-solved-numericals.md#b9) [M10](./02-solved-numericals.md#m10)
 
 ---
 
@@ -177,6 +431,34 @@ Conditions against each other: no feasible point, no solution.
 4. Table of $Z$, answer in words.
 
 </details>
+
+<details><summary>🧭 <b>Use it:</b> when, when not, small example, 30-second question</summary>
+
+![9. How to use it](./assets/cards/c9-use.webp)
+
+**When do I use it?**
+
+- Story with numbers.
+
+**When does it fail?** Hours with minutes, percent with kilos.
+
+**Do not mix it up with.** Table: rows things, columns limits.
+
+**Small example.** $4$ h machine, $6$ min per piece?
+
+$6x\le240$.
+
+**30-second question.** Last step?
+
+<details><summary>Answer</summary>
+
+Answer in words with units.
+
+</details>
+
+</details>
+
+📖 [Lesson 7: A real plan](./00-learn.md#l7) · ✏️ [B12](./02-solved-numericals.md#b12) [B13](./02-solved-numericals.md#b13) [M6](./02-solved-numericals.md#m6) [M7](./02-solved-numericals.md#m7) [M11](./02-solved-numericals.md#m11) [M12](./02-solved-numericals.md#m12) [M13](./02-solved-numericals.md#m13)
 
 ---
 
@@ -196,6 +478,34 @@ $$\boxed{m_1\le\frac ab\le m_2}$$
 
 </details>
 
+<details><summary>🧭 <b>Use it:</b> when, when not, small example, 30-second question</summary>
+
+![10. How to use it](./assets/cards/c10-use.webp)
+
+**When do I use it?**
+
+- The goal has an unknown number.
+
+**When does it fail?** Both neighbour edges give a limit.
+
+**Do not mix it up with.** Best at a corner: value there $\ge$ both neighbours.
+
+**Small example.** Corners $(4,0)$, $(0,4)$, $Z=ax+y$: first one best?
+
+$4a\ge4$: $a\ge1$.
+
+**30-second question.** Equal?
+
+<details><summary>Answer</summary>
+
+The whole edge.
+
+</details>
+
+</details>
+
+📖 [Lesson 8: Which corner wins?](./00-learn.md#l8) · ✏️ [M8](./02-solved-numericals.md#m8) [A1](./02-solved-numericals.md#a1) [A6](./02-solved-numericals.md#a6)
+
 ---
 
 <a id="11-whole-numbers"></a>
@@ -212,6 +522,34 @@ $$\boxed{m_1\le\frac ab\le m_2}$$
 The best whole point need **not** be the rounded corner. Slide the line back from the corner until it meets a whole point.
 
 </details>
+
+<details><summary>🧭 <b>Use it:</b> when, when not, small example, 30-second question</summary>
+
+![11. How to use it](./assets/cards/c11-use.webp)
+
+**When do I use it?**
+
+- Only whole things.
+
+**When does it fail?** Rounding can leave the region or miss the best.
+
+**Do not mix it up with.** Best without this rule is an upper limit for the maximum.
+
+**Small example.** Max is $21.6$, $Z$ whole: limit?
+
+$21$.
+
+**30-second question.** Where to look?
+
+<details><summary>Answer</summary>
+
+Whole points near the best corner, and other corners.
+
+</details>
+
+</details>
+
+📖 [Lesson 9: Whole numbers only](./00-learn.md#l9) · ✏️ [M15](./02-solved-numericals.md#m15) [A2](./02-solved-numericals.md#a2) [A8](./02-solved-numericals.md#a8)
 
 ---
 
@@ -233,6 +571,34 @@ The best whole point need **not** be the rounded corner. Slide the line back fro
 
 </details>
 
+<details><summary>🧭 <b>Use it:</b> when, when not, small example, 30-second question</summary>
+
+![12. How to use it](./assets/cards/c12-use.webp)
+
+**When do I use it?**
+
+- The goal is not linear.
+
+**When does it fail?** Corners are not enough.
+
+**Do not mix it up with.** $x^2+y^2$: circle; $\dfrac{y-b}{x-a}$: slope.
+
+**Small example.** Nearest point of $x+y=2$ to $O$?
+
+$(1,1)$.
+
+**30-second question.** Farthest point of a closed region with straight edges?
+
+<details><summary>Answer</summary>
+
+A corner.
+
+</details>
+
+</details>
+
+📖 [Lesson 10: Other goals](./00-learn.md#l10) · ✏️ [A3](./02-solved-numericals.md#a3) [A5](./02-solved-numericals.md#a5) [A7](./02-solved-numericals.md#a7) [A9](./02-solved-numericals.md#a9) [A12](./02-solved-numericals.md#a12) [A13](./02-solved-numericals.md#a13)
+
 ---
 
 <a id="13-proof-by-adding"></a>
@@ -249,6 +615,34 @@ The multipliers tell what one more unit of each limit is worth.
 
 </details>
 
+<details><summary>🧭 <b>Use it:</b> when, when not, small example, 30-second question</summary>
+
+![13. How to use it](./assets/cards/c13-use.webp)
+
+**When do I use it?**
+
+- A limit must be proved.
+
+**When does it fail?** Only multipliers $\ge0$ for $\le$.
+
+**Do not mix it up with.** Sum of conditions = goal.
+
+**Small example.** $x\le2$, $y\le3$: $x+2y$?
+
+$\le2+6=8$.
+
+**30-second question.** Multiplier means?
+
+<details><summary>Answer</summary>
+
+Worth of one more unit.
+
+</details>
+
+</details>
+
+📖 [Lesson 11: Proof without a picture](./00-learn.md#l11) · ✏️ [A4](./02-solved-numericals.md#a4) [A11](./02-solved-numericals.md#a11) [A14](./02-solved-numericals.md#a14)
+
 ---
 
 <a id="14-two-goals-three-unknowns"></a>
@@ -262,6 +656,34 @@ The multipliers tell what one more unit of each limit is worth.
 - $x+y+z=c$: put $z=c-x-y$: two unknowns
 
 </details>
+
+<details><summary>🧭 <b>Use it:</b> when, when not, small example, 30-second question</summary>
+
+![14. How to use it](./assets/cards/c14-use.webp)
+
+**When do I use it?**
+
+- The worse of two goals counts.
+
+**When does it fail?** The best point of only one goal.
+
+**Do not mix it up with.** Three unknowns with one equation: remove one.
+
+**Small example.** Make the smaller of $x$ and $6-x$ large?
+
+$x=3$.
+
+**30-second question.** $z\ge0$ after removing $z$?
+
+<details><summary>Answer</summary>
+
+Becomes a new condition.
+
+</details>
+
+</details>
+
+📖 [Lesson 12: Two goals, three unknowns](./00-learn.md#l12) · ✏️ [A10](./02-solved-numericals.md#a10) [A15](./02-solved-numericals.md#a15)
 
 ---
 

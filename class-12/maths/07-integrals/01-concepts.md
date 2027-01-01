@@ -4,11 +4,13 @@
 > **Prerequisites:** all rules of differentiation (Class 12, Ch 5), trigonometric identities (Class 11), completing the square, inverse trigonometric functions (Class 12, Ch 2)
 > **JEE weightage:** Very high: two or three questions in every JEE Main paper, mostly **definite** integrals with a property. In Advanced: limits of sums, functions defined by an integral, estimates, clever substitutions.
 
-> 🌱 **New to this chapter? Start with [Learn It Step by Step](./00-learn.md).** This page is for revision.
+> 🌱 **New to this chapter? Start with [Learn It Step by Step](./00-learn.md).** This page is the bridge from learning to solving: open **🧭 Use it** in every section.
 
 > 🖨️ **Print it in colour:** [concepts.pdf](./assets/concepts.pdf)
 
 ## 📑 Index
+
+**Stuck on a question? Start here:** [🧭 Which idea do I need?](#which-idea)
 
 1. [The way back](#1-the-way-back)
 2. [The table](#2-the-table)
@@ -42,6 +44,36 @@ Related: [Solved Numericals](./02-solved-numericals.md) · [Practice Range](./03
 
 ---
 
+<a id="which-idea"></a>
+## 🧭 Which idea do I need?
+
+![Which idea do I need?](./assets/cards/which-idea.webp)
+
+<details><summary>📝 Text version (with links)</summary>
+
+| The question says | Think of | Section |
+|---|---|---|
+| sums, powers, "divide first" | term by term from the table | [2](#2-the-table) |
+| a function and its derivative both there | substitution $t=\ldots$ | [3](#3-substitution) |
+| $\sin^2$, $\sin^4$ | half-angle formulas; odd power: keep one factor | [4](#4-powers-of-sine-and-cosine) |
+| quadratic below or under a root | complete the square | [5](#5-quadratic-forms) |
+| polynomial over polynomial | divide, then split | [6](#6-partial-fractions) |
+| $x\sin x$, $x\tan^{-1}x$, $e^x\sin x$ | by parts | [7](#7-by-parts) |
+| with limits | antiderivative at top minus bottom; change the limits with $t$ | [8](#8-the-definite-integral) |
+| $\sin$ and $\cos$ in a symmetric fraction; $-a$ to $a$ | $x\to a+b-x$; odd: $0$ | [9](#9-properties-that-save-work) |
+| "find", nothing fits at once | look at the form: which method? | [10](#10-which-method) |
+| $\frac{d}{dx}\int$, unknown $f$ under the integral | upper limit in, times its derivative | [11](#11-derivative-of-an-integral) |
+| $\lim\sum$ | $\frac rn\to x$, $\frac1n\to dx$ | [12](#12-limit-of-a-sum) |
+| $\lvert\ \rvert$, $[\ ]$, $100\pi$ | cut at the changes, count periods | [13](#13-bars-brackets-periods) |
+| $\int_0^{\pi/2}\sin^nx$, $I_n$ | Wallis, reduction | [14](#14-reduction-formulas) |
+| $\sqrt{\tan x}$, $x^4+1$, roots of $x$ | $t=\sin x-\cos x$; $t=x-\frac1x$; $x=t^6$ | [15](#15-special-substitutions) |
+| "is larger than" without a formula | compare with simple functions | [16](#16-estimates) |
+| integral of an inverse function | rectangle minus the other area | [17](#17-inverse-function-infinite-li) |
+
+</details>
+
+---
+
 <a id="1-the-way-back"></a>
 ## 1. The way back
 
@@ -63,6 +95,34 @@ $$\boxed{\int f(x)dx=F(x)+C\quad\Leftrightarrow\quad F'(x)=f(x)}$$
 > Test every answer: differentiate it.
 
 </details>
+
+<details><summary>🧭 <b>Use it:</b> when, when not, small example, 30-second question</summary>
+
+![1. How to use it](./assets/cards/c1-use.webp)
+
+**When do I use it?**
+
+- "Antiderivative".
+
+**When does it fail?** Never forget $+C$ without limits.
+
+**Do not mix it up with.** Two answers may differ by a constant.
+
+**Small example.** $F'=2x$, $F(0)=3$?
+
+$x^2+3$.
+
+**30-second question.** How to test?
+
+<details><summary>Answer</summary>
+
+Derive the answer.
+
+</details>
+
+</details>
+
+📖 [Lesson 1: The way back](./00-learn.md#l1) · ✏️ [B1](./02-solved-numericals.md#b1) · 🎓 [JM6](./06-iit-jee.md#jm6)
 
 ---
 
@@ -87,6 +147,34 @@ $$\boxed{\int f(x)dx=F(x)+C\quad\Leftrightarrow\quad F'(x)=f(x)}$$
 
 </details>
 
+<details><summary>🧭 <b>Use it:</b> when, when not, small example, 30-second question</summary>
+
+![2. How to use it](./assets/cards/c2-use.webp)
+
+**When do I use it?**
+
+- Plain sums.
+
+**When does it fail?** No rule for products: $\int fg\ne\int f\cdot\int g$.
+
+**Do not mix it up with.** $\dfrac1x$: $\ln\lvert x\rvert$, not a power.
+
+**Small example.** $\int x^3dx$?
+
+$\dfrac{x^4}4+C$.
+
+**30-second question.** $\int\sin x\thinspace dx$?
+
+<details><summary>Answer</summary>
+
+$-\cos x+C$.
+
+</details>
+
+</details>
+
+📖 [Lesson 1: The way back](./00-learn.md#l1) · ✏️ [B1](./02-solved-numericals.md#b1) [B2](./02-solved-numericals.md#b2) [B3](./02-solved-numericals.md#b3) [B4](./02-solved-numericals.md#b4) · 🎓 [JM6](./06-iit-jee.md#jm6)
+
 ---
 
 <a id="3-substitution"></a>
@@ -108,6 +196,34 @@ Look for a part whose **derivative** stands beside it.
 
 </details>
 
+<details><summary>🧭 <b>Use it:</b> when, when not, small example, 30-second question</summary>
+
+![3. How to use it](./assets/cards/c3-use.webp)
+
+**When do I use it?**
+
+- Inner function with its derivative.
+
+**When does it fail?** $dx$ must change, too.
+
+**Do not mix it up with.** Linear inside: divide by its factor.
+
+**Small example.** $\int\cos3x\thinspace dx$?
+
+$\dfrac{\sin3x}3+C$.
+
+**30-second question.** $\int\dfrac{f'}f$?
+
+<details><summary>Answer</summary>
+
+$\ln\lvert f\rvert$.
+
+</details>
+
+</details>
+
+📖 [Lesson 2: Substitution: the chain rule backwards](./00-learn.md#l2) · ✏️ [B5](./02-solved-numericals.md#b5) [B6](./02-solved-numericals.md#b6) [B14](./02-solved-numericals.md#b14) [M7](./02-solved-numericals.md#m7) · 🎓 [JM2](./06-iit-jee.md#jm2) [JM5](./06-iit-jee.md#jm5) [JM7](./06-iit-jee.md#jm7)
+
 ---
 
 <a id="4-powers-of-sine-and-cosine"></a>
@@ -127,6 +243,34 @@ Look for a part whose **derivative** stands beside it.
 | $\frac1{a\sin^2x+b\cos^2x}$ | divide by $\cos^2x$, $t=\tan x$ |
 
 </details>
+
+<details><summary>🧭 <b>Use it:</b> when, when not, small example, 30-second question</summary>
+
+![4. How to use it](./assets/cards/c4-use.webp)
+
+**When do I use it?**
+
+- Powers of sine, cosine.
+
+**When does it fail?** $\int\sin^2x\ne\dfrac{\sin^3x}3$.
+
+**Do not mix it up with.** Even: halve. Odd: split one off.
+
+**Small example.** $\int\sin^3x\thinspace dx$: $t$?
+
+$t=\cos x$.
+
+**30-second question.** $\sin^2x$?
+
+<details><summary>Answer</summary>
+
+$\dfrac{1-\cos2x}2$.
+
+</details>
+
+</details>
+
+📖 [Lesson 3: Powers of sine and cosine](./00-learn.md#l3) · ✏️ [B7](./02-solved-numericals.md#b7) [M1](./02-solved-numericals.md#m1) [M15](./02-solved-numericals.md#m15) · 🎓 [JM4](./06-iit-jee.md#jm4)
 
 ---
 
@@ -150,6 +294,34 @@ Look for a part whose **derivative** stands beside it.
 First complete the square. **Linear term above:** $px+q=\lambda\cdot(\text{derivative of the quadratic})+\mu$.
 
 </details>
+
+<details><summary>🧭 <b>Use it:</b> when, when not, small example, 30-second question</summary>
+
+![5. How to use it](./assets/cards/c5-use.webp)
+
+**When do I use it?**
+
+- $ax^2+bx+c$ below.
+
+**When does it fail?** Linear above: split it in "derivative" and rest.
+
+**Do not mix it up with.** $x^2+a^2$: $\tan^{-1}$. $x^2-a^2$: $\ln$. $\sqrt{a^2-x^2}$: $\sin^{-1}$.
+
+**Small example.** $\int\dfrac{dx}{x^2+4}$?
+
+$\dfrac12\tan^{-1}\dfrac x2$.
+
+**30-second question.** $x^2+2x+5$?
+
+<details><summary>Answer</summary>
+
+$(x+1)^2+4$.
+
+</details>
+
+</details>
+
+📖 [Lesson 4: Quadratics: complete the square](./00-learn.md#l4) · ✏️ [B8](./02-solved-numericals.md#b8) [B9](./02-solved-numericals.md#b9) [M3](./02-solved-numericals.md#m3) · 🎓 [JA8](./06-iit-jee.md#ja8) [JA9](./06-iit-jee.md#ja9)
 
 ---
 
@@ -175,6 +347,34 @@ Only $x^2$ inside: put $y=x^2$ for the splitting (not for the integration).
 
 </details>
 
+<details><summary>🧭 <b>Use it:</b> when, when not, small example, 30-second question</summary>
+
+![6. How to use it](./assets/cards/c6-use.webp)
+
+**When do I use it?**
+
+- Fractions of polynomials.
+
+**When does it fail?** First divide if the top is not smaller.
+
+**Do not mix it up with.** Double root: two fractions.
+
+**Small example.** $\dfrac1{x(x+1)}$?
+
+$\dfrac1x-\dfrac1{x+1}$.
+
+**30-second question.** Only $x^2$ appears?
+
+<details><summary>Answer</summary>
+
+Split with $y=x^2$.
+
+</details>
+
+</details>
+
+📖 [Lesson 5: Partial fractions](./00-learn.md#l5) · ✏️ [B10](./02-solved-numericals.md#b10) [M2](./02-solved-numericals.md#m2) [M7](./02-solved-numericals.md#m7)
+
 ---
 
 <a id="7-by-parts"></a>
@@ -196,6 +396,34 @@ $$\int e^{ax}\sin bx\thinspace dx=\frac{e^{ax}}{a^2+b^2}(a\sin bx-b\cos bx)$$
 $$\boxed{\int e^x\left(f+f'\right)dx=e^xf+C}$$
 
 </details>
+
+<details><summary>🧭 <b>Use it:</b> when, when not, small example, 30-second question</summary>
+
+![7. How to use it](./assets/cards/c7-use.webp)
+
+**When do I use it?**
+
+- Product of different kinds.
+
+**When does it fail?** Keep the same choice in the second round.
+
+**Do not mix it up with.** Derive: ln, inverse, $x^n$. Integrate: sin, $e^x$.
+
+**Small example.** $\int\ln x\thinspace dx$?
+
+$x\ln x-x+C$.
+
+**30-second question.** $e^x(f+f')$?
+
+<details><summary>Answer</summary>
+
+$e^xf$.
+
+</details>
+
+</details>
+
+📖 [Lesson 6: By parts: two areas in a rectangle](./00-learn.md#l6) · ✏️ [B11](./02-solved-numericals.md#b11) [B12](./02-solved-numericals.md#b12) [M4](./02-solved-numericals.md#m4) [M5](./02-solved-numericals.md#m5) [M6](./02-solved-numericals.md#m6) · 🎓 [JM6](./06-iit-jee.md#jm6) [JM9](./06-iit-jee.md#jm9) [JA1](./06-iit-jee.md#ja1)
 
 ---
 
@@ -223,6 +451,34 @@ $$\boxed{\int_a^bf(x)dx=F(b)-F(a)}$$
 
 </details>
 
+<details><summary>🧭 <b>Use it:</b> when, when not, small example, 30-second question</summary>
+
+![8. How to use it](./assets/cards/c8-use.webp)
+
+**When do I use it?**
+
+- Limits are given.
+
+**When does it fail?** With $t$: **new** limits or go back to $x$.
+
+**Do not mix it up with.** Below the axis the area counts negative.
+
+**Small example.** $\int_0^12x\thinspace dx$?
+
+$1$.
+
+**30-second question.** Limits exchanged?
+
+<details><summary>Answer</summary>
+
+Minus.
+
+</details>
+
+</details>
+
+📖 [Lesson 7: With limits: the area](./00-learn.md#l7) · ✏️ [B13](./02-solved-numericals.md#b13) [B14](./02-solved-numericals.md#b14) · 🎓 [JM2](./06-iit-jee.md#jm2) [JA7](./06-iit-jee.md#ja7)
+
 ---
 
 <a id="9-properties-that-save-work"></a>
@@ -245,6 +501,34 @@ $$\boxed{\int_a^bf(x)dx=\int_a^bf(a+b-x)dx}$$
 
 </details>
 
+<details><summary>🧭 <b>Use it:</b> when, when not, small example, 30-second question</summary>
+
+![9. How to use it](./assets/cards/c9-use.webp)
+
+**When do I use it?**
+
+- Limits look symmetric.
+
+**When does it fail?** Odd and even only for $-a$ to $a$.
+
+**Do not mix it up with.** $x\to a+b-x$: then **add** both forms.
+
+**Small example.** $\int_{-2}^2x^5dx$?
+
+$0$.
+
+**30-second question.** A factor $x$, $0$ to $\pi$?
+
+<details><summary>Answer</summary>
+
+Becomes $\dfrac\pi2$.
+
+</details>
+
+</details>
+
+📖 [Lesson 8: Mirrors that solve integrals](./00-learn.md#l8) · ✏️ [B15](./02-solved-numericals.md#b15) [M9](./02-solved-numericals.md#m9) [M10](./02-solved-numericals.md#m10) [A5](./02-solved-numericals.md#a5) [A6](./02-solved-numericals.md#a6) [A8](./02-solved-numericals.md#a8) · 🎓 [JM3](./06-iit-jee.md#jm3) [JM4](./06-iit-jee.md#jm4) [JM7](./06-iit-jee.md#jm7)
+
 ---
 
 <a id="10-which-method"></a>
@@ -265,6 +549,34 @@ $$\boxed{\int_a^bf(x)dx=\int_a^bf(a+b-x)dx}$$
 
 </details>
 
+<details><summary>🧭 <b>Use it:</b> when, when not, small example, 30-second question</summary>
+
+![10. How to use it](./assets/cards/c10-use.webp)
+
+**When do I use it?**
+
+- No hint is given.
+
+**When does it fail?** Do not start before looking at the whole form.
+
+**Do not mix it up with.** Derivative there? Fraction? Product? Symmetry?
+
+**Small example.** $\int xe^{x^2}dx$?
+
+Substitution.
+
+**30-second question.** $\int xe^xdx$?
+
+<details><summary>Answer</summary>
+
+By parts.
+
+</details>
+
+</details>
+
+📖 [Lesson 12: Clever substitutions and powers](./00-learn.md#l12) · ✏️ [M4](./02-solved-numericals.md#m4) [M8](./02-solved-numericals.md#m8) [A4](./02-solved-numericals.md#a4) · 🎓 [JM1](./06-iit-jee.md#jm1) [JM5](./06-iit-jee.md#jm5) [JA9](./06-iit-jee.md#ja9)
+
 ---
 
 <a id="11-derivative-of-an-integral"></a>
@@ -281,6 +593,34 @@ $$\boxed{\frac d{dx}\int_{u(x)}^{v(x)}f(t)dt=f(v)\thinspace v'-f(u)\thinspace u'
 - $\int_0^1f(t)dt$ is a **number**: call it $c$
 
 </details>
+
+<details><summary>🧭 <b>Use it:</b> when, when not, small example, 30-second question</summary>
+
+![11. How to use it](./assets/cards/c11-use.webp)
+
+**When do I use it?**
+
+- A limit moves with $x$.
+
+**When does it fail?** The lower limit brings a minus.
+
+**Do not mix it up with.** Constant limits: derivative zero.
+
+**Small example.** $\dfrac d{dx}\displaystyle\int_0^{x^2}\cos t\thinspace dt$?
+
+$2x\cos x^2$.
+
+**30-second question.** $0$ over $0$ with an integral?
+
+<details><summary>Answer</summary>
+
+L'Hôpital.
+
+</details>
+
+</details>
+
+📖 [Lesson 10: An integral with a moving limit](./00-learn.md#l10) · ✏️ [M13](./02-solved-numericals.md#m13) [A9](./02-solved-numericals.md#a9) [A10](./02-solved-numericals.md#a10) · 🎓 [JM10](./06-iit-jee.md#jm10) [JA2](./06-iit-jee.md#ja2) [JA4](./06-iit-jee.md#ja4)
 
 ---
 
@@ -300,6 +640,34 @@ $$\boxed{\lim_{n\to\infty}\frac1n\sum_{r=1}^{n}f\left(\frac rn\right)=\int_0^1f(
 $\frac rn\to x$, $\frac1n\to dx$. Limits: first and last value of $\frac rn$. Products: take $\ln$ first.
 
 </details>
+
+<details><summary>🧭 <b>Use it:</b> when, when not, small example, 30-second question</summary>
+
+![12. How to use it](./assets/cards/c12-use.webp)
+
+**When do I use it?**
+
+- Limit of a long sum.
+
+**When does it fail?** Many small terms can make something.
+
+**Do not mix it up with.** Product: first $\ln$.
+
+**Small example.** $\dfrac1n\displaystyle\sum\left(\dfrac rn\right)^2$?
+
+$\dfrac13$.
+
+**30-second question.** Limits?
+
+<details><summary>Answer</summary>
+
+From $0$ to $1$ for $r=1$ to $n$.
+
+</details>
+
+</details>
+
+📖 [Lesson 11: From a sum to an integral](./00-learn.md#l11) · ✏️ [M14](./02-solved-numericals.md#m14) [A11](./02-solved-numericals.md#a11)
 
 ---
 
@@ -321,6 +689,34 @@ $\frac rn\to x$, $\frac1n\to dx$. Limits: first and last value of $\frac rn$. Pr
 
 </details>
 
+<details><summary>🧭 <b>Use it:</b> when, when not, small example, 30-second question</summary>
+
+![13. How to use it](./assets/cards/c13-use.webp)
+
+**When do I use it?**
+
+- Bars, floor, many periods.
+
+**When does it fail?** $\sqrt{\sin^2x}=\lvert\sin x\rvert$.
+
+**Do not mix it up with.** Cut where the **inside** changes.
+
+**Small example.** $\int_0^{3}[x]\thinspace dx$?
+
+$0+1+2=3$.
+
+**30-second question.** $\int_0^{\pi}\lvert\cos x\rvert$?
+
+<details><summary>Answer</summary>
+
+$2$.
+
+</details>
+
+</details>
+
+📖 [Lesson 9: Bars, brackets and periods](./00-learn.md#l9) · ✏️ [M11](./02-solved-numericals.md#m11) [M12](./02-solved-numericals.md#m12) [A7](./02-solved-numericals.md#a7) · 🎓 [JM8](./06-iit-jee.md#jm8) [JA3](./06-iit-jee.md#ja3) [JA5](./06-iit-jee.md#ja5)
+
 ---
 
 <a id="14-reduction-formulas"></a>
@@ -338,6 +734,34 @@ $$\int_0^{\pi/2}\sin^mx\cos^nx\thinspace dx=\frac{(m-1)(m-3)\cdots(n-1)(n-3)\cdo
 $I_n=\int_0^{\pi/4}\tan^nx\thinspace dx$: $I_n+I_{n-2}=\frac1{n-1}$.
 
 </details>
+
+<details><summary>🧭 <b>Use it:</b> when, when not, small example, 30-second question</summary>
+
+![14. How to use it](./assets/cards/c14-use.webp)
+
+**When do I use it?**
+
+- A whole family of integrals.
+
+**When does it fail?** $\dfrac\pi2$ only for **even** powers.
+
+**Do not mix it up with.** $\tan$: $I_n+I_{n+2}=\dfrac1{n+1}$.
+
+**Small example.** $\int_0^{\pi/2}\sin^4x$?
+
+$\dfrac34\cdot\dfrac12\cdot\dfrac\pi2$.
+
+**30-second question.** And $\cos^4$?
+
+<details><summary>Answer</summary>
+
+The same.
+
+</details>
+
+</details>
+
+📖 [Lesson 12: Clever substitutions and powers](./00-learn.md#l12) · ✏️ [M15](./02-solved-numericals.md#m15) [A14](./02-solved-numericals.md#a14) · 🎓 [JM1](./06-iit-jee.md#jm1) [JM5](./06-iit-jee.md#jm5) [JA9](./06-iit-jee.md#ja9)
 
 ---
 
@@ -359,6 +783,34 @@ $I_n=\int_0^{\pi/4}\tan^nx\thinspace dx$: $I_n+I_{n-2}=\frac1{n-1}$.
 
 </details>
 
+<details><summary>🧭 <b>Use it:</b> when, when not, small example, 30-second question</summary>
+
+![15. How to use it](./assets/cards/c15-use.webp)
+
+**When do I use it?**
+
+- The usual ways fail.
+
+**When does it fail?** The sign in $t=x\mp\dfrac1x$ must fit the top.
+
+**Do not mix it up with.** Top $x^2+1$: $t=x-\dfrac1x$.
+
+**Small example.** $\sqrt x$ and $\sqrt[4]x$?
+
+$x=t^4$.
+
+**30-second question.** $(x^4+1)^{3/4}$?
+
+<details><summary>Answer</summary>
+
+Take $x^4$ out.
+
+</details>
+
+</details>
+
+📖 [Lesson 12: Clever substitutions and powers](./00-learn.md#l12) · ✏️ [M8](./02-solved-numericals.md#m8) [A1](./02-solved-numericals.md#a1) [A2](./02-solved-numericals.md#a2) [A3](./02-solved-numericals.md#a3) · 🎓 [JM1](./06-iit-jee.md#jm1) [JM5](./06-iit-jee.md#jm5) [JA9](./06-iit-jee.md#ja9)
+
 ---
 
 <a id="16-estimates"></a>
@@ -376,6 +828,34 @@ $$\boxed{m(b-a)\le\int_a^bf\thinspace dx\le M(b-a)}$$
 - mean value: $\frac1{b-a}\int_a^bf=f(c)$ for some $c$ (continuous $f$)
 
 </details>
+
+<details><summary>🧭 <b>Use it:</b> when, when not, small example, 30-second question</summary>
+
+![16. How to use it](./assets/cards/c16-use.webp)
+
+**When do I use it?**
+
+- Only an estimate is asked.
+
+**When does it fail?** The estimate must hold on the **whole** interval.
+
+**Do not mix it up with.** Smallest value × length $\le I\le$ largest × length.
+
+**Small example.** $\int_0^1\sqrt{1+x^4}$?
+
+Between $1$ and $\sqrt2$.
+
+**30-second question.** $e^t$ below?
+
+<details><summary>Answer</summary>
+
+$1+t$.
+
+</details>
+
+</details>
+
+📖 [Lesson 13: Without a formula: estimate, turn, go to infinity](./00-learn.md#l13) · ✏️ [A12](./02-solved-numericals.md#a12) [A15](./02-solved-numericals.md#a15) · 🎓 [JM1](./06-iit-jee.md#jm1) [JA1](./06-iit-jee.md#ja1) [JA4](./06-iit-jee.md#ja4)
 
 ---
 
@@ -396,6 +876,34 @@ $$\boxed{\int_a^bf(x)dx+\int_{f(a)}^{f(b)}g(y)dy=b\thinspace f(b)-a\thinspace f(
 **Infinite:** $\int_a^\infty f=\lim_{R\to\infty}\int_a^Rf$. $\int_1^\infty\frac{dx}{x^p}$ is finite only for $p\gt1$. Often useful: $x\to\frac1x$.
 
 </details>
+
+<details><summary>🧭 <b>Use it:</b> when, when not, small example, 30-second question</summary>
+
+![17. How to use it](./assets/cards/c17-use.webp)
+
+**When do I use it?**
+
+- Inverse function, infinity.
+
+**When does it fail?** Do not solve for the inverse.
+
+**Do not mix it up with.** $\displaystyle\int_0^af+\int_0^{f(a)}f^{-1}=a\thinspace f(a)$.
+
+**Small example.** $\int_1^\infty\dfrac{dx}{x^2}$?
+
+$1$.
+
+**30-second question.** $\int_1^\infty\dfrac{dx}x$?
+
+<details><summary>Answer</summary>
+
+No finite value.
+
+</details>
+
+</details>
+
+📖 [Lesson 13: Without a formula: estimate, turn, go to infinity](./00-learn.md#l13) · ✏️ [A13](./02-solved-numericals.md#a13) · 🎓 [JM1](./06-iit-jee.md#jm1) [JA1](./06-iit-jee.md#ja1) [JA4](./06-iit-jee.md#ja4)
 
 ---
 

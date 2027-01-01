@@ -4,11 +4,13 @@
 > **Prerequisites:** definite integrals (Class 12, Ch 7), sketches of lines, parabola, circle, ellipse (Class 11), $|x|$ and $[x]$
 > **JEE weightage:** High: one question in nearly every JEE Main paper (area between two curves, region with inequalities). In Advanced: a parameter, tangents, inverse functions, functions found from an area.
 
-> 🌱 **New to this chapter? Start with [Learn It Step by Step](./00-learn.md).** This page is for revision.
+> 🌱 **New to this chapter? Start with [Learn It Step by Step](./00-learn.md).** This page is the bridge from learning to solving: open **🧭 Use it** in every section.
 
 > 🖨️ **Print it in colour:** [concepts.pdf](./assets/concepts.pdf)
 
 ## 📑 Index
+
+**Stuck on a question? Start here:** [🧭 Which idea do I need?](#which-idea)
 
 1. [Area under a curve](#1-area-under-a-curve)
 2. [Below the axis](#2-below-the-axis)
@@ -40,6 +42,35 @@ Related: [Solved Numericals](./02-solved-numericals.md) · [Practice Range](./03
 
 ---
 
+<a id="which-idea"></a>
+## 🧭 Which idea do I need?
+
+![Which idea do I need?](./assets/cards/which-idea.webp)
+
+<details><summary>📝 Text version (with links)</summary>
+
+| The question says | Think of | Section |
+|---|---|---|
+| curve, axis, two $x$ values | $\int y\thinspace dx$ | [1](#1-area-under-a-curve) |
+| the curve goes under the axis | cut at the zeros, take each part positive | [2](#2-below-the-axis) |
+| "between two curves" | upper minus lower | [3](#3-between-two-curves) |
+| $x$ given by $y$, one left and one right curve | flat strips, right minus left | [4](#4-horizontal-strips) |
+| limits are not given | common points: set equal | [5](#5-corners-and-sketch) |
+| bars, squares of $x$ or $y$ | mirror: half × $2$, quarter × $4$ | [6](#6-symmetry) |
+| circle, ellipse | $\pi r^2$, $\pi ab$; part minus triangle | [7](#7-circle-and-ellipse) |
+| parabola and chord | $\frac{\lvert a\rvert}6(x_2-x_1)^3$ | [8](#8-parabola-results) |
+| triangle, $\lvert x\rvert$ | geometry first | [9](#9-lines-and-bars) |
+| set with $\le$ | sketch, which side? | [10](#10-regions-given-by-inequalitie) |
+| upper and lower change places | cut at the crossing | [11](#11-curves-that-cross) |
+| "below both", several pieces | the lower one counts; cut | [12](#12-pieces) |
+| find $m$, $a$, $b$ for an area | area as a formula, then solve | [13](#13-area-with-a-parameter) |
+| tangent, normal, inverse function | point and line first; mirror at $y=x$ | [14](#14-tangent-normal-inverse) |
+| $x(t)$, $y(t)$ | $\int y\thinspace \dot x\thinspace dt$ | [15](#15-curves-with-a-parameter-t) |
+
+</details>
+
+---
+
 <a id="1-area-under-a-curve"></a>
 ## 1. Area under a curve
 
@@ -58,6 +89,34 @@ $$\boxed{A=\int_a^bf(x)\thinspace dx\qquad(f\ge0)}$$
 > Always sketch first. One minute for the picture saves the sign.
 
 </details>
+
+<details><summary>🧭 <b>Use it:</b> when, when not, small example, 30-second question</summary>
+
+![1. How to use it](./assets/cards/c1-use.webp)
+
+**When do I use it?**
+
+- One curve over the axis.
+
+**When does it fail?** The limits are $x$ values.
+
+**Do not mix it up with.** Area: always positive. Integral: with sign.
+
+**Small example.** $y=2x$ from $0$ to $3$?
+
+$9$.
+
+**30-second question.** $y$ and $dy$?
+
+<details><summary>Answer</summary>
+
+Area to the $y$-axis.
+
+</details>
+
+</details>
+
+📖 [Lesson 1: A region of thin strips](./00-learn.md#l1) · ✏️ [B1](./02-solved-numericals.md#b1) [B3](./02-solved-numericals.md#b3) [B9](./02-solved-numericals.md#b9)
 
 ---
 
@@ -79,6 +138,34 @@ $y=\cos x$ from $0$ to $2\pi$: integral $0$, area $4$.
 
 </details>
 
+<details><summary>🧭 <b>Use it:</b> when, when not, small example, 30-second question</summary>
+
+![2. How to use it](./assets/cards/c2-use.webp)
+
+**When do I use it?**
+
+- Zeros lie between the limits.
+
+**When does it fail?** Do not integrate over a zero without cutting.
+
+**Do not mix it up with.** $\int_0^{2\pi}\cos x=0$, but the area is $4$.
+
+**Small example.** $y=x$ from $-1$ to $1$?
+
+$1$.
+
+**30-second question.** First step?
+
+<details><summary>Answer</summary>
+
+Find the zeros.
+
+</details>
+
+</details>
+
+📖 [Lesson 2: Below the axis](./00-learn.md#l2) · ✏️ [B5](./02-solved-numericals.md#b5) [B11](./02-solved-numericals.md#b11) [M13](./02-solved-numericals.md#m13) · 🎓 [JM4](./06-iit-jee.md#jm4)
+
 ---
 
 <a id="3-between-two-curves"></a>
@@ -99,6 +186,34 @@ $$\boxed{A=\int_a^b\left(\text{upper}-\text{lower}\right)dx}$$
 - it does not matter whether the region lies above or below the axis
 
 </details>
+
+<details><summary>🧭 <b>Use it:</b> when, when not, small example, 30-second question</summary>
+
+![3. How to use it](./assets/cards/c3-use.webp)
+
+**When do I use it?**
+
+- Two curves, one over the other.
+
+**When does it fail?** The axis does not matter here.
+
+**Do not mix it up with.** $\int(\text{upper}-\text{lower})\thinspace dx$.
+
+**Small example.** $y=x+1$, $y=x$, from $0$ to $2$?
+
+$2$.
+
+**30-second question.** Who is upper?
+
+<details><summary>Answer</summary>
+
+Test one $x$.
+
+</details>
+
+</details>
+
+📖 [Lesson 3: Between two curves](./00-learn.md#l3) · ✏️ [B6](./02-solved-numericals.md#b6) [B14](./02-solved-numericals.md#b14) [M1](./02-solved-numericals.md#m1) [M8](./02-solved-numericals.md#m8) [M10](./02-solved-numericals.md#m10) [A3](./02-solved-numericals.md#a3) [A11](./02-solved-numericals.md#a11) · 🎓 [JM1](./06-iit-jee.md#jm1) [JM5](./06-iit-jee.md#jm5) [JA1](./06-iit-jee.md#ja1)
 
 ---
 
@@ -122,6 +237,34 @@ Write the curves as $x=\ldots$. Better than $dx$ when
 
 </details>
 
+<details><summary>🧭 <b>Use it:</b> when, when not, small example, 30-second question</summary>
+
+![4. How to use it](./assets/cards/c4-use.webp)
+
+**When do I use it?**
+
+- Parabola lies on its side.
+
+**When does it fail?** Limits are now $y$ values.
+
+**Do not mix it up with.** Right minus left.
+
+**Small example.** $x=y^2$ and $x=1$?
+
+$\dfrac43$.
+
+**30-second question.** Why flat?
+
+<details><summary>Answer</summary>
+
+One integral, not two.
+
+</details>
+
+</details>
+
+📖 [Lesson 4: Lay the strips flat](./00-learn.md#l4) · ✏️ [B7](./02-solved-numericals.md#b7) [B9](./02-solved-numericals.md#b9) [M11](./02-solved-numericals.md#m11) [M14](./02-solved-numericals.md#m14) [A1](./02-solved-numericals.md#a1) · 🎓 [JM2](./06-iit-jee.md#jm2)
+
 ---
 
 <a id="5-corners-and-sketch"></a>
@@ -142,6 +285,34 @@ Write the curves as $x=\ldots$. Better than $dx$ when
 
 </details>
 
+<details><summary>🧭 <b>Use it:</b> when, when not, small example, 30-second question</summary>
+
+![5. How to use it](./assets/cards/c5-use.webp)
+
+**When do I use it?**
+
+- No limits are given.
+
+**When does it fail?** Draw first, calculate then.
+
+**Do not mix it up with.** Corners of the region = common points.
+
+**Small example.** $y=x^2$, $y=4$?
+
+$x=\pm2$.
+
+**30-second question.** Only one common point?
+
+<details><summary>Answer</summary>
+
+Look for another border (axis, line).
+
+</details>
+
+</details>
+
+📖 [Lesson 5: Sketch, corners, symmetry](./00-learn.md#l5) · ✏️ [B6](./02-solved-numericals.md#b6) [B8](./02-solved-numericals.md#b8) [B12](./02-solved-numericals.md#b12) [M1](./02-solved-numericals.md#m1) [M5](./02-solved-numericals.md#m5) · 🎓 [JM3](./06-iit-jee.md#jm3) [JM8](./06-iit-jee.md#jm8) [JA10](./06-iit-jee.md#ja10)
+
 ---
 
 <a id="6-symmetry"></a>
@@ -157,6 +328,34 @@ Write the curves as $x=\ldots$. Better than $dx$ when
 - $x$ and $y$ may be exchanged: mirror at $y=x$
 
 </details>
+
+<details><summary>🧭 <b>Use it:</b> when, when not, small example, 30-second question</summary>
+
+![6. How to use it](./assets/cards/c6-use.webp)
+
+**When do I use it?**
+
+- The picture is its own mirror.
+
+**When does it fail?** First check that it is symmetric.
+
+**Do not mix it up with.** Only $x^2$: left–right. Only $y^2$: up–down.
+
+**Small example.** $x^2+y^2=9$: parts?
+
+$4$ equal ones.
+
+**30-second question.** Odd function, area?
+
+<details><summary>Answer</summary>
+
+Twice one half.
+
+</details>
+
+</details>
+
+📖 [Lesson 5: Sketch, corners, symmetry](./00-learn.md#l5) · ✏️ [B8](./02-solved-numericals.md#b8) [M5](./02-solved-numericals.md#m5) [M9](./02-solved-numericals.md#m9) [M13](./02-solved-numericals.md#m13) [A15](./02-solved-numericals.md#a15) · 🎓 [JM3](./06-iit-jee.md#jm3) [JM8](./06-iit-jee.md#jm8) [JA10](./06-iit-jee.md#ja10)
 
 ---
 
@@ -185,6 +384,34 @@ $$\boxed{\int\sqrt{a^2-x^2}\thinspace dx=\frac x2\sqrt{a^2-x^2}+\frac{a^2}2\sin^
 
 </details>
 
+<details><summary>🧭 <b>Use it:</b> when, when not, small example, 30-second question</summary>
+
+![7. How to use it](./assets/cards/c7-use.webp)
+
+**When do I use it?**
+
+- Round borders.
+
+**When does it fail?** A sector is not a segment: the triangle is the difference.
+
+**Do not mix it up with.** Sector: $\dfrac12r^2\theta$.
+
+**Small example.** Half ellipse $a=3$, $b=2$?
+
+$3\pi$.
+
+**30-second question.** $\int\sqrt{r^2-x^2}$?
+
+<details><summary>Answer</summary>
+
+$\dfrac x2\sqrt{r^2-x^2}+\dfrac{r^2}2\sin^{-1}\dfrac xr$.
+
+</details>
+
+</details>
+
+📖 [Lesson 6: Circle and ellipse](./00-learn.md#l6) · ✏️ [B2](./02-solved-numericals.md#b2) [B4](./02-solved-numericals.md#b4) [M3](./02-solved-numericals.md#m3) [M4](./02-solved-numericals.md#m4) [M5](./02-solved-numericals.md#m5) [M6](./02-solved-numericals.md#m6) [M12](./02-solved-numericals.md#m12) · 🎓 [JM9](./06-iit-jee.md#jm9) [JM10](./06-iit-jee.md#jm10) [JA10](./06-iit-jee.md#ja10)
+
 ---
 
 <a id="8-parabola-results"></a>
@@ -205,6 +432,34 @@ $$\boxed{\int\sqrt{a^2-x^2}\thinspace dx=\frac x2\sqrt{a^2-x^2}+\frac{a^2}2\sin^
 
 </details>
 
+<details><summary>🧭 <b>Use it:</b> when, when not, small example, 30-second question</summary>
+
+![8. How to use it](./assets/cards/c8-use.webp)
+
+**When do I use it?**
+
+- Parabola against a line or parabola.
+
+**When does it fail?** Do not forget the number $a$ in front of $x^2$.
+
+**Do not mix it up with.** With the latus rectum: $\dfrac83a^2$.
+
+**Small example.** $y=x^2$, chord from $0$ to $3$?
+
+$\dfrac{27}6$.
+
+**30-second question.** $y^2=4ax$ and $x^2=4by$?
+
+<details><summary>Answer</summary>
+
+$\dfrac{16ab}3$.
+
+</details>
+
+</details>
+
+📖 [Lesson 7: Parabolas: learn three results](./00-learn.md#l7) · ✏️ [B12](./02-solved-numericals.md#b12) [B15](./02-solved-numericals.md#b15) [M1](./02-solved-numericals.md#m1) [M2](./02-solved-numericals.md#m2) [M10](./02-solved-numericals.md#m10) [A14](./02-solved-numericals.md#a14) · 🎓 [JM1](./06-iit-jee.md#jm1) [JM5](./06-iit-jee.md#jm5) [JM10](./06-iit-jee.md#jm10)
+
 ---
 
 <a id="9-lines-and-bars"></a>
@@ -219,6 +474,34 @@ $$\boxed{\int\sqrt{a^2-x^2}\thinspace dx=\frac x2\sqrt{a^2-x^2}+\frac{a^2}2\sin^
 - $y=|f(x)|$: fold the lower part up
 
 </details>
+
+<details><summary>🧭 <b>Use it:</b> when, when not, small example, 30-second question</summary>
+
+![9. How to use it](./assets/cards/c9-use.webp)
+
+**When do I use it?**
+
+- Only straight lines.
+
+**When does it fail?** Often no integral is needed.
+
+**Do not mix it up with.** $\lvert x\rvert+\lvert y\rvert=a$: square with area $2a^2$.
+
+**Small example.** $\lvert x\rvert\le1$, $\lvert y\rvert\le2$?
+
+$8$.
+
+**30-second question.** Triangle from corners?
+
+<details><summary>Answer</summary>
+
+Determinant as a check.
+
+</details>
+
+</details>
+
+📖 [Lesson 8: Bars: triangles and squares](./00-learn.md#l8) · ✏️ [B10](./02-solved-numericals.md#b10) [B13](./02-solved-numericals.md#b13) [M7](./02-solved-numericals.md#m7) · 🎓 [JM3](./06-iit-jee.md#jm3) [JM7](./06-iit-jee.md#jm7) [JM9](./06-iit-jee.md#jm9)
 
 ---
 
@@ -237,6 +520,34 @@ $$\boxed{\int\sqrt{a^2-x^2}\thinspace dx=\frac x2\sqrt{a^2-x^2}+\frac{a^2}2\sin^
 $y\le f$ **and** $y\le g$: below the **lower** one of both.
 
 </details>
+
+<details><summary>🧭 <b>Use it:</b> when, when not, small example, 30-second question</summary>
+
+![10. How to use it](./assets/cards/c10-use.webp)
+
+**When do I use it?**
+
+- $\lbrace(x,y):\ldots\rbrace$.
+
+**When does it fail?** $y\ge x^2$ means **inside** the parabola.
+
+**Do not mix it up with.** All conditions at the same time.
+
+**Small example.** $x^2\le y\le1$?
+
+$\dfrac43$.
+
+**30-second question.** Which side?
+
+<details><summary>Answer</summary>
+
+Test one point.
+
+</details>
+
+</details>
+
+📖 [Lesson 9: Regions given by conditions](./00-learn.md#l9) · ✏️ [M6](./02-solved-numericals.md#m6) [M9](./02-solved-numericals.md#m9) [A2](./02-solved-numericals.md#a2) · 🎓 [JM6](./06-iit-jee.md#jm6) [JM8](./06-iit-jee.md#jm8) [JA2](./06-iit-jee.md#ja2)
 
 ---
 
@@ -258,6 +569,34 @@ $\sin x$ and $\cos x$ cross at $\frac\pi4,\frac{5\pi}4,\ldots$: between two neig
 
 </details>
 
+<details><summary>🧭 <b>Use it:</b> when, when not, small example, 30-second question</summary>
+
+![11. How to use it](./assets/cards/c11-use.webp)
+
+**When do I use it?**
+
+- The curves cross inside.
+
+**When does it fail?** Otherwise parts cancel.
+
+**Do not mix it up with.** Each piece with its own upper curve.
+
+**Small example.** $\sin$, $\cos$ from $0$ to $\dfrac\pi2$: cut?
+
+At $\dfrac\pi4$.
+
+**30-second question.** Result?
+
+<details><summary>Answer</summary>
+
+$2\sqrt2-2$.
+
+</details>
+
+</details>
+
+📖 [Lesson 10: Curves that change places](./00-learn.md#l10) · ✏️ [M8](./02-solved-numericals.md#m8) [A9](./02-solved-numericals.md#a9) · 🎓 [JM4](./06-iit-jee.md#jm4) [JM6](./06-iit-jee.md#jm6) [JA1](./06-iit-jee.md#ja1)
+
 ---
 
 <a id="12-pieces"></a>
@@ -273,6 +612,34 @@ $\sin x$ and $\cos x$ cross at $\frac\pi4,\frac{5\pi}4,\ldots$: between two neig
 - period: one piece times the number
 
 </details>
+
+<details><summary>🧭 <b>Use it:</b> when, when not, small example, 30-second question</summary>
+
+![12. How to use it](./assets/cards/c12-use.webp)
+
+**When do I use it?**
+
+- The border is made of pieces.
+
+**When does it fail?** "Below both" means below the **lower** one.
+
+**Do not mix it up with.** Add the pieces.
+
+**Small example.** Borders meet at $x=1$: integrals?
+
+Two.
+
+**30-second question.** Circle and parabola?
+
+<details><summary>Answer</summary>
+
+First parabola, then circle.
+
+</details>
+
+</details>
+
+📖 [Lesson 9: Regions given by conditions](./00-learn.md#l9) · ✏️ [M6](./02-solved-numericals.md#m6) [M14](./02-solved-numericals.md#m14) [A2](./02-solved-numericals.md#a2) · 🎓 [JM6](./06-iit-jee.md#jm6) [JM8](./06-iit-jee.md#jm8) [JA2](./06-iit-jee.md#ja2)
 
 ---
 
@@ -293,6 +660,34 @@ $\sin x$ and $\cos x$ cross at $\frac\pi4,\frac{5\pi}4,\ldots$: between two neig
 
 </details>
 
+<details><summary>🧭 <b>Use it:</b> when, when not, small example, 30-second question</summary>
+
+![13. How to use it](./assets/cards/c13-use.webp)
+
+**When do I use it?**
+
+- A letter in the curve.
+
+**When does it fail?** $\lvert\ \rvert$: often two answers.
+
+**Do not mix it up with.** Area as a function, then equation or derivative.
+
+**Small example.** $\dfrac{t^3}6=36$?
+
+$t=6$.
+
+**30-second question.** $A(b)$ given, $f$ asked?
+
+<details><summary>Answer</summary>
+
+Derive.
+
+</details>
+
+</details>
+
+📖 [Lesson 11: Areas with an unknown number](./00-learn.md#l11) · ✏️ [M15](./02-solved-numericals.md#m15) [A4](./02-solved-numericals.md#a4) [A5](./02-solved-numericals.md#a5) [A6](./02-solved-numericals.md#a6) [A10](./02-solved-numericals.md#a10) · 🎓 [JA4](./06-iit-jee.md#ja4) [JA5](./06-iit-jee.md#ja5)
+
 ---
 
 <a id="14-tangent-normal-inverse"></a>
@@ -307,6 +702,34 @@ $\sin x$ and $\cos x$ cross at $\frac\pi4,\frac{5\pi}4,\ldots$: between two neig
 - inverse $g$ of $f$: the area beside $f$ on the $y$-axis is the area under $g$
 
 </details>
+
+<details><summary>🧭 <b>Use it:</b> when, when not, small example, 30-second question</summary>
+
+![14. How to use it](./assets/cards/c14-use.webp)
+
+**When do I use it?**
+
+- A line from the curve itself.
+
+**When does it fail?** First the line, then the area.
+
+**Do not mix it up with.** Inverse: same area at the $y$-axis.
+
+**Small example.** Normal at slope $1$?
+
+Slope $-1$.
+
+**30-second question.** $g=f^{-1}$, area under $g$?
+
+<details><summary>Answer</summary>
+
+Area between $f$ and the $y$-axis.
+
+</details>
+
+</details>
+
+📖 [Lesson 12: Tangents, normals and turned pictures](./00-learn.md#l12) · ✏️ [A1](./02-solved-numericals.md#a1) [A7](./02-solved-numericals.md#a7) [A14](./02-solved-numericals.md#a14)
 
 ---
 
@@ -327,6 +750,34 @@ $$\boxed{A=\left|\int y\thinspace \frac{dx}{dt}\thinspace dt\right|}$$
 **Function from an area:** $\int_a^xf(t)dt=G(x)$ given → $f=G'$.
 
 </details>
+
+<details><summary>🧭 <b>Use it:</b> when, when not, small example, 30-second question</summary>
+
+![15. How to use it](./assets/cards/c15-use.webp)
+
+**When do I use it?**
+
+- $x$ and $y$ depend on $t$.
+
+**When does it fail?** Do not forget $\dot x$.
+
+**Do not mix it up with.** Limits in $t$.
+
+**Small example.** Circle $x=r\cos t$, $y=r\sin t$?
+
+$\pi r^2$.
+
+**30-second question.** Sign negative?
+
+<details><summary>Answer</summary>
+
+Take it positive: direction only.
+
+</details>
+
+</details>
+
+📖 [Lesson 13: Curves with a parameter, and the way back](./00-learn.md#l13) · ✏️ [A8](./02-solved-numericals.md#a8) · 🎓 [JA8](./06-iit-jee.md#ja8)
 
 ---
 

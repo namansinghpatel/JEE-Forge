@@ -4,11 +4,13 @@
 > **Prerequisites:** all methods of integration (Class 12, Ch 7), tangents and normals (Ch 6), logarithm and $e^x$
 > **JEE weightage:** Very high: one or two questions in every JEE Main paper (mostly linear with a starting value). In Advanced: integral equations, curves with a tangent property, substitution.
 
-> 🌱 **New to this chapter? Start with [Learn It Step by Step](./00-learn.md).** This page is for revision.
+> 🌱 **New to this chapter? Start with [Learn It Step by Step](./00-learn.md).** This page is the bridge from learning to solving: open **🧭 Use it** in every section.
 
 > 🖨️ **Print it in colour:** [concepts.pdf](./assets/concepts.pdf)
 
 ## 📑 Index
+
+**Stuck on a question? Start here:** [🧭 Which idea do I need?](#which-idea)
 
 1. [Order and degree](#1-order-and-degree)
 2. [Solutions](#2-solutions)
@@ -41,6 +43,36 @@ Related: [Solved Numericals](./02-solved-numericals.md) · [Practice Range](./03
 
 ---
 
+<a id="which-idea"></a>
+## 🧭 Which idea do I need?
+
+![Which idea do I need?](./assets/cards/which-idea.webp)
+
+<details><summary>📝 Text version (with links)</summary>
+
+| The question says | Think of | Section |
+|---|---|---|
+| "order", "degree" | highest derivative; its power after clearing roots | [1](#1-order-and-degree) |
+| "is it a solution", "how many constants" | put it in; order = free constants | [2](#2-solutions) |
+| "find the equation of the family" | derive as often as there are constants, remove them | [3](#3-from-the-family-to-the-equat) |
+| $x$ and $y$ can be parted | separate, integrate both sides | [4](#4-separate-the-variables) |
+| $(x+y)$, $e^{x+y}$ inside | $u=x+y$, $u'=1+y'$ | [5](#5-a-sum-inside) |
+| all terms of equal degree, only $\frac yx$ | $y=vx$ | [6](#6-homogeneous) |
+| $y'+Py=Q$ | factor $e^{\int P\thinspace dx}$ | [7](#7-linear) |
+| $y$ in high powers, $x$ simple | turn round: $\frac{dx}{dy}$ linear in $x$ | [8](#8-linear-in-x) |
+| "proportional to", halving, cooling | $e^{kt}$; cooling: difference to the room | [9](#9-growth-decay-cooling) |
+| "a curve whose tangent ..." | slope as an equation | [10](#10-curves-with-a-property) |
+| "every solution goes to", "falls" | look at the sign of $y'$ | [11](#11-slope-field) |
+| $y'+Py=Qy^n$ | $z=y^{1-n}$ | [12](#12-bernoulli) |
+| $x\thinspace dy\pm y\thinspace dx$ | $d(xy)$, $d\left(\frac yx\right)$, $d\left(\tan^{-1}\frac yx\right)$ | [13](#13-ready-made-pieces) |
+| "at right angles to all curves" | remove the constant, then $-\frac1{y'}$ | [14](#14-orthogonal-trajectories) |
+| tank, limited growth | in minus out | [15](#15-tanks-and-limits-to-growth) |
+| unknown $f$ under an integral, rule $f(x+y)$ | derive; starting value from the equation | [16](#16-integral-equations) |
+
+</details>
+
+---
+
 <a id="1-order-and-degree"></a>
 ## 1. Order and degree
 
@@ -57,6 +89,34 @@ An equation with derivatives. **Order:** the highest derivative. **Degree:** its
 | $y''+\sin y'=0$ | $2$ | not defined |
 
 </details>
+
+<details><summary>🧭 <b>Use it:</b> when, when not, small example, 30-second question</summary>
+
+![1. How to use it](./assets/cards/c1-use.webp)
+
+**When do I use it?**
+
+- Just order and degree.
+
+**When does it fail?** First remove roots and fractions of derivatives.
+
+**Do not mix it up with.** Order: how often. Degree: which power.
+
+**Small example.** $(y'')^3+y'=x$?
+
+Order $2$, degree $3$.
+
+**30-second question.** $e^{y'}$ inside?
+
+<details><summary>Answer</summary>
+
+Degree not defined.
+
+</details>
+
+</details>
+
+📖 [Lesson 2: Order and degree](./00-learn.md#l2) · ✏️ [B1](./02-solved-numericals.md#b1) [B2](./02-solved-numericals.md#b2)
 
 ---
 
@@ -76,6 +136,34 @@ An equation with derivatives. **Order:** the highest derivative. **Degree:** its
 - test: put it into the equation
 
 </details>
+
+<details><summary>🧭 <b>Use it:</b> when, when not, small example, 30-second question</summary>
+
+![2. How to use it](./assets/cards/c2-use.webp)
+
+**When do I use it?**
+
+- Testing or counting.
+
+**When does it fail?** Not every letter is a free constant.
+
+**Do not mix it up with.** General: with $C$. Particular: fixed.
+
+**Small example.** $y=c_1e^{x+c_2}$: free?
+
+One.
+
+**30-second question.** Start value does?
+
+<details><summary>Answer</summary>
+
+Fixes $C$.
+
+</details>
+
+</details>
+
+📖 [Lesson 2: Order and degree](./00-learn.md#l2) · ✏️ [B3](./02-solved-numericals.md#b3) [B15](./02-solved-numericals.md#b15) [M1](./02-solved-numericals.md#m1)
 
 ---
 
@@ -99,6 +187,34 @@ First melt constants together: $ae^{x+b}$ has only **one**.
 
 </details>
 
+<details><summary>🧭 <b>Use it:</b> when, when not, small example, 30-second question</summary>
+
+![3. How to use it](./assets/cards/c3-use.webp)
+
+**When do I use it?**
+
+- A family is given.
+
+**When does it fail?** No constant may be left.
+
+**Do not mix it up with.** $n$ constants: $n$ derivatives.
+
+**Small example.** $y=Cx^2$?
+
+$xy'=2y$.
+
+**30-second question.** $y=Ae^x+Be^{-x}$?
+
+<details><summary>Answer</summary>
+
+$y''=y$.
+
+</details>
+
+</details>
+
+📖 [Lesson 3: From a family to its equation](./00-learn.md#l3) · ✏️ [B4](./02-solved-numericals.md#b4) [B5](./02-solved-numericals.md#b5) [M2](./02-solved-numericals.md#m2)
+
 ---
 
 <a id="4-separate-the-variables"></a>
@@ -114,6 +230,34 @@ All $y$ to one side, all $x$ to the other. Do not lose the solutions $g(y)=0$.
 
 </details>
 
+<details><summary>🧭 <b>Use it:</b> when, when not, small example, 30-second question</summary>
+
+![4. How to use it](./assets/cards/c4-use.webp)
+
+**When do I use it?**
+
+- Products or quotients of $x$ and $y$ parts.
+
+**When does it fail?** $+C$ comes at the integral, not at the end.
+
+**Do not mix it up with.** $\ln\lvert y\rvert=\ldots+C$ becomes $y=ke^{\ldots}$.
+
+**Small example.** $y'=\dfrac xy$?
+
+$y^2-x^2=C$.
+
+**30-second question.** $y'=x+y$?
+
+<details><summary>Answer</summary>
+
+Cannot be separated.
+
+</details>
+
+</details>
+
+📖 [Lesson 4: Separate](./00-learn.md#l4) · ✏️ [B6](./02-solved-numericals.md#b6) [B7](./02-solved-numericals.md#b7) [B8](./02-solved-numericals.md#b8) · 🎓 [JM3](./06-iit-jee.md#jm3) [JM7](./06-iit-jee.md#jm7) [JA1](./06-iit-jee.md#ja1)
+
 ---
 
 <a id="5-a-sum-inside"></a>
@@ -126,6 +270,34 @@ All $y$ to one side, all $x$ to the other. Do not lose the solutions $g(y)=0$.
 $y'=f(ax+by+c)$: put $u=ax+by+c$, then $u'=a+b\thinspace f(u)$: separable.
 
 </details>
+
+<details><summary>🧭 <b>Use it:</b> when, when not, small example, 30-second question</summary>
+
+![5. How to use it](./assets/cards/c5-use.webp)
+
+**When do I use it?**
+
+- The same sum everywhere.
+
+**When does it fail?** $u'\ne y'$.
+
+**Do not mix it up with.** $u=ax+by$: $u'=a+by'$.
+
+**Small example.** $y'=(x+y+1)$: $u$?
+
+$u'=1+u$.
+
+**30-second question.** Two lines in a fraction?
+
+<details><summary>Answer</summary>
+
+Shift to their common point.
+
+</details>
+
+</details>
+
+📖 [Lesson 5: Equal degrees and sums inside](./00-learn.md#l5) · ✏️ [M3](./02-solved-numericals.md#m3) [A8](./02-solved-numericals.md#a8) · 🎓 [JM2](./06-iit-jee.md#jm2) [JA8](./06-iit-jee.md#ja8)
 
 ---
 
@@ -142,6 +314,34 @@ $$\boxed{\int\frac{dv}{F(v)-v}=\ln|x|+C}$$
 Sign: every term has the same degree in $x$ and $y$ together.
 
 </details>
+
+<details><summary>🧭 <b>Use it:</b> when, when not, small example, 30-second question</summary>
+
+![6. How to use it](./assets/cards/c6-use.webp)
+
+**When do I use it?**
+
+- Equal degrees.
+
+**When does it fail?** $y'=v+xv'$: take $v$ away.
+
+**Do not mix it up with.** Test: replace $x,y$ by $tx,ty$.
+
+**Small example.** $y'=\dfrac{x-y}{x+y}$?
+
+$\dfrac{1-v}{1+v}$.
+
+**30-second question.** At the end?
+
+<details><summary>Answer</summary>
+
+$v=\dfrac yx$ back.
+
+</details>
+
+</details>
+
+📖 [Lesson 5: Equal degrees and sums inside](./00-learn.md#l5) · ✏️ [B9](./02-solved-numericals.md#b9) [M4](./02-solved-numericals.md#m4) [M5](./02-solved-numericals.md#m5) [M12](./02-solved-numericals.md#m12) · 🎓 [JM2](./06-iit-jee.md#jm2) [JA8](./06-iit-jee.md#ja8)
 
 ---
 
@@ -165,6 +365,34 @@ First make the coefficient of $y'$ equal to $1$.
 
 </details>
 
+<details><summary>🧭 <b>Use it:</b> when, when not, small example, 30-second question</summary>
+
+![7. How to use it](./assets/cards/c7-use.webp)
+
+**When do I use it?**
+
+- $y$ and $y'$ only to the first power.
+
+**When does it fail?** First the factor in front of $y'$ must be $1$.
+
+**Do not mix it up with.** $(y\cdot\mathrm{IF})'=Q\cdot\mathrm{IF}$.
+
+**Small example.** $y'+\dfrac3xy=0$: factor?
+
+$x^3$.
+
+**30-second question.** $P=\tan x$?
+
+<details><summary>Answer</summary>
+
+$\sec x$.
+
+</details>
+
+</details>
+
+📖 [Lesson 6: Linear: the magic factor](./00-learn.md#l6) · ✏️ [B10](./02-solved-numericals.md#b10) [B11](./02-solved-numericals.md#b11) [B12](./02-solved-numericals.md#b12) [M6](./02-solved-numericals.md#m6) [M11](./02-solved-numericals.md#m11) [M15](./02-solved-numericals.md#m15) · 🎓 [JM1](./06-iit-jee.md#jm1) [JM3](./06-iit-jee.md#jm3) [JM4](./06-iit-jee.md#jm4)
+
 ---
 
 <a id="8-linear-in-x"></a>
@@ -177,6 +405,34 @@ First make the coefficient of $y'$ equal to $1$.
 $y$ is tangled, but $x$ is alone? Turn it round: $\frac{dx}{dy}+P(y)\thinspace x=Q(y)$, IF $=e^{\int P\thinspace dy}$.
 
 </details>
+
+<details><summary>🧭 <b>Use it:</b> when, when not, small example, 30-second question</summary>
+
+![8. How to use it](./assets/cards/c8-use.webp)
+
+**When do I use it?**
+
+- The form does not fit for $y$.
+
+**When does it fail?** The factor now contains $y$.
+
+**Do not mix it up with.** Turn the fraction over.
+
+**Small example.** $y'=\dfrac1{x+y}$?
+
+$\dfrac{dx}{dy}-x=y$.
+
+**30-second question.** Hint?
+
+<details><summary>Answer</summary>
+
+$x$ occurs only simply.
+
+</details>
+
+</details>
+
+📖 [Lesson 7: Turn it round](./00-learn.md#l7) · ✏️ [M7](./02-solved-numericals.md#m7) [M8](./02-solved-numericals.md#m8) [M13](./02-solved-numericals.md#m13) · 🎓 [JM9](./06-iit-jee.md#jm9)
 
 ---
 
@@ -199,6 +455,34 @@ $y$ is tangled, but $x$ is alone? Turn it round: $\frac{dx}{dy}+P(y)\thinspace x
 Equal times: equal **factors**.
 
 </details>
+
+<details><summary>🧭 <b>Use it:</b> when, when not, small example, 30-second question</summary>
+
+![9. How to use it](./assets/cards/c9-use.webp)
+
+**When do I use it?**
+
+- Grows, decays, cools.
+
+**When does it fail?** Tea goes to room temperature, not to $0$.
+
+**Do not mix it up with.** Equal times, equal **factors**.
+
+**Small example.** Doubles in $2$ h: in $6$ h?
+
+$8$ times.
+
+**30-second question.** Speed like the surface of a ball?
+
+<details><summary>Answer</summary>
+
+Radius falls evenly.
+
+</details>
+
+</details>
+
+📖 [Lesson 8: Growth, decay, cooling](./00-learn.md#l8) · ✏️ [B13](./02-solved-numericals.md#b13) [M9](./02-solved-numericals.md#m9) [M14](./02-solved-numericals.md#m14)
 
 ---
 
@@ -225,6 +509,34 @@ Translate the sentence, get $y'$, solve.
 
 </details>
 
+<details><summary>🧭 <b>Use it:</b> when, when not, small example, 30-second question</summary>
+
+![10. How to use it](./assets/cards/c10-use.webp)
+
+**When do I use it?**
+
+- A property of tangents or areas.
+
+**When does it fail?** First translate the sentence, then solve.
+
+**Do not mix it up with.** Tangent cuts: $x-\dfrac y{y'}$ and $y-xy'$.
+
+**Small example.** Slope is $2y$?
+
+$y=Ce^{2x}$.
+
+**30-second question.** "Goes through" gives?
+
+<details><summary>Answer</summary>
+
+$C$.
+
+</details>
+
+</details>
+
+📖 [Lesson 9: Curves with a property](./00-learn.md#l9) · ✏️ [B14](./02-solved-numericals.md#b14) [M10](./02-solved-numericals.md#m10) [M11](./02-solved-numericals.md#m11) [A12](./02-solved-numericals.md#a12)
+
 ---
 
 <a id="11-slope-field"></a>
@@ -242,6 +554,34 @@ $y'=f(x,y)$ gives each point a small arrow. A solution swims along the arrows. T
 
 </details>
 
+<details><summary>🧭 <b>Use it:</b> when, when not, small example, 30-second question</summary>
+
+![11. How to use it](./assets/cards/c11-use.webp)
+
+**When do I use it?**
+
+- Statements about all solutions.
+
+**When does it fail?** Solutions never cross.
+
+**Do not mix it up with.** $y'=0$: constant solution.
+
+**Small example.** $y'=3-y$, $y(0)=0$?
+
+Rises to $3$.
+
+**30-second question.** Above the constant one?
+
+<details><summary>Answer</summary>
+
+It falls.
+
+</details>
+
+</details>
+
+📖 [Lesson 1: An equation that gives directions](./00-learn.md#l1) · ✏️ [A9](./02-solved-numericals.md#a9)
+
 ---
 
 <a id="12-bernoulli"></a>
@@ -255,6 +595,34 @@ $y'+Py=Qy^n$: divide by $y^n$, put $z=y^{1-n}$:
 $$\boxed{z'+(1-n)Pz=(1-n)Q}$$
 
 </details>
+
+<details><summary>🧭 <b>Use it:</b> when, when not, small example, 30-second question</summary>
+
+![12. How to use it](./assets/cards/c12-use.webp)
+
+**When do I use it?**
+
+- $y^2$ or $y^n$ on the right.
+
+**When does it fail?** Divide by $y^n$ first.
+
+**Do not mix it up with.** $z=\dfrac1y$ for $n=2$.
+
+**Small example.** $z=y^{-2}$: $n$?
+
+$3$.
+
+**30-second question.** $e^y$ everywhere?
+
+<details><summary>Answer</summary>
+
+$z=e^y$.
+
+</details>
+
+</details>
+
+📖 [Lesson 10: Hidden linear equations](./00-learn.md#l10) · ✏️ [A1](./02-solved-numericals.md#a1) [A14](./02-solved-numericals.md#a14) · 🎓 [JM5](./06-iit-jee.md#jm5)
 
 ---
 
@@ -275,6 +643,34 @@ $$\boxed{z'+(1-n)Pz=(1-n)Q}$$
 
 </details>
 
+<details><summary>🧭 <b>Use it:</b> when, when not, small example, 30-second question</summary>
+
+![13. How to use it](./assets/cards/c13-use.webp)
+
+**When do I use it?**
+
+- Differentials $dx$, $dy$ stand alone.
+
+**When does it fail?** Look for a piece before choosing a method.
+
+**Do not mix it up with.** $\dfrac{x\thinspace dy-y\thinspace dx}{x^2}=d\left(\dfrac yx\right)$.
+
+**Small example.** $x\thinspace dy+y\thinspace dx=0$?
+
+$xy=C$.
+
+**30-second question.** Over $x^2+y^2$?
+
+<details><summary>Answer</summary>
+
+$d\left(\tan^{-1}\dfrac yx\right)$.
+
+</details>
+
+</details>
+
+📖 [Lesson 11: Pieces and right angles](./00-learn.md#l11) · ✏️ [M13](./02-solved-numericals.md#m13) [A2](./02-solved-numericals.md#a2) [A13](./02-solved-numericals.md#a13)
+
 ---
 
 <a id="14-orthogonal-trajectories"></a>
@@ -291,6 +687,34 @@ $$\boxed{z'+(1-n)Pz=(1-n)Q}$$
 Curves that cut a whole family at $90^\circ$: find $y'$ of the family **without** the constant, replace $y'$ by $-\frac1{y'}$, solve. $y=mx$: circles. $y^2=4ax$: $2x^2+y^2=c$.
 
 </details>
+
+<details><summary>🧭 <b>Use it:</b> when, when not, small example, 30-second question</summary>
+
+![14. How to use it](./assets/cards/c14-use.webp)
+
+**When do I use it?**
+
+- Right angles between families.
+
+**When does it fail?** First remove the constant of the family.
+
+**Do not mix it up with.** Replace $y'$ by $-\dfrac1{y'}$.
+
+**Small example.** $y=Cx$?
+
+Circles $x^2+y^2=c$.
+
+**30-second question.** $xy=C$?
+
+<details><summary>Answer</summary>
+
+$x^2-y^2=c$.
+
+</details>
+
+</details>
+
+📖 [Lesson 11: Pieces and right angles](./00-learn.md#l11) · ✏️ [A3](./02-solved-numericals.md#a3)
 
 ---
 
@@ -311,6 +735,34 @@ Curves that cut a whole family at $90^\circ$: find $y'$ of the family **without*
 
 </details>
 
+<details><summary>🧭 <b>Use it:</b> when, when not, small example, 30-second question</summary>
+
+![15. How to use it](./assets/cards/c15-use.webp)
+
+**When do I use it?**
+
+- Something flows in and out.
+
+**When does it fail?** Out: concentration × flow, not the whole amount.
+
+**Do not mix it up with.** Limit: in = out.
+
+**Small example.** $m'=2-\dfrac m{10}$: limit?
+
+$20$.
+
+**30-second question.** Limited growth?
+
+<details><summary>Answer</summary>
+
+$\dfrac P{K-P}$ grows by factors.
+
+</details>
+
+</details>
+
+📖 [Lesson 12: Tanks and limits](./00-learn.md#l12) · ✏️ [A4](./02-solved-numericals.md#a4) [A7](./02-solved-numericals.md#a7) [A11](./02-solved-numericals.md#a11) · 🎓 [JA4](./06-iit-jee.md#ja4)
+
 ---
 
 <a id="16-integral-equations"></a>
@@ -325,6 +777,34 @@ Differentiate (Leibniz): the integral goes. Put the lower limit in for the **sta
 $f(x)=x+\int_0^xf(t)\thinspace dt$: $f'=1+f$, $f(0)=0$: $f=e^x-1$.
 
 </details>
+
+<details><summary>🧭 <b>Use it:</b> when, when not, small example, 30-second question</summary>
+
+![16. How to use it](./assets/cards/c16-use.webp)
+
+**When do I use it?**
+
+- Integral with unknown $f$.
+
+**When does it fail?** The starting value is hidden in the equation.
+
+**Do not mix it up with.** Put $x$ = lower limit.
+
+**Small example.** $f(x)=1+\int_0^xf$?
+
+$e^x$.
+
+**30-second question.** $yy''=(y')^2$?
+
+<details><summary>Answer</summary>
+
+$\dfrac{y'}y$ is constant.
+
+</details>
+
+</details>
+
+📖 [Lesson 13: Integrals and second derivatives](./00-learn.md#l13) · ✏️ [A5](./02-solved-numericals.md#a5) [A6](./02-solved-numericals.md#a6) [A10](./02-solved-numericals.md#a10) [A15](./02-solved-numericals.md#a15) · 🎓 [JM6](./06-iit-jee.md#jm6) [JM7](./06-iit-jee.md#jm7) [JA5](./06-iit-jee.md#ja5)
 
 ---
 

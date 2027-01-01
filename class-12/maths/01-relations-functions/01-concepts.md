@@ -4,11 +4,13 @@
 > **Prerequisites:** sets, domain and range, the basic graphs (Class 11, Ch 1), permutations (Class 11, Ch 4)
 > **JEE weightage:** High: one or two questions in every JEE Main paper (relations, inverse, functional equations). In Advanced: counting, composition, equations with $f$.
 
-> 🌱 **New to this chapter? Start with [Learn It Step by Step](./00-learn.md).** This page is for revision.
+> 🌱 **New to this chapter? Start with [Learn It Step by Step](./00-learn.md).** This page is the bridge from learning to solving: open **🧭 Use it** in every section.
 
 > 🖨️ **Print it in colour:** [concepts.pdf](./assets/concepts.pdf)
 
 ## 📑 Index
+
+**Stuck on a question? Start here:** [🧭 Which idea do I need?](#which-idea)
 
 1. [Relation](#1-relation)
 2. [Three questions to a relation](#2-three-questions-to-a-relatio)
@@ -41,6 +43,36 @@ Related: [Solved Numericals](./02-solved-numericals.md) · [Practice Range](./03
 
 ---
 
+<a id="which-idea"></a>
+## 🧭 Which idea do I need?
+
+![Which idea do I need?](./assets/cards/which-idea.webp)
+
+<details><summary>📝 Text version (with links)</summary>
+
+| The question says | Think of | Section |
+|---|---|---|
+| "how many relations" | each pair in or out: $2^{mn}$ | [1](#1-relation) |
+| reflexive, symmetric, transitive | loops, two-way, short cuts; search for a counterexample | [2](#2-three-questions-to-a-relatio) |
+| "equivalence", "classes" | sort into boxes | [3](#3-equivalence-relation) |
+| "is it a function", domain | exactly one value; root and denominator | [4](#4-function) |
+| one-one | $f(x_1)=f(x_2)$, or $f'$ keeps its sign | [5](#5-one-one) |
+| onto | solve $y=f(x)$; range = target? | [6](#6-onto) |
+| "how many functions, one-one, onto" | $n^m$; $n(n-1)\ldots$; all minus missed ones | [7](#7-counting-functions) |
+| $f(g(x))$ | inner first; domain from inside to outside | [8](#8-composition) |
+| inverse | solve for $x$, then swap the letters | [9](#9-inverse-function) |
+| even, odd, period | put in $-x$; smallest common multiple | [10](#10-even-odd-periodic) |
+| number of reflexive or symmetric relations | which pairs are still free? | [11](#11-counting-relations) |
+| pieces inside pieces | where does the **inner** value lie? | [12](#12-composition-of-pieces) |
+| $f(x)=f^{-1}(x)$ | rising: meet on $y=x$ | [13](#13-more-about-the-inverse) |
+| an equation with unknown $f$ | put in clever values: $0$, $1$, $\frac1x$, $1-x$ | [14](#14-equations-with-f) |
+| two mirror lines, $f(x+a)=-f(x)$ | use the rule twice: period | [15](#15-symmetry-gives-period) |
+| $[x]$, $\lbrace x\rbrace$, range of a fraction | $x=I+f$; $D\ge0$ | [16](#16-greatest-integer-and-range) |
+
+</details>
+
+---
+
 <a id="1-relation"></a>
 ## 1. Relation
 
@@ -61,6 +93,34 @@ A **relation** from $A$ to $B$ is any set of pairs $R\subseteq A\times B$. We wr
 | inverse $R^{-1}$ | every pair turned round |
 
 </details>
+
+<details><summary>🧭 <b>Use it:</b> when, when not, small example, 30-second question</summary>
+
+![1. How to use it](./assets/cards/c1-use.webp)
+
+**When do I use it?**
+
+- Pairs are counted or listed.
+
+**When does it fail?** $A\times B$ is not $B\times A$.
+
+**Do not mix it up with.** Number of pairs: $mn$. Number of relations: $2^{mn}$.
+
+**Small example.** $2$ and $2$ elements?
+
+$16$ relations.
+
+**30-second question.** The empty set: a relation?
+
+<details><summary>Answer</summary>
+
+Yes.
+
+</details>
+
+</details>
+
+📖 [Lesson 1: A relation is a table of ticks](./00-learn.md#l1) · ✏️ [B1](./02-solved-numericals.md#b1) · 🎓 [JM2](./06-iit-jee.md#jm2) [JM3](./06-iit-jee.md#jm3)
 
 ---
 
@@ -83,6 +143,34 @@ $$\boxed{\text{reflexive: }aRa\qquad\text{symmetric: }aRb\Rightarrow bRa\qquad\t
 > $R=\lbrace (1,2)\rbrace$ is transitive. There is no chain that could break it.
 
 </details>
+
+<details><summary>🧭 <b>Use it:</b> when, when not, small example, 30-second question</summary>
+
+![2. How to use it](./assets/cards/c2-use.webp)
+
+**When do I use it?**
+
+- Properties are tested.
+
+**When does it fail?** One counterexample kills, one example proves nothing.
+
+**Do not mix it up with.** Transitive needs a chain $a\to b\to c$. No chain: true.
+
+**Small example.** $\lbrace(1,2)\rbrace$ transitive?
+
+Yes: no chain.
+
+**30-second question.** Critical elements?
+
+<details><summary>Answer</summary>
+
+$0$, negative numbers, neighbours.
+
+</details>
+
+</details>
+
+📖 [Lesson 2: Three questions: loops, two-way streets, short cuts](./00-learn.md#l2) · ✏️ [B2](./02-solved-numericals.md#b2) [B4](./02-solved-numericals.md#b4) [M1](./02-solved-numericals.md#m1) [A6](./02-solved-numericals.md#a6) · 🎓 [JM1](./06-iit-jee.md#jm1) [JM2](./06-iit-jee.md#jm2) [JM3](./06-iit-jee.md#jm3)
 
 ---
 
@@ -113,6 +201,34 @@ Two classes are equal or have nothing in common.
 
 </details>
 
+<details><summary>🧭 <b>Use it:</b> when, when not, small example, 30-second question</summary>
+
+![3. How to use it](./assets/cards/c3-use.webp)
+
+**When do I use it?**
+
+- "Same remainder", "parallel".
+
+**When does it fail?** Two classes are equal or have nothing in common.
+
+**Do not mix it up with.** Pairs $=$ sum of (class size)$^2$.
+
+**Small example.** Classes of size $2$ and $1$?
+
+$5$ pairs.
+
+**30-second question.** Remainders by $n$?
+
+<details><summary>Answer</summary>
+
+$n$ classes.
+
+</details>
+
+</details>
+
+📖 [Lesson 3: Equivalence: sorting into boxes](./00-learn.md#l3) · ✏️ [B3](./02-solved-numericals.md#b3) [M2](./02-solved-numericals.md#m2) [M3](./02-solved-numericals.md#m3)
+
 ---
 
 <a id="4-function"></a>
@@ -129,6 +245,34 @@ A relation in which **every** $a\in A$ has **exactly one** partner $f(a)\in B$.
 - in a graph: every vertical line meets it at most once
 
 </details>
+
+<details><summary>🧭 <b>Use it:</b> when, when not, small example, 30-second question</summary>
+
+![4. How to use it](./assets/cards/c4-use.webp)
+
+**When do I use it?**
+
+- Function or not; domain.
+
+**When does it fail?** Two $x$ may share one $y$, but one $x$ not two $y$.
+
+**Do not mix it up with.** Root: $\ge0$. Denominator: $\ne0$. Log: $\gt0$.
+
+**Small example.** $\dfrac1{\sqrt{x-1}}$?
+
+$x\gt1$.
+
+**30-second question.** Vertical line test?
+
+<details><summary>Answer</summary>
+
+Hits the graph at most once.
+
+</details>
+
+</details>
+
+📖 [Lesson 5: One-one: no collision](./00-learn.md#l5) · ✏️ [B13](./02-solved-numericals.md#b13) · 🎓 [JM5](./06-iit-jee.md#jm5) [JA3](./06-iit-jee.md#ja3) [JA9](./06-iit-jee.md#ja9)
 
 ---
 
@@ -155,6 +299,34 @@ $$\boxed{f(x_1)=f(x_2)\ \Rightarrow\ x_1=x_2}$$
 **Many-one:** find two inputs with one output. Even and periodic functions are always many-one.
 
 </details>
+
+<details><summary>🧭 <b>Use it:</b> when, when not, small example, 30-second question</summary>
+
+![5. How to use it](./assets/cards/c5-use.webp)
+
+**When do I use it?**
+
+- "One-one", "injective".
+
+**When does it fail?** A single zero of $f'$ does no harm.
+
+**Do not mix it up with.** Horizontal line hits at most once.
+
+**Small example.** $x^2$ on $[0,\infty)$?
+
+One-one.
+
+**30-second question.** And on $\mathbb R$?
+
+<details><summary>Answer</summary>
+
+No: $\pm1$.
+
+</details>
+
+</details>
+
+📖 [Lesson 5: One-one: no collision](./00-learn.md#l5) · ✏️ [B5](./02-solved-numericals.md#b5) [B6](./02-solved-numericals.md#b6) [M4](./02-solved-numericals.md#m4) [M5](./02-solved-numericals.md#m5) [A5](./02-solved-numericals.md#a5) [A14](./02-solved-numericals.md#a14) · 🎓 [JM5](./06-iit-jee.md#jm5) [JA3](./06-iit-jee.md#ja3) [JA9](./06-iit-jee.md#ja9)
 
 ---
 
@@ -185,6 +357,34 @@ Every element of the codomain is reached: range = codomain.
 
 </details>
 
+<details><summary>🧭 <b>Use it:</b> when, when not, small example, 30-second question</summary>
+
+![6. How to use it](./assets/cards/c6-use.webp)
+
+**When do I use it?**
+
+- "Onto", "surjective".
+
+**When does it fail?** It depends on the **target set**, not only on the formula.
+
+**Do not mix it up with.** Bijective: both.
+
+**Small example.** $x^2:\mathbb R\to[0,\infty)$?
+
+Onto.
+
+**30-second question.** How to show it?
+
+<details><summary>Answer</summary>
+
+Solve $y=f(x)$ for every $y$.
+
+</details>
+
+</details>
+
+📖 [Lesson 6: Onto: is everything reached?](./00-learn.md#l6) · ✏️ [B5](./02-solved-numericals.md#b5) [B6](./02-solved-numericals.md#b6) [M4](./02-solved-numericals.md#m4) [A5](./02-solved-numericals.md#a5) · 🎓 [JM6](./06-iit-jee.md#jm6) [JA2](./06-iit-jee.md#ja2) [JA3](./06-iit-jee.md#ja3)
+
 ---
 
 <a id="7-counting-functions"></a>
@@ -207,6 +407,34 @@ $n(A)=m$, $n(B)=n$:
 For **finite** sets with $m=n$: one-one $\iff$ onto.
 
 </details>
+
+<details><summary>🧭 <b>Use it:</b> when, when not, small example, 30-second question</summary>
+
+![7. How to use it](./assets/cards/c7-use.webp)
+
+**When do I use it?**
+
+- Functions are counted.
+
+**When does it fail?** $n^m$: target to the power of start.
+
+**Do not mix it up with.** One-one needs $n\ge m$, onto $m\ge n$.
+
+**Small example.** $2$ to $3$ elements: one-one?
+
+$6$.
+
+**30-second question.** Onto from $n$ to $2$?
+
+<details><summary>Answer</summary>
+
+$2^n-2$.
+
+</details>
+
+</details>
+
+📖 [Lesson 7: Counting functions: pupils and lockers](./00-learn.md#l7) · ✏️ [B9](./02-solved-numericals.md#b9) [B10](./02-solved-numericals.md#b10) [M6](./02-solved-numericals.md#m6) [M15](./02-solved-numericals.md#m15) [A4](./02-solved-numericals.md#a4) · 🎓 [JM5](./06-iit-jee.md#jm5) [JM6](./06-iit-jee.md#jm6) [JA2](./06-iit-jee.md#ja2)
 
 ---
 
@@ -232,6 +460,34 @@ First $f$, then $g$. Needed: range of $f$ inside the domain of $g$.
 **Domain of $g\circ f$:** all $x$ in the domain of $f$ for which $f(x)$ is in the domain of $g$.
 
 </details>
+
+<details><summary>🧭 <b>Use it:</b> when, when not, small example, 30-second question</summary>
+
+![8. How to use it](./assets/cards/c8-use.webp)
+
+**When do I use it?**
+
+- $f\circ g$.
+
+**When does it fail?** $f\circ g\ne g\circ f$ in general.
+
+**Do not mix it up with.** Right one works first.
+
+**Small example.** $f=2x$, $g=x+3$: $f(g(1))$?
+
+$8$.
+
+**30-second question.** Given $g(f(x))$, find $g$?
+
+<details><summary>Answer</summary>
+
+Put $t=f(x)$.
+
+</details>
+
+</details>
+
+📖 [Lesson 8: Two machines in a row](./00-learn.md#l8) · ✏️ [B7](./02-solved-numericals.md#b7) [B14](./02-solved-numericals.md#b14) [M7](./02-solved-numericals.md#m7) [M13](./02-solved-numericals.md#m13) [A9](./02-solved-numericals.md#a9) · 🎓 [JM7](./06-iit-jee.md#jm7) [JA1](./06-iit-jee.md#ja1) [JA7](./06-iit-jee.md#ja7)
 
 ---
 
@@ -260,6 +516,34 @@ $$\boxed{f^{-1}(f(x))=x,\qquad f(f^{-1}(y))=y}$$
 
 </details>
 
+<details><summary>🧭 <b>Use it:</b> when, when not, small example, 30-second question</summary>
+
+![9. How to use it](./assets/cards/c9-use.webp)
+
+**When do I use it?**
+
+- $f^{-1}$.
+
+**When does it fail?** $f^{-1}$ is not $\dfrac1f$.
+
+**Do not mix it up with.** Domain and range change places.
+
+**Small example.** $f(3)=7$?
+
+$f^{-1}(7)=3$.
+
+**30-second question.** Needed?
+
+<details><summary>Answer</summary>
+
+Bijective.
+
+</details>
+
+</details>
+
+📖 [Lesson 10: The way back: inverse function](./00-learn.md#l10) · ✏️ [B5](./02-solved-numericals.md#b5) [B8](./02-solved-numericals.md#b8) [M8](./02-solved-numericals.md#m8) [A15](./02-solved-numericals.md#a15) · 🎓 [JA10](./06-iit-jee.md#ja10)
+
 ---
 
 <a id="10-even-odd-periodic"></a>
@@ -280,6 +564,34 @@ $$\boxed{f^{-1}(f(x))=x,\qquad f(f^{-1}(y))=y}$$
 - sum: common multiple of the periods (sometimes smaller: $|\sin x|+|\cos x|$ has $\dfrac\pi2$)
 
 </details>
+
+<details><summary>🧭 <b>Use it:</b> when, when not, small example, 30-second question</summary>
+
+![10. How to use it](./assets/cards/c10-use.webp)
+
+**When do I use it?**
+
+- Symmetry or period.
+
+**When does it fail?** The period of a sum can be smaller than that of its parts.
+
+**Do not mix it up with.** Even: mirror at the $y$-axis. Odd: turned by $180^\circ$.
+
+**Small example.** $\sin4x$?
+
+$\dfrac\pi2$.
+
+**30-second question.** Odd function at $0$?
+
+<details><summary>Answer</summary>
+
+$f(0)=0$.
+
+</details>
+
+</details>
+
+📖 [Lesson 12: Even, odd, periodic: symmetry works for you](./00-learn.md#l12) · ✏️ [B11](./02-solved-numericals.md#b11) [B12](./02-solved-numericals.md#b12) [M12](./02-solved-numericals.md#m12) · 🎓 [JA3](./06-iit-jee.md#ja3)
 
 ---
 
@@ -310,6 +622,34 @@ Ways to sort into boxes: $1,2,5,15,52,\ldots$ for $n=1,2,3,4,5$.
 
 </details>
 
+<details><summary>🧭 <b>Use it:</b> when, when not, small example, 30-second question</summary>
+
+![11. How to use it](./assets/cards/c11-use.webp)
+
+**When do I use it?**
+
+- "How many symmetric relations".
+
+**When does it fail?** Do not count both pairs $(a,b)$, $(b,a)$ as free.
+
+**Do not mix it up with.** Reflexive: loops fixed. Symmetric: pairs together.
+
+**Small example.** Reflexive on $2$ elements?
+
+$2^2=4$.
+
+**30-second question.** Equivalence relations on $3$?
+
+<details><summary>Answer</summary>
+
+$5$.
+
+</details>
+
+</details>
+
+📖 [Lesson 4: How many relations of each kind?](./00-learn.md#l4) · ✏️ [M3](./02-solved-numericals.md#m3) [A13](./02-solved-numericals.md#a13) · 🎓 [JM1](./06-iit-jee.md#jm1) [JM4](./06-iit-jee.md#jm4)
+
 ---
 
 <a id="12-composition-of-pieces"></a>
@@ -335,6 +675,34 @@ $f$ and $g$ given in pieces: for $f(g(x))$
 
 </details>
 
+<details><summary>🧭 <b>Use it:</b> when, when not, small example, 30-second question</summary>
+
+![12. How to use it](./assets/cards/c12-use.webp)
+
+**When do I use it?**
+
+- $f(f(x))$ with cases.
+
+**When does it fail?** The case limits of the outer function belong to the inner value.
+
+**Do not mix it up with.** First the inner value, then its size.
+
+**Small example.** $f=x+1$ on $[0,1]$: inner values?
+
+$[1,2]$.
+
+**30-second question.** Result has how many pieces?
+
+<details><summary>Answer</summary>
+
+Often more than $f$.
+
+</details>
+
+</details>
+
+📖 [Lesson 9: Pieces and repetition](./00-learn.md#l9) · ✏️ [A7](./02-solved-numericals.md#a7) · 🎓 [JA7](./06-iit-jee.md#ja7)
+
 ---
 
 <a id="13-more-about-the-inverse"></a>
@@ -354,6 +722,34 @@ $f$ and $g$ given in pieces: for $f(g(x))$
 $f^{-1}=f$ is called self-inverse: $f(f(x))=x$. The graph is its own mirror image in $y=x$.
 
 </details>
+
+<details><summary>🧭 <b>Use it:</b> when, when not, small example, 30-second question</summary>
+
+![13. How to use it](./assets/cards/c13-use.webp)
+
+**When do I use it?**
+
+- Inverse and its graph.
+
+**When does it fail?** A falling $f$ can meet $f^{-1}$ also off $y=x$.
+
+**Do not mix it up with.** $(f\circ g)^{-1}=g^{-1}\circ f^{-1}$.
+
+**Small example.** $f$ rises: $f=f^{-1}$?
+
+Solve $f(x)=x$.
+
+**30-second question.** Graph of $f^{-1}$?
+
+<details><summary>Answer</summary>
+
+Mirror in $y=x$.
+
+</details>
+
+</details>
+
+📖 [Lesson 10: The way back: inverse function](./00-learn.md#l10) · ✏️ [A1](./02-solved-numericals.md#a1) · 🎓 [JA10](./06-iit-jee.md#ja10)
 
 ---
 
@@ -381,6 +777,34 @@ $f^{-1}=f$ is called self-inverse: $f(f(x))=x$. The graph is its own mirror imag
 
 </details>
 
+<details><summary>🧭 <b>Use it:</b> when, when not, small example, 30-second question</summary>
+
+![14. How to use it](./assets/cards/c14-use.webp)
+
+**When do I use it?**
+
+- $f$ is unknown, a rule is given.
+
+**When does it fail?** Do not guess one $f$ and stop.
+
+**Do not mix it up with.** $+\to+$: $ax$. $+\to\cdot$: $a^x$. $\cdot\to+$: $\log$.
+
+**Small example.** $f(x+y)=f(x)f(y)$, $f(1)=2$: $f(3)$?
+
+$8$.
+
+**30-second question.** $x$ and $\dfrac1x$ in one rule?
+
+<details><summary>Answer</summary>
+
+Swap them: second equation.
+
+</details>
+
+</details>
+
+📖 [Lesson 11: Equations with an unknown f](./00-learn.md#l11) · ✏️ [M9](./02-solved-numericals.md#m9) [M10](./02-solved-numericals.md#m10) [A2](./02-solved-numericals.md#a2) [A3](./02-solved-numericals.md#a3) [A8](./02-solved-numericals.md#a8) · 🎓 [JM9](./06-iit-jee.md#jm9) [JM10](./06-iit-jee.md#jm10) [JA4](./06-iit-jee.md#ja4)
+
 ---
 
 <a id="15-symmetry-gives-period"></a>
@@ -406,6 +830,34 @@ $f^{-1}=f$ is called self-inverse: $f(f(x))=x$. The graph is its own mirror imag
 
 </details>
 
+<details><summary>🧭 <b>Use it:</b> when, when not, small example, 30-second question</summary>
+
+![15. How to use it](./assets/cards/c15-use.webp)
+
+**When do I use it?**
+
+- $f(a+x)=f(a-x)$ and so on.
+
+**When does it fail?** One mirror gives no period, two do.
+
+**Do not mix it up with.** Mirrors at $a$, $b$: period $2\lvert a-b\rvert$.
+
+**Small example.** $f(x+3)=-f(x)$?
+
+Period $6$.
+
+**30-second question.** Zeros?
+
+<details><summary>Answer</summary>
+
+Mirror each known zero.
+
+</details>
+
+</details>
+
+📖 [Lesson 12: Even, odd, periodic: symmetry works for you](./00-learn.md#l12) · ✏️ [M12](./02-solved-numericals.md#m12) [A12](./02-solved-numericals.md#a12) · 🎓 [JA3](./06-iit-jee.md#ja3)
+
 ---
 
 <a id="16-greatest-integer-and-range"></a>
@@ -429,6 +881,34 @@ $[x]+[-x]=0$ for whole $x$, otherwise $-1$.
 4. inside to outside for nested functions
 
 </details>
+
+<details><summary>🧭 <b>Use it:</b> when, when not, small example, 30-second question</summary>
+
+![16. How to use it](./assets/cards/c16-use.webp)
+
+**When do I use it?**
+
+- $[x]$, or "find the range".
+
+**When does it fail?** $[-1.2]=-2$.
+
+**Do not mix it up with.** $[x]=n$ means $n\le x\lt n+1$.
+
+**Small example.** Range of $x^2+1$?
+
+$[1,\infty)$.
+
+**30-second question.** Fraction of quadratics?
+
+<details><summary>Answer</summary>
+
+Equation in $x$, $D\ge0$.
+
+</details>
+
+</details>
+
+📖 [Lesson 13: Greatest integer and range](./00-learn.md#l13) · ✏️ [B15](./02-solved-numericals.md#b15) [M11](./02-solved-numericals.md#m11) [M14](./02-solved-numericals.md#m14) [A10](./02-solved-numericals.md#a10) [A11](./02-solved-numericals.md#a11) · 🎓 [JM7](./06-iit-jee.md#jm7) [JM8](./06-iit-jee.md#jm8) [JA1](./06-iit-jee.md#ja1)
 
 ---
 
