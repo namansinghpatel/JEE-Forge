@@ -4,11 +4,13 @@
 > **Prerequisites:** vectors, Newton's laws (Class 11, Ch 3), gravitation (Class 11, Ch 6), simple integrals
 > **JEE weightage:** High: one or two questions in every JEE Main paper, together with Chapter 2 one of the biggest parts of physics. In Advanced: Gauss's law, cavities, and mixtures with mechanics.
 
-> 🌱 **New to this chapter? Start with [Learn It Step by Step](./00-learn.md).** This page is for revision.
+> 🌱 **New to this chapter? Start with [Learn It Step by Step](./00-learn.md).** This page is the bridge from learning to solving: open **🧭 Use it** in every section.
 
 > 🖨️ **Print it in colour:** [concepts.pdf](./assets/concepts.pdf)
 
 ## 📑 Index
+
+**Stuck on a question? Start here:** [🧭 Which idea do I need?](#which-idea)
 
 1. [Electric charge](#1-electric-charge)
 2. [Conductors, insulators, charging](#2-conductors-insulators-chargi)
@@ -42,6 +44,37 @@ Related: [Solved Numericals](./02-solved-numericals.md) · [Practice Range](./03
 
 ---
 
+<a id="which-idea"></a>
+## 🧭 Which idea do I need?
+
+![Which idea do I need?](./assets/cards/which-idea.webp)
+
+<details><summary>📝 Text version (with links)</summary>
+
+| The question says | Think of | Section |
+|---|---|---|
+| "how many electrons", "total charge" | $q=ne$; charge is conserved | [1](#1-electric-charge) |
+| "touch", "grounded", "brought near" | who can move? share, or induce | [2](#2-conductors-insulators-chargi) |
+| two point charges | $F=\frac{kq_1q_2}{r^2}$, in a medium ÷ $K$ | [3](#3-coulomb-s-law) |
+| several charges, "where is it zero" | add arrows; compare sizes and directions | [4](#4-several-charges) |
+| "field at a point" | $E=\frac{kq}{r^2}$, $F=qE$ | [5](#5-electric-field) |
+| a picture with lines | dense = strong, start at plus | [6](#6-field-lines) |
+| $+q$ and $-q$ close together, far point | dipole: axis $\frac{2kp}{r^3}$, side half of it | [7](#7-dipole-and-its-field) |
+| dipole turned in a field | $\tau=pE\sin\theta$ | [8](#8-dipole-in-an-even-field) |
+| ring, rod, "evenly spread" | pieces $dq$, use symmetry | [9](#9-charge-that-is-spread-out) |
+| "flux through" | $EA\cos\theta$; shadow area | [10](#10-electric-flux) |
+| closed surface | $\Phi=\frac{q_{in}}{\varepsilon_0}$ | [11](#11-gauss-s-law) |
+| long wire, large sheet, shell, ball | Gauss surface with the same symmetry | [12](#12-fields-from-gauss-s-law) |
+| half ring, end of a wire, disc | integral over angles | [13](#13-arcs-wires-and-discs) |
+| charge in a corner, in a face, a cone of lines | complete the surface; part of all lines | [14](#14-flux-puzzles) |
+| layers, density $\rho(r)$, a hole | charge inside $r$; full ball minus small ball | [15](#15-balls-with-layers-and-holes) |
+| "small push", "stable", "period" | force back ∝ shift? | [16](#16-balance-stability-swinging) |
+| two dipoles, force on a half shell | $F=p\frac{dE}{dr}$; $\frac{\sigma^2}{2\varepsilon_0}$ | [17](#17-more-about-dipoles-and-surfa) |
+
+</details>
+
+---
+
 <a id="1-electric-charge"></a>
 ## 1. Electric charge
 
@@ -64,6 +97,34 @@ Only **electrons** move from body to body. Positive means: electrons are missing
 > $1$ C is huge: $6.25\times10^{18}$ electrons. In the laboratory we have nC and μC.
 
 </details>
+
+<details><summary>🧭 <b>Use it:</b> when, when not, small example, 30-second question</summary>
+
+![1. How to use it](./assets/cards/c1-use.webp)
+
+**When do I use it?**
+
+- Electrons are counted, or charge moves from one body to another.
+
+**When does it fail?** $q$ is never a fraction of $e$.
+
+**Do not mix it up with.** Charged **plus** means: electrons are missing.
+
+**Small example.** $10^{12}$ electrons are added. Charge?
+
+$-1.6\times10^{-7}$ C.
+
+**30-second question.** Can a body have the charge $2.5\thinspace e$?
+
+<details><summary>Answer</summary>
+
+No.
+
+</details>
+
+</details>
+
+📖 [Lesson 1: A ruler that pulls paper](./00-learn.md#l1) · ✏️ [B1](./02-solved-numericals.md#b1) · 🎓 [JA7](./06-iit-jee.md#ja7) [JA10](./06-iit-jee.md#ja10)
 
 ---
 
@@ -93,6 +154,34 @@ Only **electrons** move from body to body. Positive means: electrons are missing
 
 </details>
 
+<details><summary>🧭 <b>Use it:</b> when, when not, small example, 30-second question</summary>
+
+![2. How to use it](./assets/cards/c2-use.webp)
+
+**When do I use it?**
+
+- Bodies touch, are grounded or come near each other.
+
+**When does it fail?** Equal sharing holds only for **equal** conductors.
+
+**Do not mix it up with.** **Contact:** same sign. **Induction with grounding:** opposite sign.
+
+**Small example.** Equal balls with $+8$ and $-2$ μC touch. Each has?
+
+$\dfrac{8-2}2=3$ μC.
+
+**30-second question.** Why does a neutral paper come to a charged ruler?
+
+<details><summary>Answer</summary>
+
+The near side carries the opposite charge.
+
+</details>
+
+</details>
+
+📖 [Lesson 2: Charging without touching](./00-learn.md#l2) · ✏️ [B4](./02-solved-numericals.md#b4) · 🎓 [JM1](./06-iit-jee.md#jm1)
+
 ---
 
 <a id="3-coulomb-s-law"></a>
@@ -117,6 +206,34 @@ Put the signs in here. The formula then gives the direction by itself.
 > For the size use the values without signs. Find the direction from "repel or attract".
 
 </details>
+
+<details><summary>🧭 <b>Use it:</b> when, when not, small example, 30-second question</summary>
+
+![3. How to use it](./assets/cards/c3-use.webp)
+
+**When do I use it?**
+
+- Two small charges and a distance.
+
+**When does it fail?** Only for points (or balls from outside) at rest.
+
+**Do not mix it up with.** $r$ doubled: a **quarter**, not a half.
+
+**Small example.** $1$ μC and $1$ μC, $1$ m apart?
+
+$9\times10^9\times10^{-12}=9\times10^{-3}$ N.
+
+**30-second question.** In a medium with $K=4$?
+
+<details><summary>Answer</summary>
+
+A quarter of the force.
+
+</details>
+
+</details>
+
+📖 [Lesson 3: How strong is the force?](./00-learn.md#l3) · ✏️ [B2](./02-solved-numericals.md#b2) [B3](./02-solved-numericals.md#b3) [B5](./02-solved-numericals.md#b5) [A15](./02-solved-numericals.md#a15) · 🎓 [JM1](./06-iit-jee.md#jm1) [JM6](./06-iit-jee.md#jm6)
 
 ---
 
@@ -146,6 +263,34 @@ $$\frac{r_1}{r_2}=\sqrt{\left|\frac{q_1}{q_2}\right|}$$
 
 </details>
 
+<details><summary>🧭 <b>Use it:</b> when, when not, small example, 30-second question</summary>
+
+![4. How to use it](./assets/cards/c4-use.webp)
+
+**When do I use it?**
+
+- Three or more charges, "zero field", "at rest".
+
+**When does it fail?** Forces are arrows. Do not add their sizes blindly.
+
+**Do not mix it up with.** Same signs: zero point between. Opposite signs: outside, near the smaller one.
+
+**Small example.** $+9q$ and $+q$, $40$ cm apart: zero point?
+
+$r_1=3r_2$: $30$ cm from $9q$.
+
+**30-second question.** Equal charges at all corners of a square: field in the centre?
+
+<details><summary>Answer</summary>
+
+Zero.
+
+</details>
+
+</details>
+
+📖 [Lesson 4: Several charges: add arrows](./00-learn.md#l4) · ✏️ [M1](./02-solved-numericals.md#m1) [M2](./02-solved-numericals.md#m2) [M3](./02-solved-numericals.md#m3) [M4](./02-solved-numericals.md#m4) [M5](./02-solved-numericals.md#m5) [M6](./02-solved-numericals.md#m6) [A11](./02-solved-numericals.md#a11) · 🎓 [JM5](./06-iit-jee.md#jm5)
+
 ---
 
 <a id="5-electric-field"></a>
@@ -169,6 +314,34 @@ $$y=\frac{qE}{2m}\frac{x^2}{v^2}$$
 > A negative charge is pushed **against** the field.
 
 </details>
+
+<details><summary>🧭 <b>Use it:</b> when, when not, small example, 30-second question</summary>
+
+![5. How to use it](./assets/cards/c5-use.webp)
+
+**When do I use it?**
+
+- A charge feels something without touch.
+
+**When does it fail?** $E$ does not depend on the test charge.
+
+**Do not mix it up with.** $E$ belongs to the place, $F=qE$ to the charge there.
+
+**Small example.** $E=200$ N/C, $q=-3$ μC?
+
+$F=6\times10^{-4}$ N, against $E$.
+
+**30-second question.** Field direction of a negative charge?
+
+<details><summary>Answer</summary>
+
+Towards it.
+
+</details>
+
+</details>
+
+📖 [Lesson 5: A force that waits: the field](./00-learn.md#l5), [Lesson 7: Flying through a field](./00-learn.md#l7) · ✏️ [B6](./02-solved-numericals.md#b6) [B7](./02-solved-numericals.md#b7) [B15](./02-solved-numericals.md#b15) [M9](./02-solved-numericals.md#m9) [M10](./02-solved-numericals.md#m10) [A9](./02-solved-numericals.md#a9) · 🎓 [JM2](./06-iit-jee.md#jm2) [JM5](./06-iit-jee.md#jm5) [JM7](./06-iit-jee.md#jm7)
 
 ---
 
@@ -194,6 +367,34 @@ $$y=\frac{qE}{2m}\frac{x^2}{v^2}$$
 
 </details>
 
+<details><summary>🧭 <b>Use it:</b> when, when not, small example, 30-second question</summary>
+
+![6. How to use it](./assets/cards/c6-use.webp)
+
+**When do I use it?**
+
+- A drawing with lines.
+
+**When does it fail?** Lines never cross and never make closed loops for charges at rest.
+
+**Do not mix it up with.** Number of lines ∝ charge. Density ∝ field strength.
+
+**Small example.** $18$ lines leave $A$, $6$ enter $B$. Charges?
+
+$q_A:q_B=3:-1$.
+
+**30-second question.** Lines meet a metal surface how?
+
+<details><summary>Answer</summary>
+
+At right angles.
+
+</details>
+
+</details>
+
+📖 [Lesson 6: Drawing the field](./00-learn.md#l6) · ✏️ [A5](./02-solved-numericals.md#a5) · 🎓 [JM6](./06-iit-jee.md#jm6)
+
 ---
 
 <a id="7-dipole-and-its-field"></a>
@@ -218,6 +419,34 @@ Charges $+q$ and $-q$ at the distance $2a$. Dipole moment $p=q\cdot2a$, from $-$
 
 </details>
 
+<details><summary>🧭 <b>Use it:</b> when, when not, small example, 30-second question</summary>
+
+![7. How to use it](./assets/cards/c7-use.webp)
+
+**When do I use it?**
+
+- $+q$ and $-q$ with a small gap, point far away.
+
+**When does it fail?** $\dfrac1{r^3}$ only for $r$ much larger than the gap.
+
+**Do not mix it up with.** $\vec p$ points from **minus to plus**. Axis: along $\vec p$. Side: against it.
+
+**Small example.** Axis, $r$ doubled?
+
+$\dfrac18$ of the field.
+
+**30-second question.** Axis and side at the same $r$: ratio?
+
+<details><summary>Answer</summary>
+
+$2:1$.
+
+</details>
+
+</details>
+
+📖 [Lesson 8: Plus and minus together: the dipole](./00-learn.md#l8) · ✏️ [B9](./02-solved-numericals.md#b9) [A7](./02-solved-numericals.md#a7) · 🎓 [JM3](./06-iit-jee.md#jm3) [JA2](./06-iit-jee.md#ja2) [JA7](./06-iit-jee.md#ja7)
+
 ---
 
 <a id="8-dipole-in-an-even-field"></a>
@@ -241,6 +470,34 @@ $$\boxed{\vec\tau=\vec p\times\vec E\qquad\tau=pE\sin\theta}$$
 **Uneven field:** also a force. Along the $x$-axis: $F=p\dfrac{dE}{dx}$. A dipole that has turned into the field is pulled to the **stronger** field. That is why a comb attracts neutral paper.
 
 </details>
+
+<details><summary>🧭 <b>Use it:</b> when, when not, small example, 30-second question</summary>
+
+![8. How to use it](./assets/cards/c8-use.webp)
+
+**When do I use it?**
+
+- A dipole stands in an even field.
+
+**When does it fail?** The total force is zero there. In an uneven field it is not.
+
+**Do not mix it up with.** Torque greatest at $90°$, zero at $0°$ and $180°$.
+
+**Small example.** $p=10^{-8}$ C m, $E=10^5$ N/C, $90°$?
+
+$10^{-3}$ N m.
+
+**30-second question.** Which rest position is stable?
+
+<details><summary>Answer</summary>
+
+$\vec p$ along $\vec E$.
+
+</details>
+
+</details>
+
+📖 [Lesson 8: Plus and minus together: the dipole](./00-learn.md#l8) · ✏️ [B8](./02-solved-numericals.md#b8) [M15](./02-solved-numericals.md#m15) · 🎓 [JM3](./06-iit-jee.md#jm3) [JA2](./06-iit-jee.md#ja2) [JA7](./06-iit-jee.md#ja7)
 
 ---
 
@@ -267,6 +524,34 @@ $$\boxed{E=\frac{kQx}{(R^2+x^2)^{3/2}}}$$
 
 </details>
 
+<details><summary>🧭 <b>Use it:</b> when, when not, small example, 30-second question</summary>
+
+![9. How to use it](./assets/cards/c9-use.webp)
+
+**When do I use it?**
+
+- Charge on a ring, rod, plate.
+
+**When does it fail?** Not $\dfrac{kQ}{r^2}$, if the pieces have different distances or directions.
+
+**Do not mix it up with.** $\lambda$ per length, $\sigma$ per area, $\rho$ per volume.
+
+**Small example.** Ring: field in the centre?
+
+Zero: opposite pieces cancel.
+
+**30-second question.** Ring, very far on the axis?
+
+<details><summary>Answer</summary>
+
+Like a point charge.
+
+</details>
+
+</details>
+
+📖 [Lesson 9: Many small charges: ring, arc, wire](./00-learn.md#l9) · ✏️ [M7](./02-solved-numericals.md#m7) [A4](./02-solved-numericals.md#a4) · 🎓 [JM4](./06-iit-jee.md#jm4) [JM8](./06-iit-jee.md#jm8) [JA9](./06-iit-jee.md#ja9)
+
 ---
 
 <a id="10-electric-flux"></a>
@@ -289,6 +574,34 @@ $\theta$ is the angle between the field and the **normal** of the area.
 > "The field makes $30^\circ$ with the **plane**" means $\theta=60^\circ$.
 
 </details>
+
+<details><summary>🧭 <b>Use it:</b> when, when not, small example, 30-second question</summary>
+
+![10. How to use it](./assets/cards/c10-use.webp)
+
+**When do I use it?**
+
+- "Flux", "how many lines pass".
+
+**When does it fail?** $\theta$ is the angle with the **normal**, not with the surface.
+
+**Do not mix it up with.** Out of a closed surface: plus. Into it: minus.
+
+**Small example.** $E=100$ N/C, $A=2$ m², normal along $E$?
+
+$200$ N m²/C.
+
+**30-second question.** Surface parallel to the field?
+
+<details><summary>Answer</summary>
+
+Zero.
+
+</details>
+
+</details>
+
+📖 [Lesson 10: Counting the lines: flux](./00-learn.md#l10) · ✏️ [B10](./02-solved-numericals.md#b10) [M12](./02-solved-numericals.md#m12) [A13](./02-solved-numericals.md#a13) · 🎓 [JM9](./06-iit-jee.md#jm9) [JA1](./06-iit-jee.md#ja1) [JA4](./06-iit-jee.md#ja4)
 
 ---
 
@@ -323,6 +636,34 @@ $$\boxed{\oint\vec E\cdot d\vec A=\frac{q_{in}}{\varepsilon_0}}$$
 
 </details>
 
+<details><summary>🧭 <b>Use it:</b> when, when not, small example, 30-second question</summary>
+
+![11. How to use it](./assets/cards/c11-use.webp)
+
+**When do I use it?**
+
+- A closed surface.
+
+**When does it fail?** $\Phi=0$ does not mean $E=0$.
+
+**Do not mix it up with.** Charges **outside** change $E$ but not the total flux.
+
+**Small example.** $\Phi=0$: charge inside?
+
+Total $0$ (there may be $+q$ and $-q$).
+
+**30-second question.** The surface is made larger, same charge inside. Flux?
+
+<details><summary>Answer</summary>
+
+The same.
+
+</details>
+
+</details>
+
+📖 [Lesson 11: Gauss: lines tell the charge](./00-learn.md#l11) · ✏️ [B11](./02-solved-numericals.md#b11) [M12](./02-solved-numericals.md#m12) [A14](./02-solved-numericals.md#a14) · 🎓 [JM9](./06-iit-jee.md#jm9) [JM10](./06-iit-jee.md#jm10) [JA1](./06-iit-jee.md#ja1)
+
 ---
 
 <a id="12-fields-from-gauss-s-law"></a>
@@ -345,6 +686,34 @@ Choose a surface on which $E$ is constant or parallel to the surface.
 **Two parallel sheets** $+\sigma$ and $-\sigma$: between them $\dfrac\sigma{\varepsilon_0}$, outside $0$.
 
 </details>
+
+<details><summary>🧭 <b>Use it:</b> when, when not, small example, 30-second question</summary>
+
+![12. How to use it](./assets/cards/c12-use.webp)
+
+**When do I use it?**
+
+- Ball, long wire, large sheet.
+
+**When does it fail?** Without symmetry the law is true but does not give $E$.
+
+**Do not mix it up with.** Wire $\dfrac1r$, sheet constant, ball outside $\dfrac1{r^2}$.
+
+**Small example.** Wire: $E=600$ N/C at $1$ cm. At $3$ cm?
+
+$200$ N/C.
+
+**30-second question.** Inside a charged metal?
+
+<details><summary>Answer</summary>
+
+Zero.
+
+</details>
+
+</details>
+
+📖 [Lesson 12: The clever surface: wire, sheet, ball](./00-learn.md#l12), [Lesson 13: Metals, holes and safe places](./00-learn.md#l13) · ✏️ [B12](./02-solved-numericals.md#b12) [B13](./02-solved-numericals.md#b13) [B14](./02-solved-numericals.md#b14) [M13](./02-solved-numericals.md#m13) [M14](./02-solved-numericals.md#m14) [A12](./02-solved-numericals.md#a12) · 🎓 [JM8](./06-iit-jee.md#jm8) [JA5](./06-iit-jee.md#ja5) [JA6](./06-iit-jee.md#ja6)
 
 ---
 
@@ -373,6 +742,34 @@ $$E_\perp=\frac{k\lambda}d(\sin\alpha+\sin\beta),\qquad E_\parallel=\frac{k\lamb
 
 </details>
 
+<details><summary>🧭 <b>Use it:</b> when, when not, small example, 30-second question</summary>
+
+![13. How to use it](./assets/cards/c13-use.webp)
+
+**When do I use it?**
+
+- Arc, half a wire, disc.
+
+**When does it fail?** Do not use the formula of the **endless** wire at its end.
+
+**Do not mix it up with.** First throw away the parts that cancel.
+
+**Small example.** Full ring as an arc of $360°$: $\dfrac{2k\lambda}R\sin180°$?
+
+$0$.
+
+**30-second question.** Half ring: field?
+
+<details><summary>Answer</summary>
+
+$\dfrac{2k\lambda}R$.
+
+</details>
+
+</details>
+
+📖 [Lesson 9: Many small charges: ring, arc, wire](./00-learn.md#l9) · ✏️ [M8](./02-solved-numericals.md#m8) [A1](./02-solved-numericals.md#a1) · 🎓 [JM4](./06-iit-jee.md#jm4) [JM8](./06-iit-jee.md#jm8) [JA9](./06-iit-jee.md#ja9)
+
 ---
 
 <a id="14-flux-puzzles"></a>
@@ -394,6 +791,34 @@ So a disc on the axis gets $\Phi=\dfrac q{2\varepsilon_0}(1-\cos\alpha)$.
 **Trick 4, charge from the field.** $E_x=\alpha x$: a cube $a^3$ holds $q=\varepsilon_0\alpha a^3$.
 
 </details>
+
+<details><summary>🧭 <b>Use it:</b> when, when not, small example, 30-second question</summary>
+
+![14. How to use it](./assets/cards/c14-use.webp)
+
+**When do I use it?**
+
+- A charge sits on a corner, edge or face, or only a part of the lines counts.
+
+**When does it fail?** In a corner three faces get **no** flux.
+
+**Do not mix it up with.** Face: $\dfrac12$. Edge: $\dfrac14$. Corner: $\dfrac18$.
+
+**Small example.** $q$ in the centre of a cube: one face?
+
+$\dfrac q{6\varepsilon_0}$.
+
+**30-second question.** Cone with half angle $90°$: part of the lines?
+
+<details><summary>Answer</summary>
+
+One half.
+
+</details>
+
+</details>
+
+📖 [Lesson 10: Counting the lines: flux](./00-learn.md#l10) · ✏️ [M11](./02-solved-numericals.md#m11) [A5](./02-solved-numericals.md#a5) · 🎓 [JM9](./06-iit-jee.md#jm9) [JA1](./06-iit-jee.md#ja1) [JA4](./06-iit-jee.md#ja4)
 
 ---
 
@@ -419,6 +844,34 @@ $\vec a$ from the centre of the ball to the centre of the hole. In the whole hol
 - for a ball the outer charge is spread evenly, wherever $q$ is inside. Outside nobody notices when $q$ moves
 
 </details>
+
+<details><summary>🧭 <b>Use it:</b> when, when not, small example, 30-second question</summary>
+
+![15. How to use it](./assets/cards/c15-use.webp)
+
+**When do I use it?**
+
+- Charge changes with $r$, or something is missing.
+
+**When does it fail?** $q_{in}=\rho V$ only if $\rho$ is the same everywhere.
+
+**Do not mix it up with.** Hole: add $-\rho$ in its place.
+
+**Small example.** Even ball: part of the charge inside $\dfrac R2$?
+
+$\dfrac18$.
+
+**30-second question.** Field in the hole in the centre of an even ball?
+
+<details><summary>Answer</summary>
+
+Zero.
+
+</details>
+
+</details>
+
+📖 [Lesson 12: The clever surface: wire, sheet, ball](./00-learn.md#l12) · ✏️ [A2](./02-solved-numericals.md#a2) [A3](./02-solved-numericals.md#a3) · 🎓 [JM8](./06-iit-jee.md#jm8) [JA5](./06-iit-jee.md#ja5) [JA6](./06-iit-jee.md#ja6)
 
 ---
 
@@ -450,6 +903,34 @@ No charge can rest **fully stable** in a field of fixed charges alone (Earnshaw)
 
 </details>
 
+<details><summary>🧭 <b>Use it:</b> when, when not, small example, 30-second question</summary>
+
+![16. How to use it](./assets/cards/c16-use.webp)
+
+**When do I use it?**
+
+- "A little moved", "stable".
+
+**When does it fail?** Force zero is not yet stable.
+
+**Do not mix it up with.** Force towards the rest place: swinging. Away: unstable.
+
+**Small example.** $F=-18x$ N, $m=0.5$ kg: $\omega$?
+
+$\sqrt{36}=6$ rad/s.
+
+**30-second question.** Can electric forces alone hold a charge stable in all directions?
+
+<details><summary>Answer</summary>
+
+No.
+
+</details>
+
+</details>
+
+📖 [Lesson 9: Many small charges: ring, arc, wire](./00-learn.md#l9) · ✏️ [M15](./02-solved-numericals.md#m15) [A4](./02-solved-numericals.md#a4) [A10](./02-solved-numericals.md#a10) · 🎓 [JM4](./06-iit-jee.md#jm4) [JM8](./06-iit-jee.md#jm8) [JA9](./06-iit-jee.md#ja9)
+
 ---
 
 <a id="17-more-about-dipoles-and-surfa"></a>
@@ -472,6 +953,34 @@ $$\boxed{\text{force per area}=\frac{\sigma^2}{2\varepsilon_0}}$$
 always outwards. In a small hole in the shell the field is $\dfrac\sigma{2\varepsilon_0}$.
 
 </details>
+
+<details><summary>🧭 <b>Use it:</b> when, when not, small example, 30-second question</summary>
+
+![17. How to use it](./assets/cards/c17-use.webp)
+
+**When do I use it?**
+
+- Two dipoles, pressure on charged surfaces.
+
+**When does it fail?** A surface does not feel its **own** field: only $\dfrac\sigma{2\varepsilon_0}$.
+
+**Do not mix it up with.** Even field: only torque. Uneven field: also force.
+
+**Small example.** Two dipoles in line, $r$ doubled?
+
+$\dfrac1{16}$ of the force.
+
+**30-second question.** Two dipoles in line, same direction?
+
+<details><summary>Answer</summary>
+
+They attract.
+
+</details>
+
+</details>
+
+📖 [Lesson 8: Plus and minus together: the dipole](./00-learn.md#l8) · ✏️ [A6](./02-solved-numericals.md#a6) [A8](./02-solved-numericals.md#a8) · 🎓 [JM3](./06-iit-jee.md#jm3) [JA2](./06-iit-jee.md#ja2) [JA7](./06-iit-jee.md#ja7)
 
 ---
 

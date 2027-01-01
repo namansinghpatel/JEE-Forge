@@ -1,7 +1,8 @@
 # Moving Charges & Magnetism — Solved Numericals
 
 > **45 worked problems**: 🟢 Basic (15) · 🟡 Medium (15, JEE Main level) · 🔴 Advanced (15, two or three ideas in one problem).
-> Cover the solution, try for 5 minutes (10 for Advanced), then read **Think first** before the steps.
+> Each problem has three parts: the **question**, the **🧭 Strategy** and the **✅ Solution**. Try 5 minutes alone (10 for Advanced). Stuck? Open the Strategy. The answer is not inside.
+> **The help gets smaller on purpose:** Basic shows which idea and why, Medium gives a short strategy, Advanced A1 to A10 the full strategy. In **A11 to A15 you get one hint** and build the strategy yourself, as in the exam.
 > **Print it in colour:** [solved-numericals.pdf](./assets/solved-numericals.pdf)
 
 > **Convention:** $\odot$ out of the page, $\otimes$ into the page. $\frac{\mu_0}{4\pi}=10^{-7}\ \mathrm{T\thinspace m/A}$. $e=1.6\times10^{-19}$ C, $m_p=1.67\times10^{-27}$ kg, $m_e=9.1\times10^{-31}$ kg. $K$ = kinetic energy, $m$ = mass or magnetic moment (the unit tells which). Gravity is left out unless stated.
@@ -32,13 +33,35 @@ Related: [Concepts](./01-concepts.md) · [Practice Range](./03-practice.md) · [
 
 ![B1 Cross product](./assets/cards/b1.webp)
 
-<details><summary>📝 Text version (copy / search)</summary>
+<details><summary>📝 Question as text</summary>
 
-> ❓ **Question.** A charge $2\ \mathrm{\mu C}$ has $\vec v=(2\hat i+3\hat j)\times10^6$ m/s in $\vec B=2\hat j$ T. Find the force.
+A charge $2\ \mathrm{\mu C}$ has $\vec v=(2\hat i+3\hat j)\times10^6$ m/s in $\vec B=2\hat j$ T. Find the force.
+
+</details>
+
+<details><summary>🧭 <b>Strategy: how to think</b> (open this first, the answer is not inside)</summary>
+
+![B1 how to think](./assets/cards/b1-think.webp)
+
+**1. What do the words tell me?**
+
+- components given → cross product
+
+**2. Which idea, and why?** Parallel parts give nothing.
+
+📖 **Not clear yet? Read:** [Lesson 1: The sideways push](./00-learn.md#l1)
+
+</details>
+
+<details><summary>✅ <b>Solution</b> (try it first)</summary>
+
+![B1 solution](./assets/cards/b1-solution.webp)
 
 **Step 1.** $\vec v\times\vec B=2\times10^6\cdot2\thinspace \hat k$; $\hat j\times\hat j=0$.
 
 **✅ Answer.** $8$ N along $+z$
+
+**🔍 Does it make sense?** $2\times10^{-6}\cdot4\times10^6=8$. ✓
 
 </details>
 
@@ -49,13 +72,35 @@ Related: [Concepts](./01-concepts.md) · [Practice Range](./03-practice.md) · [
 
 ![B2 Wire at an angle](./assets/cards/b2.webp)
 
-<details><summary>📝 Text version (copy / search)</summary>
+<details><summary>📝 Question as text</summary>
 
-> ❓ **Question.** A wire with $8$ A makes $30°$ with a field of $0.15$ T. Find the force on each metre.
+A wire with $8$ A makes $30°$ with a field of $0.15$ T. Find the force on each metre.
+
+</details>
+
+<details><summary>🧭 <b>Strategy: how to think</b> (open this first, the answer is not inside)</summary>
+
+![B2 how to think](./assets/cards/b2-think.webp)
+
+**1. What do the words tell me?**
+
+- "each metre", angle → $BI\sin\theta$
+
+**2. Which idea, and why?** Only the part of $B$ across the wire pushes.
+
+📖 **Not clear yet? Read:** [Lesson 5: A wire full of flying charges](./00-learn.md#l5)
+
+</details>
+
+<details><summary>✅ <b>Solution</b> (try it first)</summary>
+
+![B2 solution](./assets/cards/b2-solution.webp)
 
 **Step 1.** $BI\sin30°$.
 
 **✅ Answer.** $0.6$ N/m
+
+**🔍 Does it make sense?** $0.15\cdot8\cdot0.5=0.6$. ✓
 
 </details>
 
@@ -66,13 +111,35 @@ Related: [Concepts](./01-concepts.md) · [Practice Range](./03-practice.md) · [
 
 ![B3 Long wire](./assets/cards/b3.webp)
 
-<details><summary>📝 Text version (copy / search)</summary>
+<details><summary>📝 Question as text</summary>
 
-> ❓ **Question.** A long wire carries $35$ A. Find $B$ at $20$ cm.
+A long wire carries $35$ A. Find $B$ at $20$ cm.
+
+</details>
+
+<details><summary>🧭 <b>Strategy: how to think</b> (open this first, the answer is not inside)</summary>
+
+![B3 how to think](./assets/cards/b3-think.webp)
+
+**1. What do the words tell me?**
+
+- "long wire" → $2\times10^{-7}\dfrac Ir$
+
+**2. Which idea, and why?** Ampère with a circle.
+
+📖 **Not clear yet? Read:** [Lesson 6: A current makes a field](./00-learn.md#l6)
+
+</details>
+
+<details><summary>✅ <b>Solution</b> (try it first)</summary>
+
+![B3 solution](./assets/cards/b3-solution.webp)
 
 **Step 1.** $2\times10^{-7}\cdot\dfrac{35}{0.20}$.
 
 **✅ Answer.** $3.5\times10^{-5}$ T
+
+**🔍 Does it make sense?** $2\cdot175=350$. ✓
 
 </details>
 
@@ -83,13 +150,37 @@ Related: [Concepts](./01-concepts.md) · [Practice Range](./03-practice.md) · [
 
 ![B4 Coil](./assets/cards/b4.webp)
 
-<details><summary>📝 Text version (copy / search)</summary>
+<details><summary>📝 Question as text</summary>
 
-> ❓ **Question.** A coil has $100$ turns of radius $8.0$ cm and $0.40$ A. Find $B$ in the centre.
+A coil has $100$ turns of radius $8.0$ cm and $0.40$ A. Find $B$ in the centre.
+
+</details>
+
+<details><summary>🧭 <b>Strategy: how to think</b> (open this first, the answer is not inside)</summary>
+
+![B4 how to think](./assets/cards/b4-think.webp)
+
+**1. What do the words tell me?**
+
+- coil, centre → $\dfrac{\mu_0NI}{2R}$
+
+**2. Which idea, and why?** All pieces push the same way there.
+
+📖 **Not clear yet? Read:** [Lesson 7: Loops and arcs](./00-learn.md#l7)
+
+</details>
+
+<details><summary>✅ <b>Solution</b> (try it first)</summary>
+
+![B4 solution](./assets/cards/b4-solution.webp)
 
 **Step 1.** $\dfrac{4\pi\times10^{-7}\cdot100\cdot0.40}{0.16}$.
 
 **✅ Answer.** $3.1\times10^{-4}$ T
+
+**🔍 Does it make sense?** $\dfrac{4\pi\cdot40}{0.16}=3142$. ✓
+
+**🩺 Where students slip.** Forgetting the $100$ turns.
 
 </details>
 
@@ -100,13 +191,35 @@ Related: [Concepts](./01-concepts.md) · [Practice Range](./03-practice.md) · [
 
 ![B5 Power line](./assets/cards/b5.webp)
 
-<details><summary>📝 Text version (copy / search)</summary>
+<details><summary>📝 Question as text</summary>
 
-> ❓ **Question.** A horizontal line carries $90$ A from east to west. Find $B$ $1.5$ m below it.
+A horizontal line carries $90$ A from east to west. Find $B$ $1.5$ m below it.
+
+</details>
+
+<details><summary>🧭 <b>Strategy: how to think</b> (open this first, the answer is not inside)</summary>
+
+![B5 how to think](./assets/cards/b5-think.webp)
+
+**1. What do the words tell me?**
+
+- size and direction → formula, then right hand
+
+**2. Which idea, and why?** The field runs in circles around the wire.
+
+📖 **Not clear yet? Read:** [Lesson 6: A current makes a field](./00-learn.md#l6)
+
+</details>
+
+<details><summary>✅ <b>Solution</b> (try it first)</summary>
+
+![B5 solution](./assets/cards/b5-solution.webp)
 
 **Step 1.** $2\times10^{-7}\cdot\dfrac{90}{1.5}$. Right thumb to the west: below the wire the fingers point south.
 
 **✅ Answer.** $1.2\times10^{-5}$ T, to the south
+
+**🔍 Does it make sense?** $2\cdot60=120$: $1.2\times10^{-5}$. ✓
 
 </details>
 
@@ -117,13 +230,35 @@ Related: [Concepts](./01-concepts.md) · [Practice Range](./03-practice.md) · [
 
 ![B6 Two wires](./assets/cards/b6.webp)
 
-<details><summary>📝 Text version (copy / search)</summary>
+<details><summary>📝 Question as text</summary>
 
-> ❓ **Question.** Two long wires, $4.0$ cm apart, carry $8.0$ A and $5.0$ A in the same direction. Find the force on $10$ cm of one wire.
+Two long wires, $4.0$ cm apart, carry $8.0$ A and $5.0$ A in the same direction. Find the force on $10$ cm of one wire.
+
+</details>
+
+<details><summary>🧭 <b>Strategy: how to think</b> (open this first, the answer is not inside)</summary>
+
+![B6 how to think](./assets/cards/b6-think.webp)
+
+**1. What do the words tell me?**
+
+- two wires, same direction → attraction
+
+**2. Which idea, and why?** Each lies in the field of the other.
+
+📖 **Not clear yet? Read:** [Lesson 9: Two wires talk to each other](./00-learn.md#l9)
+
+</details>
+
+<details><summary>✅ <b>Solution</b> (try it first)</summary>
+
+![B6 solution](./assets/cards/b6-solution.webp)
 
 **Step 1.** $2\times10^{-7}\cdot\dfrac{8\cdot5}{0.04}\cdot0.1$.
 
 **✅ Answer.** $2\times10^{-5}$ N, attraction
+
+**🔍 Does it make sense?** $\dfrac{40}{0.04}=1000$; $2\times10^{-4}\cdot0.1$. ✓
 
 </details>
 
@@ -134,13 +269,37 @@ Related: [Concepts](./01-concepts.md) · [Practice Range](./03-practice.md) · [
 
 ![B7 Solenoid](./assets/cards/b7.webp)
 
-<details><summary>📝 Text version (copy / search)</summary>
+<details><summary>📝 Question as text</summary>
 
-> ❓ **Question.** A solenoid of $80$ cm has $5$ layers with $400$ turns each and $8.0$ A. Find $B$ inside.
+A solenoid of $80$ cm has $5$ layers with $400$ turns each and $8.0$ A. Find $B$ inside.
+
+</details>
+
+<details><summary>🧭 <b>Strategy: how to think</b> (open this first, the answer is not inside)</summary>
+
+![B7 how to think](./assets/cards/b7-think.webp)
+
+**1. What do the words tell me?**
+
+- layers and turns → $n$ per metre
+
+**2. Which idea, and why?** $B=\mu_0nI$; the radius does not count.
+
+📖 **Not clear yet? Read:** [Lesson 8: Ampère: walk around the current](./00-learn.md#l8)
+
+</details>
+
+<details><summary>✅ <b>Solution</b> (try it first)</summary>
+
+![B7 solution](./assets/cards/b7-solution.webp)
 
 **Step 1.** $n=\dfrac{2000}{0.8}=2500\ \mathrm{m^{-1}}$; $\mu_0nI$.
 
 **✅ Answer.** $2.5\times10^{-2}$ T
+
+**🔍 Does it make sense?** $4\pi\times10^{-7}\cdot2\times10^4=0.025$. ✓
+
+**🩺 Where students slip.** $n=2000$: not divided by the length.
 
 </details>
 
@@ -151,13 +310,35 @@ Related: [Concepts](./01-concepts.md) · [Practice Range](./03-practice.md) · [
 
 ![B8 Electron in a circle](./assets/cards/b8.webp)
 
-<details><summary>📝 Text version (copy / search)</summary>
+<details><summary>📝 Question as text</summary>
 
-> ❓ **Question.** An electron with $4.8\times10^6$ m/s enters $6.5\times10^{-4}$ T at right angles. Find the radius.
+An electron with $4.8\times10^6$ m/s enters $6.5\times10^{-4}$ T at right angles. Find the radius.
+
+</details>
+
+<details><summary>🧭 <b>Strategy: how to think</b> (open this first, the answer is not inside)</summary>
+
+![B8 how to think](./assets/cards/b8-think.webp)
+
+**1. What do the words tell me?**
+
+- "at right angles" → circle
+
+**2. Which idea, and why?** $qvB=\dfrac{mv^2}r$.
+
+📖 **Not clear yet? Read:** [Lesson 2: Round and round](./00-learn.md#l2)
+
+</details>
+
+<details><summary>✅ <b>Solution</b> (try it first)</summary>
+
+![B8 solution](./assets/cards/b8-solution.webp)
 
 **Step 1.** $\dfrac{9.1\times10^{-31}\cdot4.8\times10^6}{1.6\times10^{-19}\cdot6.5\times10^{-4}}$.
 
 **✅ Answer.** $4.2$ cm
+
+**🔍 Does it make sense?** $\dfrac{4.37\times10^{-24}}{1.04\times10^{-22}}=0.042$. ✓
 
 </details>
 
@@ -168,13 +349,35 @@ Related: [Concepts](./01-concepts.md) · [Practice Range](./03-practice.md) · [
 
 ![B9 How often?](./assets/cards/b9.webp)
 
-<details><summary>📝 Text version (copy / search)</summary>
+<details><summary>📝 Question as text</summary>
 
-> ❓ **Question.** Find the frequency of this electron. Does it depend on the speed?
+Find the frequency of this electron. Does it depend on the speed?
+
+</details>
+
+<details><summary>🧭 <b>Strategy: how to think</b> (open this first, the answer is not inside)</summary>
+
+![B9 how to think](./assets/cards/b9-think.webp)
+
+**1. What do the words tell me?**
+
+- "how often" → $\dfrac{eB}{2\pi m}$
+
+**2. Which idea, and why?** Faster electrons run on larger circles.
+
+📖 **Not clear yet? Read:** [Lesson 2: Round and round](./00-learn.md#l2)
+
+</details>
+
+<details><summary>✅ <b>Solution</b> (try it first)</summary>
+
+![B9 solution](./assets/cards/b9-solution.webp)
 
 **Step 1.** $f=\dfrac{eB}{2\pi m}$.
 
 **✅ Answer.** $18$ MHz; no
+
+**🔍 Does it make sense?** $\dfrac{1.04\times10^{-22}}{5.72\times10^{-30}}=1.8\times10^7$. ✓
 
 </details>
 
@@ -185,13 +388,37 @@ Related: [Concepts](./01-concepts.md) · [Practice Range](./03-practice.md) · [
 
 ![B10 Torque](./assets/cards/b10.webp)
 
-<details><summary>📝 Text version (copy / search)</summary>
+<details><summary>📝 Question as text</summary>
 
-> ❓ **Question.** A square coil ($10$ cm, $20$ turns, $12$ A) has its normal at $30°$ to a field of $0.80$ T. Find the torque.
+A square coil ($10$ cm, $20$ turns, $12$ A) has its normal at $30°$ to a field of $0.80$ T. Find the torque.
+
+</details>
+
+<details><summary>🧭 <b>Strategy: how to think</b> (open this first, the answer is not inside)</summary>
+
+![B10 how to think](./assets/cards/b10-think.webp)
+
+**1. What do the words tell me?**
+
+- "normal at $30°$" → $\sin30°$
+
+**2. Which idea, and why?** Torque tries to turn the normal into the field.
+
+📖 **Not clear yet? Read:** [Lesson 10: A loop wants to turn](./00-learn.md#l10)
+
+</details>
+
+<details><summary>✅ <b>Solution</b> (try it first)</summary>
+
+![B10 solution](./assets/cards/b10-solution.webp)
 
 **Step 1.** $NIAB\sin\theta=20\cdot12\cdot0.01\cdot0.8\cdot0.5$.
 
 **✅ Answer.** $0.96$ N m
+
+**🔍 Does it make sense?** $1.92\cdot0.5=0.96$. ✓
+
+**🩺 Where students slip.** $\cos30°$.
 
 </details>
 
@@ -202,13 +429,35 @@ Related: [Concepts](./01-concepts.md) · [Practice Range](./03-practice.md) · [
 
 ![B11 Toroid](./assets/cards/b11.webp)
 
-<details><summary>📝 Text version (copy / search)</summary>
+<details><summary>📝 Question as text</summary>
 
-> ❓ **Question.** A toroid with inner radius $25$ cm and outer radius $26$ cm has $3500$ turns and $11$ A. Find $B$ in the core, in the hole, and outside.
+A toroid with inner radius $25$ cm and outer radius $26$ cm has $3500$ turns and $11$ A. Find $B$ in the core, in the hole, and outside.
+
+</details>
+
+<details><summary>🧭 <b>Strategy: how to think</b> (open this first, the answer is not inside)</summary>
+
+![B11 how to think](./assets/cards/b11-think.webp)
+
+**1. What do the words tell me?**
+
+- toroid → Ampère with the mean radius
+
+**2. Which idea, and why?** In the hole and outside the enclosed current is zero.
+
+📖 **Not clear yet? Read:** [Lesson 8: Ampère: walk around the current](./00-learn.md#l8)
+
+</details>
+
+<details><summary>✅ <b>Solution</b> (try it first)</summary>
+
+![B11 solution](./assets/cards/b11-solution.webp)
 
 **Step 1.** $\dfrac{2\times10^{-7}\cdot3500\cdot11}{0.255}$.
 
 **✅ Answer.** $3.0\times10^{-2}$ T; $0$; $0$
+
+**🔍 Does it make sense?** $\dfrac{7.7\times10^{-3}}{0.255}=0.030$. ✓
 
 </details>
 
@@ -219,13 +468,35 @@ Related: [Concepts](./01-concepts.md) · [Practice Range](./03-practice.md) · [
 
 ![B12 Straight through](./assets/cards/b12.webp)
 
-<details><summary>📝 Text version (copy / search)</summary>
+<details><summary>📝 Question as text</summary>
 
-> ❓ **Question.** Crossed fields: $E=6.0\times10^4$ V/m, $B=0.20$ T. Which speed goes straight?
+Crossed fields: $E=6.0\times10^4$ V/m, $B=0.20$ T. Which speed goes straight?
+
+</details>
+
+<details><summary>🧭 <b>Strategy: how to think</b> (open this first, the answer is not inside)</summary>
+
+![B12 how to think](./assets/cards/b12-think.webp)
+
+**1. What do the words tell me?**
+
+- "straight" in crossed fields → forces equal
+
+**2. Which idea, and why?** $qE=qvB$.
+
+📖 **Not clear yet? Read:** [Lesson 4: Sorting and speeding up](./00-learn.md#l4)
+
+</details>
+
+<details><summary>✅ <b>Solution</b> (try it first)</summary>
+
+![B12 solution](./assets/cards/b12-solution.webp)
 
 **Step 1.** $v=\dfrac EB$.
 
 **✅ Answer.** $3.0\times10^5$ m/s
+
+**🔍 Does it make sense?** $\dfrac{6\times10^4}{0.2}=3\times10^5$. ✓
 
 </details>
 
@@ -236,13 +507,35 @@ Related: [Concepts](./01-concepts.md) · [Practice Range](./03-practice.md) · [
 
 ![B13 Make a voltmeter](./assets/cards/b13.webp)
 
-<details><summary>📝 Text version (copy / search)</summary>
+<details><summary>📝 Question as text</summary>
 
-> ❓ **Question.** A galvanometer has $12\ \Omega$ and shows full scale at $3$ mA. Make a voltmeter up to $18$ V.
+A galvanometer has $12\ \Omega$ and shows full scale at $3$ mA. Make a voltmeter up to $18$ V.
+
+</details>
+
+<details><summary>🧭 <b>Strategy: how to think</b> (open this first, the answer is not inside)</summary>
+
+![B13 how to think](./assets/cards/b13-think.webp)
+
+**1. What do the words tell me?**
+
+- "voltmeter" → in series
+
+**2. Which idea, and why?** At $18$ V only $3$ mA may flow.
+
+📖 **Not clear yet? Read:** [Lesson 11: Measuring with a coil](./00-learn.md#l11)
+
+</details>
+
+<details><summary>✅ <b>Solution</b> (try it first)</summary>
+
+![B13 solution](./assets/cards/b13-solution.webp)
 
 **Step 1.** $\dfrac{18}{0.003}-12$.
 
 **✅ Answer.** $5988\ \Omega$ in series
+
+**🔍 Does it make sense?** $6000-12=5988$. ✓
 
 </details>
 
@@ -253,13 +546,35 @@ Related: [Concepts](./01-concepts.md) · [Practice Range](./03-practice.md) · [
 
 ![B14 Make an ammeter](./assets/cards/b14.webp)
 
-<details><summary>📝 Text version (copy / search)</summary>
+<details><summary>📝 Question as text</summary>
 
-> ❓ **Question.** A galvanometer has $15\ \Omega$ and shows full scale at $4$ mA. Make an ammeter up to $6$ A.
+A galvanometer has $15\ \Omega$ and shows full scale at $4$ mA. Make an ammeter up to $6$ A.
+
+</details>
+
+<details><summary>🧭 <b>Strategy: how to think</b> (open this first, the answer is not inside)</summary>
+
+![B14 how to think](./assets/cards/b14-think.webp)
+
+**1. What do the words tell me?**
+
+- "ammeter" → shunt
+
+**2. Which idea, and why?** Both paths have the same voltage.
+
+📖 **Not clear yet? Read:** [Lesson 11: Measuring with a coil](./00-learn.md#l11)
+
+</details>
+
+<details><summary>✅ <b>Solution</b> (try it first)</summary>
+
+![B14 solution](./assets/cards/b14-solution.webp)
 
 **Step 1.** $S=\dfrac{0.004\cdot15}{5.996}$.
 
 **✅ Answer.** $0.010\ \Omega$ in parallel
+
+**🔍 Does it make sense?** $\dfrac{0.06}{5.996}=0.010$. ✓
 
 </details>
 
@@ -270,13 +585,35 @@ Related: [Concepts](./01-concepts.md) · [Practice Range](./03-practice.md) · [
 
 ![B15 Magnetic moment](./assets/cards/b15.webp)
 
-<details><summary>📝 Text version (copy / search)</summary>
+<details><summary>📝 Question as text</summary>
 
-> ❓ **Question.** A flat coil has $100$ turns of $10\ \mathrm{cm^2}$ and $2.0$ A. Find $m$ and the greatest torque in $0.50$ T.
+A flat coil has $100$ turns of $10\ \mathrm{cm^2}$ and $2.0$ A. Find $m$ and the greatest torque in $0.50$ T.
+
+</details>
+
+<details><summary>🧭 <b>Strategy: how to think</b> (open this first, the answer is not inside)</summary>
+
+![B15 how to think](./assets/cards/b15-think.webp)
+
+**1. What do the words tell me?**
+
+- turns, area, current → $m=NIA$
+
+**2. Which idea, and why?** Greatest torque at $90°$.
+
+📖 **Not clear yet? Read:** [Lesson 10: A loop wants to turn](./00-learn.md#l10)
+
+</details>
+
+<details><summary>✅ <b>Solution</b> (try it first)</summary>
+
+![B15 solution](./assets/cards/b15-solution.webp)
 
 **Step 1.** $m=100\cdot2\cdot10^{-3}$.
 
 **✅ Answer.** $0.20\ \mathrm{A\thinspace m^2}$; $0.10$ N m
+
+**🔍 Does it make sense?** $0.2\cdot0.5=0.1$. ✓
 
 </details>
 
@@ -290,19 +627,45 @@ Related: [Concepts](./01-concepts.md) · [Practice Range](./03-practice.md) · [
 
 ![M1 Three nuclei](./assets/cards/m1.webp)
 
-<details><summary>📝 Text version (copy / search)</summary>
+<details><summary>📝 Question as text</summary>
 
-> ❓ **Question.** A proton, a deuteron and an $\alpha$ particle with the same kinetic energy enter a field at right angles. Compare the radii.
+A proton, a deuteron and an $\alpha$ particle with the same kinetic energy enter a field at right angles. Compare the radii.
 
-> [!TIP]
-> 🧭 **Think first.** $r\propto\frac{\sqrt m}q$.
+</details>
 
-**Step 1.** $\dfrac11:\dfrac{\sqrt2}1:\dfrac{\sqrt4}2$.
+<details><summary>🧭 <b>Strategy: how to think</b> (open this first, the answer is not inside)</summary>
+
+![M1 how to think](./assets/cards/m1-think.webp)
+
+**1. What do the words tell me?**
+
+- "same kinetic energy" → $mv=\sqrt{2mK}$
+
+**2. Which idea, and why?** The radius needs the momentum.
+
+**3. My strategy.** $r\propto\dfrac{\sqrt m}q$, put in $m=1,2,4$ and $q=1,1,2$.
+
+📖 **Not clear yet? Read:** [Lesson 2: Round and round](./00-learn.md#l2)
+
+</details>
+
+<details><summary>✅ <b>Solution</b> (try it first)</summary>
+
+![M1 solution](./assets/cards/m1-solution.webp)
+
+> **Key idea.** $r\propto\frac{\sqrt m}q$.
+
+**Step 1.** $r=\dfrac{mv}{qB}=\dfrac{\sqrt{2mK}}{qB}$, so $r\propto\dfrac{\sqrt m}q$.
+
+**Step 2.** Proton $m=1,q=1$; deuteron $2,1$; $\alpha$: $4,2$.
+
+**Step 3.** $1:\sqrt2:\dfrac{\sqrt4}2=1:\sqrt2:1$.
 
 **✅ Answer.** $1:\sqrt2:1$
 
-> [!WARNING]
-> **Trap.** Using $r\propto\frac mq$: that is for equal speed.
+**🔍 Does it make sense?** $\dfrac{\sqrt4}2=1$. ✓
+
+**🩺 Where students slip.** Using $r\propto\frac mq$: that is for equal speed.
 
 </details>
 
@@ -313,12 +676,33 @@ Related: [Concepts](./01-concepts.md) · [Practice Range](./03-practice.md) · [
 
 ![M2 Helix](./assets/cards/m2.webp)
 
-<details><summary>📝 Text version (copy / search)</summary>
+<details><summary>📝 Question as text</summary>
 
-> ❓ **Question.** A proton with $2.0\times10^6$ m/s makes $30°$ with a field of $0.104$ T. Find radius, period and pitch.
+A proton with $2.0\times10^6$ m/s makes $30°$ with a field of $0.104$ T. Find radius, period and pitch.
 
-> [!TIP]
-> 🧭 **Think first.** $v\sin30°$ and $v\cos30°$.
+</details>
+
+<details><summary>🧭 <b>Strategy: how to think</b> (open this first, the answer is not inside)</summary>
+
+![M2 how to think](./assets/cards/m2-think.webp)
+
+**1. What do the words tell me?**
+
+- angle with the field → helix
+
+**2. Which idea, and why?** Along the field nothing pushes.
+
+**3. My strategy.** Split $v$: radius from the sine, pitch from the cosine.
+
+📖 **Not clear yet? Read:** [Lesson 3: A screw through space](./00-learn.md#l3)
+
+</details>
+
+<details><summary>✅ <b>Solution</b> (try it first)</summary>
+
+![M2 solution](./assets/cards/m2-solution.webp)
+
+> **Key idea.** $v\sin30°$ and $v\cos30°$.
 
 **Step 1.** $r=\dfrac{1.67\times10^{-27}\cdot10^6}{1.6\times10^{-19}\cdot0.104}$.
 
@@ -326,8 +710,9 @@ Related: [Concepts](./01-concepts.md) · [Practice Range](./03-practice.md) · [
 
 **✅ Answer.** $0.10$ m; $0.63\ \mathrm{\mu s}$; $1.1$ m
 
-> [!WARNING]
-> **Trap.** Exchanging sine and cosine.
+**🔍 Does it make sense?** $1.73\times10^6\cdot6.3\times10^{-7}=1.09$. ✓
+
+**🩺 Where students slip.** Exchanging sine and cosine.
 
 </details>
 
@@ -338,12 +723,34 @@ Related: [Concepts](./01-concepts.md) · [Practice Range](./03-practice.md) · [
 
 ![M3 Cyclotron](./assets/cards/m3.webp)
 
-<details><summary>📝 Text version (copy / search)</summary>
+<details><summary>📝 Question as text</summary>
 
-> ❓ **Question.** The voltage of a cyclotron has $10$ MHz, the dees have the radius $60$ cm. Find $B$ for protons and their final energy.
+The voltage of a cyclotron has $10$ MHz, the dees have the radius $60$ cm. Find $B$ for protons and their final energy.
 
-> [!TIP]
-> 🧭 **Think first.** $f=\frac{qB}{2\pi m}$, then $v=2\pi fR$.
+</details>
+
+<details><summary>🧭 <b>Strategy: how to think</b> (open this first, the answer is not inside)</summary>
+
+![M3 how to think](./assets/cards/m3-think.webp)
+
+**1. What do the words tell me?**
+
+- cyclotron, frequency → $B$
+- radius → final speed
+
+**2. Which idea, and why?** Each half turn takes the same time.
+
+**3. My strategy.** $B$ from $f$, $v$ on the last circle, energy.
+
+📖 **Not clear yet? Read:** [Lesson 4: Sorting and speeding up](./00-learn.md#l4)
+
+</details>
+
+<details><summary>✅ <b>Solution</b> (try it first)</summary>
+
+![M3 solution](./assets/cards/m3-solution.webp)
+
+> **Key idea.** $f=\frac{qB}{2\pi m}$, then $v=2\pi fR$.
 
 **Step 1.** $B=\dfrac{2\pi mf}q$.
 
@@ -351,8 +758,9 @@ Related: [Concepts](./01-concepts.md) · [Practice Range](./03-practice.md) · [
 
 **✅ Answer.** $0.66$ T; $7.4$ MeV
 
-> [!WARNING]
-> **Trap.** Thinking that the size of the voltage changes the final energy.
+**🔍 Does it make sense?** $\dfrac{1.19\times10^{-12}}{1.6\times10^{-13}}=7.4$. ✓
+
+**🩺 Where students slip.** Thinking that the size of the voltage changes the final energy.
 
 </details>
 
@@ -363,19 +771,43 @@ Related: [Concepts](./01-concepts.md) · [Practice Range](./03-practice.md) · [
 
 ![M4 Floating wire](./assets/cards/m4.webp)
 
-<details><summary>📝 Text version (copy / search)</summary>
+<details><summary>📝 Question as text</summary>
 
-> ❓ **Question.** A straight wire of $200$ g and $1.5$ m with $2.0$ A floats in a horizontal field. Find $B$. ($g=9.8$)
+A straight wire of $200$ g and $1.5$ m with $2.0$ A floats in a horizontal field. Find $B$. ($g=9.8$)
 
-> [!TIP]
-> 🧭 **Think first.** $BIL=mg$.
+</details>
 
-**Step 1.** $\dfrac{0.2\cdot9.8}{2\cdot1.5}$.
+<details><summary>🧭 <b>Strategy: how to think</b> (open this first, the answer is not inside)</summary>
+
+![M4 how to think](./assets/cards/m4-think.webp)
+
+**1. What do the words tell me?**
+
+- "floats" → force = weight
+
+**2. Which idea, and why?** The push must point up.
+
+**3. My strategy.** $BIL=mg$.
+
+📖 **Not clear yet? Read:** [Lesson 5: A wire full of flying charges](./00-learn.md#l5)
+
+</details>
+
+<details><summary>✅ <b>Solution</b> (try it first)</summary>
+
+![M4 solution](./assets/cards/m4-solution.webp)
+
+> **Key idea.** $BIL=mg$.
+
+**Step 1.** The magnetic force carries the weight: $BIL=mg$.
+
+**Step 2.** $B=\dfrac{mg}{IL}=\dfrac{0.2\cdot9.8}{2.0\cdot1.5}=0.65$ T.
 
 **✅ Answer.** $0.65$ T
 
-> [!WARNING]
-> **Trap.** Forgetting that $B$ must be at right angles to the wire.
+**🔍 Does it make sense?** $\dfrac{1.96}3=0.65$. ✓
+
+**🩺 Where students slip.** Forgetting that $B$ must be at right angles to the wire.
 
 </details>
 
@@ -386,19 +818,41 @@ Related: [Concepts](./01-concepts.md) · [Practice Range](./03-practice.md) · [
 
 ![M5 Half a circle](./assets/cards/m5.webp)
 
-<details><summary>📝 Text version (copy / search)</summary>
+<details><summary>📝 Question as text</summary>
 
-> ❓ **Question.** A wire with $12$ A has a half circle of radius $2.0$ cm between two straight parts that point at the centre. Find $B$ there.
+A wire with $12$ A has a half circle of radius $2.0$ cm between two straight parts that point at the centre. Find $B$ there.
 
-> [!TIP]
-> 🧭 **Think first.** Straight parts: $0$.
+</details>
+
+<details><summary>🧭 <b>Strategy: how to think</b> (open this first, the answer is not inside)</summary>
+
+![M5 how to think](./assets/cards/m5-think.webp)
+
+**1. What do the words tell me?**
+
+- straight parts point at the centre → no field from them
+
+**2. Which idea, and why?** $d\vec l$ and $\vec r$ are parallel.
+
+**3. My strategy.** Half of a full loop.
+
+📖 **Not clear yet? Read:** [Lesson 7: Loops and arcs](./00-learn.md#l7)
+
+</details>
+
+<details><summary>✅ <b>Solution</b> (try it first)</summary>
+
+![M5 solution](./assets/cards/m5-solution.webp)
+
+> **Key idea.** Straight parts: $0$.
 
 **Step 1.** $\dfrac12\cdot\dfrac{\mu_0I}{2R}=\dfrac{\pi\times10^{-7}\cdot12}{0.02}$.
 
 **✅ Answer.** $1.9\times10^{-4}$ T
 
-> [!WARNING]
-> **Trap.** Adding $\frac{\mu_0I}{2\pi R}$ for the straight parts.
+**🔍 Does it make sense?** $\dfrac{3.77\times10^{-6}}{0.02}=1.9\times10^{-4}$. ✓
+
+**🩺 Where students slip.** Adding $\frac{\mu_0I}{2\pi R}$ for the straight parts.
 
 </details>
 
@@ -409,19 +863,41 @@ Related: [Concepts](./01-concepts.md) · [Practice Range](./03-practice.md) · [
 
 ![M6 Square loop](./assets/cards/m6.webp)
 
-<details><summary>📝 Text version (copy / search)</summary>
+<details><summary>📝 Question as text</summary>
 
-> ❓ **Question.** Find $B$ in the centre of a square loop with side $a$ and current $I$.
+Find $B$ in the centre of a square loop with side $a$ and current $I$.
 
-> [!TIP]
-> 🧭 **Think first.** Four sides, distance $\frac a2$, angles $45°$.
+</details>
+
+<details><summary>🧭 <b>Strategy: how to think</b> (open this first, the answer is not inside)</summary>
+
+![M6 how to think](./assets/cards/m6-think.webp)
+
+**1. What do the words tell me?**
+
+- square → four equal finite wires
+
+**2. Which idea, and why?** All four fields have the same direction.
+
+**3. My strategy.** One side with $45°$, times $4$.
+
+📖 **Not clear yet? Read:** [Lesson 6: A current makes a field](./00-learn.md#l6)
+
+</details>
+
+<details><summary>✅ <b>Solution</b> (try it first)</summary>
+
+![M6 solution](./assets/cards/m6-solution.webp)
+
+> **Key idea.** Four sides, distance $\frac a2$, angles $45°$.
 
 **Step 1.** $4\cdot\dfrac{\mu_0I}{4\pi(a/2)}\cdot2\sin45°$.
 
 **✅ Answer.** $\dfrac{2\sqrt2\thinspace \mu_0I}{\pi a}$
 
-> [!WARNING]
-> **Trap.** Treating each side as an infinite wire.
+**🔍 Does it make sense?** $\dfrac{4\cdot2\cdot\sqrt2}{4}=2\sqrt2$. ✓
+
+**🩺 Where students slip.** Treating each side as an infinite wire.
 
 </details>
 
@@ -432,19 +908,45 @@ Related: [Concepts](./01-concepts.md) · [Practice Range](./03-practice.md) · [
 
 ![M7 On the axis](./assets/cards/m7.webp)
 
-<details><summary>📝 Text version (copy / search)</summary>
+<details><summary>📝 Question as text</summary>
 
-> ❓ **Question.** At which distance on the axis of a loop of radius $R$ is the field $\frac18$ of that in the centre?
+At which distance on the axis of a loop of radius $R$ is the field $\frac18$ of that in the centre?
 
-> [!TIP]
-> 🧭 **Think first.** Ratio $\left(1+\frac{x^2}{R^2}\right)^{-3/2}$.
+</details>
 
-**Step 1.** $1+\dfrac{x^2}{R^2}=8^{2/3}=4$.
+<details><summary>🧭 <b>Strategy: how to think</b> (open this first, the answer is not inside)</summary>
+
+![M7 how to think](./assets/cards/m7-think.webp)
+
+**1. What do the words tell me?**
+
+- part of the field of the centre → ratio
+
+**2. Which idea, and why?** The current cancels.
+
+**3. My strategy.** Solve $\left(1+\dfrac{x^2}{R^2}\right)^{3/2}=8$.
+
+📖 **Not clear yet? Read:** [Lesson 7: Loops and arcs](./00-learn.md#l7)
+
+</details>
+
+<details><summary>✅ <b>Solution</b> (try it first)</summary>
+
+![M7 solution](./assets/cards/m7-solution.webp)
+
+> **Key idea.** Ratio $\left(1+\frac{x^2}{R^2}\right)^{-3/2}$.
+
+**Step 1.** Axis: $B=\dfrac{\mu_0IR^2}{2(R^2+x^2)^{3/2}}$, centre: $\dfrac{\mu_0I}{2R}$.
+
+**Step 2.** Ratio: $\left(1+\dfrac{x^2}{R^2}\right)^{-3/2}=\dfrac18$.
+
+**Step 3.** $1+\dfrac{x^2}{R^2}=8^{2/3}=4$: $x=\sqrt3\thinspace R$.
 
 **✅ Answer.** $\sqrt3\thinspace R$
 
-> [!WARNING]
-> **Trap.** Using $\frac1{x^3}$ near the loop.
+**🔍 Does it make sense?** $4^{1.5}=8$. ✓
+
+**🩺 Where students slip.** Using $\frac1{x^3}$ near the loop.
 
 </details>
 
@@ -455,19 +957,41 @@ Related: [Concepts](./01-concepts.md) · [Practice Range](./03-practice.md) · [
 
 ![M8 Inside a thick wire](./assets/cards/m8.webp)
 
-<details><summary>📝 Text version (copy / search)</summary>
+<details><summary>📝 Question as text</summary>
 
-> ❓ **Question.** A thick wire of radius $R$ carries $I$ evenly spread. Compare $B$ at $\frac R2$ and at $2R$ from the axis.
+A thick wire of radius $R$ carries $I$ evenly spread. Compare $B$ at $\frac R2$ and at $2R$ from the axis.
 
-> [!TIP]
-> 🧭 **Think first.** Ampère: inside only the enclosed current counts.
+</details>
+
+<details><summary>🧭 <b>Strategy: how to think</b> (open this first, the answer is not inside)</summary>
+
+![M8 how to think](./assets/cards/m8-think.webp)
+
+**1. What do the words tell me?**
+
+- thick wire, inside and outside → two rules
+
+**2. Which idea, and why?** Inside only a part of the current is enclosed.
+
+**3. My strategy.** Two values with $\dfrac{\mu_0I}{2\pi R}$ as unit.
+
+📖 **Not clear yet? Read:** [Lesson 8: Ampère: walk around the current](./00-learn.md#l8)
+
+</details>
+
+<details><summary>✅ <b>Solution</b> (try it first)</summary>
+
+![M8 solution](./assets/cards/m8-solution.webp)
+
+> **Key idea.** Ampère: inside only the enclosed current counts.
 
 **Step 1.** $\dfrac{\mu_0I(R/2)}{2\pi R^2}=\dfrac{\mu_0I}{4\pi R}$; $\dfrac{\mu_0I}{2\pi\cdot2R}$.
 
 **✅ Answer.** $1:1$
 
-> [!WARNING]
-> **Trap.** $\frac1r$ also inside.
+**🔍 Does it make sense?** Both $\dfrac12$ of the surface value. ✓
+
+**🩺 Where students slip.** $\frac1r$ also inside.
 
 </details>
 
@@ -478,19 +1002,45 @@ Related: [Concepts](./01-concepts.md) · [Practice Range](./03-practice.md) · [
 
 ![M9 Where is it zero?](./assets/cards/m9.webp)
 
-<details><summary>📝 Text version (copy / search)</summary>
+<details><summary>📝 Question as text</summary>
 
-> ❓ **Question.** Two long parallel wires, $30$ cm apart, carry $10$ A and $20$ A in the same direction. Where is $B=0$?
+Two long parallel wires, $30$ cm apart, carry $10$ A and $20$ A in the same direction. Where is $B=0$?
 
-> [!TIP]
-> 🧭 **Think first.** Between them the fields are opposite.
+</details>
 
-**Step 1.** $\dfrac{10}x=\dfrac{20}{0.30-x}$.
+<details><summary>🧭 <b>Strategy: how to think</b> (open this first, the answer is not inside)</summary>
+
+![M9 how to think](./assets/cards/m9-think.webp)
+
+**1. What do the words tell me?**
+
+- same direction → zero between them
+
+**2. Which idea, and why?** There the two fields are opposite.
+
+**3. My strategy.** Equal sizes, distances add to $30$ cm.
+
+📖 **Not clear yet? Read:** [Lesson 9: Two wires talk to each other](./00-learn.md#l9)
+
+</details>
+
+<details><summary>✅ <b>Solution</b> (try it first)</summary>
+
+![M9 solution](./assets/cards/m9-solution.webp)
+
+> **Key idea.** Between them the fields are opposite.
+
+**Step 1.** Same direction: between the wires the two fields are opposite.
+
+**Step 2.** $x$ from the $10$ A wire: $\dfrac{10}x=\dfrac{20}{30-x}$ ($x$ in cm).
+
+**Step 3.** $300-10x=20x$: $x=10$ cm.
 
 **✅ Answer.** $10$ cm from the $10$ A wire, between them
 
-> [!WARNING]
-> **Trap.** Searching outside: that is for opposite currents.
+**🔍 Does it make sense?** $\dfrac{10}{10}=\dfrac{20}{20}$. ✓
+
+**🩺 Where students slip.** Searching outside: that is for opposite currents.
 
 </details>
 
@@ -501,19 +1051,45 @@ Related: [Concepts](./01-concepts.md) · [Practice Range](./03-practice.md) · [
 
 ![M10 Same wire, two shapes](./assets/cards/m10.webp)
 
-<details><summary>📝 Text version (copy / search)</summary>
+<details><summary>📝 Question as text</summary>
 
-> ❓ **Question.** A wire of length $L$ is bent to a circle or to a square. Compare the magnetic moments for equal current.
+A wire of length $L$ is bent to a circle or to a square. Compare the magnetic moments for equal current.
 
-> [!TIP]
-> 🧭 **Think first.** $m=IA$.
+</details>
 
-**Step 1.** $\dfrac{L^2}{4\pi}:\dfrac{L^2}{16}$.
+<details><summary>🧭 <b>Strategy: how to think</b> (open this first, the answer is not inside)</summary>
+
+![M10 how to think](./assets/cards/m10-think.webp)
+
+**1. What do the words tell me?**
+
+- same length, two shapes → areas
+
+**2. Which idea, and why?** $m=IA$.
+
+**3. My strategy.** Area from the length for both.
+
+📖 **Not clear yet? Read:** [Lesson 10: A loop wants to turn](./00-learn.md#l10)
+
+</details>
+
+<details><summary>✅ <b>Solution</b> (try it first)</summary>
+
+![M10 solution](./assets/cards/m10-solution.webp)
+
+> **Key idea.** $m=IA$.
+
+**Step 1.** Circle: $2\pi r=L$, area $\pi r^2=\dfrac{L^2}{4\pi}$.
+
+**Step 2.** Square: side $\dfrac L4$, area $\dfrac{L^2}{16}$.
+
+**Step 3.** $m=IA$: ratio $\dfrac{16}{4\pi}=\dfrac4\pi$.
 
 **✅ Answer.** $4:\pi$
 
-> [!WARNING]
-> **Trap.** Taking equal areas.
+**🔍 Does it make sense?** The circle has the larger area: $4\gt\pi$. ✓
+
+**🩺 Where students slip.** Taking equal areas.
 
 </details>
 
@@ -524,19 +1100,45 @@ Related: [Concepts](./01-concepts.md) · [Practice Range](./03-practice.md) · [
 
 ![M11 Less deflection](./assets/cards/m11.webp)
 
-<details><summary>📝 Text version (copy / search)</summary>
+<details><summary>📝 Question as text</summary>
 
-> ❓ **Question.** A galvanometer of $50\ \Omega$ is joined to $3$ V and $2950\ \Omega$ in series: $30$ divisions. Which resistance instead gives $20$ divisions?
+A galvanometer of $50\ \Omega$ is joined to $3$ V and $2950\ \Omega$ in series: $30$ divisions. Which resistance instead gives $20$ divisions?
 
-> [!TIP]
-> 🧭 **Think first.** Deflection $\propto$ current.
+</details>
 
-**Step 1.** Total $3000\ \Omega$ → $4500\ \Omega$.
+<details><summary>🧭 <b>Strategy: how to think</b> (open this first, the answer is not inside)</summary>
+
+![M11 how to think](./assets/cards/m11-think.webp)
+
+**1. What do the words tell me?**
+
+- divisions → current
+
+**2. Which idea, and why?** Total resistance and current are inverse.
+
+**3. My strategy.** Ratio $30:20$ for the total resistance.
+
+📖 **Not clear yet? Read:** [Lesson 11: Measuring with a coil](./00-learn.md#l11)
+
+</details>
+
+<details><summary>✅ <b>Solution</b> (try it first)</summary>
+
+![M11 solution](./assets/cards/m11-solution.webp)
+
+> **Key idea.** Deflection $\propto$ current.
+
+**Step 1.** Total at first: $2950+50=3000\ \Omega$ for $30$ divisions.
+
+**Step 2.** Deflection $\propto$ current $\propto\dfrac1{R_{total}}$: $20$ divisions need $3000\cdot\dfrac{30}{20}=4500\ \Omega$.
+
+**Step 3.** In series: $4500-50=4450\ \Omega$.
 
 **✅ Answer.** $4450\ \Omega$
 
-> [!WARNING]
-> **Trap.** Forgetting the $50\ \Omega$.
+**🔍 Does it make sense?** $4500-50=4450$. ✓
+
+**🩺 Where students slip.** Forgetting the $50\ \Omega$.
 
 </details>
 
@@ -547,19 +1149,41 @@ Related: [Concepts](./01-concepts.md) · [Practice Range](./03-practice.md) · [
 
 ![M12 Hairpin](./assets/cards/m12.webp)
 
-<details><summary>📝 Text version (copy / search)</summary>
+<details><summary>📝 Question as text</summary>
 
-> ❓ **Question.** A long wire is bent to a U: two parallel straight parts joined by a half circle of radius $R$. Find $B$ in the centre of the half circle.
+A long wire is bent to a U: two parallel straight parts joined by a half circle of radius $R$. Find $B$ in the centre of the half circle.
 
-> [!TIP]
-> 🧭 **Think first.** All three parts give the same direction.
+</details>
+
+<details><summary>🧭 <b>Strategy: how to think</b> (open this first, the answer is not inside)</summary>
+
+![M12 how to think](./assets/cards/m12-think.webp)
+
+**1. What do the words tell me?**
+
+- U shape → half loop + two half-endless wires
+
+**2. Which idea, and why?** Each straight part starts beside the centre at the distance $R$.
+
+**3. My strategy.** Three fields, same direction, add.
+
+📖 **Not clear yet? Read:** [Lesson 7: Loops and arcs](./00-learn.md#l7)
+
+</details>
+
+<details><summary>✅ <b>Solution</b> (try it first)</summary>
+
+![M12 solution](./assets/cards/m12-solution.webp)
+
+> **Key idea.** All three parts give the same direction.
 
 **Step 1.** Half circle $\dfrac{\mu_0I}{4R}$, each straight part $\dfrac{\mu_0I}{4\pi R}$.
 
 **✅ Answer.** $\dfrac{\mu_0I}{4R}\left(1+\dfrac2\pi\right)$
 
-> [!WARNING]
-> **Trap.** Taking the straight parts as pointing at the centre.
+**🔍 Does it make sense?** $\dfrac14+\dfrac2{4\pi}=\dfrac14\left(1+\dfrac2\pi\right)$. ✓
+
+**🩺 Where students slip.** Taking the straight parts as pointing at the centre.
 
 </details>
 
@@ -570,19 +1194,45 @@ Related: [Concepts](./01-concepts.md) · [Practice Range](./03-practice.md) · [
 
 ![M13 Curved wire](./assets/cards/m13.webp)
 
-<details><summary>📝 Text version (copy / search)</summary>
+<details><summary>📝 Question as text</summary>
 
-> ❓ **Question.** A half circle of wire (radius $R$, current $I$) lies in a plane at right angles to $B$. Find the force.
+A half circle of wire (radius $R$, current $I$) lies in a plane at right angles to $B$. Find the force.
 
-> [!TIP]
-> 🧭 **Think first.** Straight line from end to end.
+</details>
 
-**Step 1.** $BI\cdot2R$.
+<details><summary>🧭 <b>Strategy: how to think</b> (open this first, the answer is not inside)</summary>
+
+![M13 how to think](./assets/cards/m13-think.webp)
+
+**1. What do the words tell me?**
+
+- curved wire, even field → straight line between the ends
+
+**2. Which idea, and why?** The pieces add as vectors.
+
+**3. My strategy.** End to end: the diameter.
+
+📖 **Not clear yet? Read:** [Lesson 5: A wire full of flying charges](./00-learn.md#l5)
+
+</details>
+
+<details><summary>✅ <b>Solution</b> (try it first)</summary>
+
+![M13 solution](./assets/cards/m13-solution.webp)
+
+> **Key idea.** Straight line from end to end.
+
+**Step 1.** In an even field only the straight line from end to end counts.
+
+**Step 2.** For the half circle this is the diameter $2R$.
+
+**Step 3.** $F=BI\cdot2R=2BIR$.
 
 **✅ Answer.** $2BIR$
 
-> [!WARNING]
-> **Trap.** $BI\pi R$: the pieces have different directions.
+**🔍 Does it make sense?** $2R\lt\pi R$. ✓
+
+**🩺 Where students slip.** $BI\pi R$: the pieces have different directions.
 
 </details>
 
@@ -593,12 +1243,33 @@ Related: [Concepts](./01-concepts.md) · [Practice Range](./03-practice.md) · [
 
 ![M14 Electron in the atom](./assets/cards/m14.webp)
 
-<details><summary>📝 Text version (copy / search)</summary>
+<details><summary>📝 Question as text</summary>
 
-> ❓ **Question.** In the hydrogen atom the electron runs with $2.2\times10^6$ m/s on $r=0.53\times10^{-10}$ m. Find the current and $B$ at the nucleus.
+In the hydrogen atom the electron runs with $2.2\times10^6$ m/s on $r=0.53\times10^{-10}$ m. Find the current and $B$ at the nucleus.
 
-> [!TIP]
-> 🧭 **Think first.** $I=\frac{ev}{2\pi r}$.
+</details>
+
+<details><summary>🧭 <b>Strategy: how to think</b> (open this first, the answer is not inside)</summary>
+
+![M14 how to think](./assets/cards/m14-think.webp)
+
+**1. What do the words tell me?**
+
+- one electron on a circle → a current loop
+
+**2. Which idea, and why?** Charge per time at one point.
+
+**3. My strategy.** $I$, then the centre of a loop.
+
+📖 **Not clear yet? Read:** [Lesson 13: Adding up: spinning charges, holes, sheets](./00-learn.md#l13)
+
+</details>
+
+<details><summary>✅ <b>Solution</b> (try it first)</summary>
+
+![M14 solution](./assets/cards/m14-solution.webp)
+
+> **Key idea.** $I=\frac{ev}{2\pi r}$.
 
 **Step 1.** $I=\dfrac{1.6\times10^{-19}\cdot2.2\times10^6}{2\pi\cdot0.53\times10^{-10}}$.
 
@@ -606,8 +1277,9 @@ Related: [Concepts](./01-concepts.md) · [Practice Range](./03-practice.md) · [
 
 **✅ Answer.** $1.06$ mA; $12.5$ T
 
-> [!WARNING]
-> **Trap.** Using the formula of the straight wire.
+**🔍 Does it make sense?** $\dfrac{4\pi\times10^{-7}\cdot1.06\times10^{-3}}{1.06\times10^{-10}}=12.6$. ✓
+
+**🩺 Where students slip.** Using the formula of the straight wire.
 
 </details>
 
@@ -618,19 +1290,41 @@ Related: [Concepts](./01-concepts.md) · [Practice Range](./03-practice.md) · [
 
 ![M15 Loop beside a wire](./assets/cards/m15.webp)
 
-<details><summary>📝 Text version (copy / search)</summary>
+<details><summary>📝 Question as text</summary>
 
-> ❓ **Question.** A long wire carries $20$ A. A rectangular loop with $15$ A lies in its plane: sides $15$ cm parallel to the wire, at $4$ cm and $14$ cm distance. The near side has the direction of the wire. Find the force on the loop.
+A long wire carries $20$ A. A rectangular loop with $15$ A lies in its plane: sides $15$ cm parallel to the wire, at $4$ cm and $14$ cm distance. The near side has the direction of the wire. Find the force on the loop.
 
-> [!TIP]
-> 🧭 **Think first.** Near side attracted, far side repelled.
+</details>
+
+<details><summary>🧭 <b>Strategy: how to think</b> (open this first, the answer is not inside)</summary>
+
+![M15 how to think](./assets/cards/m15-think.webp)
+
+**1. What do the words tell me?**
+
+- loop beside a wire → uneven field
+
+**2. Which idea, and why?** The near side lies in the stronger field.
+
+**3. My strategy.** Force on both long sides, subtract.
+
+📖 **Not clear yet? Read:** [Lesson 13: Adding up: spinning charges, holes, sheets](./00-learn.md#l13)
+
+</details>
+
+<details><summary>✅ <b>Solution</b> (try it first)</summary>
+
+![M15 solution](./assets/cards/m15-solution.webp)
+
+> **Key idea.** Near side attracted, far side repelled.
 
 **Step 1.** $2\times10^{-7}\cdot20\cdot15\cdot0.15\left(\dfrac1{0.04}-\dfrac1{0.14}\right)$.
 
 **✅ Answer.** $1.6\times10^{-4}$ N towards the wire
 
-> [!WARNING]
-> **Trap.** Saying $0$, as in a uniform field.
+**🔍 Does it make sense?** $25-7.14=17.9$; $9\times10^{-6}\cdot17.9=1.6\times10^{-4}$. ✓
+
+**🩺 Where students slip.** Saying $0$, as in a uniform field.
 
 </details>
 
@@ -644,19 +1338,46 @@ Related: [Concepts](./01-concepts.md) · [Practice Range](./03-practice.md) · [
 
 ![A1 Edge of a field](./assets/cards/a1.webp)
 
-<details><summary>📝 Text version (copy / search)</summary>
+<details><summary>📝 Question as text</summary>
 
-> ❓ **Question.** *(Numerical)* A particle enters at right angles a field region of width $d$, which is half of the radius of its circle. By which angle is it turned, and for how long is it inside (in units of $T$)?
+*(Numerical)* A particle enters at right angles a field region of width $d$, which is half of the radius of its circle. By which angle is it turned, and for how long is it inside (in units of $T$)?
 
-> [!TIP]
-> 🧭 **Think first.** $\sin\theta=\frac dr$.
+</details>
+
+<details><summary>🧭 <b>Strategy: how to think</b> (open this first, the answer is not inside)</summary>
+
+![A1 how to think](./assets/cards/a1-think.webp)
+
+**1. What is happening?** A particle cuts through a strip of field on a part of its circle.
+
+**2. What do the words tell me?**
+
+- width $d$, radius $r$ → right triangle inside the circle
+
+**3. What do I want, and what is my plan?**
+
+- I want: Angle and time.
+- **My strategy:** $\sin\theta$, then the part of a full turn.
+
+**4. Which idea, and why?** The velocity turns by the same angle as the **radius**.
+
+📖 **Not clear yet? Read:** [Lesson 12: Edges and crossed fields](./00-learn.md#l12)
+
+</details>
+
+<details><summary>✅ <b>Solution</b> (try it first)</summary>
+
+![A1 solution](./assets/cards/a1-solution.webp)
+
+> **Key idea.** $\sin\theta=\frac dr$.
 
 **Step 1.** $\sin\theta=\dfrac12$: $30°$, that is $\dfrac1{12}$ of a turn.
 
 **✅ Answer.** $30°$; $\dfrac T{12}$
 
-> [!WARNING]
-> **Trap.** $\tan\theta=\frac dr$.
+**🔍 Does it make sense?** $\dfrac{30}{360}=\dfrac1{12}$. ✓
+
+**🩺 Where students slip.** $\tan\theta=\frac dr$.
 
 </details>
 
@@ -667,12 +1388,38 @@ Related: [Concepts](./01-concepts.md) · [Practice Range](./03-practice.md) · [
 
 ![A2 From rest in crossed fields](./assets/cards/a2.webp)
 
-<details><summary>📝 Text version (copy / search)</summary>
+<details><summary>📝 Question as text</summary>
 
-> ❓ **Question.** *(Numerical)* A charge $q$, mass $m$ starts at rest in $\vec E\perp\vec B$. Find the greatest distance along $\vec E$ and the greatest speed.
+*(Numerical)* A charge $q$, mass $m$ starts at rest in $\vec E\perp\vec B$. Find the greatest distance along $\vec E$ and the greatest speed.
 
-> [!TIP]
-> 🧭 **Think first.** Momentum across and energy.
+</details>
+
+<details><summary>🧭 <b>Strategy: how to think</b> (open this first, the answer is not inside)</summary>
+
+![A2 how to think](./assets/cards/a2-think.webp)
+
+**1. What is happening?** A charge starts from rest, is bent more and more, and turns back.
+
+**2. What do the words tell me?**
+
+- "from rest", crossed fields → only $\vec E$ gives energy
+
+**3. What do I want, and what is my plan?**
+
+- I want: Greatest distance and speed.
+- **My strategy:** Energy equation + momentum across.
+
+**4. Which idea, and why?** Two conserved quantities replace the whole path.
+
+📖 **Not clear yet? Read:** [Lesson 12: Edges and crossed fields](./00-learn.md#l12)
+
+</details>
+
+<details><summary>✅ <b>Solution</b> (try it first)</summary>
+
+![A2 solution](./assets/cards/a2-solution.webp)
+
+> **Key idea.** Momentum across and energy.
 
 **Step 1.** Across: $mv=qBy$ (sum of the magnetic pushes). Energy: $\frac12mv^2=qEy$.
 
@@ -680,8 +1427,9 @@ Related: [Concepts](./01-concepts.md) · [Practice Range](./03-practice.md) · [
 
 **✅ Answer.** $y=\dfrac{2mE}{qB^2}$; $v=\dfrac{2E}B$
 
-> [!WARNING]
-> **Trap.** Setting $qE=qvB$ at the top: there the forces are not equal.
+**🔍 Does it make sense?** $\dfrac12m\dfrac{4E^2}{B^2}=qE\cdot\dfrac{2mE}{qB^2}$. ✓
+
+**🩺 Where students slip.** Setting $qE=qvB$ at the top: there the forces are not equal.
 
 </details>
 
@@ -692,12 +1440,38 @@ Related: [Concepts](./01-concepts.md) · [Practice Range](./03-practice.md) · [
 
 ![A3 Spinning disc](./assets/cards/a3.webp)
 
-<details><summary>📝 Text version (copy / search)</summary>
+<details><summary>📝 Question as text</summary>
 
-> ❓ **Question.** A disc of radius $R$ with charge density $\sigma$ turns with $\omega$. Find $B$ in the centre and the magnetic moment.
+A disc of radius $R$ with charge density $\sigma$ turns with $\omega$. Find $B$ in the centre and the magnetic moment.
 
-> [!TIP]
-> 🧭 **Think first.** Rings: $dI=\sigma\omega r\thinspace dr$.
+</details>
+
+<details><summary>🧭 <b>Strategy: how to think</b> (open this first, the answer is not inside)</summary>
+
+![A3 how to think](./assets/cards/a3-think.webp)
+
+**1. What is happening?** A charged disc turns: many circular currents in one.
+
+**2. What do the words tell me?**
+
+- charge per area → rings
+
+**3. What do I want, and what is my plan?**
+
+- I want: $B$ and $m$.
+- **My strategy:** Current of one ring, its field, its moment, integrate.
+
+**4. Which idea, and why?** **One ring** has one radius.
+
+📖 **Not clear yet? Read:** [Lesson 13: Adding up: spinning charges, holes, sheets](./00-learn.md#l13)
+
+</details>
+
+<details><summary>✅ <b>Solution</b> (try it first)</summary>
+
+![A3 solution](./assets/cards/a3-solution.webp)
+
+> **Key idea.** Rings: $dI=\sigma\omega r\thinspace dr$.
 
 **Step 1.** $B=\int\dfrac{\mu_0dI}{2r}=\dfrac{\mu_0\sigma\omega}2\int_0^Rdr$.
 
@@ -705,8 +1479,9 @@ Related: [Concepts](./01-concepts.md) · [Practice Range](./03-practice.md) · [
 
 **✅ Answer.** $\dfrac12\mu_0\sigma\omega R$; $\dfrac14\pi\sigma\omega R^4$
 
-> [!WARNING]
-> **Trap.** Taking the disc as one ring with radius $R$.
+**🔍 Does it make sense?** Ring with all the charge at $R$: $m=\dfrac12\pi\sigma\omega R^4$, twice as much. ✓
+
+**🩺 Where students slip.** Taking the disc as one ring with radius $R$.
 
 </details>
 
@@ -717,12 +1492,38 @@ Related: [Concepts](./01-concepts.md) · [Practice Range](./03-practice.md) · [
 
 ![A4 Cavity](./assets/cards/a4.webp)
 
-<details><summary>📝 Text version (copy / search)</summary>
+<details><summary>📝 Question as text</summary>
 
-> ❓ **Question.** A thick wire with current density $J$ has a round cavity along its length. The axes are $a$ apart. Find $B$ in the cavity.
+A thick wire with current density $J$ has a round cavity along its length. The axes are $a$ apart. Find $B$ in the cavity.
 
-> [!TIP]
-> 🧭 **Think first.** Full wire minus a wire with $-J$.
+</details>
+
+<details><summary>🧭 <b>Strategy: how to think</b> (open this first, the answer is not inside)</summary>
+
+![A4 how to think](./assets/cards/a4-think.webp)
+
+**1. What is happening?** A wire has a tunnel. Inside it the field is even.
+
+**2. What do the words tell me?**
+
+- "cavity" → full wire + wire with $-J$
+
+**3. What do I want, and what is my plan?**
+
+- I want: $B$ in the cavity.
+- **My strategy:** Two inside fields as vectors, subtract.
+
+**4. Which idea, and why?** $\vec r_1-\vec r_2$ is always $\vec a$.
+
+📖 **Not clear yet? Read:** [Lesson 13: Adding up: spinning charges, holes, sheets](./00-learn.md#l13)
+
+</details>
+
+<details><summary>✅ <b>Solution</b> (try it first)</summary>
+
+![A4 solution](./assets/cards/a4-solution.webp)
+
+> **Key idea.** Full wire minus a wire with $-J$.
 
 **Step 1.** Inside a wire: $\vec B=\frac12\mu_0\vec J\times\vec r$.
 
@@ -730,8 +1531,9 @@ Related: [Concepts](./01-concepts.md) · [Practice Range](./03-practice.md) · [
 
 **✅ Answer.** $\dfrac12\mu_0Ja$, the same everywhere in the cavity
 
-> [!WARNING]
-> **Trap.** Saying $0$, as in a pipe.
+**🔍 Does it make sense?** $a=0$: field zero, like a pipe. ✓
+
+**🩺 Where students slip.** Saying $0$, as in a pipe.
 
 </details>
 
@@ -742,19 +1544,46 @@ Related: [Concepts](./01-concepts.md) · [Practice Range](./03-practice.md) · [
 
 ![A5 Two sheets](./assets/cards/a5.webp)
 
-<details><summary>📝 Text version (copy / search)</summary>
+<details><summary>📝 Question as text</summary>
 
-> ❓ **Question.** *(One or more correct)* Two large parallel sheets carry opposite surface currents $K$ (per width). (A) Between them $B=\mu_0K$ (B) outside $B=0$ (C) each sheet alone gives $\frac12\mu_0K$ (D) the sheets attract each other.
+*(One or more correct)* Two large parallel sheets carry opposite surface currents $K$ (per width). (A) Between them $B=\mu_0K$ (B) outside $B=0$ (C) each sheet alone gives $\frac12\mu_0K$ (D) the sheets attract each other.
 
-> [!TIP]
-> 🧭 **Think first.** Ampère for one sheet: $2Bl=\mu_0Kl$.
+</details>
+
+<details><summary>🧭 <b>Strategy: how to think</b> (open this first, the answer is not inside)</summary>
+
+![A5 how to think](./assets/cards/a5-think.webp)
+
+**1. What is happening?** Two large currents flow on sheets in opposite directions.
+
+**2. What do the words tell me?**
+
+- "large sheet" → Ampère with a rectangle
+
+**3. What do I want, and what is my plan?**
+
+- I want: True or false.
+- **My strategy:** One sheet, then add between and outside.
+
+**4. Which idea, and why?** The field of a sheet does not depend on the distance.
+
+📖 **Not clear yet? Read:** [Lesson 13: Adding up: spinning charges, holes, sheets](./00-learn.md#l13)
+
+</details>
+
+<details><summary>✅ <b>Solution</b> (try it first)</summary>
+
+![A5 solution](./assets/cards/a5-solution.webp)
+
+> **Key idea.** Ampère for one sheet: $2Bl=\mu_0Kl$.
 
 **Step 1.** Between: add, outside: cancel. Opposite currents repel.
 
 **✅ Answer.** **A, B, C**
 
-> [!WARNING]
-> **Trap.** D: rule for equal directions.
+**🔍 Does it make sense?** Like a solenoid cut flat: $\mu_0K$ inside, $0$ outside. ✓
+
+**🩺 Where students slip.** D: rule for equal directions.
 
 </details>
 
@@ -765,19 +1594,52 @@ Related: [Concepts](./01-concepts.md) · [Practice Range](./03-practice.md) · [
 
 ![A6 Twice as fast](./assets/cards/a6.webp)
 
-<details><summary>📝 Text version (copy / search)</summary>
+<details><summary>📝 Question as text</summary>
 
-> ❓ **Question.** *(Numerical)* A particle ($q,m$) has $v_0$ at right angles to parallel fields $\vec E\parallel\vec B$. When has its speed doubled?
+*(Numerical)* A particle ($q,m$) has $v_0$ at right angles to parallel fields $\vec E\parallel\vec B$. When has its speed doubled?
 
-> [!TIP]
-> 🧭 **Think first.** $v_0$ only turns, the part along $\vec E$ grows.
+</details>
 
-**Step 1.** $v^2=v_0^2+\left(\dfrac{qE}mt\right)^2=4v_0^2$.
+<details><summary>🧭 <b>Strategy: how to think</b> (open this first, the answer is not inside)</summary>
+
+![A6 how to think](./assets/cards/a6-think.webp)
+
+**1. What is happening?** A particle circles and is pushed along at the same time.
+
+**2. What do the words tell me?**
+
+- $\vec E\parallel\vec B$ → two independent motions
+
+**3. What do I want, and what is my plan?**
+
+- I want: The time.
+- **My strategy:** Pythagoras for the speeds.
+
+**4. Which idea, and why?** $B$ keeps $v_0$ in size; $E$ makes a new part at right angles to it.
+
+📖 **Not clear yet? Read:** [Lesson 12: Edges and crossed fields](./00-learn.md#l12)
+
+</details>
+
+<details><summary>✅ <b>Solution</b> (try it first)</summary>
+
+![A6 solution](./assets/cards/a6-solution.webp)
+
+> **Key idea.** $v_0$ only turns, the part along $\vec E$ grows.
+
+**Step 1.** $\vec B$ only turns $v_0$: this part keeps its size.
+
+**Step 2.** Along $\vec E$: $v_\parallel=\dfrac{qE}mt$.
+
+**Step 3.** $v^2=v_0^2+v_\parallel^2=4v_0^2$: $v_\parallel=\sqrt3\thinspace v_0$.
+
+**Step 4.** $t=\dfrac{\sqrt3\thinspace mv_0}{qE}$.
 
 **✅ Answer.** $\dfrac{\sqrt3\thinspace mv_0}{qE}$
 
-> [!WARNING]
-> **Trap.** $v=v_0+at$.
+**🔍 Does it make sense?** $4-1=3$. ✓
+
+**🩺 Where students slip.** $v=v_0+at$.
 
 </details>
 
@@ -788,19 +1650,46 @@ Related: [Concepts](./01-concepts.md) · [Practice Range](./03-practice.md) · [
 
 ![A7 Triangle](./assets/cards/a7.webp)
 
-<details><summary>📝 Text version (copy / search)</summary>
+<details><summary>📝 Question as text</summary>
 
-> ❓ **Question.** Find $B$ in the centre of an equilateral triangle of wire with side $a$ and current $I$.
+Find $B$ in the centre of an equilateral triangle of wire with side $a$ and current $I$.
 
-> [!TIP]
-> 🧭 **Think first.** Distance to a side $\frac a{2\sqrt3}$, angles $60°$.
+</details>
+
+<details><summary>🧭 <b>Strategy: how to think</b> (open this first, the answer is not inside)</summary>
+
+![A7 how to think](./assets/cards/a7-think.webp)
+
+**1. What is happening?** Three wires around a point.
+
+**2. What do the words tell me?**
+
+- equilateral → three equal sides
+
+**3. What do I want, and what is my plan?**
+
+- I want: $B$ in the centre.
+- **My strategy:** Distance, angles to the corners, one side times $3$.
+
+**4. Which idea, and why?** From the centre a corner is seen at $60°$ from the perpendicular.
+
+📖 **Not clear yet? Read:** [Lesson 6: A current makes a field](./00-learn.md#l6)
+
+</details>
+
+<details><summary>✅ <b>Solution</b> (try it first)</summary>
+
+![A7 solution](./assets/cards/a7-solution.webp)
+
+> **Key idea.** Distance to a side $\frac a{2\sqrt3}$, angles $60°$.
 
 **Step 1.** $3\cdot\dfrac{\mu_0I\cdot2\sqrt3}{4\pi a}\cdot2\sin60°$.
 
 **✅ Answer.** $\dfrac{9\mu_0I}{2\pi a}$
 
-> [!WARNING]
-> **Trap.** Angles $30°$.
+**🔍 Does it make sense?** $3\cdot2\sqrt3\cdot\sqrt3=18$; $\dfrac{18}4=\dfrac92$. ✓
+
+**🩺 Where students slip.** Angles $30°$.
 
 </details>
 
@@ -811,19 +1700,50 @@ Related: [Concepts](./01-concepts.md) · [Practice Range](./03-practice.md) · [
 
 ![A8 Swinging frame](./assets/cards/a8.webp)
 
-<details><summary>📝 Text version (copy / search)</summary>
+<details><summary>📝 Question as text</summary>
 
-> ❓ **Question.** A square frame (side $a$, mass $m$, current $I$) can turn freely about its horizontal upper side. A vertical field $B$ acts. Find the angle with the vertical.
+A square frame (side $a$, mass $m$, current $I$) can turn freely about its horizontal upper side. A vertical field $B$ acts. Find the angle with the vertical.
 
-> [!TIP]
-> 🧭 **Think first.** Torque of the field $=$ torque of the weight.
+</details>
 
-**Step 1.** $Ia^2B\cos\theta=mg\dfrac a2\sin\theta$.
+<details><summary>🧭 <b>Strategy: how to think</b> (open this first, the answer is not inside)</summary>
+
+![A8 how to think](./assets/cards/a8-think.webp)
+
+**1. What is happening?** A frame hangs like a door from its top side and is pushed out.
+
+**2. What do the words tell me?**
+
+- "angle" at rest → torques balance
+
+**3. What do I want, and what is my plan?**
+
+- I want: $\tan\theta$.
+- **My strategy:** Torque of the field, torque of the weight about the upper side.
+
+**4. Which idea, and why?** The unknown force at the axis has no torque there.
+
+📖 **Not clear yet? Read:** [Lesson 10: A loop wants to turn](./00-learn.md#l10)
+
+</details>
+
+<details><summary>✅ <b>Solution</b> (try it first)</summary>
+
+![A8 solution](./assets/cards/a8-solution.webp)
+
+> **Key idea.** Torque of the field $=$ torque of the weight.
+
+**Step 1.** Moment $Ia^2$. Its normal makes $90°-\theta$ with the vertical field: torque $Ia^2B\cos\theta$.
+
+**Step 2.** Weight acts in the middle: arm $\dfrac a2\sin\theta$.
+
+**Step 3.** $Ia^2B\cos\theta=mg\dfrac a2\sin\theta$: $\tan\theta=\dfrac{2IaB}{mg}$.
 
 **✅ Answer.** $\tan\theta=\dfrac{2IaB}{mg}$
 
-> [!WARNING]
-> **Trap.** $\sin\theta$ in the magnetic torque: the normal is not the plane.
+**🔍 Does it make sense?** $B=0$: $\theta=0$. ✓
+
+**🩺 Where students slip.** $\sin\theta$ in the magnetic torque: the normal is not the plane.
 
 </details>
 
@@ -834,19 +1754,46 @@ Related: [Concepts](./01-concepts.md) · [Practice Range](./03-practice.md) · [
 
 ![A9 Constant velocity](./assets/cards/a9.webp)
 
-<details><summary>📝 Text version (copy / search)</summary>
+<details><summary>📝 Question as text</summary>
 
-> ❓ **Question.** *(One or more correct)* A charge crosses a region with constant velocity (no gravity). Possible is (A) $E=0,\ B=0$ (B) $E=0,\ B\ne0$ (C) $E\ne0,\ B=0$ (D) $E\ne0,\ B\ne0$.
+*(One or more correct)* A charge crosses a region with constant velocity (no gravity). Possible is (A) $E=0,\ B=0$ (B) $E=0,\ B\ne0$ (C) $E\ne0,\ B=0$ (D) $E\ne0,\ B\ne0$.
 
-> [!TIP]
-> 🧭 **Think first.** Total force zero.
+</details>
+
+<details><summary>🧭 <b>Strategy: how to think</b> (open this first, the answer is not inside)</summary>
+
+![A9 how to think](./assets/cards/a9-think.webp)
+
+**1. What is happening?** A charge flies on undisturbed. What does this say about the fields?
+
+**2. What do the words tell me?**
+
+- "constant velocity" → total force zero
+
+**3. What do I want, and what is my plan?**
+
+- I want: Which cases are possible.
+- **My strategy:** Test each case for one example.
+
+**4. Which idea, and why?** Two forces may cancel, one force may be zero.
+
+📖 **Not clear yet? Read:** [Lesson 1: The sideways push](./00-learn.md#l1)
+
+</details>
+
+<details><summary>✅ <b>Solution</b> (try it first)</summary>
+
+![A9 solution](./assets/cards/a9-solution.webp)
+
+> **Key idea.** Total force zero.
 
 **Step 1.** B: $\vec v\parallel\vec B$. D: $\vec E=-\vec v\times\vec B$. C: $q\vec E$ remains.
 
 **✅ Answer.** **A, B, D**
 
-> [!WARNING]
-> **Trap.** Forgetting $\vec v\parallel\vec B$.
+**🔍 Does it make sense?** D is the velocity selector. ✓
+
+**🩺 Where students slip.** Forgetting $\vec v\parallel\vec B$.
 
 </details>
 
@@ -857,19 +1804,50 @@ Related: [Concepts](./01-concepts.md) · [Practice Range](./03-practice.md) · [
 
 ![A10 Two arcs](./assets/cards/a10.webp)
 
-<details><summary>📝 Text version (copy / search)</summary>
+<details><summary>📝 Question as text</summary>
 
-> ❓ **Question.** A loop consists of two arcs of $60°$ with radii $a\lt b$ about the same centre and two radial pieces. Find $B$ in the centre.
+A loop consists of two arcs of $60°$ with radii $a\lt b$ about the same centre and two radial pieces. Find $B$ in the centre.
 
-> [!TIP]
-> 🧭 **Think first.** Radial pieces: $0$. The arcs have opposite directions.
+</details>
 
-**Step 1.** $\dfrac16\cdot\dfrac{\mu_0I}2\left(\dfrac1a-\dfrac1b\right)$.
+<details><summary>🧭 <b>Strategy: how to think</b> (open this first, the answer is not inside)</summary>
+
+![A10 how to think](./assets/cards/a10-think.webp)
+
+**1. What is happening?** A current runs out on one arc and back on another.
+
+**2. What do the words tell me?**
+
+- same centre → radial pieces give nothing
+
+**3. What do I want, and what is my plan?**
+
+- I want: $B$ in the centre.
+- **My strategy:** One sixth of a loop each, subtract.
+
+**4. Which idea, and why?** The currents run **opposite** around the centre.
+
+📖 **Not clear yet? Read:** [Lesson 7: Loops and arcs](./00-learn.md#l7)
+
+</details>
+
+<details><summary>✅ <b>Solution</b> (try it first)</summary>
+
+![A10 solution](./assets/cards/a10-solution.webp)
+
+> **Key idea.** Radial pieces: $0$. The arcs have opposite directions.
+
+**Step 1.** Radial pieces point at the centre: no field.
+
+**Step 2.** An arc of $60°$ is $\dfrac16$ of a loop: $\dfrac16\cdot\dfrac{\mu_0I}{2a}$ and $\dfrac16\cdot\dfrac{\mu_0I}{2b}$.
+
+**Step 3.** The current runs on them in opposite senses: subtract: $\dfrac{\mu_0I}{12}\left(\dfrac1a-\dfrac1b\right)$.
 
 **✅ Answer.** $\dfrac{\mu_0I}{12}\left(\dfrac1a-\dfrac1b\right)$
 
-> [!WARNING]
-> **Trap.** Adding the arcs.
+**🔍 Does it make sense?** $b=a$: $0$. ✓
+
+**🩺 Where students slip.** Adding the arcs.
 
 </details>
 
@@ -880,19 +1858,41 @@ Related: [Concepts](./01-concepts.md) · [Practice Range](./03-practice.md) · [
 
 ![A11 Spinning ball](./assets/cards/a11.webp)
 
-<details><summary>📝 Text version (copy / search)</summary>
+<details><summary>📝 Question as text</summary>
 
-> ❓ **Question.** A ball (mass $M$, radius $R$) with charge $q$ spread evenly in its volume turns with $\omega$. Find $m$.
+A ball (mass $M$, radius $R$) with charge $q$ spread evenly in its volume turns with $\omega$. Find $m$.
 
-> [!TIP]
-> 🧭 **Think first.** $\frac mL=\frac q{2M}$.
+</details>
 
-**Step 1.** $L=\frac25MR^2\omega$.
+<details><summary>🧭 <b>One hint</b> (build the strategy yourself)</summary>
+
+![A11 hint](./assets/cards/a11-think.webp)
+
+Mass and charge are spread in the same way. Which ratio is then the same for every small piece?
+
+📖 **Not clear yet? Read:** [Lesson 13: Adding up: spinning charges, holes, sheets](./00-learn.md#l13)
+
+</details>
+
+<details><summary>✅ <b>Solution</b> (try it first)</summary>
+
+![A11 solution](./assets/cards/a11-solution.webp)
+
+> **Compare with your strategy.** $m=\dfrac q{2M}L$ with $L$ of a ball.
+
+> **Key idea.** $\frac mL=\frac q{2M}$.
+
+**Step 1.** Charge and mass are spread in the same way: for every small piece $\dfrac{dm}{dL}=\dfrac q{2M}$.
+
+**Step 2.** $L=\dfrac25MR^2\omega$.
+
+**Step 3.** $m=\dfrac q{2M}\cdot\dfrac25MR^2\omega=\dfrac15q\omega R^2$.
 
 **✅ Answer.** $\dfrac15q\omega R^2$
 
-> [!WARNING]
-> **Trap.** Using the ratio when the charge sits only on the surface.
+**🔍 Does it make sense?** $\dfrac12\cdot\dfrac25=\dfrac15$. ✓
+
+**🩺 Where students slip.** Using the ratio when the charge sits only on the surface.
 
 </details>
 
@@ -903,19 +1903,41 @@ Related: [Concepts](./01-concepts.md) · [Practice Range](./03-practice.md) · [
 
 ![A12 Short solenoid](./assets/cards/a12.webp)
 
-<details><summary>📝 Text version (copy / search)</summary>
+<details><summary>📝 Question as text</summary>
 
-> ❓ **Question.** *(Numerical)* A solenoid has the length $2\sqrt3R$ ($R$ its radius). Which part of $\mu_0nI$ has the field in the middle?
+*(Numerical)* A solenoid has the length $2\sqrt3R$ ($R$ its radius). Which part of $\mu_0nI$ has the field in the middle?
 
-> [!TIP]
-> 🧭 **Think first.** $\frac12(\cos\theta_1+\cos\theta_2)$.
+</details>
 
-**Step 1.** $\tan\theta=\dfrac R{\sqrt3R}$: $30°$.
+<details><summary>🧭 <b>One hint</b> (build the strategy yourself)</summary>
+
+![A12 hint](./assets/cards/a12-think.webp)
+
+Under which angle does one see the edge of the end from the middle?
+
+📖 **Not clear yet? Read:** [Lesson 8: Ampère: walk around the current](./00-learn.md#l8)
+
+</details>
+
+<details><summary>✅ <b>Solution</b> (try it first)</summary>
+
+![A12 solution](./assets/cards/a12-solution.webp)
+
+> **Compare with your strategy.** Angle, then the formula of the finite solenoid.
+
+> **Key idea.** $\frac12(\cos\theta_1+\cos\theta_2)$.
+
+**Step 1.** From the middle to each end: $\sqrt3R$.
+
+**Step 2.** $\tan\theta=\dfrac R{\sqrt3R}$: $\theta=30°$ at both ends.
+
+**Step 3.** $B=\mu_0nI\cdot\dfrac12(\cos30°+\cos30°)=0.87\thinspace \mu_0nI$.
 
 **✅ Answer.** $0.87$
 
-> [!WARNING]
-> **Trap.** Taking it as infinitely long.
+**🔍 Does it make sense?** $\cos30°=0.866$. ✓
+
+**🩺 Where students slip.** Taking it as infinitely long.
 
 </details>
 
@@ -926,19 +1948,37 @@ Related: [Concepts](./01-concepts.md) · [Practice Range](./03-practice.md) · [
 
 ![A13 Electrons kept away](./assets/cards/a13.webp)
 
-<details><summary>📝 Text version (copy / search)</summary>
+<details><summary>📝 Question as text</summary>
 
-> ❓ **Question.** *(Numerical)* Electrons leave a plate at right angles with the energy of $500$ eV. A second plate stands parallel at $2.0$ cm. Which field parallel to the plates just keeps them away?
+*(Numerical)* Electrons leave a plate at right angles with the energy of $500$ eV. A second plate stands parallel at $2.0$ cm. Which field parallel to the plates just keeps them away?
 
-> [!TIP]
-> 🧭 **Think first.** $r=d$.
+</details>
+
+<details><summary>🧭 <b>One hint</b> (build the strategy yourself)</summary>
+
+![A13 hint](./assets/cards/a13-think.webp)
+
+Which point of the circle is farthest from the first plate?
+
+📖 **Not clear yet? Read:** [Lesson 12: Edges and crossed fields](./00-learn.md#l12)
+
+</details>
+
+<details><summary>✅ <b>Solution</b> (try it first)</summary>
+
+![A13 solution](./assets/cards/a13-solution.webp)
+
+> **Compare with your strategy.** Speed from the energy, $r=d$, then $B$.
+
+> **Key idea.** $r=d$.
 
 **Step 1.** $v=\sqrt{\dfrac{2eV}m}=1.33\times10^7$ m/s; $B=\dfrac{mv}{ed}$.
 
 **✅ Answer.** $3.8\times10^{-3}$ T
 
-> [!WARNING]
-> **Trap.** $2r=d$.
+**🔍 Does it make sense?** $\dfrac{9.1\times10^{-31}\cdot1.33\times10^7}{1.6\times10^{-19}\cdot0.02}=3.8\times10^{-3}$. ✓
+
+**🩺 Where students slip.** $2r=d$.
 
 </details>
 
@@ -949,19 +1989,41 @@ Related: [Concepts](./01-concepts.md) · [Practice Range](./03-practice.md) · [
 
 ![A14 Rod across the field](./assets/cards/a14.webp)
 
-<details><summary>📝 Text version (copy / search)</summary>
+<details><summary>📝 Question as text</summary>
 
-> ❓ **Question.** A long wire carries $I_1$. A rod with $I_2$ lies in its plane at right angles to it, from distance $a$ to $2a$. Find the force on the rod.
+A long wire carries $I_1$. A rod with $I_2$ lies in its plane at right angles to it, from distance $a$ to $2a$. Find the force on the rod.
 
-> [!TIP]
-> 🧭 **Think first.** $B$ changes along the rod: integrate.
+</details>
 
-**Step 1.** $\int_a^{2a}I_2\dfrac{\mu_0I_1}{2\pi x}dx$.
+<details><summary>🧭 <b>One hint</b> (build the strategy yourself)</summary>
+
+![A14 hint](./assets/cards/a14-think.webp)
+
+Is the field the same at all points of the rod?
+
+📖 **Not clear yet? Read:** [Lesson 13: Adding up: spinning charges, holes, sheets](./00-learn.md#l13)
+
+</details>
+
+<details><summary>✅ <b>Solution</b> (try it first)</summary>
+
+![A14 solution](./assets/cards/a14-solution.webp)
+
+> **Compare with your strategy.** Force on a piece $dx$, integrate from $a$ to $2a$.
+
+> **Key idea.** $B$ changes along the rod: integrate.
+
+**Step 1.** At the distance $x$ the wire makes $B=\dfrac{\mu_0I_1}{2\pi x}$, at right angles to the rod.
+
+**Step 2.** Force on $dx$: $dF=I_2B\thinspace dx$.
+
+**Step 3.** $F=\dfrac{\mu_0I_1I_2}{2\pi}\int_a^{2a}\dfrac{dx}x=\dfrac{\mu_0I_1I_2}{2\pi}\ln2$.
 
 **✅ Answer.** $\dfrac{\mu_0I_1I_2}{2\pi}\ln2$
 
-> [!WARNING]
-> **Trap.** Taking $B$ in the middle.
+**🔍 Does it make sense?** With $B$ in the middle one gets $\dfrac23=0.667$ instead of $\ln2=0.693$. ✓
+
+**🩺 Where students slip.** Taking $B$ in the middle.
 
 </details>
 
@@ -972,19 +2034,37 @@ Related: [Concepts](./01-concepts.md) · [Practice Range](./03-practice.md) · [
 
 ![A15 Field that grows](./assets/cards/a15.webp)
 
-<details><summary>📝 Text version (copy / search)</summary>
+<details><summary>📝 Question as text</summary>
 
-> ❓ **Question.** A square loop (side $a$, current $I$) lies in the $xy$-plane with sides along the axes. $\vec B=B_0x\thinspace \hat k$ ($B_0$ in T/m). Find the total force.
+A square loop (side $a$, current $I$) lies in the $xy$-plane with sides along the axes. $\vec B=B_0x\thinspace \hat k$ ($B_0$ in T/m). Find the total force.
 
-> [!TIP]
-> 🧭 **Think first.** The sides along $x$ cancel.
+</details>
+
+<details><summary>🧭 <b>One hint</b> (build the strategy yourself)</summary>
+
+![A15 hint](./assets/cards/a15-think.webp)
+
+Which two sides of the loop feel different fields?
+
+📖 **Not clear yet? Read:** [Lesson 13: Adding up: spinning charges, holes, sheets](./00-learn.md#l13)
+
+</details>
+
+<details><summary>✅ <b>Solution</b> (try it first)</summary>
+
+![A15 solution](./assets/cards/a15-solution.webp)
+
+> **Compare with your strategy.** Difference of $B$ on these sides × $Ia$.
+
+> **Key idea.** The sides along $x$ cancel.
 
 **Step 1.** Sides along $y$: $IaB_0\left[(x_0+a)-x_0\right]$.
 
 **✅ Answer.** $IB_0a^2$, along $x$, independent of the place
 
-> [!WARNING]
-> **Trap.** Saying $0$.
+**🔍 Does it make sense?** Difference $B_0a$, times $Ia$. ✓
+
+**🩺 Where students slip.** Saying $0$.
 
 </details>
 

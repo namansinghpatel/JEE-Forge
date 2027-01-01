@@ -4,11 +4,13 @@
 > **Prerequisites:** electric field and potential difference (Chapters 1, 2), uniform circular motion, cross product, simple integrals
 > **JEE weightage:** Very high: one or two questions in every JEE Main paper (radius of the path, field of wires and loops, galvanometer). In Advanced: crossed fields, wires of odd shape, rotating charges, equilibrium of loops.
 
-> 🌱 **New to this chapter? Start with [Learn It Step by Step](./00-learn.md).** This page is for revision.
+> 🌱 **New to this chapter? Start with [Learn It Step by Step](./00-learn.md).** This page is the bridge from learning to solving: open **🧭 Use it** in every section.
 
 > 🖨️ **Print it in colour:** [concepts.pdf](./assets/concepts.pdf)
 
 ## 📑 Index
+
+**Stuck on a question? Start here:** [🧭 Which idea do I need?](#which-idea)
 
 1. [Force on a moving charge](#1-force-on-a-moving-charge)
 2. [Which direction?](#2-which-direction)
@@ -43,6 +45,38 @@ Related: [Solved Numericals](./02-solved-numericals.md) · [Practice Range](./03
 
 ---
 
+<a id="which-idea"></a>
+## 🧭 Which idea do I need?
+
+![Which idea do I need?](./assets/cards/which-idea.webp)
+
+<details><summary>📝 Text version (with links)</summary>
+
+| The question says | Think of | Section |
+|---|---|---|
+| a charge flies through $B$ | $\vec F=q\thinspace \vec v\times\vec B$, no work | [1](#1-force-on-a-moving-charge) |
+| "find the direction" | right hand for plus, turn round for minus | [2](#2-which-direction) |
+| $\vec v\perp\vec B$, "radius", "period" | $r=\frac{mv}{qB}$, $T=\frac{2\pi m}{qB}$ | [3](#3-circle) |
+| $\vec v$ at an angle to $\vec B$ | split: circle and straight motion | [4](#4-helix) |
+| "goes straight through", cyclotron | $v=\frac EB$; $f=\frac{qB}{2\pi m}$ | [5](#5-selector-and-cyclotron) |
+| force on a wire, curved wire | $BIL\sin\theta$; straight line from end to end | [6](#6-force-on-a-wire) |
+| short wire, square, triangle | $\frac{\mu_0I}{4\pi d}(\sin\theta_1+\sin\theta_2)$ | [7](#7-biot-savart) |
+| "long wire" | $\frac{\mu_0I}{2\pi r}$, circles around it | [8](#8-straight-wire) |
+| loop, arc, point on the axis | $\frac{\mu_0I}{2R}$, arc: its part of it | [9](#9-loop-and-arc) |
+| thick wire, solenoid, toroid, sheet | Ampère: enclosed current | [10](#10-amp-re-s-law) |
+| two parallel wires | $\frac{\mu_0I_1I_2}{2\pi d}$; same direction: attract | [11](#11-parallel-wires) |
+| coil in a field, "magnetic moment" | $m=NIA$, $\tau=mB\sin\theta$ | [12](#12-torque-on-a-loop) |
+| "make a voltmeter / an ammeter" | resistor in series / shunt in parallel | [13](#13-galvanometer) |
+| region of width $d$, plate at a distance | compare $d$ with $r$ | [14](#14-a-field-with-an-edge) |
+| $\vec E$ and $\vec B$ together | constant speed? energy only from $\vec E$ | [15](#15-electric-and-magnetic-field) |
+| spinning ring, disc, ball with charge | $I=\frac{\text{charge}}T$, rings | [16](#16-rotating-charges) |
+| several wires or arcs, a cavity | add vectors; full minus missing | [17](#17-superposition) |
+| loop beside a wire, $B$ changes with $x$ | force on each side, then the sum | [18](#18-loops-in-a-field-that-is-not) |
+
+</details>
+
+---
+
 <a id="1-force-on-a-moving-charge"></a>
 ## 1. Force on a moving charge
 
@@ -61,6 +95,34 @@ With electric field: $\vec F=q(\vec E+\vec v\times\vec B)$ (**Lorentz force**).
 Unit: $1\ \mathrm T=1\ \mathrm{N\thinspace A^{-1}m^{-1}}=10^4$ gauss. Dimension $[\mathrm{M\thinspace T^{-2}A^{-1}}]$.
 
 </details>
+
+<details><summary>🧭 <b>Use it:</b> when, when not, small example, 30-second question</summary>
+
+![1. How to use it](./assets/cards/c1-use.webp)
+
+**When do I use it?**
+
+- A charge moves in a magnetic field.
+
+**When does it fail?** No force on a charge at rest, or moving **along** $\vec B$.
+
+**Do not mix it up with.** $B$ turns the velocity, it never changes the speed.
+
+**Small example.** $1$ μC, $10^5$ m/s, $0.2$ T, $90°$?
+
+$0.02$ N.
+
+**30-second question.** Work of the magnetic force?
+
+<details><summary>Answer</summary>
+
+Zero.
+
+</details>
+
+</details>
+
+📖 [Lesson 1: The sideways push](./00-learn.md#l1) · ✏️ [B1](./02-solved-numericals.md#b1) [A9](./02-solved-numericals.md#a9) · 🎓 [JM5](./06-iit-jee.md#jm5)
 
 ---
 
@@ -85,6 +147,34 @@ Unit: $1\ \mathrm T=1\ \mathrm{N\thinspace A^{-1}m^{-1}}=10^4$ gauss. Dimension 
 > Fleming's **right** hand belongs to induction, not to the force.
 
 </details>
+
+<details><summary>🧭 <b>Use it:</b> when, when not, small example, 30-second question</summary>
+
+![2. How to use it](./assets/cards/c2-use.webp)
+
+**When do I use it?**
+
+- "Which way", "along which axis".
+
+**When does it fail?** The rule is for **positive** charges and for currents.
+
+**Do not mix it up with.** Electron moving right = current to the left.
+
+**Small example.** $\vec v$ along $x$, $\vec B$ along $y$, proton?
+
+Force along $z$.
+
+**30-second question.** And an electron?
+
+<details><summary>Answer</summary>
+
+Along $-z$.
+
+</details>
+
+</details>
+
+📖 [Lesson 1: The sideways push](./00-learn.md#l1) · ✏️ [B1](./02-solved-numericals.md#b1) [B5](./02-solved-numericals.md#b5) · 🎓 [JM5](./06-iit-jee.md#jm5)
 
 ---
 
@@ -114,6 +204,34 @@ $$\boxed{r=\frac{mv}{qB}=\frac{\sqrt{2mK}}{qB}\qquad T=\frac{2\pi m}{qB}}$$
 
 </details>
 
+<details><summary>🧭 <b>Use it:</b> when, when not, small example, 30-second question</summary>
+
+![3. How to use it](./assets/cards/c3-use.webp)
+
+**When do I use it?**
+
+- The velocity is at right angles to an even field.
+
+**When does it fail?** $T$ does **not** depend on the speed.
+
+**Do not mix it up with.** Equal speed: $r\propto\dfrac mq$. Equal energy: $r\propto\dfrac{\sqrt m}q$.
+
+**Small example.** Speed doubled: $r$ and $T$?
+
+$r$ doubles, $T$ stays.
+
+**30-second question.** $B$ doubled?
+
+<details><summary>Answer</summary>
+
+$r$ and $T$ halve.
+
+</details>
+
+</details>
+
+📖 [Lesson 2: Round and round](./00-learn.md#l2) · ✏️ [B8](./02-solved-numericals.md#b8) [B9](./02-solved-numericals.md#b9) [M1](./02-solved-numericals.md#m1) · 🎓 [JM4](./06-iit-jee.md#jm4) [JM8](./06-iit-jee.md#jm8) [JM9](./06-iit-jee.md#jm9)
+
 ---
 
 <a id="4-helix"></a>
@@ -131,6 +249,34 @@ $\vec v$ at the angle $\theta$ to $\vec B$: $v\sin\theta$ makes the circle, $v\c
 $$\boxed{r=\frac{mv\sin\theta}{qB}\qquad\text{pitch }p=v\cos\theta\cdot\frac{2\pi m}{qB}}$$
 
 </details>
+
+<details><summary>🧭 <b>Use it:</b> when, when not, small example, 30-second question</summary>
+
+![4. How to use it](./assets/cards/c4-use.webp)
+
+**When do I use it?**
+
+- The angle is neither $0°$ nor $90°$.
+
+**When does it fail?** Do not use the whole $v$ for the radius.
+
+**Do not mix it up with.** $v\sin\theta$: circle. $v\cos\theta$: way along the field.
+
+**Small example.** $60°$ instead of $30°$: pitch?
+
+Smaller: $\cos60°\lt\cos30°$.
+
+**30-second question.** Pitch is?
+
+<details><summary>Answer</summary>
+
+$v\cos\theta\cdot T$.
+
+</details>
+
+</details>
+
+📖 [Lesson 3: A screw through space](./00-learn.md#l3) · ✏️ [M2](./02-solved-numericals.md#m2) · 🎓 [JA8](./06-iit-jee.md#ja8) [JA10](./06-iit-jee.md#ja10)
 
 ---
 
@@ -157,6 +303,34 @@ $$K_{max}=\frac{q^2B^2R^2}{2m}$$
 
 </details>
 
+<details><summary>🧭 <b>Use it:</b> when, when not, small example, 30-second question</summary>
+
+![5. How to use it](./assets/cards/c5-use.webp)
+
+**When do I use it?**
+
+- Crossed fields, or a particle that is speeded up again and again.
+
+**When does it fail?** The selector does not ask for charge or mass.
+
+**Do not mix it up with.** Cyclotron: $B$ and the size decide the final energy, not the voltage.
+
+**Small example.** $E=10^5$ V/m, $B=0.5$ T?
+
+$v=2\times10^5$ m/s.
+
+**30-second question.** Too slow a proton in the selector: which force wins?
+
+<details><summary>Answer</summary>
+
+The electric one.
+
+</details>
+
+</details>
+
+📖 [Lesson 4: Sorting and speeding up](./00-learn.md#l4) · ✏️ [B12](./02-solved-numericals.md#b12) [M3](./02-solved-numericals.md#m3) · 🎓 [JM9](./06-iit-jee.md#jm9) [JA1](./06-iit-jee.md#ja1) [JA4](./06-iit-jee.md#ja4)
+
 ---
 
 <a id="6-force-on-a-wire"></a>
@@ -171,6 +345,34 @@ $$\boxed{\vec F=I\thinspace \vec L\times\vec B,\qquad F=BIL\sin\theta}$$
 $\vec L$ along the current. Bent wire in a **uniform** field: take $\vec L$ straight from the beginning to the end. Closed loop: total force $0$.
 
 </details>
+
+<details><summary>🧭 <b>Use it:</b> when, when not, small example, 30-second question</summary>
+
+![6. How to use it](./assets/cards/c6-use.webp)
+
+**When do I use it?**
+
+- A wire with current lies in a field.
+
+**When does it fail?** $L$ and $\vec B$ parallel: no force.
+
+**Do not mix it up with.** Closed loop in an **even** field: total force zero.
+
+**Small example.** $2$ A, $0.5$ m, $0.3$ T, $90°$?
+
+$0.3$ N.
+
+**30-second question.** Curved wire between two points $0.4$ m apart: which length counts?
+
+<details><summary>Answer</summary>
+
+$0.4$ m.
+
+</details>
+
+</details>
+
+📖 [Lesson 5: A wire full of flying charges](./00-learn.md#l5) · ✏️ [B2](./02-solved-numericals.md#b2) [M4](./02-solved-numericals.md#m4) [M13](./02-solved-numericals.md#m13) [A8](./02-solved-numericals.md#a8) · 🎓 [JA7](./06-iit-jee.md#ja7)
 
 ---
 
@@ -195,6 +397,34 @@ $$\boxed{d\vec B=\frac{\mu_0}{4\pi}\thinspace \frac{I\thinspace d\vec l\times\ha
 
 </details>
 
+<details><summary>🧭 <b>Use it:</b> when, when not, small example, 30-second question</summary>
+
+![7. How to use it](./assets/cards/c7-use.webp)
+
+**When do I use it?**
+
+- Wires of finite length.
+
+**When does it fail?** The formula of the endless wire gives too much.
+
+**Do not mix it up with.** Angles are measured from the **perpendicular** to the ends.
+
+**Small example.** Endless wire: both angles?
+
+$90°$: $\dfrac{\mu_0I}{2\pi d}$.
+
+**30-second question.** Point on the line of the wire itself?
+
+<details><summary>Answer</summary>
+
+$B=0$.
+
+</details>
+
+</details>
+
+📖 [Lesson 6: A current makes a field](./00-learn.md#l6), [Lesson 7: Loops and arcs](./00-learn.md#l7) · ✏️ [M6](./02-solved-numericals.md#m6) [A7](./02-solved-numericals.md#a7) · 🎓 [JM1](./06-iit-jee.md#jm1) [JM7](./06-iit-jee.md#jm7) [JA2](./06-iit-jee.md#ja2)
+
 ---
 
 <a id="8-straight-wire"></a>
@@ -216,6 +446,34 @@ $\alpha,\beta$: angles from the perpendicular to the two ends. From one end to i
 
 </details>
 
+<details><summary>🧭 <b>Use it:</b> when, when not, small example, 30-second question</summary>
+
+![8. How to use it](./assets/cards/c8-use.webp)
+
+**When do I use it?**
+
+- One long straight wire.
+
+**When does it fail?** $\dfrac1r$, not $\dfrac1{r^2}$.
+
+**Do not mix it up with.** Field lines are circles, not rays.
+
+**Small example.** $10$ A, $10$ cm?
+
+$2\times10^{-5}$ T.
+
+**30-second question.** Twice the distance?
+
+<details><summary>Answer</summary>
+
+Half the field.
+
+</details>
+
+</details>
+
+📖 [Lesson 6: A current makes a field](./00-learn.md#l6) · ✏️ [B3](./02-solved-numericals.md#b3) [B5](./02-solved-numericals.md#b5) · 🎓 [JM1](./06-iit-jee.md#jm1) [JM7](./06-iit-jee.md#jm7) [JA2](./06-iit-jee.md#ja2)
+
 ---
 
 <a id="9-loop-and-arc"></a>
@@ -235,6 +493,34 @@ $\alpha,\beta$: angles from the perpendicular to the two ends. From one end to i
 **Direction:** fingers of the right hand with the current, thumb: $\vec B$ and $\vec m$.
 
 </details>
+
+<details><summary>🧭 <b>Use it:</b> when, when not, small example, 30-second question</summary>
+
+![9. How to use it](./assets/cards/c9-use.webp)
+
+**When do I use it?**
+
+- Circles and parts of circles.
+
+**When does it fail?** No $\pi$ in the centre of a loop: $\dfrac{\mu_0I}{2R}$.
+
+**Do not mix it up with.** Loop: $2R$ below. Long wire: $2\pi r$ below.
+
+**Small example.** Arc of $90°$?
+
+$\dfrac14\cdot\dfrac{\mu_0I}{2R}$.
+
+**30-second question.** $N$ turns?
+
+<details><summary>Answer</summary>
+
+Times $N$.
+
+</details>
+
+</details>
+
+📖 [Lesson 7: Loops and arcs](./00-learn.md#l7) · ✏️ [B4](./02-solved-numericals.md#b4) [M5](./02-solved-numericals.md#m5) [M7](./02-solved-numericals.md#m7) [M14](./02-solved-numericals.md#m14) [A10](./02-solved-numericals.md#a10) · 🎓 [JM2](./06-iit-jee.md#jm2) [JA3](./06-iit-jee.md#ja3) [JA8](./06-iit-jee.md#ja8)
 
 ---
 
@@ -257,6 +543,34 @@ $$\boxed{\oint\vec B\cdot d\vec l=\mu_0I_{enclosed}}$$
 
 </details>
 
+<details><summary>🧭 <b>Use it:</b> when, when not, small example, 30-second question</summary>
+
+![10. How to use it](./assets/cards/c10-use.webp)
+
+**When do I use it?**
+
+- High symmetry: thick wire, solenoid, toroid.
+
+**When does it fail?** Currents outside the path do not count in $\oint B\thinspace dl$, but they still make a field.
+
+**Do not mix it up with.** Inside an even thick wire $B\propto r$, outside $\dfrac1r$.
+
+**Small example.** Solenoid $1000$ turns per m, $1$ A?
+
+$4\pi\times10^{-4}$ T.
+
+**30-second question.** In a pipe, in the hollow part?
+
+<details><summary>Answer</summary>
+
+$B=0$.
+
+</details>
+
+</details>
+
+📖 [Lesson 8: Ampère: walk around the current](./00-learn.md#l8) · ✏️ [B7](./02-solved-numericals.md#b7) [B11](./02-solved-numericals.md#b11) [M8](./02-solved-numericals.md#m8) [A5](./02-solved-numericals.md#a5) [A12](./02-solved-numericals.md#a12) · 🎓 [JM3](./06-iit-jee.md#jm3) [JA2](./06-iit-jee.md#ja2)
+
 ---
 
 <a id="11-parallel-wires"></a>
@@ -274,6 +588,34 @@ $$\boxed{\frac FL=\frac{\mu_0I_1I_2}{2\pi d}}$$
 > $2\times10^{-7}$ N per metre for $1$ A, $1$ A and $1$ m.
 
 </details>
+
+<details><summary>🧭 <b>Use it:</b> when, when not, small example, 30-second question</summary>
+
+![11. How to use it](./assets/cards/c11-use.webp)
+
+**When do I use it?**
+
+- Two parallel currents.
+
+**When does it fail?** Like charges repel, but like **currents attract**.
+
+**Do not mix it up with.** Force per metre is the same on both wires, even if the currents differ.
+
+**Small example.** $1$ A and $1$ A, $1$ m apart?
+
+$2\times10^{-7}$ N/m.
+
+**30-second question.** Opposite currents?
+
+<details><summary>Answer</summary>
+
+Repel.
+
+</details>
+
+</details>
+
+📖 [Lesson 9: Two wires talk to each other](./00-learn.md#l9) · ✏️ [B6](./02-solved-numericals.md#b6) [M15](./02-solved-numericals.md#m15) · 🎓 [JM1](./06-iit-jee.md#jm1) [JA10](./06-iit-jee.md#ja10)
 
 ---
 
@@ -297,6 +639,34 @@ $$\boxed{\vec m=NI\vec A\qquad\vec\tau=\vec m\times\vec B\qquad U=-\vec m\cdot\v
 
 </details>
 
+<details><summary>🧭 <b>Use it:</b> when, when not, small example, 30-second question</summary>
+
+![12. How to use it](./assets/cards/c12-use.webp)
+
+**When do I use it?**
+
+- A coil can turn.
+
+**When does it fail?** $\theta$ is the angle of the **normal**, not of the plane.
+
+**Do not mix it up with.** Plane along $\vec B$: greatest torque. Normal along $\vec B$: none.
+
+**Small example.** $m=2$ A m², $0.1$ T, $90°$?
+
+$0.2$ N m.
+
+**30-second question.** Greatest $m$ for a given wire length?
+
+<details><summary>Answer</summary>
+
+One circular turn.
+
+</details>
+
+</details>
+
+📖 [Lesson 10: A loop wants to turn](./00-learn.md#l10) · ✏️ [B10](./02-solved-numericals.md#b10) [B15](./02-solved-numericals.md#b15) [M10](./02-solved-numericals.md#m10) [A8](./02-solved-numericals.md#a8) · 🎓 [JM10](./06-iit-jee.md#jm10) [JA7](./06-iit-jee.md#ja7)
+
 ---
 
 <a id="13-galvanometer"></a>
@@ -319,6 +689,34 @@ $$\frac\varphi I=\frac{NAB}k,\qquad\frac\varphi V=\frac{NAB}{kG}$$
 
 </details>
 
+<details><summary>🧭 <b>Use it:</b> when, when not, small example, 30-second question</summary>
+
+![13. How to use it](./assets/cards/c13-use.webp)
+
+**When do I use it?**
+
+- A galvanometer gets a new range.
+
+**When does it fail?** Do not forget its own resistance $G$.
+
+**Do not mix it up with.** **Voltmeter:** $R=\dfrac V{I_g}-G$. **Ammeter:** $S=\dfrac{I_gG}{I-I_g}$.
+
+**Small example.** $G=100$ Ω, $1$ mA, up to $1$ V?
+
+$900$ Ω.
+
+**30-second question.** Deflection is proportional to?
+
+<details><summary>Answer</summary>
+
+The current.
+
+</details>
+
+</details>
+
+📖 [Lesson 11: Measuring with a coil](./00-learn.md#l11) · ✏️ [B13](./02-solved-numericals.md#b13) [B14](./02-solved-numericals.md#b14) [M11](./02-solved-numericals.md#m11) · 🎓 [JM6](./06-iit-jee.md#jm6)
+
 ---
 
 <a id="14-a-field-with-an-edge"></a>
@@ -336,6 +734,34 @@ A field of width $d$, particle comes in at right angles:
 - in and out through the **same** straight edge: equal angles with the edge
 
 </details>
+
+<details><summary>🧭 <b>Use it:</b> when, when not, small example, 30-second question</summary>
+
+![14. How to use it](./assets/cards/c14-use.webp)
+
+**When do I use it?**
+
+- The field ends somewhere.
+
+**When does it fail?** The path is an arc: $\sin\theta=\dfrac dr$, not $\tan$.
+
+**Do not mix it up with.** $d\ge r$: the particle turns back.
+
+**Small example.** $d=r$?
+
+It just does not pass.
+
+**30-second question.** Time inside?
+
+<details><summary>Answer</summary>
+
+$\dfrac\theta{2\pi}T$.
+
+</details>
+
+</details>
+
+📖 [Lesson 12: Edges and crossed fields](./00-learn.md#l12) · ✏️ [A1](./02-solved-numericals.md#a1) [A13](./02-solved-numericals.md#a13) · 🎓 [JM8](./06-iit-jee.md#jm8) [JA4](./06-iit-jee.md#ja4) [JA6](./06-iit-jee.md#ja6)
 
 ---
 
@@ -357,6 +783,34 @@ A field of width $d$, particle comes in at right angles:
 > Look from a frame that moves with $\frac EB$: there it is a simple circle.
 
 </details>
+
+<details><summary>🧭 <b>Use it:</b> when, when not, small example, 30-second question</summary>
+
+![15. How to use it](./assets/cards/c15-use.webp)
+
+**When do I use it?**
+
+- Both fields act.
+
+**When does it fail?** $E\ne0$ and $B\ne0$ can still give zero force.
+
+**Do not mix it up with.** $\vec E\parallel\vec B$: stretched helix. $\vec E\perp\vec B$, from rest: bows.
+
+**Small example.** Energy gained along $y$ in $\vec E$?
+
+$qEy$, only from $\vec E$.
+
+**30-second question.** Does $\vec B$ change the energy?
+
+<details><summary>Answer</summary>
+
+No.
+
+</details>
+
+</details>
+
+📖 [Lesson 12: Edges and crossed fields](./00-learn.md#l12) · ✏️ [B12](./02-solved-numericals.md#b12) [A2](./02-solved-numericals.md#a2) [A6](./02-solved-numericals.md#a6) [A9](./02-solved-numericals.md#a9) · 🎓 [JM8](./06-iit-jee.md#jm8) [JA4](./06-iit-jee.md#ja4) [JA6](./06-iit-jee.md#ja6)
 
 ---
 
@@ -380,6 +834,34 @@ if charge and mass are spread in the same way. Disc: $B$ at the centre $=\frac12
 
 </details>
 
+<details><summary>🧭 <b>Use it:</b> when, when not, small example, 30-second question</summary>
+
+![16. How to use it](./assets/cards/c16-use.webp)
+
+**When do I use it?**
+
+- Charge turns with a body.
+
+**When does it fail?** A disc is not one ring: $r$ differs.
+
+**Do not mix it up with.** $\dfrac mL=\dfrac q{2M}$ only if charge and mass are spread alike.
+
+**Small example.** Ring, $Q$, $\omega$: current?
+
+$\dfrac{Q\omega}{2\pi}$.
+
+**30-second question.** $m$ of this ring?
+
+<details><summary>Answer</summary>
+
+$\dfrac12Q\omega R^2$.
+
+</details>
+
+</details>
+
+📖 [Lesson 13: Adding up: spinning charges, holes, sheets](./00-learn.md#l13) · ✏️ [M14](./02-solved-numericals.md#m14) [A3](./02-solved-numericals.md#a3) [A11](./02-solved-numericals.md#a11) · 🎓 [JA9](./06-iit-jee.md#ja9)
+
 ---
 
 <a id="17-superposition"></a>
@@ -396,6 +878,34 @@ if charge and mass are spread in the same way. Disc: $B$ at the centre $=\frac12
 
 </details>
 
+<details><summary>🧭 <b>Use it:</b> when, when not, small example, 30-second question</summary>
+
+![17. How to use it](./assets/cards/c17-use.webp)
+
+**When do I use it?**
+
+- More than one current, or a missing piece.
+
+**When does it fail?** Fields are vectors: check the direction first.
+
+**Do not mix it up with.** Same currents: zero **between**. Opposite: zero outside.
+
+**Small example.** Two equal currents, same direction: middle?
+
+$0$.
+
+**30-second question.** A cavity is what in calculation?
+
+<details><summary>Answer</summary>
+
+A current $-J$ added.
+
+</details>
+
+</details>
+
+📖 [Lesson 7: Loops and arcs](./00-learn.md#l7), [Lesson 13: Adding up: spinning charges, holes, sheets](./00-learn.md#l13) · ✏️ [M9](./02-solved-numericals.md#m9) [M12](./02-solved-numericals.md#m12) [A4](./02-solved-numericals.md#a4) [A10](./02-solved-numericals.md#a10) · 🎓 [JM2](./06-iit-jee.md#jm2) [JA3](./06-iit-jee.md#ja3) [JA8](./06-iit-jee.md#ja8)
+
 ---
 
 <a id="18-loops-in-a-field-that-is-not"></a>
@@ -411,6 +921,34 @@ if charge and mass are spread in the same way. Disc: $B$ at the centre $=\frac12
 - hanging frame: torque of the field = torque of the weight
 
 </details>
+
+<details><summary>🧭 <b>Use it:</b> when, when not, small example, 30-second question</summary>
+
+![18. How to use it](./assets/cards/c18-use.webp)
+
+**When do I use it?**
+
+- $B$ is not the same on all sides of a loop.
+
+**When does it fail?** "No force on a loop" holds only in even fields.
+
+**Do not mix it up with.** The near side wins.
+
+**Small example.** $B$ is $3$ T left and $1$ T right, $I=1$ A, $a=0.1$ m?
+
+$0.2$ N.
+
+**30-second question.** Sides along the change?
+
+<details><summary>Answer</summary>
+
+They cancel.
+
+</details>
+
+</details>
+
+📖 [Lesson 9: Two wires talk to each other](./00-learn.md#l9), [Lesson 13: Adding up: spinning charges, holes, sheets](./00-learn.md#l13) · ✏️ [M15](./02-solved-numericals.md#m15) [A14](./02-solved-numericals.md#a14) [A15](./02-solved-numericals.md#a15) · 🎓 [JM1](./06-iit-jee.md#jm1) [JA10](./06-iit-jee.md#ja10) [JA9](./06-iit-jee.md#ja9)
 
 ---
 

@@ -4,11 +4,13 @@
 > **Prerequisites:** potential and capacitors (Chapter 2), simple integrals
 > **JEE weightage:** Very high: one or two questions in every JEE Main paper (circuits, power, bridges). In Advanced: networks, RC circuits, unusual resistances.
 
-> 🌱 **New to this chapter? Start with [Learn It Step by Step](./00-learn.md).** This page is for revision.
+> 🌱 **New to this chapter? Start with [Learn It Step by Step](./00-learn.md).** This page is the bridge from learning to solving: open **🧭 Use it** in every section.
 
 > 🖨️ **Print it in colour:** [concepts.pdf](./assets/concepts.pdf)
 
 ## 📑 Index
+
+**Stuck on a question? Start here:** [🧭 Which idea do I need?](#which-idea)
 
 1. [Electric current](#1-electric-current)
 2. [Drift of the electrons](#2-drift-of-the-electrons)
@@ -41,6 +43,36 @@ Related: [Solved Numericals](./02-solved-numericals.md) · [Practice Range](./03
 
 ---
 
+<a id="which-idea"></a>
+## 🧭 Which idea do I need?
+
+![Which idea do I need?](./assets/cards/which-idea.webp)
+
+<details><summary>📝 Text version (with links)</summary>
+
+| The question says | Think of | Section |
+|---|---|---|
+| "how many electrons pass", current density | $I=\frac qt$, $J=\frac IA$ | [1](#1-electric-current) |
+| "drift speed" | $I=neAv_d$ | [2](#2-drift-of-the-electrons) |
+| length, area, "stretched" | $R=\frac{\rho L}A$, the volume stays | [3](#3-resistance) |
+| "at ... °C", a bent graph | $R=R_0(1+\alpha\thinspace \Delta T)$ | [4](#4-temperature-and-graphs) |
+| one after another or side by side | $R_1+R_2$; $\frac{R_1R_2}{R_1+R_2}$ | [5](#5-series-and-parallel) |
+| watt, kWh, "brighter" | series: $I^2R$; parallel: $\frac{V^2}R$ | [6](#6-energy-and-power) |
+| "emf", "inner resistance", greatest power | $V=\varepsilon-Ir$; $R=r$ | [7](#7-cells-and-inner-resistance) |
+| several cells | series, parallel, rows: inner resistance = outer one | [8](#8-cells-together) |
+| two sources in one network | point rule and loop rule | [9](#9-kirchhoff-s-rules) |
+| four resistors and a meter in the middle | $\frac PQ=\frac RS$ | [10](#10-bridge) |
+| galvanometer, ammeter, voltmeter | shunt parallel, large resistor in series | [11](#11-meters) |
+| endless ladder, cube, wire circle | symmetry, "the rest looks the same" | [12](#12-network-tricks) |
+| many branches at one point, one resistor is asked | potential method; open voltage and inner resistance | [13](#13-potential-method-and-replace) |
+| cone, space between two balls, $J(r)$ | slices or rings, integral | [14](#14-current-through-odd-shapes) |
+| a capacitor in the circuit | at once: wire; after a long time: cut; $\tau=RC$ | [15](#15-capacitor-in-a-circuit) |
+| fuse, temperature of a hot wire | heat made = heat lost | [16](#16-heat-balance) |
+
+</details>
+
+---
+
 <a id="1-electric-current"></a>
 ## 1. Electric current
 
@@ -62,6 +94,34 @@ $$J=\frac IA,\qquad\vec J=\sigma\vec E=\frac{\vec E}\rho$$
 > $I$ given as a function of time: charge $Q=\displaystyle\int I\thinspace dt$, the area under the graph.
 
 </details>
+
+<details><summary>🧭 <b>Use it:</b> when, when not, small example, 30-second question</summary>
+
+![1. How to use it](./assets/cards/c1-use.webp)
+
+**When do I use it?**
+
+- Charge per time, or current per area.
+
+**When does it fail?** The direction of $I$ is against the motion of the electrons.
+
+**Do not mix it up with.** $I$ for the whole wire, $J$ for each square metre.
+
+**Small example.** $0.5$ A for $4$ s: charge?
+
+$2$ C.
+
+**30-second question.** Thick and thin part in series: where is $I$ larger?
+
+<details><summary>Answer</summary>
+
+Nowhere: equal.
+
+</details>
+
+</details>
+
+📖 [Lesson 1: What flows in a wire?](./00-learn.md#l1) · ✏️ [B1](./02-solved-numericals.md#b1) [B10](./02-solved-numericals.md#b10) [B15](./02-solved-numericals.md#b15)
 
 ---
 
@@ -90,6 +150,34 @@ $n$ free electrons per m³, $\tau$ mean time between two collisions.
 
 </details>
 
+<details><summary>🧭 <b>Use it:</b> when, when not, small example, 30-second question</summary>
+
+![2. How to use it](./assets/cards/c2-use.webp)
+
+**When do I use it?**
+
+- "Drift speed", "free electrons per m³".
+
+**When does it fail?** Drift is slow. The signal still runs nearly at light speed.
+
+**Do not mix it up with.** Random speed: $10^5$ m/s and more. Drift: under $1$ mm/s.
+
+**Small example.** Same current, double area?
+
+Half the drift speed.
+
+**30-second question.** $v_d$ and the field?
+
+<details><summary>Answer</summary>
+
+Proportional.
+
+</details>
+
+</details>
+
+📖 [Lesson 2: The slow march of the electrons](./00-learn.md#l2) · ✏️ [B2](./02-solved-numericals.md#b2) [A13](./02-solved-numericals.md#a13) · 🎓 [JM1](./06-iit-jee.md#jm1) [JA1](./06-iit-jee.md#ja1)
+
 ---
 
 <a id="3-resistance"></a>
@@ -116,6 +204,34 @@ $\rho$ depends on the material and the temperature, not on the form.
 
 </details>
 
+<details><summary>🧭 <b>Use it:</b> when, when not, small example, 30-second question</summary>
+
+![3. How to use it](./assets/cards/c3-use.webp)
+
+**When do I use it?**
+
+- Wire with length and cross-section.
+
+**When does it fail?** Stretching changes $L$ **and** $A$.
+
+**Do not mix it up with.** $R$ belongs to the piece, $\rho$ to the material.
+
+**Small example.** $3$ times as long by stretching?
+
+$9R$.
+
+**30-second question.** Radius doubled, same length?
+
+<details><summary>Answer</summary>
+
+$\dfrac R4$.
+
+</details>
+
+</details>
+
+📖 [Lesson 3: Why wires resist](./00-learn.md#l3) · ✏️ [B3](./02-solved-numericals.md#b3) [B4](./02-solved-numericals.md#b4) [M1](./02-solved-numericals.md#m1) · 🎓 [JM2](./06-iit-jee.md#jm2) [JA1](./06-iit-jee.md#ja1) [JA7](./06-iit-jee.md#ja7)
+
 ---
 
 <a id="4-temperature-and-graphs"></a>
@@ -140,6 +256,34 @@ $$\boxed{R=R_0\left(1+\alpha(T-T_0)\right)}$$
 > Two lines of $I$ against $V$ for one metal wire: the **flatter** one belongs to the higher temperature.
 
 </details>
+
+<details><summary>🧭 <b>Use it:</b> when, when not, small example, 30-second question</summary>
+
+![4. How to use it](./assets/cards/c4-use.webp)
+
+**When do I use it?**
+
+- Temperatures, or a graph $I$ against $V$.
+
+**When does it fail?** Semiconductors: $\alpha$ is negative.
+
+**Do not mix it up with.** Ohm's law: a **straight** line through zero.
+
+**Small example.** $100$ Ω at $0$ °C, $\alpha=0.004$: at $50$ °C?
+
+$120$ Ω.
+
+**30-second question.** Why is a bulb better cold?
+
+<details><summary>Answer</summary>
+
+The cold wire has a small $R$: high current at the start.
+
+</details>
+
+</details>
+
+📖 [Lesson 4: Hot wires and bent graphs](./00-learn.md#l4) · ✏️ [B9](./02-solved-numericals.md#b9) [M12](./02-solved-numericals.md#m12) [A10](./02-solved-numericals.md#a10) [A14](./02-solved-numericals.md#a14) · 🎓 [JM4](./06-iit-jee.md#jm4) [JA3](./06-iit-jee.md#ja3)
 
 ---
 
@@ -171,6 +315,34 @@ Parallel: the total is smaller than the smallest one.
 
 </details>
 
+<details><summary>🧭 <b>Use it:</b> when, when not, small example, 30-second question</summary>
+
+![5. How to use it](./assets/cards/c5-use.webp)
+
+**When do I use it?**
+
+- Resistors in groups.
+
+**When does it fail?** Look at the joints, not at the drawing.
+
+**Do not mix it up with.** Series: same **current**. Parallel: same **voltage**.
+
+**Small example.** $n$ equal $R$ in parallel?
+
+$\dfrac Rn$.
+
+**30-second question.** Parallel: smaller or larger than the smallest?
+
+<details><summary>Answer</summary>
+
+Smaller.
+
+</details>
+
+</details>
+
+📖 [Lesson 5: One after the other, side by side](./00-learn.md#l5) · ✏️ [B5](./02-solved-numericals.md#b5) [B14](./02-solved-numericals.md#b14) [M14](./02-solved-numericals.md#m14) · 🎓 [JM3](./06-iit-jee.md#jm3) [JM7](./06-iit-jee.md#jm7) [JA4](./06-iit-jee.md#ja4)
+
 ---
 
 <a id="6-energy-and-power"></a>
@@ -195,6 +367,34 @@ Heat $H=I^2Rt$. $1$ kWh $=3.6\times10^6$ J.
 > Same $I$: use $I^2R$. Same $V$: use $\dfrac{V^2}R$.
 
 </details>
+
+<details><summary>🧭 <b>Use it:</b> when, when not, small example, 30-second question</summary>
+
+![6. How to use it](./assets/cards/c6-use.webp)
+
+**When do I use it?**
+
+- Heat, bulbs, bills.
+
+**When does it fail?** The printed power holds only at the printed voltage.
+
+**Do not mix it up with.** In **series** the larger $R$ is brighter, in **parallel** the smaller one.
+
+**Small example.** $1000$ W at $220$ V, now at $110$ V?
+
+$250$ W.
+
+**30-second question.** kWh is a unit of?
+
+<details><summary>Answer</summary>
+
+Energy.
+
+</details>
+
+</details>
+
+📖 [Lesson 6: Heat and light](./00-learn.md#l6) · ✏️ [B6](./02-solved-numericals.md#b6) [B7](./02-solved-numericals.md#b7) [M2](./02-solved-numericals.md#m2) [M10](./02-solved-numericals.md#m10) · 🎓 [JM5](./06-iit-jee.md#jm5) [JM6](./06-iit-jee.md#jm6)
 
 ---
 
@@ -224,6 +424,34 @@ $$\boxed{I=\frac\varepsilon{R+r}\qquad V=\varepsilon-Ir}$$
 
 </details>
 
+<details><summary>🧭 <b>Use it:</b> when, when not, small example, 30-second question</summary>
+
+![7. How to use it](./assets/cards/c7-use.webp)
+
+**When do I use it?**
+
+- A battery that gets weaker under load.
+
+**When does it fail?** $V=\varepsilon$ only if no current flows.
+
+**Do not mix it up with.** Discharging: $V=\varepsilon-Ir$. Charging: $V=\varepsilon+Ir$.
+
+**Small example.** $6$ V, $1$ Ω, $2$ A?
+
+$4$ V at the poles.
+
+**30-second question.** Greatest power outside?
+
+<details><summary>Answer</summary>
+
+At $R=r$.
+
+</details>
+
+</details>
+
+📖 [Lesson 7: The real cell](./00-learn.md#l7) · ✏️ [B8](./02-solved-numericals.md#b8) [M3](./02-solved-numericals.md#m3) [M7](./02-solved-numericals.md#m7) · 🎓 [JM5](./06-iit-jee.md#jm5) [JM10](./06-iit-jee.md#jm10) [JA1](./06-iit-jee.md#ja1)
+
 ---
 
 <a id="8-cells-together"></a>
@@ -248,6 +476,34 @@ $$\varepsilon=\frac{\dfrac{\varepsilon_1}{r_1}+\dfrac{\varepsilon_2}{r_2}}{\dfra
 Poles the other way round: minus sign for this cell.
 
 </details>
+
+<details><summary>🧭 <b>Use it:</b> when, when not, small example, 30-second question</summary>
+
+![8. How to use it](./assets/cards/c8-use.webp)
+
+**When do I use it?**
+
+- Many equal cells.
+
+**When does it fail?** More cells do not always give more current.
+
+**Do not mix it up with.** Large $R$: series. Small $R$: parallel.
+
+**Small example.** Two cells $1.5$ V, $1$ Ω parallel: as one cell?
+
+$1.5$ V, $0.5$ Ω.
+
+**30-second question.** One cell of four in series is reversed: emf?
+
+<details><summary>Answer</summary>
+
+$2\varepsilon$.
+
+</details>
+
+</details>
+
+📖 [Lesson 8: Cells in a team](./00-learn.md#l8) · ✏️ [B13](./02-solved-numericals.md#b13) [M6](./02-solved-numericals.md#m6) · 🎓 [JM9](./06-iit-jee.md#jm9)
 
 ---
 
@@ -275,6 +531,34 @@ First rule: charge is kept. Second rule: energy is kept.
 > Choose the directions of the currents freely. A negative result means: it runs the other way.
 
 </details>
+
+<details><summary>🧭 <b>Use it:</b> when, when not, small example, 30-second question</summary>
+
+![9. How to use it](./assets/cards/c9-use.webp)
+
+**When do I use it?**
+
+- Several sources or loops.
+
+**When does it fail?** A negative result is no mistake: the current flows the other way.
+
+**Do not mix it up with.** **Point:** charge is conserved. **Loop:** energy is conserved.
+
+**Small example.** $3$ A in, $1$ A out: third wire?
+
+$2$ A out.
+
+**30-second question.** Through a resistor along the current: voltage?
+
+<details><summary>Answer</summary>
+
+Falls by $IR$.
+
+</details>
+
+</details>
+
+📖 [Lesson 9: Kirchhoff: walk around once](./00-learn.md#l9) · ✏️ [B10](./02-solved-numericals.md#b10) [M4](./02-solved-numericals.md#m4) [A2](./02-solved-numericals.md#a2) [A10](./02-solved-numericals.md#a10) · 🎓 [JM8](./06-iit-jee.md#jm8) [JA2](./06-iit-jee.md#ja2) [JA5](./06-iit-jee.md#ja5)
 
 ---
 
@@ -304,6 +588,34 @@ $$\frac RS=\frac l{100-l}$$
 
 </details>
 
+<details><summary>🧭 <b>Use it:</b> when, when not, small example, 30-second question</summary>
+
+![10. How to use it](./assets/cards/c10-use.webp)
+
+**When do I use it?**
+
+- A bridge or a metre bridge.
+
+**When does it fail?** Unbalanced: the middle must not be left out.
+
+**Do not mix it up with.** Balance means: no **current**, same potential.
+
+**Small example.** $4$ Ω left, balance at $50$ cm: right?
+
+$4$ Ω.
+
+**30-second question.** Exchange battery and meter: still balanced?
+
+<details><summary>Answer</summary>
+
+Yes.
+
+</details>
+
+</details>
+
+📖 [Lesson 10: The bridge: looking for zero](./00-learn.md#l10) · ✏️ [B11](./02-solved-numericals.md#b11) [B12](./02-solved-numericals.md#b12) [M9](./02-solved-numericals.md#m9) · 🎓 [JA3](./06-iit-jee.md#ja3) [JA5](./06-iit-jee.md#ja5)
+
 ---
 
 <a id="11-meters"></a>
@@ -327,6 +639,34 @@ Galvanometer: resistance $G$, full scale at $I_g$.
 $$\frac{\varepsilon_1}{\varepsilon_2}=\frac{l_1}{l_2},\qquad r=R\thinspace \frac{l_1-l_2}{l_2}$$
 
 </details>
+
+<details><summary>🧭 <b>Use it:</b> when, when not, small example, 30-second question</summary>
+
+![11. How to use it](./assets/cards/c11-use.webp)
+
+**When do I use it?**
+
+- A meter is built or disturbs.
+
+**When does it fail?** The ammeter belongs in series, the voltmeter parallel.
+
+**Do not mix it up with.** **Ammeter:** small $R$. **Voltmeter:** large $R$.
+
+**Small example.** $G=50$ Ω, $2$ mA, up to $1$ V?
+
+$500-50=450$ Ω in series.
+
+**30-second question.** Ideal voltmeter: current?
+
+<details><summary>Answer</summary>
+
+Zero.
+
+</details>
+
+</details>
+
+📖 [Lesson 11: Meters that do not disturb](./00-learn.md#l11) · ✏️ [M8](./02-solved-numericals.md#m8) [M14](./02-solved-numericals.md#m14) [A11](./02-solved-numericals.md#a11) · 🎓 [JM7](./06-iit-jee.md#jm7) [JM10](./06-iit-jee.md#jm10) [JA4](./06-iit-jee.md#ja4)
 
 ---
 
@@ -352,6 +692,34 @@ $$\frac{\varepsilon_1}{\varepsilon_2}=\frac{l_1}{l_2},\qquad r=R\thinspace \frac
 
 </details>
 
+<details><summary>🧭 <b>Use it:</b> when, when not, small example, 30-second question</summary>
+
+![12. How to use it](./assets/cards/c12-use.webp)
+
+**When do I use it?**
+
+- Cubes, circles, ladders.
+
+**When does it fail?** Use symmetry only for points that are really equal.
+
+**Do not mix it up with.** Same potential: join or cut, nothing changes.
+
+**Small example.** Circle of $12$ Ω, opposite points?
+
+$6\parallel6=3$ Ω.
+
+**30-second question.** Endless ladder?
+
+<details><summary>Answer</summary>
+
+$R$ = one step with $R$ behind it.
+
+</details>
+
+</details>
+
+📖 [Lesson 12: Networks that look terrible](./00-learn.md#l12) · ✏️ [M5](./02-solved-numericals.md#m5) [A5](./02-solved-numericals.md#a5) [A6](./02-solved-numericals.md#a6) · 🎓 [JA10](./06-iit-jee.md#ja10)
+
 ---
 
 <a id="13-potential-method-and-replace"></a>
@@ -374,6 +742,34 @@ Usually fewer equations than with loops.
 Then $I=\dfrac{\varepsilon'}{r'+R}$. Very useful for "greatest power" and for the time constant.
 
 </details>
+
+<details><summary>🧭 <b>Use it:</b> when, when not, small example, 30-second question</summary>
+
+![13. How to use it](./assets/cards/c13-use.webp)
+
+**When do I use it?**
+
+- One unknown point, or one resistor changes.
+
+**When does it fail?** For the inner resistance replace **sources by wires**.
+
+**Do not mix it up with.** Open voltage = replacement emf.
+
+**Small example.** Point joined by equal $R$ to $6$ V and $0$ V?
+
+$3$ V.
+
+**30-second question.** Greatest power for the resistor?
+
+<details><summary>Answer</summary>
+
+$R$ = replacement inner resistance.
+
+</details>
+
+</details>
+
+📖 [Lesson 9: Kirchhoff: walk around once](./00-learn.md#l9), [Lesson 12: Networks that look terrible](./00-learn.md#l12) · ✏️ [M15](./02-solved-numericals.md#m15) [A2](./02-solved-numericals.md#a2) [A12](./02-solved-numericals.md#a12) · 🎓 [JM8](./06-iit-jee.md#jm8) [JA2](./06-iit-jee.md#ja2) [JA5](./06-iit-jee.md#ja5)
 
 ---
 
@@ -400,6 +796,34 @@ $J$ not even over the cross-section: $I=\displaystyle\int J\cdot2\pi r\thinspace
 > Same formula as for capacitors: $RC=\rho\varepsilon$ for the same shape.
 
 </details>
+
+<details><summary>🧭 <b>Use it:</b> when, when not, small example, 30-second question</summary>
+
+![14. How to use it](./assets/cards/c14-use.webp)
+
+**When do I use it?**
+
+- The cross-section or $J$ changes.
+
+**When does it fail?** No mean values: integrate.
+
+**Do not mix it up with.** Along the current: add resistances. Across: add currents.
+
+**Small example.** Small $dR$ of a slice?
+
+$\dfrac{\rho\thinspace dx}A$.
+
+**30-second question.** Ring in a wire: area?
+
+<details><summary>Answer</summary>
+
+$2\pi r\thinspace dr$.
+
+</details>
+
+</details>
+
+📖 [Lesson 3: Why wires resist](./00-learn.md#l3) · ✏️ [M11](./02-solved-numericals.md#m11) [A3](./02-solved-numericals.md#a3) [A4](./02-solved-numericals.md#a4) [A13](./02-solved-numericals.md#a13) · 🎓 [JM2](./06-iit-jee.md#jm2) [JA1](./06-iit-jee.md#ja1) [JA7](./06-iit-jee.md#ja7)
 
 ---
 
@@ -430,6 +854,34 @@ $$\boxed{\tau=RC}$$
 
 </details>
 
+<details><summary>🧭 <b>Use it:</b> when, when not, small example, 30-second question</summary>
+
+![15. How to use it](./assets/cards/c15-use.webp)
+
+**When do I use it?**
+
+- $R$ and $C$ together.
+
+**When does it fail?** The capacitor does not always get the battery voltage.
+
+**Do not mix it up with.** At the start: wire (if empty). At the end: cut.
+
+**Small example.** $R=1$ kΩ, $C=1$ μF: $\tau$?
+
+$1$ ms.
+
+**30-second question.** After one $\tau$: how full?
+
+<details><summary>Answer</summary>
+
+$63\%$.
+
+</details>
+
+</details>
+
+📖 [Lesson 13: A capacitor joins the circuit](./00-learn.md#l13) · ✏️ [M13](./02-solved-numericals.md#m13) [A1](./02-solved-numericals.md#a1) [A8](./02-solved-numericals.md#a8) [A9](./02-solved-numericals.md#a9) · 🎓 [JA2](./06-iit-jee.md#ja2) [JA9](./06-iit-jee.md#ja9)
+
 ---
 
 <a id="16-heat-balance"></a>
@@ -448,6 +900,34 @@ $$\boxed{\tau=RC}$$
 **Power lines:** for a given power $P$ the loss is $\left(\dfrac PV\right)^2R$. Ten times the voltage: a hundredth of the loss.
 
 </details>
+
+<details><summary>🧭 <b>Use it:</b> when, when not, small example, 30-second question</summary>
+
+![16. How to use it](./assets/cards/c16-use.webp)
+
+**When do I use it?**
+
+- "Melts", "which temperature", power lost in cables.
+
+**When does it fail?** The hot resistance counts, not the cold one.
+
+**Do not mix it up with.** Made: $I^2R$. Lost: through the **surface**.
+
+**Small example.** Cable power loss, voltage doubled, same power?
+
+A quarter.
+
+**30-second question.** Steady temperature means?
+
+<details><summary>Answer</summary>
+
+Heat made = heat lost.
+
+</details>
+
+</details>
+
+📖 [Lesson 6: Heat and light](./00-learn.md#l6) · ✏️ [A7](./02-solved-numericals.md#a7) [A14](./02-solved-numericals.md#a14) [A15](./02-solved-numericals.md#a15) · 🎓 [JM5](./06-iit-jee.md#jm5) [JM6](./06-iit-jee.md#jm6)
 
 ---
 

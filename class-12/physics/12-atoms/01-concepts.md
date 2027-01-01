@@ -4,11 +4,13 @@
 > **Prerequisites:** photons and $\lambda=\frac hp$ (Chapter 11), Coulomb force and potential energy (Chapters 1, 2), circular motion (Class 11, Ch 5)
 > **JEE weightage:** High: at least one question in every JEE Main paper (levels, wavelengths, hydrogen-like ions). In Advanced: collisions, other forces, muon and positronium. X-rays: not in the NCERT book now, but they were asked often; check the syllabus of your exam year.
 
-> 🌱 **New to this chapter? Start with [Learn It Step by Step](./00-learn.md).** This page is for revision.
+> 🌱 **New to this chapter? Start with [Learn It Step by Step](./00-learn.md).** This page is the bridge from learning to solving: open **🧭 Use it** in every section.
 
 > 🖨️ **Print it in colour:** [concepts.pdf](./assets/concepts.pdf)
 
 ## 📑 Index
+
+**Stuck on a question? Start here:** [🧭 Which idea do I need?](#which-idea)
 
 1. [Looking into the atom](#1-looking-into-the-atom)
 2. [Why this atom cannot live](#2-why-this-atom-cannot-live)
@@ -40,6 +42,35 @@ Related: [Solved Numericals](./02-solved-numericals.md) · [Practice Range](./03
 
 ---
 
+<a id="which-idea"></a>
+## 🧭 Which idea do I need?
+
+![Which idea do I need?](./assets/cards/which-idea.webp)
+
+<details><summary>📝 Text version (with links)</summary>
+
+| The question says | Think of | Section |
+|---|---|---|
+| $\alpha$ particle, "how close", angle | $\frac{1.44\thinspace z\thinspace Z}K$ fm (MeV); number $\propto\frac1{\sin^4\frac\theta2}$ | [1](#1-looking-into-the-atom) |
+| "why unstable" | circling charge must radiate | [2](#2-why-this-atom-cannot-live) |
+| angular momentum, rule | $mvr=\frac{nh}{2\pi}$ | [3](#3-bohr-s-three-rules) |
+| radius, speed, time for a turn | $\frac{0.529\thinspace n^2}Z$ Å, $2.19\times10^6\frac Zn$, $T\propto\frac{n^3}{Z^2}$ | [4](#4-radius-and-speed) |
+| $E$, $K$, $U$ | $E=-\frac{13.6Z^2}{n^2}$, $K=-E$, $U=2E$ | [5](#5-energy) |
+| "ionise", "lift" | $E_{n_2}-E_{n_1}$ | [6](#6-up-and-out) |
+| line, series, limit | $\lambda=\frac{1240}{\Delta E}$ nm | [7](#7-lines) |
+| "how many lines" | $\frac{n(n-1)}2$ | [8](#8-how-many-lines) |
+| wave on the orbit | $n\lambda=2\pi r$ | [9](#9-the-wave-on-the-orbit) |
+| "can Bohr explain" | one electron only | [10](#10-limits-of-bohr) |
+| hit by electrons, atoms or photons | photon: must fit; electron: enough is enough | [11](#11-hit-it-photon-or-electron) |
+| muon, positron, deuterium, recoil | reduced mass | [12](#12-the-nucleus-moves-too) |
+| another force law | $\frac{mv^2}r=F$ and $mvr=n\hbar$ | [13](#13-other-forces) |
+| X-ray tube, $K_\alpha$ | $\lambda_{min}=\frac{1240}V$; $10.2(Z-1)^2$ eV | [14](#14-x-rays) |
+| current, field, moment of the orbit | $i=ef$ | [15](#15-the-atom-as-a-current-ring) |
+
+</details>
+
+---
+
 <a id="1-looking-into-the-atom"></a>
 ## 1. Looking into the atom
 
@@ -59,6 +90,34 @@ Head on, $\alpha$ particle. Aimed beside by $b$: $b=\frac d2\cot\frac\theta2$. N
 
 </details>
 
+<details><summary>🧭 <b>Use it:</b> when, when not, small example, 30-second question</summary>
+
+![1. How to use it](./assets/cards/c1-use.webp)
+
+**When do I use it?**
+
+- Scattering on a nucleus.
+
+**When does it fail?** At the closest point the speed is zero only for a central hit.
+
+**Do not mix it up with.** $d$: closest distance. $b$: how far beside the aim.
+
+**Small example.** Energy doubled?
+
+$d$ is half.
+
+**30-second question.** Most $\alpha$ particles go?
+
+<details><summary>Answer</summary>
+
+Straight through.
+
+</details>
+
+</details>
+
+📖 [Lesson 1: Shoot and look](./00-learn.md#l1) · ✏️ [B4](./02-solved-numericals.md#b4) [M9](./02-solved-numericals.md#m9) [M10](./02-solved-numericals.md#m10) [M14](./02-solved-numericals.md#m14) [A14](./02-solved-numericals.md#a14)
+
 ---
 
 <a id="2-why-this-atom-cannot-live"></a>
@@ -71,6 +130,34 @@ Head on, $\alpha$ particle. Aimed beside by $b$: $b=\frac d2\cot\frac\theta2$. N
 A circling electron is accelerated and must send out light: it would fall into the nucleus in $10^{-11}$ s and shine in all colours. Real atoms are stable and have **lines**.
 
 </details>
+
+<details><summary>🧭 <b>Use it:</b> when, when not, small example, 30-second question</summary>
+
+![2. How to use it](./assets/cards/c2-use.webp)
+
+**When do I use it?**
+
+- The weak point of Rutherford's atom.
+
+**When does it fail?** Not the electric force is the problem, but the radiation.
+
+**Do not mix it up with.** Classical: all colours. Real: sharp lines.
+
+**Small example.** What would happen to the electron?
+
+It would fall into the nucleus.
+
+**30-second question.** How fast?
+
+<details><summary>Answer</summary>
+
+In about $10^{-11}$ s.
+
+</details>
+
+</details>
+
+📖 [Lesson 2: The atom that should die](./00-learn.md#l2) · ✏️ [B15](./02-solved-numericals.md#b15)
 
 ---
 
@@ -88,6 +175,34 @@ A circling electron is accelerated and must send out light: it would fall into t
 Only for **one** electron: H, He⁺, Li²⁺ …
 
 </details>
+
+<details><summary>🧭 <b>Use it:</b> when, when not, small example, 30-second question</summary>
+
+![3. How to use it](./assets/cards/c3-use.webp)
+
+**When do I use it?**
+
+- "Bohr's rule", angular momentum.
+
+**When does it fail?** $n$ is a whole number, $1$ is the smallest.
+
+**Do not mix it up with.** $h$ and $\hbar=\dfrac h{2\pi}$.
+
+**Small example.** $n=2$: $L$?
+
+$\dfrac h\pi$.
+
+**30-second question.** $L$ depends on $Z$?
+
+<details><summary>Answer</summary>
+
+No.
+
+</details>
+
+</details>
+
+📖 [Lesson 3: How large, how fast](./00-learn.md#l3) · ✏️ [B11](./02-solved-numericals.md#b11) [A10](./02-solved-numericals.md#a10) · 🎓 [JM1](./06-iit-jee.md#jm1) [JM2](./06-iit-jee.md#jm2) [JM3](./06-iit-jee.md#jm3)
 
 ---
 
@@ -108,6 +223,34 @@ Time for one turn $\propto\frac{n^3}{Z^2}$.
 
 </details>
 
+<details><summary>🧭 <b>Use it:</b> when, when not, small example, 30-second question</summary>
+
+![4. How to use it](./assets/cards/c4-use.webp)
+
+**When do I use it?**
+
+- Size, speed, time of an orbit.
+
+**When does it fail?** $r\propto n^2$, but $v\propto\dfrac1n$.
+
+**Do not mix it up with.** Larger $Z$: smaller and faster.
+
+**Small example.** $n=3$, hydrogen?
+
+$4.76$ Å.
+
+**30-second question.** Time for a turn?
+
+<details><summary>Answer</summary>
+
+$\propto n^3$.
+
+</details>
+
+</details>
+
+📖 [Lesson 3: How large, how fast](./00-learn.md#l3) · ✏️ [B1](./02-solved-numericals.md#b1) [B2](./02-solved-numericals.md#b2) [B10](./02-solved-numericals.md#b10) [B15](./02-solved-numericals.md#b15) [M7](./02-solved-numericals.md#m7) · 🎓 [JM1](./06-iit-jee.md#jm1) [JM2](./06-iit-jee.md#jm2) [JM3](./06-iit-jee.md#jm3)
+
 ---
 
 <a id="5-energy"></a>
@@ -125,6 +268,34 @@ Going up: $E$ and $U$ grow, $K$ falls.
 
 </details>
 
+<details><summary>🧭 <b>Use it:</b> when, when not, small example, 30-second question</summary>
+
+![5. How to use it](./assets/cards/c5-use.webp)
+
+**When do I use it?**
+
+- Energies of one orbit.
+
+**When does it fail?** $E$ is negative, $K$ never.
+
+**Do not mix it up with.** $E=-K=\dfrac U2$.
+
+**Small example.** $K=0.85$ eV?
+
+$E=-0.85$ eV, $n=4$.
+
+**30-second question.** Higher orbit: $K$?
+
+<details><summary>Answer</summary>
+
+Smaller.
+
+</details>
+
+</details>
+
+📖 [Lesson 4: The energy ladder](./00-learn.md#l4) · ✏️ [B3](./02-solved-numericals.md#b3) [B10](./02-solved-numericals.md#b10) [M1](./02-solved-numericals.md#m1) [M12](./02-solved-numericals.md#m12) · 🎓 [JM1](./06-iit-jee.md#jm1) [JM4](./06-iit-jee.md#jm4) [JM5](./06-iit-jee.md#jm5)
+
 ---
 
 <a id="6-up-and-out"></a>
@@ -138,6 +309,34 @@ Going up: $E$ and $U$ grow, $K$ falls.
 - ionisation from level $n$: $\frac{13.6Z^2}{n^2}$ eV
 
 </details>
+
+<details><summary>🧭 <b>Use it:</b> when, when not, small example, 30-second question</summary>
+
+![6. How to use it](./assets/cards/c6-use.webp)
+
+**When do I use it?**
+
+- Energy to lift or free the electron.
+
+**When does it fail?** Ionising from $n=2$ needs only $3.4$ eV.
+
+**Do not mix it up with.** **Excite:** to a level. **Ionise:** to $0$.
+
+**Small example.** He⁺ from $n=1$?
+
+$54.4$ eV.
+
+**30-second question.** From $n$ with $Z$?
+
+<details><summary>Answer</summary>
+
+$\dfrac{13.6Z^2}{n^2}$.
+
+</details>
+
+</details>
+
+📖 [Lesson 4: The energy ladder](./00-learn.md#l4) · ✏️ [B12](./02-solved-numericals.md#b12) [M5](./02-solved-numericals.md#m5) [M6](./02-solved-numericals.md#m6) [A11](./02-solved-numericals.md#a11) · 🎓 [JM1](./06-iit-jee.md#jm1) [JM4](./06-iit-jee.md#jm4) [JM5](./06-iit-jee.md#jm5)
 
 ---
 
@@ -166,6 +365,34 @@ First line: longest wave. Limit ($n_2=\infty$): shortest.
 
 </details>
 
+<details><summary>🧭 <b>Use it:</b> when, when not, small example, 30-second question</summary>
+
+![7. How to use it](./assets/cards/c7-use.webp)
+
+**When do I use it?**
+
+- Colour of a line.
+
+**When does it fail?** Longest wave = smallest jump.
+
+**Do not mix it up with.** Lyman ends at $1$, Balmer at $2$, Paschen at $3$.
+
+**Small example.** $2\to1$?
+
+$10.2$ eV, $122$ nm.
+
+**30-second question.** Limit of a series?
+
+<details><summary>Answer</summary>
+
+From $n=\infty$.
+
+</details>
+
+</details>
+
+📖 [Lesson 5: A jump, a colour](./00-learn.md#l5), [Lesson 6: The families](./00-learn.md#l6) · ✏️ [B5](./02-solved-numericals.md#b5) [B6](./02-solved-numericals.md#b6) [B7](./02-solved-numericals.md#b7) [M2](./02-solved-numericals.md#m2) [M3](./02-solved-numericals.md#m3) [M4](./02-solved-numericals.md#m4) [M8](./02-solved-numericals.md#m8) [M13](./02-solved-numericals.md#m13) [A7](./02-solved-numericals.md#a7) · 🎓 [JM8](./06-iit-jee.md#jm8) [JA1](./06-iit-jee.md#ja1) [JA3](./06-iit-jee.md#ja3)
+
 ---
 
 <a id="8-how-many-lines"></a>
@@ -180,6 +407,34 @@ Many atoms in level $n$: $\boxed{\frac{n(n-1)}2}$ lines. **One** atom: at most $
 Ion trick: He⁺ $2m\to2k$ has the same line as H $m\to k$.
 
 </details>
+
+<details><summary>🧭 <b>Use it:</b> when, when not, small example, 30-second question</summary>
+
+![8. How to use it](./assets/cards/c8-use.webp)
+
+**When do I use it?**
+
+- Number of lines.
+
+**When does it fail?** One single atom gives at most $n-1$ lines in one way down.
+
+**Do not mix it up with.** Many atoms: every pair of levels.
+
+**Small example.** $n=5$?
+
+$10$.
+
+**30-second question.** Only the Balmer lines from $n=5$?
+
+<details><summary>Answer</summary>
+
+$3$.
+
+</details>
+
+</details>
+
+📖 [Lesson 7: Count the lines](./00-learn.md#l7) · ✏️ [B8](./02-solved-numericals.md#b8) [B9](./02-solved-numericals.md#b9) [M5](./02-solved-numericals.md#m5) [A15](./02-solved-numericals.md#a15) · 🎓 [JM6](./06-iit-jee.md#jm6) [JM7](./06-iit-jee.md#jm7) [JA7](./06-iit-jee.md#ja7)
 
 ---
 
@@ -200,6 +455,34 @@ The electron wave must close. This **is** Bohr's rule 2.
 
 </details>
 
+<details><summary>🧭 <b>Use it:</b> when, when not, small example, 30-second question</summary>
+
+![9. How to use it](./assets/cards/c9-use.webp)
+
+**When do I use it?**
+
+- de Broglie and Bohr together.
+
+**When does it fail?** $n$ waves on the way round, not half waves.
+
+**Do not mix it up with.** $\lambda\propto\dfrac nZ$.
+
+**Small example.** $n=1$?
+
+$\lambda=2\pi a_0=3.3$ Å.
+
+**30-second question.** What does it explain?
+
+<details><summary>Answer</summary>
+
+Bohr's rule for $L$.
+
+</details>
+
+</details>
+
+📖 [Lesson 8: Why these orbits?](./00-learn.md#l8) · ✏️ [B13](./02-solved-numericals.md#b13) · 🎓 [JA7](./06-iit-jee.md#ja7) [JA10](./06-iit-jee.md#ja10)
+
 ---
 
 <a id="10-limits-of-bohr"></a>
@@ -212,6 +495,34 @@ The electron wave must close. This **is** Bohr's rule 2.
 Fails for two or more electrons, brightness of lines, fine structure, splitting in fields. The true picture: clouds (quantum mechanics).
 
 </details>
+
+<details><summary>🧭 <b>Use it:</b> when, when not, small example, 30-second question</summary>
+
+![10. How to use it](./assets/cards/c10-use.webp)
+
+**When do I use it?**
+
+- "Where does Bohr fail".
+
+**When does it fail?** He is no hydrogen-like atom, He⁺ is.
+
+**Do not mix it up with.** Right: places of the lines. Not: their brightness, fine structure.
+
+**Small example.** Li²⁺?
+
+One electron: works.
+
+**30-second question.** And Li?
+
+<details><summary>Answer</summary>
+
+No.
+
+</details>
+
+</details>
+
+📖 [Lesson 8: Why these orbits?](./00-learn.md#l8) · ✏️ [M6](./02-solved-numericals.md#m6) · 🎓 [JA7](./06-iit-jee.md#ja7) [JA10](./06-iit-jee.md#ja10)
 
 ---
 
@@ -232,6 +543,34 @@ Fails for two or more electrons, brightness of lines, fine structure, splitting 
 
 </details>
 
+<details><summary>🧭 <b>Use it:</b> when, when not, small example, 30-second question</summary>
+
+![11. How to use it](./assets/cards/c11-use.webp)
+
+**When do I use it?**
+
+- Something hits the atom.
+
+**When does it fail?** A photon of $11$ eV does nothing to cold hydrogen; an electron of $11$ eV does.
+
+**Do not mix it up with.** Photon above $13.6$ eV: always possible, the rest is $K$.
+
+**Small example.** Photon $15$ eV?
+
+Electron with $1.4$ eV.
+
+**30-second question.** Equal masses, target at rest: useful energy?
+
+<details><summary>Answer</summary>
+
+Half.
+
+</details>
+
+</details>
+
+📖 [Lesson 9: Hit it](./00-learn.md#l9) · ✏️ [B9](./02-solved-numericals.md#b9) [M1](./02-solved-numericals.md#m1) [M11](./02-solved-numericals.md#m11) [A2](./02-solved-numericals.md#a2) · 🎓 [JM6](./06-iit-jee.md#jm6) [JM10](./06-iit-jee.md#jm10)
+
 ---
 
 <a id="12-the-nucleus-moves-too"></a>
@@ -248,6 +587,34 @@ Positronium ($\mu=\frac m2$): $-6.8$ eV, $2a_0$. Muon in place of the electron: 
 Recoil of the atom: $v=\frac{h\nu}{Mc}$.
 
 </details>
+
+<details><summary>🧭 <b>Use it:</b> when, when not, small example, 30-second question</summary>
+
+![12. How to use it](./assets/cards/c12-use.webp)
+
+**When do I use it?**
+
+- The partner is not very heavy.
+
+**When does it fail?** $207$ is not the right factor for a muon at a proton.
+
+**Do not mix it up with.** Energy $\propto\mu$, radius $\propto\dfrac1\mu$.
+
+**Small example.** Two equal masses?
+
+$\mu=\dfrac m2$.
+
+**30-second question.** Recoil speed from?
+
+<details><summary>Answer</summary>
+
+$Mv=\dfrac{h\nu}c$.
+
+</details>
+
+</details>
+
+📖 [Lesson 10: The nucleus also moves](./00-learn.md#l10) · ✏️ [A1](./02-solved-numericals.md#a1) [A3](./02-solved-numericals.md#a3) [A4](./02-solved-numericals.md#a4) [A13](./02-solved-numericals.md#a13) · 🎓 [JA6](./06-iit-jee.md#ja6)
 
 ---
 
@@ -268,6 +635,34 @@ Always the same two lines: $\frac{mv^2}r=F(r)$ and $mvr=n\hbar$.
 
 </details>
 
+<details><summary>🧭 <b>Use it:</b> when, when not, small example, 30-second question</summary>
+
+![13. How to use it](./assets/cards/c13-use.webp)
+
+**When do I use it?**
+
+- The force is not $\dfrac1{r^2}$.
+
+**When does it fail?** $E=-K$ holds only for the Coulomb force.
+
+**Do not mix it up with.** First the force from $U$, then Bohr's rule.
+
+**Small example.** $F=$ constant: $v$ and $r$?
+
+$v\propto n^{1/3}$, $r\propto n^{2/3}$.
+
+**30-second question.** Energy?
+
+<details><summary>Answer</summary>
+
+$K+U$, always new.
+
+</details>
+
+</details>
+
+📖 [Lesson 11: Bohr with other forces](./00-learn.md#l11) · ✏️ [A5](./02-solved-numericals.md#a5) [A6](./02-solved-numericals.md#a6) · 🎓 [JA8](./06-iit-jee.md#ja8) [JA9](./06-iit-jee.md#ja9)
+
 ---
 
 <a id="14-x-rays"></a>
@@ -287,6 +682,34 @@ $\lambda_{min}$: only the voltage. Lines: only the metal (Moseley: $\sqrt\nu\pro
 
 </details>
 
+<details><summary>🧭 <b>Use it:</b> when, when not, small example, 30-second question</summary>
+
+![14. How to use it](./assets/cards/c14-use.webp)
+
+**When do I use it?**
+
+- X-rays.
+
+**When does it fail?** $\lambda_{min}$ depends on the voltage, $K_\alpha$ on the metal.
+
+**Do not mix it up with.** $(Z-1)^2$, because one electron hides a part.
+
+**Small example.** $20$ kV?
+
+$0.062$ nm.
+
+**30-second question.** Larger tube current?
+
+<details><summary>Answer</summary>
+
+More X-rays, same $\lambda$.
+
+</details>
+
+</details>
+
+📖 [Lesson 12: X-rays](./00-learn.md#l12) · ✏️ [B14](./02-solved-numericals.md#b14) [M15](./02-solved-numericals.md#m15) [A8](./02-solved-numericals.md#a8) [A12](./02-solved-numericals.md#a12) · 🎓 [JA2](./06-iit-jee.md#ja2) [JA4](./06-iit-jee.md#ja4)
+
 ---
 
 <a id="15-the-atom-as-a-current-ring"></a>
@@ -299,6 +722,34 @@ $\lambda_{min}$: only the voltage. Lines: only the metal (Moseley: $\sqrt\nu\pro
 $i=\frac{ev}{2\pi r}\propto\frac{Z^2}{n^3}$, field at the nucleus $\propto\frac{Z^3}{n^5}$, magnetic moment $\mu_n=n\cdot9.27\times10^{-24}\ \mathrm{A\thinspace m^2}$.
 
 </details>
+
+<details><summary>🧭 <b>Use it:</b> when, when not, small example, 30-second question</summary>
+
+![15. How to use it](./assets/cards/c15-use.webp)
+
+**When do I use it?**
+
+- The circling electron makes a field.
+
+**When does it fail?** Ring formula $\dfrac{\mu_0i}{2r}$, without $\pi$.
+
+**Do not mix it up with.** $\dfrac\mu L=\dfrac e{2m}$, for every orbit.
+
+**Small example.** $n=2$: moment?
+
+Twice the first.
+
+**30-second question.** $i$ in the first orbit?
+
+<details><summary>Answer</summary>
+
+About $1$ mA.
+
+</details>
+
+</details>
+
+📖 [Lesson 13: The atom as a magnet](./00-learn.md#l13) · ✏️ [A9](./02-solved-numericals.md#a9) [A10](./02-solved-numericals.md#a10)
 
 ---
 

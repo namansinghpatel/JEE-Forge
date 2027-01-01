@@ -4,11 +4,13 @@
 > **Prerequisites:** $E=mc^2$ and eV (Chapter 11), Coulomb energy (Chapter 2), exponential decay (Chapter 7, Maths Ch 9), first order (Chemistry Ch 3)
 > **JEE weightage:** High: one question in most JEE Main papers (binding energy, $Q$ value, radius). The decay law is in the JEE Advanced syllabus; for JEE Main it was taken out some years ago: check the syllabus of your exam year.
 
-> 🌱 **New to this chapter? Start with [Learn It Step by Step](./00-learn.md).** This page is for revision.
+> 🌱 **New to this chapter? Start with [Learn It Step by Step](./00-learn.md).** This page is the bridge from learning to solving: open **🧭 Use it** in every section.
 
 > 🖨️ **Print it in colour:** [concepts.pdf](./assets/concepts.pdf)
 
 ## 📑 Index
+
+**Stuck on a question? Start here:** [🧭 Which idea do I need?](#which-idea)
 
 1. [Size](#1-size)
 2. [The strong force](#2-the-strong-force)
@@ -41,6 +43,36 @@ Related: [Solved Numericals](./02-solved-numericals.md) · [Practice Range](./03
 
 ---
 
+<a id="which-idea"></a>
+## 🧭 Which idea do I need?
+
+![Which idea do I need?](./assets/cards/which-idea.webp)
+
+<details><summary>📝 Text version (with links)</summary>
+
+| The question says | Think of | Section |
+|---|---|---|
+| size, density of a nucleus | $R=1.2\thinspace A^{1/3}$ fm, same density for all | [1](#1-size) |
+| "what holds it together" | strong force: short range, same for p and n | [2](#2-the-strong-force) |
+| mass into energy | $E=mc^2$, $1$ u $=931.5$ MeV | [3](#3-mass-is-energy) |
+| "binding energy" | parts minus whole, in u, times $931.5$ | [4](#4-binding-energy) |
+| energy per nucleon, splitting or joining from the curve | nucleons × climb | [5](#5-the-curve) |
+| "$Q$" of a reaction | masses before minus after | [6](#6-q-value) |
+| $\alpha$, $\beta$, $\gamma$, "daughter" | $A$ and $Z$ step by step | [7](#7-alpha-beta-gamma) |
+| "half-life", "what is left" | $\left(\frac12\right)^{t/T}$, $\lambda=\frac{0.693}T$ | [8](#8-decay-law) |
+| Bq, decays per minute, counter | $A=\lambda N$ | [9](#9-activity) |
+| power station, kg of uranium | number of nuclei × $200$ MeV | [10](#10-fission) |
+| hydrogen joins, sun | fusion, hot, per nucleon more | [11](#11-fusion) |
+| "energy of the $\alpha$", threshold, $\gamma$ | momentum: light one gets most | [12](#12-who-gets-the-energy) |
+| two ways to decay, A → B → C | $\lambda$ add; $\lambda_AN_A=\lambda_BN_B$ | [13](#13-two-ways-and-chains) |
+| "made with constant rate" | $\frac{dN}{dt}=P-\lambda N$ | [14](#14-constant-production) |
+| age of wood or rock | $2^{t/T}=\frac{\text{at the start}}{\text{now}}$ | [15](#15-dating) |
+| mirror nuclei | difference is electric energy $\frac35Z(Z-1)\frac{1.44}R$ | [16](#16-electric-energy-of-the-nucle) |
+
+</details>
+
+---
+
 <a id="1-size"></a>
 ## 1. Size
 
@@ -55,6 +87,34 @@ Volume $\propto A$, so the density is the **same** for all: $2.3\times10^{17}\ \
 Isotopes: same $Z$. Isobars: same $A$. Isotones: same $N$.
 
 </details>
+
+<details><summary>🧭 <b>Use it:</b> when, when not, small example, 30-second question</summary>
+
+![1. How to use it](./assets/cards/c1-use.webp)
+
+**When do I use it?**
+
+- Radius or density.
+
+**When does it fail?** $R\propto A^{1/3}$, not $A$.
+
+**Do not mix it up with.** Volume $\propto A$, so density the same.
+
+**Small example.** $A=8$?
+
+$2.4$ fm.
+
+**30-second question.** $A$ eight times: $R$?
+
+<details><summary>Answer</summary>
+
+Twice.
+
+</details>
+
+</details>
+
+📖 [Lesson 1: A drop of nuclear water](./00-learn.md#l1) · ✏️ [B1](./02-solved-numericals.md#b1) [B2](./02-solved-numericals.md#b2) [M12](./02-solved-numericals.md#m12) · 🎓 [JA10](./06-iit-jee.md#ja10)
 
 ---
 
@@ -71,6 +131,34 @@ Isotopes: same $Z$. Isobars: same $A$. Isotones: same $N$.
 
 </details>
 
+<details><summary>🧭 <b>Use it:</b> when, when not, small example, 30-second question</summary>
+
+![2. How to use it](./assets/cards/c2-use.webp)
+
+**When do I use it?**
+
+- Why nuclei hold.
+
+**When does it fail?** It does not reach far: only neighbours feel it.
+
+**Do not mix it up with.** Electric push: far. Strong pull: near.
+
+**Small example.** Why do heavy nuclei need more neutrons?
+
+They pull, but do not push.
+
+**30-second question.** p–p, n–n, p–n: strong force?
+
+<details><summary>Answer</summary>
+
+Nearly the same.
+
+</details>
+
+</details>
+
+📖 [Lesson 1: A drop of nuclear water](./00-learn.md#l1) · ✏️ [M9](./02-solved-numericals.md#m9) · 🎓 [JA10](./06-iit-jee.md#ja10)
+
 ---
 
 <a id="3-mass-is-energy"></a>
@@ -83,6 +171,34 @@ Isotopes: same $Z$. Isobars: same $A$. Isotones: same $N$.
 $$\boxed{E=mc^2,\qquad1\ \mathrm u\to931.5\ \text{MeV}}$$
 
 </details>
+
+<details><summary>🧭 <b>Use it:</b> when, when not, small example, 30-second question</summary>
+
+![3. How to use it](./assets/cards/c3-use.webp)
+
+**When do I use it?**
+
+- Mass becomes energy.
+
+**When does it fail?** In fission only a **small** part of the mass disappears.
+
+**Do not mix it up with.** u → MeV: $931.5$. kg → J: $9\times10^{16}$.
+
+**Small example.** $0.01$ u?
+
+$9.3$ MeV.
+
+**30-second question.** Electron mass?
+
+<details><summary>Answer</summary>
+
+$0.511$ MeV.
+
+</details>
+
+</details>
+
+📖 [Lesson 2: The missing mass](./00-learn.md#l2) · ✏️ [B3](./02-solved-numericals.md#b3) [M13](./02-solved-numericals.md#m13) [A13](./02-solved-numericals.md#a13) · 🎓 [JM6](./06-iit-jee.md#jm6) [JA6](./06-iit-jee.md#ja6)
 
 ---
 
@@ -99,6 +215,34 @@ $$\boxed{E_b=\left(Zm_H+Nm_n-M_{atom}\right)\cdot931.5\ \text{MeV}}$$
 $m_H$ is the hydrogen **atom**: then the electrons cancel. Never mix a bare proton with an atomic mass.
 
 </details>
+
+<details><summary>🧭 <b>Use it:</b> when, when not, small example, 30-second question</summary>
+
+![4. How to use it](./assets/cards/c4-use.webp)
+
+**When do I use it?**
+
+- "Binding energy".
+
+**When does it fail?** With atomic masses use $m_H$, not the bare proton.
+
+**Do not mix it up with.** Total, and per nucleon.
+
+**Small example.** $28$ MeV for $4$ nucleons?
+
+$7$ MeV each.
+
+**30-second question.** More binding: more or less mass?
+
+<details><summary>Answer</summary>
+
+Less.
+
+</details>
+
+</details>
+
+📖 [Lesson 2: The missing mass](./00-learn.md#l2) · ✏️ [B4](./02-solved-numericals.md#b4) [B5](./02-solved-numericals.md#b5) [B6](./02-solved-numericals.md#b6) [B14](./02-solved-numericals.md#b14) [M9](./02-solved-numericals.md#m9) · 🎓 [JM6](./06-iit-jee.md#jm6) [JA6](./06-iit-jee.md#ja6)
 
 ---
 
@@ -117,6 +261,34 @@ Binding energy per nucleon: d $1.1$, He $7.1$, Fe $8.8$ (top), U $7.6$ MeV. Ener
 
 </details>
 
+<details><summary>🧭 <b>Use it:</b> when, when not, small example, 30-second question</summary>
+
+![5. How to use it](./assets/cards/c5-use.webp)
+
+**When do I use it?**
+
+- Values per nucleon are given.
+
+**When does it fail?** Multiply with **all** nucleons.
+
+**Do not mix it up with.** Top near iron, about $8.8$ MeV.
+
+**Small example.** $100$ nucleons climb $0.5$ MeV?
+
+$50$ MeV.
+
+**30-second question.** Who can give energy by joining?
+
+<details><summary>Answer</summary>
+
+The light ones.
+
+</details>
+
+</details>
+
+📖 [Lesson 3: The mountain of iron](./00-learn.md#l3) · ✏️ [M1](./02-solved-numericals.md#m1) [M14](./02-solved-numericals.md#m14) · 🎓 [JA10](./06-iit-jee.md#ja10)
+
 ---
 
 <a id="6-q-value"></a>
@@ -131,6 +303,34 @@ $$\boxed{Q=(m_{before}-m_{after})c^2=E_b(\text{after})-E_b(\text{before})}$$
 $Q\gt0$: energy comes out, as kinetic energy.
 
 </details>
+
+<details><summary>🧭 <b>Use it:</b> when, when not, small example, 30-second question</summary>
+
+![6. How to use it](./assets/cards/c6-use.webp)
+
+**When do I use it?**
+
+- Energy of a reaction.
+
+**When does it fail?** Positron: take $2m_e$ away when atomic masses are used.
+
+**Do not mix it up with.** $Q\gt0$: gives energy. $Q\lt0$: needs energy.
+
+**Small example.** Masses fall by $0.002$ u?
+
+$1.86$ MeV.
+
+**30-second question.** From binding energies?
+
+<details><summary>Answer</summary>
+
+After minus before.
+
+</details>
+
+</details>
+
+📖 [Lesson 4: Count the money: Q](./00-learn.md#l4) · ✏️ [B7](./02-solved-numericals.md#b7) [B8](./02-solved-numericals.md#b8) [B14](./02-solved-numericals.md#b14) [M10](./02-solved-numericals.md#m10) [A14](./02-solved-numericals.md#a14) · 🎓 [JM4](./06-iit-jee.md#jm4) [JM5](./06-iit-jee.md#jm5)
 
 ---
 
@@ -156,6 +356,34 @@ With atomic masses: $Q_{\beta^-}=(M_X-M_Y)c^2$, $Q_{\beta^+}=(M_X-M_Y-2m_e)c^2$.
 
 </details>
 
+<details><summary>🧭 <b>Use it:</b> when, when not, small example, 30-second question</summary>
+
+![7. How to use it](./assets/cards/c7-use.webp)
+
+**When do I use it?**
+
+- Equations of decays.
+
+**When does it fail?** $\beta^-$ **raises** $Z$.
+
+**Do not mix it up with.** $\alpha$: $A-4$, $Z-2$. $\gamma$: nothing changes.
+
+**Small example.** $Z=90$ sends $\beta^-$?
+
+$Z=91$.
+
+**30-second question.** How many $\alpha$ if $A$ falls by $12$?
+
+<details><summary>Answer</summary>
+
+$3$.
+
+</details>
+
+</details>
+
+📖 [Lesson 7: Three kinds of rays](./00-learn.md#l7) · ✏️ [B9](./02-solved-numericals.md#b9) [B15](./02-solved-numericals.md#b15) · 🎓 [JA4](./06-iit-jee.md#ja4) [JA5](./06-iit-jee.md#ja5)
+
 ---
 
 <a id="8-decay-law"></a>
@@ -176,6 +404,34 @@ $$T=\frac{0.693}\lambda,\qquad\tau=\frac1\lambda=1.44\thinspace T$$
 
 </details>
 
+<details><summary>🧭 <b>Use it:</b> when, when not, small example, 30-second question</summary>
+
+![8. How to use it](./assets/cards/c8-use.webp)
+
+**When do I use it?**
+
+- What is left after a time.
+
+**When does it fail?** After two half-lives $\dfrac14$ is left, not nothing.
+
+**Do not mix it up with.** $T=0.693\thinspace \tau$: half-life is shorter.
+
+**Small example.** $3$ half-lives?
+
+$\dfrac18$.
+
+**30-second question.** $90\%$ decayed after?
+
+<details><summary>Answer</summary>
+
+$3.3$ half-lives.
+
+</details>
+
+</details>
+
+📖 [Lesson 8: Halving](./00-learn.md#l8) · ✏️ [B10](./02-solved-numericals.md#b10) [B12](./02-solved-numericals.md#b12) [M4](./02-solved-numericals.md#m4) [M8](./02-solved-numericals.md#m8) [M15](./02-solved-numericals.md#m15) [A15](./02-solved-numericals.md#a15) · 🎓 [JM1](./06-iit-jee.md#jm1) [JM2](./06-iit-jee.md#jm2) [JM3](./06-iit-jee.md#jm3)
+
 ---
 
 <a id="9-activity"></a>
@@ -190,6 +446,34 @@ $$\boxed{A=\lambda N=A_0e^{-\lambda t}}$$
 $1$ Bq $=1$ decay per second; $1$ Ci $=3.7\times10^{10}$ Bq.
 
 </details>
+
+<details><summary>🧭 <b>Use it:</b> when, when not, small example, 30-second question</summary>
+
+![9. How to use it](./assets/cards/c9-use.webp)
+
+**When do I use it?**
+
+- Decays per second.
+
+**When does it fail?** Many nuclei with long $T$ can be less active than few with short $T$.
+
+**Do not mix it up with.** Activity falls with the same half-life as $N$.
+
+**Small example.** $\lambda=10^{-3}$, $N=10^6$?
+
+$1000$ Bq.
+
+**30-second question.** Needed unit of $\lambda$?
+
+<details><summary>Answer</summary>
+
+Per **second**.
+
+</details>
+
+</details>
+
+📖 [Lesson 9: Clicks per second](./00-learn.md#l9) · ✏️ [B11](./02-solved-numericals.md#b11) [B13](./02-solved-numericals.md#b13) [M5](./02-solved-numericals.md#m5) [M11](./02-solved-numericals.md#m11) [A7](./02-solved-numericals.md#a7) [A9](./02-solved-numericals.md#a9) [A12](./02-solved-numericals.md#a12) · 🎓 [JM2](./06-iit-jee.md#jm2) [JA1](./06-iit-jee.md#ja1) [JA7](./06-iit-jee.md#ja7)
 
 ---
 
@@ -210,6 +494,34 @@ About $200$ MeV. The new neutrons go on: factor $k$. $k=1$: reactor; $k\gt1$: gr
 
 </details>
 
+<details><summary>🧭 <b>Use it:</b> when, when not, small example, 30-second question</summary>
+
+![10. How to use it](./assets/cards/c10-use.webp)
+
+**When do I use it?**
+
+- Heavy nuclei split.
+
+**When does it fail?** $1$ kg does not give $mc^2$.
+
+**Do not mix it up with.** $200$ MeV $=3.2\times10^{-11}$ J.
+
+**Small example.** $1$ W?
+
+$3\times10^{10}$ per second.
+
+**30-second question.** Why a chain?
+
+<details><summary>Answer</summary>
+
+Each fission frees $2$–$3$ neutrons.
+
+</details>
+
+</details>
+
+📖 [Lesson 5: Splitting](./00-learn.md#l5) · ✏️ [M1](./02-solved-numericals.md#m1) [M2](./02-solved-numericals.md#m2) [M3](./02-solved-numericals.md#m3) [A11](./02-solved-numericals.md#a11) · 🎓 [JM5](./06-iit-jee.md#jm5) [JA6](./06-iit-jee.md#ja6)
+
 ---
 
 <a id="11-fusion"></a>
@@ -224,6 +536,34 @@ $${}^2_1\mathrm H+{}^3_1\mathrm H\to{}^4_2\mathrm{He}+{}^1_0\mathrm n+17.6\ \tex
 Per kilogram about $4$ times as much as fission. The nuclei push each other away, so $10^8$ K are needed. Sun: $4$ H → He, $26.7$ MeV.
 
 </details>
+
+<details><summary>🧭 <b>Use it:</b> when, when not, small example, 30-second question</summary>
+
+![11. How to use it](./assets/cards/c11-use.webp)
+
+**When do I use it?**
+
+- Light nuclei join.
+
+**When does it fail?** Less per event, but more per nucleon.
+
+**Do not mix it up with.** They must get close against the electric push: heat.
+
+**Small example.** D + T?
+
+$17.6$ MeV.
+
+**30-second question.** In the sun, in all?
+
+<details><summary>Answer</summary>
+
+$4$ H → He, $26.7$ MeV.
+
+</details>
+
+</details>
+
+📖 [Lesson 6: Joining](./00-learn.md#l6) · ✏️ [B8](./02-solved-numericals.md#b8) [M14](./02-solved-numericals.md#m14) [A10](./02-solved-numericals.md#a10) [A13](./02-solved-numericals.md#a13) · 🎓 [JM4](./06-iit-jee.md#jm4)
 
 ---
 
@@ -245,6 +585,34 @@ Reaction with $Q\lt0$, target at rest: $\boxed{K_{min}=\lvert Q\rvert\left(1+\fr
 
 </details>
 
+<details><summary>🧭 <b>Use it:</b> when, when not, small example, 30-second question</summary>
+
+![12. How to use it](./assets/cards/c12-use.webp)
+
+**When do I use it?**
+
+- Energy is shared between two parts.
+
+**When does it fail?** $Q$ is not the energy of the $\alpha$.
+
+**Do not mix it up with.** Two parts: fixed energies. Three ($\beta$): every value up to the maximum.
+
+**Small example.** $A=200$, $Q=5$ MeV?
+
+$K_\alpha=4.9$ MeV.
+
+**30-second question.** Why does the light one get more?
+
+<details><summary>Answer</summary>
+
+Same $p$, $K=\dfrac{p^2}{2m}$.
+
+</details>
+
+</details>
+
+📖 [Lesson 10: Who gets the energy?](./00-learn.md#l10) · ✏️ [M7](./02-solved-numericals.md#m7) [M10](./02-solved-numericals.md#m10) [A5](./02-solved-numericals.md#a5) [A8](./02-solved-numericals.md#a8) [A11](./02-solved-numericals.md#a11) · 🎓 [JA6](./06-iit-jee.md#ja6)
+
 ---
 
 <a id="13-two-ways-and-chains"></a>
@@ -260,6 +628,34 @@ $$N_B=\frac{\lambda_AN_0}{\lambda_B-\lambda_A}\left(e^{-\lambda_At}-e^{-\lambda_
 - $N_B$ largest: $\lambda_AN_A=\lambda_BN_B$. Very long-lived A: this equality holds all the time
 
 </details>
+
+<details><summary>🧭 <b>Use it:</b> when, when not, small example, 30-second question</summary>
+
+![13. How to use it](./assets/cards/c13-use.webp)
+
+**When do I use it?**
+
+- Two doors or a chain.
+
+**When does it fail?** Half-lives do not add, $\lambda$ add.
+
+**Do not mix it up with.** Like resistors in parallel.
+
+**Small example.** $10$ and $10$ min?
+
+$5$ min.
+
+**30-second question.** $N_B$ largest when?
+
+<details><summary>Answer</summary>
+
+As much comes as goes.
+
+</details>
+
+</details>
+
+📖 [Lesson 11: Two doors, and chains](./00-learn.md#l11) · ✏️ [B15](./02-solved-numericals.md#b15) [A1](./02-solved-numericals.md#a1) [A4](./02-solved-numericals.md#a4) · 🎓 [JM7](./06-iit-jee.md#jm7) [JA2](./06-iit-jee.md#ja2) [JA3](./06-iit-jee.md#ja3)
 
 ---
 
@@ -281,6 +677,34 @@ After one half-life half of the final value.
 
 </details>
 
+<details><summary>🧭 <b>Use it:</b> when, when not, small example, 30-second question</summary>
+
+![14. How to use it](./assets/cards/c14-use.webp)
+
+**When do I use it?**
+
+- Made and decaying together.
+
+**When does it fail?** It does not grow for ever: limit $\dfrac P\lambda$.
+
+**Do not mix it up with.** Like charging a capacitor.
+
+**Small example.** $P=100$ per s, $\lambda=0.01$?
+
+$10^4$ nuclei.
+
+**30-second question.** After one half-life from zero?
+
+<details><summary>Answer</summary>
+
+Half of the limit.
+
+</details>
+
+</details>
+
+📖 [Lesson 12: A factory of nuclei](./00-learn.md#l12) · ✏️ [A3](./02-solved-numericals.md#a3) · 🎓 [JA9](./06-iit-jee.md#ja9)
+
 ---
 
 <a id="15-dating"></a>
@@ -294,6 +718,34 @@ After one half-life half of the final value.
 - rocks: daughter $D$, parent $N$: $\frac DN=2^{t/T}-1$
 
 </details>
+
+<details><summary>🧭 <b>Use it:</b> when, when not, small example, 30-second question</summary>
+
+![15. How to use it](./assets/cards/c15-use.webp)
+
+**When do I use it?**
+
+- "How old".
+
+**When does it fail?** For rocks: start = uranium + lead, not only uranium.
+
+**Do not mix it up with.** Wood: activity ratio. Rock: number ratio.
+
+**Small example.** Activity $\dfrac14$ of living wood?
+
+$2$ half-lives.
+
+**30-second question.** $\log_2x=$?
+
+<details><summary>Answer</summary>
+
+$\dfrac{\ln x}{0.693}$.
+
+</details>
+
+</details>
+
+📖 [Lesson 13: Clocks for millions of years](./00-learn.md#l13) · ✏️ [M6](./02-solved-numericals.md#m6) [A2](./02-solved-numericals.md#a2) · 🎓 [JA3](./06-iit-jee.md#ja3) [JA8](./06-iit-jee.md#ja8)
 
 ---
 
@@ -309,6 +761,34 @@ $$U=\frac35\cdot\frac{Z(Z-1)}R\cdot1.44\ \text{MeV fm}$$
 Two mirror nuclei (N and Z exchanged) differ only by this: gives $R$.
 
 </details>
+
+<details><summary>🧭 <b>Use it:</b> when, when not, small example, 30-second question</summary>
+
+![16. How to use it](./assets/cards/c16-use.webp)
+
+**When do I use it?**
+
+- Two nuclei with $p$ and $n$ exchanged.
+
+**When does it fail?** The strong part is the same and drops out.
+
+**Do not mix it up with.** $Z(Z-1)$: pairs of protons.
+
+**Small example.** $Z=8$ and $7$?
+
+$56-42=14$.
+
+**30-second question.** Who is less bound?
+
+<details><summary>Answer</summary>
+
+The one with more protons.
+
+</details>
+
+</details>
+
+📖 [Lesson 1: A drop of nuclear water](./00-learn.md#l1) · ✏️ [A6](./02-solved-numericals.md#a6) · 🎓 [JA10](./06-iit-jee.md#ja10)
 
 ---
 

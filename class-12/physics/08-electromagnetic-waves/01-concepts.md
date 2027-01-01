@@ -4,11 +4,13 @@
 > **Prerequisites:** capacitor (Chapter 2), Ampère's law (Chapter 4), Faraday's law (Chapter 6), waves $y=A\sin(kx-\omega t)$ (Class 11, Ch 14)
 > **JEE weightage:** Medium: one sure question in every JEE Main paper (direction and size of $\vec B$, intensity, spectrum). Easy marks. In Advanced: radiation pressure, energy flow.
 
-> 🌱 **New to this chapter? Start with [Learn It Step by Step](./00-learn.md).** This page is for revision.
+> 🌱 **New to this chapter? Start with [Learn It Step by Step](./00-learn.md).** This page is the bridge from learning to solving: open **🧭 Use it** in every section.
 
 > 🖨️ **Print it in colour:** [concepts.pdf](./assets/concepts.pdf)
 
 ## 📑 Index
+
+**Stuck on a question? Start here:** [🧭 Which idea do I need?](#which-idea)
 
 1. [The missing current](#1-the-missing-current)
 2. [Ampère–Maxwell](#2-amp-re-maxwell)
@@ -40,6 +42,35 @@ Related: [Solved Numericals](./02-solved-numericals.md) · [Practice Range](./03
 
 ---
 
+<a id="which-idea"></a>
+## 🧭 Which idea do I need?
+
+![Which idea do I need?](./assets/cards/which-idea.webp)
+
+<details><summary>📝 Text version (with links)</summary>
+
+| The question says | Think of | Section |
+|---|---|---|
+| a capacitor is being charged, "displacement current" | $i_d=\varepsilon_0A\frac{dE}{dt}$ = wire current | [1](#1-the-missing-current) |
+| $B$ between round plates | Ampère with $i_d$: inside $\propto r$, outside $\frac1r$ | [2](#2-amp-re-maxwell) |
+| "which law says" | Maxwell's four laws | [3](#3-maxwell-s-four-laws) |
+| directions of $\vec E$, $\vec B$ and the way | $\hat E\times\hat B=\hat c$, $E_0=cB_0$ | [4](#4-the-wave) |
+| wavelength, frequency, a medium | $v=f\lambda$, $v=\frac cn$, $n=\sqrt{\mu_r\varepsilon_r}$ | [5](#5-speed) |
+| a formula with $\sin(kx\pm\omega t)$ | $\lambda=\frac{2\pi}k$; $+$ means backwards | [6](#6-reading-the-equation) |
+| W/m², energy density | $I=\frac12\varepsilon_0cE_0^2$ | [7](#7-energy-and-intensity) |
+| "push", "force of light" | $\frac Ic$ black, $\frac{2I}c$ mirror | [8](#8-momentum-and-pressure) |
+| "order", "which kind of wave" | spectrum | [9](#9-the-spectrum) |
+| use, source, photon energy | table; $E=\frac{1240}\lambda$ eV (nm) | [10](#10-sources-and-uses) |
+| lamp, Sun, distance | $I=\frac P{4\pi r^2}$ | [11](#11-point-source) |
+| a charge in the wave | $F_E=qE$, $\frac{F_B}{F_E}=\frac vc$ | [12](#12-force-on-a-charge) |
+| slanted light, ball, "reflects ...%" | $(1+\rho)\frac Ic$, cosine squared | [13](#13-slanted-and-partly-reflectin) |
+| $E_0$ and $I$ inside glass | $I=\frac12n\varepsilon_0cE_0^2$ | [14](#14-waves-in-matter) |
+| "where does the energy flow" | $S=\frac{EB}{\mu_0}$ | [15](#15-energy-flow) |
+
+</details>
+
+---
+
 <a id="1-the-missing-current"></a>
 ## 1. The missing current
 
@@ -58,6 +89,34 @@ $$\boxed{i_d=\varepsilon_0\frac{d\Phi_E}{dt}=\varepsilon_0A\frac{dE}{dt}=C\frac{
 While the capacitor is charged: $i_d$ (between the plates) $=i$ (in the wire).
 
 </details>
+
+<details><summary>🧭 <b>Use it:</b> when, when not, small example, 30-second question</summary>
+
+![1. How to use it](./assets/cards/c1-use.webp)
+
+**When do I use it?**
+
+- $E$ between plates changes.
+
+**When does it fail?** No charges cross the gap.
+
+**Do not mix it up with.** $i_d$ in the gap = $i$ in the wire.
+
+**Small example.** Charging current $2$ A?
+
+$i_d=2$ A in all.
+
+**30-second question.** After charging?
+
+<details><summary>Answer</summary>
+
+$0$.
+
+</details>
+
+</details>
+
+📖 [Lesson 1: The missing current](./00-learn.md#l1) · ✏️ [B1](./02-solved-numericals.md#b1) [B2](./02-solved-numericals.md#b2) [M13](./02-solved-numericals.md#m13) [A14](./02-solved-numericals.md#a14)
 
 ---
 
@@ -79,6 +138,34 @@ Round plates of radius $R$:
 
 </details>
 
+<details><summary>🧭 <b>Use it:</b> when, when not, small example, 30-second question</summary>
+
+![2. How to use it](./assets/cards/c2-use.webp)
+
+**When do I use it?**
+
+- Magnetic field near a charging capacitor.
+
+**When does it fail?** Inside, not the whole $i_d$ counts.
+
+**Do not mix it up with.** Like a thick wire: $B\propto r$, then $\dfrac1r$.
+
+**Small example.** $B$ on the axis?
+
+$0$.
+
+**30-second question.** Where is it greatest?
+
+<details><summary>Answer</summary>
+
+At the edge of the plates.
+
+</details>
+
+</details>
+
+📖 [Lesson 2: The field inside the gap](./00-learn.md#l2) · ✏️ [M1](./02-solved-numericals.md#m1) [M2](./02-solved-numericals.md#m2) [A7](./02-solved-numericals.md#a7)
+
 ---
 
 <a id="3-maxwell-s-four-laws"></a>
@@ -96,6 +183,34 @@ Round plates of radius $R$:
 | Ampère–Maxwell | current **and** changing $\vec E$ make $\vec B$ |
 
 </details>
+
+<details><summary>🧭 <b>Use it:</b> when, when not, small example, 30-second question</summary>
+
+![3. How to use it](./assets/cards/c3-use.webp)
+
+**When do I use it?**
+
+- A question about the meaning of the laws.
+
+**When does it fail?** There is no magnetic charge.
+
+**Do not mix it up with.** Changing $B$ makes $E$. Changing $E$ makes $B$.
+
+**Small example.** Flux of $\vec B$ through a ball?
+
+$0$.
+
+**30-second question.** What sends out waves?
+
+<details><summary>Answer</summary>
+
+Accelerated charges.
+
+</details>
+
+</details>
+
+📖 [Lesson 3: Four laws and a swinging charge](./00-learn.md#l3) · ✏️ [A7](./02-solved-numericals.md#a7)
 
 ---
 
@@ -119,6 +234,34 @@ $$\boxed{E_0=cB_0,\qquad\vec B=\frac1c\thinspace \hat c\times\vec E}$$
 
 </details>
 
+<details><summary>🧭 <b>Use it:</b> when, when not, small example, 30-second question</summary>
+
+![4. How to use it](./assets/cards/c4-use.webp)
+
+**When do I use it?**
+
+- Two of the three directions are known.
+
+**When does it fail?** $E$ and $B$ are in step, not $90°$ apart in time.
+
+**Do not mix it up with.** $\vec E\times\vec B$ gives the way; $\hat c\times\hat E$ gives $\hat B$.
+
+**Small example.** $\vec E$ along $y$, way along $z$?
+
+$\vec B$ along $-x$.
+
+**30-second question.** $E_0=300$ V/m: $B_0$?
+
+<details><summary>Answer</summary>
+
+$10^{-6}$ T.
+
+</details>
+
+</details>
+
+📖 [Lesson 4: How the wave looks](./00-learn.md#l4) · ✏️ [B5](./02-solved-numericals.md#b5) [B6](./02-solved-numericals.md#b6) [A8](./02-solved-numericals.md#a8) · 🎓 [JM1](./06-iit-jee.md#jm1) [JM5](./06-iit-jee.md#jm5) [JM6](./06-iit-jee.md#jm6)
+
 ---
 
 <a id="5-speed"></a>
@@ -138,6 +281,34 @@ In matter $f$ stays; $v$ and $\lambda$ become smaller by $n$.
 
 </details>
 
+<details><summary>🧭 <b>Use it:</b> when, when not, small example, 30-second question</summary>
+
+![5. How to use it](./assets/cards/c5-use.webp)
+
+**When do I use it?**
+
+- Wavelength or a medium.
+
+**When does it fail?** The frequency does **not** change in glass.
+
+**Do not mix it up with.** $v$ and $\lambda$ become smaller by $n$.
+
+**Small example.** $100$ MHz in air?
+
+$3$ m.
+
+**30-second question.** $n=2$, $\lambda=600$ nm outside?
+
+<details><summary>Answer</summary>
+
+$300$ nm inside.
+
+</details>
+
+</details>
+
+📖 [Lesson 5: Fast, and a little slower in glass](./00-learn.md#l5) · ✏️ [B3](./02-solved-numericals.md#b3) [B4](./02-solved-numericals.md#b4) [B7](./02-solved-numericals.md#b7) [B8](./02-solved-numericals.md#b8) [M6](./02-solved-numericals.md#m6) [M10](./02-solved-numericals.md#m10) [M12](./02-solved-numericals.md#m12) [A9](./02-solved-numericals.md#a9) · 🎓 [JM3](./06-iit-jee.md#jm3) [JM4](./06-iit-jee.md#jm4) [JA3](./06-iit-jee.md#ja3)
+
 ---
 
 <a id="6-reading-the-equation"></a>
@@ -153,6 +324,34 @@ Sign $-$: to $+x$. Sign $+$: to $-x$. In the bracket stands the direction, in fr
 
 </details>
 
+<details><summary>🧭 <b>Use it:</b> when, when not, small example, 30-second question</summary>
+
+![6. How to use it](./assets/cards/c6-use.webp)
+
+**When do I use it?**
+
+- The wave is given as a sine.
+
+**When does it fail?** $kx+\omega t$ runs to **minus** $x$.
+
+**Do not mix it up with.** $k$ stands at the place, $\omega$ at the time. $\dfrac\omega k=v$.
+
+**Small example.** $\sin(2\pi x-\dots)$ (SI)?
+
+$\lambda=1$ m.
+
+**30-second question.** $\omega=3\times10^8$, $k=1$: vacuum?
+
+<details><summary>Answer</summary>
+
+Yes, $v=c$.
+
+</details>
+
+</details>
+
+📖 [Lesson 6: Read the equation](./00-learn.md#l6) · ✏️ [B14](./02-solved-numericals.md#b14) [M5](./02-solved-numericals.md#m5) · 🎓 [JM3](./06-iit-jee.md#jm3) [JA2](./06-iit-jee.md#ja2)
+
 ---
 
 <a id="7-energy-and-intensity"></a>
@@ -167,6 +366,34 @@ $$\boxed{\bar u=\frac12\varepsilon_0E_0^2=\frac{B_0^2}{2\mu_0},\qquad I=\bar u\t
 Half of the energy is electric, half magnetic.
 
 </details>
+
+<details><summary>🧭 <b>Use it:</b> when, when not, small example, 30-second question</summary>
+
+![7. How to use it](./assets/cards/c7-use.webp)
+
+**When do I use it?**
+
+- Intensity, energy, peak field.
+
+**When does it fail?** The mean has a $\dfrac12$.
+
+**Do not mix it up with.** $\bar u$ per volume, $I=\bar u\thinspace c$ per area and second.
+
+**Small example.** $E_0$ doubled?
+
+$I$ four times.
+
+**30-second question.** $E$ and $B$: which carries more energy?
+
+<details><summary>Answer</summary>
+
+Both the same.
+
+</details>
+
+</details>
+
+📖 [Lesson 7: The energy in the wave](./00-learn.md#l7) · ✏️ [B9](./02-solved-numericals.md#b9) [B10](./02-solved-numericals.md#b10) [M3](./02-solved-numericals.md#m3) [M7](./02-solved-numericals.md#m7) [M11](./02-solved-numericals.md#m11) · 🎓 [JM2](./06-iit-jee.md#jm2) [JM7](./06-iit-jee.md#jm7)
 
 ---
 
@@ -190,6 +417,34 @@ Force $=$ pressure $\times$ area $=\frac Pc$ or $\frac{2P}c$ ($P$ power).
 
 </details>
 
+<details><summary>🧭 <b>Use it:</b> when, when not, small example, 30-second question</summary>
+
+![8. How to use it](./assets/cards/c8-use.webp)
+
+**When do I use it?**
+
+- Force or momentum of light.
+
+**When does it fail?** Black: factor $1$. Only a mirror has $2$.
+
+**Do not mix it up with.** Momentum $\dfrac Uc$, force $\dfrac Pc$.
+
+**Small example.** $3$ W on a black plate?
+
+$10^{-8}$ N.
+
+**30-second question.** Is the area needed if the power is given?
+
+<details><summary>Answer</summary>
+
+No.
+
+</details>
+
+</details>
+
+📖 [Lesson 8: Light pushes](./00-learn.md#l8) · ✏️ [B11](./02-solved-numericals.md#b11) [M4](./02-solved-numericals.md#m4) [M9](./02-solved-numericals.md#m9) [A6](./02-solved-numericals.md#a6) · 🎓 [JM8](./06-iit-jee.md#jm8) [JM9](./06-iit-jee.md#jm9) [JM10](./06-iit-jee.md#jm10)
+
 ---
 
 <a id="9-the-spectrum"></a>
@@ -208,6 +463,34 @@ Order, long to short: **radio, micro, infrared, visible, ultraviolet, X, gamma**
 $$E_{photon}\text{ in eV}=\frac{1240}{\lambda\text{ in nm}}$$
 
 </details>
+
+<details><summary>🧭 <b>Use it:</b> when, when not, small example, 30-second question</summary>
+
+![9. How to use it](./assets/cards/c9-use.webp)
+
+**When do I use it?**
+
+- Names and order.
+
+**When does it fail?** Long wavelength means **small** energy.
+
+**Do not mix it up with.** Gamma: from nuclei. X: from electrons.
+
+**Small example.** Which is longer: infrared or ultraviolet?
+
+Infrared.
+
+**30-second question.** Speed of all in vacuum?
+
+<details><summary>Answer</summary>
+
+Equal: $c$.
+
+</details>
+
+</details>
+
+📖 [Lesson 9: One family, seven names](./00-learn.md#l9) · ✏️ [B12](./02-solved-numericals.md#b12) [A11](./02-solved-numericals.md#a11)
 
 ---
 
@@ -232,6 +515,34 @@ The borders overlap.
 
 </details>
 
+<details><summary>🧭 <b>Use it:</b> when, when not, small example, 30-second question</summary>
+
+![10. How to use it](./assets/cards/c10-use.webp)
+
+**When do I use it?**
+
+- Use, source or photon.
+
+**When does it fail?** Infrared is no "heat ray" only: every band carries energy.
+
+**Do not mix it up with.** Power = number of photons × energy of one.
+
+**Small example.** $1240$ nm?
+
+$1$ eV.
+
+**30-second question.** Radio photons: single ones noticed?
+
+<details><summary>Answer</summary>
+
+No, far too small.
+
+</details>
+
+</details>
+
+📖 [Lesson 9: One family, seven names](./00-learn.md#l9) · ✏️ [B13](./02-solved-numericals.md#b13) [B15](./02-solved-numericals.md#b15) [M8](./02-solved-numericals.md#m8) [M14](./02-solved-numericals.md#m14) [A15](./02-solved-numericals.md#a15)
+
 ---
 
 <a id="11-point-source"></a>
@@ -250,6 +561,34 @@ $$\boxed{E_0=\frac{\sqrt{60P}}r\quad\text{(SI)}}$$
 
 </details>
 
+<details><summary>🧭 <b>Use it:</b> when, when not, small example, 30-second question</summary>
+
+![11. How to use it](./assets/cards/c11-use.webp)
+
+**When do I use it?**
+
+- A lamp shines to all sides.
+
+**When does it fail?** $4\pi r^2$, not $\pi r^2$.
+
+**Do not mix it up with.** $I\propto\dfrac1{r^2}$, but $E_0\propto\dfrac1r$.
+
+**Small example.** Distance × $3$: $E_0$?
+
+$\dfrac13$.
+
+**30-second question.** And $I$?
+
+<details><summary>Answer</summary>
+
+$\dfrac19$.
+
+</details>
+
+</details>
+
+📖 [Lesson 10: A lamp far away](./00-learn.md#l10) · ✏️ [M3](./02-solved-numericals.md#m3) [M15](./02-solved-numericals.md#m15) [A1](./02-solved-numericals.md#a1) · 🎓 [JM8](./06-iit-jee.md#jm8)
+
 ---
 
 <a id="12-force-on-a-charge"></a>
@@ -262,6 +601,34 @@ $$\boxed{E_0=\frac{\sqrt{60P}}r\quad\text{(SI)}}$$
 $F_E=qE$, $F_B=qvB=qE\frac vc$: the magnetic part is smaller by $\frac vc$.
 
 </details>
+
+<details><summary>🧭 <b>Use it:</b> when, when not, small example, 30-second question</summary>
+
+![12. How to use it](./assets/cards/c12-use.webp)
+
+**When do I use it?**
+
+- A charge or an antenna in the wave.
+
+**When does it fail?** The magnetic push is tiny at small speed.
+
+**Do not mix it up with.** Rod along $\vec E$, coil **across** $\vec B$.
+
+**Small example.** $v=0.1c$: ratio?
+
+$F_B=0.1F_E$.
+
+**30-second question.** Charge at rest?
+
+<details><summary>Answer</summary>
+
+Only $F_E$.
+
+</details>
+
+</details>
+
+📖 [Lesson 12: In matter, and on charges](./00-learn.md#l12) · ✏️ [A2](./02-solved-numericals.md#a2) [A13](./02-solved-numericals.md#a13) · 🎓 [JA3](./06-iit-jee.md#ja3)
 
 ---
 
@@ -279,6 +646,34 @@ $F_E=qE$, $F_B=qvB=qE\frac vc$: the magnetic part is smaller by $\frac vc$.
 
 </details>
 
+<details><summary>🧭 <b>Use it:</b> when, when not, small example, 30-second question</summary>
+
+![13. How to use it](./assets/cards/c13-use.webp)
+
+**When do I use it?**
+
+- Light falls at an angle or is partly reflected.
+
+**When does it fail?** Also absorbed light pushes.
+
+**Do not mix it up with.** One cosine: less light per area. Second cosine: only the normal part.
+
+**Small example.** $\rho=0.5$?
+
+$1.5\thinspace \dfrac Ic$.
+
+**30-second question.** Mirror at $60°$: part of the straight pressure?
+
+<details><summary>Answer</summary>
+
+$\dfrac14$.
+
+</details>
+
+</details>
+
+📖 [Lesson 11: Slanted light, balls and sails](./00-learn.md#l11) · ✏️ [A3](./02-solved-numericals.md#a3) [A4](./02-solved-numericals.md#a4) [A5](./02-solved-numericals.md#a5) · 🎓 [JM10](./06-iit-jee.md#jm10)
+
 ---
 
 <a id="14-waves-in-matter"></a>
@@ -292,6 +687,34 @@ $F_E=qE$, $F_B=qvB=qE\frac vc$: the magnetic part is smaller by $\frac vc$.
 
 </details>
 
+<details><summary>🧭 <b>Use it:</b> when, when not, small example, 30-second question</summary>
+
+![14. How to use it](./assets/cards/c14-use.webp)
+
+**When do I use it?**
+
+- Intensity inside a medium.
+
+**When does it fail?** $E_0$ can fall although most light goes in.
+
+**Do not mix it up with.** Same $I$: smaller $E_0$, larger $B_0$.
+
+**Small example.** $n=4$, same $I$?
+
+$E_0$ is half.
+
+**30-second question.** $\dfrac{E_0}{B_0}$ in the medium?
+
+<details><summary>Answer</summary>
+
+$\dfrac cn$.
+
+</details>
+
+</details>
+
+📖 [Lesson 12: In matter, and on charges](./00-learn.md#l12) · ✏️ [M6](./02-solved-numericals.md#m6) [A10](./02-solved-numericals.md#a10) · 🎓 [JA3](./06-iit-jee.md#ja3)
+
 ---
 
 <a id="15-energy-flow"></a>
@@ -304,6 +727,34 @@ $F_E=qE$, $F_B=qvB=qE\frac vc$: the magnetic part is smaller by $\frac vc$.
 $$\vec S=\frac{\vec E\times\vec B}{\mu_0},\qquad I=\text{mean of }S=\frac{E_0B_0}{2\mu_0}$$
 
 </details>
+
+<details><summary>🧭 <b>Use it:</b> when, when not, small example, 30-second question</summary>
+
+![15. How to use it](./assets/cards/c15-use.webp)
+
+**When do I use it?**
+
+- Direction of energy.
+
+**When does it fail?** It does not run **inside** the wire.
+
+**Do not mix it up with.** $S$ is the same as intensity at one moment.
+
+**Small example.** Wire with resistance: direction of $S$?
+
+Into the wire.
+
+**30-second question.** In a light wave?
+
+<details><summary>Answer</summary>
+
+Along $\hat c$.
+
+</details>
+
+</details>
+
+📖 [Lesson 13: Where the energy flows](./00-learn.md#l13) · ✏️ [A12](./02-solved-numericals.md#a12)
 
 ---
 

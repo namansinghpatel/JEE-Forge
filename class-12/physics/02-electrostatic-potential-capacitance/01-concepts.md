@@ -4,11 +4,13 @@
 > **Prerequisites:** Chapter 1 (field, dipole, Gauss), work and energy (Class 11, Ch 4), simple derivatives and integrals
 > **JEE weightage:** Very high: one or two questions in every JEE Main paper, mostly capacitors. In Advanced: shells, slabs, energy balance and networks.
 
-> 🌱 **New to this chapter? Start with [Learn It Step by Step](./00-learn.md).** This page is for revision.
+> 🌱 **New to this chapter? Start with [Learn It Step by Step](./00-learn.md).** This page is the bridge from learning to solving: open **🧭 Use it** in every section.
 
 > 🖨️ **Print it in colour:** [concepts.pdf](./assets/concepts.pdf)
 
 ## 📑 Index
+
+**Stuck on a question? Start here:** [🧭 Which idea do I need?](#which-idea)
 
 1. [Potential](#1-potential)
 2. [Potential of charges](#2-potential-of-charges)
@@ -42,6 +44,37 @@ Related: [Solved Numericals](./02-solved-numericals.md) · [Practice Range](./03
 
 ---
 
+<a id="which-idea"></a>
+## 🧭 Which idea do I need?
+
+![Which idea do I need?](./assets/cards/which-idea.webp)
+
+<details><summary>📝 Text version (with links)</summary>
+
+| The question says | Think of | Section |
+|---|---|---|
+| "moved from ... V to ... V", eV, speed after a voltage | $W=q\thinspace \Delta V$; energy | [1](#1-potential) |
+| several charges, potential | add numbers with signs: $\sum\frac{kq}r$ | [2](#2-potential-of-charges) |
+| $V(x,y)$ is given | $E=-$ slope, each direction by itself | [3](#3-potential-and-field) |
+| "along the surface", "once around" | same potential: no work | [4](#4-equipotential-surfaces) |
+| $\pm q$ close together, $V$ | $\frac{kp\cos\theta}{r^2}$ | [5](#5-potential-of-a-dipole) |
+| "work to build", "released" | count the pairs: $\frac{kq_iq_j}{r_{ij}}$ | [6](#6-energy-of-several-charges) |
+| ring, shell, solid ball | $V$ in the centre; solid ball $\frac32\frac{kQ}R$ | [7](#7-rings-shells-and-balls) |
+| metal, wire, earthed | one potential everywhere; earthed: $V=0$ | [8](#8-conductors) |
+| "capacitance", plates, ball | $C=\frac QV=\frac{\varepsilon_0A}d$ | [9](#9-capacitance) |
+| joined one after another or side by side | series: same $Q$; parallel: same $V$ | [10](#10-series-and-parallel) |
+| "energy", "energy density" | $\frac12CV^2=\frac{Q^2}{2C}$; $\frac12\varepsilon_0E^2$ | [11](#11-energy) |
+| a slab $K$ goes in | battery on: $V$ stays; off: $Q$ stays | [12](#12-dielectrics) |
+| "joined", "flow together" | charge stays, energy does not | [13](#13-sharing-charge) |
+| part of the gap filled, metal plate | layers: series; side by side: parallel | [14](#14-slabs-and-other-forms) |
+| bridge, ladder, cube | test ratios, symmetry, "the rest looks the same" | [15](#15-networks) |
+| two plates with any charges | outer faces equal, inner faces opposite | [16](#16-plates-and-shells-with-any-c) |
+| pull the plates, force on a slab, heat | account with the battery | [17](#17-energy-balance) |
+
+</details>
+
+---
+
 <a id="1-potential"></a>
 ## 1. Potential
 
@@ -65,6 +98,34 @@ $$\boxed{V=\frac Uq\qquad W_{outer}=q(V_B-V_A)}$$
 
 </details>
 
+<details><summary>🧭 <b>Use it:</b> when, when not, small example, 30-second question</summary>
+
+![1. How to use it](./assets/cards/c1-use.webp)
+
+**When do I use it?**
+
+- Work, energy or speed of a charge that passes a voltage.
+
+**When does it fail?** $V$ alone is no energy: it is energy **per charge**.
+
+**Do not mix it up with.** $1$ eV is an energy, $1$ V is not.
+
+**Small example.** $3$ μC from $50$ V to $20$ V: work needed?
+
+$3\cdot(-30)=-90$ μJ: the field does the work.
+
+**30-second question.** An electron runs by itself to which side?
+
+<details><summary>Answer</summary>
+
+To the higher potential.
+
+</details>
+
+</details>
+
+📖 [Lesson 1: Every place has a height](./00-learn.md#l1), [Lesson 2: From volts to speed](./00-learn.md#l2) · ✏️ [B2](./02-solved-numericals.md#b2) [B3](./02-solved-numericals.md#b3) [M5](./02-solved-numericals.md#m5) · 🎓 [JM3](./06-iit-jee.md#jm3) [JA9](./06-iit-jee.md#ja9)
+
 ---
 
 <a id="2-potential-of-charges"></a>
@@ -87,6 +148,34 @@ All charge at the same distance (ring, arc, on the axis of a ring): $V=\dfrac{kQ
 > $V=0$ does not mean $E=0$, and $E=0$ does not mean $V=0$. In the middle of a dipole $V=0$, $E\ne0$. In the middle of two equal charges $E=0$, $V\ne0$.
 
 </details>
+
+<details><summary>🧭 <b>Use it:</b> when, when not, small example, 30-second question</summary>
+
+![2. How to use it](./assets/cards/c2-use.webp)
+
+**When do I use it?**
+
+- Potential of one or more charges.
+
+**When does it fail?** No arrows here: only numbers with signs.
+
+**Do not mix it up with.** $V\propto\dfrac1r$, but $E\propto\dfrac1{r^2}$.
+
+**Small example.** $+q$ and $-q$: $V$ in the middle?
+
+$0$, although $E$ is not zero.
+
+**30-second question.** Where is $V$ of a negative charge highest?
+
+<details><summary>Answer</summary>
+
+Far away: $0$.
+
+</details>
+
+</details>
+
+📖 [Lesson 3: Heights just add](./00-learn.md#l3) · ✏️ [B1](./02-solved-numericals.md#b1) [B4](./02-solved-numericals.md#b4) [M1](./02-solved-numericals.md#m1) [A9](./02-solved-numericals.md#a9) · 🎓 [JM1](./06-iit-jee.md#jm1) [JM3](./06-iit-jee.md#jm3) [JA2](./06-iit-jee.md#ja2)
 
 ---
 
@@ -114,6 +203,34 @@ The field is the **slope** of the potential. It points downhill.
 
 </details>
 
+<details><summary>🧭 <b>Use it:</b> when, when not, small example, 30-second question</summary>
+
+![3. How to use it](./assets/cards/c3-use.webp)
+
+**When do I use it?**
+
+- $V$ as a formula or a graph, field wanted.
+
+**When does it fail?** $E=\dfrac Vd$ only for an **even** field.
+
+**Do not mix it up with.** $V=0$ does not mean $E=0$.
+
+**Small example.** $V=5x$ (V, m)?
+
+$E_x=-5$ V/m.
+
+**30-second question.** $V$ is constant in a region. $E$?
+
+<details><summary>Answer</summary>
+
+Zero.
+
+</details>
+
+</details>
+
+📖 [Lesson 4: The slope is the field](./00-learn.md#l4) · ✏️ [B6](./02-solved-numericals.md#b6) [M3](./02-solved-numericals.md#m3) · 🎓 [JM2](./06-iit-jee.md#jm2) [JA4](./06-iit-jee.md#ja4) [JA7](./06-iit-jee.md#ja7)
+
 ---
 
 <a id="4-equipotential-surfaces"></a>
@@ -138,6 +255,34 @@ All points with the same $V$.
 | dipole | the middle plane has $V=0$ |
 
 </details>
+
+<details><summary>🧭 <b>Use it:</b> when, when not, small example, 30-second question</summary>
+
+![4. How to use it](./assets/cards/c4-use.webp)
+
+**When do I use it?**
+
+- "Equipotential", motion on such a surface.
+
+**When does it fail?** Work is zero along the surface, not from one surface to another.
+
+**Do not mix it up with.** Field lines cross them at $90°$.
+
+**Small example.** Equipotential surfaces of a point charge?
+
+Balls around it.
+
+**30-second question.** Close together means?
+
+<details><summary>Answer</summary>
+
+Strong field.
+
+</details>
+
+</details>
+
+📖 [Lesson 5: Contour lines](./00-learn.md#l5) · ✏️ [B14](./02-solved-numericals.md#b14) [A9](./02-solved-numericals.md#a9) · 🎓 [JA8](./06-iit-jee.md#ja8) [JA9](./06-iit-jee.md#ja9)
 
 ---
 
@@ -164,6 +309,34 @@ $$\boxed{U=-\vec p\cdot\vec E=-pE\cos\theta}$$
 
 </details>
 
+<details><summary>🧭 <b>Use it:</b> when, when not, small example, 30-second question</summary>
+
+![5. How to use it](./assets/cards/c5-use.webp)
+
+**When do I use it?**
+
+- A short dipole and a far point, or a dipole that turns.
+
+**When does it fail?** On the middle plane $V=0$, but $E\ne0$.
+
+**Do not mix it up with.** $V\propto\dfrac1{r^2}$, field $\propto\dfrac1{r^3}$.
+
+**Small example.** $60°$ to the axis against $0°$?
+
+Half the potential.
+
+**30-second question.** Energy of a dipole in a field?
+
+<details><summary>Answer</summary>
+
+$-pE\cos\theta$.
+
+</details>
+
+</details>
+
+📖 [Lesson 6: A dipole on the hill](./00-learn.md#l6) · ✏️ [B12](./02-solved-numericals.md#b12) [B13](./02-solved-numericals.md#b13) · 🎓 [JM4](./06-iit-jee.md#jm4) [JA1](./06-iit-jee.md#ja1) [JA10](./06-iit-jee.md#ja10)
+
 ---
 
 <a id="6-energy-of-several-charges"></a>
@@ -187,6 +360,34 @@ $n$ charges have $\dfrac{n(n-1)}2$ pairs.
 
 </details>
 
+<details><summary>🧭 <b>Use it:</b> when, when not, small example, 30-second question</summary>
+
+![6. How to use it](./assets/cards/c6-use.webp)
+
+**When do I use it?**
+
+- Charges are brought together or let loose.
+
+**When does it fail?** Count each pair **once**.
+
+**Do not mix it up with.** $n$ charges: $\dfrac{n(n-1)}2$ pairs.
+
+**Small example.** Three charges $q$ in a triangle with side $a$?
+
+$\dfrac{3kq^2}a$.
+
+**30-second question.** Negative energy means?
+
+<details><summary>Answer</summary>
+
+They hold together.
+
+</details>
+
+</details>
+
+📖 [Lesson 7: The energy of a group](./00-learn.md#l7) · ✏️ [B5](./02-solved-numericals.md#b5) [M2](./02-solved-numericals.md#m2) [M4](./02-solved-numericals.md#m4) [A6](./02-solved-numericals.md#a6) · 🎓 [JM3](./06-iit-jee.md#jm3) [JA10](./06-iit-jee.md#ja10)
+
 ---
 
 <a id="7-rings-shells-and-balls"></a>
@@ -207,6 +408,34 @@ $n$ charges have $\dfrac{n(n-1)}2$ pairs.
 Between an inner shell ($q$, $a$) and an outer one ($b$): $V_a-V_b=kq\left(\dfrac1a-\dfrac1b\right)$. The outer charge drops out.
 
 </details>
+
+<details><summary>🧭 <b>Use it:</b> when, when not, small example, 30-second question</summary>
+
+![7. How to use it](./assets/cards/c7-use.webp)
+
+**When do I use it?**
+
+- Charge on a ring, shell or ball.
+
+**When does it fail?** Inside a shell $V$ is not zero, but as high as on the surface.
+
+**Do not mix it up with.** Solid insulating ball: centre $1.5$ times the surface.
+
+**Small example.** Ring: potential in the centre?
+
+$\dfrac{kQ}R$.
+
+**30-second question.** And the field there?
+
+<details><summary>Answer</summary>
+
+Zero.
+
+</details>
+
+</details>
+
+📖 [Lesson 3: Heights just add](./00-learn.md#l3), [Lesson 8: A metal has only one height](./00-learn.md#l8) · ✏️ [B11](./02-solved-numericals.md#b11) [M5](./02-solved-numericals.md#m5) [M6](./02-solved-numericals.md#m6) [A1](./02-solved-numericals.md#a1) [A7](./02-solved-numericals.md#a7) · 🎓 [JM1](./06-iit-jee.md#jm1) [JM3](./06-iit-jee.md#jm3) [JA2](./06-iit-jee.md#ja2)
 
 ---
 
@@ -231,6 +460,34 @@ $$\frac{q_1}{q_2}=\frac{R_1}{R_2},\qquad\frac{\sigma_1}{\sigma_2}=\frac{E_1}{E_2
 
 </details>
 
+<details><summary>🧭 <b>Use it:</b> when, when not, small example, 30-second question</summary>
+
+![8. How to use it](./assets/cards/c8-use.webp)
+
+**When do I use it?**
+
+- Metals, wires between balls, "earthed".
+
+**When does it fail?** Earthed means $V=0$, not $Q=0$.
+
+**Do not mix it up with.** Joined balls: same $V$, **more** charge on the larger one, stronger field at the smaller one.
+
+**Small example.** Balls $R$ and $3R$ joined: charges?
+
+$1:3$.
+
+**30-second question.** Where are sparks most likely?
+
+<details><summary>Answer</summary>
+
+At sharp points.
+
+</details>
+
+</details>
+
+📖 [Lesson 8: A metal has only one height](./00-learn.md#l8) · ✏️ [B11](./02-solved-numericals.md#b11) [M7](./02-solved-numericals.md#m7) [M14](./02-solved-numericals.md#m14) [A2](./02-solved-numericals.md#a2) [A12](./02-solved-numericals.md#a12) · 🎓 [JM1](./06-iit-jee.md#jm1) [JM5](./06-iit-jee.md#jm5) [JA2](./06-iit-jee.md#ja2)
+
 ---
 
 <a id="9-capacitance"></a>
@@ -254,6 +511,34 @@ Field between the plates: $E=\dfrac\sigma{\varepsilon_0}=\dfrac Q{\varepsilon_0A
 
 </details>
 
+<details><summary>🧭 <b>Use it:</b> when, when not, small example, 30-second question</summary>
+
+![9. How to use it](./assets/cards/c9-use.webp)
+
+**When do I use it?**
+
+- "Capacitance", "plates".
+
+**When does it fail?** $C$ does not depend on $Q$ or $V$.
+
+**Do not mix it up with.** Larger area: more. Larger gap: less.
+
+**Small example.** Area doubled, gap halved?
+
+$4C$.
+
+**30-second question.** Single ball?
+
+<details><summary>Answer</summary>
+
+$C=\dfrac Rk$.
+
+</details>
+
+</details>
+
+📖 [Lesson 9: Storing charge: the capacitor](./00-learn.md#l9) · ✏️ [B7](./02-solved-numericals.md#b7) [B8](./02-solved-numericals.md#b8) [B15](./02-solved-numericals.md#b15) [A11](./02-solved-numericals.md#a11) [A15](./02-solved-numericals.md#a15) · 🎓 [JM7](./06-iit-jee.md#jm7)
+
 ---
 
 <a id="10-series-and-parallel"></a>
@@ -276,6 +561,34 @@ Field between the plates: $E=\dfrac\sigma{\varepsilon_0}=\dfrac Q{\varepsilon_0A
 > It is just the other way round as with resistors.
 
 </details>
+
+<details><summary>🧭 <b>Use it:</b> when, when not, small example, 30-second question</summary>
+
+![10. How to use it](./assets/cards/c10-use.webp)
+
+**When do I use it?**
+
+- Several capacitors.
+
+**When does it fail?** The rules are reversed compared with resistors.
+
+**Do not mix it up with.** Series: result smaller than the smallest. Parallel: sum.
+
+**Small example.** Three times $6$ μF in series?
+
+$2$ μF.
+
+**30-second question.** In series, which one has the larger voltage?
+
+<details><summary>Answer</summary>
+
+The smaller capacitance.
+
+</details>
+
+</details>
+
+📖 [Lesson 10: Joining capacitors](./00-learn.md#l10) · ✏️ [B9](./02-solved-numericals.md#b9) [M13](./02-solved-numericals.md#m13) [A5](./02-solved-numericals.md#a5) [A8](./02-solved-numericals.md#a8) [A14](./02-solved-numericals.md#a14) · 🎓 [JM8](./06-iit-jee.md#jm8) [JA3](./06-iit-jee.md#ja3) [JA6](./06-iit-jee.md#ja6)
 
 ---
 
@@ -301,6 +614,34 @@ $$u=\frac12\varepsilon_0E^2$$
 $$F=\frac{Q^2}{2\varepsilon_0A}=\frac12\frac{\varepsilon_0AV^2}{d^2}$$
 
 </details>
+
+<details><summary>🧭 <b>Use it:</b> when, when not, small example, 30-second question</summary>
+
+![11. How to use it](./assets/cards/c11-use.webp)
+
+**When do I use it?**
+
+- Stored energy.
+
+**When does it fail?** Choose the formula by what stays constant.
+
+**Do not mix it up with.** $\dfrac12QV$ is stored, $QV$ comes from the battery.
+
+**Small example.** $V$ doubled: energy?
+
+$4$ times.
+
+**30-second question.** Where does the energy sit?
+
+<details><summary>Answer</summary>
+
+In the field between the plates.
+
+</details>
+
+</details>
+
+📖 [Lesson 11: The energy in the field](./00-learn.md#l11) · ✏️ [B8](./02-solved-numericals.md#b8) [M14](./02-solved-numericals.md#m14) [A7](./02-solved-numericals.md#a7)
 
 ---
 
@@ -335,6 +676,34 @@ Induced charge: $Q_i=Q\left(1-\dfrac1K\right)$.
 
 </details>
 
+<details><summary>🧭 <b>Use it:</b> when, when not, small example, 30-second question</summary>
+
+![12. How to use it](./assets/cards/c12-use.webp)
+
+**When do I use it?**
+
+- A dielectric fills the gap.
+
+**When does it fail?** First ask: is the battery still connected?
+
+**Do not mix it up with.** $C=KC_0$ in both cases.
+
+**Small example.** Battery off, $K=2$: voltage?
+
+Half.
+
+**30-second question.** Battery on, $K=2$: charge?
+
+<details><summary>Answer</summary>
+
+Double.
+
+</details>
+
+</details>
+
+📖 [Lesson 12: Filling the gap: dielectrics](./00-learn.md#l12) · ✏️ [B10](./02-solved-numericals.md#b10) [M11](./02-solved-numericals.md#m11) [A13](./02-solved-numericals.md#a13) · 🎓 [JM7](./06-iit-jee.md#jm7) [JM8](./06-iit-jee.md#jm8) [JM9](./06-iit-jee.md#jm9)
+
 ---
 
 <a id="13-sharing-charge"></a>
@@ -361,6 +730,34 @@ Joined $+$ to $-$: put $-V_2$ for $V_2$ in both formulas.
 **Drops:** $n$ equal drops ($V$, $C$, $U$) become one: $V'=n^{2/3}V$, $C'=n^{1/3}C$, $U'=n^{5/3}U$.
 
 </details>
+
+<details><summary>🧭 <b>Use it:</b> when, when not, small example, 30-second question</summary>
+
+![13. How to use it](./assets/cards/c13-use.webp)
+
+**When do I use it?**
+
+- Charged things are joined.
+
+**When does it fail?** Energy is **not** conserved: a part becomes heat.
+
+**Do not mix it up with.** Plus to plus: add. Plus to minus: subtract.
+
+**Small example.** $2$ μF at $30$ V joined to empty $1$ μF?
+
+$60$ μC on $3$ μF: $20$ V.
+
+**30-second question.** What is always conserved?
+
+<details><summary>Answer</summary>
+
+The total charge.
+
+</details>
+
+</details>
+
+📖 [Lesson 13: Sharing: charge stays, energy does not](./00-learn.md#l13) · ✏️ [M6](./02-solved-numericals.md#m6) [M8](./02-solved-numericals.md#m8) [M9](./02-solved-numericals.md#m9) [A8](./02-solved-numericals.md#a8) · 🎓 [JM6](./06-iit-jee.md#jm6) [JM10](./06-iit-jee.md#jm10)
 
 ---
 
@@ -390,6 +787,34 @@ Metal: $K\to\infty$, $C=\dfrac{\varepsilon_0A}{d-t}$. A thin foil changes nothin
 
 </details>
 
+<details><summary>🧭 <b>Use it:</b> when, when not, small example, 30-second question</summary>
+
+![14. How to use it](./assets/cards/c14-use.webp)
+
+**When do I use it?**
+
+- The gap is filled only in part.
+
+**When does it fail?** Layers with metal: the metal part counts as gap zero.
+
+**Do not mix it up with.** **Layers:** series. **Side by side:** parallel.
+
+**Small example.** Metal plate of half the gap?
+
+$2C_0$.
+
+**30-second question.** Does its position matter?
+
+<details><summary>Answer</summary>
+
+No.
+
+</details>
+
+</details>
+
+📖 [Lesson 12: Filling the gap: dielectrics](./00-learn.md#l12) · ✏️ [M10](./02-solved-numericals.md#m10) [M12](./02-solved-numericals.md#m12) [A11](./02-solved-numericals.md#a11) · 🎓 [JM7](./06-iit-jee.md#jm7) [JM8](./06-iit-jee.md#jm8) [JM9](./06-iit-jee.md#jm9)
+
 ---
 
 <a id="15-networks"></a>
@@ -415,6 +840,34 @@ Metal: $K\to\infty$, $C=\dfrac{\varepsilon_0A}{d-t}$. A thin foil changes nothin
 
 </details>
 
+<details><summary>🧭 <b>Use it:</b> when, when not, small example, 30-second question</summary>
+
+![15. How to use it](./assets/cards/c15-use.webp)
+
+**When do I use it?**
+
+- The network is neither series nor parallel.
+
+**When does it fail?** Do not calculate with a bridge before testing the ratios.
+
+**Do not mix it up with.** Equal potential: points may be joined or the part left out.
+
+**Small example.** Bridge $1,2$ and $4,8$: middle one?
+
+Balanced: leave it out.
+
+**30-second question.** Endless ladder: trick?
+
+<details><summary>Answer</summary>
+
+One step less changes nothing.
+
+</details>
+
+</details>
+
+📖 [Lesson 10: Joining capacitors](./00-learn.md#l10) · ✏️ [M13](./02-solved-numericals.md#m13) [A5](./02-solved-numericals.md#a5) [A14](./02-solved-numericals.md#a14) · 🎓 [JM8](./06-iit-jee.md#jm8) [JA3](./06-iit-jee.md#ja3) [JA6](./06-iit-jee.md#ja6)
+
 ---
 
 <a id="16-plates-and-shells-with-any-c"></a>
@@ -436,6 +889,34 @@ Two plates with $Q_1$, $Q_2$: outer faces $\dfrac{Q_1+Q_2}2$, inner faces $\pm\d
 Inner shell ($a$) earthed inside a shell ($b$) with $Q$: it takes $q=-Q\dfrac ab$ from the earth.
 
 </details>
+
+<details><summary>🧭 <b>Use it:</b> when, when not, small example, 30-second question</summary>
+
+![16. How to use it](./assets/cards/c16-use.webp)
+
+**When do I use it?**
+
+- Two or more large plates with given charges.
+
+**When does it fail?** $Q=CV$ uses only the charge on the **inner** face.
+
+**Do not mix it up with.** Outer faces: half of the sum. Inner: half of the difference.
+
+**Small example.** $10$ and $0$ μC?
+
+Outer $5,5$; inner $+5,-5$.
+
+**30-second question.** Why are inner faces opposite?
+
+<details><summary>Answer</summary>
+
+No field in the metal.
+
+</details>
+
+</details>
+
+📖 [Lesson 9: Storing charge: the capacitor](./00-learn.md#l9) · ✏️ [A3](./02-solved-numericals.md#a3) · 🎓 [JM7](./06-iit-jee.md#jm7)
 
 ---
 
@@ -470,6 +951,34 @@ General: $F=\dfrac12V^2\dfrac{dC}{dx}$ (battery on), $F=-\dfrac{dU}{dx}$ (batter
 > Battery on: the stored energy **grows** when the slab goes in, although the field pulls it in. The battery pays for both.
 
 </details>
+
+<details><summary>🧭 <b>Use it:</b> when, when not, small example, 30-second question</summary>
+
+![17. How to use it](./assets/cards/c17-use.webp)
+
+**When do I use it?**
+
+- Plates are moved, slabs pulled, "heat in the wire".
+
+**When does it fail?** With the battery on $\Delta U$ is not the whole account.
+
+**Do not mix it up with.** Battery: $V\thinspace \Delta Q$. Heat or work: the rest.
+
+**Small example.** Charging from empty: heat?
+
+$\dfrac12CV^2$, half of the battery energy.
+
+**30-second question.** Force between the plates: attract or repel?
+
+<details><summary>Answer</summary>
+
+Attract.
+
+</details>
+
+</details>
+
+📖 [Lesson 14: Who pulls, who pays?](./00-learn.md#l14) · ✏️ [M15](./02-solved-numericals.md#m15) [A4](./02-solved-numericals.md#a4) [A10](./02-solved-numericals.md#a10) · 🎓 [JA5](./06-iit-jee.md#ja5)
 
 ---
 

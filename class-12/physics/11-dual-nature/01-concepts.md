@@ -4,11 +4,13 @@
 > **Prerequisites:** electromagnetic waves (Chapter 8), voltage and energy in eV (Chapter 2), charge in a magnetic field (Chapter 4), momentum (Class 11, Ch 6)
 > **JEE weightage:** High: one or two questions in every JEE Main paper (Einstein's equation, de Broglie wavelength, photons per second). In Advanced: charged sphere, change of wavelengths, light pressure.
 
-> 🌱 **New to this chapter? Start with [Learn It Step by Step](./00-learn.md).** This page is for revision.
+> 🌱 **New to this chapter? Start with [Learn It Step by Step](./00-learn.md).** This page is the bridge from learning to solving: open **🧭 Use it** in every section.
 
 > 🖨️ **Print it in colour:** [concepts.pdf](./assets/concepts.pdf)
 
 ## 📑 Index
+
+**Stuck on a question? Start here:** [🧭 Which idea do I need?](#which-idea)
 
 1. [Photons](#1-photons)
 2. [Work function](#2-work-function)
@@ -39,6 +41,34 @@ Related: [Solved Numericals](./02-solved-numericals.md) · [Practice Range](./03
 
 ---
 
+<a id="which-idea"></a>
+## 🧭 Which idea do I need?
+
+![Which idea do I need?](./assets/cards/which-idea.webp)
+
+<details><summary>📝 Text version (with links)</summary>
+
+| The question says | Think of | Section |
+|---|---|---|
+| wavelength or frequency of light | $E=h\nu=\frac{1240}\lambda$ eV (nm), $p=\frac h\lambda$ | [1](#1-photons) |
+| "threshold", "which metals" | $\phi=h\nu_0=\frac{1240}{\lambda_0}$ | [2](#2-work-function) |
+| fastest electrons | $K_{max}=h\nu-\phi$ | [3](#3-einstein-s-equation) |
+| "stopping voltage" | $eV_0=K_{max}$ | [4](#4-stopping-voltage) |
+| current, brighter light, lamp further away | number of photons, not their energy | [5](#5-the-current-graph) |
+| $V_0$ against $\nu$ | slope $\frac he$, crossing $\nu_0$ | [6](#6-the-straight-line) |
+| "why not a wave" | threshold, no delay, $K$ independent of brightness | [7](#7-why-a-wave-cannot-do-it) |
+| wavelength of a particle | $\lambda=\frac hp$ | [8](#8-matter-waves) |
+| $K$ or accelerating voltage of a particle | $\lambda=\frac h{\sqrt{2mK}}$; electron $\frac{12.27}{\sqrt V}$ Å | [9](#9-wavelength-from-energy) |
+| crystal, scattering angle | $2d\sin\theta=\lambda$, angle to the planes | [10](#10-davisson-and-germer) |
+| "force", "pressure" of light | $\frac Pc$, mirror $\frac{2P}c$ | [11](#11-light-pushes) |
+| magnetic field, collector voltage, lonely ball | $p=eBr$; $K\pm eV$; ball charges up to $V_0$ | [12](#12-catching-the-electrons) |
+| speed or field changes the wave | first $p$, then $\lambda$ | [13](#13-when-the-wavelength-changes) |
+| "known to be inside", box | $\Delta x\thinspace \Delta p\ge\frac h{4\pi}$; $\frac{n^2h^2}{8mL^2}$ | [14](#14-uncertainty-and-a-wave-in-a) |
+
+</details>
+
+---
+
 <a id="1-photons"></a>
 ## 1. Photons
 
@@ -55,6 +85,34 @@ $$\boxed{E=h\nu=\frac{hc}\lambda=\frac{1240}{\lambda\text{ in nm}}\ \text{eV}}$$
 Brighter light: **more** photons, not stronger ones.
 
 </details>
+
+<details><summary>🧭 <b>Use it:</b> when, when not, small example, 30-second question</summary>
+
+![1. How to use it](./assets/cards/c1-use.webp)
+
+**When do I use it?**
+
+- Light is counted, or one photon is asked.
+
+**When does it fail?** Brighter light: more photons, not stronger ones.
+
+**Do not mix it up with.** $1240$ needs nm and gives eV.
+
+**Small example.** $620$ nm?
+
+$2$ eV.
+
+**30-second question.** Photons per second?
+
+<details><summary>Answer</summary>
+
+Power ÷ energy of one (both in J).
+
+</details>
+
+</details>
+
+📖 [Lesson 1: Light comes in packets](./00-learn.md#l1) · ✏️ [B1](./02-solved-numericals.md#b1) [B7](./02-solved-numericals.md#b7) [M4](./02-solved-numericals.md#m4) · 🎓 [JM4](./06-iit-jee.md#jm4) [JA5](./06-iit-jee.md#ja5) [JA6](./06-iit-jee.md#ja6)
 
 ---
 
@@ -76,6 +134,34 @@ $$\boxed{\phi=h\nu_0=\frac{hc}{\lambda_0}}$$
 
 </details>
 
+<details><summary>🧭 <b>Use it:</b> when, when not, small example, 30-second question</summary>
+
+![2. How to use it](./assets/cards/c2-use.webp)
+
+**When do I use it?**
+
+- "Threshold", "which metal".
+
+**When does it fail?** Above $\lambda_0$ nothing happens, however bright.
+
+**Do not mix it up with.** $\nu\gt\nu_0$ is the same as $\lambda\lt\lambda_0$.
+
+**Small example.** $\phi=2.48$ eV?
+
+$\lambda_0=500$ nm.
+
+**30-second question.** Larger $\phi$: $\lambda_0$?
+
+<details><summary>Answer</summary>
+
+Shorter.
+
+</details>
+
+</details>
+
+📖 [Lesson 2: The price of freedom](./00-learn.md#l2) · ✏️ [B3](./02-solved-numericals.md#b3) [B4](./02-solved-numericals.md#b4) [B15](./02-solved-numericals.md#b15) · 🎓 [JM2](./06-iit-jee.md#jm2) [JA7](./06-iit-jee.md#ja7)
+
 ---
 
 <a id="3-einstein-s-equation"></a>
@@ -95,6 +181,34 @@ One photon, one electron. Light gives electrons only if $\nu\ge\nu_0$, that is $
 
 </details>
 
+<details><summary>🧭 <b>Use it:</b> when, when not, small example, 30-second question</summary>
+
+![3. How to use it](./assets/cards/c3-use.webp)
+
+**When do I use it?**
+
+- Energy or speed of the freed electrons.
+
+**When does it fail?** $K$ is not proportional to $\nu$, but to $\nu-\nu_0$.
+
+**Do not mix it up with.** $K_{max}$: only the fastest. Others are slower.
+
+**Small example.** $5$ eV photon, $\phi=3$ eV?
+
+$2$ eV.
+
+**30-second question.** Photon energy doubled: $K$?
+
+<details><summary>Answer</summary>
+
+More than doubled.
+
+</details>
+
+</details>
+
+📖 [Lesson 3: One photon, one electron](./00-learn.md#l3) · ✏️ [B2](./02-solved-numericals.md#b2) [B5](./02-solved-numericals.md#b5) [M2](./02-solved-numericals.md#m2) [M3](./02-solved-numericals.md#m3) [M13](./02-solved-numericals.md#m13) [A5](./02-solved-numericals.md#a5) · 🎓 [JM6](./06-iit-jee.md#jm6) [JM7](./06-iit-jee.md#jm7) [JM10](./06-iit-jee.md#jm10)
+
 ---
 
 <a id="4-stopping-voltage"></a>
@@ -109,6 +223,34 @@ $$\boxed{eV_0=K_{max}=h\nu-\phi}$$
 $V_0$ depends on the frequency and the metal, **not** on the brightness.
 
 </details>
+
+<details><summary>🧭 <b>Use it:</b> when, when not, small example, 30-second question</summary>
+
+![4. How to use it](./assets/cards/c4-use.webp)
+
+**When do I use it?**
+
+- "Stopping voltage".
+
+**When does it fail?** $V_0$ does not depend on the brightness.
+
+**Do not mix it up with.** $K$ in eV has the same number as $V_0$ in V.
+
+**Small example.** $V_0=0.8$ V?
+
+$K_{max}=0.8$ eV.
+
+**30-second question.** At $V_0$ the current is?
+
+<details><summary>Answer</summary>
+
+$0$.
+
+</details>
+
+</details>
+
+📖 [Lesson 4: Stop them](./00-learn.md#l4) · ✏️ [B6](./02-solved-numericals.md#b6) [M1](./02-solved-numericals.md#m1) [M2](./02-solved-numericals.md#m2) · 🎓 [JM2](./06-iit-jee.md#jm2) [JM8](./06-iit-jee.md#jm8) [JA2](./06-iit-jee.md#ja2)
 
 ---
 
@@ -133,6 +275,34 @@ $V_0$ depends on the frequency and the metal, **not** on the brightness.
 
 </details>
 
+<details><summary>🧭 <b>Use it:</b> when, when not, small example, 30-second question</summary>
+
+![5. How to use it](./assets/cards/c5-use.webp)
+
+**When do I use it?**
+
+- Current against voltage.
+
+**When does it fail?** A higher voltage does not free more electrons.
+
+**Do not mix it up with.** **Brightness** → current. **Colour** → $V_0$.
+
+**Small example.** Same colour, half as bright?
+
+Half the current, same $V_0$.
+
+**30-second question.** Distance × $2$ from a small lamp?
+
+<details><summary>Answer</summary>
+
+$\dfrac14$ of the current.
+
+</details>
+
+</details>
+
+📖 [Lesson 5: Read the graph](./00-learn.md#l5) · ✏️ [B13](./02-solved-numericals.md#b13) [M5](./02-solved-numericals.md#m5) [M6](./02-solved-numericals.md#m6) · 🎓 [JM8](./06-iit-jee.md#jm8)
+
 ---
 
 <a id="6-the-straight-line"></a>
@@ -152,6 +322,34 @@ Slope $\frac he$: the same for **all** metals. Cuts the axis at $\nu_0$.
 
 </details>
 
+<details><summary>🧭 <b>Use it:</b> when, when not, small example, 30-second question</summary>
+
+![6. How to use it](./assets/cards/c6-use.webp)
+
+**When do I use it?**
+
+- $V_0$ or $K$ drawn against $\nu$.
+
+**When does it fail?** The slope is the same for **all** metals.
+
+**Do not mix it up with.** Crossing on the $\nu$ axis: $\nu_0$. On the $V$ axis: $-\dfrac\phi e$.
+
+**Small example.** $K$ against $\nu$: slope?
+
+$h$.
+
+**30-second question.** Two metals: how do the lines lie?
+
+<details><summary>Answer</summary>
+
+Parallel.
+
+</details>
+
+</details>
+
+📖 [Lesson 6: The straight line](./00-learn.md#l6) · ✏️ [B14](./02-solved-numericals.md#b14) [M12](./02-solved-numericals.md#m12) · 🎓 [JM10](./06-iit-jee.md#jm10) [JA2](./06-iit-jee.md#ja2) [JA3](./06-iit-jee.md#ja3)
+
 ---
 
 <a id="7-why-a-wave-cannot-do-it"></a>
@@ -168,6 +366,34 @@ Slope $\frac he$: the same for **all** metals. Cuts the axis at $\nu_0$.
 | no waiting ($10^{-9}$ s) | minutes to hours of waiting |
 
 </details>
+
+<details><summary>🧭 <b>Use it:</b> when, when not, small example, 30-second question</summary>
+
+![7. How to use it](./assets/cards/c7-use.webp)
+
+**When do I use it?**
+
+- A question about the meaning.
+
+**When does it fail?** A wave would need time to bring the energy.
+
+**Do not mix it up with.** Wave: brightness decides. Photon: frequency decides.
+
+**Small example.** Weak blue light, strong red light: who frees electrons?
+
+The blue one (if $\nu\gt\nu_0$).
+
+**30-second question.** Delay?
+
+<details><summary>Answer</summary>
+
+Practically none.
+
+</details>
+
+</details>
+
+📖 [Lesson 3: One photon, one electron](./00-learn.md#l3) · ✏️ [B13](./02-solved-numericals.md#b13) [B15](./02-solved-numericals.md#b15) · 🎓 [JM6](./06-iit-jee.md#jm6) [JM7](./06-iit-jee.md#jm7) [JM10](./06-iit-jee.md#jm10)
 
 ---
 
@@ -188,6 +414,34 @@ Every moving thing. For a ball $10^{-34}$ m: never seen. For slow electrons: siz
 
 </details>
 
+<details><summary>🧭 <b>Use it:</b> when, when not, small example, 30-second question</summary>
+
+![8. How to use it](./assets/cards/c8-use.webp)
+
+**When do I use it?**
+
+- A moving body has a wavelength.
+
+**When does it fail?** $\lambda=\dfrac h{mv}$, not $\dfrac c\nu$.
+
+**Do not mix it up with.** Same $\lambda$ means same **momentum**, not same energy.
+
+**Small example.** $p$ doubled?
+
+$\lambda$ half.
+
+**30-second question.** Why no wave of a ball?
+
+<details><summary>Answer</summary>
+
+$\lambda$ is far too small.
+
+</details>
+
+</details>
+
+📖 [Lesson 7: Matter is a wave](./00-learn.md#l7) · ✏️ [B10](./02-solved-numericals.md#b10) [B12](./02-solved-numericals.md#b12) [M10](./02-solved-numericals.md#m10) [A8](./02-solved-numericals.md#a8) [A9](./02-solved-numericals.md#a9) · 🎓 [JM3](./06-iit-jee.md#jm3) [JM9](./06-iit-jee.md#jm9) [JA6](./06-iit-jee.md#ja6)
+
 ---
 
 <a id="9-wavelength-from-energy"></a>
@@ -204,6 +458,34 @@ $$\boxed{\lambda=\frac h{\sqrt{2mK}}=\frac h{\sqrt{2mqV}}}$$
 - same $K$: $\lambda\propto\frac1{\sqrt m}$; same speed: $\propto\frac1m$; same $p$: equal
 
 </details>
+
+<details><summary>🧭 <b>Use it:</b> when, when not, small example, 30-second question</summary>
+
+![9. How to use it](./assets/cards/c9-use.webp)
+
+**When do I use it?**
+
+- Energy or voltage is given.
+
+**When does it fail?** Root: $K\times4$ gives $\dfrac\lambda2$.
+
+**Do not mix it up with.** Same voltage: $\lambda\propto\dfrac1{\sqrt{mq}}$. Same $K$: $\dfrac1{\sqrt m}$.
+
+**Small example.** Electron, $150$ V?
+
+$1.0$ Å.
+
+**30-second question.** Thermal: $K=$?
+
+<details><summary>Answer</summary>
+
+$\dfrac32kT$.
+
+</details>
+
+</details>
+
+📖 [Lesson 8: From volt to wavelength](./00-learn.md#l8) · ✏️ [B8](./02-solved-numericals.md#b8) [B9](./02-solved-numericals.md#b9) [B11](./02-solved-numericals.md#b11) [M7](./02-solved-numericals.md#m7) [M8](./02-solved-numericals.md#m8) [M9](./02-solved-numericals.md#m9) [M11](./02-solved-numericals.md#m11) [A14](./02-solved-numericals.md#a14) · 🎓 [JM5](./06-iit-jee.md#jm5) [JA5](./06-iit-jee.md#ja5) [JA9](./06-iit-jee.md#ja9)
 
 ---
 
@@ -225,6 +507,34 @@ Electrons are waves.
 
 </details>
 
+<details><summary>🧭 <b>Use it:</b> when, when not, small example, 30-second question</summary>
+
+![10. How to use it](./assets/cards/c10-use.webp)
+
+**When do I use it?**
+
+- Electrons meet a crystal.
+
+**When does it fail?** The scattering angle is not the Bragg angle.
+
+**Do not mix it up with.** $\theta=\dfrac{180°-\varphi}2$.
+
+**Small example.** $\varphi=60°$?
+
+$\theta=60°$.
+
+**30-second question.** What did it prove?
+
+<details><summary>Answer</summary>
+
+Electrons are waves.
+
+</details>
+
+</details>
+
+📖 [Lesson 9: The proof](./00-learn.md#l9) · ✏️ [M15](./02-solved-numericals.md#m15)
+
 ---
 
 <a id="11-light-pushes"></a>
@@ -244,6 +554,34 @@ Pressure $\frac Ic$ and $\frac{2I}c$. Mirror tilted by $\theta$: $\frac{2I}c\cos
 
 </details>
 
+<details><summary>🧭 <b>Use it:</b> when, when not, small example, 30-second question</summary>
+
+![11. How to use it](./assets/cards/c11-use.webp)
+
+**When do I use it?**
+
+- Light gives momentum.
+
+**When does it fail?** The mirror feels **twice** the push.
+
+**Do not mix it up with.** Pressure: per area. Force: whole power.
+
+**Small example.** $3\times10^8$ W on black?
+
+$1$ N.
+
+**30-second question.** Tilted mirror?
+
+<details><summary>Answer</summary>
+
+$\cos^2\theta$.
+
+</details>
+
+</details>
+
+📖 [Lesson 10: Light pushes](./00-learn.md#l10) · ✏️ [A1](./02-solved-numericals.md#a1) [A11](./02-solved-numericals.md#a11) [A15](./02-solved-numericals.md#a15) · 🎓 [JM1](./06-iit-jee.md#jm1) [JA4](./06-iit-jee.md#ja4) [JA8](./06-iit-jee.md#ja8)
+
 ---
 
 <a id="12-catching-the-electrons"></a>
@@ -259,6 +597,34 @@ Pressure $\frac Ic$ and $\frac{2I}c$. Mirror tilted by $\theta$: $\frac{2I}c\cos
 - current: $i=\eta\thinspace \frac{P}{h\nu/e}$ ($\eta$ = electrons per photon)
 
 </details>
+
+<details><summary>🧭 <b>Use it:</b> when, when not, small example, 30-second question</summary>
+
+![12. How to use it](./assets/cards/c12-use.webp)
+
+**When do I use it?**
+
+- What happens **after** the electron left.
+
+**When does it fail?** A lonely ball does not give electrons for ever.
+
+**Do not mix it up with.** $+V$ adds energy, $-V$ takes it away.
+
+**Small example.** $K_{max}=2$ eV: ball potential at the end?
+
+$2$ V.
+
+**30-second question.** Circle in $B$: $K$?
+
+<details><summary>Answer</summary>
+
+$\dfrac{(eBr)^2}{2m}$.
+
+</details>
+
+</details>
+
+📖 [Lesson 11: Catch them, bend them](./00-learn.md#l11) · ✏️ [M14](./02-solved-numericals.md#m14) [A2](./02-solved-numericals.md#a2) [A4](./02-solved-numericals.md#a4) [A12](./02-solved-numericals.md#a12) · 🎓 [JM10](./06-iit-jee.md#jm10) [JA7](./06-iit-jee.md#ja7) [JA8](./06-iit-jee.md#ja8)
 
 ---
 
@@ -277,6 +643,34 @@ $\lambda=\frac hp$, so follow $p$ (as an arrow):
 
 </details>
 
+<details><summary>🧭 <b>Use it:</b> when, when not, small example, 30-second question</summary>
+
+![13. How to use it](./assets/cards/c13-use.webp)
+
+**When do I use it?**
+
+- Fields, collisions, decay with $\lambda$.
+
+**When does it fail?** Do not add wavelengths. Add momenta.
+
+**Do not mix it up with.** Along: $p$ adds. Across: Pythagoras.
+
+**Small example.** $p$: $3$ and $4$ at right angles?
+
+$5$.
+
+**30-second question.** Decay at rest: $\lambda$ of two parts?
+
+<details><summary>Answer</summary>
+
+Equal.
+
+</details>
+
+</details>
+
+📖 [Lesson 12: When the wave changes](./00-learn.md#l12) · ✏️ [A3](./02-solved-numericals.md#a3) [A6](./02-solved-numericals.md#a6) [A7](./02-solved-numericals.md#a7) [A8](./02-solved-numericals.md#a8) [A9](./02-solved-numericals.md#a9) · 🎓 [JM9](./06-iit-jee.md#jm9)
+
 ---
 
 <a id="14-uncertainty-and-a-wave-in-a"></a>
@@ -292,6 +686,34 @@ Between two walls only whole half waves fit, $L=\frac{n\lambda}2$:
 $$E_n=\frac{n^2h^2}{8mL^2}$$
 
 </details>
+
+<details><summary>🧭 <b>Use it:</b> when, when not, small example, 30-second question</summary>
+
+![14. How to use it](./assets/cards/c14-use.webp)
+
+**When do I use it?**
+
+- A particle is shut in.
+
+**When does it fail?** It cannot be at rest: lowest energy is not $0$.
+
+**Do not mix it up with.** Small box: **large** energy.
+
+**Small example.** $L$ doubled?
+
+$E_1$ is a quarter.
+
+**30-second question.** $n=2$: energy?
+
+<details><summary>Answer</summary>
+
+$4E_1$.
+
+</details>
+
+</details>
+
+📖 [Lesson 13: A wave in a box](./00-learn.md#l13) · ✏️ [A10](./02-solved-numericals.md#a10) [A13](./02-solved-numericals.md#a13)
 
 ---
 
