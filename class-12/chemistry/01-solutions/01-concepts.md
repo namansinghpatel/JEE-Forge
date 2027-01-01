@@ -4,11 +4,13 @@
 > **Prerequisites:** mole concept (Class 11, Ch 1), vapour pressure and equilibrium (Class 11, Ch 6), $K_a$ and degree of ionisation (Ionic Equilibrium)
 > **JEE weightage:** High: one or two questions in every JEE Main paper, nearly always numerical (freezing point, osmotic pressure, $i$). In Advanced: vapour composition, graphs, $\alpha$ from $\Delta T_f$.
 
-> 🌱 **New to this chapter? Start with [Learn It Step by Step](./00-learn.md).** This page is for revision.
+> 🌱 **New to this chapter? Start with [Learn It Step by Step](./00-learn.md).** This page is the bridge from learning to solving: open **🧭 Use it** in every section.
 
 > 🖨️ **Print it in colour:** [concepts.pdf](./assets/concepts.pdf)
 
 ## 📑 Index
+
+**Stuck on a question? Start here:** [🧭 Which idea do I need?](#which-idea)
 
 1. [Ways to say how much](#1-ways-to-say-how-much)
 2. [From one unit to the other](#2-from-one-unit-to-the-other)
@@ -42,6 +44,37 @@ Related: [Solved Numericals](./02-solved-numericals.md) · [Practice Range](./03
 
 ---
 
+<a id="which-idea"></a>
+## 🧭 Which idea do I need?
+
+![Which idea do I need?](./assets/cards/which-idea.webp)
+
+<details><summary>📝 Text version (with links)</summary>
+
+| The question says | Think of | Section |
+|---|---|---|
+| grams, litres, "find the molality / molarity / mole fraction" | definition; take $1$ L or $1$ kg | [1](#1-ways-to-say-how-much) |
+| percent and density given | $1$ L of solution weighs $1000d$ g | [2](#2-from-one-unit-to-the-other) |
+| gas over a liquid | Henry: $p=K_Hx$, partial pressure | [3](#3-gas-in-a-liquid-henry) |
+| two liquids, $p^\circ$ of each | $p=x_Ap_A^\circ+x_Bp_B^\circ$ | [4](#4-raoult-s-law) |
+| "in the vapour" | $y_A=\frac{x_Ap_A^\circ}p$ | [5](#5-what-is-in-the-vapour) |
+| "deviation", gets warm or cold | new attractions stronger or weaker? | [6](#6-ideal-or-not) |
+| "azeotrope" | same composition in vapour and liquid | [7](#7-azeotropes) |
+| a solid that does not boil, vapour pressure | $\frac{p^\circ-p}p=\frac{n_B}{n_A}$ | [8](#8-lowering-of-the-vapour-press) |
+| freezing or boiling point | $\Delta T=i\thinspace K\thinspace m$ | [9](#9-boiling-higher-freezing-lowe) |
+| "osmotic", "isotonic", protein | $\pi=iCRT$ | [10](#10-osmosis) |
+| salt, acid, "count the ions" | $i$ = number of pieces | [11](#11-van-t-hoff-factor) |
+| "degree of dissociation", "pairs" | $i=1+(n-1)\alpha$; pairs: $1-\frac\alpha2$ | [12](#12-degree-of-dissociation-from) |
+| two substances dissolved together | add all particles | [13](#13-two-solutes-two-solutions) |
+| "how much ice separates" | water left holds all the solute | [14](#14-ice-that-separates) |
+| heat of fusion, "calculate $K_f$" | $K_f=\frac{RT^2M_A}{1000\Delta H}$ | [15](#15-where-do-the-constants-come) |
+| first bubble, first drop | $x$ given: Raoult; $y$ given: $\frac1p=\sum\frac y{p^\circ}$ | [16](#16-dew-point-bubble-point) |
+| two glasses in a closed box | equal $i\cdot m$ at the end | [17](#17-strong-solutions-and-vapour) |
+
+</details>
+
+---
+
 <a id="1-ways-to-say-how-much"></a>
 ## 1. Ways to say how much
 
@@ -64,6 +97,34 @@ Related: [Solved Numericals](./02-solved-numericals.md) · [Practice Range](./03
 > Molality: kg of **solvent**. Molarity: litre of **solution**.
 
 </details>
+
+<details><summary>🧭 <b>Use it:</b> when, when not, small example, 30-second question</summary>
+
+![1. How to use it](./assets/cards/c1-use.webp)
+
+**When do I use it?**
+
+- A concentration is asked.
+
+**When does it fail?** Molality needs kg of **solvent**, not of solution.
+
+**Do not mix it up with.** $M$: per litre solution. $m$: per kg solvent. $x$: part of all moles.
+
+**Small example.** $2$ mol in $500$ g water?
+
+$4$ m.
+
+**30-second question.** Which one does not change with temperature?
+
+<details><summary>Answer</summary>
+
+$m$ and $x$.
+
+</details>
+
+</details>
+
+📖 [Lesson 1: How much is in it?](./00-learn.md#l1) · ✏️ [B1](./02-solved-numericals.md#b1) [B2](./02-solved-numericals.md#b2) · 🎓 [JM1](./06-iit-jee.md#jm1) [JM9](./06-iit-jee.md#jm9) [JA7](./06-iit-jee.md#ja7)
 
 ---
 
@@ -88,6 +149,34 @@ Water: $M_A=18$. In $1$ kg there are $55.5$ mol.
 > Very dilute in water: $m\approx M$, because $1$ L is about $1$ kg.
 
 </details>
+
+<details><summary>🧭 <b>Use it:</b> when, when not, small example, 30-second question</summary>
+
+![2. How to use it](./assets/cards/c2-use.webp)
+
+**When do I use it?**
+
+- One unit is given, another is asked.
+
+**When does it fail?** Always subtract the solute to get the solvent.
+
+**Do not mix it up with.** $M=\dfrac{10\cdot\%\cdot d}{M_B}$.
+
+**Small example.** $1$ L, $d=1.1$, $10\%$?
+
+$110$ g solute, $990$ g water.
+
+**30-second question.** Very dilute in water?
+
+<details><summary>Answer</summary>
+
+$m\approx M$.
+
+</details>
+
+</details>
+
+📖 [Lesson 1: How much is in it?](./00-learn.md#l1) · ✏️ [B3](./02-solved-numericals.md#b3) [M1](./02-solved-numericals.md#m1) [A2](./02-solved-numericals.md#a2) · 🎓 [JM1](./06-iit-jee.md#jm1) [JM9](./06-iit-jee.md#jm9) [JA7](./06-iit-jee.md#ja7)
 
 ---
 
@@ -117,6 +206,34 @@ $p$ partial pressure of the gas above, $x$ its mole fraction in the liquid.
 
 </details>
 
+<details><summary>🧭 <b>Use it:</b> when, when not, small example, 30-second question</summary>
+
+![3. How to use it](./assets/cards/c3-use.webp)
+
+**When do I use it?**
+
+- A gas dissolves.
+
+**When does it fail?** Large $K_H$ means **little** dissolves.
+
+**Do not mix it up with.** Use the partial pressure of this gas only.
+
+**Small example.** $K_H=50$ kbar, $1$ bar?
+
+$x=2\times10^{-5}$.
+
+**30-second question.** Warmer water?
+
+<details><summary>Answer</summary>
+
+Less gas.
+
+</details>
+
+</details>
+
+📖 [Lesson 2: Gas in water: press harder, more goes in](./00-learn.md#l2) · ✏️ [B4](./02-solved-numericals.md#b4) [M2](./02-solved-numericals.md#m2) · 🎓 [JM2](./06-iit-jee.md#jm2)
+
 ---
 
 <a id="4-raoult-s-law"></a>
@@ -138,6 +255,34 @@ $$p=p_A^\circ+(p_B^\circ-p_A^\circ)\thinspace x_B$$
 Straight line between the two pure liquids. Raoult is a special case of Henry with $K_H=p^\circ$.
 
 </details>
+
+<details><summary>🧭 <b>Use it:</b> when, when not, small example, 30-second question</summary>
+
+![4. How to use it](./assets/cards/c4-use.webp)
+
+**When do I use it?**
+
+- Two liquids that both evaporate.
+
+**When does it fail?** $x$ is the mole fraction in the **liquid**.
+
+**Do not mix it up with.** $p$ is a straight line between $p_A^\circ$ and $p_B^\circ$.
+
+**Small example.** $x=0.5$, $100$ and $300$ mm?
+
+$200$ mm.
+
+**30-second question.** Can $p$ be above both $p^\circ$?
+
+<details><summary>Answer</summary>
+
+Not if ideal.
+
+</details>
+
+</details>
+
+📖 [Lesson 3: Two liquids: each gives its share](./00-learn.md#l3) · ✏️ [B5](./02-solved-numericals.md#b5) [M3](./02-solved-numericals.md#m3) [M4](./02-solved-numericals.md#m4) [A1](./02-solved-numericals.md#a1) · 🎓 [JM3](./06-iit-jee.md#jm3) [JM4](./06-iit-jee.md#jm4) [JA1](./06-iit-jee.md#ja1)
 
 ---
 
@@ -163,6 +308,34 @@ The vapour is **richer in the more volatile** liquid (larger $p^\circ$, lower bo
 
 </details>
 
+<details><summary>🧭 <b>Use it:</b> when, when not, small example, 30-second question</summary>
+
+![5. How to use it](./assets/cards/c5-use.webp)
+
+**When do I use it?**
+
+- Composition of the vapour.
+
+**When does it fail?** $y\ne x$ (only for an azeotrope or equal $p^\circ$).
+
+**Do not mix it up with.** The vapour is richer in the liquid with the larger $p^\circ$.
+
+**Small example.** Shares $80$ and $120$ mm?
+
+$y=0.4$ and $0.6$.
+
+**30-second question.** Condense it: new $x$?
+
+<details><summary>Answer</summary>
+
+The old $y$.
+
+</details>
+
+</details>
+
+📖 [Lesson 4: The vapour is different from the liquid](./00-learn.md#l4) · ✏️ [B6](./02-solved-numericals.md#b6) [M4](./02-solved-numericals.md#m4) [A1](./02-solved-numericals.md#a1) [A9](./02-solved-numericals.md#a9) · 🎓 [JM3](./06-iit-jee.md#jm3)
+
 ---
 
 <a id="6-ideal-or-not"></a>
@@ -185,6 +358,34 @@ The vapour is **richer in the more volatile** liquid (larger $p^\circ$, lower bo
 
 </details>
 
+<details><summary>🧭 <b>Use it:</b> when, when not, small example, 30-second question</summary>
+
+![6. How to use it](./assets/cards/c6-use.webp)
+
+**When do I use it?**
+
+- "Ideal", "deviation".
+
+**When does it fail?** Positive deviation means **more** vapour, weaker attraction.
+
+**Do not mix it up with.** Negative: warm, smaller volume. Positive: cold, larger volume.
+
+**Small example.** Chloroform + acetone?
+
+Negative: new hydrogen bond.
+
+**30-second question.** Benzene + toluene?
+
+<details><summary>Answer</summary>
+
+Nearly ideal.
+
+</details>
+
+</details>
+
+📖 [Lesson 5: Friends and strangers: deviations](./00-learn.md#l5) · ✏️ [B7](./02-solved-numericals.md#b7) [A5](./02-solved-numericals.md#a5) · 🎓 [JM5](./06-iit-jee.md#jm5)
+
 ---
 
 <a id="7-azeotropes"></a>
@@ -205,6 +406,34 @@ Mixtures that boil **without changing**: liquid and vapour have the same composi
 > High vapour pressure = low boiling point. So **positive** gives a **minimum** boiling point.
 
 </details>
+
+<details><summary>🧭 <b>Use it:</b> when, when not, small example, 30-second question</summary>
+
+![7. How to use it](./assets/cards/c7-use.webp)
+
+**When do I use it?**
+
+- "Cannot be separated by distillation".
+
+**When does it fail?** An azeotrope is a mixture, not a compound.
+
+**Do not mix it up with.** Positive: **minimum** boiling. Negative: **maximum** boiling.
+
+**Small example.** Ethanol + water?
+
+Minimum boiling.
+
+**30-second question.** $y$ and $x$ there?
+
+<details><summary>Answer</summary>
+
+Equal.
+
+</details>
+
+</details>
+
+📖 [Lesson 5: Friends and strangers: deviations](./00-learn.md#l5) · ✏️ [A5](./02-solved-numericals.md#a5) · 🎓 [JM5](./06-iit-jee.md#jm5)
 
 ---
 
@@ -230,6 +459,34 @@ $$\boxed{\frac{p^\circ-p}{p^\circ}=x_B\qquad\frac{p^\circ-p}p=\frac{n_B}{n_A}}$$
 
 </details>
 
+<details><summary>🧭 <b>Use it:</b> when, when not, small example, 30-second question</summary>
+
+![8. How to use it](./assets/cards/c8-use.webp)
+
+**When do I use it?**
+
+- Solid dissolved, vapour pressure changes.
+
+**When does it fail?** $\dfrac{p^\circ-p}{p^\circ}\approx\dfrac{n_B}{n_A}$ only when dilute.
+
+**Do not mix it up with.** Over $p^\circ$: $x_B$. Over $p$: $\dfrac{n_B}{n_A}$, exact.
+
+**Small example.** $1$ mol in $99$ mol water?
+
+$1\%$ less.
+
+**30-second question.** Does the kind of solute matter?
+
+<details><summary>Answer</summary>
+
+No, only the number.
+
+</details>
+
+</details>
+
+📖 [Lesson 6: A solid in the liquid: less vapour](./00-learn.md#l6) · ✏️ [B8](./02-solved-numericals.md#b8) [M5](./02-solved-numericals.md#m5) [A6](./02-solved-numericals.md#a6) · 🎓 [JM6](./06-iit-jee.md#jm6) [JA2](./06-iit-jee.md#ja2) [JA6](./06-iit-jee.md#ja6)
+
 ---
 
 <a id="9-boiling-higher-freezing-lowe"></a>
@@ -248,6 +505,34 @@ Molar mass from an experiment ($w$ in g): $M_B=\dfrac{1000\thinspace K_f\thinspa
 - antifreeze in cars, salt on icy roads
 
 </details>
+
+<details><summary>🧭 <b>Use it:</b> when, when not, small example, 30-second question</summary>
+
+![9. How to use it](./assets/cards/c9-use.webp)
+
+**When do I use it?**
+
+- Freezing or boiling point of a solution.
+
+**When does it fail?** The answer is $T_f^\circ-\Delta T_f$, not $\Delta T_f$.
+
+**Do not mix it up with.** $K_f$ is larger than $K_b$ for water.
+
+**Small example.** $1$ m sugar?
+
+$-1.86$ °C.
+
+**30-second question.** Higher molar mass, same grams?
+
+<details><summary>Answer</summary>
+
+Smaller $\Delta T$.
+
+</details>
+
+</details>
+
+📖 [Lesson 7: Boils later, freezes later](./00-learn.md#l7) · ✏️ [B9](./02-solved-numericals.md#b9) [B10](./02-solved-numericals.md#b10) [M6](./02-solved-numericals.md#m6) [M7](./02-solved-numericals.md#m7) [A3](./02-solved-numericals.md#a3) [A6](./02-solved-numericals.md#a6) · 🎓 [JM7](./06-iit-jee.md#jm7) [JM9](./06-iit-jee.md#jm9) [JM10](./06-iit-jee.md#jm10)
 
 ---
 
@@ -274,6 +559,34 @@ $$\boxed{\pi=CRT=\frac{n}VRT}$$
 > $0.1$ M gives $2.5$ atm, but only $0.19$ K lower freezing.
 
 </details>
+
+<details><summary>🧭 <b>Use it:</b> when, when not, small example, 30-second question</summary>
+
+![10. How to use it](./assets/cards/c10-use.webp)
+
+**When do I use it?**
+
+- A membrane, or a very large molecule.
+
+**When does it fail?** $V$ in litre, $T$ in kelvin.
+
+**Do not mix it up with.** $R=0.0821$ with atm, $0.083$ with bar.
+
+**Small example.** Isotonic means?
+
+Same $iC$.
+
+**30-second question.** Why for proteins?
+
+<details><summary>Answer</summary>
+
+$\pi$ is large enough to measure.
+
+</details>
+
+</details>
+
+📖 [Lesson 8: Osmosis: water wants to dilute](./00-learn.md#l8) · ✏️ [B11](./02-solved-numericals.md#b11) [B12](./02-solved-numericals.md#b12) [M8](./02-solved-numericals.md#m8) [A4](./02-solved-numericals.md#a4) · 🎓 [JM8](./06-iit-jee.md#jm8) [JA7](./06-iit-jee.md#ja7) [JA9](./06-iit-jee.md#ja9)
 
 ---
 
@@ -306,6 +619,34 @@ $$\Delta T_f=iK_fm\qquad\pi=iCRT$$
 
 </details>
 
+<details><summary>🧭 <b>Use it:</b> when, when not, small example, 30-second question</summary>
+
+![11. How to use it](./assets/cards/c11-use.webp)
+
+**When do I use it?**
+
+- The solute falls into ions.
+
+**When does it fail?** A complex in the bracket stays one piece.
+
+**Do not mix it up with.** $i\gt1$: apart. $i\lt1$: together.
+
+**Small example.** $\mathrm{MgCl_2}$?
+
+$3$.
+
+**30-second question.** $\mathrm{Hg_2^{2+}}$ is how many pieces?
+
+<details><summary>Answer</summary>
+
+One.
+
+</details>
+
+</details>
+
+📖 [Lesson 9: Count the pieces: factor i](./00-learn.md#l9) · ✏️ [B13](./02-solved-numericals.md#b13) [B14](./02-solved-numericals.md#b14) [M9](./02-solved-numericals.md#m9) [A3](./02-solved-numericals.md#a3) [A7](./02-solved-numericals.md#a7) [A10](./02-solved-numericals.md#a10) · 🎓 [JA4](./06-iit-jee.md#ja4) [JA5](./06-iit-jee.md#ja5) [JA8](./06-iit-jee.md#ja8)
+
 ---
 
 <a id="12-degree-of-dissociation-from"></a>
@@ -328,6 +669,34 @@ For a weak acid HA: $i=1+\alpha$, then $K_a=\dfrac{C\alpha^2}{1-\alpha}$.
 
 </details>
 
+<details><summary>🧭 <b>Use it:</b> when, when not, small example, 30-second question</summary>
+
+![12. How to use it](./assets/cards/c12-use.webp)
+
+**When do I use it?**
+
+- $i$ is measured, $\alpha$ is asked.
+
+**When does it fail?** Pairs: $1-\dfrac\alpha2$, not $1+\alpha$.
+
+**Do not mix it up with.** $i=\dfrac{\text{true }M}{\text{found }M}$.
+
+**Small example.** $n=3$, $\alpha=0.5$?
+
+$i=2$.
+
+**30-second question.** Found $M$ too small: what happened?
+
+<details><summary>Answer</summary>
+
+Dissociation.
+
+</details>
+
+</details>
+
+📖 [Lesson 10: From i back to the degree of dissociation](./00-learn.md#l10) · ✏️ [B15](./02-solved-numericals.md#b15) [M10](./02-solved-numericals.md#m10) [M11](./02-solved-numericals.md#m11) [A8](./02-solved-numericals.md#a8) [A11](./02-solved-numericals.md#a11) · 🎓 [JM8](./06-iit-jee.md#jm8) [JM9](./06-iit-jee.md#jm9) [JA6](./06-iit-jee.md#ja6)
+
 ---
 
 <a id="13-two-solutes-two-solutions"></a>
@@ -345,6 +714,34 @@ For a weak acid HA: $i=1+\alpha$, then $K_a=\dfrac{C\alpha^2}{1-\alpha}$.
 > If the two solutes react (for example $\mathrm{HgI_2}$ + KI), the number of particles changes.
 
 </details>
+
+<details><summary>🧭 <b>Use it:</b> when, when not, small example, 30-second question</summary>
+
+![13. How to use it](./assets/cards/c13-use.webp)
+
+**When do I use it?**
+
+- More than one solute, or a reaction.
+
+**When does it fail?** No mean molar masses.
+
+**Do not mix it up with.** Count the particles **after** the reaction.
+
+**Small example.** $0.1$ mol sugar + $0.1$ mol NaCl?
+
+$0.3$ mol particles.
+
+**30-second question.** Fewer particles: freezing point?
+
+<details><summary>Answer</summary>
+
+Higher.
+
+</details>
+
+</details>
+
+📖 [Lesson 11: Mixtures, and solutes that react](./00-learn.md#l11) · ✏️ [M12](./02-solved-numericals.md#m12) [A13](./02-solved-numericals.md#a13) · 🎓 [JA5](./06-iit-jee.md#ja5)
 
 ---
 
@@ -367,6 +764,34 @@ $$\text{water left (kg)}=\frac{i\thinspace K_f\thinspace n_B}{\Delta T_f}$$
 
 </details>
 
+<details><summary>🧭 <b>Use it:</b> when, when not, small example, 30-second question</summary>
+
+![14. How to use it](./assets/cards/c14-use.webp)
+
+**When do I use it?**
+
+- Cooled below the freezing point.
+
+**When does it fail?** The ice contains no solute.
+
+**Do not mix it up with.** Water left × new molality = the same moles.
+
+**Small example.** Molality doubled: water?
+
+Half is left.
+
+**30-second question.** The rest freezes at?
+
+<details><summary>Answer</summary>
+
+Lower and lower temperature.
+
+</details>
+
+</details>
+
+📖 [Lesson 12: Ice is pure](./00-learn.md#l12) · ✏️ [M13](./02-solved-numericals.md#m13) [A12](./02-solved-numericals.md#a12) · 🎓 [JM10](./06-iit-jee.md#jm10)
+
 ---
 
 <a id="15-where-do-the-constants-come"></a>
@@ -383,6 +808,34 @@ $R=8.314$, $M_A$ in g/mol, $\Delta H$ in J/mol.
 Water: $\dfrac{8.314\cdot273^2\cdot18}{1000\cdot6010}=1.86$. Because melting needs less heat than boiling, $K_f$ is larger than $K_b$.
 
 </details>
+
+<details><summary>🧭 <b>Use it:</b> when, when not, small example, 30-second question</summary>
+
+![15. How to use it](./assets/cards/c15-use.webp)
+
+**When do I use it?**
+
+- $K_f$ or $K_b$ from a heat.
+
+**When does it fail?** $R=8.314$ with joule.
+
+**Do not mix it up with.** $T$ and heat of the **solvent**.
+
+**Small example.** Larger heat of fusion?
+
+Smaller $K_f$.
+
+**30-second question.** $M_A$ in?
+
+<details><summary>Answer</summary>
+
+g/mol, with $1000$ below.
+
+</details>
+
+</details>
+
+📖 [Lesson 13: Constants, first drop, closed box](./00-learn.md#l13) · ✏️ [M14](./02-solved-numericals.md#m14) · 🎓 [JM7](./06-iit-jee.md#jm7) [JA10](./06-iit-jee.md#ja10)
 
 ---
 
@@ -405,6 +858,34 @@ Half evaporated: moles in liquid + moles in vapour = total, for each substance.
 
 </details>
 
+<details><summary>🧭 <b>Use it:</b> when, when not, small example, 30-second question</summary>
+
+![16. How to use it](./assets/cards/c16-use.webp)
+
+**When do I use it?**
+
+- "Begins to boil", "begins to condense".
+
+**When does it fail?** These are two different pressures.
+
+**Do not mix it up with.** Bubble: $x$ is known. Dew: $y$ is known.
+
+**Small example.** Half the moles vapour, equal start?
+
+$x_A+y_A=1$.
+
+**30-second question.** Which is larger at the same composition?
+
+<details><summary>Answer</summary>
+
+The bubble pressure.
+
+</details>
+
+</details>
+
+📖 [Lesson 13: Constants, first drop, closed box](./00-learn.md#l13) · ✏️ [M15](./02-solved-numericals.md#m15) [A9](./02-solved-numericals.md#a9) · 🎓 [JM7](./06-iit-jee.md#jm7) [JA10](./06-iit-jee.md#ja10)
+
 ---
 
 <a id="17-strong-solutions-and-vapour"></a>
@@ -417,6 +898,34 @@ Half evaporated: moles in liquid + moles in vapour = total, for each substance.
 Two open glasses in a closed box, one with pure water, one with a solution: water wanders **through the air** into the solution. With two solutions: until both have the **same** $x_A$, so the same $i\cdot m$.
 
 </details>
+
+<details><summary>🧭 <b>Use it:</b> when, when not, small example, 30-second question</summary>
+
+![17. How to use it](./assets/cards/c17-use.webp)
+
+**When do I use it?**
+
+- Strong solutions, or two solutions near each other.
+
+**When does it fail?** Same molality is not enough, $i$ counts.
+
+**Do not mix it up with.** Water goes to the glass with **more** particles per kg.
+
+**Small example.** $i\thinspace m=1$ and $3$: water goes to?
+
+The second.
+
+**30-second question.** It stops when?
+
+<details><summary>Answer</summary>
+
+$i\thinspace m$ is equal.
+
+</details>
+
+</details>
+
+📖 [Lesson 13: Constants, first drop, closed box](./00-learn.md#l13) · ✏️ [A14](./02-solved-numericals.md#a14) [A15](./02-solved-numericals.md#a15) · 🎓 [JM7](./06-iit-jee.md#jm7) [JA10](./06-iit-jee.md#ja10)
 
 ---
 

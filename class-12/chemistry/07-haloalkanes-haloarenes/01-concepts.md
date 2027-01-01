@@ -4,11 +4,13 @@
 > **Prerequisites:** inductive effect, resonance, carbocations, isomers with R and S (Class 11, Ch 8), alkanes, alkenes and benzene (Class 11, Ch 9), order of a reaction (Chapter 3)
 > **JEE weightage:** High: one or two questions in every JEE Main paper (SN1 or SN2, order of reactivity, products). In Advanced: stereochemistry, shifts of carbocations, benzyne, long reaction chains.
 
-> 🌱 **New to this chapter? Start with [Learn It Step by Step](./00-learn.md).** This page is for revision.
+> 🌱 **New to this chapter? Start with [Learn It Step by Step](./00-learn.md).** This page is the bridge from learning to solving: open **🧭 Use it** in every section.
 
 > 🖨️ **Print it in colour:** [concepts.pdf](./assets/concepts.pdf)
 
 ## 📑 Index
+
+**Stuck on a question? Start here:** [🧭 Which idea do I need?](#which-idea)
 
 1. [Classes and names](#1-classes-and-names)
 2. [The C–X bond](#2-the-c-x-bond)
@@ -43,6 +45,38 @@ Related: [Solved Numericals](./02-solved-numericals.md) · [Practice Range](./03
 
 ---
 
+<a id="which-idea"></a>
+## 🧭 Which idea do I need?
+
+![Which idea do I need?](./assets/cards/which-idea.webp)
+
+<details><summary>📝 Text version (with links)</summary>
+
+| The question says | Think of | Section |
+|---|---|---|
+| name, class, allylic or vinylic | carbon neighbours of the C that carries X | [1](#1-classes-and-names) |
+| "why is C–X reactive" | $\mathrm{C^{\delta+}}$, bond strength | [2](#2-the-c-x-bond) |
+| alcohol or alkene to RX | $\mathrm{SOCl_2}$; HBr with or without peroxide | [3](#3-making-haloalkanes) |
+| diazonium salt | CuCl, KI, $\mathrm{HBF_4}$ | [4](#4-making-haloarenes) |
+| boiling or melting points | electrons and contact; symmetry in the crystal | [5](#5-boiling-melting-dissolving) |
+| "inversion", strong nucleophile, $1^\circ$ | SN2, back side, room | [6](#6-sn2-in-one-step) |
+| "racemic", $3^\circ$, water | SN1, stable cation | [7](#7-sn1-in-two-steps) |
+| "which mechanism" | carbon, nucleophile, solvent | [8](#8-which-way) |
+| alc. KOH, hot | alkene, Saytzeff | [9](#9-elimination) |
+| KCN or AgCN, $\mathrm{KNO_2}$ or $\mathrm{AgNO_2}$ | ionic: C (O); silver: N | [10](#10-nucleophiles-and-products) |
+| Mg in dry ether, Na | $\mathrm{C^{\delta-}}$; water destroys it; Na doubles | [11](#11-metals) |
+| halogen on the ring | lazy; $-I$: slow, $+R$: o, p | [12](#12-haloarenes-are-lazy) |
+| $\mathrm{CHCl_3}$, two halogens | phosgene; zinc takes $\mathrm{Br_2}$ | [13](#13-several-halogens) |
+| "main product" from a $2^\circ$ cation | shift of H or $\mathrm{CH_3}$ | [14](#14-the-cation-moves) |
+| meso, ring, "which alkene" | E2: H and X opposite | [15](#15-e2-needs-anti) |
+| $\mathrm{NO_2}$ on the ring, $\mathrm{NaNH_2}$ | addition first; benzyne | [16](#16-ring-with-help-ring-with-for) |
+| $\mathrm{SOCl_2}$ with a chiral alcohol | alone: same side; pyridine: back side | [17](#17-thionyl-chloride-with-or-wit) |
+| "put in order" | name the cause first | [18](#18-orders-to-know) |
+
+</details>
+
+---
+
 <a id="1-classes-and-names"></a>
 ## 1. Classes and names
 
@@ -63,6 +97,34 @@ Two X on one carbon: **geminal**. On neighbours: **vicinal**.
 **Name:** longest chain, lowest numbers, groups in the order of the alphabet: $\mathrm{CH_3CHClCH(CH_3)_2}$ is 2-chloro-3-methylbutane.
 
 </details>
+
+<details><summary>🧭 <b>Use it:</b> when, when not, small example, 30-second question</summary>
+
+![1. How to use it](./assets/cards/c1-use.webp)
+
+**When do I use it?**
+
+- Names, classes.
+
+**When does it fail?** Class = neighbours of the carbon with X, not of X.
+
+**Do not mix it up with.** Vinylic: X **on** C=C. Allylic: X **beside** C=C.
+
+**Small example.** $\mathrm{(CH_3)_2CHCl}$?
+
+$2^\circ$.
+
+**30-second question.** Chiral carbon?
+
+<details><summary>Answer</summary>
+
+Four different groups.
+
+</details>
+
+</details>
+
+📖 [Lesson 1: Who is who](./00-learn.md#l1) · ✏️ [B1](./02-solved-numericals.md#b1) [B2](./02-solved-numericals.md#b2) [B3](./02-solved-numericals.md#b3) [B15](./02-solved-numericals.md#b15) · 🎓 [JM10](./06-iit-jee.md#jm10)
 
 ---
 
@@ -86,6 +148,34 @@ Carbon is $\delta+$: nucleophiles come. The weak bond breaks first: R–I $\gt$ 
 
 </details>
 
+<details><summary>🧭 <b>Use it:</b> when, when not, small example, 30-second question</summary>
+
+![2. How to use it](./assets/cards/c2-use.webp)
+
+**When do I use it?**
+
+- Why X can leave.
+
+**When does it fail?** The strongest dipole (C–F) is not the most reactive.
+
+**Do not mix it up with.** Weak bond decides: I leaves best.
+
+**Small example.** $\mathrm{CH_3Cl}$ or $\mathrm{CH_3I}$ with $\mathrm{HO^-}$?
+
+$\mathrm{CH_3I}$.
+
+**30-second question.** Good leaving group = ?
+
+<details><summary>Answer</summary>
+
+Weak base.
+
+</details>
+
+</details>
+
+📖 [Lesson 2: What X does to the molecule](./00-learn.md#l2) · ✏️ [B8](./02-solved-numericals.md#b8) · 🎓 [JA10](./06-iit-jee.md#ja10)
+
 ---
 
 <a id="3-making-haloalkanes"></a>
@@ -108,6 +198,34 @@ Carbon is $\delta+$: nucleophiles come. The weak bond breaks first: R–I $\gt$ 
 | R–Cl, R–Br | AgF, $\mathrm{Hg_2F_2}$, $\mathrm{SbF_3}$ (**Swarts**) | gives R–F |
 
 </details>
+
+<details><summary>🧭 <b>Use it:</b> when, when not, small example, 30-second question</summary>
+
+![3. How to use it](./assets/cards/c3-use.webp)
+
+**When do I use it?**
+
+- Making RX.
+
+**When does it fail?** Peroxide works only with HBr.
+
+**Do not mix it up with.** No peroxide: Markovnikov. With: the other way.
+
+**Small example.** Propene + HCl + peroxide?
+
+2-chloropropane.
+
+**30-second question.** R–I by halogen exchange?
+
+<details><summary>Answer</summary>
+
+NaI in acetone.
+
+</details>
+
+</details>
+
+📖 [Lesson 3: How X gets there](./00-learn.md#l3) · ✏️ [B5](./02-solved-numericals.md#b5) [B6](./02-solved-numericals.md#b6) [M7](./02-solved-numericals.md#m7) [M15](./02-solved-numericals.md#m15) · 🎓 [JM3](./06-iit-jee.md#jm3) [JA2](./06-iit-jee.md#ja2) [JA3](./06-iit-jee.md#ja3)
 
 ---
 
@@ -134,6 +252,34 @@ From aniline through the **diazonium salt** $\mathrm{C_6H_5N_2^+Cl^-}$ ($\mathrm
 
 </details>
 
+<details><summary>🧭 <b>Use it:</b> when, when not, small example, 30-second question</summary>
+
+![4. How to use it](./assets/cards/c4-use.webp)
+
+**When do I use it?**
+
+- X comes onto the ring.
+
+**When does it fail?** Phenol does not react like an alcohol with HX.
+
+**Do not mix it up with.** I: no copper needed. F: by $\mathrm{BF_4^-}$.
+
+**Small example.** Aniline to bromobenzene?
+
+$\mathrm{NaNO_2/HBr}$, then CuBr.
+
+**30-second question.** Temperature of the salt?
+
+<details><summary>Answer</summary>
+
+$0$–$5$ °C.
+
+</details>
+
+</details>
+
+📖 [Lesson 3: How X gets there](./00-learn.md#l3) · ✏️ [B13](./02-solved-numericals.md#b13) · 🎓 [JM3](./06-iit-jee.md#jm3) [JA2](./06-iit-jee.md#ja2) [JA3](./06-iit-jee.md#ja3)
+
 ---
 
 <a id="5-boiling-melting-dissolving"></a>
@@ -149,6 +295,34 @@ From aniline through the **diazonium salt** $\mathrm{C_6H_5N_2^+Cl^-}$ ($\mathrm
 - hardly soluble in water, density grows with X: Br and I compounds sink
 
 </details>
+
+<details><summary>🧭 <b>Use it:</b> when, when not, small example, 30-second question</summary>
+
+![5. How to use it](./assets/cards/c5-use.webp)
+
+**When do I use it?**
+
+- Points and solubility.
+
+**When does it fail?** Melting follows symmetry, boiling follows contact.
+
+**Do not mix it up with.** Branched: boils **lower**.
+
+**Small example.** o-, p-dichlorobenzene: higher melting?
+
+para.
+
+**30-second question.** In water?
+
+<details><summary>Answer</summary>
+
+Hardly soluble: no H-bonds.
+
+</details>
+
+</details>
+
+📖 [Lesson 2: What X does to the molecule](./00-learn.md#l2) · ✏️ [B4](./02-solved-numericals.md#b4) [M9](./02-solved-numericals.md#m9) · 🎓 [JA10](./06-iit-jee.md#ja10)
 
 ---
 
@@ -170,6 +344,34 @@ $$\boxed{\text{rate}=k[\mathrm{RX}][\mathrm{Nu^-}]}$$
 - crowded carbon: slow: $\mathrm{CH_3X\gt1^\circ\gt2^\circ\gg3^\circ}$
 
 </details>
+
+<details><summary>🧭 <b>Use it:</b> when, when not, small example, 30-second question</summary>
+
+![6. How to use it](./assets/cards/c6-use.webp)
+
+**When do I use it?**
+
+- One step.
+
+**When does it fail?** Neopentyl is $1^\circ$, but blocked.
+
+**Do not mix it up with.** Rate: both partners. $\mathrm{CH_3\gt1^\circ\gt2^\circ\gt3^\circ}$.
+
+**Small example.** $[\mathrm{RX}]$ halved?
+
+Half as fast.
+
+**30-second question.** Solvent?
+
+<details><summary>Answer</summary>
+
+Acetone, DMSO: no H-bonds to Nu.
+
+</details>
+
+</details>
+
+📖 [Lesson 4: SN2: push in from behind](./00-learn.md#l4) · ✏️ [B7](./02-solved-numericals.md#b7) [B8](./02-solved-numericals.md#b8) [M2](./02-solved-numericals.md#m2) [M3](./02-solved-numericals.md#m3) [M4](./02-solved-numericals.md#m4) · 🎓 [JM5](./06-iit-jee.md#jm5) [JM7](./06-iit-jee.md#jm7) [JM8](./06-iit-jee.md#jm8)
 
 ---
 
@@ -193,6 +395,34 @@ $$\boxed{\text{rate}=k[\mathrm{RX}]}$$
 
 </details>
 
+<details><summary>🧭 <b>Use it:</b> when, when not, small example, 30-second question</summary>
+
+![7. How to use it](./assets/cards/c7-use.webp)
+
+**When do I use it?**
+
+- Two steps.
+
+**When does it fail?** $[\mathrm{HO^-}]$ does not count.
+
+**Do not mix it up with.** $3^\circ$, allylic, benzylic: fast.
+
+**Small example.** Chiral halide?
+
+Mostly racemic, a bit more inversion.
+
+**30-second question.** Solvent?
+
+<details><summary>Answer</summary>
+
+Water: helps the ions.
+
+</details>
+
+</details>
+
+📖 [Lesson 5: SN1: first out, then in](./00-learn.md#l5) · ✏️ [B7](./02-solved-numericals.md#b7) [M1](./02-solved-numericals.md#m1) [M3](./02-solved-numericals.md#m3) [A1](./02-solved-numericals.md#a1) [A4](./02-solved-numericals.md#a4) [A13](./02-solved-numericals.md#a13) · 🎓 [JM5](./06-iit-jee.md#jm5) [JA9](./06-iit-jee.md#ja9)
+
 ---
 
 <a id="8-which-way"></a>
@@ -214,6 +444,34 @@ $$\boxed{\text{rate}=k[\mathrm{RX}]}$$
 | leaving group | $\mathrm{I^-\gt Br^-\gt Cl^-\gg F^-}$ | the same |
 
 </details>
+
+<details><summary>🧭 <b>Use it:</b> when, when not, small example, 30-second question</summary>
+
+![8. How to use it](./assets/cards/c8-use.webp)
+
+**When do I use it?**
+
+- Mechanism is asked.
+
+**When does it fail?** $2^\circ$ has no fixed answer: nucleophile and solvent decide.
+
+**Do not mix it up with.** Strong Nu: SN2. Weak (water): SN1. Strong base + heat: E2.
+
+**Small example.** $\mathrm{CH_3Br}$?
+
+Always SN2.
+
+**30-second question.** $3^\circ$ with NaOEt?
+
+<details><summary>Answer</summary>
+
+E2.
+
+</details>
+
+</details>
+
+📖 [Lesson 6: Which way will it go?](./00-learn.md#l6) · ✏️ [M1](./02-solved-numericals.md#m1) [M12](./02-solved-numericals.md#m12) [A11](./02-solved-numericals.md#a11) · 🎓 [JM6](./06-iit-jee.md#jm6) [JM7](./06-iit-jee.md#jm7) [JM8](./06-iit-jee.md#jm8)
 
 ---
 
@@ -242,6 +500,34 @@ $$\mathrm{CH_3CH_2CHBrCH_3\xrightarrow{alc.\ KOH}CH_3CH{=}CHCH_3+CH_3CH_2CH{=}CH
 
 </details>
 
+<details><summary>🧭 <b>Use it:</b> when, when not, small example, 30-second question</summary>
+
+![9. How to use it](./assets/cards/c9-use.webp)
+
+**When do I use it?**
+
+- HX leaves.
+
+**When does it fail?** Big base: the **less** substituted alkene.
+
+**Do not mix it up with.** aq.: alcohol. alc., hot: alkene.
+
+**Small example.** 2-Bromopropane?
+
+Propene.
+
+**30-second question.** Which H?
+
+<details><summary>Answer</summary>
+
+On the neighbour carbon ($\beta$).
+
+</details>
+
+</details>
+
+📖 [Lesson 7: Out with HX](./00-learn.md#l7) · ✏️ [B10](./02-solved-numericals.md#b10) [M5](./02-solved-numericals.md#m5) [M11](./02-solved-numericals.md#m11) [A7](./02-solved-numericals.md#a7) [A12](./02-solved-numericals.md#a12) · 🎓 [JM1](./06-iit-jee.md#jm1) [JA2](./06-iit-jee.md#ja2)
+
 ---
 
 <a id="10-nucleophiles-and-products"></a>
@@ -268,6 +554,34 @@ KCN is ionic: attack through **carbon**. AgCN is covalent: only the lone pair of
 
 </details>
 
+<details><summary>🧭 <b>Use it:</b> when, when not, small example, 30-second question</summary>
+
+![10. How to use it](./assets/cards/c10-use.webp)
+
+**When do I use it?**
+
+- Two-handed nucleophiles.
+
+**When does it fail?** AgCN does not give the nitrile.
+
+**Do not mix it up with.** K salts: free ion. Ag salts: covalent.
+
+**Small example.** $\mathrm{AgNO_2}$?
+
+$\mathrm{R{-}NO_2}$.
+
+**30-second question.** $\mathrm{KNO_2}$?
+
+<details><summary>Answer</summary>
+
+$\mathrm{R{-}ONO}$.
+
+</details>
+
+</details>
+
+📖 [Lesson 8: Visitors with two hands](./00-learn.md#l8) · ✏️ [B9](./02-solved-numericals.md#b9) · 🎓 [JM4](./06-iit-jee.md#jm4)
+
 ---
 
 <a id="11-metals"></a>
@@ -285,6 +599,34 @@ Any O–H, N–H, S–H destroys it. Work dry!
 **Wurtz:** $\mathrm{2RX+2Na\to R{-}R}$. **Wurtz–Fittig:** ArX + RX. **Fittig:** 2 ArX.
 
 </details>
+
+<details><summary>🧭 <b>Use it:</b> when, when not, small example, 30-second question</summary>
+
+![11. How to use it](./assets/cards/c11-use.webp)
+
+**When do I use it?**
+
+- RMgX or sodium.
+
+**When does it fail?** No water, no alcohol in the flask.
+
+**Do not mix it up with.** Each acid H gives one RH.
+
+**Small example.** $2$ RBr + $2$ Na?
+
+R–R.
+
+**30-second question.** RMgX + $\mathrm{D_2O}$?
+
+<details><summary>Answer</summary>
+
+R–D.
+
+</details>
+
+</details>
+
+📖 [Lesson 9: Carbon changes its sign](./00-learn.md#l9) · ✏️ [B11](./02-solved-numericals.md#b11) [M6](./02-solved-numericals.md#m6) [M8](./02-solved-numericals.md#m8) [M13](./02-solved-numericals.md#m13) · 🎓 [JM2](./06-iit-jee.md#jm2) [JM3](./06-iit-jee.md#jm3) [JM10](./06-iit-jee.md#jm10)
 
 ---
 
@@ -304,6 +646,34 @@ $\mathrm{NO_2}$ in **ortho** or **para** helps much, in meta hardly.
 **Electrophiles:** slower than benzene ($-I$), but to **ortho and para** ($+R$). Para is the main product.
 
 </details>
+
+<details><summary>🧭 <b>Use it:</b> when, when not, small example, 30-second question</summary>
+
+![12. How to use it](./assets/cards/c12-use.webp)
+
+**When do I use it?**
+
+- Ar–X.
+
+**When does it fail?** Cl slows, but still directs to o, p.
+
+**Do not mix it up with.** $-I$: speed. $+R$: place.
+
+**Small example.** Chlorobenzene to phenol?
+
+$300$ °C and pressure.
+
+**30-second question.** Why short bond?
+
+<details><summary>Answer</summary>
+
+Partly double.
+
+</details>
+
+</details>
+
+📖 [Lesson 10: Halogen on the ring](./00-learn.md#l10) · ✏️ [B12](./02-solved-numericals.md#b12) [M14](./02-solved-numericals.md#m14) · 🎓 [JM9](./06-iit-jee.md#jm9) [JA4](./06-iit-jee.md#ja4) [JA5](./06-iit-jee.md#ja5)
 
 ---
 
@@ -325,6 +695,34 @@ $\mathrm{NO_2}$ in **ortho** or **para** helps much, in meta hardly.
 
 </details>
 
+<details><summary>🧭 <b>Use it:</b> when, when not, small example, 30-second question</summary>
+
+![13. How to use it](./assets/cards/c13-use.webp)
+
+**When do I use it?**
+
+- More than one X.
+
+**When does it fail?** $\mathrm{CCl_4}$ gives no quick reaction with water.
+
+**Do not mix it up with.** Neighbours (vic): Zn takes both. Same carbon (gem): aldehyde or ketone with water.
+
+**Small example.** $\mathrm{CHI_3}$: from what?
+
+Iodoform test.
+
+**30-second question.** Freons harm?
+
+<details><summary>Answer</summary>
+
+The ozone layer.
+
+</details>
+
+</details>
+
+📖 [Lesson 11: Useful and dangerous](./00-learn.md#l11) · ✏️ [B14](./02-solved-numericals.md#b14) [M11](./02-solved-numericals.md#m11)
+
 ---
 
 <a id="14-the-cation-moves"></a>
@@ -345,6 +743,34 @@ A $2^\circ$ cation beside a branched carbon: H⁻ or $\mathrm{CH_3^-}$ jumps ove
 
 </details>
 
+<details><summary>🧭 <b>Use it:</b> when, when not, small example, 30-second question</summary>
+
+![14. How to use it](./assets/cards/c14-use.webp)
+
+**When do I use it?**
+
+- A cation is formed.
+
+**When does it fail?** No shift in SN2.
+
+**Do not mix it up with.** H or $\mathrm{CH_3}$ jumps with its pair to the neighbour.
+
+**Small example.** $2^\circ$ beside $3^\circ$ carbon?
+
+H jumps.
+
+**30-second question.** Goal?
+
+<details><summary>Answer</summary>
+
+The more stable cation.
+
+</details>
+
+</details>
+
+📖 [Lesson 12: The cation looks for a better place](./00-learn.md#l12) · ✏️ [A2](./02-solved-numericals.md#a2) [A3](./02-solved-numericals.md#a3) [A13](./02-solved-numericals.md#a13) · 🎓 [JM6](./06-iit-jee.md#jm6)
+
 ---
 
 <a id="15-e2-needs-anti"></a>
@@ -361,6 +787,34 @@ H and X must stand **opposite** (anti). In a cyclohexane ring: both axial.
 - **bulky** base (tert-butoxide): takes the easy H at the end: less substituted alkene (**Hofmann**)
 
 </details>
+
+<details><summary>🧭 <b>Use it:</b> when, when not, small example, 30-second question</summary>
+
+![15. How to use it](./assets/cards/c15-use.webp)
+
+**When do I use it?**
+
+- Space decides.
+
+**When does it fail?** Saytzeff only if the H can stand anti.
+
+**Do not mix it up with.** In the ring: both **axial**.
+
+**Small example.** meso-dibromide, $\mathrm{Br_2}$ off?
+
+trans alkene.
+
+**30-second question.** Why anti?
+
+<details><summary>Answer</summary>
+
+The orbitals must line up.
+
+</details>
+
+</details>
+
+📖 [Lesson 13: Seeing it in space](./00-learn.md#l13) · ✏️ [A5](./02-solved-numericals.md#a5) [A6](./02-solved-numericals.md#a6) · 🎓 [JA1](./06-iit-jee.md#ja1) [JA4](./06-iit-jee.md#ja4) [JA7](./06-iit-jee.md#ja7)
 
 ---
 
@@ -387,6 +841,34 @@ H and X must stand **opposite** (anti). In a cyclohexane ring: both axial.
 
 </details>
 
+<details><summary>🧭 <b>Use it:</b> when, when not, small example, 30-second question</summary>
+
+![16. How to use it](./assets/cards/c16-use.webp)
+
+**When do I use it?**
+
+- Ar–X with help or force.
+
+**When does it fail?** Here F is the best leaving group.
+
+**Do not mix it up with.** $\mathrm{NO_2}$ o, p: by addition. No help, $\mathrm{NaNH_2}$: benzyne.
+
+**Small example.** 1-Chloro-3-nitro?
+
+Little help.
+
+**30-second question.** Benzyne: $\mathrm{NH_2}$ where?
+
+<details><summary>Answer</summary>
+
+At both ends.
+
+</details>
+
+</details>
+
+📖 [Lesson 10: Halogen on the ring](./00-learn.md#l10) · ✏️ [A8](./02-solved-numericals.md#a8) [A9](./02-solved-numericals.md#a9) · 🎓 [JM9](./06-iit-jee.md#jm9) [JA4](./06-iit-jee.md#ja4) [JA5](./06-iit-jee.md#ja5)
+
 ---
 
 <a id="17-thionyl-chloride-with-or-wit"></a>
@@ -399,6 +881,34 @@ H and X must stand **opposite** (anti). In a cyclohexane ring: both axial.
 Chiral alcohol with $\mathrm{SOCl_2}$ alone: **retention** (SNi). With pyridine: **inversion** (SN2).
 
 </details>
+
+<details><summary>🧭 <b>Use it:</b> when, when not, small example, 30-second question</summary>
+
+![17. How to use it](./assets/cards/c17-use.webp)
+
+**When do I use it?**
+
+- $\mathrm{SOCl_2}$.
+
+**When does it fail?** "Retention" only without base.
+
+**Do not mix it up with.** Alone: SNi. Pyridine: free $\mathrm{Cl^-}$, SN2.
+
+**Small example.** (S)-alcohol, pyridine?
+
+(R)-chloride (if the order of priorities stays).
+
+**30-second question.** Gases?
+
+<details><summary>Answer</summary>
+
+$\mathrm{SO_2}$, HCl.
+
+</details>
+
+</details>
+
+📖 [Lesson 13: Seeing it in space](./00-learn.md#l13) · ✏️ [A10](./02-solved-numericals.md#a10) · 🎓 [JA1](./06-iit-jee.md#ja1) [JA4](./06-iit-jee.md#ja4) [JA7](./06-iit-jee.md#ja7)
 
 ---
 
@@ -416,6 +926,34 @@ Chiral alcohol with $\mathrm{SOCl_2}$ alone: **retention** (SNi). With pyridine:
 - $\mathrm{C_6H_5COCH_2X}$, $\mathrm{XCH_2{-}O{-}R}$: very fast (SN2; SN1)
 
 </details>
+
+<details><summary>🧭 <b>Use it:</b> when, when not, small example, 30-second question</summary>
+
+![18. How to use it](./assets/cards/c18-use.webp)
+
+**When do I use it?**
+
+- Orders.
+
+**When does it fail?** First name the cause, then sort.
+
+**Do not mix it up with.** SN1 and SN2 orders are often opposite.
+
+**Small example.** E2 speed?
+
+$3^\circ\gt2^\circ\gt1^\circ$.
+
+**30-second question.** Bridgehead?
+
+<details><summary>Answer</summary>
+
+Neither SN1 nor SN2.
+
+</details>
+
+</details>
+
+📖 [Lesson 6: Which way will it go?](./00-learn.md#l6) · ✏️ [M1](./02-solved-numericals.md#m1) [A15](./02-solved-numericals.md#a15) · 🎓 [JM6](./06-iit-jee.md#jm6) [JM7](./06-iit-jee.md#jm7) [JM8](./06-iit-jee.md#jm8)
 
 ---
 

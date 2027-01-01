@@ -4,11 +4,13 @@
 > **Prerequisites:** haloalkanes with SN1, SN2 and elimination (Chapter 7), hydration of alkenes (Class 11, Ch 9), acids and $\mathrm{p}K_a$ (Class 11, Ch 6b)
 > **JEE weightage:** High: one or two questions in every JEE Main paper (acidity, tests, name reactions, HI with ethers). In Advanced: pinacol, epoxides, diols with periodic acid, longer reaction chains.
 
-> 🌱 **New to this chapter? Start with [Learn It Step by Step](./00-learn.md).** This page is for revision.
+> 🌱 **New to this chapter? Start with [Learn It Step by Step](./00-learn.md).** This page is the bridge from learning to solving: open **🧭 Use it** in every section.
 
 > 🖨️ **Print it in colour:** [concepts.pdf](./assets/concepts.pdf)
 
 ## 📑 Index
+
+**Stuck on a question? Start here:** [🧭 Which idea do I need?](#which-idea)
 
 1. [Classes and names](#1-classes-and-names)
 2. [Making alcohols](#2-making-alcohols)
@@ -43,6 +45,38 @@ Related: [Solved Numericals](./02-solved-numericals.md) · [Practice Range](./03
 
 ---
 
+<a id="which-idea"></a>
+## 🧭 Which idea do I need?
+
+![Which idea do I need?](./assets/cards/which-idea.webp)
+
+<details><summary>📝 Text version (with links)</summary>
+
+| The question says | Think of | Section |
+|---|---|---|
+| class, number of isomers | look at the carbon that carries O | [1](#1-classes-and-names) |
+| alkene to alcohol, hydrides, Grignard | $\mathrm{H^+}$: Markovnikov (shift!); $\mathrm{BH_3}$: other way | [2](#2-making-alcohols) |
+| cumene, chlorobenzene, diazonium salt | ways to phenol | [3](#3-making-phenol) |
+| boiling point, steam | H-bond outside or inside the molecule | [4](#4-boiling-and-dissolving) |
+| "stronger acid" | can the minus charge spread? | [5](#5-who-is-the-stronger-acid) |
+| sodium, esters | O–H breaks | [6](#6-o-h-breaks) |
+| Lucas, conc. $\mathrm{H_2SO_4}$ | C–O breaks: cation, shift | [7](#7-c-o-breaks) |
+| PCC, dichromate, copper | $1^\circ$: aldehyde, acid; $2^\circ$: ketone; $3^\circ$: nothing | [8](#8-oxidation) |
+| "distinguish" | a reagent that sees only one | [9](#9-telling-them-apart) |
+| phenol with bromine, $\mathrm{CHCl_3}$, $\mathrm{CO_2}$ | o, p very active | [10](#10-the-busy-ring-of-phenol) |
+| "prepare the ether" | alkoxide + $1^\circ$ halide | [11](#11-making-ethers) |
+| ether with HI | small group by SN2; $3^\circ$, benzyl by cation; aryl stays phenol | [12](#12-splitting-ethers) |
+| fermentation, methanol | industry | [13](#13-two-alcohols-of-industry) |
+| two OH on neighbours + acid | pinacol: best cation, then a jump | [14](#14-pinacol-a-group-moves-house) |
+| three-ring with O | base: less crowded C; acid: more substituted C | [15](#15-epoxides-open) |
+| $\mathrm{HIO_4}$ | one mole per C–C between C–OH | [16](#16-cutting-diols) |
+| aryl ester + $\mathrm{AlCl_3}$; allyl aryl ether + heat | Fries; Claisen | [17](#17-two-shifts-on-the-ring) |
+| substituents on phenol | $-I$ everywhere, $R$ only from o, p | [18](#18-fine-points-of-acidity) |
+
+</details>
+
+---
+
 <a id="1-classes-and-names"></a>
 ## 1. Classes and names
 
@@ -62,6 +96,34 @@ Related: [Solved Numericals](./02-solved-numericals.md) · [Practice Range](./03
 Isomers $\mathrm{C}_n\mathrm{H}_{2n+2}\mathrm{O}$: alcohols **and** ethers.
 
 </details>
+
+<details><summary>🧭 <b>Use it:</b> when, when not, small example, 30-second question</summary>
+
+![1. How to use it](./assets/cards/c1-use.webp)
+
+**When do I use it?**
+
+- Names and classes.
+
+**When does it fail?** Neopentyl alcohol is $1^\circ$.
+
+**Do not mix it up with.** Same formula: alcohol and ether are isomers.
+
+**Small example.** $\mathrm{C_2H_6O}$?
+
+Ethanol, methoxymethane.
+
+**30-second question.** Phenol: class?
+
+<details><summary>Answer</summary>
+
+Own family: OH on the ring.
+
+</details>
+
+</details>
+
+📖 [Lesson 1: Molecules that hold hands](./00-learn.md#l1) · ✏️ [B1](./02-solved-numericals.md#b1) [B2](./02-solved-numericals.md#b2) · 🎓 [JM2](./06-iit-jee.md#jm2) [JM3](./06-iit-jee.md#jm3) [JM9](./06-iit-jee.md#jm9)
 
 ---
 
@@ -84,6 +146,34 @@ Isomers $\mathrm{C}_n\mathrm{H}_{2n+2}\mathrm{O}$: alcohols **and** ethers.
 
 </details>
 
+<details><summary>🧭 <b>Use it:</b> when, when not, small example, 30-second question</summary>
+
+![2. How to use it](./assets/cards/c2-use.webp)
+
+**When do I use it?**
+
+- "How is it made".
+
+**When does it fail?** $\mathrm{NaBH_4}$ does not touch esters.
+
+**Do not mix it up with.** HCHO: $1^\circ$. Other aldehyde: $2^\circ$. Ketone: $3^\circ$.
+
+**Small example.** Ester + $2$ RMgX?
+
+$3^\circ$ alcohol.
+
+**30-second question.** Markovnikov without shift?
+
+<details><summary>Answer</summary>
+
+$\mathrm{Hg(OAc)_2}$, then $\mathrm{NaBH_4}$.
+
+</details>
+
+</details>
+
+📖 [Lesson 2: Ways to an alcohol](./00-learn.md#l2) · ✏️ [B3](./02-solved-numericals.md#b3) [B4](./02-solved-numericals.md#b4) [M1](./02-solved-numericals.md#m1) [M2](./02-solved-numericals.md#m2) [M3](./02-solved-numericals.md#m3) [A5](./02-solved-numericals.md#a5) [A9](./02-solved-numericals.md#a9) · 🎓 [JM1](./06-iit-jee.md#jm1)
+
 ---
 
 <a id="3-making-phenol"></a>
@@ -101,6 +191,34 @@ Isomers $\mathrm{C}_n\mathrm{H}_{2n+2}\mathrm{O}$: alcohols **and** ethers.
 | aniline | $\mathrm{NaNO_2/HCl}$ at $0$ to $5$ °C, then warm water |
 
 </details>
+
+<details><summary>🧭 <b>Use it:</b> when, when not, small example, 30-second question</summary>
+
+![3. How to use it](./assets/cards/c3-use.webp)
+
+**When do I use it?**
+
+- Phenol is the goal.
+
+**When does it fail?** Not from chlorobenzene by simple boiling.
+
+**Do not mix it up with.** Diazonium + warm water: phenol.
+
+**Small example.** Cumene gives besides phenol?
+
+Propanone.
+
+**30-second question.** Chlorobenzene way?
+
+<details><summary>Answer</summary>
+
+NaOH, $623$ K, pressure.
+
+</details>
+
+</details>
+
+📖 [Lesson 3: Where phenol comes from](./00-learn.md#l3) · ✏️ [B5](./02-solved-numericals.md#b5) · 🎓 [JA5](./06-iit-jee.md#ja5) [JA7](./06-iit-jee.md#ja7) [JA9](./06-iit-jee.md#ja9)
 
 ---
 
@@ -122,6 +240,34 @@ Isomers $\mathrm{C}_n\mathrm{H}_{2n+2}\mathrm{O}$: alcohols **and** ethers.
 - o-nitrophenol holds its H itself: more volatile, **goes with steam**; p-nitrophenol does not
 
 </details>
+
+<details><summary>🧭 <b>Use it:</b> when, when not, small example, 30-second question</summary>
+
+![4. How to use it](./assets/cards/c4-use.webp)
+
+**When do I use it?**
+
+- Boiling and mixing with water.
+
+**When does it fail?** Ethers have no O–H: low boiling.
+
+**Do not mix it up with.** Inside H-bond: steam volatile.
+
+**Small example.** Butanol or propanol in water: better?
+
+Propanol.
+
+**30-second question.** Branched?
+
+<details><summary>Answer</summary>
+
+Lower boiling.
+
+</details>
+
+</details>
+
+📖 [Lesson 1: Molecules that hold hands](./00-learn.md#l1) · ✏️ [B6](./02-solved-numericals.md#b6) [M4](./02-solved-numericals.md#m4) · 🎓 [JM2](./06-iit-jee.md#jm2) [JM3](./06-iit-jee.md#jm3) [JM9](./06-iit-jee.md#jm9)
 
 ---
 
@@ -151,6 +297,34 @@ $$\boxed{\mathrm{RCOOH\gt H_2CO_3\gt C_6H_5OH\gt H_2O\gt ROH}}$$
 
 </details>
 
+<details><summary>🧭 <b>Use it:</b> when, when not, small example, 30-second question</summary>
+
+![5. How to use it](./assets/cards/c5-use.webp)
+
+**When do I use it?**
+
+- Alcohol, water, phenol, acid.
+
+**When does it fail?** Ethanol is not stronger than water.
+
+**Do not mix it up with.** $\mathrm{p}K_a$: small = strong.
+
+**Small example.** Phenol with $\mathrm{NaHCO_3}$?
+
+No $\mathrm{CO_2}$.
+
+**30-second question.** And with NaOH?
+
+<details><summary>Answer</summary>
+
+Dissolves.
+
+</details>
+
+</details>
+
+📖 [Lesson 4: Why phenol is an acid](./00-learn.md#l4) · ✏️ [B7](./02-solved-numericals.md#b7) [M5](./02-solved-numericals.md#m5) · 🎓 [JM4](./06-iit-jee.md#jm4) [JM8](./06-iit-jee.md#jm8)
+
 ---
 
 <a id="6-o-h-breaks"></a>
@@ -168,6 +342,34 @@ $$\boxed{\mathrm{RCOOH\gt H_2CO_3\gt C_6H_5OH\gt H_2O\gt ROH}}$$
 Speed: $1^\circ\gt2^\circ\gt3^\circ$
 
 </details>
+
+<details><summary>🧭 <b>Use it:</b> when, when not, small example, 30-second question</summary>
+
+![6. How to use it](./assets/cards/c6-use.webp)
+
+**When do I use it?**
+
+- The H of OH is replaced.
+
+**When does it fail?** $2$ alcohol give only $1$ $\mathrm{H_2}$.
+
+**Do not mix it up with.** Ester: alcohol keeps its O.
+
+**Small example.** Order with Na?
+
+$1^\circ\gt2^\circ\gt3^\circ$.
+
+**30-second question.** Aspirin: which OH?
+
+<details><summary>Answer</summary>
+
+The phenolic one.
+
+</details>
+
+</details>
+
+📖 [Lesson 5: The H goes: sodium and esters](./00-learn.md#l5) · ✏️ [B8](./02-solved-numericals.md#b8) [M6](./02-solved-numericals.md#m6) [A13](./02-solved-numericals.md#a13) · 🎓 [JM9](./06-iit-jee.md#jm9) [JA4](./06-iit-jee.md#ja4) [JA7](./06-iit-jee.md#ja7)
 
 ---
 
@@ -196,6 +398,34 @@ Ease: $3^\circ\gt2^\circ\gt1^\circ$ ($3^\circ$: already $20\%$ $\mathrm{H_3PO_4}
 
 </details>
 
+<details><summary>🧭 <b>Use it:</b> when, when not, small example, 30-second question</summary>
+
+![7. How to use it](./assets/cards/c7-use.webp)
+
+**When do I use it?**
+
+- OH must go.
+
+**When does it fail?** $\mathrm{OH^-}$ never leaves: first $\mathrm{H^+}$.
+
+**Do not mix it up with.** $413$ K: ether. $443$ K: alkene.
+
+**Small example.** $3^\circ$ + HCl, cold?
+
+Chloride at once.
+
+**30-second question.** Cation beside a small ring?
+
+<details><summary>Answer</summary>
+
+The ring grows.
+
+</details>
+
+</details>
+
+📖 [Lesson 6: The OH goes: over the cation](./00-learn.md#l6) · ✏️ [B9](./02-solved-numericals.md#b9) [M7](./02-solved-numericals.md#m7) [M9](./02-solved-numericals.md#m9) [A1](./02-solved-numericals.md#a1) · 🎓 [JM1](./06-iit-jee.md#jm1) [JM10](./06-iit-jee.md#jm10) [JA2](./06-iit-jee.md#ja2)
+
 ---
 
 <a id="8-oxidation"></a>
@@ -214,6 +444,34 @@ Ease: $3^\circ\gt2^\circ\gt1^\circ$ ($3^\circ$: already $20\%$ $\mathrm{H_3PO_4}
 $\mathrm{MnO_2}$: only allylic and benzylic OH.
 
 </details>
+
+<details><summary>🧭 <b>Use it:</b> when, when not, small example, 30-second question</summary>
+
+![8. How to use it](./assets/cards/c8-use.webp)
+
+**When do I use it?**
+
+- [O] or copper.
+
+**When does it fail?** PCC does not go on to the acid.
+
+**Do not mix it up with.** H on the carbinol carbon is needed.
+
+**Small example.** $3^\circ$ over copper?
+
+Alkene.
+
+**30-second question.** Only allylic OH?
+
+<details><summary>Answer</summary>
+
+$\mathrm{MnO_2}$.
+
+</details>
+
+</details>
+
+📖 [Lesson 7: Taking H away twice](./00-learn.md#l7) · ✏️ [B10](./02-solved-numericals.md#b10) [M8](./02-solved-numericals.md#m8) [A8](./02-solved-numericals.md#a8) · 🎓 [JA1](./06-iit-jee.md#ja1) [JA9](./06-iit-jee.md#ja9)
 
 ---
 
@@ -238,6 +496,34 @@ $\mathrm{MnO_2}$: only allylic and benzylic OH.
 | sodium | $\mathrm{H_2}$ | O–H, not ethers |
 
 </details>
+
+<details><summary>🧭 <b>Use it:</b> when, when not, small example, 30-second question</summary>
+
+![9. How to use it](./assets/cards/c9-use.webp)
+
+**When do I use it?**
+
+- "How to tell apart".
+
+**When does it fail?** Sodium sees **all** of them.
+
+**Do not mix it up with.** Lucas: class. Iodoform: $\mathrm{CH_3CH(OH)}$. $\mathrm{FeCl_3}$: phenol.
+
+**Small example.** Ethanol or methanol?
+
+Iodoform: only ethanol.
+
+**30-second question.** $2^\circ$ or $3^\circ$?
+
+<details><summary>Answer</summary>
+
+Lucas: minutes or at once.
+
+</details>
+
+</details>
+
+📖 [Lesson 8: Tests](./00-learn.md#l8) · ✏️ [B11](./02-solved-numericals.md#b11) [B12](./02-solved-numericals.md#b12) [A10](./02-solved-numericals.md#a10) [A12](./02-solved-numericals.md#a12) · 🎓 [JM7](./06-iit-jee.md#jm7) [JA1](./06-iit-jee.md#ja1) [JA5](./06-iit-jee.md#ja5)
 
 ---
 
@@ -265,6 +551,34 @@ $\mathrm{MnO_2}$: only allylic and benzylic OH.
 
 </details>
 
+<details><summary>🧭 <b>Use it:</b> when, when not, small example, 30-second question</summary>
+
+![10. How to use it](./assets/cards/c10-use.webp)
+
+**When do I use it?**
+
+- Reactions on the ring of phenol.
+
+**When does it fail?** No $\mathrm{FeBr_3}$ needed.
+
+**Do not mix it up with.** Water: three Br. $\mathrm{CS_2}$: one.
+
+**Small example.** $\mathrm{CO_2}$, pressure?
+
+Salicylic acid.
+
+**30-second question.** $\mathrm{CHCl_3}$ + NaOH?
+
+<details><summary>Answer</summary>
+
+Salicylaldehyde.
+
+</details>
+
+</details>
+
+📖 [Lesson 9: The ring wakes up](./00-learn.md#l9) · ✏️ [B13](./02-solved-numericals.md#b13) [M10](./02-solved-numericals.md#m10) [M11](./02-solved-numericals.md#m11) [A7](./02-solved-numericals.md#a7) [A13](./02-solved-numericals.md#a13) · 🎓 [JM3](./06-iit-jee.md#jm3) [JM4](./06-iit-jee.md#jm4) [JM5](./06-iit-jee.md#jm5)
+
 ---
 
 <a id="11-making-ethers"></a>
@@ -283,6 +597,34 @@ $\mathrm{MnO_2}$: only allylic and benzylic OH.
 From alcohols with acid: only good for symmetric ethers of $1^\circ$ alcohols.
 
 </details>
+
+<details><summary>🧭 <b>Use it:</b> when, when not, small example, 30-second question</summary>
+
+![11. How to use it](./assets/cards/c11-use.webp)
+
+**When do I use it?**
+
+- Ether is the goal.
+
+**When does it fail?** $3^\circ$ halide gives the alkene.
+
+**Do not mix it up with.** The crowded part brings $\mathrm{O^-}$.
+
+**Small example.** Anisole?
+
+Phenoxide + $\mathrm{CH_3I}$.
+
+**30-second question.** Bromobenzene as partner?
+
+<details><summary>Answer</summary>
+
+Does not work.
+
+</details>
+
+</details>
+
+📖 [Lesson 10: Building an ether](./00-learn.md#l10) · ✏️ [B14](./02-solved-numericals.md#b14) [M12](./02-solved-numericals.md#m12)
 
 ---
 
@@ -308,6 +650,34 @@ Ring of anisole: activated, o and p (p main).
 
 </details>
 
+<details><summary>🧭 <b>Use it:</b> when, when not, small example, 30-second question</summary>
+
+![12. How to use it](./assets/cards/c12-use.webp)
+
+**When do I use it?**
+
+- HI, HBr with ethers.
+
+**When does it fail?** The ring never gets I.
+
+**Do not mix it up with.** Small $1^\circ$: SN2. $3^\circ$: SN1.
+
+**Small example.** $\mathrm{C_2H_5OCH_3}$?
+
+$\mathrm{CH_3I}$ + ethanol.
+
+**30-second question.** Zeisel counts?
+
+<details><summary>Answer</summary>
+
+$\mathrm{OCH_3}$ groups.
+
+</details>
+
+</details>
+
+📖 [Lesson 11: Splitting an ether](./00-learn.md#l11) · ✏️ [B15](./02-solved-numericals.md#b15) [M13](./02-solved-numericals.md#m13) [M14](./02-solved-numericals.md#m14) [A10](./02-solved-numericals.md#a10) · 🎓 [JM7](./06-iit-jee.md#jm7) [JA3](./06-iit-jee.md#ja3) [JA4](./06-iit-jee.md#ja4)
+
 ---
 
 <a id="13-two-alcohols-of-industry"></a>
@@ -322,6 +692,34 @@ Ring of anisole: activated, o and p (p main).
 **Ethanol:** sugar $\xrightarrow{\text{invertase}}$ glucose, fructose $\xrightarrow{\text{zymase}}$ $\mathrm{2C_2H_5OH+2CO_2}$. Stops at about $14\%$. With water it boils as a constant mixture of $95\%$.
 
 </details>
+
+<details><summary>🧭 <b>Use it:</b> when, when not, small example, 30-second question</summary>
+
+![13. How to use it](./assets/cards/c13-use.webp)
+
+**When do I use it?**
+
+- Industry.
+
+**When does it fail?** One glucose gives **two** ethanol.
+
+**Do not mix it up with.** Methanol: from CO and $\mathrm{H_2}$; poisonous.
+
+**Small example.** $1$ mol glucose: ethanol?
+
+$92$ g.
+
+**30-second question.** Denatured alcohol?
+
+<details><summary>Answer</summary>
+
+Ethanol made undrinkable.
+
+</details>
+
+</details>
+
+📖 [Lesson 2: Ways to an alcohol](./00-learn.md#l2) · ✏️ [M15](./02-solved-numericals.md#m15) · 🎓 [JM1](./06-iit-jee.md#jm1)
 
 ---
 
@@ -342,6 +740,34 @@ Two OH on neighbours, acid: water off, a group jumps, C=O appears: $\mathrm{(CH_
 - then moves: $\mathrm{C_6H_5\gt H\gt CH_3}$ (rough order)
 
 </details>
+
+<details><summary>🧭 <b>Use it:</b> when, when not, small example, 30-second question</summary>
+
+![14. How to use it](./assets/cards/c14-use.webp)
+
+**When do I use it?**
+
+- $1,2$-diol with acid.
+
+**When does it fail?** First find the best cation, then ask who jumps.
+
+**Do not mix it up with.** The other OH becomes C=O.
+
+**Small example.** Product class?
+
+Ketone (or aldehyde).
+
+**30-second question.** Best migrants?
+
+<details><summary>Answer</summary>
+
+Ring, H before alkyl.
+
+</details>
+
+</details>
+
+📖 [Lesson 12: Two OH side by side](./00-learn.md#l12) · ✏️ [A2](./02-solved-numericals.md#a2) [A3](./02-solved-numericals.md#a3)
 
 ---
 
@@ -365,6 +791,34 @@ Always from the back: anti.
 
 </details>
 
+<details><summary>🧭 <b>Use it:</b> when, when not, small example, 30-second question</summary>
+
+![15. How to use it](./assets/cards/c15-use.webp)
+
+**When do I use it?**
+
+- Epoxide.
+
+**When does it fail?** Acid and base attack at **different** carbons.
+
+**Do not mix it up with.** Always from the back: trans.
+
+**Small example.** RMgX + ethylene oxide?
+
+$1^\circ$ alcohol, $2$ C more.
+
+**30-second question.** Why so reactive?
+
+<details><summary>Answer</summary>
+
+Strained ring.
+
+</details>
+
+</details>
+
+📖 [Lesson 13: Three-membered rings and turning chains](./00-learn.md#l13) · ✏️ [A4](./02-solved-numericals.md#a4) [A5](./02-solved-numericals.md#a5)
+
 ---
 
 <a id="16-cutting-diols"></a>
@@ -379,6 +833,34 @@ $\mathrm{HIO_4}$ (or $\mathrm{Pb(OAc)_4}$) cuts C–C between two neighbours wit
 Glycerol with $2\thinspace \mathrm{HIO_4}$: $\mathrm{2HCHO+HCOOH}$. trans-diols that cannot come near each other in a rigid ring: no reaction.
 
 </details>
+
+<details><summary>🧭 <b>Use it:</b> when, when not, small example, 30-second question</summary>
+
+![16. How to use it](./assets/cards/c16-use.webp)
+
+**When do I use it?**
+
+- Neighbouring OH are cut.
+
+**When does it fail?** $1,3$-diols are not cut.
+
+**Do not mix it up with.** $\mathrm{CH_2OH}$ end: HCHO. Middle CH(OH): HCOOH.
+
+**Small example.** Glycerol?
+
+$2$ $\mathrm{HIO_4}$.
+
+**30-second question.** Ethylene glycol?
+
+<details><summary>Answer</summary>
+
+$2$ HCHO.
+
+</details>
+
+</details>
+
+📖 [Lesson 12: Two OH side by side](./00-learn.md#l12) · ✏️ [A6](./02-solved-numericals.md#a6)
 
 ---
 
@@ -395,6 +877,34 @@ Glycerol with $2\thinspace \mathrm{HIO_4}$: $\mathrm{2HCHO+HCOOH}$. trans-diols 
 
 </details>
 
+<details><summary>🧭 <b>Use it:</b> when, when not, small example, 30-second question</summary>
+
+![17. How to use it](./assets/cards/c17-use.webp)
+
+**When do I use it?**
+
+- Groups wander to the ring.
+
+**When does it fail?** Claisen: the chain is turned round.
+
+**Do not mix it up with.** Fries cold: para. Hot: ortho.
+
+**Small example.** Allyl phenyl ether, hot?
+
+2-allylphenol.
+
+**30-second question.** Which carbon joins?
+
+<details><summary>Answer</summary>
+
+The far one of the allyl group.
+
+</details>
+
+</details>
+
+📖 [Lesson 13: Three-membered rings and turning chains](./00-learn.md#l13) · ✏️ [A11](./02-solved-numericals.md#a11) [A14](./02-solved-numericals.md#a14)
+
 ---
 
 <a id="18-fine-points-of-acidity"></a>
@@ -410,6 +920,34 @@ Glycerol with $2\thinspace \mathrm{HIO_4}$: $\mathrm{2HCHO+HCOOH}$. trans-diols 
 - in the gas phase the order of alcohols is turned round: water makes small ions stable
 
 </details>
+
+<details><summary>🧭 <b>Use it:</b> when, when not, small example, 30-second question</summary>
+
+![18. How to use it](./assets/cards/c18-use.webp)
+
+**When do I use it?**
+
+- $\mathrm{OCH_3}$, $\mathrm{NO_2}$, $\mathrm{CH_3}$ on phenol.
+
+**When does it fail?** $\mathrm{OCH_3}$ is not always a weakener: in m it strengthens.
+
+**Do not mix it up with.** o-nitro is a little weaker than p (inner H-bond).
+
+**Small example.** m or p nitro: stronger?
+
+p.
+
+**30-second question.** Picric acid and $\mathrm{NaHCO_3}$?
+
+<details><summary>Answer</summary>
+
+$\mathrm{CO_2}$.
+
+</details>
+
+</details>
+
+📖 [Lesson 4: Why phenol is an acid](./00-learn.md#l4) · ✏️ [M5](./02-solved-numericals.md#m5) [A15](./02-solved-numericals.md#a15) · 🎓 [JM4](./06-iit-jee.md#jm4) [JM8](./06-iit-jee.md#jm8)
 
 ---
 

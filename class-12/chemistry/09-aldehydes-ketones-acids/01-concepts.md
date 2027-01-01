@@ -4,11 +4,13 @@
 > **Prerequisites:** alcohols and their oxidation (Chapter 8), Grignard reagents (Chapter 7), acids and $\mathrm{p}K_a$ (Class 11, Ch 6b), hydration and ozonolysis of alkenes and alkynes (Class 11, Ch 9)
 > **JEE weightage:** Very high: two questions in many JEE Main papers (tests, aldol, Cannizzaro, name reactions, acid strength). In Advanced nearly every organic chain passes through C=O: intramolecular aldol, β-keto acids, protection, cyanohydrins.
 
-> 🌱 **New to this chapter? Start with [Learn It Step by Step](./00-learn.md).** This page is for revision.
+> 🌱 **New to this chapter? Start with [Learn It Step by Step](./00-learn.md).** This page is the bridge from learning to solving: open **🧭 Use it** in every section.
 
 > 🖨️ **Print it in colour:** [concepts.pdf](./assets/concepts.pdf)
 
 ## 📑 Index
+
+**Stuck on a question? Start here:** [🧭 Which idea do I need?](#which-idea)
 
 1. [Names](#1-names)
 2. [Ways to an aldehyde](#2-ways-to-an-aldehyde)
@@ -43,6 +45,38 @@ Related: [Solved Numericals](./02-solved-numericals.md) · [Practice Range](./03
 
 ---
 
+<a id="which-idea"></a>
+## 🧭 Which idea do I need?
+
+![Which idea do I need?](./assets/cards/which-idea.webp)
+
+<details><summary>📝 Text version (with links)</summary>
+
+| The question says | Think of | Section |
+|---|---|---|
+| names | CHO and COOH are C-1 | [1](#1-names) |
+| "how to get the aldehyde" | stop in time: Rosenmund, Etard, Gattermann–Koch, DIBAL-H | [2](#2-ways-to-an-aldehyde) |
+| ketone from benzene, nitrile, alkyne | Friedel–Crafts; RMgX; water + $\mathrm{Hg^{2+}}$ | [3](#3-ways-to-a-ketone) |
+| boiling points | dipole, one H-bond, two H-bonds | [4](#4-boiling-and-dissolving) |
+| "more reactive towards HCN" | room and charge at C=O | [5](#5-the-nucleophile-adds) |
+| $\mathrm{H_2N{-}Z}$, HCN | C=N–Z and water; cyanohydrin | [6](#6-what-adds) |
+| C=O to CHOH or to $\mathrm{CH_2}$ | $\mathrm{NaBH_4}$; Clemmensen (acid), Wolff–Kishner (base) | [7](#7-reduction) |
+| Tollens, Fehling, iodoform | aldehyde; aliphatic aldehyde; $\mathrm{CH_3CO}$– | [8](#8-oxidation-and-tests) |
+| dilute base, α-H there | aldol, warm: water off | [9](#9-aldol) |
+| conc. base, no α-H | Cannizzaro: one up, one down | [10](#10-cannizzaro) |
+| "make the acid" | $\mathrm{KMnO_4}$; RMgX + $\mathrm{CO_2}$; nitrile + water | [11](#11-ways-to-an-acid) |
+| "stronger acid" | pulling groups, near and many | [12](#12-why-cooh-is-an-acid) |
+| $\mathrm{SOCl_2}$, ester, $\mathrm{Br_2}$/red P | OH replaced; α-H replaced (HVZ) | [13](#13-what-cooh-does) |
+| acid chloride, ester, amide | down the ladder is easy, up not | [14](#14-the-ladder-of-acid-derivativ) |
+| "only the other group shall react" | cap the C=O as acetal | [15](#15-a-cap-for-c-o) |
+| two esters, diketone, anhydride | Claisen, ring of $5$ or $6$, Perkin | [16](#16-more-ways-to-join-carbon) |
+| "loses $\mathrm{CO_2}$", soda lime, electrolysis | β-keto acid; R–H; R–R | [17](#17-losing-carbon-dioxide) |
+| peracid on a ketone, oxime + acid | O or N steps in | [18](#18-two-jumps-to-oxygen-and-nitr) |
+
+</details>
+
+---
+
 <a id="1-names"></a>
 ## 1. Names
 
@@ -61,6 +95,34 @@ CHO and COOH are always carbon $1$. Rank: COOH before CHO before CO before OH. C
 Old names: formaldehyde, acetaldehyde, acetone, benzaldehyde, acetophenone $\mathrm{C_6H_5COCH_3}$, benzophenone; formic, acetic, benzoic acid.
 
 </details>
+
+<details><summary>🧭 <b>Use it:</b> when, when not, small example, 30-second question</summary>
+
+![1. How to use it](./assets/cards/c1-use.webp)
+
+**When do I use it?**
+
+- Names.
+
+**When does it fail?** In a ketone the C=O gets the lowest possible number.
+
+**Do not mix it up with.** -al, -one, -oic acid.
+
+**Small example.** $\mathrm{CH_3CH_2COCH_3}$?
+
+Butan-2-one.
+
+**30-second question.** α-carbon?
+
+<details><summary>Answer</summary>
+
+Next to C=O.
+
+</details>
+
+</details>
+
+📖 [Lesson 1: The C=O family](./00-learn.md#l1) · ✏️ [B1](./02-solved-numericals.md#b1)
 
 ---
 
@@ -84,6 +146,34 @@ Old names: formaldehyde, acetaldehyde, acetone, benzaldehyde, acetophenone $\mat
 
 </details>
 
+<details><summary>🧭 <b>Use it:</b> when, when not, small example, 30-second question</summary>
+
+![2. How to use it](./assets/cards/c2-use.webp)
+
+**When do I use it?**
+
+- Aldehyde wanted.
+
+**When does it fail?** $\mathrm{LiAlH_4}$ and $\mathrm{KMnO_4}$ go too far.
+
+**Do not mix it up with.** From acid chloride: $\mathrm{H_2}$ on poisoned Pd. From nitrile: $\mathrm{SnCl_2/HCl}$.
+
+**Small example.** Ester to aldehyde?
+
+DIBAL-H, cold.
+
+**30-second question.** Toluene to benzaldehyde?
+
+<details><summary>Answer</summary>
+
+$\mathrm{CrO_2Cl_2}$, then water.
+
+</details>
+
+</details>
+
+📖 [Lesson 2: Ways to C=O](./00-learn.md#l2) · ✏️ [B3](./02-solved-numericals.md#b3) [M1](./02-solved-numericals.md#m1) [M4](./02-solved-numericals.md#m4) [A12](./02-solved-numericals.md#a12) · 🎓 [JM1](./06-iit-jee.md#jm1) [JM2](./06-iit-jee.md#jm2) [JM8](./06-iit-jee.md#jm8)
+
 ---
 
 <a id="3-ways-to-a-ketone"></a>
@@ -103,6 +193,34 @@ Old names: formaldehyde, acetaldehyde, acetone, benzaldehyde, acetophenone $\mat
 
 </details>
 
+<details><summary>🧭 <b>Use it:</b> when, when not, small example, 30-second question</summary>
+
+![3. How to use it](./assets/cards/c3-use.webp)
+
+**When do I use it?**
+
+- Ketone wanted.
+
+**When does it fail?** Propyne + water does not give propanal.
+
+**Do not mix it up with.** Nitrile + RMgX: ketone. Ester + RMgX: alcohol.
+
+**Small example.** Benzene + $\mathrm{CH_3COCl}$?
+
+Acetophenone.
+
+**30-second question.** $2^\circ$ alcohol + [O]?
+
+<details><summary>Answer</summary>
+
+Ketone.
+
+</details>
+
+</details>
+
+📖 [Lesson 2: Ways to C=O](./00-learn.md#l2) · ✏️ [B4](./02-solved-numericals.md#b4) [M1](./02-solved-numericals.md#m1) [M4](./02-solved-numericals.md#m4) · 🎓 [JM1](./06-iit-jee.md#jm1) [JM2](./06-iit-jee.md#jm2) [JM8](./06-iit-jee.md#jm8)
+
 ---
 
 <a id="4-boiling-and-dissolving"></a>
@@ -118,6 +236,34 @@ Old names: formaldehyde, acetaldehyde, acetone, benzaldehyde, acetophenone $\mat
 - up to four C: soluble in water
 
 </details>
+
+<details><summary>🧭 <b>Use it:</b> when, when not, small example, 30-second question</summary>
+
+![4. How to use it](./assets/cards/c4-use.webp)
+
+**When do I use it?**
+
+- Orders of boiling.
+
+**When does it fail?** Acids are higher than alcohols: pairs with two H-bonds.
+
+**Do not mix it up with.** Aldehyde, ketone: dipole, no O–H.
+
+**Small example.** Butane or propanone?
+
+Propanone is higher.
+
+**30-second question.** Long chains in water?
+
+<details><summary>Answer</summary>
+
+Do not dissolve.
+
+</details>
+
+</details>
+
+📖 [Lesson 1: The C=O family](./00-learn.md#l1) · ✏️ [B2](./02-solved-numericals.md#b2)
 
 ---
 
@@ -141,6 +287,34 @@ $$\boxed{\mathrm{HCHO\gt RCHO\gt C_6H_5CHO\gt RCOR\gt C_6H_5COR}}$$
 - a ring next to C=O shares its electrons: slower
 
 </details>
+
+<details><summary>🧭 <b>Use it:</b> when, when not, small example, 30-second question</summary>
+
+![5. How to use it](./assets/cards/c5-use.webp)
+
+**When do I use it?**
+
+- Speed of addition.
+
+**When does it fail?** Aromatic aldehydes are slower than aliphatic ones.
+
+**Do not mix it up with.** Crowded and electron rich: slow.
+
+**Small example.** HCHO or $\mathrm{CH_3CHO}$?
+
+HCHO.
+
+**30-second question.** Acid helps how?
+
+<details><summary>Answer</summary>
+
+$\mathrm{H^+}$ on O makes C more positive.
+
+</details>
+
+</details>
+
+📖 [Lesson 3: The nucleophile adds](./00-learn.md#l3) · ✏️ [B5](./02-solved-numericals.md#b5) [A10](./02-solved-numericals.md#a10) · 🎓 [JM6](./06-iit-jee.md#jm6) [JA7](./06-iit-jee.md#ja7)
 
 ---
 
@@ -169,6 +343,34 @@ $$\boxed{\mathrm{HCHO\gt RCHO\gt C_6H_5CHO\gt RCOR\gt C_6H_5COR}}$$
 
 </details>
 
+<details><summary>🧭 <b>Use it:</b> when, when not, small example, 30-second question</summary>
+
+![6. How to use it](./assets/cards/c6-use.webp)
+
+**When do I use it?**
+
+- HCN, $\mathrm{NaHSO_3}$, alcohols, $\mathrm{H_2N{-}Z}$.
+
+**When does it fail?** Too much acid stops the N partner ($\mathrm{NH_3^+}$).
+
+**Do not mix it up with.** With N: water leaves. With HCN: nothing leaves.
+
+**Small example.** 2,4-DNP?
+
+Orange solid with C=O.
+
+**30-second question.** Two alcohols?
+
+<details><summary>Answer</summary>
+
+Acetal.
+
+</details>
+
+</details>
+
+📖 [Lesson 4: What adds: C, S, O and N](./00-learn.md#l4) · ✏️ [B6](./02-solved-numericals.md#b6) [B7](./02-solved-numericals.md#b7) [M15](./02-solved-numericals.md#m15) · 🎓 [JM9](./06-iit-jee.md#jm9) [JA4](./06-iit-jee.md#ja4) [JA9](./06-iit-jee.md#ja9)
+
 ---
 
 <a id="7-reduction"></a>
@@ -185,6 +387,34 @@ $$\boxed{\mathrm{HCHO\gt RCHO\gt C_6H_5CHO\gt RCOR\gt C_6H_5COR}}$$
 | $\mathrm{CH_2}$, in **base** | $\mathrm{N_2H_4}$, then KOH in glycol, hot (**Wolff–Kishner**) |
 
 </details>
+
+<details><summary>🧭 <b>Use it:</b> when, when not, small example, 30-second question</summary>
+
+![7. How to use it](./assets/cards/c7-use.webp)
+
+**When do I use it?**
+
+- Reduce C=O.
+
+**When does it fail?** Look which other group suffers.
+
+**Do not mix it up with.** Zn–Hg: acid. Hydrazine: base.
+
+**Small example.** Acetal in the molecule?
+
+Wolff–Kishner.
+
+**30-second question.** $\mathrm{NaBH_4}$ and ester?
+
+<details><summary>Answer</summary>
+
+No reaction.
+
+</details>
+
+</details>
+
+📖 [Lesson 5: Reduce it](./00-learn.md#l5) · ✏️ [B8](./02-solved-numericals.md#b8) [M2](./02-solved-numericals.md#m2) [M3](./02-solved-numericals.md#m3) · 🎓 [JA1](./06-iit-jee.md#ja1) [JA2](./06-iit-jee.md#ja2) [JA5](./06-iit-jee.md#ja5)
 
 ---
 
@@ -214,6 +444,34 @@ Also positive with Tollens: HCOOH, α-hydroxy ketones.
 
 </details>
 
+<details><summary>🧭 <b>Use it:</b> when, when not, small example, 30-second question</summary>
+
+![8. How to use it](./assets/cards/c8-use.webp)
+
+**When do I use it?**
+
+- Tests.
+
+**When does it fail?** Benzaldehyde: Tollens yes, Fehling no.
+
+**Do not mix it up with.** Iodoform also from $\mathrm{CH_3CH(OH)}$–.
+
+**Small example.** Pentan-3-one?
+
+2,4-DNP only.
+
+**30-second question.** $\mathrm{I_2}$ needed for one $\mathrm{CH_3CO}$?
+
+<details><summary>Answer</summary>
+
+$3$.
+
+</details>
+
+</details>
+
+📖 [Lesson 6: Tests that see C=O](./00-learn.md#l6) · ✏️ [B9](./02-solved-numericals.md#b9) [B10](./02-solved-numericals.md#b10) [M3](./02-solved-numericals.md#m3) [M9](./02-solved-numericals.md#m9) [A7](./02-solved-numericals.md#a7) · 🎓 [JM7](./06-iit-jee.md#jm7)
+
 ---
 
 <a id="9-aldol"></a>
@@ -233,6 +491,34 @@ Needs an **α-H** and dilute base. β-hydroxy aldehyde (aldol); warm: $-\mathrm{
 - **Claisen–Schmidt:** $\mathrm{ArCHO}$ (no α-H) + ketone: one product
 
 </details>
+
+<details><summary>🧭 <b>Use it:</b> when, when not, small example, 30-second question</summary>
+
+![9. How to use it](./assets/cards/c9-use.webp)
+
+**When do I use it?**
+
+- Base and α-H.
+
+**When does it fail?** The attacking carbon is α, the attacked one is C=O.
+
+**Do not mix it up with.** Cold: β-hydroxy. Warm: C=C beside C=O.
+
+**Small example.** Two different aldehydes with α-H?
+
+$4$ products.
+
+**30-second question.** One without α-H?
+
+<details><summary>Answer</summary>
+
+One crossed main product.
+
+</details>
+
+</details>
+
+📖 [Lesson 7: The H beside C=O: aldol](./00-learn.md#l7) · ✏️ [B11](./02-solved-numericals.md#b11) [M5](./02-solved-numericals.md#m5) [M6](./02-solved-numericals.md#m6) [M8](./02-solved-numericals.md#m8) [A9](./02-solved-numericals.md#a9) · 🎓 [JM1](./06-iit-jee.md#jm1) [JM2](./06-iit-jee.md#jm2) [JM3](./06-iit-jee.md#jm3)
 
 ---
 
@@ -255,6 +541,34 @@ Crossed with HCHO: HCHO always becomes **formate**, the other the alcohol.
 
 </details>
 
+<details><summary>🧭 <b>Use it:</b> when, when not, small example, 30-second question</summary>
+
+![10. How to use it](./assets/cards/c10-use.webp)
+
+**When do I use it?**
+
+- No α-H and conc. base.
+
+**When does it fail?** Ketones do not do it.
+
+**Do not mix it up with.** HCHO is always the one that is oxidised.
+
+**Small example.** $\mathrm{(CH_3)_3CCHO}$?
+
+Cannizzaro.
+
+**30-second question.** What moves?
+
+<details><summary>Answer</summary>
+
+A hydride.
+
+</details>
+
+</details>
+
+📖 [Lesson 8: No α-H: Cannizzaro](./00-learn.md#l8) · ✏️ [B12](./02-solved-numericals.md#b12) [M7](./02-solved-numericals.md#m7) [M8](./02-solved-numericals.md#m8) [A9](./02-solved-numericals.md#a9) · 🎓 [JM4](./06-iit-jee.md#jm4) [JM5](./06-iit-jee.md#jm5) [JA4](./06-iit-jee.md#ja4)
+
 ---
 
 <a id="11-ways-to-an-acid"></a>
@@ -273,6 +587,34 @@ Crossed with HCHO: HCHO always becomes **formate**, the other the alcohol.
 | ester, $\mathrm{RCOCl}$, anhydride | water |
 
 </details>
+
+<details><summary>🧭 <b>Use it:</b> when, when not, small example, 30-second question</summary>
+
+![11. How to use it](./assets/cards/c11-use.webp)
+
+**When do I use it?**
+
+- Acid wanted.
+
+**When does it fail?** Nitrile adds one carbon, $\mathrm{KMnO_4}$ on a ring chain takes all but one.
+
+**Do not mix it up with.** R–X: by CN or by Mg and $\mathrm{CO_2}$.
+
+**Small example.** p-Xylene + $\mathrm{KMnO_4}$?
+
+Terephthalic acid.
+
+**30-second question.** tert-Butylbenzene?
+
+<details><summary>Answer</summary>
+
+No: no H beside the ring.
+
+</details>
+
+</details>
+
+📖 [Lesson 10: Making acids](./00-learn.md#l10) · ✏️ [B14](./02-solved-numericals.md#b14) [M12](./02-solved-numericals.md#m12) · 🎓 [JA3](./06-iit-jee.md#ja3)
 
 ---
 
@@ -297,6 +639,34 @@ The minus is shared **equally** by two O: both C–O bonds $127$ pm.
 $$\boxed{\mathrm{F\gt Cl\gt Br\gt I\ \text{in}\ XCH_2COOH}}$$
 
 </details>
+
+<details><summary>🧭 <b>Use it:</b> when, when not, small example, 30-second question</summary>
+
+![12. How to use it](./assets/cards/c12-use.webp)
+
+**When do I use it?**
+
+- Acid strength.
+
+**When does it fail?** Two O share the charge: stronger than phenol.
+
+**Do not mix it up with.** Pull: stronger. Push: weaker. Far away: weak effect.
+
+**Small example.** 2- or 3-chlorobutanoic acid?
+
+2-.
+
+**30-second question.** $\mathrm{pH}=\mathrm pK_a$?
+
+<details><summary>Answer</summary>
+
+Half ionised.
+
+</details>
+
+</details>
+
+📖 [Lesson 9: Why COOH gives its H away](./00-learn.md#l9) · ✏️ [B13](./02-solved-numericals.md#b13) [M10](./02-solved-numericals.md#m10) [A13](./02-solved-numericals.md#a13) · 🎓 [JM10](./06-iit-jee.md#jm10)
 
 ---
 
@@ -323,6 +693,34 @@ On the ring COOH sends to **meta**. No Friedel–Crafts.
 
 </details>
 
+<details><summary>🧭 <b>Use it:</b> when, when not, small example, 30-second question</summary>
+
+![13. How to use it](./assets/cards/c13-use.webp)
+
+**When do I use it?**
+
+- COOH reacts.
+
+**When does it fail?** RMgX is used up by the O–H first.
+
+**Do not mix it up with.** HVZ: **α**-H is needed.
+
+**Small example.** $\mathrm{SOCl_2}$?
+
+Acid chloride.
+
+**30-second question.** Ester more?
+
+<details><summary>Answer</summary>
+
+Much alcohol or take water away.
+
+</details>
+
+</details>
+
+📖 [Lesson 11: What COOH can do](./00-learn.md#l11) · ✏️ [B15](./02-solved-numericals.md#b15) [M11](./02-solved-numericals.md#m11) [M13](./02-solved-numericals.md#m13) [A14](./02-solved-numericals.md#a14) · 🎓 [JA5](./06-iit-jee.md#ja5) [JA7](./06-iit-jee.md#ja7) [JA10](./06-iit-jee.md#ja10)
+
 ---
 
 <a id="14-the-ladder-of-acid-derivativ"></a>
@@ -342,6 +740,34 @@ First **add**, then throw the leaving group **out**: the C=O comes back. Down th
 
 </details>
 
+<details><summary>🧭 <b>Use it:</b> when, when not, small example, 30-second question</summary>
+
+![14. How to use it](./assets/cards/c14-use.webp)
+
+**When do I use it?**
+
+- Derivatives.
+
+**When does it fail?** Amide does not become a chloride with NaCl.
+
+**Do not mix it up with.** Chloride $\gt$ anhydride $\gt$ ester $\gt$ amide.
+
+**Small example.** Chloride + $\mathrm{NH_3}$?
+
+Amide.
+
+**30-second question.** Why this order?
+
+<details><summary>Answer</summary>
+
+Weak bases leave easily.
+
+</details>
+
+</details>
+
+📖 [Lesson 12: The ladder and the cap](./00-learn.md#l12) · ✏️ [A12](./02-solved-numericals.md#a12) [A15](./02-solved-numericals.md#a15) · 🎓 [JA2](./06-iit-jee.md#ja2) [JA6](./06-iit-jee.md#ja6) [JA8](./06-iit-jee.md#ja8)
+
 ---
 
 <a id="15-a-cap-for-c-o"></a>
@@ -354,6 +780,34 @@ First **add**, then throw the leaving group **out**: the C=O comes back. Down th
 Ethane-1,2-diol with dry acid makes a ring **acetal**: safe against base, RMgX, $\mathrm{LiAlH_4}$. Water with acid takes the cap off.
 
 </details>
+
+<details><summary>🧭 <b>Use it:</b> when, when not, small example, 30-second question</summary>
+
+![15. How to use it](./assets/cards/c15-use.webp)
+
+**When do I use it?**
+
+- Ketone and ester together.
+
+**When does it fail?** The acetal does not stand acid.
+
+**Do not mix it up with.** Put on: dry acid. Off: watery acid.
+
+**Small example.** Reagent for the cap?
+
+Ethane-1,2-diol.
+
+**30-second question.** Stable against?
+
+<details><summary>Answer</summary>
+
+Base, hydride, RMgX.
+
+</details>
+
+</details>
+
+📖 [Lesson 12: The ladder and the cap](./00-learn.md#l12) · ✏️ [M2](./02-solved-numericals.md#m2) [A3](./02-solved-numericals.md#a3) · 🎓 [JA2](./06-iit-jee.md#ja2) [JA6](./06-iit-jee.md#ja6) [JA8](./06-iit-jee.md#ja8)
 
 ---
 
@@ -373,6 +827,34 @@ Ethane-1,2-diol with dry acid makes a ring **acetal**: safe against base, RMgX, 
 
 </details>
 
+<details><summary>🧭 <b>Use it:</b> when, when not, small example, 30-second question</summary>
+
+![16. How to use it](./assets/cards/c16-use.webp)
+
+**When do I use it?**
+
+- New C–C bonds.
+
+**When does it fail?** Rings of $3$ and $4$ do not form.
+
+**Do not mix it up with.** Claisen: ester + ester. Perkin: ArCHO + anhydride.
+
+**Small example.** Two ethyl ethanoate?
+
+Ethyl 3-oxobutanoate.
+
+**30-second question.** Base for it?
+
+<details><summary>Answer</summary>
+
+Ethoxide, not $\mathrm{HO^-}$.
+
+</details>
+
+</details>
+
+📖 [Lesson 13: New bonds, lost carbon, jumping groups](./00-learn.md#l13) · ✏️ [A2](./02-solved-numericals.md#a2) [A4](./02-solved-numericals.md#a4) [A11](./02-solved-numericals.md#a11) · 🎓 [JA3](./06-iit-jee.md#ja3) [JA8](./06-iit-jee.md#ja8) [JA9](./06-iit-jee.md#ja9)
+
 ---
 
 <a id="17-losing-carbon-dioxide"></a>
@@ -385,6 +867,34 @@ Ethane-1,2-diol with dry acid makes a ring **acetal**: safe against base, RMgX, 
 C=O at the **β** place: warm it, $\mathrm{CO_2}$ goes over a ring of six. β-Keto acids and malonic acid.
 
 </details>
+
+<details><summary>🧭 <b>Use it:</b> when, when not, small example, 30-second question</summary>
+
+![17. How to use it](./assets/cards/c17-use.webp)
+
+**When do I use it?**
+
+- $\mathrm{CO_2}$ leaves.
+
+**When does it fail?** γ-keto acids stay.
+
+**Do not mix it up with.** Soda lime: one C less. Kolbe: two R join.
+
+**Small example.** Malonic acid, warm?
+
+Ethanoic acid.
+
+**30-second question.** Why so easy at β?
+
+<details><summary>Answer</summary>
+
+Ring of six with the H.
+
+</details>
+
+</details>
+
+📖 [Lesson 13: New bonds, lost carbon, jumping groups](./00-learn.md#l13) · ✏️ [M14](./02-solved-numericals.md#m14) [A1](./02-solved-numericals.md#a1) [A4](./02-solved-numericals.md#a4) [A8](./02-solved-numericals.md#a8) · 🎓 [JA3](./06-iit-jee.md#ja3) [JA8](./06-iit-jee.md#ja8) [JA9](./06-iit-jee.md#ja9)
 
 ---
 
@@ -400,6 +910,34 @@ C=O at the **β** place: warm it, $\mathrm{CO_2}$ goes over a ring of six. β-Ke
 **Beckmann:** ketoxime + acid: amide. The group **anti** to OH moves to N. Cyclohexanone oxime: caprolactam (nylon-6).
 
 </details>
+
+<details><summary>🧭 <b>Use it:</b> when, when not, small example, 30-second question</summary>
+
+![18. How to use it](./assets/cards/c18-use.webp)
+
+**When do I use it?**
+
+- Baeyer–Villiger, Beckmann.
+
+**When does it fail?** The better migrant gets the O.
+
+**Do not mix it up with.** Peracid: ester. Oxime + acid: amide.
+
+**Small example.** Cyclic ketone + peracid?
+
+Lactone.
+
+**30-second question.** Order of migrants?
+
+<details><summary>Answer</summary>
+
+$3^\circ$, $2^\circ$, phenyl, $1^\circ$, methyl.
+
+</details>
+
+</details>
+
+📖 [Lesson 13: New bonds, lost carbon, jumping groups](./00-learn.md#l13) · ✏️ [A5](./02-solved-numericals.md#a5) [A6](./02-solved-numericals.md#a6) · 🎓 [JA3](./06-iit-jee.md#ja3) [JA8](./06-iit-jee.md#ja8) [JA9](./06-iit-jee.md#ja9)
 
 ---
 

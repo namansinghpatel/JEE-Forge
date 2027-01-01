@@ -4,11 +4,13 @@
 > **Prerequisites:** redox reactions and oxidation numbers (Class 11, Ch 7), $\Delta G$ and equilibrium (Class 11, Ch 5 and 6), degree of ionisation (Ionic Equilibrium)
 > **JEE weightage:** Very high: one or two questions in every JEE Main paper (Nernst, $\Delta G^\circ=-nFE^\circ$, $\Lambda_m$, Faraday). In Advanced: concentration cells, $K_{sp}$ and $K_a$ from cells, $E^\circ$ by adding $\Delta G^\circ$.
 
-> 🌱 **New to this chapter? Start with [Learn It Step by Step](./00-learn.md).** This page is for revision.
+> 🌱 **New to this chapter? Start with [Learn It Step by Step](./00-learn.md).** This page is the bridge from learning to solving: open **🧭 Use it** in every section.
 
 > 🖨️ **Print it in colour:** [concepts.pdf](./assets/concepts.pdf)
 
 ## 📑 Index
+
+**Stuck on a question? Start here:** [🧭 Which idea do I need?](#which-idea)
 
 1. [Galvanic cell](#1-galvanic-cell)
 2. [Electrode potential](#2-electrode-potential)
@@ -39,6 +41,37 @@ Related: [Solved Numericals](./02-solved-numericals.md) · [Practice Range](./03
 ## 🗺️ Concept map
 
 ![Electrochemistry concept map](./assets/cards/c0.webp)
+
+---
+
+<a id="which-idea"></a>
+## 🧭 Which idea do I need?
+
+![Which idea do I need?](./assets/cards/which-idea.webp)
+
+<details><summary>📝 Text version (with links)</summary>
+
+| The question says | Think of | Section |
+|---|---|---|
+| cell in the form A || B | left: oxidation (anode), right: reduction (cathode) | [1](#1-galvanic-cell) |
+| table of $E^\circ$, "strongest reducer" | lowest $E^\circ$ gives electrons best | [2](#2-electrode-potential) |
+| "can it oxidise", "does it run" | $E^\circ_{cathode}-E^\circ_{anode}\gt0$ | [3](#3-will-it-run) |
+| concentrations or pH given | Nernst: $E=E^\circ-\frac{0.0591}n\log Q$ | [4](#4-nernst-equation) |
+| $\Delta G$, $K$ from a voltage | $\Delta G^\circ=-nFE^\circ$, $\log K=\frac{nE^\circ}{0.0591}$ | [5](#5-cell-energy-equilibrium) |
+| resistance, cell constant | $\kappa=\frac{G^*}R$, $\Lambda_m=\frac{1000\kappa}C$ | [6](#6-conductivity) |
+| $\Lambda_m$ at several $C$ | strong: line against $\sqrt C$; weak: $\alpha=\frac{\Lambda_m}{\Lambda^\circ}$ | [7](#7-strong-and-weak-electrolytes) |
+| $\Lambda^\circ$ of a weak one from strong ones | add and subtract the ions | [8](#8-kohlrausch-s-law) |
+| ampere and minutes, "how much is deposited" | mol electrons $=\frac{It}{96500}$ | [9](#9-electrolysis-faraday) |
+| "what forms at the electrode" | compare the ions with water | [10](#10-who-comes-first-at-the-elect) |
+| battery, fuel cell | write both half reactions | [11](#11-batteries-and-fuel-cells) |
+| rust | little oxygen: anode | [12](#12-corrosion) |
+| same metal on both sides | $E^\circ=0$, only the concentrations | [13](#13-concentration-cells) |
+| $K_{sp}$ or a complex from a cell | tiny free ion concentration | [14](#14-electrode-with-a-badly-solub) |
+| two steps to one, $E^\circ$ of the third | add $nE^\circ$, not $E^\circ$ | [15](#15-adding-half-reactions) |
+| $\frac{dE}{dT}$, $\Delta S$ | $\Delta S=nF\frac{dE}{dT}$ | [16](#16-temperature-and-the-cell) |
+| titration with conductivity | which ion is replaced by which? | [17](#17-titration-with-a-conductivit) |
+
+</details>
 
 ---
 
@@ -74,6 +107,34 @@ A reaction that runs by itself, but the electrons must take the way through the 
 
 </details>
 
+<details><summary>🧭 <b>Use it:</b> when, when not, small example, 30-second question</summary>
+
+![1. How to use it](./assets/cards/c1-use.webp)
+
+**When do I use it?**
+
+- Names and directions in a cell.
+
+**When does it fail?** The anode of a galvanic cell is the **minus** pole.
+
+**Do not mix it up with.** Electrons: outside, anode to cathode. Ions: inside.
+
+**Small example.** Zn || Cu: who dissolves?
+
+Zn.
+
+**30-second question.** What does the salt bridge do?
+
+<details><summary>Answer</summary>
+
+Keeps both sides neutral.
+
+</details>
+
+</details>
+
+📖 [Lesson 1: A reaction with a wire](./00-learn.md#l1) · ✏️ [B1](./02-solved-numericals.md#b1) · 🎓 [JM3](./06-iit-jee.md#jm3)
+
 ---
 
 <a id="2-electrode-potential"></a>
@@ -104,6 +165,34 @@ $$\boxed{E^\circ_{cell}=E^\circ_{cathode}-E^\circ_{anode}}$$
 
 </details>
 
+<details><summary>🧭 <b>Use it:</b> when, when not, small example, 30-second question</summary>
+
+![2. How to use it](./assets/cards/c2-use.webp)
+
+**When do I use it?**
+
+- A list of potentials.
+
+**When does it fail?** Sort **with** the sign.
+
+**Do not mix it up with.** Low $E^\circ$: strong reducer. High: strong oxidiser.
+
+**Small example.** $-2.37$ and $0.34$: reducer?
+
+The one with $-2.37$ (Mg).
+
+**30-second question.** Which electrode is zero?
+
+<details><summary>Answer</summary>
+
+Hydrogen, $1$ bar, $1$ M.
+
+</details>
+
+</details>
+
+📖 [Lesson 2: The ladder of potentials](./00-learn.md#l2) · ✏️ [B2](./02-solved-numericals.md#b2) [M1](./02-solved-numericals.md#m1) · 🎓 [JA4](./06-iit-jee.md#ja4)
+
 ---
 
 <a id="3-will-it-run"></a>
@@ -120,6 +209,34 @@ $E_{cell}\gt0$: runs by itself. Take the two half reactions: the one with the **
 - $\mathrm{Fe^{3+}}$ ($0.77$) oxidises $\mathrm{I^-}$ ($0.54$), but not $\mathrm{Br^-}$ ($1.09$)
 
 </details>
+
+<details><summary>🧭 <b>Use it:</b> when, when not, small example, 30-second question</summary>
+
+![3. How to use it](./assets/cards/c3-use.webp)
+
+**When do I use it?**
+
+- "Is it possible".
+
+**When does it fail?** Do not turn the sign of a table value: subtract.
+
+**Do not mix it up with.** The oxidiser must stand **higher** than what it attacks.
+
+**Small example.** Cu in $\mathrm{Ag^+}$?
+
+Yes: $0.80-0.34\gt0$.
+
+**30-second question.** Cu in $\mathrm{H^+}$?
+
+<details><summary>Answer</summary>
+
+No.
+
+</details>
+
+</details>
+
+📖 [Lesson 2: The ladder of potentials](./00-learn.md#l2) · ✏️ [B2](./02-solved-numericals.md#b2) [B3](./02-solved-numericals.md#b3) [A3](./02-solved-numericals.md#a3) · 🎓 [JA4](./06-iit-jee.md#ja4)
 
 ---
 
@@ -148,6 +265,34 @@ $$E(\mathrm{M^{n+}/M})=E^\circ+\frac{0.0591}n\log[\mathrm{M^{n+}}]$$
 
 </details>
 
+<details><summary>🧭 <b>Use it:</b> when, when not, small example, 30-second question</summary>
+
+![4. How to use it](./assets/cards/c4-use.webp)
+
+**When do I use it?**
+
+- Not everything is $1$ M.
+
+**When does it fail?** $n$ is the number of electrons, powers belong into $Q$.
+
+**Do not mix it up with.** Solids do not appear in $Q$.
+
+**Small example.** $n=1$, $Q=10$?
+
+$E^\circ-0.059$ V.
+
+**30-second question.** Hydrogen electrode, pH $7$?
+
+<details><summary>Answer</summary>
+
+$-0.41$ V.
+
+</details>
+
+</details>
+
+📖 [Lesson 3: Nernst: concentrations count](./00-learn.md#l3) · ✏️ [B4](./02-solved-numericals.md#b4) [B5](./02-solved-numericals.md#b5) [M2](./02-solved-numericals.md#m2) [M3](./02-solved-numericals.md#m3) [A1](./02-solved-numericals.md#a1) [A2](./02-solved-numericals.md#a2) · 🎓 [JM2](./06-iit-jee.md#jm2) [JM3](./06-iit-jee.md#jm3) [JM4](./06-iit-jee.md#jm4)
+
 ---
 
 <a id="5-cell-energy-equilibrium"></a>
@@ -169,6 +314,34 @@ $$\boxed{\Delta G=-nFE\qquad\Delta G^\circ=-nFE^\circ=-RT\ln K\qquad\log K=\frac
 > Empty means $E=0$, not $E^\circ=0$.
 
 </details>
+
+<details><summary>🧭 <b>Use it:</b> when, when not, small example, 30-second question</summary>
+
+![5. How to use it](./assets/cards/c5-use.webp)
+
+**When do I use it?**
+
+- Energy or equilibrium from a voltage.
+
+**When does it fail?** $E^\circ$ does not double when the equation is doubled.
+
+**Do not mix it up with.** At equilibrium $E=0$, not $E^\circ=0$.
+
+**Small example.** $n=2$, $E^\circ=0.0591$ V?
+
+$K=100$.
+
+**30-second question.** $E^\circ\gt0$: sign of $\Delta G^\circ$?
+
+<details><summary>Answer</summary>
+
+Minus.
+
+</details>
+
+</details>
+
+📖 [Lesson 4: Voltage, energy, equilibrium](./00-learn.md#l4) · ✏️ [B6](./02-solved-numericals.md#b6) [B7](./02-solved-numericals.md#b7) [M4](./02-solved-numericals.md#m4) [M11](./02-solved-numericals.md#m11) [A6](./02-solved-numericals.md#a6) · 🎓 [JM1](./06-iit-jee.md#jm1) [JM6](./06-iit-jee.md#jm6) [JA3](./06-iit-jee.md#ja3)
 
 ---
 
@@ -198,6 +371,34 @@ SI: $\Lambda_m=\dfrac{\kappa}{1000\thinspace C}$ with $\kappa$ in S/m, result in
 
 </details>
 
+<details><summary>🧭 <b>Use it:</b> when, when not, small example, 30-second question</summary>
+
+![6. How to use it](./assets/cards/c6-use.webp)
+
+**When do I use it?**
+
+- A resistance in a solution.
+
+**When does it fail?** $\kappa$ falls on dilution, $\Lambda_m$ **rises**.
+
+**Do not mix it up with.** $G^*=\dfrac lA$ belongs to the cell, not to the solution.
+
+**Small example.** $G^*=1$, $R=200$ Ω?
+
+$\kappa=0.005$ S/cm.
+
+**30-second question.** Two salts mixed?
+
+<details><summary>Answer</summary>
+
+The $\kappa$ add.
+
+</details>
+
+</details>
+
+📖 [Lesson 5: How well does water conduct?](./00-learn.md#l5) · ✏️ [B8](./02-solved-numericals.md#b8) [B9](./02-solved-numericals.md#b9) [M5](./02-solved-numericals.md#m5) [A8](./02-solved-numericals.md#a8) · 🎓 [JM2](./06-iit-jee.md#jm2) [JM9](./06-iit-jee.md#jm9) [JA1](./06-iit-jee.md#ja1)
+
 ---
 
 <a id="7-strong-and-weak-electrolytes"></a>
@@ -211,6 +412,34 @@ SI: $\Lambda_m=\dfrac{\kappa}{1000\thinspace C}$ with $\kappa$ in S/m, result in
 - **weak:** very steep near $0$: $\Lambda_m^\circ$ cannot be read off. Kohlrausch helps
 
 </details>
+
+<details><summary>🧭 <b>Use it:</b> when, when not, small example, 30-second question</summary>
+
+![7. How to use it](./assets/cards/c7-use.webp)
+
+**When do I use it?**
+
+- $\Lambda_m$ changes with $C$.
+
+**When does it fail?** The line with $\sqrt C$ is only for **strong** ones.
+
+**Do not mix it up with.** Weak: $K_a=\dfrac{C\alpha^2}{1-\alpha}$.
+
+**Small example.** $\Lambda_m=20$, $\Lambda^\circ=400$?
+
+$\alpha=0.05$.
+
+**30-second question.** $C$ $100$ times smaller, weak: $\alpha$?
+
+<details><summary>Answer</summary>
+
+About $10$ times larger.
+
+</details>
+
+</details>
+
+📖 [Lesson 5: How well does water conduct?](./00-learn.md#l5), [Lesson 7: A conductivity meter as a detective](./00-learn.md#l7) · ✏️ [B11](./02-solved-numericals.md#b11) [M6](./02-solved-numericals.md#m6) [A9](./02-solved-numericals.md#a9) · 🎓 [JM2](./06-iit-jee.md#jm2) [JM9](./06-iit-jee.md#jm9) [JA1](./06-iit-jee.md#ja1)
 
 ---
 
@@ -234,6 +463,34 @@ $\mathrm{H^+}$ ($350$) and $\mathrm{OH^-}$ ($199$) are by far the fastest: the c
 
 </details>
 
+<details><summary>🧭 <b>Use it:</b> when, when not, small example, 30-second question</summary>
+
+![8. How to use it](./assets/cards/c8-use.webp)
+
+**When do I use it?**
+
+- $\Lambda^\circ$ cannot be measured directly.
+
+**When does it fail?** Look that every extra ion drops out.
+
+**Do not mix it up with.** $2$ HCl give $2$ times $426$.
+
+**Small example.** $\Lambda^\circ$ of NaCl from ions $50$ and $76$?
+
+$126$.
+
+**30-second question.** Why only at infinite dilution?
+
+<details><summary>Answer</summary>
+
+Then the ions do not disturb each other.
+
+</details>
+
+</details>
+
+📖 [Lesson 6: Adding ions: Kohlrausch](./00-learn.md#l6) · ✏️ [B10](./02-solved-numericals.md#b10) [M7](./02-solved-numericals.md#m7) [A4](./02-solved-numericals.md#a4) · 🎓 [JM10](./06-iit-jee.md#jm10) [JA5](./06-iit-jee.md#ja5) [JA7](./06-iit-jee.md#ja7)
+
 ---
 
 <a id="9-electrolysis-faraday"></a>
@@ -256,6 +513,34 @@ $$\boxed{n_e=\frac{It}F\qquad w=\frac{M}{nF}\thinspace It}$$
 - $1$ F gives: $108$ g Ag, $31.75$ g Cu, $9$ g Al, $11.2$ L $\mathrm{H_2}$, $5.6$ L $\mathrm{O_2}$ (STP, $22.4$ L)
 
 </details>
+
+<details><summary>🧭 <b>Use it:</b> when, when not, small example, 30-second question</summary>
+
+![9. How to use it](./assets/cards/c9-use.webp)
+
+**When do I use it?**
+
+- Current and time.
+
+**When does it fail?** Same **charge** in series, not the same mass.
+
+**Do not mix it up with.** Mol of metal = mol electrons ÷ charge of the ion.
+
+**Small example.** $96500$ C, $\mathrm{Cu^{2+}}$?
+
+$0.5$ mol.
+
+**30-second question.** $80\%$ efficiency?
+
+<details><summary>Answer</summary>
+
+Only $0.8$ of the charge counts.
+
+</details>
+
+</details>
+
+📖 [Lesson 8: Counting electrons: Faraday](./00-learn.md#l8) · ✏️ [B12](./02-solved-numericals.md#b12) [B13](./02-solved-numericals.md#b13) [M8](./02-solved-numericals.md#m8) [M9](./02-solved-numericals.md#m9) [M10](./02-solved-numericals.md#m10) [A5](./02-solved-numericals.md#a5) [A15](./02-solved-numericals.md#a15) · 🎓 [JM4](./06-iit-jee.md#jm4) [JM7](./06-iit-jee.md#jm7) [JM8](./06-iit-jee.md#jm8)
 
 ---
 
@@ -283,6 +568,34 @@ In water also $\mathrm{H_2O}$ can react.
 
 </details>
 
+<details><summary>🧭 <b>Use it:</b> when, when not, small example, 30-second question</summary>
+
+![10. How to use it](./assets/cards/c10-use.webp)
+
+**When do I use it?**
+
+- Electrolysis in water.
+
+**When does it fail?** Na never forms from its solution.
+
+**Do not mix it up with.** Cathode: highest $E$ first. Anode: lowest first (Cl⁻ wins because of overvoltage).
+
+**Small example.** $\mathrm{Na_2SO_4}$ solution?
+
+$\mathrm{H_2}$ and $\mathrm{O_2}$.
+
+**30-second question.** Molten NaCl?
+
+<details><summary>Answer</summary>
+
+Na and $\mathrm{Cl_2}$.
+
+</details>
+
+</details>
+
+📖 [Lesson 9: Who comes first at the electrode?](./00-learn.md#l9) · ✏️ [B14](./02-solved-numericals.md#b14) [M10](./02-solved-numericals.md#m10) [A7](./02-solved-numericals.md#a7) · 🎓 [JM8](./06-iit-jee.md#jm8)
+
 ---
 
 <a id="11-batteries-and-fuel-cells"></a>
@@ -305,6 +618,34 @@ In water also $\mathrm{H_2O}$ can react.
 **Fuel cell:** efficiency $\eta=\dfrac{\Delta G}{\Delta H}$, about $70\%$ in practice, product water.
 
 </details>
+
+<details><summary>🧭 <b>Use it:</b> when, when not, small example, 30-second question</summary>
+
+![11. How to use it](./assets/cards/c11-use.webp)
+
+**When do I use it?**
+
+- Batteries.
+
+**When does it fail?** A fuel cell stores nothing: it is fed.
+
+**Do not mix it up with.** Primary: once. Secondary: can be charged.
+
+**Small example.** Lead battery: acid at the end?
+
+Thinner.
+
+**30-second question.** Mercury cell: why constant voltage?
+
+<details><summary>Answer</summary>
+
+No ion in the total equation.
+
+</details>
+
+</details>
+
+📖 [Lesson 10: Batteries: reactions in a box](./00-learn.md#l10) · ✏️ [B15](./02-solved-numericals.md#b15) [M11](./02-solved-numericals.md#m11) [A15](./02-solved-numericals.md#a15) · 🎓 [JA3](./06-iit-jee.md#ja3) [JA8](./06-iit-jee.md#ja8) [JA9](./06-iit-jee.md#ja9)
 
 ---
 
@@ -331,6 +672,34 @@ Needs water **and** oxygen; salt and acid make it faster.
 
 </details>
 
+<details><summary>🧭 <b>Use it:</b> when, when not, small example, 30-second question</summary>
+
+![12. How to use it](./assets/cards/c12-use.webp)
+
+**When do I use it?**
+
+- Iron, water, oxygen.
+
+**When does it fail?** Copper does **not** protect iron.
+
+**Do not mix it up with.** Zinc sacrifices itself, even when scratched.
+
+**Small example.** Who is reduced?
+
+$\mathrm{O_2}$.
+
+**30-second question.** Why is salt bad?
+
+<details><summary>Answer</summary>
+
+The solution conducts better.
+
+</details>
+
+</details>
+
+📖 [Lesson 11: Rust, and how to stop it](./00-learn.md#l11) · ✏️ [A10](./02-solved-numericals.md#a10)
+
 ---
 
 <a id="13-concentration-cells"></a>
@@ -348,6 +717,34 @@ The cell wants to make both equal: the **dilute** side is the anode.
 **Hydrogen electrodes:** $E=0.0591\thinspace (\mathrm{pH_{anode}-pH_{cathode}})$ at equal pressure. With gases: high pressure of $\mathrm{H_2}$ is the anode.
 
 </details>
+
+<details><summary>🧭 <b>Use it:</b> when, when not, small example, 30-second question</summary>
+
+![13. How to use it](./assets/cards/c13-use.webp)
+
+**When do I use it?**
+
+- Same electrodes, different concentrations.
+
+**When does it fail?** $E^\circ=0$, but $E\ne0$.
+
+**Do not mix it up with.** The dilute side is the anode: it gets more ions.
+
+**Small example.** $n=1$, ratio $10$?
+
+$0.059$ V.
+
+**30-second question.** End?
+
+<details><summary>Answer</summary>
+
+Equal concentrations.
+
+</details>
+
+</details>
+
+📖 [Lesson 12: The same metal twice: concentration cells](./00-learn.md#l12) · ✏️ [M12](./02-solved-numericals.md#m12) [A2](./02-solved-numericals.md#a2) [A11](./02-solved-numericals.md#a11) · 🎓 [JM2](./06-iit-jee.md#jm2)
 
 ---
 
@@ -367,6 +764,34 @@ $0.80+0.0591\cdot(-9.74)=0.22$ V. The same with complexes: $\log K_{sp}$ is repl
 > Binding an ion always **lowers** the potential of its metal.
 
 </details>
+
+<details><summary>🧭 <b>Use it:</b> when, when not, small example, 30-second question</summary>
+
+![14. How to use it](./assets/cards/c14-use.webp)
+
+**When do I use it?**
+
+- A salt or complex takes the free ions away.
+
+**When does it fail?** The free ion is not the concentration on the label.
+
+**Do not mix it up with.** The potential falls.
+
+**Small example.** $\mathrm{Ag^+}$ $10^{-10}$ M: how much lower?
+
+$0.59$ V.
+
+**30-second question.** Formula?
+
+<details><summary>Answer</summary>
+
+$E^\circ(\text{salt})=E^\circ+0.0591\log K_{sp}$ ($n=1$).
+
+</details>
+
+</details>
+
+📖 [Lesson 12: The same metal twice: concentration cells](./00-learn.md#l12) · ✏️ [M13](./02-solved-numericals.md#m13) [A11](./02-solved-numericals.md#a11) · 🎓 [JM2](./06-iit-jee.md#jm2)
 
 ---
 
@@ -389,6 +814,34 @@ $$\boxed{E_3^\circ=\frac{n_1E_1^\circ+n_2E_2^\circ}{n_3}}$$
 
 </details>
 
+<details><summary>🧭 <b>Use it:</b> when, when not, small example, 30-second question</summary>
+
+![15. How to use it](./assets/cards/c15-use.webp)
+
+**When do I use it?**
+
+- Several steps of one element.
+
+**When does it fail?** Only $\Delta G$ may be added.
+
+**Do not mix it up with.** $n_3E_3=n_1E_1+n_2E_2$.
+
+**Small example.** $1$ e⁻ at $1$ V, then $1$ e⁻ at $0$ V: both?
+
+$0.5$ V.
+
+**30-second question.** Right higher than left: what happens?
+
+<details><summary>Answer</summary>
+
+The middle one disproportionates.
+
+</details>
+
+</details>
+
+📖 [Lesson 13: Adding potentials, and heat](./00-learn.md#l13) · ✏️ [M14](./02-solved-numericals.md#m14) [A12](./02-solved-numericals.md#a12) · 🎓 [JM1](./06-iit-jee.md#jm1)
+
 ---
 
 <a id="16-temperature-and-the-cell"></a>
@@ -403,6 +856,34 @@ $$\boxed{\Delta S^\circ=nF\frac{dE^\circ}{dT}\qquad\Delta H^\circ=-nF\left(E^\ci
 $\frac{dE}{dT}\gt0$: the working cell takes heat from outside. If $\Delta H^\circ\lt0$, it gives more work than $|\Delta H^\circ|$.
 
 </details>
+
+<details><summary>🧭 <b>Use it:</b> when, when not, small example, 30-second question</summary>
+
+![16. How to use it](./assets/cards/c16-use.webp)
+
+**When do I use it?**
+
+- Voltage at different temperatures.
+
+**When does it fail?** $F\cdot$V is joule, not kJ.
+
+**Do not mix it up with.** $\Delta H=\Delta G+T\Delta S$.
+
+**Small example.** $\dfrac{dE}{dT}=0$?
+
+$\Delta S=0$.
+
+**30-second question.** $\dfrac{dE}{dT}\gt0$: heat?
+
+<details><summary>Answer</summary>
+
+Taken from outside.
+
+</details>
+
+</details>
+
+📖 [Lesson 13: Adding potentials, and heat](./00-learn.md#l13) · ✏️ [M15](./02-solved-numericals.md#m15) [A13](./02-solved-numericals.md#a13) · 🎓 [JM1](./06-iit-jee.md#jm1)
 
 ---
 
@@ -426,6 +907,34 @@ $\frac{dE}{dT}\gt0$: the working cell takes heat from outside. If $\Delta H^\cir
 The kink is the end point.
 
 </details>
+
+<details><summary>🧭 <b>Use it:</b> when, when not, small example, 30-second question</summary>
+
+![17. How to use it](./assets/cards/c17-use.webp)
+
+**When do I use it?**
+
+- $\kappa$ during a titration.
+
+**When does it fail?** The end point is the **lowest** point here, not the highest.
+
+**Do not mix it up with.** $\mathrm{H^+}$ and $\mathrm{OH^-}$ conduct best.
+
+**Small example.** HCl + NaOH: before the end?
+
+Falls: $\mathrm{H^+}$ is replaced by $\mathrm{Na^+}$.
+
+**30-second question.** After it?
+
+<details><summary>Answer</summary>
+
+Rises: extra $\mathrm{OH^-}$.
+
+</details>
+
+</details>
+
+📖 [Lesson 7: A conductivity meter as a detective](./00-learn.md#l7) · ✏️ [A14](./02-solved-numericals.md#a14) · 🎓 [JM10](./06-iit-jee.md#jm10) [JA1](./06-iit-jee.md#ja1) [JA3](./06-iit-jee.md#ja3)
 
 ---
 

@@ -4,11 +4,13 @@
 > **Prerequisites:** nucleophiles and haloalkanes (Chapter 7), acids, amides and nitriles (Chapter 9), electrophilic substitution on benzene (Class 11, Ch 9), $\mathrm{p}K_b$ (Class 11, Ch 6b)
 > **JEE weightage:** Very high: one or two questions in every JEE Main paper (basic strength, Hofmann, Gabriel, diazonium chains, tests). In Advanced: long chains over diazonium salts, rearrangements, basic strength of rings with N.
 
-> 🌱 **New to this chapter? Start with [Learn It Step by Step](./00-learn.md).** This page is for revision.
+> 🌱 **New to this chapter? Start with [Learn It Step by Step](./00-learn.md).** This page is the bridge from learning to solving: open **🧭 Use it** in every section.
 
 > 🖨️ **Print it in colour:** [concepts.pdf](./assets/concepts.pdf)
 
 ## 📑 Index
+
+**Stuck on a question? Start here:** [🧭 Which idea do I need?](#which-idea)
 
 1. [Classes and names](#1-classes-and-names)
 2. [Ways to amines](#2-ways-to-amines)
@@ -42,6 +44,37 @@ Related: [Solved Numericals](./02-solved-numericals.md) · [Practice Range](./03
 
 ---
 
+<a id="which-idea"></a>
+## 🧭 Which idea do I need?
+
+![Which idea do I need?](./assets/cards/which-idea.webp)
+
+<details><summary>📝 Text version (with links)</summary>
+
+| The question says | Think of | Section |
+|---|---|---|
+| names, $1^\circ$, $2^\circ$, $3^\circ$ | count the C atoms on N | [1](#1-classes-and-names) |
+| nitrile, nitro, amide, halide to an amine | watch the number of C; Gabriel: only SN2 halides | [2](#2-ways-to-amines) |
+| amide with $\mathrm{Br_2}$/NaOH | one C less, R keeps its shape, $1:4:1$ | [3](#3-hofmann-degradation) |
+| boiling points | count N–H; O–H is stronger | [4](#4-shape-boiling-dissolving) |
+| "basic strength" of alkyl amines | gas: $3^\circ$ best; water: $2^\circ$ best | [5](#5-basic-strength) |
+| aniline, pyridine, pyrrole as bases | is the lone pair free? | [6](#6-aniline-a-weak-base) |
+| much $\mathrm{CH_3I}$, $\mathrm{CH_3COCl}$, bad smell | each N–H can be replaced; $\mathrm{{-}NH_2}$: carbylamine | [7](#7-arms-on-nitrogen) |
+| cold $\mathrm{HNO_2}$ | alkyl $1^\circ$: gas; aryl $1^\circ$: salt; $2^\circ$: yellow oil | [8](#8-nitrous-acid-to-c) |
+| $\mathrm{C_6H_5SO_2Cl}$ and KOH | dissolves, solid, nothing | [9](#9-hinsberg-test) |
+| bromine, nitration of aniline | very fast; cap with acetyl; acid makes meta | [10](#10-aniline-the-ring) |
+| $\mathrm{N_2^+}$ salt | CuCN, KI, water, $\mathrm{H_3PO_2}$, $\mathrm{HBF_4}$ | [11](#11-diazonium-salts) |
+| colour, coupling | para of a rich ring; right pH | [12](#12-azo-dyes) |
+| $\mathrm{N(CH_3)_3^+}$ and $\mathrm{Ag_2O}$, heat | outer alkene | [13](#13-hofmann-elimination) |
+| azide, heat | isocyanate, one C less | [14](#14-relatives-of-hofmann) |
+| guanidine, piperidine | shared ion, $sp^3$, $sp^2$ | [15](#15-nitrogen-in-rings-and-more) |
+| $1^\circ$ alkyl amine, $\mathrm{HNO_2}$, ring beside | shift, ring grows | [16](#16-cation-tricks-with) |
+| nitrobenzene with different media | acid: amine; neutral: NHOH; base: N–N | [17](#17-nitrobenzene-the-medium-deci) |
+
+</details>
+
+---
+
 <a id="1-classes-and-names"></a>
 ## 1. Classes and names
 
@@ -59,6 +92,34 @@ Related: [Solved Numericals](./02-solved-numericals.md) · [Practice Range](./03
 $\mathrm{(CH_3)_3CNH_2}$ is a **primary** amine: only one C sits on N. As a side group: **amino**.
 
 </details>
+
+<details><summary>🧭 <b>Use it:</b> when, when not, small example, 30-second question</summary>
+
+![1. How to use it](./assets/cards/c1-use.webp)
+
+**When do I use it?**
+
+- Class or name.
+
+**When does it fail?** tert-Butylamine is **primary**.
+
+**Do not mix it up with.** Alcohols: count at C. Amines: count at N.
+
+**Small example.** $\mathrm{(C_2H_5)_2NH}$?
+
+$2^\circ$.
+
+**30-second question.** N- in the name means?
+
+<details><summary>Answer</summary>
+
+The arm sits on nitrogen.
+
+</details>
+
+</details>
+
+📖 [Lesson 1: Who sits on nitrogen?](./00-learn.md#l1) · ✏️ [B1](./02-solved-numericals.md#b1) [B2](./02-solved-numericals.md#b2) [B3](./02-solved-numericals.md#b3) [M4](./02-solved-numericals.md#m4) · 🎓 [JM2](./06-iit-jee.md#jm2) [JM3](./06-iit-jee.md#jm3) [JA10](./06-iit-jee.md#ja10)
 
 ---
 
@@ -81,6 +142,34 @@ $\mathrm{(CH_3)_3CNH_2}$ is a **primary** amine: only one C sits on N. As a side
 
 </details>
 
+<details><summary>🧭 <b>Use it:</b> when, when not, small example, 30-second question</summary>
+
+![2. How to use it](./assets/cards/c2-use.webp)
+
+**When do I use it?**
+
+- An amine is the goal.
+
+**When does it fail?** $\mathrm{NH_3}$ + RX gives a mixture.
+
+**Do not mix it up with.** Nitrile: one C more. Nitro and amide: same C.
+
+**Small example.** $\mathrm{C_6H_5NO_2}$ + Sn/HCl?
+
+Aniline.
+
+**30-second question.** C=O + $\mathrm{NH_3}$ + $\mathrm{H_2}$/Ni?
+
+<details><summary>Answer</summary>
+
+$1^\circ$ amine.
+
+</details>
+
+</details>
+
+📖 [Lesson 2: Count the carbons](./00-learn.md#l2) · ✏️ [B4](./02-solved-numericals.md#b4) [B13](./02-solved-numericals.md#b13) [M12](./02-solved-numericals.md#m12) [M13](./02-solved-numericals.md#m13) [A13](./02-solved-numericals.md#a13) · 🎓 [JM4](./06-iit-jee.md#jm4) [JM6](./06-iit-jee.md#jm6) [JM7](./06-iit-jee.md#jm7)
+
 ---
 
 <a id="3-hofmann-degradation"></a>
@@ -100,6 +189,34 @@ R jumps from C to N, with its bonds unchanged. The C=O leaves as carbonate.
 
 </details>
 
+<details><summary>🧭 <b>Use it:</b> when, when not, small example, 30-second question</summary>
+
+![3. How to use it](./assets/cards/c3-use.webp)
+
+**When do I use it?**
+
+- Amide, $\mathrm{Br_2}$, NaOH.
+
+**When does it fail?** Only amides with $\mathrm{NH_2}$.
+
+**Do not mix it up with.** The C=O carbon leaves as carbonate.
+
+**Small example.** Benzamide?
+
+Aniline.
+
+**30-second question.** Mol NaOH?
+
+<details><summary>Answer</summary>
+
+$4$.
+
+</details>
+
+</details>
+
+📖 [Lesson 3: The big jump](./00-learn.md#l3) · ✏️ [B4](./02-solved-numericals.md#b4) [M1](./02-solved-numericals.md#m1) [M5](./02-solved-numericals.md#m5) [A1](./02-solved-numericals.md#a1)
+
 ---
 
 <a id="4-shape-boiling-dissolving"></a>
@@ -116,6 +233,34 @@ N: $sp^3$, pyramid, one lone pair, angle a little below $109.5^\circ$.
 - up to about $6$ C soluble in water; aniline hardly; as **salts** all dissolve
 
 </details>
+
+<details><summary>🧭 <b>Use it:</b> when, when not, small example, 30-second question</summary>
+
+![4. How to use it](./assets/cards/c4-use.webp)
+
+**When do I use it?**
+
+- Order of boiling.
+
+**When does it fail?** $3^\circ$ amines have no N–H: lowest.
+
+**Do not mix it up with.** O–H $\gt$ N–H.
+
+**Small example.** $1^\circ$ or $2^\circ$ (same formula)?
+
+$1^\circ$ is higher.
+
+**30-second question.** Shape of $\mathrm{NR_3}$?
+
+<details><summary>Answer</summary>
+
+Pyramid.
+
+</details>
+
+</details>
+
+📖 [Lesson 1: Who sits on nitrogen?](./00-learn.md#l1) · ✏️ [B15](./02-solved-numericals.md#b15) · 🎓 [JM2](./06-iit-jee.md#jm2) [JM3](./06-iit-jee.md#jm3) [JA10](./06-iit-jee.md#ja10)
 
 ---
 
@@ -142,6 +287,34 @@ In water: push of R, against it fewer H-bonds of the ion ($\mathrm{RNH_3^+}$ has
 
 </details>
 
+<details><summary>🧭 <b>Use it:</b> when, when not, small example, 30-second question</summary>
+
+![5. How to use it](./assets/cards/c5-use.webp)
+
+**When do I use it?**
+
+- Alkyl amines are compared.
+
+**When does it fail?** In water $3^\circ$ is not the best.
+
+**Do not mix it up with.** Methyl: $2,1,3$. Ethyl: $2,3,1$.
+
+**Small example.** $\mathrm pK_b$ $3$ or $5$: stronger?
+
+$3$.
+
+**30-second question.** Why does water change the order?
+
+<details><summary>Answer</summary>
+
+$\mathrm{{-}NH^+}$ needs H-bonds to water.
+
+</details>
+
+</details>
+
+📖 [Lesson 4: Who holds the proton best?](./00-learn.md#l4) · ✏️ [B5](./02-solved-numericals.md#b5) [B6](./02-solved-numericals.md#b6) [M15](./02-solved-numericals.md#m15) · 🎓 [JM1](./06-iit-jee.md#jm1) [JA1](./06-iit-jee.md#ja1) [JA3](./06-iit-jee.md#ja3)
+
 ---
 
 <a id="6-aniline-a-weak-base"></a>
@@ -158,6 +331,34 @@ The lone pair is spread over the ring; the ion $\mathrm{C_6H_5NH_3^+}$ has lost 
 - $\mathrm{C_6H_5CH_2NH_2}$: no spreading, $4.7$
 
 </details>
+
+<details><summary>🧭 <b>Use it:</b> when, when not, small example, 30-second question</summary>
+
+![6. How to use it](./assets/cards/c6-use.webp)
+
+**When do I use it?**
+
+- N at a ring or C=O.
+
+**When does it fail?** Benzylamine is not like aniline: N is not on the ring.
+
+**Do not mix it up with.** $\mathrm{NO_2}$ weakens, $\mathrm{CH_3}$ strengthens a little.
+
+**Small example.** Acetanilide?
+
+Hardly basic.
+
+**30-second question.** Group out of the plane?
+
+<details><summary>Answer</summary>
+
+Stronger base again.
+
+</details>
+
+</details>
+
+📖 [Lesson 5: A shared lone pair](./00-learn.md#l5) · ✏️ [B7](./02-solved-numericals.md#b7) [M6](./02-solved-numericals.md#m6) [A15](./02-solved-numericals.md#a15) · 🎓 [JA1](./06-iit-jee.md#ja1)
 
 ---
 
@@ -178,6 +379,34 @@ $$\mathrm{C_6H_5NH_2+CHCl_3+3KOH\to C_6H_5NC+3KCl+3H_2O}$$
 
 </details>
 
+<details><summary>🧭 <b>Use it:</b> when, when not, small example, 30-second question</summary>
+
+![7. How to use it](./assets/cards/c7-use.webp)
+
+**When do I use it?**
+
+- N takes new groups.
+
+**When does it fail?** $3^\circ$ amines cannot be acylated.
+
+**Do not mix it up with.** Acetyl: $+42$ for each N–H used.
+
+**Small example.** $2^\circ$ amine + $\mathrm{CHCl_3}$/KOH?
+
+Nothing.
+
+**30-second question.** End of alkylation?
+
+<details><summary>Answer</summary>
+
+Four arms, salt.
+
+</details>
+
+</details>
+
+📖 [Lesson 6: New arms, bad smell](./00-learn.md#l6) · ✏️ [B8](./02-solved-numericals.md#b8) [M5](./02-solved-numericals.md#m5) [M9](./02-solved-numericals.md#m9) [M10](./02-solved-numericals.md#m10) [M11](./02-solved-numericals.md#m11) · 🎓 [JM5](./06-iit-jee.md#jm5) [JM9](./06-iit-jee.md#jm9) [JM10](./06-iit-jee.md#jm10)
+
 ---
 
 <a id="8-nitrous-acid-to-c"></a>
@@ -197,6 +426,34 @@ $$\mathrm{C_6H_5NH_2+CHCl_3+3KOH\to C_6H_5NC+3KCl+3H_2O}$$
 
 </details>
 
+<details><summary>🧭 <b>Use it:</b> when, when not, small example, 30-second question</summary>
+
+![8. How to use it](./assets/cards/c8-use.webp)
+
+**When do I use it?**
+
+- $\mathrm{NaNO_2}$/HCl, $0$–$5$ °C.
+
+**When does it fail?** Alkyl diazonium salts do not live.
+
+**Do not mix it up with.** $1$ $\mathrm{NH_2}$: $1$ $\mathrm{N_2}$.
+
+**Small example.** Benzylamine?
+
+Gas.
+
+**30-second question.** N-methylaniline?
+
+<details><summary>Answer</summary>
+
+Yellow oil.
+
+</details>
+
+</details>
+
+📖 [Lesson 7: The cold acid](./00-learn.md#l7) · ✏️ [B10](./02-solved-numericals.md#b10) [M8](./02-solved-numericals.md#m8) [M10](./02-solved-numericals.md#m10) [A3](./02-solved-numericals.md#a3) [A7](./02-solved-numericals.md#a7) · 🎓 [JA2](./06-iit-jee.md#ja2)
+
 ---
 
 <a id="9-hinsberg-test"></a>
@@ -213,6 +470,34 @@ $$\mathrm{C_6H_5NH_2+CHCl_3+3KOH\to C_6H_5NC+3KCl+3H_2O}$$
 $\mathrm{C_6H_5SO_2Cl}$ and alkali: $1^\circ$: dissolves (acidic N–H is left); $2^\circ$: solid, does not dissolve; $3^\circ$: no sulphonamide, dissolves in **acid**.
 
 </details>
+
+<details><summary>🧭 <b>Use it:</b> when, when not, small example, 30-second question</summary>
+
+![9. How to use it](./assets/cards/c9-use.webp)
+
+**When do I use it?**
+
+- Hinsberg.
+
+**When does it fail?** "Nothing" for $3^\circ$ means: no sulphonamide.
+
+**Do not mix it up with.** N–H left: acidic: dissolves in KOH.
+
+**Small example.** Solid that stays in KOH?
+
+$2^\circ$.
+
+**30-second question.** Acid added to the clear solution?
+
+<details><summary>Answer</summary>
+
+Solid: $1^\circ$.
+
+</details>
+
+</details>
+
+📖 [Lesson 8: Three test tubes](./00-learn.md#l8) · ✏️ [B9](./02-solved-numericals.md#b9) [M10](./02-solved-numericals.md#m10) · 🎓 [JM2](./06-iit-jee.md#jm2) [JM3](./06-iit-jee.md#jm3) [JM7](./06-iit-jee.md#jm7)
 
 ---
 
@@ -234,6 +519,34 @@ $\mathrm{C_6H_5SO_2Cl}$ and alkali: $1^\circ$: dissolves (acidic N–H is left);
 - no Friedel–Crafts: $\mathrm{AlCl_3}$ sits on N
 
 </details>
+
+<details><summary>🧭 <b>Use it:</b> when, when not, small example, 30-second question</summary>
+
+![10. How to use it](./assets/cards/c10-use.webp)
+
+**When do I use it?**
+
+- Ring of aniline.
+
+**When does it fail?** No Friedel–Crafts: $\mathrm{AlCl_3}$ sits on N.
+
+**Do not mix it up with.** Water: three Br. Capped: one, para.
+
+**Small example.** Cap on with?
+
+Acetic anhydride.
+
+**30-second question.** Why meta in nitration?
+
+<details><summary>Answer</summary>
+
+$\mathrm{NH_3^+}$ pulls.
+
+</details>
+
+</details>
+
+📖 [Lesson 9: The excited ring](./00-learn.md#l9) · ✏️ [B11](./02-solved-numericals.md#b11) [B12](./02-solved-numericals.md#b12) [M7](./02-solved-numericals.md#m7) [A8](./02-solved-numericals.md#a8) [A11](./02-solved-numericals.md#a11) · 🎓 [JM5](./06-iit-jee.md#jm5) [JA4](./06-iit-jee.md#ja4) [JA5](./06-iit-jee.md#ja5)
 
 ---
 
@@ -261,6 +574,34 @@ $$\boxed{\mathrm{C_6H_5NH_2+NaNO_2+2HCl\xrightarrow{273{-}278\ K}C_6H_5N_2Cl+NaC
 
 </details>
 
+<details><summary>🧭 <b>Use it:</b> when, when not, small example, 30-second question</summary>
+
+![11. How to use it](./assets/cards/c11-use.webp)
+
+**When do I use it?**
+
+- $\mathrm{ArN_2^+}$.
+
+**When does it fail?** Keep it cold: water makes phenol.
+
+**Do not mix it up with.** $\mathrm{H_3PO_2}$: H takes the place.
+
+**Small example.** Aniline to benzonitrile?
+
+Diazotise, CuCN.
+
+**30-second question.** Which one without copper?
+
+<details><summary>Answer</summary>
+
+KI.
+
+</details>
+
+</details>
+
+📖 [Lesson 10: The master key](./00-learn.md#l10) · ✏️ [B14](./02-solved-numericals.md#b14) [M2](./02-solved-numericals.md#m2) [M3](./02-solved-numericals.md#m3) [M12](./02-solved-numericals.md#m12) [A11](./02-solved-numericals.md#a11) · 🎓 [JM4](./06-iit-jee.md#jm4) [JA5](./06-iit-jee.md#ja5) [JA6](./06-iit-jee.md#ja6)
+
 ---
 
 <a id="12-azo-dyes"></a>
@@ -281,6 +622,34 @@ $\mathrm{ArN_2^+}$ is a **weak** electrophile: only very rich rings, para first.
 
 </details>
 
+<details><summary>🧭 <b>Use it:</b> when, when not, small example, 30-second question</summary>
+
+![12. How to use it](./assets/cards/c12-use.webp)
+
+**When do I use it?**
+
+- Azo dyes.
+
+**When does it fail?** Not at pH $13$ and not at pH $1$.
+
+**Do not mix it up with.** Phenol: weak base. Amine: weak acid.
+
+**Small example.** Para taken?
+
+Ortho.
+
+**30-second question.** N=N leaves?
+
+<details><summary>Answer</summary>
+
+No, it stays: that is the colour.
+
+</details>
+
+</details>
+
+📖 [Lesson 11: Colours](./00-learn.md#l11) · ✏️ [M10](./02-solved-numericals.md#m10) [A9](./02-solved-numericals.md#a9) [A10](./02-solved-numericals.md#a10) · 🎓 [JM8](./06-iit-jee.md#jm8) [JA2](./06-iit-jee.md#ja2) [JA6](./06-iit-jee.md#ja6)
+
 ---
 
 <a id="13-hofmann-elimination"></a>
@@ -296,6 +665,34 @@ $$\mathrm{RCH_2CH_2N(CH_3)_3^+OH^-\to RCH{=}CH_2+N(CH_3)_3+H_2O}$$
 The large $\mathrm{N(CH_3)_3}$ leaves with the H that is easiest to reach: the **less** substituted alkene (against Saytzeff).
 
 </details>
+
+<details><summary>🧭 <b>Use it:</b> when, when not, small example, 30-second question</summary>
+
+![13. How to use it](./assets/cards/c13-use.webp)
+
+**When do I use it?**
+
+- Quaternary hydroxide, heat.
+
+**When does it fail?** Against Saytzeff.
+
+**Do not mix it up with.** RBr + base: inner. $\mathrm{NR_4^+}$: outer alkene.
+
+**Small example.** Ethyltrimethylammonium?
+
+Ethene.
+
+**30-second question.** Ring amine: how many rounds?
+
+<details><summary>Answer</summary>
+
+Two.
+
+</details>
+
+</details>
+
+📖 [Lesson 13: Take N away](./00-learn.md#l13) · ✏️ [A4](./02-solved-numericals.md#a4) [A5](./02-solved-numericals.md#a5) · 🎓 [JM4](./06-iit-jee.md#jm4)
 
 ---
 
@@ -317,6 +714,34 @@ All over $\mathrm{R{-}N{=}C{=}O}$ (isocyanate), all one C less, R keeps its shap
 
 </details>
 
+<details><summary>🧭 <b>Use it:</b> when, when not, small example, 30-second question</summary>
+
+![14. How to use it](./assets/cards/c14-use.webp)
+
+**When do I use it?**
+
+- $\mathrm{CON_3}$, CONHOH.
+
+**When does it fail?** No bromine needed here.
+
+**Do not mix it up with.** All go over R–N=C=O.
+
+**Small example.** R–NCO + water?
+
+$\mathrm{RNH_2+CO_2}$.
+
+**30-second question.** R moves with?
+
+<details><summary>Answer</summary>
+
+Its bond pair.
+
+</details>
+
+</details>
+
+📖 [Lesson 3: The big jump](./00-learn.md#l3) · ✏️ [A1](./02-solved-numericals.md#a1) [A14](./02-solved-numericals.md#a14)
+
 ---
 
 <a id="15-nitrogen-in-rings-and-more"></a>
@@ -334,6 +759,34 @@ $$\boxed{\text{guanidine}\gt\text{piperidine}\gt\text{pyridine}\gt\text{aniline}
 
 </details>
 
+<details><summary>🧭 <b>Use it:</b> when, when not, small example, 30-second question</summary>
+
+![15. How to use it](./assets/cards/c15-use.webp)
+
+**When do I use it?**
+
+- Ring and strange N.
+
+**When does it fail?** Pyrrole's pair belongs to the six ring electrons.
+
+**Do not mix it up with.** $sp^3$ stronger than $sp^2$ stronger than $sp$.
+
+**Small example.** Nitrile as a base?
+
+Very weak.
+
+**30-second question.** Guanidine strong why?
+
+<details><summary>Answer</summary>
+
+Ion shared by three N.
+
+</details>
+
+</details>
+
+📖 [Lesson 12: Nitrogen in every coat](./00-learn.md#l12) · ✏️ [A6](./02-solved-numericals.md#a6) · 🎓 [JA7](./06-iit-jee.md#ja7) [JA10](./06-iit-jee.md#ja10)
+
 ---
 
 <a id="16-cation-tricks-with"></a>
@@ -346,6 +799,34 @@ $$\boxed{\text{guanidine}\gt\text{piperidine}\gt\text{pyridine}\gt\text{aniline}
 $\mathrm{RNH_2\to RN_2^+\to R^+}$: it moves and grows: butan-1-amine gives much butan-**2**-ol. Ring–$\mathrm{CH_2NH_2}$: the ring becomes one C larger.
 
 </details>
+
+<details><summary>🧭 <b>Use it:</b> when, when not, small example, 30-second question</summary>
+
+![16. How to use it](./assets/cards/c16-use.webp)
+
+**When do I use it?**
+
+- $1^\circ$ alkyl + $\mathrm{HNO_2}$.
+
+**When does it fail?** The simple alcohol is often not the main product.
+
+**Do not mix it up with.** $\mathrm{N_2}$ leaves so easily that even $1^\circ$ goes.
+
+**Small example.** $\mathrm{CH_2^+}$ beside a five-ring?
+
+Six-ring.
+
+**30-second question.** And butyl?
+
+<details><summary>Answer</summary>
+
+H shift.
+
+</details>
+
+</details>
+
+📖 [Lesson 12: Nitrogen in every coat](./00-learn.md#l12) · ✏️ [A2](./02-solved-numericals.md#a2) [A3](./02-solved-numericals.md#a3) · 🎓 [JA7](./06-iit-jee.md#ja7) [JA10](./06-iit-jee.md#ja10)
 
 ---
 
@@ -364,6 +845,34 @@ $\mathrm{RNH_2\to RN_2^+\to R^+}$: it moves and grows: butan-1-amine gives much 
 | current, strong acid | p-aminophenol |
 
 </details>
+
+<details><summary>🧭 <b>Use it:</b> when, when not, small example, 30-second question</summary>
+
+![17. How to use it](./assets/cards/c17-use.webp)
+
+**When do I use it?**
+
+- Reduction of $\mathrm{ArNO_2}$.
+
+**When does it fail?** Zn is not always the same: look at the medium.
+
+**Do not mix it up with.** Base: two molecules join.
+
+**Small example.** Hydrazobenzene + acid?
+
+Benzidine.
+
+**30-second question.** $\mathrm{C_6H_5NHOH}$ + strong acid?
+
+<details><summary>Answer</summary>
+
+p-Aminophenol.
+
+</details>
+
+</details>
+
+📖 [Lesson 12: Nitrogen in every coat](./00-learn.md#l12) · ✏️ [A12](./02-solved-numericals.md#a12) · 🎓 [JA7](./06-iit-jee.md#ja7) [JA10](./06-iit-jee.md#ja10)
 
 ---
 

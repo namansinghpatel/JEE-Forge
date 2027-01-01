@@ -4,11 +4,13 @@
 > **Prerequisites:** logarithms and $e^x$, simple integration, gas laws ($p\propto$ concentration), energy diagram of a reaction (Class 11, Ch 5)
 > **JEE weightage:** High: one or two questions in every JEE Main paper (first order, half-life, Arrhenius). In Advanced: gas pressure, parallel and consecutive reactions, mechanisms, graphs.
 
-> 🌱 **New to this chapter? Start with [Learn It Step by Step](./00-learn.md).** This page is for revision.
+> 🌱 **New to this chapter? Start with [Learn It Step by Step](./00-learn.md).** This page is the bridge from learning to solving: open **🧭 Use it** in every section.
 
 > 🖨️ **Print it in colour:** [concepts.pdf](./assets/concepts.pdf)
 
 ## 📑 Index
+
+**Stuck on a question? Start here:** [🧭 Which idea do I need?](#which-idea)
 
 1. [Rate of a reaction](#1-rate-of-a-reaction)
 2. [Rate law and order](#2-rate-law-and-order)
@@ -43,6 +45,38 @@ Related: [Solved Numericals](./02-solved-numericals.md) · [Practice Range](./03
 
 ---
 
+<a id="which-idea"></a>
+## 🧭 Which idea do I need?
+
+![Which idea do I need?](./assets/cards/which-idea.webp)
+
+<details><summary>📝 Text version (with links)</summary>
+
+| The question says | Think of | Section |
+|---|---|---|
+| "how fast does ... form / disappear" | divide by the number in the equation | [1](#1-rate-of-a-reaction) |
+| "order", unit of $k$ | add the powers; unit $(\mathrm{mol\thinspace L^{-1}})^{1-n}\mathrm{s^{-1}}$ | [2](#2-rate-law-and-order) |
+| table with start rates | two rows where only one thing changes | [3](#3-finding-the-order-from-start) |
+| "elementary step", molecularity | count the particles that meet | [4](#4-order-and-molecularity) |
+| constant speed, full metal surface | zero order: $[A]=[A]_0-kt$ | [5](#5-zero-order) |
+| "$k$ in $\mathrm{s^{-1}}$", percent after a time | $k=\frac{2.303}t\log\frac{[A]_0}{[A]}$ | [6](#6-first-order) |
+| $r=k[A]^2$ | $\frac1{[A]}=\frac1{[A]_0}+kt$ | [7](#7-second-order) |
+| graph, list of values | equal steps, equal factors, or equal steps in $\frac1{[A]}$ | [8](#8-which-graph-is-straight) |
+| pressure, volume of base, angle | what is proportional to A? use the end value | [9](#9-first-order-with-gases-and-w) |
+| much water, "in excess" | $k'=k[\mathrm{H_2O}]$ | [10](#10-pseudo-first-order) |
+| two temperatures, $E_a$ | $\log\frac{k_2}{k_1}=\frac{E_a}{2.303R}\left(\frac1{T_1}-\frac1{T_2}\right)$ | [11](#11-temperature-arrhenius) |
+| catalyst, share of molecules | $e^{-E_a/RT}$; $\Delta H$ stays | [12](#12-collisions-and-catalyst) |
+| A gives B and also C | $k=k_1+k_2$ | [13](#13-parallel-reactions) |
+| A → B → C, "largest $[B]$" | $t=\frac{\ln(k_1/k_2)}{k_1-k_2}$ | [14](#14-one-after-the-other) |
+| both directions | $K=\frac{k_f}{k_b}$, way to equilibrium with $k_f+k_b$ | [15](#15-reversible-first-order) |
+| half-lives at different start values | $t_{1/2}\propto[A]_0^{1-n}$ | [16](#16-order-in-general) |
+| several steps, "slow" | slow step gives the law; remove intermediates | [17](#17-rate-law-from-a-mechanism) |
+| gas on a surface | $\frac1r$ against $\frac1p$ | [18](#18-surface-and-light) |
+
+</details>
+
+---
+
 <a id="1-rate-of-a-reaction"></a>
 ## 1. Rate of a reaction
 
@@ -65,6 +99,34 @@ $$\boxed{r=-\frac1a\frac{d[A]}{dt}=-\frac1b\frac{d[B]}{dt}=\frac1c\frac{d[C]}{dt
 > $\mathrm{2N_2O_5\to4NO_2+O_2}$: $\mathrm{NO_2}$ appears **twice** as fast as $\mathrm{N_2O_5}$ disappears.
 
 </details>
+
+<details><summary>🧭 <b>Use it:</b> when, when not, small example, 30-second question</summary>
+
+![1. How to use it](./assets/cards/c1-use.webp)
+
+**When do I use it?**
+
+- Rates of different substances.
+
+**When does it fail?** $\mathrm{NH_3}$ and $\mathrm{N_2}$ do not have the same number.
+
+**Do not mix it up with.** Rate of reaction: one value. Rate of a substance: times its coefficient.
+
+**Small example.** $\mathrm{2A\to B}$, B forms with $3$: A?
+
+Disappears with $6$.
+
+**30-second question.** Sign for a reactant?
+
+<details><summary>Answer</summary>
+
+Minus in front of $\dfrac{d[A]}{dt}$.
+
+</details>
+
+</details>
+
+📖 [Lesson 1: How fast is a reaction?](./00-learn.md#l1) · ✏️ [B1](./02-solved-numericals.md#b1) [B2](./02-solved-numericals.md#b2) [M3](./02-solved-numericals.md#m3) · 🎓 [JM2](./06-iit-jee.md#jm2) [JA6](./06-iit-jee.md#ja6) [JA8](./06-iit-jee.md#ja8)
 
 ---
 
@@ -91,6 +153,34 @@ $$\boxed{r=k[A]^x[B]^y\qquad\text{order}=x+y}$$
 
 </details>
 
+<details><summary>🧭 <b>Use it:</b> when, when not, small example, 30-second question</summary>
+
+![2. How to use it](./assets/cards/c2-use.webp)
+
+**When do I use it?**
+
+- Rate law is given.
+
+**When does it fail?** Powers come from the experiment, not from the equation.
+
+**Do not mix it up with.** $r$ depends on concentration, $k$ does not.
+
+**Small example.** $r=k[A][B]^2$: order?
+
+$3$.
+
+**30-second question.** Unit $\mathrm{s^{-1}}$: order?
+
+<details><summary>Answer</summary>
+
+$1$.
+
+</details>
+
+</details>
+
+📖 [Lesson 2: The rate law comes from the experiment](./00-learn.md#l2) · ✏️ [B3](./02-solved-numericals.md#b3) [B4](./02-solved-numericals.md#b4) [B5](./02-solved-numericals.md#b5) [M1](./02-solved-numericals.md#m1) · 🎓 [JM1](./06-iit-jee.md#jm1) [JM2](./06-iit-jee.md#jm2) [JA7](./06-iit-jee.md#ja7)
+
 ---
 
 <a id="3-finding-the-order-from-start"></a>
@@ -112,6 +202,34 @@ $$\boxed{\frac{r_2}{r_1}=\left(\frac{[A]_2}{[A]_1}\right)^x}$$
 | half | $-1$ |
 
 </details>
+
+<details><summary>🧭 <b>Use it:</b> when, when not, small example, 30-second question</summary>
+
+![3. How to use it](./assets/cards/c3-use.webp)
+
+**When do I use it?**
+
+- A table of rates.
+
+**When does it fail?** Do not change two things at a time.
+
+**Do not mix it up with.** Times $2$ → times $4$: power $2$.
+
+**Small example.** $[A]\times3$, rate $\times3$?
+
+Order $1$.
+
+**30-second question.** Then $k$?
+
+<details><summary>Answer</summary>
+
+Put in one row.
+
+</details>
+
+</details>
+
+📖 [Lesson 2: The rate law comes from the experiment](./00-learn.md#l2) · ✏️ [M2](./02-solved-numericals.md#m2) [A1](./02-solved-numericals.md#a1) [A2](./02-solved-numericals.md#a2) · 🎓 [JM1](./06-iit-jee.md#jm1) [JM2](./06-iit-jee.md#jm2) [JA7](./06-iit-jee.md#ja7)
 
 ---
 
@@ -136,6 +254,34 @@ For an **elementary** step both are equal.
 
 </details>
 
+<details><summary>🧭 <b>Use it:</b> when, when not, small example, 30-second question</summary>
+
+![4. How to use it](./assets/cards/c4-use.webp)
+
+**When do I use it?**
+
+- One single step.
+
+**When does it fail?** Order can be $0$ or broken, molecularity cannot.
+
+**Do not mix it up with.** For an elementary step both are equal.
+
+**Small example.** $\mathrm{2NO\to N_2O_2}$ in one step?
+
+$2$ and $2$.
+
+**30-second question.** Why no step with $4$ particles?
+
+<details><summary>Answer</summary>
+
+They would have to meet at one moment.
+
+</details>
+
+</details>
+
+📖 [Lesson 12: The hidden steps: mechanism](./00-learn.md#l12) · ✏️ [B6](./02-solved-numericals.md#b6) · 🎓 [JM7](./06-iit-jee.md#jm7) [JM8](./06-iit-jee.md#jm8)
+
 ---
 
 <a id="5-zero-order"></a>
@@ -152,6 +298,34 @@ $$\boxed{[A]=[A]_0-kt\qquad t_{1/2}=\frac{[A]_0}{2k}}$$
 - some reactions started by light: $\mathrm{H_2+Cl_2}$ over water
 
 </details>
+
+<details><summary>🧭 <b>Use it:</b> when, when not, small example, 30-second question</summary>
+
+![5. How to use it](./assets/cards/c5-use.webp)
+
+**When do I use it?**
+
+- The speed does not depend on A.
+
+**When does it fail?** The half-life gets **shorter** with less substance.
+
+**Do not mix it up with.** All gone after $\dfrac{[A]_0}k$.
+
+**Small example.** $1$ M, $k=0.1$ M/s?
+
+$t_{1/2}=5$ s.
+
+**30-second question.** Where does it happen?
+
+<details><summary>Answer</summary>
+
+On a full surface.
+
+</details>
+
+</details>
+
+📖 [Lesson 3: Zero order: a constant speed](./00-learn.md#l3) · ✏️ [B7](./02-solved-numericals.md#b7) [M3](./02-solved-numericals.md#m3) · 🎓 [JM5](./06-iit-jee.md#jm5) [JA2](./06-iit-jee.md#ja2)
 
 ---
 
@@ -180,6 +354,34 @@ $$\boxed{[A]=[A]_0e^{-kt}\qquad k=\frac{2.303}t\log\frac{[A]_0}{[A]}\qquad t_{1/
 
 </details>
 
+<details><summary>🧭 <b>Use it:</b> when, when not, small example, 30-second question</summary>
+
+![6. How to use it](./assets/cards/c6-use.webp)
+
+**When do I use it?**
+
+- Equal shares in equal times.
+
+**When does it fail?** Into the log goes what is **left**.
+
+**Do not mix it up with.** $t_{1/2}=\dfrac{0.693}k$, without $[A]_0$.
+
+**Small example.** $75\%$ done?
+
+$2$ half-lives.
+
+**30-second question.** $99.9\%$?
+
+<details><summary>Answer</summary>
+
+About $10$ half-lives.
+
+</details>
+
+</details>
+
+📖 [Lesson 4: First order: always the same share](./00-learn.md#l4) · ✏️ [B8](./02-solved-numericals.md#b8) [B9](./02-solved-numericals.md#b9) [B10](./02-solved-numericals.md#b10) [M4](./02-solved-numericals.md#m4) [M5](./02-solved-numericals.md#m5) [A3](./02-solved-numericals.md#a3) · 🎓 [JM3](./06-iit-jee.md#jm3) [JM4](./06-iit-jee.md#jm4) [JM10](./06-iit-jee.md#jm10)
+
 ---
 
 <a id="7-second-order"></a>
@@ -199,6 +401,34 @@ Here $k$ belongs to $-\dfrac{d[A]}{dt}$.
 
 </details>
 
+<details><summary>🧭 <b>Use it:</b> when, when not, small example, 30-second question</summary>
+
+![7. How to use it](./assets/cards/c7-use.webp)
+
+**When do I use it?**
+
+- Two A must meet.
+
+**When does it fail?** If $r=-\dfrac12\dfrac{d[A]}{dt}$, then use $2k$.
+
+**Do not mix it up with.** $t_{1/2}=\dfrac1{k[A]_0}$: less substance, longer.
+
+**Small example.** $k=1$, $[A]_0=0.1$?
+
+$10$ s.
+
+**30-second question.** Second half-life?
+
+<details><summary>Answer</summary>
+
+Twice as long.
+
+</details>
+
+</details>
+
+📖 [Lesson 5: Second order, and telling the orders apart](./00-learn.md#l5) · ✏️ [B11](./02-solved-numericals.md#b11) [M6](./02-solved-numericals.md#m6) · 🎓 [JA2](./06-iit-jee.md#ja2)
+
 ---
 
 <a id="8-which-graph-is-straight"></a>
@@ -217,6 +447,34 @@ Here $k$ belongs to $-\dfrac{d[A]}{dt}$.
 With $\log[A]$ the slope of the first order is $-\dfrac k{2.303}$.
 
 </details>
+
+<details><summary>🧭 <b>Use it:</b> when, when not, small example, 30-second question</summary>
+
+![8. How to use it](./assets/cards/c8-use.webp)
+
+**When do I use it?**
+
+- Data or a graph.
+
+**When does it fail?** Two values are never enough.
+
+**Do not mix it up with.** $[A]$ straight: $0$. $\ln[A]$: $1$. $\dfrac1{[A]}$: $2$.
+
+**Small example.** $8,4,2,1$ in equal times?
+
+First order.
+
+**30-second question.** Slope of $\log[A]$?
+
+<details><summary>Answer</summary>
+
+$-\dfrac k{2.303}$.
+
+</details>
+
+</details>
+
+📖 [Lesson 5: Second order, and telling the orders apart](./00-learn.md#l5) · ✏️ [B12](./02-solved-numericals.md#b12) [M7](./02-solved-numericals.md#m7) [A4](./02-solved-numericals.md#a4) · 🎓 [JA2](./06-iit-jee.md#ja2)
 
 ---
 
@@ -239,6 +497,34 @@ In general: $\dfrac{\text{A at start}}{\text{A left}}=\dfrac{V_\infty-V_0}{V_\in
 
 </details>
 
+<details><summary>🧭 <b>Use it:</b> when, when not, small example, 30-second question</summary>
+
+![9. How to use it](./assets/cards/c9-use.webp)
+
+**When do I use it?**
+
+- Something else than $[A]$ is measured.
+
+**When does it fail?** The measured value itself does not belong in the log.
+
+**Do not mix it up with.** Left $\propto$ end value minus value now.
+
+**Small example.** $\mathrm{A\to B+C}$, $p_0=1$, now $1.3$?
+
+$p_A=0.7$.
+
+**30-second question.** Angle of light?
+
+<details><summary>Answer</summary>
+
+Angle minus end angle.
+
+</details>
+
+</details>
+
+📖 [Lesson 6: Watching a reaction by pressure or volume](./00-learn.md#l6) · ✏️ [M8](./02-solved-numericals.md#m8) [M9](./02-solved-numericals.md#m9) [A5](./02-solved-numericals.md#a5) [A6](./02-solved-numericals.md#a6) [A7](./02-solved-numericals.md#a7) · 🎓 [JM6](./06-iit-jee.md#jm6) [JA5](./06-iit-jee.md#ja5) [JA6](./06-iit-jee.md#ja6)
+
 ---
 
 <a id="10-pseudo-first-order"></a>
@@ -257,6 +543,34 @@ $$r=k[\mathrm{ester}][\mathrm{H_2O}]=k'[\mathrm{ester}]$$
 **Cane sugar** turns light to the right, the products together to the left: **inversion**.
 
 </details>
+
+<details><summary>🧭 <b>Use it:</b> when, when not, small example, 30-second question</summary>
+
+![10. How to use it](./assets/cards/c10-use.webp)
+
+**When do I use it?**
+
+- One partner is there in excess.
+
+**When does it fail?** $k'$ is not the true constant.
+
+**Do not mix it up with.** Order looks like $1$, molecularity is $2$.
+
+**Small example.** $k'=0.05$, $[\mathrm B]=10$?
+
+$k=0.005$.
+
+**30-second question.** Why constant?
+
+<details><summary>Answer</summary>
+
+Nearly nothing of it is used.
+
+</details>
+
+</details>
+
+📖 [Lesson 7: Hidden partners: pseudo first order](./00-learn.md#l7) · ✏️ [B13](./02-solved-numericals.md#b13) · 🎓 [JA9](./06-iit-jee.md#ja9)
 
 ---
 
@@ -282,6 +596,34 @@ $$\boxed{k=A\thinspace e^{-E_a/RT}\qquad\log\frac{k_2}{k_1}=\frac{E_a}{2.303R}\l
 > $T$ in kelvin, $E_a$ in joule with $R=8.314$.
 
 </details>
+
+<details><summary>🧭 <b>Use it:</b> when, when not, small example, 30-second question</summary>
+
+![11. How to use it](./assets/cards/c11-use.webp)
+
+**When do I use it?**
+
+- $k$ at two temperatures.
+
+**When does it fail?** $T$ in kelvin, $E_a$ in joule.
+
+**Do not mix it up with.** Large $E_a$: reacts strongly to temperature.
+
+**Small example.** $10$ K warmer, near room temperature?
+
+Often twice as fast.
+
+**30-second question.** Slope of $\ln k$ against $\dfrac1T$?
+
+<details><summary>Answer</summary>
+
+$-\dfrac{E_a}R$.
+
+</details>
+
+</details>
+
+📖 [Lesson 8: Warm is fast: Arrhenius](./00-learn.md#l8) · ✏️ [B14](./02-solved-numericals.md#b14) [M10](./02-solved-numericals.md#m10) [M11](./02-solved-numericals.md#m11) [A8](./02-solved-numericals.md#a8) [A9](./02-solved-numericals.md#a9) · 🎓 [JM9](./06-iit-jee.md#jm9) [JM10](./06-iit-jee.md#jm10) [JA3](./06-iit-jee.md#ja3)
 
 ---
 
@@ -310,6 +652,34 @@ $$\frac{k_{cat}}k=e^{\Delta E/RT}\quad(\text{same }A)$$
 
 </details>
 
+<details><summary>🧭 <b>Use it:</b> when, when not, small example, 30-second question</summary>
+
+![12. How to use it](./assets/cards/c12-use.webp)
+
+**When do I use it?**
+
+- Catalyst, energy hill.
+
+**When does it fail?** A catalyst does not change $\Delta H$ or $K$.
+
+**Do not mix it up with.** $\Delta H=E_a(\text{forward})-E_a(\text{back})$.
+
+**Small example.** $50$ and $80$?
+
+$\Delta H=-30$.
+
+**30-second question.** Faster in which direction?
+
+<details><summary>Answer</summary>
+
+In both.
+
+</details>
+
+</details>
+
+📖 [Lesson 9: Collisions, and a lower hill](./00-learn.md#l9) · ✏️ [B15](./02-solved-numericals.md#b15) [M12](./02-solved-numericals.md#m12) · 🎓 [JM9](./06-iit-jee.md#jm9) [JA3](./06-iit-jee.md#ja3) [JA4](./06-iit-jee.md#ja4)
+
 ---
 
 <a id="13-parallel-reactions"></a>
@@ -325,6 +695,34 @@ $$\boxed{k=k_1+k_2\qquad\frac{[B]}{[C]}=\frac{k_1}{k_2}\qquad E_a=\frac{k_1E_1+k
 Share of B: $\dfrac{k_1}{k_1+k_2}$. Half-lives: $\dfrac1t=\dfrac1{t_1}+\dfrac1{t_2}$.
 
 </details>
+
+<details><summary>🧭 <b>Use it:</b> when, when not, small example, 30-second question</summary>
+
+![13. How to use it](./assets/cards/c13-use.webp)
+
+**When do I use it?**
+
+- A has two ways.
+
+**When does it fail?** Half-lives do not add.
+
+**Do not mix it up with.** Ratio of products = ratio of $k$, all the time.
+
+**Small example.** $k_1=1$, $k_2=3$: B?
+
+$25\%$.
+
+**30-second question.** $t_{1/2}$?
+
+<details><summary>Answer</summary>
+
+$\dfrac{0.693}{k_1+k_2}$.
+
+</details>
+
+</details>
+
+📖 [Lesson 10: Two ways at once: parallel and back](./00-learn.md#l10) · ✏️ [M13](./02-solved-numericals.md#m13) [A9](./02-solved-numericals.md#a9)
 
 ---
 
@@ -349,6 +747,34 @@ $k_2\gg k_1$: B stays tiny, the first step decides.
 
 </details>
 
+<details><summary>🧭 <b>Use it:</b> when, when not, small example, 30-second question</summary>
+
+![14. How to use it](./assets/cards/c14-use.webp)
+
+**When do I use it?**
+
+- The product reacts again.
+
+**When does it fail?** The top is not at the half-life of the first step.
+
+**Do not mix it up with.** $k_2\gg k_1$: hardly any B.
+
+**Small example.** Top condition?
+
+$k_1[A]=k_2[B]$.
+
+**30-second question.** After the top?
+
+<details><summary>Answer</summary>
+
+B falls.
+
+</details>
+
+</details>
+
+📖 [Lesson 11: One after the other](./00-learn.md#l11) · ✏️ [A10](./02-solved-numericals.md#a10) · 🎓 [JM8](./06-iit-jee.md#jm8)
+
 ---
 
 <a id="15-reversible-first-order"></a>
@@ -364,6 +790,34 @@ $$\boxed{K=\frac{k_f}{k_b}\qquad k_f+k_b=\frac1t\ln\frac{x_e}{x_e-x}}$$
 $x_e$: used up at equilibrium. The way **to the equilibrium** is first order with $k_f+k_b$.
 
 </details>
+
+<details><summary>🧭 <b>Use it:</b> when, when not, small example, 30-second question</summary>
+
+![15. How to use it](./assets/cards/c15-use.webp)
+
+**When do I use it?**
+
+- A reaction that stops halfway.
+
+**When does it fail?** Use the distance to **equilibrium**, not to zero.
+
+**Do not mix it up with.** Constant: $k_f+k_b$.
+
+**Small example.** $k_f=3k_b$: at the end?
+
+$75\%$ B.
+
+**30-second question.** $K$?
+
+<details><summary>Answer</summary>
+
+$\dfrac{k_f}{k_b}$.
+
+</details>
+
+</details>
+
+📖 [Lesson 10: Two ways at once: parallel and back](./00-learn.md#l10) · ✏️ [M14](./02-solved-numericals.md#m14) [A11](./02-solved-numericals.md#a11)
 
 ---
 
@@ -382,6 +836,34 @@ $$n=1+\frac{\log(t_1/t_2)}{\log(a_2/a_1)}$$
 $t_1,t_2$ half-lives for the starts $a_1,a_2$.
 
 </details>
+
+<details><summary>🧭 <b>Use it:</b> when, when not, small example, 30-second question</summary>
+
+![16. How to use it](./assets/cards/c16-use.webp)
+
+**When do I use it?**
+
+- Half-lives are compared.
+
+**When does it fail?** $t_{1/2}\propto\dfrac1a$ means **second** order.
+
+**Do not mix it up with.** $n=0$: $\propto a$. $n=1$: constant.
+
+**Small example.** $a$ doubled, $t_{1/2}$ doubled?
+
+Order $0$.
+
+**30-second question.** $n=3$?
+
+<details><summary>Answer</summary>
+
+$\propto\dfrac1{a^2}$.
+
+</details>
+
+</details>
+
+📖 [Lesson 13: Any order, full surfaces and light](./00-learn.md#l13) · ✏️ [M15](./02-solved-numericals.md#m15) [A12](./02-solved-numericals.md#a12)
 
 ---
 
@@ -402,6 +884,34 @@ $t_1,t_2$ half-lives for the starts $a_1,a_2$.
 $E_a$ of $k'=kK$: $E_a+\Delta H$ of the equilibrium. This can make a reaction **slower** when it is warm.
 
 </details>
+
+<details><summary>🧭 <b>Use it:</b> when, when not, small example, 30-second question</summary>
+
+![17. How to use it](./assets/cards/c17-use.webp)
+
+**When do I use it?**
+
+- Steps are given.
+
+**When does it fail?** No intermediate in the answer.
+
+**Do not mix it up with.** Catalyst: first in, later out. Intermediate: first out, later in.
+
+**Small example.** Fast balance, $K$, $\mathrm{A_2\rightleftharpoons2A}$: $[A]$?
+
+$\sqrt{K[\mathrm{A_2}]}$.
+
+**30-second question.** Steady state?
+
+<details><summary>Answer</summary>
+
+Formed = used up.
+
+</details>
+
+</details>
+
+📖 [Lesson 12: The hidden steps: mechanism](./00-learn.md#l12) · ✏️ [A13](./02-solved-numericals.md#a13) [A14](./02-solved-numericals.md#a14) · 🎓 [JM7](./06-iit-jee.md#jm7) [JM8](./06-iit-jee.md#jm8)
 
 ---
 
@@ -426,6 +936,34 @@ $E_a$ of $k'=kK$: $E_a+\Delta H$ of the equilibrium. This can make a reaction **
 **Light:** quantum yield $\phi=\dfrac{\text{molecules reacted}}{\text{photons absorbed}}$. $\mathrm{H_2+Cl_2}$: up to $10^6$ (chain).
 
 </details>
+
+<details><summary>🧭 <b>Use it:</b> when, when not, small example, 30-second question</summary>
+
+![18. How to use it](./assets/cards/c18-use.webp)
+
+**When do I use it?**
+
+- A gas reacts on metal.
+
+**When does it fail?** More pressure does not help on a full surface.
+
+**Do not mix it up with.** Small $p$: first order. Large $p$: zero.
+
+**Small example.** $bp=1$?
+
+Half of the top rate.
+
+**30-second question.** Straight line?
+
+<details><summary>Answer</summary>
+
+$\dfrac1r$ against $\dfrac1p$.
+
+</details>
+
+</details>
+
+📖 [Lesson 13: Any order, full surfaces and light](./00-learn.md#l13) · ✏️ [A15](./02-solved-numericals.md#a15)
 
 ---
 

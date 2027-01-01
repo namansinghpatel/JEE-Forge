@@ -4,11 +4,13 @@
 > **Prerequisites:** periodic trends (Class 11, Ch 3), VSEPR and hybridisation (Class 11, Ch 4), oxidation numbers (Class 11, Ch 7), equilibrium (Class 11, Ch 6)
 > **JEE weightage:** High: one or two questions in every JEE Main paper. **Main** asks mostly trends, oxidation states, shapes and the odd first element. **Advanced** asks also the compounds and their reactions (boron to xenon). NCERT has taken this chapter out of the Class 12 book; the JEE syllabus still has groups 13 to 18.
 
-> 🌱 **New to this chapter? Start with [Learn It Step by Step](./00-learn.md).** This page is for revision.
+> 🌱 **New to this chapter? Start with [Learn It Step by Step](./00-learn.md).** This page is the bridge from learning to solving: open **🧭 Use it** in every section.
 
 > 🖨️ **Print it in colour:** [concepts.pdf](./assets/concepts.pdf)
 
 ## 📑 Index
+
+**Stuck on a question? Start here:** [🧭 Which idea do I need?](#which-idea)
 
 1. [The block at a glance](#1-the-block-at-a-glance)
 2. [The first one is different](#2-the-first-one-is-different)
@@ -46,6 +48,41 @@ Related: [Solved Numericals](./02-solved-numericals.md) · [Practice Range](./03
 
 ---
 
+<a id="which-idea"></a>
+## 🧭 Which idea do I need?
+
+![Which idea do I need?](./assets/cards/which-idea.webp)
+
+<details><summary>📝 Text version (with links)</summary>
+
+| The question says | Think of | Section |
+|---|---|---|
+| outer electrons, "which charge is stable" | inert pair: down the group the lower charge wins | [1](#1-the-block-at-a-glance) |
+| "why does the first element behave differently" | small, no d orbitals, strong $\pi$ bonds | [2](#2-the-first-one-is-different) |
+| boron, boric acid, "Lewis acid" | six electrons, takes a pair | [3](#3-group-13-boron-and-aluminium) |
+| diborane | $12$ electrons, two bridges | [4](#4-diborane) |
+| carbon against silicon, chlorides with water | empty orbitals and room | [5](#5-group-14-carbon-and-silicon) |
+| hydrides, "stronger base", boiling points | dense lone pair; H-bonds and size | [6](#6-group-15-the-hydrides) |
+| "paramagnetic" among the nitrogen oxides | count outer electrons | [7](#7-oxides-of-nitrogen) |
+| metal with nitric acid | dilute: NO, conc.: $\mathrm{NO_2}$; count electrons | [8](#8-nitric-acid) |
+| white or red phosphorus, $\mathrm{PH_3}$ | strained $60°$ angles | [9](#9-phosphorus) |
+| basicity, "reduces silver nitrate" | O–H are acid, P–H reduce | [10](#10-oxoacids-of-phosphorus) |
+| ozone with KI | $\mathrm{O_3:I_2:S_2O_3^{2-}=1:1:2}$ | [11](#11-group-16-oxygen-and-ozone) |
+| sulphur acids, oleum | draw the bonds; water + $\mathrm{SO_3}$ $1:1$ | [12](#12-sulphur) |
+| halogens, HX, "better oxidiser" | bond, electron gain, water | [13](#13-group-17-the-halogens) |
+| chlorine with lye, acids of chlorine | cold: $+1$, hot: $+5$; more O: stronger | [14](#14-chlorine-and-its-acids) |
+| xenon fluorides, xenon with water | count; is $\mathrm{O_2}$ formed? | [15](#15-xenon) |
+| "shape", lone pairs | $\frac{V-\text{needed}}2$ | [16](#16-count-the-shape) |
+| "flat or pyramid", weak Lewis acid $\mathrm{BF_3}$ | lone pair goes back | [17](#17-back-bonding) |
+| silicate formula | O per Si $=4-\frac s2$ | [18](#18-silicates) |
+| one substance goes up and down | is there a state above and below? | [19](#19-one-goes-up-one-goes-down) |
+| chloride + water | which atom does water attack? | [20](#20-with-water) |
+| "which gas on heating" | is the anion an oxidiser? | [21](#21-heating-salts) |
+
+</details>
+
+---
+
 <a id="1-the-block-at-a-glance"></a>
 ## 1. The block at a glance
 
@@ -64,6 +101,34 @@ Related: [Solved Numericals](./02-solved-numericals.md) · [Practice Range](./03
 **Inert pair effect:** the $ns^2$ pair stays more and more at home: $\mathrm{Tl^+}$, $\mathrm{Pb^{2+}}$, $\mathrm{Bi^{3+}}$ are the stable ones. So $\mathrm{PbO_2}$, $\mathrm{Tl^{3+}}$, $\mathrm{Bi(V)}$ are strong oxidisers.
 
 </details>
+
+<details><summary>🧭 <b>Use it:</b> when, when not, small example, 30-second question</summary>
+
+![1. How to use it](./assets/cards/c1-use.webp)
+
+**When do I use it?**
+
+- Electrons or stable charges.
+
+**When does it fail?** $\mathrm{Pb^{4+}}$ is not "better" because it is higher: it is a strong oxidiser.
+
+**Do not mix it up with.** Top of the group: high charge. Bottom: two less.
+
+**Small example.** Bi: $+3$ or $+5$?
+
+$+3$.
+
+**30-second question.** Why "inert"?
+
+<details><summary>Answer</summary>
+
+The $s$ pair is held tightly.
+
+</details>
+
+</details>
+
+📖 [Lesson 1: Down the group: the shy pair](./00-learn.md#l1) · ✏️ [B1](./02-solved-numericals.md#b1) [B2](./02-solved-numericals.md#b2) [M1](./02-solved-numericals.md#m1) · 🎓 [JM1](./06-iit-jee.md#jm1) [JM2](./06-iit-jee.md#jm2) [JA1](./06-iit-jee.md#ja1)
 
 ---
 
@@ -88,6 +153,34 @@ Single bonds N–N, O–O, F–F are **weak**: lone pairs push each other.
 
 </details>
 
+<details><summary>🧭 <b>Use it:</b> when, when not, small example, 30-second question</summary>
+
+![2. How to use it](./assets/cards/c2-use.webp)
+
+**When do I use it?**
+
+- N, O, F, B, C against the rest.
+
+**When does it fail?** No d orbitals: never more than $4$ bonds.
+
+**Do not mix it up with.** First one: multiple bonds. Later ones: many single bonds.
+
+**Small example.** $\mathrm{OF_6}$?
+
+Impossible, but $\mathrm{SF_6}$ exists.
+
+**30-second question.** $\mathrm{N_2}$ gas, $\mathrm{P_4}$ solid: why?
+
+<details><summary>Answer</summary>
+
+N makes triple bonds.
+
+</details>
+
+</details>
+
+📖 [Lesson 2: The first one is odd](./00-learn.md#l2) · ✏️ [B3](./02-solved-numericals.md#b3) [M2](./02-solved-numericals.md#m2) · 🎓 [JM1](./06-iit-jee.md#jm1)
+
 ---
 
 <a id="3-group-13-boron-and-aluminium"></a>
@@ -104,6 +197,34 @@ Single bonds N–N, O–O, F–F are **weak**: lone pairs push each other.
 - **borax** $\mathrm{Na_2[B_4O_5(OH)_4]\cdot8H_2O}$; heated: a glass bead, blue with cobalt
 
 </details>
+
+<details><summary>🧭 <b>Use it:</b> when, when not, small example, 30-second question</summary>
+
+![3. How to use it](./assets/cards/c3-use.webp)
+
+**When do I use it?**
+
+- Compounds with three bonds on B or Al.
+
+**When does it fail?** $\mathrm{H_3BO_3}$ gives no $\mathrm{H^+}$ of its own.
+
+**Do not mix it up with.** Looks tribasic, is **mono**basic.
+
+**Small example.** $\mathrm{BF_3+NH_3}$?
+
+Adduct $\mathrm{F_3B{-}NH_3}$.
+
+**30-second question.** Aluminium chloride as vapour?
+
+<details><summary>Answer</summary>
+
+$\mathrm{Al_2Cl_6}$.
+
+</details>
+
+</details>
+
+📖 [Lesson 3: Boron: always hungry](./00-learn.md#l3) · ✏️ [B4](./02-solved-numericals.md#b4) [M3](./02-solved-numericals.md#m3) · 🎓 [JM3](./06-iit-jee.md#jm3) [JM4](./06-iit-jee.md#jm4)
 
 ---
 
@@ -127,6 +248,34 @@ With $\mathrm{NH_3}$ (hot): borazine $\mathrm{B_3N_3H_6}$, the "inorganic benzen
 
 </details>
 
+<details><summary>🧭 <b>Use it:</b> when, when not, small example, 30-second question</summary>
+
+![4. How to use it](./assets/cards/c4-use.webp)
+
+**When do I use it?**
+
+- $\mathrm{B_2H_6}$.
+
+**When does it fail?** Not built like ethane: two electrons are missing.
+
+**Do not mix it up with.** End H: normal bonds, in the plane. Bridge H: above and below.
+
+**Small example.** Electrons in one bridge?
+
+Two for three atoms.
+
+**30-second question.** With $\mathrm{NH_3}$, hot?
+
+<details><summary>Answer</summary>
+
+Borazine.
+
+</details>
+
+</details>
+
+📖 [Lesson 4: A bond for three](./00-learn.md#l4) · ✏️ [M4](./02-solved-numericals.md#m4) [A14](./02-solved-numericals.md#a14)
+
 ---
 
 <a id="5-group-14-carbon-and-silicon"></a>
@@ -149,6 +298,34 @@ With $\mathrm{NH_3}$ (hot): borazine $\mathrm{B_3N_3H_6}$, the "inorganic benzen
 
 </details>
 
+<details><summary>🧭 <b>Use it:</b> when, when not, small example, 30-second question</summary>
+
+![5. How to use it](./assets/cards/c5-use.webp)
+
+**When do I use it?**
+
+- C and Si are compared.
+
+**When does it fail?** $\mathrm{CCl_4}$ is not "too stable": water finds no place.
+
+**Do not mix it up with.** $\mathrm{CO_2}$: gas molecules. $\mathrm{SiO_2}$: network.
+
+**Small example.** Arms of $\mathrm{(CH_3)_2SiCl_2}$?
+
+$2$: chains.
+
+**30-second question.** One arm?
+
+<details><summary>Answer</summary>
+
+Ends the chain.
+
+</details>
+
+</details>
+
+📖 [Lesson 5: Carbon and silicon](./00-learn.md#l5) · ✏️ [B5](./02-solved-numericals.md#b5) [A5](./02-solved-numericals.md#a5) · 🎓 [JA1](./06-iit-jee.md#ja1)
+
 ---
 
 <a id="6-group-15-the-hydrides"></a>
@@ -169,6 +346,34 @@ $$\mathrm{N_2+3H_2\rightleftharpoons2NH_3}\quad(\text{about }200\text{ bar, }700
 
 </details>
 
+<details><summary>🧭 <b>Use it:</b> when, when not, small example, 30-second question</summary>
+
+![6. How to use it](./assets/cards/c6-use.webp)
+
+**When do I use it?**
+
+- $\mathrm{NH_3}$ to $\mathrm{BiH_3}$.
+
+**When does it fail?** Boiling point has **two** causes.
+
+**Do not mix it up with.** Down: weaker base, weaker bond, stronger reducer.
+
+**Small example.** Strongest reducer?
+
+$\mathrm{BiH_3}$.
+
+**30-second question.** Largest angle?
+
+<details><summary>Answer</summary>
+
+$\mathrm{NH_3}$.
+
+</details>
+
+</details>
+
+📖 [Lesson 6: Nitrogen: from air to acid](./00-learn.md#l6) · ✏️ [B6](./02-solved-numericals.md#b6) [M5](./02-solved-numericals.md#m5) · 🎓 [JM7](./06-iit-jee.md#jm7) [JA6](./06-iit-jee.md#ja6) [JA7](./06-iit-jee.md#ja7)
+
 ---
 
 <a id="7-oxides-of-nitrogen"></a>
@@ -188,6 +393,34 @@ $$\mathrm{N_2+3H_2\rightleftharpoons2NH_3}\quad(\text{about }200\text{ bar, }700
 | $\mathrm{N_2O_5}$ | $+5$ | white solid, $\mathrm{NO_2^+NO_3^-}$ | acidic |
 
 </details>
+
+<details><summary>🧭 <b>Use it:</b> when, when not, small example, 30-second question</summary>
+
+![7. How to use it](./assets/cards/c7-use.webp)
+
+**When do I use it?**
+
+- Oxides from $\mathrm{N_2O}$ to $\mathrm{N_2O_5}$.
+
+**When does it fail?** $\mathrm{N_2O_4}$ is not paramagnetic: the odd electrons pair.
+
+**Do not mix it up with.** Brown: $\mathrm{NO_2}$. Colourless: $\mathrm{N_2O_4}$.
+
+**Small example.** NO: outer electrons?
+
+$11$, odd.
+
+**30-second question.** $\mathrm{NO_2}$ with water?
+
+<details><summary>Answer</summary>
+
+Two acids: $+3$ and $+5$.
+
+</details>
+
+</details>
+
+📖 [Lesson 6: Nitrogen: from air to acid](./00-learn.md#l6) · ✏️ [B7](./02-solved-numericals.md#b7) · 🎓 [JM7](./06-iit-jee.md#jm7) [JA6](./06-iit-jee.md#ja6) [JA7](./06-iit-jee.md#ja7)
 
 ---
 
@@ -211,6 +444,34 @@ Conc. acid takes non-metals up to the top: $\mathrm{I_2}$ to $\mathrm{HIO_3}$, S
 
 </details>
 
+<details><summary>🧭 <b>Use it:</b> when, when not, small example, 30-second question</summary>
+
+![8. How to use it](./assets/cards/c8-use.webp)
+
+**When do I use it?**
+
+- $\mathrm{HNO_3}$ with metals.
+
+**When does it fail?** No $\mathrm{H_2}$ from it (except Mg, Mn very dilute).
+
+**Do not mix it up with.** Strong reducer + very dilute: N falls very low, to $\mathrm{NH_4^+}$.
+
+**Small example.** N from $+5$ to $+1$, two N?
+
+$8$ electrons.
+
+**30-second question.** Fe, Al in conc. acid?
+
+<details><summary>Answer</summary>
+
+Passive.
+
+</details>
+
+</details>
+
+📖 [Lesson 6: Nitrogen: from air to acid](./00-learn.md#l6) · ✏️ [B8](./02-solved-numericals.md#b8) [M6](./02-solved-numericals.md#m6) · 🎓 [JM7](./06-iit-jee.md#jm7) [JA6](./06-iit-jee.md#ja6) [JA7](./06-iit-jee.md#ja7)
+
 ---
 
 <a id="9-phosphorus"></a>
@@ -226,6 +487,34 @@ Conc. acid takes non-metals up to the top: $\mathrm{I_2}$ to $\mathrm{HIO_3}$, S
 - $\mathrm{PCl_5}$: gas trigonal bipyramid; solid $\mathrm{[PCl_4]^+[PCl_6]^-}$
 
 </details>
+
+<details><summary>🧭 <b>Use it:</b> when, when not, small example, 30-second question</summary>
+
+![9. How to use it](./assets/cards/c9-use.webp)
+
+**When do I use it?**
+
+- Phosphorus.
+
+**When does it fail?** White P is kept under water, not in air.
+
+**Do not mix it up with.** White: molecules, poisonous. Red: chains.
+
+**Small example.** White P + NaOH?
+
+$\mathrm{PH_3}$ and hypophosphite.
+
+**30-second question.** $\mathrm{PH_3}$ into copper salt?
+
+<details><summary>Answer</summary>
+
+Black $\mathrm{Cu_3P_2}$.
+
+</details>
+
+</details>
+
+📖 [Lesson 7: Phosphorus and its acids](./00-learn.md#l7) · ✏️ [B9](./02-solved-numericals.md#b9) [A13](./02-solved-numericals.md#a13) · 🎓 [JM5](./06-iit-jee.md#jm5) [JM6](./06-iit-jee.md#jm6) [JA2](./06-iit-jee.md#ja2)
 
 ---
 
@@ -248,6 +537,34 @@ $$\boxed{\text{only H on O is acidic; H on P reduces}}$$
 
 </details>
 
+<details><summary>🧭 <b>Use it:</b> when, when not, small example, 30-second question</summary>
+
+![10. How to use it](./assets/cards/c10-use.webp)
+
+**When do I use it?**
+
+- Acids of phosphorus.
+
+**When does it fail?** H at P is not acid.
+
+**Do not mix it up with.** "-ous" has P–H, $\mathrm{H_3PO_4}$ has none.
+
+**Small example.** $\mathrm{H_3PO_3}$: salts?
+
+$\mathrm{NaH_2PO_3}$, $\mathrm{Na_2HPO_3}$.
+
+**30-second question.** $\mathrm{H_4P_2O_7}$?
+
+<details><summary>Answer</summary>
+
+$4$ O–H.
+
+</details>
+
+</details>
+
+📖 [Lesson 7: Phosphorus and its acids](./00-learn.md#l7) · ✏️ [B10](./02-solved-numericals.md#b10) [M7](./02-solved-numericals.md#m7) [M8](./02-solved-numericals.md#m8) [A6](./02-solved-numericals.md#a6) · 🎓 [JM5](./06-iit-jee.md#jm5) [JM6](./06-iit-jee.md#jm6) [JA2](./06-iit-jee.md#ja2)
+
 ---
 
 <a id="11-group-16-oxygen-and-ozone"></a>
@@ -268,6 +585,34 @@ $$\boxed{\text{only H on O is acidic; H on P reduces}}$$
 
 </details>
 
+<details><summary>🧭 <b>Use it:</b> when, when not, small example, 30-second question</summary>
+
+![11. How to use it](./assets/cards/c11-use.webp)
+
+**When do I use it?**
+
+- Ozone.
+
+**When does it fail?** $1$ mol $\mathrm{O_3}$ gives only **one** $\mathrm{I_2}$.
+
+**Do not mix it up with.** $\mathrm{I_2}$ needs $2$ thiosulphate.
+
+**Small example.** $4$ mmol thiosulphate?
+
+$2$ mmol ozone.
+
+**30-second question.** Shape of ozone?
+
+<details><summary>Answer</summary>
+
+Bent.
+
+</details>
+
+</details>
+
+📖 [Lesson 8: Oxygen, ozone, sulphur](./00-learn.md#l8) · ✏️ [B11](./02-solved-numericals.md#b11) [M9](./02-solved-numericals.md#m9) · 🎓 [JM8](./06-iit-jee.md#jm8)
+
 ---
 
 <a id="12-sulphur"></a>
@@ -285,6 +630,34 @@ $$\mathrm{2SO_2+O_2\rightleftharpoons2SO_3}\qquad(\mathrm{V_2O_5},\ 720\text{ K}
 - $\mathrm{H_2S_2O_7}$: S–O–S. $\mathrm{H_2S_2O_8}$: **O–O**. $\mathrm{H_2S_2O_3}$: **S–S**
 
 </details>
+
+<details><summary>🧭 <b>Use it:</b> when, when not, small example, 30-second question</summary>
+
+![12. How to use it](./assets/cards/c12-use.webp)
+
+**When do I use it?**
+
+- $\mathrm{SO_2}$, $\mathrm{SO_3}$, acids, oleum.
+
+**When does it fail?** S never above $+6$: then there is O–O.
+
+**Do not mix it up with.** $\mathrm{S_2O_7}$: S–O–S. $\mathrm{S_2O_8}$: S–O–O–S.
+
+**Small example.** Oleum $118\%$?
+
+$18$ g water, $80$ g $\mathrm{SO_3}$.
+
+**30-second question.** Water on acid or acid on water?
+
+<details><summary>Answer</summary>
+
+Acid into water, slowly.
+
+</details>
+
+</details>
+
+📖 [Lesson 8: Oxygen, ozone, sulphur](./00-learn.md#l8) · ✏️ [B12](./02-solved-numericals.md#b12) [M10](./02-solved-numericals.md#m10) [M11](./02-solved-numericals.md#m11) · 🎓 [JM8](./06-iit-jee.md#jm8)
 
 ---
 
@@ -311,6 +684,34 @@ $$\mathrm{2SO_2+O_2\rightleftharpoons2SO_3}\qquad(\mathrm{V_2O_5},\ 720\text{ K}
 
 </details>
 
+<details><summary>🧭 <b>Use it:</b> when, when not, small example, 30-second question</summary>
+
+![13. How to use it](./assets/cards/c13-use.webp)
+
+**When do I use it?**
+
+- F, Cl, Br, I and HX.
+
+**When does it fail?** HF is the **weakest** acid of them.
+
+**Do not mix it up with.** Largest electron gain: Cl. Best oxidiser: F.
+
+**Small example.** $\mathrm{Cl_2+2Br^-}$?
+
+Yes: $\mathrm{Br_2}$.
+
+**30-second question.** Best reducer among HX?
+
+<details><summary>Answer</summary>
+
+HI.
+
+</details>
+
+</details>
+
+📖 [Lesson 9: Halogens: who wins?](./00-learn.md#l9) · ✏️ [B13](./02-solved-numericals.md#b13) [M2](./02-solved-numericals.md#m2) [M12](./02-solved-numericals.md#m12) [A15](./02-solved-numericals.md#a15) · 🎓 [JM9](./06-iit-jee.md#jm9) [JA4](./06-iit-jee.md#ja4) [JA8](./06-iit-jee.md#ja8)
+
 ---
 
 <a id="14-chlorine-and-its-acids"></a>
@@ -328,6 +729,34 @@ $$\boxed{\mathrm{HOCl\lt HClO_2\lt HClO_3\lt HClO_4}\ \text{(acid)}}$$
 More O share the charge of the anion. Oxidising strength: roughly the other way.
 
 </details>
+
+<details><summary>🧭 <b>Use it:</b> when, when not, small example, 30-second question</summary>
+
+![14. How to use it](./assets/cards/c14-use.webp)
+
+**When do I use it?**
+
+- Chlorine in lye, acids with O.
+
+**When does it fail?** The best oxidiser (HOCl) is not the strongest acid.
+
+**Do not mix it up with.** Cold $\mathrm{ClO^-}$, hot $\mathrm{ClO_3^-}$.
+
+**Small example.** $3\thinspace \mathrm{Cl_2}$ hot?
+
+$5$ NaCl, $1$ $\mathrm{NaClO_3}$.
+
+**30-second question.** $\mathrm{NH_3}$ in excess?
+
+<details><summary>Answer</summary>
+
+$\mathrm{N_2}$.
+
+</details>
+
+</details>
+
+📖 [Lesson 10: Chlorine in lye](./00-learn.md#l10) · ✏️ [B14](./02-solved-numericals.md#b14) [M13](./02-solved-numericals.md#m13) [M14](./02-solved-numericals.md#m14) [A8](./02-solved-numericals.md#a8) · 🎓 [JA4](./06-iit-jee.md#ja4)
 
 ---
 
@@ -350,6 +779,34 @@ More O share the charge of the anion. Oxidising strength: roughly the other way.
 $$\mathrm{XeF_6+3H_2O\to XeO_3+6HF}$$
 
 </details>
+
+<details><summary>🧭 <b>Use it:</b> when, when not, small example, 30-second question</summary>
+
+![15. How to use it](./assets/cards/c15-use.webp)
+
+**When do I use it?**
+
+- Xenon.
+
+**When does it fail?** Water does not always change the charge of Xe.
+
+**Do not mix it up with.** $\mathrm{XeF_2}$: $\mathrm{O_2}$. $\mathrm{XeF_6}$: $\mathrm{XeO_3}$, no redox.
+
+**Small example.** One O replaces?
+
+Two F.
+
+**30-second question.** F⁻ giver?
+
+<details><summary>Answer</summary>
+
+$\mathrm{XeF_2}$.
+
+</details>
+
+</details>
+
+📖 [Lesson 11: Xenon: count the pairs](./00-learn.md#l11) · ✏️ [B15](./02-solved-numericals.md#b15) [M15](./02-solved-numericals.md#m15) [A9](./02-solved-numericals.md#a9) [A11](./02-solved-numericals.md#a11) · 🎓 [JM10](./06-iit-jee.md#jm10) [JA10](./06-iit-jee.md#ja10)
 
 ---
 
@@ -376,6 +833,34 @@ $V$ = outer electrons (add charge of anions, take off for cations). F, Cl, OH ne
 
 </details>
 
+<details><summary>🧭 <b>Use it:</b> when, when not, small example, 30-second question</summary>
+
+![16. How to use it](./assets/cards/c16-use.webp)
+
+**When do I use it?**
+
+- "Shape", "hybridisation".
+
+**When does it fail?** Add one electron for each minus charge.
+
+**Do not mix it up with.** Needed: F, Cl, I: $1$; O: $2$.
+
+**Small example.** $\mathrm{XeF_4}$?
+
+$2$ pairs, square.
+
+**30-second question.** $2+3$ pairs: shape?
+
+<details><summary>Answer</summary>
+
+Linear.
+
+</details>
+
+</details>
+
+📖 [Lesson 11: Xenon: count the pairs](./00-learn.md#l11) · ✏️ [B15](./02-solved-numericals.md#b15) [A1](./02-solved-numericals.md#a1) [A2](./02-solved-numericals.md#a2) · 🎓 [JM10](./06-iit-jee.md#jm10) [JA10](./06-iit-jee.md#ja10)
+
 ---
 
 <a id="17-back-bonding"></a>
@@ -388,6 +873,34 @@ $V$ = outer electrons (add charge of anions, take off for cations). F, Cl, OH ne
 A lone pair flows into an empty orbital: strongest between $2p$ and $2p$: **B–F**. So $\mathrm{BF_3}$ is the **weakest** Lewis acid. $\mathrm{N(SiH_3)_3}$ is flat, $\mathrm{N(CH_3)_3}$ is a pyramid.
 
 </details>
+
+<details><summary>🧭 <b>Use it:</b> when, when not, small example, 30-second question</summary>
+
+![17. How to use it](./assets/cards/c17-use.webp)
+
+**When do I use it?**
+
+- A lone pair beside an empty orbital.
+
+**When does it fail?** Not the electronegativity decides at $\mathrm{BX_3}$.
+
+**Do not mix it up with.** $2p$ with $2p$: strong. With $3p$, $4p$: weak.
+
+**Small example.** Trisilylamine?
+
+Flat.
+
+**30-second question.** Bond B–F?
+
+<details><summary>Answer</summary>
+
+Shorter than a single bond.
+
+</details>
+
+</details>
+
+📖 [Lesson 2: The first one is odd](./00-learn.md#l2) · ✏️ [M3](./02-solved-numericals.md#m3) [A3](./02-solved-numericals.md#a3) · 🎓 [JM1](./06-iit-jee.md#jm1)
 
 ---
 
@@ -410,6 +923,34 @@ Each tetrahedron shares $s$ corners: charge per Si $=-(4-s)$, O per Si $=4-\frac
 
 </details>
 
+<details><summary>🧭 <b>Use it:</b> when, when not, small example, 30-second question</summary>
+
+![18. How to use it](./assets/cards/c18-use.webp)
+
+**When do I use it?**
+
+- Silicate ions.
+
+**When does it fail?** Chain and ring both share **two** corners.
+
+**Do not mix it up with.** $0$: single. $1$: pair. $2$: ring, chain. $3$: sheet. $4$: quartz.
+
+**Small example.** O : Si $=2.5$?
+
+$3$ corners: sheet.
+
+**30-second question.** Charge per Si for $\mathrm{SiO_3}$?
+
+<details><summary>Answer</summary>
+
+$-2$.
+
+</details>
+
+</details>
+
+📖 [Lesson 5: Carbon and silicon](./00-learn.md#l5) · ✏️ [A4](./02-solved-numericals.md#a4) · 🎓 [JA1](./06-iit-jee.md#ja1)
+
 ---
 
 <a id="19-one-goes-up-one-goes-down"></a>
@@ -426,6 +967,34 @@ Disproportionation:
 - $\mathrm{P_4}$ and halogens in base. **Fluorine never:** $\mathrm{2F_2+2NaOH\to2NaF+OF_2+H_2O}$
 
 </details>
+
+<details><summary>🧭 <b>Use it:</b> when, when not, small example, 30-second question</summary>
+
+![19. How to use it](./assets/cards/c19-use.webp)
+
+**When do I use it?**
+
+- The same element ends in two states.
+
+**When does it fail?** Fluorine cannot go up.
+
+**Do not mix it up with.** Electrons up = electrons down.
+
+**Small example.** $+3\to+5$ and $+3\to-3$?
+
+$3:1$.
+
+**30-second question.** $\mathrm{H_3PO_4}$?
+
+<details><summary>Answer</summary>
+
+Cannot go higher: no.
+
+</details>
+
+</details>
+
+📖 [Lesson 13: Up and down, and salts in the flame](./00-learn.md#l13) · ✏️ [A6](./02-solved-numericals.md#a6) [A7](./02-solved-numericals.md#a7) · 🎓 [JM8](./06-iit-jee.md#jm8) [JA6](./06-iit-jee.md#ja6) [JA7](./06-iit-jee.md#ja7)
 
 ---
 
@@ -448,6 +1017,34 @@ ON of Xe stays in $\mathrm{XeF_6}$, not in $\mathrm{XeF_2}$, $\mathrm{XeF_4}$.
 
 </details>
 
+<details><summary>🧭 <b>Use it:</b> when, when not, small example, 30-second question</summary>
+
+![20. How to use it](./assets/cards/c20-use.webp)
+
+**When do I use it?**
+
+- Non-metal chlorides in water.
+
+**When does it fail?** $\mathrm{NCl_3}$ does not give $\mathrm{HNO_2}$.
+
+**Do not mix it up with.** Attack at P, Si, B: HCl. At Cl ($\mathrm{NCl_3}$): HOCl.
+
+**Small example.** $\mathrm{PCl_5}$, much water?
+
+$\mathrm{H_3PO_4+5HCl}$.
+
+**30-second question.** $\mathrm{CCl_4}$?
+
+<details><summary>Answer</summary>
+
+Nothing.
+
+</details>
+
+</details>
+
+📖 [Lesson 12: With water](./00-learn.md#l12) · ✏️ [B5](./02-solved-numericals.md#b5) [A10](./02-solved-numericals.md#a10) · 🎓 [JM9](./06-iit-jee.md#jm9) [JA5](./06-iit-jee.md#ja5) [JA8](./06-iit-jee.md#ja8)
+
 ---
 
 <a id="21-heating-salts"></a>
@@ -460,6 +1057,34 @@ ON of Xe stays in $\mathrm{XeF_6}$, not in $\mathrm{XeF_2}$, $\mathrm{XeF_4}$.
 $\mathrm{NH_4NO_3\to N_2O+2H_2O}$, $\mathrm{NH_4NO_2\to N_2+2H_2O}$, $\mathrm{(NH_4)_2Cr_2O_7\to N_2+Cr_2O_3+4H_2O}$, $\mathrm{2Pb(NO_3)_2\to2PbO+4NO_2+O_2}$, $\mathrm{2NaNO_3\to2NaNO_2+O_2}$
 
 </details>
+
+<details><summary>🧭 <b>Use it:</b> when, when not, small example, 30-second question</summary>
+
+![21. How to use it](./assets/cards/c21-use.webp)
+
+**When do I use it?**
+
+- Salts are heated.
+
+**When does it fail?** Ammonium salts do not always give $\mathrm{NH_3}$.
+
+**Do not mix it up with.** $\mathrm{NO_3^-}$: $\mathrm{N_2O}$. $\mathrm{NO_2^-}$, $\mathrm{Cr_2O_7^{2-}}$: $\mathrm{N_2}$.
+
+**Small example.** $\mathrm{(NH_4)_2CO_3}$?
+
+$\mathrm{NH_3}$.
+
+**30-second question.** $\mathrm{NaNO_3}$, warm?
+
+<details><summary>Answer</summary>
+
+$\mathrm{NaNO_2+O_2}$.
+
+</details>
+
+</details>
+
+📖 [Lesson 13: Up and down, and salts in the flame](./00-learn.md#l13) · ✏️ [A12](./02-solved-numericals.md#a12) · 🎓 [JM8](./06-iit-jee.md#jm8) [JA6](./06-iit-jee.md#ja6) [JA7](./06-iit-jee.md#ja7)
 
 ---
 

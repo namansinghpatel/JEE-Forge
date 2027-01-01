@@ -4,11 +4,13 @@
 > **Prerequisites:** d electrons and magnetic moment (Chapter 5), hybridisation (Class 11, Ch 4), equilibrium (Class 11, Ch 6), mirror images (Class 11, Ch 8)
 > **JEE weightage:** Very high: one to three questions in every JEE Main paper (magnetic moment, crystal field energy, isomers, names). In Advanced: counting isomers, spin state, carbonyls, solubility by complexes.
 
-> 🌱 **New to this chapter? Start with [Learn It Step by Step](./00-learn.md).** This page is for revision.
+> 🌱 **New to this chapter? Start with [Learn It Step by Step](./00-learn.md).** This page is the bridge from learning to solving: open **🧭 Use it** in every section.
 
 > 🖨️ **Print it in colour:** [concepts.pdf](./assets/concepts.pdf)
 
 ## 📑 Index
+
+**Stuck on a question? Start here:** [🧭 Which idea do I need?](#which-idea)
 
 1. [Werner's two valencies](#1-werner-s-two-valencies)
 2. [Ligands](#2-ligands)
@@ -43,6 +45,38 @@ Related: [Solved Numericals](./02-solved-numericals.md) · [Practice Range](./03
 
 ---
 
+<a id="which-idea"></a>
+## 🧭 Which idea do I need?
+
+![Which idea do I need?](./assets/cards/which-idea.webp)
+
+<details><summary>📝 Text version (with links)</summary>
+
+| The question says | Think of | Section |
+|---|---|---|
+| moles of AgCl, number of ions | only what stands outside the bracket | [1](#1-werner-s-two-valencies) |
+| "teeth", "ambidentate" | en $2$, ox $2$, EDTA $6$ | [2](#2-ligands) |
+| name or formula | ligands by alphabet, ON in Roman; complex anion: -ate | [3](#3-names) |
+| two complexes with the same atoms | what has changed places? | [4](#4-same-atoms-other-bonds) |
+| cis, trans, fac, mer | square and octahedron; tetrahedron has none | [5](#5-neighbours-or-opposite) |
+| "optically active" | is there a mirror plane? | [6](#6-left-and-right-hand) |
+| hybrid, "inner", "outer" | can the ligand pair the electrons? | [7](#7-valence-bonds) |
+| $t_{2g}$, $e_g$, stabilisation | $-0.4$ and $+0.6$ of $\Delta_o$ | [8](#8-crystal-field-the-d-shell-sp) |
+| high or low spin | compare $\Delta_o$ with $P$ | [9](#9-high-spin-or-low-spin) |
+| four ligands | $\Delta_t=\frac49\Delta_o$: high spin; $d^8$ + strong: square | [10](#10-four-ligands) |
+| eaten light, $\mu$ | $\Delta=\frac{119600}\lambda$ kJ/mol (nm); large gap, short wave | [11](#11-colour-and-magnet) |
+| carbonyl, C–O bond | back-bonding into $\pi^*$ | [12](#12-carbonyls) |
+| $\log K$, $\beta$, free metal ion | products of $K$; free $=\frac{[\mathrm{ML_n}]}{\beta[\mathrm L]^n}$ | [13](#13-stability) |
+| "how many isomers" | sort by what is trans | [14](#14-counting-isomers) |
+| energy with pairing | count the **extra** pairs $\times P$ | [15](#15-energy-with-pairing) |
+| "stretched octahedron" | $e_g$ filled unevenly | [16](#16-jahn-teller) |
+| find $x$ in $\mathrm{M(CO)_x}$ | $18$ electrons | [17](#17-eighteen-electrons) |
+| a solid dissolves in $\mathrm{NH_3}$, potential with a complex | $K=K_{sp}\beta$; $E=E^\circ-0.0592\log\beta$ | [18](#18-solid-into-complex) |
+
+</details>
+
+---
+
 <a id="1-werner-s-two-valencies"></a>
 ## 1. Werner's two valencies
 
@@ -66,6 +100,34 @@ $\mathrm{[Co(NH_3)_5Cl]Cl_2}$: only the **outer** Cl⁻ meet $\mathrm{Ag^+}$: $2
 
 </details>
 
+<details><summary>🧭 <b>Use it:</b> when, when not, small example, 30-second question</summary>
+
+![1. How to use it](./assets/cards/c1-use.webp)
+
+**When do I use it?**
+
+- AgCl, conductivity, freezing point.
+
+**When does it fail?** Cl inside the bracket is not precipitated.
+
+**Do not mix it up with.** Inside: coordination number. Outside: ions.
+
+**Small example.** $\mathrm{[Cr(H_2O)_5Cl]Cl_2}$?
+
+$3$ ions, $2$ AgCl.
+
+**30-second question.** $i$ from the freezing point counts?
+
+<details><summary>Answer</summary>
+
+All free ions.
+
+</details>
+
+</details>
+
+📖 [Lesson 1: Werner's puzzle](./00-learn.md#l1) · ✏️ [B1](./02-solved-numericals.md#b1) [M1](./02-solved-numericals.md#m1) [M3](./02-solved-numericals.md#m3) [A1](./02-solved-numericals.md#a1) [A2](./02-solved-numericals.md#a2) · 🎓 [JM1](./06-iit-jee.md#jm1) [JM2](./06-iit-jee.md#jm2) [JM8](./06-iit-jee.md#jm8)
+
 ---
 
 <a id="2-ligands"></a>
@@ -86,6 +148,34 @@ $\mathrm{[Co(NH_3)_5Cl]Cl_2}$: only the **outer** Cl⁻ meet $\mathrm{Ag^+}$: $2
 - **ON:** charge minus the charges of the ligands. CO, $\mathrm{NH_3}$, en, $\mathrm{H_2O}$: $0$
 
 </details>
+
+<details><summary>🧭 <b>Use it:</b> when, when not, small example, 30-second question</summary>
+
+![2. How to use it](./assets/cards/c2-use.webp)
+
+**When do I use it?**
+
+- Ligands.
+
+**When does it fail?** CN counts bonds, not ligands.
+
+**Do not mix it up with.** Ambidentate: two kinds of atoms, one used.
+
+**Small example.** $\mathrm{[Co(en)_3]^{3+}}$: CN?
+
+$6$.
+
+**30-second question.** ON of Ni in $\mathrm{[Ni(CO)_4]}$?
+
+<details><summary>Answer</summary>
+
+$0$.
+
+</details>
+
+</details>
+
+📖 [Lesson 2: Helpers with teeth](./00-learn.md#l2) · ✏️ [B2](./02-solved-numericals.md#b2) [B3](./02-solved-numericals.md#b3) · 🎓 [JM8](./06-iit-jee.md#jm8) [JM10](./06-iit-jee.md#jm10)
 
 ---
 
@@ -110,6 +200,34 @@ $\mathrm{[Co(NH_3)_5Cl]Cl_2}$: only the **outer** Cl⁻ meet $\mathrm{Ag^+}$: $2
 
 </details>
 
+<details><summary>🧭 <b>Use it:</b> when, when not, small example, 30-second question</summary>
+
+![3. How to use it](./assets/cards/c3-use.webp)
+
+**When do I use it?**
+
+- Names.
+
+**When does it fail?** The metal gets -ate only in an **anion**.
+
+**Do not mix it up with.** di, tri for simple, bis, tris for complicated ligands.
+
+**Small example.** $\mathrm{K_3[Al(C_2O_4)_3]}$?
+
+Potassium trioxalatoaluminate(III).
+
+**30-second question.** Number of K⁺ in the name?
+
+<details><summary>Answer</summary>
+
+Not given.
+
+</details>
+
+</details>
+
+📖 [Lesson 3: What is its name?](./00-learn.md#l3) · ✏️ [B4](./02-solved-numericals.md#b4) [B5](./02-solved-numericals.md#b5) [M2](./02-solved-numericals.md#m2)
+
 ---
 
 <a id="4-same-atoms-other-bonds"></a>
@@ -127,6 +245,34 @@ $\mathrm{[Co(NH_3)_5Cl]Cl_2}$: only the **outer** Cl⁻ meet $\mathrm{Ag^+}$: $2
 | coordination | $\mathrm{[Co(NH_3)_6][Cr(CN)_6]}$, $\mathrm{[Cr(NH_3)_6][Co(CN)_6]}$ |
 
 </details>
+
+<details><summary>🧭 <b>Use it:</b> when, when not, small example, 30-second question</summary>
+
+![4. How to use it](./assets/cards/c4-use.webp)
+
+**When do I use it?**
+
+- Same formula, other behaviour.
+
+**When does it fail?** Solvate isomers differ in where the water is.
+
+**Do not mix it up with.** Ionisation: ions change. Linkage: the binding atom changes.
+
+**Small example.** $\mathrm{[Co(NH_3)_6][Cr(CN)_6]}$ and the other way round?
+
+Coordination isomers.
+
+**30-second question.** Test for $\mathrm{SO_4^{2-}}$ outside?
+
+<details><summary>Answer</summary>
+
+$\mathrm{BaCl_2}$.
+
+</details>
+
+</details>
+
+📖 [Lesson 4: Swapped partners](./00-learn.md#l4) · ✏️ [B6](./02-solved-numericals.md#b6) · 🎓 [JM2](./06-iit-jee.md#jm2) [JM9](./06-iit-jee.md#jm9) [JM10](./06-iit-jee.md#jm10)
 
 ---
 
@@ -146,6 +292,34 @@ $\mathrm{[Co(NH_3)_5Cl]Cl_2}$: only the **outer** Cl⁻ meet $\mathrm{Ag^+}$: $2
 - **tetrahedron: none**
 
 </details>
+
+<details><summary>🧭 <b>Use it:</b> when, when not, small example, 30-second question</summary>
+
+![5. How to use it](./assets/cards/c5-use.webp)
+
+**When do I use it?**
+
+- Neighbours or opposite.
+
+**When does it fail?** Not with $\mathrm{Ma_5b}$ and not in a tetrahedron.
+
+**Do not mix it up with.** $\mathrm{Ma_3b_3}$: fac and mer.
+
+**Small example.** $\mathrm{[Co(NH_3)_3Cl_3]}$?
+
+$2$ forms.
+
+**30-second question.** Square Mabcd?
+
+<details><summary>Answer</summary>
+
+$3$.
+
+</details>
+
+</details>
+
+📖 [Lesson 5: Neighbours or opposite](./00-learn.md#l5) · ✏️ [B7](./02-solved-numericals.md#b7) [M4](./02-solved-numericals.md#m4) [A3](./02-solved-numericals.md#a3) [A4](./02-solved-numericals.md#a4) · 🎓 [JM3](./06-iit-jee.md#jm3) [JA1](./06-iit-jee.md#ja1) [JA2](./06-iit-jee.md#ja2)
 
 ---
 
@@ -171,6 +345,34 @@ $\mathrm{[M(en)_3]}$: always a pair (d and l). Square complexes: inactive (flat)
 
 </details>
 
+<details><summary>🧭 <b>Use it:</b> when, when not, small example, 30-second question</summary>
+
+![6. How to use it](./assets/cards/c6-use.webp)
+
+**When do I use it?**
+
+- "Active", "mirror image".
+
+**When does it fail?** trans-$\mathrm{[M(en)_2X_2]}$ is not active, cis is.
+
+**Do not mix it up with.** One mirror plane is enough to lose it.
+
+**Small example.** $\mathrm{[Cr(ox)_3]^{3-}}$?
+
+Active.
+
+**30-second question.** Square complexes?
+
+<details><summary>Answer</summary>
+
+Normally not: the plane is a mirror.
+
+</details>
+
+</details>
+
+📖 [Lesson 6: Left hand, right hand](./00-learn.md#l6) · ✏️ [B8](./02-solved-numericals.md#b8) [M5](./02-solved-numericals.md#m5) [A5](./02-solved-numericals.md#a5) [A15](./02-solved-numericals.md#a15) · 🎓 [JM3](./06-iit-jee.md#jm3)
+
 ---
 
 <a id="7-valence-bonds"></a>
@@ -190,6 +392,34 @@ $\mathrm{[M(en)_3]}$: always a pair (d and l). Square complexes: inactive (flat)
 | $6$ | $sp^3d^2$ | octahedron, **outer** | $\mathrm{[CoF_6]^{3-}}$ |
 
 </details>
+
+<details><summary>🧭 <b>Use it:</b> when, when not, small example, 30-second question</summary>
+
+![7. How to use it](./assets/cards/c7-use.webp)
+
+**When do I use it?**
+
+- Hybrid is asked.
+
+**When does it fail?** $3d$ inside ($d^2sp^3$) is not $4d$ outside ($sp^3d^2$).
+
+**Do not mix it up with.** Strong: inner, few singles. Weak: outer, many.
+
+**Small example.** $d^3$ octahedral?
+
+Always $d^2sp^3$.
+
+**30-second question.** $\mathrm{[Ni(CO)_4]}$?
+
+<details><summary>Answer</summary>
+
+$sp^3$.
+
+</details>
+
+</details>
+
+📖 [Lesson 7: Boxes for the guests](./00-learn.md#l7) · ✏️ [B9](./02-solved-numericals.md#b9) [M6](./02-solved-numericals.md#m6) [M10](./02-solved-numericals.md#m10) · 🎓 [JM7](./06-iit-jee.md#jm7) [JA1](./06-iit-jee.md#ja1)
 
 ---
 
@@ -211,6 +441,34 @@ $$\mathrm{I^-\lt Br^-\lt SCN^-\lt Cl^-\lt F^-\lt OH^-\lt ox\lt H_2O\lt NCS^-\lt 
 $\Delta$ also grows with the charge of the metal, and $3d\lt4d\lt5d$.
 
 </details>
+
+<details><summary>🧭 <b>Use it:</b> when, when not, small example, 30-second question</summary>
+
+![8. How to use it](./assets/cards/c8-use.webp)
+
+**When do I use it?**
+
+- Energies of the $d$ orbitals.
+
+**When does it fail?** The mean energy stays: $6\cdot0.4=4\cdot0.6$.
+
+**Do not mix it up with.** Octahedron: three low, two high.
+
+**Small example.** $d^2$?
+
+$-0.8\Delta_o$.
+
+**30-second question.** $d^{10}$?
+
+<details><summary>Answer</summary>
+
+$0$.
+
+</details>
+
+</details>
+
+📖 [Lesson 8: Five boxes, no longer equal](./00-learn.md#l8) · ✏️ [B10](./02-solved-numericals.md#b10) [B11](./02-solved-numericals.md#b11) [M8](./02-solved-numericals.md#m8) · 🎓 [JM6](./06-iit-jee.md#jm6) [JA4](./06-iit-jee.md#ja4) [JA5](./06-iit-jee.md#ja5)
 
 ---
 
@@ -238,6 +496,34 @@ $\mathrm{Co^{3+}}$: nearly always low (only $\mathrm{[CoF_6]^{3-}}$ high). $4d$,
 
 </details>
 
+<details><summary>🧭 <b>Use it:</b> when, when not, small example, 30-second question</summary>
+
+![9. How to use it](./assets/cards/c9-use.webp)
+
+**When do I use it?**
+
+- $d^4$ to $d^7$ in an octahedron.
+
+**When does it fail?** $d^1$–$d^3$ and $d^8$–$d^{10}$ have no choice.
+
+**Do not mix it up with.** $\Delta_o\gt P$: low. $\Delta_o\lt P$: high.
+
+**Small example.** $d^5$ low?
+
+One single.
+
+**30-second question.** Strong ligands?
+
+<details><summary>Answer</summary>
+
+$\mathrm{CN^-}$, CO, $\mathrm{NO_2^-}$, en.
+
+</details>
+
+</details>
+
+📖 [Lesson 9: Alone upstairs or together downstairs?](./00-learn.md#l9) · ✏️ [B11](./02-solved-numericals.md#b11) [B13](./02-solved-numericals.md#b13) [M6](./02-solved-numericals.md#m6) [M9](./02-solved-numericals.md#m9) [A6](./02-solved-numericals.md#a6) [A7](./02-solved-numericals.md#a7) · 🎓 [JM4](./06-iit-jee.md#jm4) [JM6](./06-iit-jee.md#jm6) [JM8](./06-iit-jee.md#jm8)
+
 ---
 
 <a id="10-four-ligands"></a>
@@ -251,6 +537,34 @@ $\mathrm{Co^{3+}}$: nearly always low (only $\mathrm{[CoF_6]^{3-}}$ high). $4d$,
 **Square:** $d^8$ with strong ligands ($\mathrm{Ni^{2+}}$ with $\mathrm{CN^-}$), and $\mathrm{Pd^{2+}}$, $\mathrm{Pt^{2+}}$, $\mathrm{Au^{3+}}$ **always**: diamagnetic.
 
 </details>
+
+<details><summary>🧭 <b>Use it:</b> when, when not, small example, 30-second question</summary>
+
+![10. How to use it](./assets/cards/c10-use.webp)
+
+**When do I use it?**
+
+- Coordination number $4$.
+
+**When does it fail?** No low spin in a tetrahedron (gap too small).
+
+**Do not mix it up with.** In a tetrahedron $e$ lies low, $t_2$ high.
+
+**Small example.** Pt(II), $d^8$?
+
+Always square.
+
+**30-second question.** $\mathrm{[CoCl_4]^{2-}}$: singles?
+
+<details><summary>Answer</summary>
+
+$3$.
+
+</details>
+
+</details>
+
+📖 [Lesson 11: Four neighbours: ball or board?](./00-learn.md#l11) · ✏️ [B12](./02-solved-numericals.md#b12) [M10](./02-solved-numericals.md#m10) · 🎓 [JM7](./06-iit-jee.md#jm7) [JA3](./06-iit-jee.md#ja3) [JA5](./06-iit-jee.md#ja5)
 
 ---
 
@@ -272,6 +586,34 @@ $\mu=\sqrt{n(n+2)}$: $\mathrm{[NiCl_4]^{2-}}$ $2.83$, $\mathrm{[Ni(CN)_4]^{2-}}$
 
 </details>
 
+<details><summary>🧭 <b>Use it:</b> when, when not, small example, 30-second question</summary>
+
+![11. How to use it](./assets/cards/c11-use.webp)
+
+**When do I use it?**
+
+- Colour and wavelength.
+
+**When does it fail?** We see the **rest**, not the eaten colour.
+
+**Do not mix it up with.** $\mathrm{cm^{-1}}$: $\dfrac{10^7}\lambda$.
+
+**Small example.** $\lambda=598$ nm?
+
+$200$ kJ/mol.
+
+**30-second question.** Stronger ligand?
+
+<details><summary>Answer</summary>
+
+Shorter wave.
+
+</details>
+
+</details>
+
+📖 [Lesson 10: Which colour is eaten?](./00-learn.md#l10) · ✏️ [B13](./02-solved-numericals.md#b13) [M7](./02-solved-numericals.md#m7) [M11](./02-solved-numericals.md#m11) [M12](./02-solved-numericals.md#m12) · 🎓 [JM5](./06-iit-jee.md#jm5)
+
 ---
 
 <a id="12-carbonyls"></a>
@@ -286,6 +628,34 @@ CO gives a pair to the metal (σ), the metal gives d electrons back into $\pi^*$
 $\mathrm{Ni(CO)_4}$ tetrahedron, $\mathrm{Fe(CO)_5}$ trigonal bipyramid, $\mathrm{Cr(CO)_6}$ octahedron, $\mathrm{Mn_2(CO)_{10}}$ with Mn–Mn.
 
 </details>
+
+<details><summary>🧭 <b>Use it:</b> when, when not, small example, 30-second question</summary>
+
+![12. How to use it](./assets/cards/c12-use.webp)
+
+**When do I use it?**
+
+- CO on metals.
+
+**When does it fail?** More bond to the metal: **less** bond in CO.
+
+**Do not mix it up with.** Minus charge on the metal: more back-bonding.
+
+**Small example.** Free CO or bound: longer?
+
+Bound.
+
+**30-second question.** Metal–C bond?
+
+<details><summary>Answer</summary>
+
+Gets shorter.
+
+</details>
+
+</details>
+
+📖 [Lesson 12: Carbon monoxide: give and take](./00-learn.md#l12) · ✏️ [B14](./02-solved-numericals.md#b14) [M13](./02-solved-numericals.md#m13) · 🎓 [JA3](./06-iit-jee.md#ja3) [JA7](./06-iit-jee.md#ja7)
 
 ---
 
@@ -303,6 +673,34 @@ $$\boxed{\beta_n=K_1K_2\cdots K_n}$$
 Uses: EDTA (hardness of water, lead poison), cisplatin (cancer), $\mathrm{[Ag(CN)_2]^-}$ (silver plating), $\mathrm{Ni(CO)_4}$ (Mond), haem (Fe), chlorophyll (Mg), vitamin B12 (Co).
 
 </details>
+
+<details><summary>🧭 <b>Use it:</b> when, when not, small example, 30-second question</summary>
+
+![13. How to use it](./assets/cards/c13-use.webp)
+
+**When do I use it?**
+
+- How much is free.
+
+**When does it fail?** $\beta$ is a product, its log a sum.
+
+**Do not mix it up with.** Dissociation constant $=\dfrac1\beta$.
+
+**Small example.** $\beta=10^{10}$, all $1$ M?
+
+$10^{-10}$ M free.
+
+**30-second question.** Chelates hold better: why?
+
+<details><summary>Answer</summary>
+
+More particles become free.
+
+</details>
+
+</details>
+
+📖 [Lesson 13: How tight is the grip?](./00-learn.md#l13) · ✏️ [B15](./02-solved-numericals.md#b15) [M14](./02-solved-numericals.md#m14) [M15](./02-solved-numericals.md#m15) · 🎓 [JM10](./06-iit-jee.md#jm10)
 
 ---
 
@@ -325,6 +723,34 @@ Uses: EDTA (hardness of water, lead poison), cisplatin (cancer), $\mathrm{[Ag(CN
 
 </details>
 
+<details><summary>🧭 <b>Use it:</b> when, when not, small example, 30-second question</summary>
+
+![14. How to use it](./assets/cards/c14-use.webp)
+
+**When do I use it?**
+
+- Counting.
+
+**When does it fail?** Count mirror images extra.
+
+**Do not mix it up with.** First: which pairs are trans? Then: which is active?
+
+**Small example.** $\mathrm{[M(en)_2X_2]}$?
+
+$3$ in all.
+
+**30-second question.** $\mathrm{[M(en)_3]}$?
+
+<details><summary>Answer</summary>
+
+$2$ (both hands).
+
+</details>
+
+</details>
+
+📖 [Lesson 6: Left hand, right hand](./00-learn.md#l6) · ✏️ [M4](./02-solved-numericals.md#m4) [M5](./02-solved-numericals.md#m5) [A3](./02-solved-numericals.md#a3) [A4](./02-solved-numericals.md#a4) [A5](./02-solved-numericals.md#a5) · 🎓 [JM3](./06-iit-jee.md#jm3)
+
 ---
 
 <a id="15-energy-with-pairing"></a>
@@ -338,6 +764,34 @@ Compare $E+(\text{extra pairs})\cdot P$ of both spin states. For $d^6$: high $-0
 
 </details>
 
+<details><summary>🧭 <b>Use it:</b> when, when not, small example, 30-second question</summary>
+
+![15. How to use it](./assets/cards/c15-use.webp)
+
+**When do I use it?**
+
+- $P$ is given.
+
+**When does it fail?** The pairs that the free ion has already do not count.
+
+**Do not mix it up with.** $d^6$: high $1$ pair, low $3$: two extra.
+
+**Small example.** $d^4$ low: extra pairs?
+
+$1$.
+
+**30-second question.** Border?
+
+<details><summary>Answer</summary>
+
+$\Delta_o=P$.
+
+</details>
+
+</details>
+
+📖 [Lesson 9: Alone upstairs or together downstairs?](./00-learn.md#l9) · ✏️ [A6](./02-solved-numericals.md#a6) · 🎓 [JM4](./06-iit-jee.md#jm4) [JM6](./06-iit-jee.md#jm6) [JM8](./06-iit-jee.md#jm8)
+
 ---
 
 <a id="16-jahn-teller"></a>
@@ -350,6 +804,34 @@ Compare $E+(\text{extra pairs})\cdot P$ of both spin states. For $d^6$: high $-0
 $e_g$ filled unevenly ($d^9$, high-spin $d^4$, low-spin $d^7$): two bonds become longer: $\mathrm{[Cu(H_2O)_6]^{2+}}$: four short, two long.
 
 </details>
+
+<details><summary>🧭 <b>Use it:</b> when, when not, small example, 30-second question</summary>
+
+![16. How to use it](./assets/cards/c16-use.webp)
+
+**When do I use it?**
+
+- Uneven octahedron.
+
+**When does it fail?** $e_g^2$ and $e_g^4$ are even.
+
+**Do not mix it up with.** $d^9$ and high-spin $d^4$: strong.
+
+**Small example.** $\mathrm{Mn^{3+}}$ high spin?
+
+Stretched.
+
+**30-second question.** Uneven $t_{2g}$?
+
+<details><summary>Answer</summary>
+
+Only a weak effect.
+
+</details>
+
+</details>
+
+📖 [Lesson 11: Four neighbours: ball or board?](./00-learn.md#l11) · ✏️ [A8](./02-solved-numericals.md#a8) · 🎓 [JM7](./06-iit-jee.md#jm7) [JA3](./06-iit-jee.md#ja3) [JA5](./06-iit-jee.md#ja5)
 
 ---
 
@@ -366,6 +848,34 @@ Carbonyls want the next noble gas ($18$ outer electrons): $\mathrm{Ni\ 10+8}$, $
 
 </details>
 
+<details><summary>🧭 <b>Use it:</b> when, when not, small example, 30-second question</summary>
+
+![17. How to use it](./assets/cards/c17-use.webp)
+
+**When do I use it?**
+
+- Carbonyl formulas.
+
+**When does it fail?** Count the charge: minus adds an electron.
+
+**Do not mix it up with.** CO: $2$. NO (linear): $3$. Metal–metal bond: $1$.
+
+**Small example.** Ni ($10$)?
+
+$4$ CO.
+
+**30-second question.** Odd number?
+
+<details><summary>Answer</summary>
+
+Two metals join.
+
+</details>
+
+</details>
+
+📖 [Lesson 12: Carbon monoxide: give and take](./00-learn.md#l12) · ✏️ [A9](./02-solved-numericals.md#a9) [A10](./02-solved-numericals.md#a10) · 🎓 [JA3](./06-iit-jee.md#ja3) [JA7](./06-iit-jee.md#ja7)
+
 ---
 
 <a id="18-solid-into-complex"></a>
@@ -380,6 +890,34 @@ $$\mathrm{AgCl+2NH_3\rightleftharpoons[Ag(NH_3)_2]^++Cl^-}\qquad K=K_{sp}\thinsp
 Free metal ion in excess ligand: $[\mathrm M]=\dfrac{[\mathrm{ML}_n]}{\beta_n[\mathrm L]^n}$.
 
 </details>
+
+<details><summary>🧭 <b>Use it:</b> when, when not, small example, 30-second question</summary>
+
+![18. How to use it](./assets/cards/c18-use.webp)
+
+**When do I use it?**
+
+- A complex changes solubility or potential.
+
+**When does it fail?** Free metal ion, not total.
+
+**Do not mix it up with.** Strong complex: potential falls by $\dfrac{0.0592}n\log\beta$.
+
+**Small example.** $K_{sp}=10^{-10}$, $\beta=10^7$?
+
+$K=10^{-3}$.
+
+**30-second question.** Gold mining uses?
+
+<details><summary>Answer</summary>
+
+$\mathrm{CN^-}$ and air.
+
+</details>
+
+</details>
+
+📖 [Lesson 13: How tight is the grip?](./00-learn.md#l13) · ✏️ [A11](./02-solved-numericals.md#a11) [A12](./02-solved-numericals.md#a12) · 🎓 [JM10](./06-iit-jee.md#jm10)
 
 ---
 
