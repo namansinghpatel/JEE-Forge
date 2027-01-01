@@ -4,11 +4,13 @@
 > **Prerequisites:** powers of ten, simple algebra. A little differentiation for Section 12
 > **JEE weightage:** Moderate, but the marks are easy. Dimensions, errors and vernier or screw gauge readings are asked often.
 
-> 🌱 **New to this chapter? Start with [Learn It Step by Step](./00-learn.md).** This page is for revision.
+> 🌱 **New to this chapter? Start with [Learn It Step by Step](./00-learn.md).** This page is the bridge from learning to solving: open **🧭 Use it** in every section.
 
 > 🖨️ **Print it in colour:** [concepts.pdf](./assets/concepts.pdf)
 
 ## 📑 Index
+
+**Stuck on a question? Start here:** [🧭 Which idea do I need?](#which-idea)
 
 1. [Physical quantities and units](#1-quantities)
 2. [Base and derived quantities](#2-fundamental)
@@ -37,6 +39,31 @@ Related: [Solved Numericals](./02-solved-numericals.md) · [Practice Range](./03
 
 ---
 
+<a id="which-idea"></a>
+## 🧭 Which idea do I need?
+
+![Which idea do I need?](./assets/cards/which-idea.webp)
+
+<details><summary>📝 Text version (with links)</summary>
+
+| The question says | Think of | Section |
+|---|---|---|
+| "find the dimensions of a constant" | solve the formula for the constant | [3](#3-dimensions) |
+| "$at+\frac{b}{t+c}$", "dimensions of $a$, $b$, $c$" | only like things are added | [4](#4-homogeneity) |
+| "depends on ... find the form of the law" | match the powers of M, L, T | [8](#8-method) |
+| "in a new system of units" | $n_1u_1=n_2u_2$ | [1](#1-quantities) |
+| "to correct significant figures" | $\times$ and $\div$: fewest figures. $+$ and $-$: fewest decimals | [5](#5-sigfig) |
+| several readings of the same thing | mean, then mean of the deviations | [6](#6-errors) |
+| $\pm$ with a sum or difference | absolute errors add | [7](#7-propagation) |
+| $\pm$ or % with a product or power | relative errors add, times the power | [7](#7-propagation) |
+| the same letter appears twice, or sits in an exponent | differentiate | [12](#12-errors-advanced) |
+| vernier, screw gauge, "jaws closed" | least count, then zero error | [11](#11-instruments) |
+| "roughly", "order of" | round every number to one digit | [9](#9-order) |
+
+</details>
+
+---
+
 <a id="1-quantities"></a>
 ## 1. Physical quantities and units
 
@@ -62,6 +89,35 @@ $$n_1u_1 = n_2u_2$$
 > Carry the units through every calculation and cancel them like numbers. If the final unit is wrong, the answer is wrong.
 
 </details>
+
+<details><summary>🧭 <b>Use it:</b> when, when not, small example, 30-second question</summary>
+
+![1. How to use it](./assets/cards/c1-use.webp)
+
+**When do I use it?**
+
+- The same quantity is given in one unit and wanted in another.
+- Clue words: "convert", "in SI units", "in a new system".
+
+**When does it fail?** It works only if both units measure the **same kind** of quantity. You cannot turn kilograms into metres.
+
+**Do not mix it up with.** $n_1u_1=n_2u_2$ does not mean $n$ and $u$ grow together. A **bigger unit** gives a **smaller number**.
+
+**Small example.** Write $36$ km/h in m/s.
+
+Replace each unit: $36\times\dfrac{1000\ \mathrm m}{3600\ \mathrm s}=10$ m/s. The number got smaller because $1$ m/s is the bigger unit.
+
+**30-second question.** Which is larger, $5$ m/s or $15$ km/h?
+
+<details><summary>Answer</summary>
+
+$5$ m/s $=18$ km/h. So $5$ m/s is larger.
+
+</details>
+
+</details>
+
+📖 [Lesson 1: Measuring is counting](./00-learn.md#l1), [Lesson 5: A new system of units](./00-learn.md#l5) · ✏️ [B3](./02-solved-numericals.md#b3) [B13](./02-solved-numericals.md#b13) [M11](./02-solved-numericals.md#m11) · 🎓 [JM6](./06-iit-jee.md#jm6) [JM8](./06-iit-jee.md#jm8) [JA3](./06-iit-jee.md#ja3)
 
 ---
 
@@ -102,6 +158,35 @@ The SI system has **seven base quantities**. All the others are built from them.
 
 </details>
 
+<details><summary>🧭 <b>Use it:</b> when, when not, small example, 30-second question</summary>
+
+![2. How to use it](./assets/cards/c2-use.webp)
+
+**When do I use it?**
+
+- You need a unit in base units, or a prefix hides a power of ten.
+- Clue words: "base quantity", "express in kg, m, s", micro, nano.
+
+**When does it fail?** The word "base" does not mean "most important". It only means that we chose it first.
+
+**Do not mix it up with.** $1\ \mathrm{cm^3}$ is $(10^{-2}\ \mathrm m)^3$, **not** $10^{-2}\ \mathrm{m^3}$. The power belongs to the prefix too.
+
+**Small example.** How many $\mathrm{m^2}$ are $5\ \mathrm{mm^2}$?
+
+$5\times(10^{-3}\ \mathrm m)^2=5\times10^{-6}\ \mathrm{m^2}$.
+
+**30-second question.** How many $\mathrm{cm^3}$ are in $1\ \mathrm{m^3}$?
+
+<details><summary>Answer</summary>
+
+$(100)^3=10^6$.
+
+</details>
+
+</details>
+
+📖 [Lesson 1: Measuring is counting](./00-learn.md#l1) · ✏️ [B3](./02-solved-numericals.md#b3) [B13](./02-solved-numericals.md#b13)
+
 ---
 
 <a id="3-dimensions"></a>
@@ -136,6 +221,35 @@ $$[\text{Force}] = [\text{mass}]\times[\text{acceleration}] = [\mathrm{MLT^{-2}}
 
 </details>
 
+<details><summary>🧭 <b>Use it:</b> when, when not, small example, 30-second question</summary>
+
+![3. How to use it](./assets/cards/c3-use.webp)
+
+**When do I use it?**
+
+- A formula contains the quantity you want. Solve the formula for it, then put in the dimensions.
+- Clue words: "dimensional formula of", "SI unit of the constant".
+
+**When does it fail?** Pure numbers, angles and ratios of equal quantities have **no** dimensions. Dimensions cannot show them.
+
+**Do not mix it up with.** Same dimensions do **not** mean same quantity. Torque and energy are both $[\mathrm{ML^2T^{-2}}]$.
+
+**Small example.** Find $[k]$ for a spring, $F=kx$.
+
+$[k]=\dfrac{[F]}{[x]}=\dfrac{[\mathrm{MLT^{-2}}]}{[\mathrm L]}=[\mathrm{MT^{-2}}]$.
+
+**30-second question.** What are the dimensions of $\dfrac{\text{pressure}}{\text{density}}$?
+
+<details><summary>Answer</summary>
+
+$\dfrac{[\mathrm{ML^{-1}T^{-2}}]}{[\mathrm{ML^{-3}}]}=[\mathrm{L^2T^{-2}}]$, a velocity squared.
+
+</details>
+
+</details>
+
+📖 [Lesson 2: Dimensions: what is it made of?](./00-learn.md#l2) · ✏️ [B5](./02-solved-numericals.md#b5) [B6](./02-solved-numericals.md#b6) [A12](./02-solved-numericals.md#a12) · 🎓 [JA2](./06-iit-jee.md#ja2) [JA7](./06-iit-jee.md#ja7)
+
 ---
 
 <a id="4-homogeneity"></a>
@@ -165,6 +279,35 @@ Only like quantities can be added, subtracted or equated. So:
 > Constants in a strange formula: start with the term that is **added** to something you know. In $\left(P+\dfrac{a}{V^2}\right)(V-b)$, first $b$ is a volume, then $\dfrac{a}{V^2}$ is a pressure.
 
 </details>
+
+<details><summary>🧭 <b>Use it:</b> when, when not, small example, 30-second question</summary>
+
+![4. How to use it](./assets/cards/c4-use.webp)
+
+**When do I use it?**
+
+- You see a **plus**, a **minus** or an **equals** sign between letters with unknown dimensions.
+- You see $\sin$, $e^x$ or $\ln$: their inside must be a pure number.
+
+**When does it fail?** A match never **proves** an equation. Wrong numbers and wrong signs stay hidden.
+
+**Do not mix it up with.** In $\dfrac{b}{t+c}$ it is $c$ that is a time. $b$ is not a velocity: the whole **fraction** is.
+
+**Small example.** $v=pt^2+q$. Find $[p]$ and $[q]$.
+
+Each term is a velocity. $[q]=[\mathrm{LT^{-1}}]$ and $[p]=\dfrac{[\mathrm{LT^{-1}}]}{[\mathrm{T^2}]}=[\mathrm{LT^{-3}}]$.
+
+**30-second question.** In $e^{-kt}$, $t$ is a time. What is $[k]$?
+
+<details><summary>Answer</summary>
+
+$kt$ is a pure number, so $[k]=[\mathrm{T^{-1}}]$.
+
+</details>
+
+</details>
+
+📖 [Lesson 3: Test an equation in ten seconds](./00-learn.md#l3) · ✏️ [B7](./02-solved-numericals.md#b7) [M2](./02-solved-numericals.md#m2) [M3](./02-solved-numericals.md#m3) · 🎓 [JM2](./06-iit-jee.md#jm2) [JA2](./06-iit-jee.md#ja2)
 
 ---
 
@@ -201,6 +344,35 @@ Significant figures are all the digits known for certain **plus the first uncert
 
 </details>
 
+<details><summary>🧭 <b>Use it:</b> when, when not, small example, 30-second question</summary>
+
+![5. How to use it](./assets/cards/c5-use.webp)
+
+**When do I use it?**
+
+- The numbers come from **measuring**, and the answer must be honest about it.
+- Clue words: "to the correct significant figures", "round off".
+
+**When does it fail?** Counted numbers and exact numbers ($20$ swings, the $2$ in $2\pi r$) do not limit the figures.
+
+**Do not mix it up with.** $\times$ and $\div$ look at **significant figures**. $+$ and $-$ look at **decimal places**. Two different rules.
+
+**Small example.** Find $2.51\times1.2$ and $2.51+1.2$.
+
+Product: $3.012\to3.0$ (two figures). Sum: $3.71\to3.7$ (one decimal place).
+
+**30-second question.** How many significant figures has $0.02040$?
+
+<details><summary>Answer</summary>
+
+Four: $2,0,4,0$. The zeros in front do not count.
+
+</details>
+
+</details>
+
+📖 [Lesson 6: How many digits are honest?](./00-learn.md#l6) · ✏️ [B1](./02-solved-numericals.md#b1) [B8](./02-solved-numericals.md#b8) [B9](./02-solved-numericals.md#b9) · 🎓 [JM9](./06-iit-jee.md#jm9) [JM10](./06-iit-jee.md#jm10)
+
 ---
 
 <a id="6-errors"></a>
@@ -233,6 +405,35 @@ Write the result as $\bar a\pm\Delta a$.
 
 </details>
 
+<details><summary>🧭 <b>Use it:</b> when, when not, small example, 30-second question</summary>
+
+![6. How to use it](./assets/cards/c6-use.webp)
+
+**When do I use it?**
+
+- The **same** thing was measured several times.
+- Clue words: "readings are", "mean absolute error", "percentage error".
+
+**When does it fail?** The mean cures only **random** errors. A zero error stays in every reading and in the mean.
+
+**Do not mix it up with.** **Absolute** error has a unit ($0.1$ cm). **Relative** error has none ($0.004$).
+
+**Small example.** Readings: $2.0$, $2.2$, $2.4$ s. Find the mean and its error.
+
+Mean $2.2$ s. Deviations $0.2,\ 0,\ 0.2$, mean $\dfrac{0.4}{3}=0.13$. Result $(2.2\pm0.1)$ s.
+
+**30-second question.** Why do we drop the signs of the deviations?
+
+<details><summary>Answer</summary>
+
+With signs they always add up to zero, so they would tell us nothing.
+
+</details>
+
+</details>
+
+📖 [Lesson 7: Every measurement has an error](./00-learn.md#l7) · ✏️ [B10](./02-solved-numericals.md#b10) [M7](./02-solved-numericals.md#m7) · 🎓 [JM9](./06-iit-jee.md#jm9) [JA8](./06-iit-jee.md#ja8)
+
 ---
 
 <a id="7-propagation"></a>
@@ -261,6 +462,35 @@ $$\boxed{Z = \frac{A^pB^q}{C^r} \ \Rightarrow\ \frac{\Delta Z}{Z} = p\frac{\Delt
 > The quantity with the **highest power** needs the best measurement. In $g = \dfrac{4\pi^2\ell}{T^2}$, that is the time.
 
 </details>
+
+<details><summary>🧭 <b>Use it:</b> when, when not, small example, 30-second question</summary>
+
+![7. How to use it](./assets/cards/c7-use.webp)
+
+**When do I use it?**
+
+- A result is **calculated** from quantities with errors.
+- Sum or difference: use absolute errors. Product, quotient or power: use relative errors.
+
+**When does it fail?** It fails when one letter appears twice, as in $\dfrac{R_1R_2}{R_1+R_2}$. Then use Section 12.
+
+**Do not mix it up with.** Dividing does **not** subtract the error. We want the worst case, so errors always add.
+
+**Small example.** $\rho=\dfrac mV$, $m$ has $2\%$ and $V$ has $3\%$ error. Find the error of $\rho$.
+
+$2\%+3\%=5\%$.
+
+**30-second question.** The side of a square has $1\%$ error. What is the error of its area?
+
+<details><summary>Answer</summary>
+
+$2\times1\%=2\%$.
+
+</details>
+
+</details>
+
+📖 [Lesson 8: Adding: absolute errors add](./00-learn.md#l8), [Lesson 9: Multiplying: relative errors add](./00-learn.md#l9) · ✏️ [B11](./02-solved-numericals.md#b11) [B12](./02-solved-numericals.md#b12) [M4](./02-solved-numericals.md#m4) [M8](./02-solved-numericals.md#m8) · 🎓 [JM5](./06-iit-jee.md#jm5) [JA1](./06-iit-jee.md#ja1) [JA8](./06-iit-jee.md#ja8)
 
 ---
 
@@ -293,6 +523,35 @@ T: $-2x = -1$. M: $x+y = 0$. So $v = k\sqrt{\dfrac F\mu}$.
 
 </details>
 
+<details><summary>🧭 <b>Use it:</b> when, when not, small example, 30-second question</summary>
+
+![8. How to use it](./assets/cards/c8-use.webp)
+
+**When do I use it?**
+
+- You know **which** quantities matter but not the formula.
+- Clue words: "depends on", "find the form of the law", "how does it change if".
+
+**When does it fail?** It cannot find pure numbers ($2\pi$), sums ($ut+\tfrac12at^2$), $\sin$ or $e^x$. And only **three** unknown powers.
+
+**Do not mix it up with.** Section 4 **tests** a given equation. This method **builds** an unknown one.
+
+**Small example.** The speed $v$ of a falling stone may depend on $g$ and the height $h$. Find the form.
+
+$[\mathrm{LT^{-1}}]=[\mathrm{LT^{-2}}]^x[\mathrm L]^y$. T: $x=\tfrac12$. L: $x+y=1$, $y=\tfrac12$. So $v=k\sqrt{gh}$.
+
+**30-second question.** The height is made four times. What happens to $v$?
+
+<details><summary>Answer</summary>
+
+$\sqrt4=2$: it doubles. We did not need $k$.
+
+</details>
+
+</details>
+
+📖 [Lesson 4: Find a formula without theory](./00-learn.md#l4) · ✏️ [M9](./02-solved-numericals.md#m9) [M10](./02-solved-numericals.md#m10) [A8](./02-solved-numericals.md#a8) [A9](./02-solved-numericals.md#a9) · 🎓 [JM7](./06-iit-jee.md#jm7) [JA3](./06-iit-jee.md#ja3) [JA10](./06-iit-jee.md#ja10)
+
 ---
 
 <a id="9-order"></a>
@@ -321,6 +580,35 @@ Write the number as $a\times10^b$ with $1\le a<10$. This is **scientific notatio
 
 </details>
 
+<details><summary>🧭 <b>Use it:</b> when, when not, small example, 30-second question</summary>
+
+![9. How to use it](./assets/cards/c9-use.webp)
+
+**When do I use it?**
+
+- You need a rough size, or you want to check an answer.
+- Clue words: "order of magnitude", "estimate", "roughly".
+
+**When does it fail?** Never use it to choose between options that are close to each other.
+
+**Do not mix it up with.** NCERT rule: $a\le5$ gives $b$, $a>5$ gives $b+1$. So $6\times10^3$ has order $4$, not $3$.
+
+**Small example.** Order of magnitude of the seconds in one day?
+
+$86400=8.64\times10^4$. Since $8.64>5$, the order is $5$.
+
+**30-second question.** Order of magnitude of $0.0003$?
+
+<details><summary>Answer</summary>
+
+$3\times10^{-4}$, and $3\le5$: the order is $-4$.
+
+</details>
+
+</details>
+
+📖 [Lesson 1: Measuring is counting](./00-learn.md#l1) · ✏️ [P15](./03-practice.md#p15) [P11](./03-practice.md#p11)
+
 ---
 
 <a id="10-precision"></a>
@@ -344,6 +632,35 @@ A result can be precise but not accurate. If the true length is $3.68$ cm, a rea
 > Measure many together. The thickness of $100$ sheets, or the time of $20$ swings, divides the least-count error by $100$ or $20$.
 
 </details>
+
+<details><summary>🧭 <b>Use it:</b> when, when not, small example, 30-second question</summary>
+
+![10. How to use it](./assets/cards/c10-use.webp)
+
+**When do I use it?**
+
+- The question compares **instruments** or **sets of readings**.
+- Clue words: "more accurate", "more precise", "least count".
+
+**When does it fail?** Many decimal places do not make a reading accurate. A zero error can spoil all of them.
+
+**Do not mix it up with.** **Accurate** = close to the true value. **Precise** = close to each other.
+
+**Small example.** True length $5.00$ cm. Readings A: $4.71, 4.72, 4.71$. Readings B: $4.9, 5.1, 5.0$. Compare them.
+
+A is more precise (close together). B is more accurate (mean $5.0$).
+
+**30-second question.** $50$ sheets of paper are $5$ mm thick, measured to $1$ mm. What is the error for one sheet?
+
+<details><summary>Answer</summary>
+
+$\dfrac{1}{50}=0.02$ mm.
+
+</details>
+
+</details>
+
+📖 [Lesson 7: Every measurement has an error](./00-learn.md#l7) · ✏️ [A14](./02-solved-numericals.md#a14) [M5](./02-solved-numericals.md#m5) · 🎓 [JM9](./06-iit-jee.md#jm9) [JA8](./06-iit-jee.md#ja8)
 
 ---
 
@@ -382,6 +699,35 @@ $$\boxed{\text{True reading} = \text{observed reading}-\text{zero error (with it
 
 </details>
 
+<details><summary>🧭 <b>Use it:</b> when, when not, small example, 30-second question</summary>
+
+![11. How to use it](./assets/cards/c11-use.webp)
+
+**When do I use it?**
+
+- A reading comes from a main scale **plus** a coinciding line.
+- Clue words: "coincides", "pitch", "circular scale", "jaws closed".
+
+**When does it fail?** $\dfrac{1\ \text{main division}}{N}$ holds only when $N$ vernier divisions equal $N-1$ main ones. Otherwise use the picture.
+
+**Do not mix it up with.** **Pitch** is the move in one full turn. **Least count** is pitch ÷ circular divisions.
+
+**Small example.** Pitch $0.5$ mm, $50$ divisions. Main scale $4$ mm, circular $12$, zero error $-0.02$ mm. Find the reading.
+
+Least count $0.01$ mm. Observed $4+0.12=4.12$ mm. True $=4.12-(-0.02)=4.14$ mm.
+
+**30-second question.** The zero error is $+0.05$ mm. Are your readings too big or too small?
+
+<details><summary>Answer</summary>
+
+Too big. So subtract $0.05$ mm.
+
+</details>
+
+</details>
+
+📖 [Lesson 11: The vernier: reading between the lines](./00-learn.md#l11), [Lesson 12: The screw: a turn becomes a tiny step](./00-learn.md#l12) · ✏️ [B14](./02-solved-numericals.md#b14) [B15](./02-solved-numericals.md#b15) [M12](./02-solved-numericals.md#m12) [M13](./02-solved-numericals.md#m13) [A4](./02-solved-numericals.md#a4) · 🎓 [JM3](./06-iit-jee.md#jm3) [JA4](./06-iit-jee.md#ja4) [JM1](./06-iit-jee.md#jm1)
+
 ---
 
 <a id="12-errors-advanced"></a>
@@ -414,6 +760,35 @@ All the rules of Section 7 come from this. They need $A$ and $B$ to be **indepen
 > These formulas are for **small** errors. For $r = 2.1\pm0.1$ the volume error is $14.3\%$ by the rule, and $15.0\%$ if you calculate with $2.2$ directly.
 
 </details>
+
+<details><summary>🧭 <b>Use it:</b> when, when not, small example, 30-second question</summary>
+
+![12. How to use it](./assets/cards/c12-use.webp)
+
+**When do I use it?**
+
+- The same letter appears **twice**, or a quantity sits in an exponent or a logarithm.
+- Clue words: parallel resistors, mirror, lens, $e^{-\alpha t}$.
+
+**When does it fail?** Only for **small** errors. For a $30\%$ error, calculate the largest and the smallest value directly.
+
+**Do not mix it up with.** In an exponent the **absolute** error counts. In a product the **relative** error counts.
+
+**Small example.** $y=\dfrac1{1+x}$ with $x=1.00\pm0.02$. Find $\Delta y$.
+
+$\left|\dfrac{dy}{dx}\right|=\dfrac1{(1+x)^2}=\dfrac14$. So $\Delta y=\dfrac{0.02}{4}=0.005$.
+
+**30-second question.** $Z=e^{2x}$ and $\Delta x=0.01$. What is $\dfrac{\Delta Z}{Z}$?
+
+<details><summary>Answer</summary>
+
+$2\times0.01=2\%$.
+
+</details>
+
+</details>
+
+📖 [Lesson 10: Harder: a letter that appears twice](./00-learn.md#l10) · ✏️ [A1](./02-solved-numericals.md#a1) [A2](./02-solved-numericals.md#a2) [A6](./02-solved-numericals.md#a6) [A7](./02-solved-numericals.md#a7) · 🎓 [JA5](./06-iit-jee.md#ja5) [JA9](./06-iit-jee.md#ja9)
 
 ---
 
