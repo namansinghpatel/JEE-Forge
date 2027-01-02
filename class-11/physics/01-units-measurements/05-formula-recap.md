@@ -1,6 +1,7 @@
 # Units & Measurements — Formula Sheet
 
 > One page for the night before a test. **Print it:** [formula-sheet.pdf](./assets/formula-sheet.pdf)
+> ⚡ **Flash sheet** (opens in the browser, on laptop and phone): [open](https://namansinghpatel.github.io/JEE-Forge/flash/p01-units-measurements.html)
 > Not sure where a formula comes from? Go to [Concepts](./01-concepts.md).
 
 ![Units and Measurements formula sheet](./assets/formula-sheet.png)

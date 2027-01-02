@@ -1,0 +1,53 @@
+/* JEE-Forge quest: notebook style, used by every chapter game */
+@font-face{font-family:"Patrick Hand";src:url(../fonts/patrick-hand.woff2)}
+@font-face{font-family:"Caveat Brush";src:url(../fonts/caveat-brush.woff2)}
+:root{--ink:#1c2454;--mute:#59608a;--line:#d5def0;--b:#1d5fb8;--s:#0c7d74;--g:#b3202a;--sun:#ffe58a;--ok:#e3f5e5;--okd:#23733a;--no:#fde6ea;--river:#a9d3f2}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;color-scheme:light;background:#fffdf5;color:var(--ink);font:18px/1.5 "Patrick Hand","Comic Sans MS",cursive;overflow-x:clip}
+h1,h2,h3{font-family:"Caveat Brush","Patrick Hand",cursive;font-weight:400;line-height:1.1;margin:0}
+p{margin:8px 0}sub{font-size:.72em}a{color:var(--b)}
+button,input,textarea{font:inherit;color:inherit}
+button{min-height:44px;padding:6px 18px;border:2px solid var(--ink);border-radius:12px;background:#fff;cursor:pointer}
+button:hover{background:#eef4fd}button:disabled{opacity:.45;cursor:default}
+button.go{background:var(--ink);color:#fff}button.go:hover{background:#31408a}
+:focus-visible{outline:3px solid #e08a00;outline-offset:2px}
+.w{max-width:1240px;margin:auto;padding-inline:16px}
+.b{color:var(--b)}.s{color:var(--s)}.g{color:var(--g)}
+.fr{display:inline-grid;vertical-align:middle;text-align:center;line-height:1.15;margin:0 3px}.fr>*+*{border-top:1.5px solid currentColor}
+header{display:flex;flex-wrap:wrap;gap:6px 24px;align-items:end;padding-block:18px 10px}
+header h1{font-size:clamp(32px,5vw,46px)}header p{margin:0;color:var(--mute);flex:1 1 260px}
+#xp{text-align:right;font-size:17px}#xp b{font:400 28px "Caveat Brush"}
+#map{display:grid;grid-template-columns:repeat(var(--n,6),minmax(0,1fr));gap:6px;padding-bottom:12px}
+#map button{border-radius:12px;padding:5px 4px;line-height:1.15;font-size:16px;border-color:#9fb0d8}
+#map button[aria-current=true]{background:var(--sun);border-color:#d2452c}
+#map button.done:not([aria-current=true]){background:var(--ok);border-color:var(--okd)}
+#map i{display:block;font-style:normal;color:#b06a00;letter-spacing:1px;min-height:19px}#map em{font-style:normal}
+@media(max-width:640px){#map em{display:none}}
+main{display:grid;gap:18px;padding-bottom:40px}
+@media(min-width:1000px){main{grid-template-columns:minmax(0,7fr) minmax(0,5fr);align-items:start}#sim{position:sticky;top:12px}}
+@media(max-width:999px){main[data-s="0"] #sim{order:2}}
+#sim{border:2px solid var(--ink);border-radius:18px;overflow:hidden;background:#fff}
+#sim svg{display:block;width:100%;height:auto}
+#sim text{font-family:"Patrick Hand",cursive;font-size:17px;fill:var(--ink)}
+@media(max-width:600px){#sim text{font-size:25px}}
+#ctl{padding:10px 16px 14px;display:grid;gap:8px}
+#read{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:8px;text-align:center;border-bottom:1.5px dashed var(--line);padding-bottom:8px}
+#read b{display:block;font:400 26px/1.1 "Caveat Brush"}
+label.sl{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:0 10px}
+input[type=range]{grid-column:1/-1;width:100%;height:34px;accent-color:var(--b);margin:0}
+#say{min-height:27px}
+#les{display:grid;gap:14px}#les h2{font-size:30px}
+.c{border:1.5px solid var(--line);border-radius:16px;background:#fff;padding:12px 16px}.c h3{font-size:23px;margin-bottom:4px}
+.op{display:grid;gap:8px;margin:10px 0}.op button{text-align:left;border-color:#9fb0d8}
+.op .y{background:var(--ok);border-color:var(--okd);opacity:1}.op .n{background:var(--no);border-color:var(--g);opacity:1}
+.fb{border-radius:10px;padding:6px 12px;margin:8px 0;background:#eef4fd}.fb.y{background:var(--ok)}.fb.n{background:var(--no)}
+.st{border-left:4px solid var(--line);padding-left:12px;margin:10px 0}
+.res{background:var(--sun);border-radius:12px;padding:8px 14px;margin:10px 0;font-size:20px}
+.row{display:flex;flex-wrap:wrap;gap:8px;align-items:center;margin:10px 0}
+.row input{width:120px;min-height:44px;padding:4px 12px;border:2px solid var(--ink);border-radius:12px;background:#fff}
+#pic{display:block;width:100%;max-width:400px;margin:6px auto;height:auto}#pic text{font:17px "Patrick Hand",cursive}
+textarea{width:100%;min-height:90px;border:2px solid #9fb0d8;border-radius:12px;padding:8px 12px;background:#fff}
+.big{font:400 34px/1 "Caveat Brush";color:#b06a00}
+.foot{padding-block:0 36px;display:flex;flex-wrap:wrap;gap:6px 24px;align-items:center}
+#free{border:0;background:none;text-decoration:underline;padding:6px 0;color:var(--mute)}
+@media (prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}}

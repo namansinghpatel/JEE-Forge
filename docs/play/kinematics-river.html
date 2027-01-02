@@ -1,0 +1,227 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8">
+<title>River training</title>
+<meta name="claude:search" content="An interactive physics lesson on river and boat problems for JEE kinematics. The student guesses, steers a boat in a simulator, builds the formula step by step and proves it with new numbers, through five levels and a boss question. Hand-written notebook look with a blue river. Also: relative velocity game, boat and stream, level up learning.">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<style>
+@font-face{font-family:"Patrick Hand";src:url(../fonts/patrick-hand.woff2)}@font-face{font-family:"Caveat Brush";src:url(../fonts/caveat-brush.woff2)}
+/* notebook style of the JEE-Forge cards: cream paper, navy ink, one wide river */
+:root{--paper:#fffdf5;--ink:#1c2454;--mute:#59608a;--line:#d5def0;--boat:#1d5fb8;--stream:#0c7d74;--ground:#b3202a;--sun:#ffe58a;--ok:#e3f5e5;--okd:#23733a;--no:#fde6ea;--river:#a9d3f2}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;color-scheme:light;background:var(--paper);color:var(--ink);font:18px/1.5 "Patrick Hand","Comic Sans MS",cursive;overflow-x:clip}
+h1,h2,h3{font-family:"Caveat Brush","Patrick Hand",cursive;font-weight:400;line-height:1.1;margin:0}
+p{margin:8px 0}sub{font-size:.72em}
+button,input,textarea{font:inherit;color:inherit}
+button{min-height:44px;padding:6px 18px;border:2px solid var(--ink);border-radius:12px;background:#fff;cursor:pointer}
+button:hover{background:#eef4fd}button:disabled{opacity:.45;cursor:default}
+button.go{background:var(--ink);color:#fff}button.go:hover{background:#31408a}
+:focus-visible{outline:3px solid #e08a00;outline-offset:2px}
+.w{max-width:1240px;margin:auto;padding-inline:16px}
+.b{color:var(--boat)}.s{color:var(--stream)}.g{color:var(--ground)}
+.fr{display:inline-grid;vertical-align:middle;text-align:center;line-height:1.15;margin:0 3px}.fr>*+*{border-top:1.5px solid currentColor}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+</style></head><body>
+<style>
+header{display:flex;flex-wrap:wrap;gap:6px 24px;align-items:end;padding-block:18px 10px}
+header h1{font-size:clamp(32px,5vw,46px)}header p{margin:0;color:var(--mute);flex:1 1 260px}
+#xp{text-align:right;font-size:17px}#xp b{font:400 28px "Caveat Brush"}
+#map{display:grid;grid-template-columns:repeat(6,minmax(0,1fr));gap:6px;padding-bottom:12px}
+#map button{border-radius:12px;padding:5px 4px;line-height:1.15;font-size:16px;border-color:#9fb0d8}
+#map button[aria-current=true]{background:var(--sun);border-color:#d2452c}
+#map button.done{background:var(--ok);border-color:var(--okd)}
+#map button.done[aria-current=true]{background:var(--sun)}
+#map i{display:block;font-style:normal;color:#c77800;letter-spacing:1px;min-height:19px}
+@media(max-width:640px){#map em{display:none}}#map em{font-style:normal}
+</style>
+<header class="w"><h1>River training</h1><p>One topic, from two arrows to a JEE boss question. Guess first, then try, then understand, then prove it.</p><div id="xp"></div></header>
+<nav class="w" id="map" aria-label="Levels"></nav>
+<style>
+main{display:grid;gap:18px;padding-bottom:40px}
+@media(min-width:1000px){main{grid-template-columns:minmax(0,7fr) minmax(0,5fr);align-items:start}#sim{position:sticky;top:12px}}
+@media(max-width:999px){main[data-s="0"] #sim{order:2}}
+#sim{border:2px solid var(--ink);border-radius:18px;overflow:hidden;background:#fff}
+#sim svg{display:block;width:100%;height:auto}
+#sim text{font-family:"Patrick Hand",cursive;font-size:17px;fill:var(--ink)}
+@media(max-width:600px){#sim text{font-size:25px}}
+#ctl{padding:10px 16px 14px;display:grid;gap:8px}
+#read{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:8px;text-align:center;border-bottom:1.5px dashed var(--line);padding-bottom:8px}
+#read b{display:block;font:400 26px/1.1 "Caveat Brush"}
+#ctl label{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:0 10px}
+input[type=range]{grid-column:1/-1;width:100%;height:34px;accent-color:var(--boat);margin:0}
+#key{display:flex;flex-wrap:wrap;gap:2px 18px;font-size:16px}
+#say{min-height:27px}
+</style>
+<main class="w">
+<section id="sim" aria-label="River simulator"><svg id="riv" viewBox="0 0 720 366" role="img" aria-label="A boat crosses a river that flows to the right"></svg>
+<div id="ctl"><div id="read"></div><div id="sl"></div><div><button class="go" id="run">Launch the boat</button></div><div id="say" role="status"></div>
+<div id="key"><span class="b">blue: boat through water</span><span class="s">green: stream</span><span class="g">red: boat over ground</span></div></div></section>
+<style>
+#les{display:grid;gap:14px}
+#les h2{font-size:30px}
+.c{border:1.5px solid var(--line);border-radius:16px;background:#fff;padding:12px 16px}
+.c h3{font-size:23px;margin-bottom:4px}
+.op{display:grid;gap:8px;margin:10px 0}.op button{text-align:left;border-color:#9fb0d8}
+.op .y{background:var(--ok);border-color:var(--okd);opacity:1}.op .n{background:var(--no);border-color:var(--ground);opacity:1}
+.fb{border-radius:10px;padding:6px 12px;margin:8px 0;background:#eef4fd}.fb.y{background:var(--ok)}.fb.n{background:var(--no)}
+.st{border-left:4px solid var(--line);padding-left:12px;margin:10px 0}
+.res{background:var(--sun);border-radius:12px;padding:8px 14px;margin:10px 0;font-size:20px}
+.row{display:flex;flex-wrap:wrap;gap:8px;align-items:center;margin:10px 0}
+.row input{width:130px;min-height:44px;padding:4px 12px;border:2px solid var(--ink);border-radius:12px;background:#fff}
+#vec{display:block;width:100%;max-width:400px;margin:6px auto;height:auto}#vec text{font:17px "Patrick Hand"}
+textarea{width:100%;min-height:90px;border:2px solid #9fb0d8;border-radius:12px;padding:8px 12px;background:#fff}
+.big{font:400 34px/1 "Caveat Brush";color:#c77800}
+#free{border:0;background:none;text-decoration:underline;padding:6px 0;color:var(--mute)}
+</style>
+<section id="les"></section>
+</main>
+<div class="w" style="padding-bottom:36px"><button id="free">Revision mode: open all levels</button> &nbsp; <a href="kinematics.html">Rescue run: the whole chapter</a> &nbsp; <a href="../index.html">All games and flash sheets</a></div>
+<script>
+{
+const $=q=>document.querySelector(q),fr=(a,b)=>`<span class="fr"><span>${a}</span><span>${b}</span></span>`,
+ vb='<span class="b">v<sub>b</sub></span>',vr='<span class="s">v<sub>r</sub></span>',th='θ',pick=a=>a[Math.random()*a.length|0],rad=x=>x*Math.PI/180,
+ still=matchMedia('(prefers-reduced-motion:reduce)').matches,n1=x=>(Math.abs(x)<.05?0:x).toFixed(1).replace('.0','');
+/* ---------- the lesson: one topic, basic to advanced ---------- */
+const L=[
+{n:'Two arrows',v:{d:120,vb:4,vr:3,th:0,x0:180},sl:['flag'],
+ guess:{q:'The boat points straight across. The stream flows to the right. Where will it land?',o:['Exactly opposite','Downstream, to the right','It depends on how wide the boat is'],c:1,r:'The water carries the boat while it crosses.'},
+ go:'River 120 m wide, boat 4 m/s, stream 3 m/s. Plant your flag where the boat will land, then launch.',
+ ok:s=>Math.abs(s.flag-s.D)<=5,hit:'Right on the flag. Now see why it is 90 m.',miss:s=>`It landed at ${n1(s.D)} m. Your flag stood at ${s.flag} m. Move it and launch again.`,
+ steps:[{p:'Water carries everything that floats. So the boat has two velocities at the same moment.',q:'Which velocity does a person on the bank see?',o:['Only the engine arrow (blue)','Both arrows added (red)','The longer of the two'],c:1,r:'Boat over ground = boat through water + stream. Put the arrows tip to tail.'},
+ {p:'Blue points across: 4 m/s. Green points along the bank: 3 m/s. They are at right angles, so each does its own work.',q:'How long does the boat need for 120 m across?',o:['24 s','30 s','40 s'],c:1,r:'Only the 4 m/s goes across: 120 ÷ 4 = 30 s. (24 s comes from using 5 m/s, which points along the slanted path.)'},
+ {p:'In these 30 s the stream carries it 3 × 30 = <b>90 m</b> along the bank. This is the <b>drift</b>.'},
+ {p:'Speed over ground: √(4² + 3²) = 5 m/s. Test: slanted path √(120² + 90²) = 150 m, and 5 × 30 = 150 m. It fits.'}],
+ res:`time = ${fr('width','speed across')} &nbsp; drift = (speed along) × time`,
+ ck:[()=>{const [b,r]=pick([[4,3],[8,6],[12,5],[6,2]]),k=pick([10,15,20,25]);return{q:`A river is ${b*k} m wide and flows at ${r} m/s. A boat with ${b} m/s in still water points straight across. Find the drift.`,a:r*k,u:'m',h:'First the time. Which speed goes across?',s:`time = ${b*k} ÷ ${b} = ${k} s. Drift = ${r} × ${k} = ${r*k} m.`,t:[[k,'That is the time in seconds. The drift is one step further.'],[b*k,'That is the width of the river.'],[b*k*r/Math.hypot(b,r),'You divided by the speed over ground. Only the part across brings it to the other side.']]}}]},
+{n:'The stream cannot slow you',v:{d:120,vb:4,vr:2,th:0,x0:120},sl:['vr'],
+ guess:{q:'The stream becomes three times as strong: from 2 to 6 m/s. The boat still points straight across. The crossing time becomes…',o:['longer','shorter','the same'],c:2,r:'Many students say "longer". Test it in the river.'},
+ go:'Launch the boat with two different streams and compare the times.',
+ ok:s=>new Set(s.log.map(x=>x.vr)).size>1,hit:'Different drift, same time. Now see why.',miss:s=>`Stream ${s.vr} m/s: ${n1(s.T)} s. Now change the stream and launch again.`,
+ steps:[{p:'You walk from the left window to the right window of a train.',q:'Does it take longer if the train goes faster?',o:['Yes','No'],c:1,r:'The train moves you along the track. It does nothing across the track. The river is the train.'},
+ {p:'The stream arrow is parallel to the bank.',q:'How much of it points across?',o:['All of it','Half of it','Nothing'],c:2,r:'cos 90° = 0. So the stream never appears in the crossing time.'},
+ {p:`Only the boat can make the crossing quick. It is quickest when its whole arrow points across. Any tilt leaves less for the crossing.`}],
+ res:`quickest crossing: t = ${fr('d',vb)} &nbsp; its drift: ${vr} × ${fr('d',vb)}`,
+ ck:[()=>{const b=pick([3,4,5,6]),k=pick([12,20,25,30]),r=pick([2,3,4]);return{q:`A river is ${b*k} m wide, boat ${b} m/s in still water, stream ${r} m/s. After rain the stream flows at ${2*r} m/s. What is the shortest crossing time now?`,a:k,u:'s',h:'Which of the numbers does the stream change: the time, or the drift?',s:`The stream is parallel to the bank. t = ${b*k} ÷ ${b} = ${k} s, as before.`,t:[[2*k,'The stream doubled, the time did not.'],[2*r*k,'That is the new drift in metres.'],[b*k/(b+2*r),'These two arrows are at right angles. They do not simply add.']]}}]},
+{n:'Land exactly opposite',v:{d:120,vb:5,vr:3,th:0,x0:200},sl:['th'],
+ guess:{q:'You want to reach the point exactly opposite. Where must the boat point?',o:['Straight at it','A little upstream','A little downstream'],c:1,r:'Part of the engine must fight the stream.'},
+ go:'Boat 5 m/s, stream 3 m/s. Turn the boat until it lands at 0 m.',
+ ok:s=>Math.abs(s.D)<3,hit:'Exactly opposite. Look at the angle. Now find it without trying.',miss:s=>`${n1(Math.abs(s.D))} m ${s.D>0?'downstream':'upstream'}. Turn ${s.D>0?'more upstream':'back a little'}.`,
+ steps:[{p:'Look from the bank. The red arrow must point straight across.',q:'What must be zero?',o:['The stream','The velocity along the bank, over ground','The crossing time'],c:1,r:'Then nothing carries it sideways.'},
+ {p:`Turn the boat by the angle ${th} upstream, measured from <b>straight across</b>.`,q:'Which part of the blue arrow points upstream?',o:[`${vb} cos ${th}`,`${vb} sin ${th}`],c:1,r:`At ${th} = 0 this part must be zero, and sin 0 = 0. So it is the sine.`},
+ {p:`This part must cancel the stream: ${vb} sin ${th} = ${vr}. So sin ${th} = ${fr(3,5)} and ${th} = <b>37°</b>.`},
+ {p:`What is left for the crossing? By Pythagoras √(5² − 3²) = 4 m/s. Time 120 ÷ 4 = 30 s. The quickest crossing would take 120 ÷ 5 = 24 s. "Opposite" costs 6 s more.`}],
+ res:`sin ${th} = ${fr(vr,vb)} &nbsp; t = ${fr('d',`√(${vb}² − ${vr}²)`)} &nbsp; only if ${vb} &gt; ${vr}`,
+ ck:[()=>{const [b,r,c]=pick([[5,3,4],[5,4,3],[10,6,8],[13,5,12]]),k=pick([10,15,20]);return{q:`River ${c*k} m wide, boat ${b} m/s in still water, stream ${r} m/s. How long does the boat need to land exactly opposite?`,a:k,u:'s',h:'The blue arrow is the longest side of the triangle. Which side goes across?',s:`Speed across = √(${b}² − ${r}²) = ${c} m/s. t = ${c*k} ÷ ${c} = ${k} s.`,t:[[c*k/b,'That is the quickest crossing. It does not land opposite.'],[c*k/Math.hypot(b,r),'Here the boat arrow is the longest side: subtract the squares, do not add them.']]}},
+ ()=>{const r=pick([2,3,4]);return{q:`Exam wording. A swimmer (${2*r} km/h in still water) wants to land exactly opposite. The stream flows at ${r} km/h. What angle must he make <b>with the direction of the stream</b>?`,a:120,u:'°',h:'You know θ from straight across. The question measures from the stream. Draw both.',s:`sin θ = ${r}/${2*r} = ½, so θ = 30° upstream of straight across. From the stream: 90° + 30° = 120°.`,t:[[30,'Right triangle, other reference. 30° is measured from straight across.'],[60,'60° from the stream would point downstream. He must point upstream.'],[150,'150° would be 60° upstream of straight across. Look at sin θ = ½ again.']]}}]},
+{n:'Any angle',v:{d:120,vb:5,vr:3,th:0,x0:280},sl:['th'],
+ guess:{q:'Same boat (5 m/s), same stream (3 m/s). Can it land <b>upstream</b> of the opposite point?',o:['No, the stream always wins','Yes, if it turns enough'],c:1,r:'The boat is faster than the stream, so it can do more than cancel it.'},
+ go:'Land 40 m upstream (at −40 m).',
+ ok:s=>Math.abs(s.D+40)<3,hit:'Now one pair of formulas that covers levels 1 to 4.',miss:s=>`It landed at ${n1(s.D)} m in ${n1(s.T)} s. You need −40 m.`,
+ steps:[{p:'Do not learn four cases. Split the blue arrow once, and everything follows.',q:'Which part goes across?',o:[`${vb} cos ${th}`,`${vb} sin ${th}`,`${vb} + ${vr}`],c:0,r:`At ${th} = 0 the whole arrow goes across, and cos 0 = 1.`},
+ {p:`Along the bank, downstream counted as plus: ${vr} − ${vb} sin ${th}.`,q:`What is the sign of this when ${vb} sin ${th} is larger than ${vr}?`,o:['Plus','Minus'],c:1,r:'Minus means: it lands upstream.'},
+ {p:`Time = width ÷ part across. Drift = part along × time.`},
+ {p:`Test with your shot, ${th} = 53°: across 5 × 0.6 = 3, along 3 − 5 × 0.8 = −1. Time 120 ÷ 3 = 40 s, drift −1 × 40 = <b>−40 m</b>. It fits.`},
+ {p:`Test the old levels: ${th} = 0 gives level 1. Drift = 0 gives level 3. One formula, all cases.`}],
+ res:`t = ${fr('d',`${vb} cos ${th}`)} &nbsp; drift = (${vr} − ${vb} sin ${th}) × t`,
+ ck:[()=>{const r=pick([7,8,9]),k=pick([1,2,3]);return{q:`River ${80*k} m wide, stream ${r} m/s, boat 10 m/s in still water. It points 37° upstream of straight across (sin 37° = 0.6, cos 37° = 0.8). Find the drift.`,a:(r-6)*10*k,u:'m',h:'Two parts of the 10 m/s: one across, one against the stream.',s:`Across 10 × 0.8 = 8 m/s, t = ${80*k} ÷ 8 = ${10*k} s. Along ${r} − 6 = ${r-6} m/s. Drift ${(r-6)*10*k} m.`,t:[[r*10*k,'You used the full stream. The boat fights it with 10 sin 37°.'],[10*k,'If this is the time: one more step to the drift.'],[(r-8)*10*k,'Sine and cosine are swapped. At 0° the whole arrow goes across.'],[(r+6)*10*k,'It points upstream, so this part is against the stream: minus.']]}}]},
+{n:'Stream stronger than boat',v:{d:60,vb:3,vr:5,th:0,x0:70},sl:['th'],
+ guess:{q:'Now the stream (5 m/s) is faster than the boat (3 m/s). Landing opposite is impossible. For the <b>least</b> drift, the boat should point…',o:['straight across: quickest, so least time to drift','as far upstream as possible','somewhere between'],c:2,r:'Two effects fight: more upstream means slower sideways, but also a longer time.'},
+ go:'River 60 m wide. Find the angle with the least drift. Get it down to 80 m.',
+ ok:s=>s.D<80.3,hit:'This is the least. Nearby angles are almost as good, so trying cannot give the exact angle. Thinking can.',miss:s=>`Drift ${n1(s.D)} m. Your best so far: ${n1(Math.min(...s.log.map(x=>x.D)))} m.`,
+ steps:[{p:`Level 3 asked for sin ${th} = ${fr(vr,vb)} = ${fr(5,3)}.`,q:'Why does this fail here?',o:['The river is too narrow','A sine cannot be larger than 1','The boat is too heavy'],c:1,r:'So zero drift is impossible. The best we can do is the smallest drift.'},
+ {p:'Draw green first. From its tip draw blue. Blue can point anywhere, so its tip moves on a <b>circle</b>. Red goes from the start to this tip. Move the slider below the picture.',q:'Which red line gives the least drift?',o:['The longest','The shortest','The steepest'],c:2,r:'Red shows the path. The steeper the path, the less it goes along the bank.'},
+ {p:`The steepest line that still reaches the circle only touches it: a <b>tangent</b>. A tangent is at a right angle to the radius. So <span class="g">red</span> ⟂ <span class="b">blue</span>, and green is the longest side: sin ${th} = ${fr(vb,vr)} = ${fr(3,5)}, ${th} = 37°.`},
+ {p:`Check with calculus. Drift = ${fr('d',vb)} · ${fr(`${vr} − ${vb} sin ${th}`,`cos ${th}`)}. Derivative zero gives ${vr} sin ${th} = ${vb}. The same result by a second way.`},
+ {p:`Value: across 3 × 0.8 = 2.4 m/s, t = 25 s. Along 5 − 1.8 = 3.2 m/s. Drift <b>80 m</b>. Straight across it would be 100 m.`}],
+ res:`least drift if ${vb} &lt; ${vr}: sin ${th} = ${fr(vb,vr)} &nbsp; drift = d · ${fr(`√(${vr}² − ${vb}²)`,vb)}<br>Memory: the smaller speed always stands on top.`,
+ ck:[()=>{const [b,r,c]=pick([[3,5,4],[4,5,3],[5,13,12],[6,10,8]]),k=pick([10,20,30]);return{q:`River ${b*k} m wide, stream ${r} m/s, swimmer ${b} m/s. Find the least possible drift.`,a:c*k,u:'m',h:'Right angle between red and blue. Green is the longest side. The path is as steep as red.',s:`Red = √(${r}² − ${b}²) = ${c} m/s. Drift ÷ width = ${c} ÷ ${b}. Drift = ${b*k} × ${c}/${b} = ${c*k} m.`,t:[[r*k,'That is the drift when he swims straight across. A tilt makes it smaller.'],[0,'Zero needs a swimmer faster than the stream.'],[b*k*b/c,'The ratio is upside down. Steep path: drift ÷ width = red ÷ blue.']]}}]},
+{n:'Boss',boss:1,v:{d:200,vb:20,vr:12,th:0,x0:200},sl:[]}];
+const rank=['Paddler','Rower','Steersman','Navigator','Captain','First mate','River master'];
+/* ---------- state ---------- */
+let st={at:0,stars:[0,0,0,0,0,0],xp:0,got:{},free:false,note:''},S,stage,step,ci,miss,q,boss,K='river-quest-1';
+const save=()=>{try{localStorage.setItem(K,JSON.stringify(st))}catch{}},earn=(k,n)=>{if(!st.got[k]){st.got[k]=n;st.xp+=n}save();top_()},
+ open_=i=>st.free||i===0||st.stars[i-1]>0;
+function top_(){const k=st.stars.filter(Boolean).length;
+ $('#xp').innerHTML=`<b>${st.xp}</b> points<br>${rank[k]}`;
+ $('#map').innerHTML=L.map((l,i)=>`<button data-l="${i}" class="${st.stars[i]?'done':''}" aria-current="${i===st.at}" ${open_(i)?'':'disabled'} aria-label="Level ${i+1}, ${l.n}, ${st.stars[i]} stars">${i<5?i+1:'Boss'}${i<5?` <em>${l.n}</em>`:''}<i>${'★'.repeat(st.stars[i])}</i></button>`).join('')}
+/* ---------- river ---------- */
+const Y0=306,H=240;let raf=0,off=0,last=0;
+const calc=()=>{const a=rad(S.th);S.T=S.d/(S.vb*Math.cos(a));S.al=S.vr-S.vb*Math.sin(a);S.D=S.al*S.T;S.go=Math.hypot(S.al,S.vb*Math.cos(a))};
+const ar=(x,y,X,Y,c,w=5)=>{const l=Math.hypot(X-x,Y-y);if(l<5)return'';const a=Math.atan2(Y-y,X-x),h=Math.min(14,l*.5),bx=X-h*Math.cos(a),by=Y-h*Math.sin(a),p=t=>`${X-h*1.1*Math.cos(a+t)},${Y-h*1.1*Math.sin(a+t)}`;
+ return`<line x1="${x}" y1="${y}" x2="${bx}" y2="${by}" stroke="${c}" stroke-width="${w}" stroke-linecap="round"/><polygon points="${X},${Y} ${p(.5)} ${p(-.5)}" fill="${c}"/>`};
+function river(t=0,moving=false){const k=H/S.d,f=S.T?t/S.T:0,x=S.x0+S.D*f*k,y=Y0-H*f,a=rad(S.th),m=64/Math.max(S.vb,S.vr),
+ bx=-S.vb*Math.sin(a)*m,by=-S.vb*Math.cos(a)*m,u=S.d>=100?(S.d>150?50:30):20;let h=`<rect width="720" height="366" fill="#cfe3a6"/><rect y="66" width="720" height="240" fill="var(--river)"/><rect y="62" width="720" height="6" fill="#8a7a4d"/><rect y="304" width="720" height="6" fill="#8a7a4d"/>`;
+ for(let i=0;i<5;i++)for(let j=0;j<7;j++){const X=((j*120+i*47+off*(m*.5))%840+840)%840-60;h+=`<path d="M${X} ${92+i*46}q9 -7 18 0t18 0" fill="none" stroke="#fff" stroke-width="3" opacity=".75"/>`}
+ for(const [X,r] of [[30,20],[665,24],[700,16]])h+=`<circle cx="${X}" cy="342" r="${r}" fill="#6f9a45"/><circle cx="${X-5}" cy="336" r="${r*.6}" fill="#8db85a"/>`;
+ for(let g=-6;g<14;g++){const X=S.x0+g*u*k;if(X<22||X>700)continue;h+=`<line x1="${X}" x2="${X}" y1="52" y2="64" stroke="#1c2454" stroke-width="2"/>`;if(g%2===0)h+=`<text x="${X}" y="44" text-anchor="middle">${g?String(g*u).replace('-','−'):'0 m'}</text>`}
+ h+=`<line x1="${S.x0}" x2="${S.x0}" y1="68" y2="304" stroke="#1c2454" stroke-width="2" stroke-dasharray="3 9" opacity=".6"/>`;
+ for(const r of S.log.slice(-4))h+=`<line x1="${S.x0}" y1="306" x2="${S.x0+r.D*k}" y2="66" stroke="var(--ground)" stroke-width="2.5" stroke-dasharray="7 7" opacity=".45"/><circle cx="${S.x0+r.D*k}" cy="66" r="6" fill="var(--ground)"/>`;
+ if(S.sl.includes('flag')){const X=S.x0+S.flag*k;h+=`<line x1="${X}" x2="${X}" y1="66" y2="14" stroke="#1c2454" stroke-width="4"/><path d="M${X+1} 14l30 9l-30 10z" fill="#d2452c"/>`}
+ if(L[st.at].boss&&boss.hp>0)h+=`<g transform="translate(470 190)"><ellipse cx="0" cy="28" rx="128" ry="14" fill="#5d9fcf"/><path d="M-120 22Q-150 4 -186 12Q-150 -8 -108 2Q-60 -26 6 -18L26 -34Q40 -40 50 -24L128 -10Q142 -2 132 8L40 22Q-40 34 -120 22z" fill="#4d7f3c"/><path d="M42 8L134 2Q140 8 130 10L40 22z" fill="#e8e0b0"/><path d="M56 7l6 9l7 -10l7 9l7 -10l7 8l7 -9l7 8l7 -8" fill="#fff"/><circle cx="38" cy="-26" r="8" fill="#ffe58a"/><circle cx="41" cy="-26" r="3.5" fill="#1c2454"/>${[-90,-62,-34,-6].map(X=>`<path d="M${X} -12l11 -15l11 13z" fill="#36602a"/>`).join('')}${[0,1,2].map(i=>`<rect x="${-60+i*40}" y="-74" width="34" height="14" rx="7" stroke="#1c2454" stroke-width="2" fill="${i<boss.hp?'#d2452c':'#fff'}"/>`).join('')}</g>`;
+ if(f>0)h+=`<line x1="${S.x0}" y1="306" x2="${x}" y2="${y}" stroke="var(--ground)" stroke-width="4"/>`;
+ h+=`<g transform="translate(${x} ${y}) rotate(${-S.th})"><path d="M0 -24Q15 -6 11 20L-11 20Q-15 -6 0 -24z" fill="#8f4a1e"/><path d="M0 -15Q8 -4 6 14L-6 14Q-8 -4 0 -15z" fill="#e6b06d"/><circle cy="3" r="6" fill="#1d5fb8"/></g>`;
+ if(L[st.at].boss?boss.hp<1:stage>0){if(f<.97)h+=ar(x,y,x+bx,y+by,'var(--boat)')+ar(x+bx,y+by,x+bx+S.vr*m,y+by,'var(--stream)')+ar(x,y,x+bx+S.vr*m,y+by,'var(--ground)')}
+ $('#riv').innerHTML=h;
+ const B=L[st.at].boss&&boss.hp>0;
+ $('#read').innerHTML=[['time',B?'?':n1(moving||t?t:0)+(S.u||' s')],['drift',B?'?':n1(S.D*f).replace('-','−')+' m'],['over ground',B?'?':n1(S.go)+(S.u?' m/min':' m/s')]].map(x=>`<span>${x[0]}<b>${x[1]}</b></span>`).join('')}
+function launch(){cancelAnimationFrame(raf);calc();$('#run').disabled=true;const T=still?0:Math.min(4,Math.max(2.4,S.T/9))*1e3;let t0=0;
+ const f=n=>{t0||=n;const p=T?Math.min(1,(n-t0)/T):1;off=S.vr*S.T*p*.6;river(S.T*p,true);if(p<1)raf=requestAnimationFrame(f);else{S.log.push({D:S.D,T:S.T,vr:S.vr,th:S.th});$('#run').disabled=false;land()}};raf=requestAnimationFrame(f)}
+function land(){const l=L[st.at];if(l.boss){$('#say').textContent=`The boat crosses in ${n1(S.T)} min. The river is yours.`;return}
+ const ok=l.ok(S);$('#say').innerHTML=ok?l.hit:l.miss(S);if(ok&&stage===1){earn(st.at+'t',20);stage=2;lesson(true)}}
+function sliders(){const d={flag:['Your flag',0,180,5,' m'],vr:['Stream',0,6,1,' m/s'],th:['Turn upstream (from straight across)',-20,70,1,'°']};
+ $('#sl').innerHTML=S.sl.map(k=>`<label for="s-${k}"><span>${d[k][0]}</span><b id="o-${k}">${S[k]}${d[k][4]}</b><input type="range" id="s-${k}" min="${d[k][1]}" max="${d[k][2]}" step="${d[k][3]}" value="${S[k]}"></label>`).join('');
+ S.sl.forEach(k=>$('#s-'+k).oninput=e=>set(k,+e.target.value,d[k][4]))}
+function set(k,v,u='°'){cancelAnimationFrame(raf);$('#run').disabled=stage<1;S[k]=v;$('#o-'+k).textContent=v+u;const a=$('#s-'+k),b=$('#vth');if(a)a.value=v;if(b&&k==='th')b.value=v;calc();river();vec()}
+/* arrows as a triangle, moves with the slider */
+function vec(){const e=$('#vec');if(!e)return;const m=170/Math.max(S.vb*1.05,S.vr),a=rad(S.th),ox=st.at>3?40:70,oy=210,sx=ox+S.vr*m,px=sx-S.vb*Math.sin(a)*m,py=oy-S.vb*Math.cos(a)*m;
+ e.innerHTML=`${S.vb<S.vr?`<circle cx="${sx}" cy="${oy}" r="${S.vb*m}" fill="#eef4fd" stroke="#1d5fb8" stroke-width="2" stroke-dasharray="6 6"/><rect y="${oy+1}" width="400" height="60" fill="#fff"/>`:''}<line x1="${ox}" x2="${ox}" y1="${oy}" y2="14" stroke="#59608a" stroke-width="1.5" stroke-dasharray="4 6"/><text x="${ox-6}" y="12" text-anchor="middle" fill="#59608a" font-size="15">across</text>${ar(ox,oy,sx,oy,'var(--stream)')}${ar(sx,oy,px,py,'var(--boat)')}${ar(ox,oy,px,py,'var(--ground)')}<text x="${(ox+sx)/2}" y="${oy+22}" text-anchor="middle" fill="#0c7d74">stream ${S.vr}</text><text x="${(sx+px)/2+10}" y="${(oy+py)/2}" fill="#1d5fb8">boat ${S.vb}</text><text x="${Math.max(4,(ox+px)/2-8)}" y="${(oy+py)/2-10}" text-anchor="end" fill="#b3202a">${n1(S.go)}</text>`}
+/* ---------- lesson panel ---------- */
+const opts=(o,id)=>`<div class="op" id="${id}">${o.map((x,i)=>`<button data-i="${i}">${x}</button>`).join('')}</div>`;
+function choose(id,c,right,wrong,once){$('#'+id).onclick=e=>{const b=e.target.closest('button');if(!b||b.disabled)return;const ok=+b.dataset.i===c;b.className=ok?'y':'n';b.disabled=true;
+ if(ok||once){[...$('#'+id).children].forEach((x,i)=>{x.disabled=true;if(i===c)x.className='y'});right(ok)}else wrong()}}
+function lesson(scroll){const l=L[st.at];$('main').dataset.s=stage;if(l.boss)return bossv();let h=`<h2>Level ${st.at+1}: ${l.n}</h2>`;
+ h+=`<div class="c"><h3>Guess</h3><p>${l.guess.q}</p>${opts(l.guess.o,'gs')}<div id="gf"></div></div>`;
+ if(stage>0)h+=`<div class="c" id="c1"><h3>Try</h3><p>${l.go}</p><p class="${stage>1?'fb y':''}">${stage>1?l.hit:'Use the river. Launch as often as you like.'}</p></div>`;
+ if(stage>1)h+=`<div class="c" id="c2"><h3>Understand</h3>${st.at===1?'':`<svg id="vec" viewBox="0 0 400 240" role="img" aria-label="Velocity triangle: stream, boat, boat over ground"></svg>${l.sl[0]==='th'?`<label for="vth">Turn the boat: the picture moves</label><input type="range" id="vth" min="-20" max="70" value="${S.th}">`:''}`}<div id="stp"></div></div>`;
+ if(stage>2)h+=`<div class="c" id="c3"></div>`;
+ $('#les').innerHTML=h;
+ if(stage>0){[...$('#gs').children].forEach((x,i)=>{x.disabled=true;if(i===l.guess.c)x.className='y'});$('#gf').innerHTML=`<div class="fb">${l.guess.r}</div>`}
+ else choose('gs',l.guess.c,ok=>{earn(st.at+'g',10);stage=1;$('#run').disabled=false;lesson();$('#gf').innerHTML=`<div class="fb ${ok?'y':''}">${ok?'Good instinct.':'A brave guess counts too: +10.'} ${l.guess.r}</div>`;$('#say').innerHTML='<b>Your turn.</b> '+l.go;river();if(innerWidth<1000)$('#sim').scrollIntoView({behavior:still?'auto':'smooth'})},0,true);
+ if(stage>1){vec();if($('#vth'))$('#vth').oninput=e=>set('th',+e.target.value);steps()}
+ if(stage>2)check();
+ if(scroll)$('#c'+stage)?.scrollIntoView({behavior:still?'auto':'smooth',block:'start'})}
+function steps(){const l=L[st.at],e=$('#stp');e.innerHTML=l.steps.slice(0,step+1).map((s,i)=>`<div class="st"><b>Step ${i+1}.</b> ${s.p}${s.q?`<p>${s.q}</p>${i<step?`<div class="fb y">${s.o[s.c]}. ${s.r}</div>`:opts(s.o,'sq')+'<div id="sf"></div>'}`:''}</div>`).join('')+(step>=l.steps.length?`<div class="res">${l.res}</div>`:l.steps[step].q?'':`<button class="go" id="nx">${step===l.steps.length-1?'I got it':'Next step'}</button>`);
+ const s=l.steps[step],nx=()=>{step++;if(step>=l.steps.length){if(stage<3){earn(st.at+'s',20);stage=3;ci=0;miss=0;q=null;return lesson(true)}}steps()};
+ if(s?.q)choose('sq',s.c,nx,()=>$('#sf').innerHTML='<div class="fb n">Not this one. Look at the picture and try again.</div>');else if(s)$('#nx').onclick=nx}
+function ask(box,c,win,tries){box.innerHTML+=`<p>${c.q}</p><form class="row" id="fa"><input id="ans" type="text" inputmode="decimal" autocomplete="off" aria-label="Your answer in ${c.u}"> ${c.u} <button class="go">Check</button><button type="button" id="hi">Hint</button></form><div id="af" role="status"></div>`;
+ let n=0;const F=$('#af');$('#hi').onclick=()=>{tries();F.innerHTML=`<div class="fb">${c.h}</div>`};
+ $('#fa').onsubmit=e=>{e.preventDefault();const v=parseFloat($('#ans').value.replace(',','.').replace('−','-'));if(isNaN(v)){F.innerHTML='<div class="fb">Type a number.</div>';return}
+  const near=(a,b)=>Math.abs(a-b)<=Math.max(.02*Math.abs(b),.05);
+  if(near(v,c.a)){$('#fa').remove();F.innerHTML=`<div class="fb y"><b>${c.a} ${c.u}. Right.</b> ${c.s}</div>`;win()}
+  else{n++;tries();const t=c.t.find(t=>near(v,t[0])&&!near(t[0],c.a));F.innerHTML=`<div class="fb n">${t?t[1]:'Not yet. '+c.h}</div>${n>1?'<button id="sh">Show the solution and give me new numbers</button>':''}`;
+   if(n>1)$('#sh').onclick=()=>{F.innerHTML=`<div class="fb">${c.s}</div><button class="go" id="nw">Try with new numbers</button>`;$('#fa').remove();$('#nw').onclick=()=>{q=null;c.again()}}}}}
+function check(){const l=L[st.at],e=$('#c3');q=q||l.ck[ci]();q.again=check;e.innerHTML=`<h3>Prove it${l.ck.length>1?` (${ci+1} of ${l.ck.length})`:''}</h3>`;
+ ask(e,q,()=>{ci++;q=null;if(ci<l.ck.length){$('#af').innerHTML+='<button class="go" id="nq">Next question</button>';$('#nq').onclick=check}else{const s=miss?miss>2?1:2:3;win(s);$('#af').innerHTML+=`<p><span class="big">${'★'.repeat(s)}</span> ${s===3?'No hint, no miss.':'Come back tomorrow and win three stars with new numbers.'}</p><button class="go" id="nl">${st.at===4?'Face the boss':'Next level'}</button> <button id="re">Again, new numbers</button>`;$('#nl').onclick=()=>level(st.at+1,true);$('#re').onclick=()=>{ci=0;miss=0;q=null;check()}}},()=>miss++)}
+function win(s){st.stars[st.at]=Math.max(st.stars[st.at],s);earn(st.at+'c'+s,20*s);save();top_()}
+function newboss(){const t=pick([8,10,12,20]),m=pick([2,4,6]),u=3*m,v=5*m,d=v*t;boss={hp:3,t,t2:1.25*t,u,v,d,x:u*t,c:[
+ {q:'<b>Hit 1.</b> How fast is the stream?',a:u,u:'m/min',h:'Use the first crossing. Who made the drift, and for how long?',s:`Only the stream makes this drift: ${u*t} ÷ ${t} = ${u} m/min.`,t:[[u*t/(1.25*t),'That is the time of the second crossing. In that one there was no drift.']]},
+ {q:'<b>Hit 2.</b> How fast is the boat in still water?',a:v,u:'m/min',h:'Same width in both crossings. So the two times tell you cos θ. And sin θ you know from level 3.',s:`d = v<sub>b</sub> t₁ = v<sub>b</sub> cos θ · t₂, so cos θ = ${t}/${1.25*t} = 0.8 and sin θ = 0.6. sin θ = v<sub>r</sub>/v<sub>b</sub>: v<sub>b</sub> = ${u} ÷ 0.6 = ${v} m/min.`,t:[[u/.8,'0.8 is cos θ. The stream belongs to sin θ.'],[u*.8,'Is the boat faster or slower than the stream? It did land opposite.'],[u*1.25,'0.8 is cos θ. The stream belongs to sin θ.']]},
+ {q:'<b>Hit 3.</b> How wide is the river?',a:d,u:'m',h:'Take the easy crossing.',s:`First crossing: ${v} × ${t} = ${d} m. Second: ${v} × 0.8 × ${1.25*t} = ${d} m. Both agree.`,t:[[v*1.25*t,'In the second crossing not the whole speed goes across.'],[u*t,'That is the drift.']]}]};
+ Object.assign(S,{d,vb:v,vr:u,th:0,x0:170,u:' min'});ci=0;miss=0;calc();river()}
+function bossv(){const e=$('#les'),b=boss;e.innerHTML=`<h2>Boss: two crossings</h2><div class="c"><p>A boat crosses the same river twice.</p><p>First it points straight across: it needs <b>${b.t} min</b> and lands <b>${b.x} m</b> downstream.</p><p>Then it steers so that it lands exactly opposite: now it needs <b>${b.t2} min</b>.</p><p>Nothing else is given. Three hits to win. Draw both triangles on paper first.</p></div><div class="c" id="bq"></div>`;hit()}
+function hit(){const e=$('#bq'),c=boss.c[ci];c.again=()=>{newboss();bossv()};e.innerHTML='';ask(e,c,()=>{ci++;boss.hp--;river();if(ci<3){$('#af').innerHTML+='<button class="go" id="nq">Next hit</button>';$('#nq').onclick=hit}else end()},()=>miss++)}
+function end(){const s=miss?miss>2?1:2:3;win(s);$('main').dataset.s=1;$('#run').disabled=false;$('#say').textContent='The river is free. Launch your boat.';$('#les').innerHTML=`<h2>${st.stars.every(Boolean)?'River master':'Boss beaten'} <span class="big">${'★'.repeat(s)}</span></h2>
+<div class="c"><h3>What just happened</h3><div class="st"><b>1.</b> Drift in the straight crossing comes only from the stream. ${boss.c[0].s}</div><div class="st"><b>2.</b> Same width, two times: ${boss.c[1].s}</div><div class="st"><b>3.</b> ${boss.c[2].s}</div><div class="res">Use each crossing for the one thing it shows cleanly.</div></div>
+<div class="c"><h3>Teach it</h3><label for="note">Explain to a friend in two sentences: when is sin θ = v<sub>r</sub>/v<sub>b</sub>, and when is it turned over?</label><textarea id="note"></textarea><p><button id="cmp">Compare</button></p><div id="cf"></div></div>
+<div class="c"><h3>Reward: the same triangle in the sky</h3><p>Starlight falls like rain, and the Earth runs through it at 30 km/s. So a telescope must lean forward a little, like an umbrella: tan α = ${fr('30','300 000')}, about 20 arcseconds. James Bradley found this tilt in the 1720s. It showed that the Earth really moves.</p></div><div><button class="go" id="rb">Fight again, new numbers</button></div>`;
+ $('#note').value=st.note;$('#note').oninput=e=>{st.note=e.target.value;save()};
+ $('#cmp').onclick=()=>$('#cf').innerHTML='<div class="fb">Boat faster than stream: it can cancel the stream, so sin θ = v<sub>r</sub>/v<sub>b</sub> and the drift is zero. Stream faster: zero is impossible, the best path touches the circle, so sin θ = v<sub>b</sub>/v<sub>r</sub>. The smaller speed is always on top.</div>';$('#rb').onclick=()=>level(5)}
+function level(i,scroll){cancelAnimationFrame(raf);st.at=i;const l=L[i];S={...l.v,sl:l.sl,flag:30,log:[]};stage=0;step=0;ci=0;miss=0;q=null;boss={hp:0};off=0;
+ if(l.boss)newboss();sliders();calc();river();top_();lesson();save();$('#run').disabled=true;$('#say').textContent=l.boss?'The crocodile guards the river. Three right answers set it free.':'First make your guess, then the boat is yours.';
+ if(scroll)scrollTo({top:0,behavior:still?'auto':'smooth'})}
+$('#run').onclick=launch;$('#map').onclick=e=>{const b=e.target.closest('button');if(b&&!b.disabled)level(+b.dataset.l)};
+$('#free').onclick=()=>{st.free=true;save();top_();$('#free').textContent='All levels are open.'};
+const start=d=>{try{const o=d?.xp>=0?d:JSON.parse(localStorage.getItem(K));if(o?.stars)st={...st,...o}}catch{}level(open_(st.at)?st.at:0)};
+window.claude?.hot?.snapshot?.(()=>st);window.claude?.hot?.ready?window.claude.hot.ready(start):start(window.claude?.hot?.data);
+window.__q=()=>({q,boss,ci,S,stage,step,st});
+}
+</script></body></html>

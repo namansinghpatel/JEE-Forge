@@ -1,6 +1,7 @@
 # Chemical Equilibrium — Formula Sheet
 
 > One page for the night before a test. **Print it:** [formula-sheet.pdf](./assets/formula-sheet.pdf)
+> ⚡ **Flash sheet** (opens in the browser, on laptop and phone): [open](https://namansinghpatel.github.io/JEE-Forge/flash/c06-chemical-equilibrium.html)
 > Not sure where a formula comes from? Go to [Concepts](./01-concepts.md).
 
 ![Chemical equilibrium formula sheet](./assets/formula-sheet.png)

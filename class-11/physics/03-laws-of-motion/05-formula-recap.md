@@ -1,6 +1,7 @@
 # Laws of Motion — Formula Sheet
 
 > One page for the night before a test. **Print it:** [formula-sheet.pdf](./assets/formula-sheet.pdf)
+> ⚡ **Flash sheet** (opens in the browser, on laptop and phone): [open](https://namansinghpatel.github.io/JEE-Forge/flash/p03-laws-of-motion.html)
 > Not sure where a formula comes from? Go to [Concepts](./01-concepts.md).
 
 ![Laws of Motion formula sheet](./assets/formula-sheet.png)

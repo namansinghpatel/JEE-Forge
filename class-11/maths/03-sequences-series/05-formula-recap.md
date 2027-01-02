@@ -1,6 +1,7 @@
 # Sequences and Series — Formula Sheet
 
 > One page for the night before a test. **Print it:** [formula-sheet.pdf](./assets/formula-sheet.pdf)
+> ⚡ **Flash sheet** (opens in the browser, on laptop and phone): [open](https://namansinghpatel.github.io/JEE-Forge/flash/m03-sequences-series.html)
 > Not sure where a formula comes from? Go to [Concepts](./01-concepts.md).
 
 ![Sequences and Series formula sheet](./assets/formula-sheet.png)

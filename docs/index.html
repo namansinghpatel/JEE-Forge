@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8">
+<title>JEE-Forge games</title>
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<link rel="stylesheet" href="play/quest.css">
+<style>
+.g1{display:grid;gap:14px;grid-template-columns:repeat(auto-fill,minmax(min(100%,300px),1fr));margin:12px 0 30px}
+.g1 a{display:block;text-decoration:none;color:var(--ink);border:2px solid var(--ink);border-radius:16px;padding:12px 16px;background:var(--sun)}
+.g1 a:hover{background:#ffd95c}.g1 b{display:block;font:400 26px/1.2 "Caveat Brush"}.g1 i{display:block;font-style:normal;color:#8a5200;min-height:27px}
+.g1 a.small{background:#fff;border-color:#9fb0d8}.g1 a.small:hover{background:#eef4fd}
+.g2{display:grid;gap:8px;grid-template-columns:repeat(auto-fill,minmax(min(100%,230px),1fr));margin:10px 0 24px}
+.g2 a{min-height:44px;display:flex;align-items:center;padding:6px 14px;border:1.5px solid #9fb0d8;border-radius:12px;background:#fff;text-decoration:none;color:var(--ink)}.g2 a:hover{background:#eef4fd}
+h2{font-size:30px}h3{font-size:22px}
+</style></head><body>
+<header class="w"><h1>JEE-Forge</h1><p>Games and flash sheets. Your stars are saved on this device.</p></header>
+<main class="w" style="display:block">
+<h2>Games</h2><div class="g1" id="games"></div>
+<h2>Flash sheets</h2><p>One page per chapter for quick revision.</p><div id="flash"></div>
+<p><a href="https://github.com/namansinghpatel/JEE-Forge">All notes on GitHub</a></p></main>
+<script>
+{
+/* add a line here for every new game: file, title, text, save key, number of stages */
+const G=[['play/kinematics.html','Kinematics: Rescue run','Road, river, wall, truck, dead engine and a storm.','jee-forge-kinematics',6],
+['play/kinematics-river.html','River training','Only rivers: six levels, for when you want more.','river-quest-1',6,1]];
+const F={Physics:[['p01-units-measurements','Units and measurements'],['p02-kinematics','Kinematics'],['p03-laws-of-motion','Laws of motion'],['p04-work-energy-power','Work, energy, power'],['p05-rotational-motion','Rotational motion'],['p11-kinetic-theory','Kinetic theory of gases']],
+Chemistry:[['c01-mole-concept','Mole concept'],['c02-structure-of-atom','Structure of atom'],['c03-periodicity','Periodicity'],['c04-chemical-bonding','Chemical bonding'],['c05-thermodynamics','Thermodynamics'],['c06-chemical-equilibrium','Chemical equilibrium'],['c08-organic-basics','Organic chemistry: basics']],
+Maths:[['m01-sets-relations-functions','Sets, relations, functions'],['m02-complex-numbers','Complex numbers'],['m02-quadratic-equations','Quadratic equations'],['m03-sequences-series','Sequences and series'],['m06-straight-lines','Straight lines'],['m07-conic-sections','Conic sections'],['m08-trigonometry','Trigonometry']]};
+const stars=(k,n)=>{try{const s=JSON.parse(localStorage.getItem(k));if(s?.stars){const a=s.stars.reduce((x,y)=>x+y,0);return`★ ${a} of ${3*n} stars`}}catch{}return'Not played yet'};
+document.getElementById('games').innerHTML=G.map(g=>`<a href="${g[0]}" class="${g[5]?'small':''}"><b>${g[1]}</b>${g[2]}<i>${stars(g[3],g[4])}</i></a>`).join('');
+document.getElementById('flash').innerHTML=Object.keys(F).map(s=>`<h3>Class 11 ${s}</h3><div class="g2">${F[s].map(f=>`<a href="flash/${f[0]}.html">${f[1]}</a>`).join('')}</div>`).join('');
+}
+</script></body></html>

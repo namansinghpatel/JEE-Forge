@@ -1,0 +1,162 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8">
+<title>Kinematics rescue run</title>
+<meta name="claude:search" content="An interactive kinematics game for JEE students. Medicine must reach a village: drive a jeep with a velocity-time graph, steer a boat across a river, throw a bag over a wall and onto a moving truck, glide with a dead engine, then drop a packet from a helicopter in a boss question. Each stage has a guess, a simulator, steps and a question with new numbers. Hand-written notebook look.">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<link rel="stylesheet" href="quest.css"></head><body>
+<header class="w"><h1>Rescue run</h1><p>Medicine must reach the village. The bridge is down. Five stages, one boss, the whole of kinematics.</p><div id="xp"></div></header>
+<nav class="w" id="map" aria-label="Stages"></nav>
+<main class="w"><section id="sim" aria-label="Simulator"><svg id="riv" viewBox="0 0 720 366" role="img" aria-label="Moving picture of this stage"></svg>
+<div id="ctl"><div id="read"></div><div id="sl"></div><div><button class="go" id="run">Launch</button></div><div id="say" role="status"></div><div id="key"></div></div></section>
+<section id="les"></section></main>
+<div class="w foot"><button id="free">Revision mode: open all stages</button><a href="../index.html">All games and flash sheets</a></div>
+<script src="quest.js"></script>
+<script>
+{
+const C={b:'#1d5fb8',s:'#0c7d74',g:'#b3202a',i:'#1c2454',m:'#59608a'},vb='<span class="b">v<sub>b</sub></span>',vr='<span class="s">v<sub>r</sub></span>';
+const bush=(x,y,r)=>`<circle cx="${x}" cy="${y}" r="${r}" fill="#6f9a45"/><circle cx="${x-r*.25}" cy="${y-r*.3}" r="${r*.6}" fill="#8db85a"/>`,
+ man=(x,y)=>`<circle cx="${x}" cy="${y-42}" r="8" fill="#e6b06d"/><path d="M${x} ${y-34}v20M${x} ${y-14}l-8 14M${x} ${y-14}l8 14M${x} ${y-28}l14 -8M${x} ${y-28}l-10 10" stroke="#1c2454" stroke-width="4" stroke-linecap="round" fill="none"/>`,
+ bag=(x,y)=>`<rect x="${x-9}" y="${y-8}" width="18" height="15" rx="4" fill="#fff" stroke="#b3202a" stroke-width="2"/><path d="M${x} ${y-5}v9M${x-4.5} ${y-.5}h9" stroke="#b3202a" stroke-width="3"/>`,
+ jeep=(x,y)=>`<path d="M${x-52} ${y-12}v-16h16l8 -16h26l8 16h8v16z" fill="#c8512a"/><path d="M${x-26} ${y-30}l5 -10h16v10z" fill="#dff0fb"/><rect x="${x-54}" y="${y-15}" width="68" height="6" fill="#8a3418"/><circle cx="${x-38}" cy="${y-9}" r="9" fill="#1c2454"/><circle cx="${x-4}" cy="${y-9}" r="9" fill="#1c2454"/><circle cx="${x-38}" cy="${y-9}" r="3.5" fill="#fff"/><circle cx="${x-4}" cy="${y-9}" r="3.5" fill="#fff"/>`,
+ truck=(x,y)=>`<path d="M${x-40} ${y-10}v-22h56v22z" fill="#2e7d8c"/><path d="M${x+18} ${y-10}v-34h16l12 16v18z" fill="#d9a520"/><path d="M${x+24} ${y-28}v-11h8l8 11z" fill="#dff0fb"/><circle cx="${x-24}" cy="${y-8}" r="9" fill="#1c2454"/><circle cx="${x+28}" cy="${y-8}" r="9" fill="#1c2454"/>`,
+ waves=(y,o,n=7,w=720)=>Array.from({length:n},(_,j)=>{const X=((j*120+o)%840+840)%840-60;return`<path d="M${X} ${y}q9 -7 18 0t18 0" fill="none" stroke="#fff" stroke-width="3" opacity=".75"/>`}).join('');
+/* velocity triangle for the river */
+const tri=S=>{const m=170/(S.vb*1.05),a=rad(S.th),x=70,y=210,sx=x+S.vr*m,px=sx-S.vb*Math.sin(a)*m,py=y-S.vb*Math.cos(a)*m;
+ return`<line x1="${x}" x2="${x}" y1="${y}" y2="18" stroke="${C.m}" stroke-width="1.5" stroke-dasharray="4 6"/>${txt(x,14,'across','text-anchor="middle" fill="#59608a"')}${arrow(x,y,sx,y,C.s)}${arrow(sx,y,px,py,C.b)}${arrow(x,y,px,py,C.g)}${txt((x+sx)/2,y+22,'stream '+S.vr,'text-anchor="middle" fill="#0c7d74"')}${txt((sx+px)/2+10,(y+py)/2,'boat '+S.vb,'fill="#1d5fb8"')}${txt(Math.max(44,(x+px)/2-8),(y+py)/2-10,n1(S.go),'text-anchor="end" fill="#b3202a"')}`};
+Quest({key:'kinematics',
+rank:['Messenger','Driver','Skipper','Thrower','Catcher','Pilot','Rescue captain'],
+levels:[
+/* ---------------- 1 road: graph, area, equations ---------------- */
+{n:'The road',btn:'Drive',sec:4,v:{t1:5,a:2,b:4,d:96},sl:{t1:['Press the gas for',4,9,.5,' s']},
+ story:'The jeep starts from rest. It speeds up with 2 m/s², then brakes with 4 m/s². It must stop exactly at the jetty.',
+ calc(S){S.V=S.a*S.t1;S.t2=S.V/S.b;S.T=S.t1+S.t2;S.D=.5*S.V*S.T},
+ pos(S,t){return t<S.t1?.5*S.a*t*t:S.D-.5*S.b*(S.T-t)**2},vel(S,t){return t<S.t1?S.a*t:S.b*(S.T-t)},
+ draw(S,f){const t=S.T*f,x=52+6*this.pos(S,t),v=this.vel(S,t),g=(a,b)=>`${70+44*a},${336-8*b}`;
+  let h=`<rect width="720" height="366" fill="#fffdf5"/><rect width="720" height="122" fill="#d9eefb"/>${bush(120,96,16)}${bush(330,94,20)}${bush(500,97,15)}<rect y="98" width="628" height="30" fill="#8d8f9c"/><path d="M0 113h628" stroke="#fff" stroke-width="3" stroke-dasharray="18 16"/><rect x="628" y="98" width="92" height="30" fill="var(--river)"/><rect x="614" y="92" width="16" height="38" fill="#8a5a2b"/>`;
+  for(let m=0;m<=96;m+=24)h+=`<path d="M${52+6*m} 128v8" stroke="${C.i}" stroke-width="2"/>`+txt(52+6*m,154,m+(m?'':' m'),'text-anchor="middle"');
+  h+=x>640?`<g transform="rotate(14 ${x} 110)">${jeep(x,116)}</g>`:jeep(x,112);
+  h+=`<path d="M70 176V336H700" fill="none" stroke="${C.i}" stroke-width="2.5"/>`+txt(78,186,'speed (m/s)')+txt(700,358,'time (s)','text-anchor="end"');
+  for(let s=2;s<=12;s+=2)h+=txt(70+44*s,356,s>10?'':s,'text-anchor="middle"');for(const s of[8,16])h+=txt(62,342-8*s,s,'text-anchor="end"')+`<path d="M70 ${336-8*s}H690" stroke="#d5def0" stroke-width="1.5"/>`;
+  const P=t<S.t1?`${g(t,v)}`:`${g(S.t1,S.V)} ${g(t,v)}`;
+  h+=`<polygon points="${g(0,0)} ${P} ${g(t,0)}" fill="#ffe58a" opacity=".85"/><polyline points="${g(0,0)} ${g(S.t1,S.V)} ${g(S.T,0)}" fill="none" stroke="${C.b}" stroke-width="2.5" stroke-dasharray="7 7"/><polyline points="${g(0,0)} ${P}" fill="none" stroke="${C.g}" stroke-width="5"/>`;return h},
+ read(S,f){const t=S.T*f;return[['time',n1(t)+' s'],['speed',n1(this.vel(S,t))+' m/s'],['yellow area',n1(this.pos(S,t))+' m']]},
+ key:'The yellow area under the red line is the distance driven.',
+ guess:{q:'You press the gas twice as long, then brake. How much farther does the jeep come?',o:['2 times as far','3 times as far','4 times as far'],c:2,r:'Twice as fast and twice as long: 2 × 2.'},
+ go:'Stop the jeep at the jetty, 96 m away. Too long, and it goes into the river.',
+ ok:S=>Math.abs(S.D-96)<1,hit:'Exactly at the jetty. Now find the 8 s without trying.',miss:S=>S.D>96?`${n1(S.D)} m: splash! Less gas.`:`Stopped after ${n1(S.D)} m. ${n1(96-S.D)} m are missing.`,
+ pic:S=>{const g=(a,b)=>[40+27*a,205-9*b],A=g(0,0),B=g(S.t1,S.V),D=g(S.T,0);return`<path d="M40 10V205H395" fill="none" stroke="${C.i}" stroke-width="2"/><polygon points="${A} ${B} ${D}" fill="#ffe58a" stroke="${C.g}" stroke-width="4"/><path d="M${B} V205" stroke="${C.m}" stroke-width="2" stroke-dasharray="5 5"/>${txt(B[0]-10,(B[1]+205)/2+10,'V = '+S.V,'text-anchor="end"')}${txt((A[0]+B[0])/2,228,S.t1+' s','text-anchor="middle"')}${txt((B[0]+D[0])/2,228,S.t2+' s','text-anchor="middle"')}${txt(46,22,'speed')}`},alt:'Speed against time: a triangle',sync:'t1',
+ steps:[{p:'Cut the time into very thin strips. In one strip the speed hardly changes, so its distance is speed × time. That is the area of the strip.',q:'What is the whole distance, then?',o:['The highest point of the graph','The area under the graph','The slope of the graph'],c:1,r:'All strips together fill the area.'},
+ {p:'Gas for t₁ seconds with 2 m/s²: top speed V = 2 t₁. Braking takes off 4 m/s every second.',q:'How long does the braking take, compared with the gas?',o:['Half as long','Just as long','Twice as long'],c:0,r:'The brake is twice as strong. So it needs t₁/2.'},
+ {p:'The graph is a triangle. Width: t₁ + t₁/2 = 1.5 t₁. Height: 2 t₁. Area = ½ × 1.5 t₁ × 2 t₁ = <b>1.5 t₁²</b>.'},
+ {p:'1.5 t₁² = 96 gives t₁² = 64 and t₁ = <b>8 s</b>. And you see why double gas gives 4 times the distance: t₁ is squared.'}],
+ res:`slope of v–t = acceleration &nbsp; area under v–t = distance`,
+ ck:[()=>{const [a,b]=pick([[2,4],[3,6],[2,2],[4,4],[6,3]]),t=pick([2,4,6].filter(t=>a*t%b===0)),V=a*t,T=t+V/b;return{q:`A car starts from rest with ${a} m/s² for ${t} s, then brakes with ${b} m/s² until it stands. How far does it come?`,a:V*T/2,u:'m',h:'Draw the triangle. First the top speed, then the braking time.',s:`Top speed ${a} × ${t} = ${V} m/s. Braking ${V} ÷ ${b} = ${V/b} s. Area ½ × ${T} × ${V} = ${V*T/2} m.`,t:[[V*t/2,'That is only the part with gas. Add the braking.'],[V*T,'That is the whole rectangle. The graph is a triangle: half of it.'],[V*V/(2*b),'That is only the braking part.']]}}]},
+/* ---------------- 2 river: two directions, observer ---------------- */
+{n:'The river',btn:'Start the boat',sec:3.4,v:{d:120,vb:5,vr:3,th:0},sl:{th:['Turn upstream (from straight across)',-20,70,1,'°']},
+ story:'The village jetty lies exactly opposite. The boat makes 5 m/s, the stream 3 m/s, the river is 120 m wide.',
+ calc(S){const a=rad(S.th);S.T=S.d/(S.vb*Math.cos(a));S.al=S.vr-S.vb*Math.sin(a);S.D=S.al*S.T;S.go=Math.hypot(S.al,S.vb*Math.cos(a))},
+ keep:S=>({D:S.D}),
+ draw(S,f,{stage}){const x0=260,x=x0+2*S.D*f,y=306-240*f,a=rad(S.th),m=13,bx=-S.vb*Math.sin(a)*m,by=-S.vb*Math.cos(a)*m;
+  let h=`<rect width="720" height="366" fill="#cfe3a6"/><rect y="66" width="720" height="240" fill="var(--river)"/><path d="M0 65H720M0 307H720" stroke="#8a7a4d" stroke-width="6"/>${[0,1,2,3,4].map(i=>waves(92+i*46,i*47+f*S.T*S.vr*2)).join('')}${bush(30,342,20)}${bush(665,342,24)}${bush(700,346,16)}<rect x="${x0-16}" y="50" width="32" height="22" fill="#8a5a2b"/><rect x="${x0-16}" y="302" width="32" height="18" fill="#8a5a2b"/>`;
+  for(let g=-4;g<8;g++){const X=x0+g*60;if(X<22||X>700)continue;h+=`<path d="M${X} 52v12" stroke="${C.i}" stroke-width="2"/>`;if(g%2===0)h+=txt(X,40,g?n1(g*30):'0 m','text-anchor="middle"')}
+  h+=`<path d="M${x0} 74V300" stroke="${C.i}" stroke-width="2" stroke-dasharray="3 9" opacity=".6"/>`+S.log.slice(-4).map(r=>`<path d="M${x0} 306L${x0+2*r.D} 66" stroke="${C.g}" stroke-width="2.5" stroke-dasharray="7 7" opacity=".45"/>`).join('');
+  if(f)h+=`<path d="M${x0} 306L${x} ${y}" stroke="${C.g}" stroke-width="4"/>`;
+  h+=`<g transform="translate(${x} ${y}) rotate(${-S.th})"><path d="M0 -24Q15 -6 11 20L-11 20Q-15 -6 0 -24z" fill="#8f4a1e"/><path d="M0 -15Q8 -4 6 14L-6 14Q-8 -4 0 -15z" fill="#e6b06d"/></g>${bag(x,y+4)}`;
+  if(stage&&f<.97)h+=arrow(x,y,x+bx,y+by,C.b)+arrow(x+bx,y+by,x+bx+S.vr*m,y+by,C.s)+arrow(x,y,x+bx+S.vr*m,y+by,C.g);return h},
+ read:(S,f)=>[['time',n1(S.T*f)+' s'],['drift',n1(S.D*f)+' m'],['over ground',n1(S.go)+' m/s']],
+ key:'<span class="b">blue: boat through water</span> &nbsp; <span class="s">green: stream</span> &nbsp; <span class="g">red: boat over ground</span>',
+ guess:{q:'Where must the boat point to land exactly opposite?',o:['Straight at the jetty','A little upstream','A little downstream'],c:1,r:'The stream carries the boat to the right. A part of the engine must fight it.'},
+ go:'Turn the boat until it lands at 0 m.',ok:S=>Math.abs(S.D)<3,hit:'Landed at the jetty. Look at the angle. Why 37°?',miss:S=>`${n1(Math.abs(S.D))} m ${S.D>0?'downstream':'upstream'}. Turn ${S.D>0?'more upstream':'back a little'}.`,
+ pic:tri,alt:'Velocity triangle: stream, boat, boat over ground',sync:'th',
+ steps:[{p:'The jeep needed one direction. The boat needs two: across and along. Treat them one by one.',q:'Which one decides the crossing time?',o:['Only the part across','The speed over ground','The stream'],c:0,r:'120 m must be crossed, and the stream has no part across. So time = 120 ÷ (part across).'},
+ {p:'To land opposite, the velocity along the bank must be zero, seen from the ground.',q:'Which part of the blue arrow fights the stream?',o:[`${vb} cos θ`,`${vb} sin θ`],c:1,r:'θ is measured from straight across. At θ = 0 nothing points upstream, and sin 0 = 0.'},
+ {p:`${vb} sin θ = ${vr} gives sin θ = ${fr(3,5)}, so θ = <b>37°</b>. What is left across: √(5² − 3²) = 4 m/s. Time 120 ÷ 4 = <b>30 s</b>.`},
+ {p:'Remember this pattern. <b>Two directions, one clock.</b> Find the time in one direction, use it in the other. The next stages need it again.'}],
+ res:`across: t = ${fr('d',`${vb} cos θ`)} &nbsp; along: drift = (${vr} − ${vb} sin θ) t`,
+ link:'The river has more secrets: what if the stream is faster than the boat? <a href="kinematics-river.html">River training, 6 levels</a>',
+ ck:[()=>{const [b,r,c]=pick([[5,4,3],[10,6,8],[13,5,12],[10,8,6]]),k=pick([10,15,20]);return{q:`River ${c*k} m wide, boat ${b} m/s in still water, stream ${r} m/s. How long does the boat need to land exactly opposite?`,a:k,u:'s',h:'The blue arrow is the longest side of the triangle. Which side goes across?',s:`Across √(${b}² − ${r}²) = ${c} m/s. Time ${c*k} ÷ ${c} = ${k} s.`,t:[[c*k/b,'That is the quickest crossing. It does not land opposite.'],[c*k/Math.hypot(b,r),'The boat arrow is the longest side: subtract the squares, do not add them.']]}}]},
+/* ---------------- 3 wall: projectile ---------------- */
+{n:'The wall',btn:'Throw',sec:2.6,v:{th:30,u:20,w:10,hw:10,d:34.6},sl:{th:['Angle of the throw',15,80,1,'°']},
+ story:'The doctor stands 34.6 m away. A wall, 10 m high, stands 10 m in front of you. You throw the bag with 20 m/s.',
+ calc(S){const a=rad(S.th);S.ux=S.u*Math.cos(a);S.uy=S.u*Math.sin(a);S.TT=S.uy/5;S.R=S.ux*S.TT;const t=S.w/S.ux;S.yw=S.uy*t-5*t*t;S.hitw=S.yw<S.hw;S.T=S.hitw?t:S.TT},keep:S=>({th:S.th,T:S.T,ux:S.ux,uy:S.uy}),
+ draw(S,f,{stage}){const k=14,x0=62,y0=322,p=(o,t)=>[x0+k*o.ux*t,y0-k*(o.uy*t-5*t*t)],t=S.T*f,[x,y]=p(S,t);
+  let h=`<rect width="720" height="366" fill="#d9eefb"/><rect y="${y0}" width="720" height="50" fill="#cfe3a6"/>${man(x0-16,y0)}<rect x="${x0+k*S.w-9}" y="${y0-k*S.hw}" width="18" height="${k*S.hw}" fill="#b5653a"/>${[0,1,2,3,4,5,6].map(i=>`<path d="M${x0+k*S.w-9} ${y0-k*S.hw+20*i+10}h18" stroke="#e9c3a8" stroke-width="2"/>`).join('')}${man(x0+k*S.d+18,y0)}<path d="M${x0+k*S.d-16} ${y0}h32" stroke="${C.g}" stroke-width="6"/>`+txt(x0+k*S.d,y0+26,'34.6 m','text-anchor="middle"')+txt(x0+k*S.w,y0+26,'10 m','text-anchor="middle"');
+  h+=S.log.slice(-4).map(o=>`<path d="${poly(t=>p(o,t),0,o.T)}" fill="none" stroke="${C.g}" stroke-width="2.5" stroke-dasharray="7 7" opacity=".5"/>`).join('');
+  if(f)h+=`<path d="${poly(t=>p(S,t),0,t)}" fill="none" stroke="${C.g}" stroke-width="4"/>`;
+  if(stage&&f<1)h+=arrow(x,y,x+3*S.ux,y,C.b)+arrow(x,y,x,y-3*(S.uy-10*t),C.s);return h+bag(x,y)},
+ read:(S,f)=>[['time',n1(S.T*f)+' s'],['sideways',n1(S.ux*S.T*f)+' m'],['height',n1(Math.max(0,S.uy*S.T*f-5*(S.T*f)**2))+' m']],
+ key:'<span class="b">blue: sideways, never changes</span> &nbsp; <span class="s">green: up and down, gravity changes it</span>',
+ guess:{q:'Without the wall: how many angles hit the doctor?',o:['One','Two','Every angle above 30°'],c:1,r:'A flat throw and a steep throw. The wall decides which one you may use.'},
+ go:'Hit the doctor, over the wall.',ok:S=>!S.hitw&&Math.abs(S.R-S.d)<.8,hit:'Delivered. 30° has the same range, but it hits the wall.',miss:S=>S.hitw?`Into the wall, ${n1(Math.max(0,S.yw))} m high. It must pass above 10 m.`:`It landed at ${n1(S.R)} m. The doctor stands at 34.6 m.`,
+ pic:S=>{const m=8.5,x=60,y=212,X=x+S.ux*m*1.15,Y=y-S.uy*m*1.15;return`${arrow(x,y,X,y,C.b)}${arrow(x,y,x,Y,C.s)}${arrow(x,y,X,Y,C.g)}<path d="M${X} ${y}V${Y}H${x}" stroke="${C.m}" stroke-width="1.5" stroke-dasharray="5 5" fill="none"/>${txt((x+X)/2,y+22,'sideways '+n1(S.ux),'text-anchor="middle" fill="#1d5fb8"')}${txt(x-8,(y+Y)/2,'up','text-anchor="end" fill="#0c7d74"')}${txt(x-8,(y+Y)/2+18,n1(S.uy),'text-anchor="end" fill="#0c7d74"')}${txt(X+6,Math.max(14,Y),'20','fill="#b3202a"')}`},alt:'The throw split into sideways and up',sync:'th',
+ steps:[{p:'Again two directions. Sideways nothing pushes, so this speed stays. Up and down there is gravity: −10 m/s every second.',q:'Which direction decides how long the bag flies?',o:['Sideways','Up and down'],c:1,r:'It lands when the height is zero again.'},
+ {p:`Up: it starts with u sin θ and loses 10 each second. Top after ${fr('u sin θ','g')}, the same time down. T = ${fr('2u sin θ','g')}.`},
+ {p:`Now use this time sideways (one clock!): R = u cos θ × T = ${fr('u² · 2 sin θ cos θ','g')} = ${fr('u² sin 2θ','g')}.`,q:'Why do 30° and 60° land at the same place?',o:['sin 60° and sin 120° are equal','60° is twice 30°','By chance'],c:0,r:'Flat: fast sideways, short flight. Steep: slow sideways, long flight. The product is the same.'},
+ {p:'34.6 = 40 sin 2θ gives sin 2θ = 0.866: 2θ = 60° or 120°. At the wall: t = 10 ÷ (20 cos θ). For 30° the height there is 4.1 m, for 60° it is 12.3 m. So <b>60°</b>.'}],
+ res:`T = ${fr('2u sin θ','g')} &nbsp; R = ${fr('u² sin 2θ','g')} &nbsp; θ and 90° − θ: same range`,
+ ck:[()=>{const x=pick([6,8,12,15]),y=pick([10,15,20,25]);return{q:`A ball leaves the ground with ${x} m/s sideways and ${y} m/s upward (g = 10 m/s²). Where does it land on level ground?`,a:x*y/5,u:'m',h:'First the clock: how long does the upward motion last, up and down?',s:`Up ${y} ÷ 10 = ${y/10} s, down the same: T = ${y/5} s. Sideways ${x} × ${y/5} = ${x*y/5} m.`,t:[[x*y/10,'That is where it is at the top. It still has to come down.'],[y*y/20,'That is the greatest height.'],[y/5,'That is the time. Now use it sideways.']]}}]},
+/* ---------------- 4 truck: relative motion ---------------- */
+{n:'The truck',btn:'Throw',sec:3.6,v:{ux:5,uy:20,w:5,d:20},sl:{ux:['Sideways speed of the bag',2,16,1,' m/s']},
+ story:'A truck to the next village is leaving. It is 20 m ahead and drives away with 5 m/s. You throw the bag with 20 m/s upward. You choose the sideways speed.',
+ calc(S){S.T=S.uy/5;S.R=S.ux*S.T;S.X=S.d+S.w*S.T},keep:S=>({ux:S.ux}),
+ draw(S,f,{stage}){const k=10.6,x0=44,y0=322,t=S.T*f,b=s=>S.uy*s-5*s*s,X=x0+k*(S.d+S.w*t),x=x0+k*S.ux*t,y=y0-24-k*b(t);
+  let h=`<rect width="720" height="366" fill="#d9eefb"/><rect y="${y0}" width="720" height="50" fill="#8d8f9c"/><path d="M0 ${y0+34}H720" stroke="#fff" stroke-width="3" stroke-dasharray="18 16"/>${bush(600,y0-4,20)}${bush(300,y0-2,15)}${man(x0-18,y0)}`;
+  h+=S.log.slice(-3).map(o=>`<path d="${poly(s=>[x0+k*o.ux*s,y0-24-k*b(s)],0,S.T)}" fill="none" stroke="${C.g}" stroke-width="2" stroke-dasharray="7 7" opacity=".4"/>`).join('')+truck(X,y0);
+  if(f)h+=`<path d="${poly(s=>[x0+k*S.ux*s,y0-24-k*b(s)],0,t)}" fill="none" stroke="${C.g}" stroke-width="4"/>`;
+  if(f&&stage)h+=`<path d="${poly(s=>[X+k*((S.ux-S.w)*s-S.d),y0-24-k*b(s)],0,t)}" fill="none" stroke="${C.s}" stroke-width="3.5" stroke-dasharray="3 7" stroke-linecap="round"/>`;return h+bag(x,y)},
+ read:(S,f)=>[['time',n1(S.T*f)+' s'],['bag at',n1(S.R*f)+' m'],['truck at',n1(S.d+S.w*S.T*f)+' m']],
+ key:'<span class="g">red: path seen from the road</span> &nbsp; <span class="s">green dots: path seen from the truck</span>',
+ guess:{q:'You aim at the place where the truck is now. Where does the bag land?',o:['In the truck','Behind the truck','In front of the truck'],c:1,r:'The truck drives on while the bag flies.'},
+ go:'Land the bag in the truck.',ok:S=>Math.abs(S.R-S.X)<1,hit:'In the truck. Look at the green path: seen from the truck it is an ordinary throw of 20 m.',miss:S=>`The bag lands ${n1(Math.abs(S.R-S.X))} m ${S.R<S.X?'behind':'in front of'} the truck.`,
+ pic:S=>{const r=S.ux-S.w,m=15,x=60;return`${txt(20,40,'from the road')}${arrow(x,70,x+S.ux*m,70,C.g)}${txt(x+S.ux*m+8,76,'bag '+S.ux,'fill="#b3202a"')}${arrow(x,100,x+S.w*m,100,C.i)}${txt(x+S.w*m+8,106,'truck '+S.w)}${txt(20,150,'from the truck: take 5 away from both')}${r>0?arrow(x,180,x+r*m,180,C.s):r<0?arrow(x,180,x+r*m,180,C.s):''}${txt(x+Math.max(0,r)*m+8,186,'bag '+n1(r),'fill="#0c7d74"')}${txt(x+8,216,'truck 0')}`},alt:'Velocities seen from the road and from the truck',sync:'ux',
+ steps:[{p:'First the clock. Up 20 m/s, so it flies 2 s up and 2 s down: <b>4 s</b>. The sideways speed has nothing to do with it.'},
+ {p:'Two things move. That is hard. So sit on the truck. Take its 5 m/s away from everything.',q:'What does the truck do now, as you see it?',o:['It stands still','It drives with 5 m/s','It drives with 10 m/s'],c:0,r:'You sit on it. Only the bag still moves.'},
+ {p:'Seen from the truck, the bag must cover the 20 m in 4 s.',q:'Which speed does it need, seen from the truck?',o:['5 m/s','10 m/s','20 m/s'],c:0,r:'20 ÷ 4 = 5 m/s.'},
+ {p:'Back to the road: 5 m/s more, because the truck moves. u<sub>x</sub> = 5 + 5 = <b>10 m/s</b>. Test: bag 10 × 4 = 40 m, truck 20 + 5 × 4 = 40 m. They meet.'}],
+ res:`v<sub>A seen from B</sub> = v<sub>A</sub> − v<sub>B</sub> &nbsp; then B stands still`,
+ ck:[()=>{const y=pick([10,15,20]),T=y/5,r=pick([4,6,8]),w=pick([3,5,10]);return{q:`A truck is ${r*T} m ahead and drives away with ${w} m/s. You throw a bag with ${y} m/s upward (g = 10 m/s²) and it lands at the same height. Which sideways speed hits the truck?`,a:r+w,u:'m/s',h:'Clock first. Then sit on the truck: how far, in which time?',s:`T = 2 × ${y} ÷ 10 = ${T} s. Seen from the truck ${r*T} ÷ ${T} = ${r} m/s. On the road ${r} + ${w} = ${r+w} m/s.`,t:[[r,'That is the speed seen from the truck. Go back to the road.'],[r*2+w,'You used only the time to the top. It must come down again.'],[Math.abs(r-w),'The truck drives away, so the bag must be faster than it.']]}}]},
+/* ---------------- 5 glide: changing acceleration ---------------- */
+{n:'Engine off',btn:'Switch off',sec:4,v:{u:4,k:.2,d:40},sl:{u:['Speed when the engine stops',2,14,1,' m/s']},
+ story:'On the way back the engine dies, 40 m before the jetty. Water slows the boat: a = −0.2 v. The slower it is, the weaker the braking.',
+ calc(S){S.D=S.u/S.k;S.crash=S.D>S.d+.01;S.T=S.crash?-Math.log(1-S.d/S.D)/S.k:24},
+ x:(S,t)=>S.D*(1-Math.exp(-S.k*t)),
+ draw(S,f){const t=S.T*f,m=this.x(S,t),v=S.u-S.k*m,X=110+13*m,g=(a,b)=>[110+13*a,338-10*b];
+  let h=`<rect width="720" height="366" fill="#fffdf5"/><rect width="720" height="80" fill="#d9eefb"/><rect y="80" width="720" height="56" fill="var(--river)"/>${waves(100,0)}${waves(122,60)}<rect x="630" y="66" width="90" height="12" fill="#8a5a2b"/><rect x="636" y="76" width="10" height="60" fill="#6b4520"/><rect x="690" y="76" width="10" height="60" fill="#6b4520"/><g transform="translate(${X-52} 0)"><path d="M-46 70H52Q46 98 30 98H-32z" fill="#8f4a1e"/><rect x="-22" y="48" width="34" height="22" fill="#e6b06d"/><rect x="-14" y="53" width="14" height="10" fill="#dff0fb"/></g>${bag(X-30,62)}`;
+  h+=`<path d="M110 168V338H700" fill="none" stroke="${C.i}" stroke-width="2.5"/>`+txt(118,178,'speed (m/s)')+txt(700,360,'distance (m)','text-anchor="end"');
+  for(const q of[10,20,30,40])h+=txt(110+13*q,358,q>30?'':q,'text-anchor="middle"')+`<path d="M${110+13*q} 338V${q===40?170:330}" stroke="${q===40?'#8a5a2b':C.i}" stroke-width="2" ${q===40?'stroke-dasharray="6 6"':''}/>`;
+  for(const q of[4,8,12])h+=txt(100,344-10*q,q,'text-anchor="end"');
+  h+=S.log.slice(-4).map(o=>`<path d="M${g(0,o.u)}L${g(Math.min(o.D,44),Math.max(0,o.u-.2*Math.min(o.D,44)))}" stroke="${C.g}" stroke-width="2" stroke-dasharray="7 7" opacity=".4"/>`).join('');
+  return h+`<path d="M${g(0,S.u)}L${g(m,v)}" stroke="${C.g}" stroke-width="5"/><circle cx="${g(m,v)[0]}" cy="${g(m,v)[1]}" r="7" fill="${C.g}"/>`},
+ keep:S=>({u:S.u,D:S.D}),
+ read(S,f){const t=S.T*f,m=this.x(S,t);return[['time',n1(t)+' s'],['distance',n1(m)+' m'],['speed',(S.u-S.k*m).toFixed(1)+' m/s']]},
+ key:'The speed falls in a straight line over the <b>distance</b>, not over the time.',
+ guess:{q:'The braking gets weaker and weaker. Does the boat glide on for ever?',o:['Yes, endlessly far','No, it comes only to a certain point','It stops after a fixed time'],c:1,r:'Endless time, but not endless distance. You will see it.'},
+ go:'Touch the jetty gently. Find the speed that just reaches 40 m.',ok:S=>Math.abs(S.D-S.d)<.5,hit:'It creeps up to the jetty and touches it softly. Why 8 m/s?',miss:S=>S.crash?`Crash with ${n1(S.u-8)} m/s! Too fast.`:`It creeps to a halt near ${n1(S.D)} m. Too slow.`,
+ pic:S=>{const g=(a,b)=>[50+5*a,205-13*b];return`<path d="M50 12V205H395" fill="none" stroke="${C.i}" stroke-width="2"/><path d="M${g(0,S.u)}L${g(S.D,0)}" stroke="${C.g}" stroke-width="5"/><path d="M${g(0,S.u)}V205" stroke="${C.b}" stroke-width="5"/>${txt(44,205-6.5*S.u,S.u,'text-anchor="end" fill="#1d5fb8"')}${txt(50+5*S.D,228,n1(S.D)+' m','text-anchor="middle" fill="#b3202a"')}${txt(60,24,'slope: −0.2 m/s for every metre')}`},alt:'Speed against distance: a straight line',sync:'u',
+ steps:[{p:'In stage 1 the acceleration was constant. Here it changes all the time.',q:'May you use v² = u² + 2as?',o:['Yes','No'],c:1,r:'It was made from a straight v–t line. This line bends.'},
+ {p:`Nobody asks for the time. So look at the change of speed <b>per metre</b>: a = ${fr('dv','dt')} = ${fr('dv','dx')} · ${fr('dx','dt')} = v ${fr('dv','dx')}.`},
+ {p:`Put in a = −0.2 v: v ${fr('dv','dx')} = −0.2 v. The v goes away: ${fr('dv','dx')} = −0.2.`,q:'What does this say?',o:['Every second it loses 0.2 m/s','Every metre it loses 0.2 m/s','It loses 20 % of its way'],c:1,r:'The same loss in every metre. That is the straight line in the picture.'},
+ {p:'To glide 40 m it may lose 0.2 × 40 = <b>8 m/s</b>. So it needs 8 m/s at the start: v = u − kx.'}],
+ res:`a = ${fr('dv','dt')} = v ${fr('dv','dx')} &nbsp; distance asked: use the second form`,
+ ck:[()=>{const k=pick([.1,.2,.25,.5]),u=pick([6,8,10,12]),x=Math.round(u/k*pick([.25,.5,.75]));return{q:`A boat has ${u} m/s when its engine stops. Then a = −${k} v. How fast is it after ${x} m?`,a:u-k*x,u:'m/s',h:'How much speed does it lose per metre?',s:`It loses ${k} m/s per metre: ${k} × ${x} = ${+(k*x).toFixed(2)} m/s. Left: ${+(u-k*x).toFixed(2)} m/s.`,t:[[k*x,'That is what it lost. How much is left?'],[u*Math.exp(-k*x),'The exponential belongs to the time, not to the distance.']]}}]},
+/* ---------------- boss ---------------- */
+{n:'The storm',boss:1,btn:'Fly the rescue',sec:4,v:{},
+ wait:'Three right answers drive the storm away. Then the helicopter can fly.',won:'The sky is clear. Fly the rescue.',freed:'Delivered. Seen from the boat, the packet was an ordinary throw.',
+ make(S){const [T,h,c]=pick([[2,20,15],[4,80,30],[3,45,40]]),vb=pick([5,6,7]),vr=pick([2,3,4]),b=vb+vr,w=b+c,z=Math.hypot(c,10*T);Object.assign(S,{T,h,c,b,w});return{
+  text:`<p>A helicopter flies level, <b>${h} m</b> above the river, with <b>${w} m/s</b>. Far ahead a boat drives in the same direction, <b>with the stream</b>.</p><p>The boat makes <b>${vb} m/s</b> through the water, the stream <b>${vr} m/s</b>. The pilot lets a packet fall. It must land in the boat. (g = 10 m/s²)</p><p>Draw it first. Three hits to win.</p>`,
+  hits:[{q:'<b>Hit 1.</b> How long does the packet fall?',a:T,u:'s',h:'At the start the packet has only sideways speed. So up and down it is simply dropped (stage 3).',s:`Clock: ${h} = ½ · 10 · T², so T = ${T} s. The sideways speed does not matter.`,t:[[T*T,'You forgot the square root.'],[h/10,`${h} = ½ g T². The ½ and the square are missing.`],[h/w,'That mixes the two directions: a height with a sideways speed.']]},
+  {q:'<b>Hit 2.</b> How far ahead must the boat be at the moment of the drop?',a:c*T,u:'m',h:'Sit in the boat (stage 4). And how fast is the boat over ground (stage 2)?',s:`Boat over ground ${vb} + ${vr} = ${b} m/s. Seen from the boat the packet comes with ${w} − ${b} = ${c} m/s. In ${T} s: ${c*T} m.`,t:[[w*T,'The boat does not stand still while the packet falls.'],[(w-vb)*T,'The stream also carries the boat.'],[(w+b)*T,'Both go the same way: subtract.'],[(w-vr)*T,'The boat has its own engine, too.']]},
+  {q:'<b>Hit 3.</b> With which speed does the packet arrive, seen from the boat?',a:z,u:'m/s',h:'Two directions: sideways as seen from the boat, and down after the fall. Join them with Pythagoras.',s:`Down 10 × ${T} = ${10*T} m/s, sideways ${c} m/s: √(${10*T}² + ${c}²) = ${z} m/s.`,t:[[10*T,'That is only the part downward.'],[Math.hypot(w,10*T),'That is seen from the river bank. The boat moves, too.'],[10*T+c,'The two parts are at right angles: squares, not a plain sum.']]}]}},
+ calc(S){},
+ draw(S,f,{boss}){const kx=560/(S.w*S.T),ky=205/S.h,x0=70,y0=72,t=S.T*f,hx=x0+kx*S.w*t,py=y0+20+ky*5*t*t,bx=x0+kx*(S.c*S.T+S.b*t),d=boss.hp>0;
+  let h=`<rect width="720" height="366" fill="${d?'#9aa9bd':'#d9eefb'}"/><rect y="312" width="720" height="54" fill="${d?'#7f9fbd':'var(--river)'}"/>${waves(330,t*20)}${waves(350,60+t*20)}<path d="M${bx-34} 300h70q-4 22 -16 22h-42z" fill="#8f4a1e"/><rect x="${bx-18}" y="284" width="26" height="16" fill="#e6b06d"/>`;
+  if(f)h+=`<path d="${poly(s=>[x0+kx*S.w*s,y0+20+ky*5*s*s],0,t)}" fill="none" stroke="${C.g}" stroke-width="4"/>`;
+  h+=`<path d="M${hx-62} ${y0-6}h34v10h-34z" fill="#c8512a"/><ellipse cx="${hx-4}" cy="${y0}" rx="34" ry="18" fill="#d9a520"/><path d="M${hx+4} ${y0-14}q24 2 24 14h-24z" fill="#dff0fb"/><path d="M${hx-4} ${y0-18}v-10M${hx-50} ${y0-28}h92M${hx-62} ${y0-16}v20M${hx-26} ${y0+24}h46" stroke="#1c2454" stroke-width="4" stroke-linecap="round"/>`+bag(hx,f?py:y0+14);
+  if(d)h+=`<g transform="translate(390 120)"><path d="M-120 20a34 34 0 0 1 10 -66a52 52 0 0 1 96 -22a44 44 0 0 1 82 20a36 36 0 0 1 18 68z" fill="#4b5573"/><path d="M-120 20a34 34 0 0 1 -8 -44q50 34 220 20a36 36 0 0 1 -6 24z" fill="#353d58"/><path d="M-62 22l-22 44h18l-14 40l44 -54h-20l18 -30zM38 22l-18 36h16l-10 34l36 -46h-16l12 -24z" fill="#ffe58a"/><circle cx="-36" cy="-16" r="9" fill="#fff"/><circle cx="18" cy="-16" r="9" fill="#fff"/><circle cx="-33" cy="-14" r="4"/><circle cx="21" cy="-14" r="4"/><path d="M-52 -32l26 9M34 -32l-26 9M-26 8q17 -12 34 0" stroke="#1c2454" stroke-width="5" fill="none" stroke-linecap="round"/>${[0,1,2].map(i=>`<rect x="${-66+i*40}" y="-104" width="34" height="14" rx="7" stroke="#1c2454" stroke-width="2" fill="${i<boss.hp?'#d2452c':'#fff'}"/>`).join('')}</g>`;return h},
+ read:(S,f,b)=>b.hp?[['fall','?'],['ahead','?'],['arrives with','?']]:[['time',n1(S.T*f)+' s'],['fallen',n1(5*(S.T*f)**2)+' m'],['gap to the boat',n1(S.c*S.T*(1-f))+' m']],
+ key:'<span class="g">red: path of the packet seen from the bank</span>'}],
+idea:'Two directions, one clock. And if two things move, sit on one of them.',
+teach:{q:'A friend is stuck on a projectile problem. Tell him in two sentences what to do first, and why.',a:'Split the motion into two directions that do not disturb each other, and ask which one fixes the time. Find the time there and use it in the other direction. If the target moves, sit on it first, so that only one thing moves.'},
+reward:{t:'Reward: a throw that never lands',p:'The Moon is a projectile. In one second it goes about 1 km sideways, and in the same second it falls about 1.4 mm towards the Earth, exactly like your bag, only more weakly. But the Earth is round and its surface curves away. So the Moon falls and falls and never lands. Newton saw this, and the chapter Gravitation begins here.'}});
+}
+</script></body></html>

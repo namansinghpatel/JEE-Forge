@@ -1,6 +1,7 @@
 # Quadratic Equations — Formula Sheet
 
 > One page for the night before a test. **Print it:** [formula-sheet.pdf](./assets/formula-sheet.pdf)
+> ⚡ **Flash sheet** (opens in the browser, on laptop and phone): [open](https://namansinghpatel.github.io/JEE-Forge/flash/m02-quadratic-equations.html)
 > Not sure where a formula comes from? Go to [Concepts](./01-concepts.md).
 
 ![Quadratic Equations formula sheet](./assets/formula-sheet.png)

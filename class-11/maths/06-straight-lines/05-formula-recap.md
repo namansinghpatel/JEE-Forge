@@ -1,6 +1,7 @@
 # Straight Lines — Formula Sheet
 
 > One page for the night before a test. **Print it:** [formula-sheet.pdf](./assets/formula-sheet.pdf)
+> ⚡ **Flash sheet** (opens in the browser, on laptop and phone): [open](https://namansinghpatel.github.io/JEE-Forge/flash/m06-straight-lines.html)
 > Not sure where a formula comes from? Go to [Concepts](./01-concepts.md).
 
 ![Straight Lines formula sheet](./assets/formula-sheet.png)

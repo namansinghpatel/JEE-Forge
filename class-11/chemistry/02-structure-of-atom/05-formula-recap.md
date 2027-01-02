@@ -1,6 +1,7 @@
 # Structure of Atom — Formula Sheet
 
 > One page for the night before a test. **Print it:** [formula-sheet.pdf](./assets/formula-sheet.pdf)
+> ⚡ **Flash sheet** (opens in the browser, on laptop and phone): [open](https://namansinghpatel.github.io/JEE-Forge/flash/c02-structure-of-atom.html)
 > Not sure where a formula comes from? Go to [Concepts](./01-concepts.md).
 
 ![Structure of Atom formula sheet](./assets/formula-sheet.png)

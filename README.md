@@ -15,6 +15,14 @@ useful to any student preparing for JEE, not just one.
 
 ---
 
+## 🎮 Games and flash sheets
+
+**[Open JEE-Forge in the browser](https://namansinghpatel.github.io/JEE-Forge/)**: one game per chapter (Kinematics is the first) and the flash sheets. Works on laptop and phone.
+
+> GitHub shows an `.html` file only as code. So games and flash sheets live in `docs/`, and GitHub Pages turns this folder into a website.
+
+---
+
 ## 📂 What's inside each topic
 
 Every topic folder follows the same mold:
@@ -24,7 +32,7 @@ Every topic folder follows the same mold:
 | `01-concepts.md` | **Forge** | First-principles explanations, derivations, diagrams (LaTeX + Mermaid + SVG) |
 | `02-solved-numericals.md` | **Forge** | 10 basic · 15 medium · 10 advanced — fully worked |
 | `03-practice.md` | **Range** | 10 basic · 15 medium · 10 advanced — with hints + collapsible solutions |
-| `04-deep-dive.md` | **Forge+** | JEE Advanced depth, common traps, previous-year-question (PYQ) patterns |
+| `04-deep-dive.md` | **Forge+** | From the surface to JEE Advanced depth, one connected step at a time; common traps |
 | `05-formula-recap.md` | **Range** | One-page revision cheat sheet |
 | `06-iit-jee.md` | **Range** | Questions really asked in JEE Main and Advanced, with strategy and solution. Ends with "JEE Questions by Me" |
 | `07-exam-tips.md` | **Range** | Exam tips on one page: how the exam asks, ideas beyond the school book |

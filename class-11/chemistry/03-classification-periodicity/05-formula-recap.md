@@ -1,6 +1,7 @@
 # Periodicity — Formula Sheet
 
 > One page for the night before a test. **Print it:** [formula-sheet.pdf](./assets/formula-sheet.pdf)
+> ⚡ **Flash sheet** (opens in the browser, on laptop and phone): [open](https://namansinghpatel.github.io/JEE-Forge/flash/c03-periodicity.html)
 > Not sure where a rule comes from? Go to [Concepts](./01-concepts.md).
 
 ![Periodicity formula sheet](./assets/formula-sheet.png)
