@@ -1,0 +1,123 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8">
+<title>The compass of the lost expedition</title>
+<meta name="claude:search" content="Bar magnet, swinging needle, cutting a magnet, Curie law, iron core">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<link rel="stylesheet" href="quest.css"></head><body>
+<header class="w"><h1>The compass of the lost expedition</h1><p>A hundred years ago an expedition vanished in an old temple. Its doors have no keys, only magnets. Follow the needle through five rooms, then open the vault.</p><div id="xp"></div></header>
+<nav class="w" id="map" aria-label="Stages"></nav>
+<main class="w"><section id="sim" aria-label="Simulator"><svg id="riv" viewBox="0 0 720 366" role="img" aria-label="Moving picture of this stage"></svg>
+<div id="ctl"><div id="read"></div><div id="sl"></div><div><button class="go" id="run">Launch</button></div><div id="say" role="status"></div><div id="key"></div></div></section>
+<section id="les"></section></main>
+<div class="w foot"><button id="free">Revision mode: open all stages</button><a href="../index.html">All games and flash sheets</a></div>
+<script src="quest.js"></script>
+<script>
+{
+const C={b:'#1d5fb8',s:'#0c7d74',g:'#b3202a',i:'#1c2454',m:'#59608a'},
+ mid=(x,y,s,c=C.i)=>txt(x,y,s,`text-anchor="middle" style="fill:${c}"`),
+ lab=(x,y,s,c=C.i,a='start')=>txt(x,y,s,`text-anchor="${a}" style="fill:${c}"`),
+ rc=(x,y,w,h,c,o='')=>`<rect x="${x}" y="${y}" width="${Math.max(0,w)}" height="${Math.max(0,h)}" fill="${c}" ${o}/>`,
+ ci=(x,y,r,c,o='')=>`<circle cx="${x}" cy="${y}" r="${r}" fill="${c}" ${o}/>`,
+ ln=(d,c=C.i,w=2.5,o='')=>`<path d="${d}" fill="none" stroke="${c}" stroke-width="${w}" stroke-linecap="round" stroke-linejoin="round" ${o}/>`,
+ dash='stroke-dasharray="7 7"',hp=(x,y,b)=>[0,1,2].map(i=>rc(x+i*39,y,33,14,i<b.hp?'#d2452c':'#fff',`rx="7" stroke="#1c2454" stroke-width="2"`)).join('');
+const W='#fff',Y_='#ffe08a',lw=(x,y,s,c=W,a='start')=>txt(x,y,s,`text-anchor="${a}" style="fill:${c}"`),ff=x=>x.toFixed(1),
+ tor=(x,y,f)=>`<path d="M${x-5} ${y}h10l-3 44h-4z" fill="#6b4226" stroke="${C.i}" stroke-width="2"/>`+ci(x,y-10,34,'#ffb347','opacity=".22"')+`<path d="M${x-10} ${y}Q${x-14} ${y-18} ${ff(x+3*Math.sin(f*40))} ${y-34}Q${x+14} ${y-18} ${x+10} ${y}z" fill="#ffb347" stroke="#e8796a" stroke-width="2"/>`,
+ cave=(f=0,c='#4a3a36',l=1)=>{let s=rc(0,0,720,366,c);for(let j=0;j<7;j++)for(let i=0;i<9;i++)s+=rc(i*84-(j%2)*42,j*44,82,42,(i*3+j*5)%4?'#54433e':'#5d4b45','rx="4"');return s+rc(0,306,720,60,'#3a2d2a')+ln('M0 306H720','#2a1f1d',4)+(l?tor(36,110,f)+tor(684,110,f+.4):'')},
+ mg=(x,y,L,h,t=1)=>rc(x-L/2,y-h/2,L/2,h,'#4a9fd0',`stroke="${C.i}" stroke-width="2.5"`)+rc(x,y-h/2,L/2,h,'#e8796a',`stroke="${C.i}" stroke-width="2.5"`)+(t?lw(x-L/4,y+6,'S',W,'middle')+lw(x+L/4,y+6,'N',W,'middle'):''),
+ ndl=(x,y,L,a,w=9)=>{const r=a/57.2958,ux=Math.cos(r),uy=-Math.sin(r);const P=(s,c)=>`<path d="M${ff(x+s*L*ux)} ${ff(y+s*L*uy)}L${ff(x-w*uy)} ${ff(y+w*ux)}L${ff(x+w*uy)} ${ff(y-w*ux)}z" fill="${c}" stroke="${C.i}" stroke-width="2"/>`;return P(-1,'#4a9fd0')+P(1,'#e8796a')+ci(x,y,5,C.i)},
+ door=(x,o)=>rc(x,90,110,216,'#1a1210',`stroke="#2a1f1d" stroke-width="6"`)+(o>0?rc(x+10,120,90,186,'#ffe9a0','opacity=".5"'):'')+rc(x,90-200*o+0,110,Math.max(0,216-0),'#8a6f4a',`stroke="${C.i}" stroke-width="3" clip-path="inset(${200*o}px 0 0 0)"`);
+const DR=(x,o)=>rc(x,90,110,216,'#1a1210')+(o>0?rc(x,90,110,216,'#ffe9a0',`opacity="${ff(o*.7)}"`):'')+rc(x,90,110,216*(1-o),'#8a6f4a',`stroke="${C.i}" stroke-width="3"`)+(o<.5?ci(x+55,90+(216*(1-o))/2,18,'#6b5436',`stroke="${C.i}" stroke-width="3"`):'')+rc(x,90,110,216,'none',`stroke="#2a1f1d" stroke-width="7"`);
+Quest({key:'magnetism-matter',rank:['Tourist','Needle reader','Swing counter','Magnet cutter','Keeper of the cold','Iron master','Finder of the expedition'],levels:[
+{n:'The stone sensor',btn:'Hold it there',sec:2.6,v:{q:32},sl:{q:['Distance from the centre',12,40,2,' cm']},
+ story:'The first door opens when its stone sensor feels exactly 50 µT. You have a small bar magnet with m = 2 A m². You point it at the stone, along its axis. How far away?',
+ calc(S){S.B=.4/(S.q/100)**3/1;S.T=2.4},keep:S=>({}),
+ draw(S,f){const ok=S.q===20,x=548-10*S.q,o=ok?Math.max(0,f-.55)/.45:0,p=f>0?.5+.5*Math.sin(f*30):0;
+  return cave(f)+DR(570,Math.min(1,o))+ci(548,200,13,ok&&f>.4?'#8ff0c0':'#8fa3cc',`stroke="${W}" stroke-width="3"`)+[0,1,2].map(i=>{const r=ff(30+((f*3+i/3)%1)*Math.max(20,(548-x)-40));return f>0&&!ok||f>0&&f<.6?ln(`M${ff(x+30+ +r*.85)} ${ff(200- +r*.22)}Q${ff(x+36+ +r*.9)} 200 ${ff(x+30+ +r*.85)} ${ff(200+ +r*.22)}`,'#ffe08a',3,`opacity="${ff(.9-((f*3+i/3)%1)*.7)}"`):''}).join('')+mg(x,200,60,24)+ln(`M${x} 232V250M${x} 241H548M548 232V250`,W,2)+lw((x+548)/2,268,S.q+' cm',W,'middle')+lw(548,170,'sensor',W,'middle')+(f>.8&&!ok?lw(360,110,S.B>50?'too strong: nothing moves':'too weak: nothing moves',Y_,'middle'):'')},
+ read:S=>[['field at the stone',n1(S.B)+' µT'],['twice as far','8 times weaker']],key:'',
+ guess:{q:'You go from 10 cm to 20 cm. The field of the small magnet becomes …',o:['half','a quarter','an eighth'],c:2,r:'N and S nearly cancel far away. What is left falls with r³.'},
+ go:'Give the stone exactly 50 µT.',ok:S=>S.q===20,hit:'50 µT at 20 cm. Stone grinds on stone …',miss:S=>S.B>50?'Too strong. Go farther away.':'Too weak. Come closer.',
+ pic:S=>{const X=q=>40+8.2*q,Y=b=>200-.75*b;let d='';for(let q=12;q<=40;q+=.5)d+=(d?'L':'M')+ff(X(q))+' '+ff(Math.max(14,Y(4e5/q**3)));return ln('M40 15V200H388')+ln(d,C.g,3.5)+ln(`M40 ${Y(50)}H380`,C.s,2,dash)+ci(ff(X(S.q)),ff(Math.max(14,Y(S.B))),8,C.b)+lab(48,26,'field')+lab(310,222,'distance')+lab(310,Y(50)-8,'50 µT',C.s)},alt:'Field against distance',sync:'q',
+ steps:[{p:'On the axis: B = 10⁻⁷ × 2m ÷ r³.',q:'With m = 2 and r = 0.2 m?',o:['5 × 10⁻⁵ T','2 × 10⁻⁶ T','1 × 10⁻⁵ T'],c:0,r:'4 × 10⁻⁷ ÷ 0.008.'},
+ {p:'Turn the magnet so that the stone lies <b>beside</b> it, at the same distance.',q:'The field there is …',o:['the same','half, and the other way round','zero'],c:1,r:'Axis 2, side 1 and backwards.'},
+ {p:'From where do you measure r?',q:'From …',o:['the N pole','the centre of the magnet'],c:1,r:'For a small magnet the centre counts.'}],
+ res:'axis: 10⁻⁷ · 2m ÷ r³ &nbsp; side: 10⁻⁷ · m ÷ r³, backwards',
+ ck:[()=>{const t=pick([0,1]),m=pick([1,2,4,5]),r=pick([10,20,50]),s=+(m*.1/(r/100)**3).toFixed(4);return t?{q:`A short magnet has m = ${m} A m². What is its field <b>beside</b> it (on the side line), ${r} cm from the centre, in µT?`,a:s,u:'µT',h:'10⁻⁷ · m ÷ r³',s:`10⁻⁷ × ${m} ÷ ${r/100}³ = ${s} µT.`,t:[[2*s,'That is the field on the axis.']]}:{q:`On the axis of a short magnet the field is ${8*m} µT at ${r} cm. What is it at ${2*r} cm, on the axis?`,a:m,u:'µT',h:'r³',s:`2³ = 8 times weaker: ${m} µT.`,t:[[4*m,'Not 1/r.'],[2*m,'Not 1/r²: both poles together give 1/r³.']]}}]},
+{n:'The swinging needle',btn:'Let it swing',sec:4,v:{q:40},sl:{q:['Field of the coil and the Earth',20,300,20,' µT']},
+ story:'In the second room a stone head listens to a rhythm: one full swing in exactly 2 seconds. Your needle needs 4 seconds in the field of the Earth, 40 µT. With a coil you can make the field stronger.',
+ calc(S){S.t=4*Math.sqrt(40/S.q);S.T=4},keep:S=>({}),
+ draw(S,f){const a=34*Math.cos(2*Math.PI*f*4/S.t),ok=S.q===160,o=ok?Math.max(0,f-.7)/.3:0,lit=Math.floor(f*4/2);
+  return cave(f)+DR(570,Math.min(1,o))+ci(260,190,118,'#fffdf5',`stroke="${C.i}" stroke-width="5"`)+[-80,-40,0,40,80].map(d=>{const L=Math.sqrt(118*118-d*d)-14,n=Math.round(S.q/60);return Math.abs(d)/40<=n?arrow(260-L,190+d,260+L,190+d,'#b9c6dc',2+S.q/110):''}).join('')+ndl(260,190,92,f>0?a:34)
+   +`<path d="M440 306V210Q440 160 480 160T520 210V306z" fill="#8a6f4a" stroke="${C.i}" stroke-width="3"/>`+ci(466,206,8,ok&&f>.5?'#8ff0c0':'#1a1210')+ci(494,206,8,ok&&f>.5?'#8ff0c0':'#1a1210')+ln('M464 246H496',C.i,4)+ci(480,130+ (f>0&&(f*4%2)<.25?-4:0),12,f>0&&(f*4%2)<.25?'#ffe08a':'#6b5436',`stroke="${C.i}" stroke-width="2.5"`)+lw(480,108,'beat: 2 s',W,'middle')+(f>.05?lw(260,344,(f*4).toFixed(1)+' s, swings: '+(f*4/S.t).toFixed(1),W,'middle'):'')},
+ read:S=>[['field',S.q+' µT'],['one swing',S.t.toFixed(2)+' s']],key:'',
+ guess:{q:'For half the swing time you need …',o:['twice the field','four times the field','half the field'],c:1,r:'T goes with 1/√B. So B goes with 1/T².'},
+ go:'Find the field for a swing of 2 s.',ok:S=>S.q===160,hit:'Swing and beat fit together. The stone head smiles.',miss:S=>S.t>2?'The needle is too slow.':'The needle is too fast.',
+ pic:S=>{const X=b=>40+1.12*b,Y=t=>205-32*t;let d='';for(let b=20;b<=300;b+=5)d+=(d?'L':'M')+ff(X(b))+' '+ff(Y(4*Math.sqrt(40/b)));return ln('M40 15V205H388')+ln(d,C.g,3.5)+ln(`M40 ${Y(2)}H380`,C.s,2,dash)+ci(ff(X(S.q)),ff(Y(S.t)),8,C.b)+lab(48,24,'swing time')+lab(320,228,'field')+lab(340,Y(2)-8,'2 s',C.s)},alt:'Swing time against field',sync:'q',
+ steps:[{p:'The field turns the needle back with m B sin θ, like gravity turns a pendulum back.'},
+ {p:'T = 2π √(I ÷ (m B)).',q:'What makes it slower?',o:['a heavier, longer needle','a stronger magnet'],c:0,r:'More inertia I: slower. Larger m: faster.'},
+ {p:'40 µT gives 4 s. For 2 s:',q:'B = ?',o:['80 µT','160 µT','20 µT'],c:1,r:'4 times.'}],
+ res:'T = 2π √(I ÷ mB) &nbsp; U = −m B cos θ',
+ ck:[()=>{const t=pick([0,1]);if(t){const k=pick([2,3,1.5]),T=pick([2,3,4,6]),B=pick([20,30,40]);return{q:`A needle swings in ${T} s where the field is ${B} µT. In a cave the same needle swings in ${+(T/k).toFixed(3)} s. How strong is the field in the cave?`,a:+(B*k*k).toFixed(3),u:'µT',h:'B goes with 1/T².',s:`(${T} ÷ ${+(T/k).toFixed(2)})² = ${k*k} times: ${B*k*k} µT.`,t:[[B*k,'Square the ratio.'],[B/k/k,'Faster means stronger.']]}}
+  const m=pick([.5,1,2]),B=pick([.1,.2,.4]),[x,n]=pick([[60,.5],[90,1],[180,2]]);return{q:`A magnet (m = ${m} A m²) points along a field of ${B} T. How much work turns it by ${x}°?`,a:+(m*B*n).toFixed(4),u:'J',h:'m B (1 − cos θ)',s:`${m} × ${B} × ${n} = ${+(m*B*n).toFixed(3)} J.`,t:[[x===90?-1:m*B*Math.sin(x/57.29578),'That is the torque.']]}}]},
+{n:'The broken magnet',btn:'Cut and swing',sec:3.4,v:{q:5},sl:{q:['Number of equal pieces',1,6,1,'']},
+ story:'The third lock takes only a magnet that swings in 2 seconds. Yours is long and needs 6 seconds. There is a saw. You cut it <b>across</b> into equal pieces and take one of them.',
+ calc(S){S.t=6/S.q;S.T=3.4},keep:S=>({}),
+ draw(S,f){const n=S.q,L=300,u=Math.min(1,f*3),w=L/n,ok=n===3,o=ok?Math.max(0,f-.7)/.3:0;let s='';for(let i=0;i<n;i++){const x=70+w*(i+.5)+u*i*8;s+=(i===0&&f>.36?'':mg(x,130,w,30,w>46))}
+  if(f>.33&&f<.36)s+='';const a=f>.36?36*Math.cos(2*Math.PI*(f-.36)*3.4/S.t):0;
+  return cave(f)+DR(570,Math.min(1,o))+rc(50,146,390,14,'#8a5a34',`stroke="${C.i}" stroke-width="2"`)+s+(f>0&&f<.33?ln(`M${70+w} ${96+20*Math.abs(Math.sin(f*40))}v44`,W,4):'')+ln('M240 170V186',W,2)+(f>.36?`<g transform="rotate(${ff(-a)} 240 240)">${mg(240,240,Math.min(w,190),26,w>46)}</g>`+ln('M240 170V228',W,2):lw(240,250,'one piece swings here','#d8c9b0','middle'))+lw(470,200,f>.36?'1 swing:':'','#d8c9b0')+lw(470,226,f>.36?S.t.toFixed(1)+' s':'',Y_)},
+ read:S=>[['moment of a piece',S.q>1?'m ÷ '+S.q:'m'],['its inertia',S.q>1?'I ÷ '+S.q**3:'I'],['swing time',S.t.toFixed(1)+' s']],key:'',
+ guess:{q:'You cut a magnet in the middle. You get …',o:['one N pole and one S pole','two smaller magnets with N and S each','two pieces of plain iron'],c:1,r:'Every atom is a little magnet. Each cut shows a new pair of poles.'},
+ go:'Cut a piece that swings in 2 s.',ok:S=>S.q===3,hit:'One third of the length, one third of the time.',miss:S=>S.t>2?'Still too slow.':'Too short: it swings too fast.',
+ pic:S=>{let s=ln('M40 20V200H380');for(let n=1;n<=6;n++){const h=28*6/n;s+=rc(30+54*n-18,200-h,36,h,n===S.q?'#f6b8a6':'#dfe6f2',`stroke="${n===S.q?C.g:C.m}" stroke-width="2.5"`)+mid(30+54*n,222,n)+mid(30+54*n,ff(192-h),+(6/n).toFixed(1)+' s',n===S.q?C.g:C.m)}return s},alt:'Swing time for the number of pieces',sync:'q',
+ steps:[{p:'Cut across: the same cross section, so the same poles. Length one third: moment m ÷ 3.'},
+ {p:'Inertia M L² ÷ 12: mass one third <b>and</b> length² one ninth.',q:'I becomes …',o:['I ÷ 3','I ÷ 9','I ÷ 27'],c:2,r:'3 × 9 = 27.'},
+ {p:'T goes with √(I ÷ m) = √(1/27 × 3) = 1/3. And if you cut <b>along</b> the length instead?',q:'T …',o:['stays the same','becomes a third'],c:0,r:'I and m both get n times smaller: the ratio stays.'}],
+ res:'across: m ÷ n, T ÷ n &nbsp; along: m ÷ n, T stays',
+ ck:[()=>{const t=pick([0,1,2]),n=pick([2,3,4]),T=pick([2,3,6,12]),m=pick([2,4,6]);if(t===0)return{q:`A magnet swings in ${T} s. It is cut <b>across</b> into ${n} equal pieces. Swing time of one piece?`,a:+(T/n).toFixed(4),u:'s',h:'I ÷ n³, m ÷ n.',s:`${T} ÷ ${n} = ${+(T/n).toFixed(2)} s.`,t:[[T,'That is for a cut along the length.'],[T/Math.sqrt(n),'The inertia falls with n³.']]};
+  if(t===1)return{q:`A magnet swings in ${T} s. It is cut <b>along its length</b> into ${n} equal strips. Swing time of one strip?`,a:T,u:'s',h:'Both I and m become n times smaller.',s:`The ratio stays: ${T} s.`,t:[[T/n,'That is for a cut across.']]};
+  return{q:`A thin magnet with m = ${m} A m² is bent to a <b>half circle</b>. Its new moment?`,a:+(2*m/Math.PI).toFixed(4),u:'A m²',h:'Distance of the poles: 2R. Old length: πR.',s:`${m} × 2 ÷ π = ${(2*m/Math.PI).toFixed(2)} A m².`,t:[[m,'The poles are nearer now.'],[m/2,'2R ÷ πR is not 1/2.']]}}]},
+{n:'The cold salt',btn:'Cool the salt',sec:3,v:{q:250},sl:{q:['Temperature',25,300,25,' K']},
+ story:'A crystal of blue salt is the fourth key. At 300 K it is only weakly magnetic: χ = 3 × 10⁻⁴. The lock needs χ = 12 × 10⁻⁴. The expedition left a cooling machine behind.',
+ calc(S){S.c=900/S.q;S.T=2.6},keep:S=>({}),
+ draw(S,f){const ok=S.q===75,o=ok?Math.max(0,f-.7)/.3:0,g=Math.min(1,f*2),T=300-(300-S.q)*g;let s='';for(let i=0;i<6;i++)for(let j=0;j<4;j++){const k=i*7+j*13,a=(.15+T/300*2.6)*Math.sin(f*(6+k%5)*2.2+k),x=190+48*i,y=130+42*j;s+=arrow(x-15*Math.cos(a),y+15*Math.sin(a),x+15*Math.cos(a),y-15*Math.sin(a),'#1d5fb8',4)}
+  return cave(f)+DR(570,Math.min(1,o))+`<path d="M150 106L186 92H460L486 120V262L450 284H178L150 258z" fill="rgb(${Math.round(205-60*(1-T/300))},${Math.round(225-5*(1-T/300))},250)" stroke="${C.i}" stroke-width="4"/>`+s+arrow(200,76,420,76,Y_,4)+lw(190,70,'field',Y_,'end')+lw(318,336,Math.round(T)+' K',W,'middle')+lw(318,300,'(order drawn much too large)','#d8c9b0','middle')+(T<160?[120,520].map((x,i)=>lw(x,330,'❄',W,'middle')).join(''):'')},
+ read:S=>[['temperature',S.q+' K'],['χ',n1(S.c)+' × 10⁻⁴']],key:'',
+ guess:{q:'You cool a <b>copper</b> key (diamagnetic) in the same way. Its χ …',o:['grows a lot','stays nearly the same','becomes positive'],c:1,r:'Diamagnetic moments are made by the field itself. There is nothing that heat could mix up.'},
+ go:'Cool it until χ = 12 × 10⁻⁴.',ok:S=>S.q===75,hit:'Cold and in line. The lock pulls the crystal in.',miss:S=>S.c<12?'Still too much disorder. Colder!':'Now it is too strongly magnetic.',
+ pic:S=>{const X=t=>40+1.12*t,Y=c=>205-5*c;let d='';for(let t=24;t<=300;t+=4)d+=(d?'L':'M')+ff(X(t))+' '+ff(Y(900/t));return ln('M40 10V205H388')+ln(d,C.g,3.5)+ln(`M40 ${Y(12)}H380`,C.s,2,dash)+ci(ff(X(S.q)),ff(Y(S.c)),8,C.b)+lab(50,20,'χ')+lab(290,228,'temperature')+lab(350,Y(12)-8,'12',C.s)},alt:'Susceptibility against temperature',sync:'q',
+ steps:[{p:'Each atom is a tiny magnet. The field wants order, heat wants disorder.'},
+ {p:'Curie: χ × T stays the same.',q:'3 × 300 = 12 × T. T = ?',o:['75 K','1200 K','100 K'],c:0,r:'900 ÷ 12.'},
+ {p:'And iron above 770 °C?',q:'It is …',o:['still a strong magnet','only paramagnetic'],c:1,r:'Above the Curie point heat breaks the domains.'}],
+ res:'Curie: χ T = constant (T in kelvin) &nbsp; dia: no change',
+ ck:[()=>{const t=pick([0,1]);if(t){const c=pick([2,3,4,6]),k=pick([2,3,4]);return{q:`A paramagnet has χ = ${c} × 10⁻⁴ at 27 °C. At which temperature <b>in kelvin</b> is it ${c*k} × 10⁻⁴?`,a:300/k,u:'K',h:'27 °C = 300 K.',s:`300 ÷ ${k} = ${300/k} K.`,t:[[27/k,'Kelvin first!'],[300*k,'Warmer means less order.']]}}
+  const M=pick([6,8,12]),a=pick([2,3]),b=pick([2,4]);return{q:`A salt has M = ${M} A/m at ${.1*a*2} T and 4 K. What is M at ${.2} T and ${4*b} K?`.replace(/(\d\.\d)\d{5,}/g,'$1'),a:+(M/a/b).toFixed(4),u:'A/m',h:'M goes with B ÷ T.',s:`Field ${a} times weaker, ${b} times warmer: ${M} ÷ ${a*b} = ${+(M/a/b).toFixed(2)} A/m.`,t:[[M/a,'It is warmer, too.'],[M/b,'The field is weaker, too.']]}}]},
+{n:'The iron crane',btn:'Switch on',sec:3,v:{q:.5},sl:{q:['Current',.5,4,.5,' A']},
+ story:'A heavy iron slab blocks the way. You build an electromagnet: 1000 turns per metre, a soft iron core with μᵣ = 500. The slab comes up at 1.26 T. Save your battery: take no more current than you need.',
+ calc(S){S.H=1000*S.q;S.B=Math.min(1.7,4*Math.PI*1e-4*.5*S.H*1);S.T=2.8},keep:S=>({}),
+ draw(S,f){const up=S.B>1.25,g=up?Math.max(0,Math.min(1,(f-.25)/.5)):0,y=276-96*g,n=Math.round(S.B*6);return cave(f)+rc(330,0,60,60,'#55698a',`stroke="${C.i}" stroke-width="3"`)+ln('M360 0V40','#8f9bb5',8)+rc(322,40,76,124,'#8f9bb5',`stroke="${C.i}" stroke-width="3"`)+Array.from({length:8},(_,i)=>rc(312,50+i*13,96,8,'#d98a3c',`rx="4" stroke="${C.i}" stroke-width="1.5"`)).join('')+(f>0?Array.from({length:n},(_,i)=>{const u=(i+.5)/n*2-1;return ln(`M${ff(360+30*u)} 166Q${ff(360+60*u)} 200 ${ff(360+96*u)} ${ff(y)}`,'#ffe08a',2,'opacity=".7"')}).join(''):'')+rc(220,ff(y),280,30,'#6b7488',`rx="4" stroke="${C.i}" stroke-width="3"`)+lw(360,ff(y+21),'iron slab',W,'middle')+(g>.9?lw(560,250,'the way is free!','#8ff0c0','middle'):f>.8?lw(560,250,'it does not move',Y_,'middle'):'')},
+ read:S=>[['H (coil)',S.H+' A/m'],['B (with iron)',S.B.toFixed(2)+' T'],['coil alone',(S.H*4*Math.PI*1e-4).toFixed(2)+' mT']],key:'',
+ guess:{q:'You push the iron core into the coil. The current stays. Which one grows?',o:['only B','only H','both'],c:0,r:'H = n I belongs to the coil. The iron adds its own magnetisation: B grows 500 times.'},
+ go:'Lift the slab with the smallest possible current.',ok:S=>S.q===2,hit:'2 A, and 500 times more field than the coil alone.',miss:S=>S.B<1.25?'The field is too weak.':S.B>=1.7?'It lifts, but you waste current: all domains are already in line (saturation).':'It lifts, but with less current it works too.',
+ pic:S=>{const X=i=>40+80*i,Y=b=>200-95*b;return ln('M40 15V200H388')+ln(`M40 200L${ff(X(2.706))} ${ff(Y(1.7))}H${X(4.2)}`,C.g,3.5)+ln(`M40 198H${X(4.2)}`,C.b,3)+ln(`M40 ${ff(Y(1.257))}H380`,C.s,2,dash)+ci(ff(X(S.q)),ff(Y(S.B)),8,C.b)+lab(48,20,'B')+lab(320,222,'current')+lab(300,ff(Y(1.7)-8),'saturation',C.g)+lab(220,186,'coil without iron',C.b)+lab(46,ff(Y(1.257)-8),'1.26 T',C.s)},alt:'B against current with and without iron',sync:'q',
+ steps:[{p:'H = n I = 1000 × 2 = 2000 A/m. That is the work of the coil.'},
+ {p:'B = μᵣ μ₀ H = 500 × 4π × 10⁻⁷ × 2000.',q:'= ?',o:['1.26 T','2.5 mT','12.6 T'],c:0,r:'Without iron it is 2.5 mT.'},
+ {p:'When you switch off, the slab must fall.',q:'You need iron with …',o:['a wide hysteresis loop','a narrow loop: small remanence'],c:1,r:'Soft iron forgets. Steel remembers: good for permanent magnets.'}],
+ res:'H = n I &nbsp; B = μᵣ μ₀ H &nbsp; μᵣ = 1 + χ',
+ ck:[()=>{const t=pick([0,1]),n=pick([500,1000,2000]),I=pick([.5,1,2]),k=pick([200,400,500]);if(t){const B=+(4*Math.PI*1e-7*n*I*k).toFixed(5);return{q:`A long coil has ${n} turns per metre and ${I} A. The core has μᵣ = ${k}. How strong is B inside?`,a:B,u:'T',h:'H = n I first, then μᵣ μ₀ H.',s:`H = ${n*I} A/m, B = ${k} × 4π × 10⁻⁷ × ${n*I} = ${B.toFixed(3)} T.`,t:[[n*I,'That is H.'],[B/k,'That is the coil without iron.']]}}
+  return{q:`A coil with ${n} turns per metre and ${I} A has a core with χ = ${k-1}. What is H inside the core, in A/m?`,a:n*I,u:'A/m',h:'Does H know about the core?',s:`H = n I = ${n*I} A/m, with or without core.`,t:[[n*I*k,'H does not change with the core.'],[n*I*(k-1),'That is M.']]}}]},
+{n:'The vault',boss:1,btn:'Open the vault',sec:4.6,wait:'The vault with the big compass waits …',won:'The needle points to the secret mark.',freed:'The diary of the expedition! They are all fine: they left by the back door.',
+ make(S){const m=pick([1,2,4,5]),r=pick([10,20]),s=m*.1/(r/100)**3,H=pick([25,30,40]),T=pick([4,6,8]),n=pick([2,4]),an=Math.atan(2*s/H)*57.29578;S.q=m;S.an=an;
+  return{text:`A short magnet with m = ${m} A m² lies east-west. On its axis, ${r} cm away, stands the big compass. The flat part of the field of the Earth is ${H} µT.`,hits:[
+  {q:'<b>Hit 1.</b> Field of the magnet at the compass, in µT?',a:+(2*s).toFixed(3),u:'µT',h:'Axis: 10⁻⁷ · 2m ÷ r³',s:`10⁻⁷ × ${2*m} ÷ ${r/100}³ = ${+(2*s).toFixed(1)} µT.`,t:[[s,'That is beside the magnet. The compass is on the axis: 2.']]},
+  {q:'<b>Hit 2.</b> By how many degrees does the compass turn away from north?',a:+an.toFixed(3),u:'°',h:'tan θ = magnet ÷ Earth',s:`tan θ = ${+(2*s).toFixed(1)} ÷ ${H} = ${(2*s/H).toFixed(2)}: ${an.toFixed(1)}°.`,t:[[90-an,'Turned round: magnet ÷ Earth.']]},
+  {q:`<b>Hit 3.</b> Hanging free in the field of the Earth, the magnet swings in ${T} s. You cut it across into ${n} equal parts. Swing time of one part, in s?`,a:T/n,u:'s',h:'T ÷ n for a cut across.',s:`${T} ÷ ${n} = ${T/n} s.`,t:[[T,'That is for a cut along.'],[T/Math.sqrt(n),'The inertia falls with n³.']]}]}},
+ calc(S){S.T=4},
+ draw(S,f,{boss}){const win=boss.hp<=0,g=Math.min(1,f*2.2),a=f>0?90-S.an*(1-Math.exp(-5*f)*Math.cos(f*30)):90,o=win?Math.max(0,Math.min(1,(f-.55)/.35)):0;
+  return cave(f)+DR(570,o)+(o>.6?rc(604,262,42,34,'#8a5a34',`stroke="${C.i}" stroke-width="2.5"`)+lw(625,285,'✎',Y_,'middle'):'')+ci(340,190,106,'#fffdf5',`stroke="${C.i}" stroke-width="6"`)+mid(340,110,'N')+mid(428,197,'E')+ndl(340,190,72,a,10)+mg(140,190,90,32)+arrow(200,190,228,190,Y_,4)+ln('M140 226V246M140 236H340M340 300V312',W,0)+arrow(480,240,480,150,'#a9d3f2',5)+lw(480,136,'Earth','#a9d3f2','middle')+hp(282,40,boss)},
+ read:(S,f,b)=>[['to do',b.hp>0?b.hp+' more':'done'],['moment',S.q+' A m²']]}
+],
+ idea:'Every magnet is a small arrow: it makes a field, it turns in a field, and you can add, cut and bend it like an arrow. In matter there are billions of such arrows. The field and the neighbours want order, heat wants disorder. Who wins decides whether a thing is a magnet.',
+ teach:{q:'Stick two paper clips to a magnet, one hanging from the other. Take the magnet away from the upper clip. Explain: why did the clips hold together, and why do they let go (almost) now?',a:'The magnet turned the domains of the first clip into line, so the clip became a magnet itself and did the same with the second. Soft iron forgets quickly: without the magnet the domains point in all directions again. A little order may stay: that is remanence.'},
+ reward:{t:'The strongest magnets in the sky',p:'Some dead stars are magnetars. Their field is about 10¹⁰ to 10¹¹ T, a thousand million times stronger than the best magnets we can build for long experiments. Even water, which is hardly magnetic at all, would be torn apart there. In 2004 a flare of such a star, about 50 000 light years away, was so strong that it changed the upper air of the Earth for a moment.'}});
+
+}
+</script></body></html>

@@ -1,0 +1,116 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8">
+<title>The stone observatory</title>
+<meta name="claude:search" content="Principal value, zigzag, triangle, sum of arctangents, telescoping">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<link rel="stylesheet" href="quest.css"></head><body>
+<header class="w"><h1>The stone observatory</h1><p>On the plain stands an old observatory of red sandstone, with stairs to the sky and rings as big as houses. Tonight a comet passes, for the first time in 800 years. Help Tara to set the great instruments: every one of them turns lengths into angles.</p><div id="xp"></div></header>
+<nav class="w" id="map" aria-label="Stages"></nav>
+<main class="w"><section id="sim" aria-label="Simulator"><svg id="riv" viewBox="0 0 720 366" role="img" aria-label="Moving picture of this stage"></svg>
+<div id="ctl"><div id="read"></div><div id="sl"></div><div><button class="go" id="run">Launch</button></div><div id="say" role="status"></div><div id="key"></div></div></section>
+<section id="les"></section></main>
+<div class="w foot"><button id="free">Revision mode: open all stages</button><a href="../index.html">All games and flash sheets</a></div>
+<script src="quest.js"></script>
+<script>
+{
+const C={b:'#1d5fb8',s:'#0c7d74',g:'#b3202a',i:'#1c2454',m:'#59608a'},
+ mid=(x,y,s,c=C.i)=>txt(x,y,s,`text-anchor="middle" style="fill:${c}"`),
+ lab=(x,y,s,c=C.i,a='start')=>txt(x,y,s,`text-anchor="${a}" style="fill:${c}"`),
+ rc=(x,y,w,h,c,o='')=>`<rect x="${x}" y="${y}" width="${Math.max(0,w)}" height="${Math.max(0,h)}" fill="${c}" ${o}/>`,
+ ci=(x,y,r,c,o='')=>`<circle cx="${x}" cy="${y}" r="${r}" fill="${c}" ${o}/>`,
+ ln=(d,c=C.i,w=2.5,o='')=>`<path d="${d}" fill="none" stroke="${c}" stroke-width="${w}" stroke-linecap="round" stroke-linejoin="round" ${o}/>`,
+ dash='stroke-dasharray="7 7"',hp=(x,y,b)=>[0,1,2].map(i=>rc(x+i*39,y,33,14,i<b.hp?'#d2452c':'#fff',`rx="7" stroke="#1c2454" stroke-width="2"`)).join('');
+const W='#fff',Y_='#ffe08a',lw=(x,y,s,c=C.i,a='start')=>txt(x,y,s,`text-anchor="${a}" style="fill:${c}"`),ff=x=>x.toFixed(1),st=`stroke="${C.i}" stroke-width="2.5"`,tr=(f,a,b)=>Math.min(1,Math.max(0,(f-a)/(b-a))),RD=Math.PI/180,
+ sig=(v,u='')=>(v<0?'−':'')+String(Math.abs(v))+u,
+ sky=f=>rc(0,0,720,366,'#1b2350')+[...Array(46)].map((_,i)=>ci((i*157)%720,8+(i*83)%230,1+(i%3)*.5,'#fff',`opacity="${ff(.4+.5*Math.abs(Math.sin(i+f*3)))}"`)).join('')+ci(654,54,20,'#f6efd2')+`<path d="M0 262Q120 236 260 256T520 250T720 258V300H0z" fill="#33407a"/>`+rc(0,290,720,76,'#a5603c')+rc(0,284,720,12,'#cf8458')+`<path d="M0 290V216H22V196H44V176H66V156H88V290z" fill="#c9764a" ${st}/>`,
+ girl=(x,y,ok)=>rc(x-20,y+20,40,66,'#2f8f83',`rx="12" ${st}`)+`<path d="M${x-20} ${y+30}L${x+20} ${y+62}" stroke="#ffd76a" stroke-width="6"/>`+ci(x,y,21,'#c98d5e',st)+`<path d="M${x-22} ${y-2}Q${x-20} ${y-26} ${x} ${y-25}Q${x+22} ${y-26} ${x+22} ${y-2}Q${x+8} ${y-14} ${x-4} ${y-13}Q${x-16} ${y-12} ${x-22} ${y-2}z" fill="#20160f"/>`+ln(`M${x+19} ${y-6}Q${x+34} ${y+18} ${x+24} ${y+40}`,'#20160f',7)+ci(x-7,y+1,2.4,C.i)+ci(x+7,y+1,2.4,C.i)+ln(ok?`M${x-8} ${y+9}q8 7 16 0`:`M${x-6} ${y+12}q6 -5 12 0`,C.i,2.5),
+ ray=(x,y,a,l,c,w=4)=>ln(`M${ff(x)} ${ff(y)}L${ff(x+l*Math.cos(a*RD))} ${ff(y-l*Math.sin(a*RD))}`,c,w),
+ arcp=(x,y,r,a,b,c,w=5)=>`<path d="M${[...Array(25)].map((_,i)=>{const t=(a+(b-a)*i/24)*RD;return`${ff(x+r*Math.cos(t))} ${ff(y-r*Math.sin(t))}`}).join('L')}" fill="none" stroke="${c}" stroke-width="${w}"/>`,
+ zz=t=>Math.round(Math.asin(Math.sin(t*RD))/RD);
+Quest({key:'inverse-trigonometry',rank:['Lamp carrier','Ring cleaner','Angle reader','Wheel keeper','Ramp builder','Beam guide','Master of the observatory'],levels:[
+{n:'The wheel of sine',btn:'Lock the wheel',sec:3,v:{q:-180},sl:{q:['The window begins at',-180,180,30,'°']},
+ story:'The big wheel shows angles, and the pointer shows only the height: the sine. To read an angle back from a height, a wooden window of 180° must cover the wheel. In it every height must appear exactly once, and the angles from 0° to 90° must be inside. Where does the window begin?',
+ calc(S){const a=S.q;S.one=a===-90||a===90;S.ac=a<=0&&a+180>=90;S.T=2.8},keep:S=>({}),
+ draw(S,f){const ok=S.q===-90,a=S.q*tr(f,0,.3),x=270,y=160,R=100,X=t=>430+.55*(t+180)*.72,Yy=s=>160-76*s,h=.96*Math.sin(tr(f,.35,.95)*2*Math.PI),L=[];for(let t=S.q;t<S.q+180;t+=1)if((Math.sin(t*RD)-h)*(Math.sin((t+1)*RD)-h)<=0)L.push(t+.5);return sky(f)+girl(118,204,ok&&f>.9)+ci(x,y,R,'#e0a06e',st)+ci(x,y,R-16,'#f5dcb8',st)+`<path d="M${x} ${y}L${[...Array(31)].map((_,i)=>{const t=(a+i*6)*RD;return`${ff(x+(R-16)*Math.cos(t))} ${ff(y-(R-16)*Math.sin(t))}`}).join('L')}z" fill="#8fc4ff" opacity=".55"/>`+ln(`M${x-R} ${y}H${x+R}`,C.m,2)+(f>.35?ln(`M${x-R-8} ${ff(y-84*h)}H${x+R+8}`,C.g,2.5,dash)+L.map(t=>ray(x,y,t,84,L.length>1?'#d2452c':'#2a7a34',4)+ci(ff(x+84*Math.cos(t*RD)),ff(y-84*Math.sin(t*RD)),7,L.length>1?'#d2452c':'#3fa34d',st)).join(''):'')+rc(424,64,276,200,'#fffdf5',`rx="10" ${st}`)+rc(ff(X(a)),74,ff(180*.396),170,'#8fc4ff','opacity=".45"')+ln('M428 160H696',C.m,2)+`<path d="M${[...Array(109)].map((_,i)=>{const t=-180+i*5;return`${ff(X(t))} ${ff(Yy(Math.sin(t*RD)))}`}).join('L')}" fill="none" stroke="${C.b}" stroke-width="3.5"/>`+[-90,0,90,180,270].map(t=>mid(X(t),258,sig(t),C.m)).join('')+(f>.9?lw(390,344,ok?'every height once, and the acute angles are in it':!S.one?'some heights appear twice, others never':'one-one, but the angles 0° to 90° are missing',W,'middle'):'')},
+ read:S=>[['window',sig(S.q)+'° to '+sig(S.q+180)+'°'],['each height once',S.one?'yes':'no'],['0° to 90° inside',S.ac?'yes':'no']],key:'',
+ guess:{q:'The same for cosine: which window?',o:['from −90° to 90°','from 0° to 180°'],c:1,r:'From −90° to 90° the cosine is never negative and has every value twice.'},
+ go:'Each height once, acute angles inside.',ok:S=>S.q===-90,hit:'The home piece of sin⁻¹: from −90° to 90°.',miss:S=>S.one?'The acute angles are missing.':'Some heights appear twice.',
+ pic:S=>{const X=t=>20+.67*(t+180),Y=s=>120-76*s;return rc(ff(X(S.q)),30,ff(.67*180),180,'#cfe4ff')+ln('M14 120H392')+`<path d="M${[...Array(109)].map((_,i)=>{const t=-180+i*5;return`${ff(X(t))} ${ff(Y(Math.sin(t*RD)))}`}).join('L')}" fill="none" stroke="${C.b}" stroke-width="3.5"/>`+[-90,90,270].map(t=>mid(X(t),222,sig(t,'°'),C.m)).join('')},alt:'Sine wave with a window',sync:'q',
+ steps:[{p:'sin⁻¹ x: the angle in the window whose sine is x.'},
+ {p:'sin⁻¹(−½)',q:'= ?',o:['−30°','330°','210°'],c:0,r:'All three have the sine −½, but only −30° is in the window.'},
+ {p:'cos⁻¹(−½), window 0° to 180°:',q:'= ?',o:['120°','−60°','−120°'],c:0,r:'180° − 60°.'}],
+ res:'sin, tan: −90° … 90°. cos, cot: 0° … 180°',
+ ck:[()=>{const [x,a]=pick([['½',60],['√3/2',30],['1/√2',45]]);return{q:`cos⁻¹(−${x}) in degrees?`,a:180-a,u:'°',h:'180° − cos⁻¹(+)',s:`180° − ${a}° = ${180-a}°.`,t:[[-a,'Cosine: take from 180°.'],[a,'The minus is missing.']]}},
+ ()=>{const a=pick([2,3,4]),b=pick([1,2,5]);return{q:`Domain of sin⁻¹((x − ${b}) ÷ ${a}): the largest allowed x?`,a:a+b,u:'',h:'input ≤ 1',s:`x − ${b} ≤ ${a}: x ≤ ${a+b}.`,t:[]}}]},
+{n:'The zigzag pointer',btn:'Turn the wheel',sec:3.4,v:{q:180},sl:{q:['Turn the wheel to',180,450,10,'°']},
+ story:'The pointer can only show sin⁻¹(sin θ): angles in the home piece. Tonight it must show 40°. But the wheel has already been turned to 180° and can only go on. To which angle do you turn it?',
+ calc(S){S.z=zz(S.q);S.T=3},keep:S=>({}),
+ draw(S,f){const ok=S.q===400,t=S.q*tr(f,0,.88),z=Math.asin(Math.sin(t*RD))/RD,x=230,y=160,X=a=>360+.72*a,Y=a=>160-.9*a;return sky(f)+girl(118,204,ok&&f>.9)+ci(x,y,76,'#e0a06e',st)+ci(x,y,62,'#f5dcb8',st)+ln(`M${x-76} ${y}H${x+76}`,C.m,1.5)+ray(x,y,t,60,C.g,5)+ci(ff(x+62*Math.cos(t*RD)),ff(y-62*Math.sin(t*RD)),8,C.g,st)+rc(344,62,350,200,'#fffdf5',`rx="10" ${st}`)+ln('M350 160H690',C.m,2)+ln(`M350 ${Y(40)}H690`,'#3fa34d',2,dash)+`<path d="M${[0,90,270,450].map((a,i)=>`${X(a)} ${Y([0,90,-90,90][i])}`).join('L')}" fill="none" stroke="${C.b}" stroke-width="3.5"/>`+ci(ff(X(t)),ff(Y(z)),8,C.g,st)+[90,180,270,360,450].map(a=>mid(X(a),a===270?152:178,a+'°',C.m)).join('')+lw(x,256,'shows '+sig(Math.round(z),'°'),Y_,'middle')+(f>.9?lw(390,344,ok?'360° + 40°: one full turn more':'the pointer shows '+sig(S.z,'°')+', not 40°',W,'middle'):'')},
+ read:S=>[['θ',S.q+'°'],['sin θ',ff(Math.sin(S.q*RD)*100)/100+''],['sin⁻¹(sin θ)',sig(S.z,'°')]],key:'',
+ guess:{q:'What does the pointer show at θ = 140°?',o:['140°','40°','−40°'],c:1,r:'sin 140° = sin 40°, and 40° is in the home piece.'},
+ go:'The pointer shows 40°.',ok:S=>S.q===400,hit:'From 270° to 450° the zigzag rises: θ − 360°.',miss:S=>S.q<270?'Here the zigzag still falls below zero.':'θ − 360° must be 40°.',
+ pic:S=>{const X=a=>20+.78*a,Y=a=>120-.9*a;return ln('M14 120H392')+`<path d="M${[0,90,270,450].map((a,i)=>`${X(a)} ${Y([0,90,-90,90][i])}`).join('L')}" fill="none" stroke="${C.b}" stroke-width="3.5"/>`+ln(`M${ff(X(S.q))} 120V${ff(Y(S.z))}`,C.g,2.5,dash)+ci(ff(X(S.q)),ff(Y(S.z)),8,C.g)+mid(200,232,S.q<=270?`180° − ${S.q}° = ${sig(180-S.q)}°`:`${S.q}° − 360° = ${sig(S.q-360)}°`,C.g)+lab(X(90)-20,30,'θ',C.b)+lab(150,60,'180° − θ',C.s)+lab(292,70,'θ − 360°',C.b)},alt:'Zigzag graph',sync:'q',
+ steps:[{p:'sin⁻¹(sin θ) = θ only in the home piece.'},
+ {p:'sin⁻¹(sin 250°)',q:'= ?',o:['−70°','70°','250°'],c:0,r:'180° − 250°.'},
+ {p:'cos⁻¹(cos 5), in radians:',q:'= ?',o:['2π − 5','5','5 − 2π'],c:0,r:'1.28: between 0 and π.'}],
+ res:'find the twin with the same sine at home',
+ ck:[()=>{const t=pick([110,130,160,200,220,250,300,310,340,380,420]);return{q:`sin⁻¹(sin ${t}°) in degrees?`,a:zz(t),u:'°',h:t<=270?'180° − θ':'θ − 360°',s:`${sig(zz(t))}°.`,t:[[t,'That is not in the home piece.'],[-zz(t),'Check the sign of the sine.']]}},
+ ()=>{const t=pick([4,5,6]),k=pick([0,1]);return{q:`${k?'cos⁻¹(cos ':'tan⁻¹(tan '}${t}) in radians, two decimals? (π = 3.1416)`,a:+(k?2*Math.PI-t:t-(t>4.72?2:1)*Math.PI).toFixed(2),tol:.02,u:'',h:k?'2π − θ':'subtract the nearest multiple of π',s:k?`6.28 − ${t}.`:`${t} − ${t>4.72?'6.28':'3.14'}.`,t:[[t,'Not in the home piece.']]}}]},
+{n:'The rope ladder',btn:'Hang the rope',sec:2.8,v:{q:1},sl:{q:['Height of the hook',.5,5,.5,' m']},
+ story:'A rope of 5 m leads from the hook on the wall to a ring in the ground. Its angle is sin⁻¹(height ÷ 5). Under the floor waits a stone slab, 3 m wide. It rises and must just fill the gap between wall and ring. How high is the hook?',
+ calc(S){S.b=Math.sqrt(25-S.q*S.q);S.a=Math.asin(S.q/5)/RD;S.T=2.6},keep:S=>({}),
+ draw(S,f){const ok=S.q===4,u=tr(f,0,.5),x0=300,y0=284,k=44,h=S.q*k*u,b=Math.sqrt(25-(S.q*u)**2)*k,c=tr(f,.55,.9);return sky(f)+girl(118,204,ok&&f>.9)+rc(250,40,50,246,'#c9764a',st)+[0,1,2,3,4,5].map(i=>ln(`M292 ${y0-i*k}H308`,W,2.5)+lw(284,y0-i*k+5,i,W,'end')).join('')+ln(`M${x0} ${ff(y0-h)}L${ff(x0+b)} ${y0}`,'#ffe08a',5)+ci(x0,ff(y0-h),8,'#8a93a5',st)+ci(ff(x0+b),y0,8,'#8a93a5',st)+arcp(x0+b,y0,34,180,180-Math.asin(S.q*u/5)/RD,C.g,4)+ln(`M${x0} 304H${ff(x0+b)}`,'#8ff0c0',3)+lw(x0+b/2,328,'gap '+ff(b/k)+' m','#8ff0c0','middle')+rc(x0+2,ff(362-72*c),128,20,c<1?'#b9a48c':ok?'#8fd9a0':'#e07a6a',st)+(c<1?'':lw(x0+66,ff(362-72*c+15),'3 m',C.i,'middle'))+(f>.9?lw(390,352,ok?'3, 4, 5: the slab just fits':S.b>3?'too wide: a hole stays open':'too narrow: the slab hits the ring',W,'middle'):'')},
+ read:S=>[['α = sin⁻¹('+ff(S.q/5)+')',ff(S.a)+'°'],['cos α',S.b/5>=.995?(S.b/5).toFixed(3):(S.b/5).toFixed(2)],['gap',S.b.toFixed(2)+' m']],key:'',
+ guess:{q:'cos(sin⁻¹ x) is …',o:['√(1 − x²)','1 − x'],c:0,r:'Triangle with hypotenuse 1: adjacent side √(1 − x²).'},
+ go:'A gap of exactly 3 m.',ok:S=>S.q===4,hit:'sin⁻¹ 4/5 = cos⁻¹ 3/5: one angle, two names.',miss:S=>S.b>3?'Still too wide.':'Too narrow.',
+ pic:S=>{const k=34,b=S.b*k,h=S.q*k,x=110,y=206;return`<path d="M${x} ${y}V${ff(y-h)}L${ff(x+b)} ${y}z" fill="#ffe08a" fill-opacity=".35" ${st}/>`+lab(x-34,ff(y-h/2+5),S.q,C.g)+mid(x+b/2,y+22,S.b.toFixed(2),C.b)+mid(ff(x+b/2+20),ff(y-h/2-12),'5')+lab(ff(x+b-52),y-8,'α',C.g)+lab(x+5,ff(y-h+36),'β',C.s)+lab(250,30,'α + β = 90°',C.s)},alt:'Right triangle',sync:'q',
+ steps:[{p:'α = sin⁻¹(4/5): opposite 4, hypotenuse 5, adjacent 3.'},
+ {p:'So tan α',q:'= ?',o:['4/3','3/4','5/4'],c:0,r:'sin⁻¹ 4/5 = tan⁻¹ 4/3.'},
+ {p:'sin⁻¹ x + cos⁻¹ x',q:'= ?',o:['90°','180°','it depends on x'],c:0,r:'The two acute angles of one triangle.'}],
+ res:'draw the triangle, read the new name',
+ ck:[()=>{const [a,b,c]=pick([[3,4,5],[5,12,13],[8,15,17],[7,24,25]]),[q,v,s]=pick([[`cos(sin⁻¹ ${a}/${c})`,b/c,`${b}/${c}`],[`tan(cos⁻¹ ${b}/${c})`,a/b,`${a}/${b}`],[`sin(tan⁻¹ ${b}/${a})`,b/c,`${b}/${c}`]]);return{q:`${q}? (fraction as a decimal number)`,a:+v.toFixed(3),tol:.006,u:'',h:`Triangle ${a}, ${b}, ${c}`,s:`${s} = ${v.toFixed(3)}.`,t:[]}},
+ ()=>{const d=pick([10,20,30]);return{q:`sin⁻¹ x = cos⁻¹ x + ${d}°. How large is sin⁻¹ x in degrees?`,a:45+d/2,u:'°',h:'u = 90° − u + '+d+'°',s:`2u = ${90+d}°: u = ${45+d/2}°.`,t:[[90+d,'Divide by 2.']]}}]},
+{n:'Two ramps, one turn',btn:'Fold the ramps',sec:3,v:{q:.5},sl:{q:['Second slope y',.5,5,.5,'']},
+ story:'The first mirror arm has the slope 2, so its angle is tan⁻¹ 2. On it stands a second arm with the angle tan⁻¹ y. Together they must make exactly 135°. Careful: the old calculating clock says something strange.',
+ calc(S){const y=S.q;S.a=Math.atan(2)/RD;S.b=Math.atan(y)/RD;S.s=S.a+S.b;S.c=Math.abs(1-2*y)<1e-9?null:Math.atan((2+y)/(1-2*y))/RD;S.T=2.8},keep:S=>({}),
+ draw(S,f){const ok=S.q===3,a=S.a*tr(f,0,.35),b=S.b*tr(f,.4,.85),x=400,y=284,L=176;return sky(f)+girl(118,204,ok&&f>.9)+ln(`M${x} ${y}V70`,'#8f9ad0',2,dash)+ray(x,y,135,216,'#8ff0c0',2)+lw(x-176,126,'135°','#8ff0c0','middle')+arcp(x,y,60,0,a,'#8fc4ff')+arcp(x,y,76,a,a+b,'#ff9a7a')+ray(x,y,a,L,'#8fc4ff',9)+(f>.4?ray(x,y,a+b,L,'#ff9a7a',9):'')+ci(x,y,12,'#ffe08a',st)+rc(560,110,140,92,'#5a3a24',`rx="10" ${st}`)+lw(630,134,'clock says',W,'middle')+lw(630,162,S.c===null?'error: ÷ 0':sig(Math.round(S.c*10)/10,'°'),Y_,'middle')+lw(630,188,'truth: '+ff(S.s)+'°','#8ff0c0','middle')+(f>.9?lw(390,344,ok?'63.4° + 71.6° = 135°':S.s<135?'only '+ff(S.s)+'°':'already '+ff(S.s)+'°',W,'middle'):'')},
+ read:S=>[['x · y',ff(2*S.q)],['(x + y)/(1 − xy)',S.c===null?'÷ 0':((2+S.q)/(1-2*S.q)).toFixed(2).replace('-','−')],['real sum',ff(S.s)+'°']],key:'',
+ guess:{q:'2 and 3 are both steeper than 45°. Then tan⁻¹ 2 + tan⁻¹ 3 is …',o:['more than 90°','less than 90°'],c:0,r:'So an answer like −45° must be repaired: + 180°.'},
+ go:'Together exactly 135°.',ok:S=>S.q===3,hit:'Formula: tan⁻¹(−1) = −45°. Plus 180° is 135°.',miss:S=>S.s<135?'Not far enough.':'Too far.',
+ pic:S=>{const x=200,y=200;return ln('M30 200H370')+ln('M200 200V20',C.m,1.5,dash)+arcp(x,y,46,0,S.a,C.b)+arcp(x,y,60,S.a,S.s,C.g)+ray(x,y,S.a,150,C.b,4)+ray(x,y,S.s,150,C.g,4)+(S.c!==null&&S.c<0?ray(x,y,S.c,46,C.m,3)+lab(246,238,'clock: '+sig(Math.round(S.c),'°'),C.m):'')+mid(200,238,ff(S.s)+'°',C.g)+lab(20,24,S.q*2>1?'xy > 1: add 180°':S.q*2===1?'xy = 1: 90°':'xy < 1: no repair',C.s)},alt:'Two angles added',sync:'q',
+ steps:[{p:'tan(A + B) = (x + y)/(1 − xy).'},
+ {p:'x = 2, y = 3:',q:'tan = ?',o:['−1','1','5/7'],c:0,r:'5/(1 − 6).'},
+ {p:'−45° or 135°? Both have tan = −1.',q:'',o:['135°: two steep slopes','−45°'],c:0,r:'xy > 1: add π.'}],
+ res:'tan⁻¹ x + tan⁻¹ y = tan⁻¹((x + y)/(1 − xy)), for xy > 1 plus π',
+ ck:[()=>{const [x,y,a,s]=pick([['1/2','1/3',45,'(5/6)/(5/6) = 1'],['2','3',135,'−1, plus 180°'],['1/4','3/5',45,'(17/20)/(17/20) = 1'],['5','3/2',135,'(13/2)/(−13/2) = −1, plus 180°'],['4','5/3',135,'(17/3)/(−17/3) = −1, plus 180°'],['2','1/2',90,'xy = 1']]);return{q:`tan⁻¹ ${x} + tan⁻¹ ${y} in degrees?`,a,u:'°',h:'First look at xy.',s:`${s}: ${a}°.`,t:[[a-180,'xy > 1: add 180°.']]}},
+ ()=>{const [p,q,v]=pick([[3,2,'1/7'],[5,1,'2/3'],[4,3,'1/13']]),[m,n]=v.split('/').map(Number);return{q:`tan⁻¹ ${p} − tan⁻¹ ${q} = tan⁻¹ k. k = ? (decimal number)`,a:+(m/n).toFixed(3),tol:.006,u:'',h:'(x − y)/(1 + xy)',s:`${p-q}/${1+p*q} = ${v}.`,t:[]}}]},
+{n:'The beam that climbs',btn:'Light the lamp',sec:3.4,v:{q:2},sl:{q:['Number of mirrors N',1,12,1,'']},
+ story:'The lamp beam starts at 45°. Each of the small mirrors turns it further: mirror number n by tan⁻¹ 1/(1 + n + n²). The little window in the tower is 1 m away and 8 m high. How many mirrors do you need?',
+ calc(S){S.a=Math.atan(S.q+1)/RD;S.T=3},keep:S=>({}),
+ draw(S,f){const ok=S.q===7,n=Math.min(S.q,Math.floor(tr(f,.08,.85)*(S.q+.999))),x0=330,x1=420,k=18,y0=284;return sky(f)+girl(118,204,ok&&f>.9)+rc(x1,36,70,250,'#c9764a',st)+[...Array(13)].map((_,i)=>ln(`M${x1} ${y0-(i+1)*k}h8`,W,2)).join('')+rc(x1-2,y0-8*k-8,24,16,ok&&f>.85?'#ffe08a':'#3a2416',st)+lw(x1+34,y0-8*k+6,'8 m',W)+[...Array(n+1)].map((_,i)=>ln(`M${x0} ${y0}L${x1} ${y0-(i+1)*k}`,i===n?'#ffe08a':'#b59a50',i===n?5:1.5)).join('')+ci(x1,y0-(n+1)*k,7,'#fff2a8',st)+ci(x0,y0,13,'#ffb347',st)+[...Array(S.q)].map((_,i)=>rc(516+(i%6)*30,110+Math.floor(i/6)*40,20,28,i<n?'#bfe3ff':'#5a6aa8',st)+mid(526+(i%6)*30,130+Math.floor(i/6)*40,i+1)).join('')+lw(600,214,ff(Math.atan(n+1)/RD)+'°',Y_,'middle')+(f>.9?lw(390,344,ok?'45° and seven small turns: tan = 8':'the beam hits at '+(S.q+1)+' m',W,'middle'):'')},
+ read:S=>[['last mirror','1/'+(1+S.q+S.q*S.q)],['angle',ff(S.a)+'°'],['height',(S.q+1)+' m']],key:'',
+ guess:{q:'1/(1 + n + n²) = ((n + 1) − n)/(1 + n(n + 1)). So each mirror turns by …',o:['tan⁻¹(n + 1) − tan⁻¹ n','tan⁻¹(n + 1) + tan⁻¹ n'],c:0,r:'Neighbours cancel. Only the last and the first remain.'},
+ go:'Hit the window at 8 m.',ok:S=>S.q===7,hit:'45° + (tan⁻¹ 8 − tan⁻¹ 1) = tan⁻¹ 8.',miss:S=>S.q<7?'Too low.':'Too high.',
+ pic:S=>{const x0=50,x1=190,k=14.5;return ln('M30 214H250')+ln('M190 214V14')+[...Array(S.q+1)].map((_,i)=>ln(`M${x0} 214L${x1} ${ff(214-(i+1)*k)}`,i===S.q?C.g:i%2?C.b:C.s,i===S.q?4:2)).join('')+lab(212,44,'sum of the turns:')+lab(212,70,`tan⁻¹ ${S.q+1} − tan⁻¹ 1`,C.b)+lab(212,96,'= '+ff(S.a-45)+'°',C.g)+lab(212,140,'never more than 45°',C.m)},alt:'Fan of beams',sync:'q',
+ steps:[{p:'Mirror 1: tan⁻¹ 1/3 = tan⁻¹ 2 − tan⁻¹ 1.'},
+ {p:'Mirror 2: tan⁻¹ 1/7',q:'= ?',o:['tan⁻¹ 3 − tan⁻¹ 2','tan⁻¹ 4 − tan⁻¹ 3'],c:0,r:'(3 − 2)/(1 + 6).'},
+ {p:'Endless many mirrors, added up:',q:'',o:['45°','90°','no limit'],c:0,r:'90° − 45°.'}],
+ res:'difference on top, 1 + product below: telescope',
+ ck:[()=>{const n=pick([4,5,6,9]);return{q:`tan⁻¹ 1/3 + tan⁻¹ 1/7 + … (${n} terms, 1/(1 + n + n²)) = tan⁻¹ k. k = ? (decimal)`,a:+(n/(n+2)).toFixed(3),tol:.006,u:'',h:`tan⁻¹ ${n+1} − tan⁻¹ 1`,s:`${n}/${n+2}.`,t:[[n+1,'Take away tan⁻¹ 1.']]}},
+ ()=>{const [q,a,s]=pick([['tan⁻¹ 1/(2n²), n = 1, 2, 3, …',45,'2n − 1 and 2n + 1: 90° − 45°'],['tan⁻¹ 1/(1 + n + n²), n = 0, 1, 2, …',90,'90° − 0°'],['tan⁻¹ 2/(1 + (2n − 1)(2n + 1)), n = 1, 2, …',45,'90° − 45°']]);return{q:`Endless sum of ${q} in degrees?`,a,u:'°',h:'last − first',s:`${s}.`,t:[]}}]},
+{n:'The comet of 800 years',boss:1,btn:'Turn the great ring',sec:4.6,wait:'The comet rises! Three rings must be set before it fades behind the hills.',won:'Ring after ring clicks into place …',freed:'Tara looks through the slit and laughs: there it is, with two tails. In 800 years somebody will read her measurement.',
+ make(S){const t=pick([130,200,220,310,400]),[x,y,a]=pick([[2,3,135],[1,1,90]].concat([[5,1.5,135]])),n=pick([5,7,11]),h=zz(t),[p,c,z]=pick([['½',60,120],['1/√2',45,135],['√3/2',30,150]]);S.q=t;
+  return{text:`Ring 1 stands at ${t}°, ring 2 needs the sum of two slopes, ring 3 a negative cosine.`,hits:[
+  {q:`<b>Hit 1.</b> sin⁻¹(sin ${t}°) in degrees?`,a:h,u:'°',h:t<=270?'180° − θ':'θ − 360°',s:`${sig(h)}°.`,t:[[t,'Bring it home.'],[-h,'Check the sign.']]},
+  {q:`<b>Hit 2.</b> tan⁻¹ ${x} + tan⁻¹ ${y} in degrees?`,a,u:'°',h:'Look at xy first.',s:`${a}°.`,t:[[a-180,'xy > 1: plus 180°.']]},
+  {q:`<b>Hit 3.</b> cos⁻¹(−${p}) + sin⁻¹(−${p}) + cos⁻¹(−${p}) in degrees?`,a:90+z,u:'°',h:'The first two are partners.',s:`90° + ${z}° = ${90+z}°.`,t:[[90+c,'cos⁻¹ of a negative number: take from 180°.']]}]}},
+ calc(S){S.T=4},
+ draw(S,f,{boss}){const win=boss.hp<=0,k=3-boss.hp,cx=420,cy=160;return sky(f)+`<g transform="translate(${ff(win?cx+40-80*f:610-60*f)} ${ff(win?150:110-10*Math.sin(f*6))})"><path d="M0 0L120 -50L104 -20L134 -6L0 8z" fill="#bfe3ff" opacity=".6"/><path d="M0 0L110 -74L60 -20z" fill="#ffe9b0" opacity=".5"/>${ci(0,0,win?15:10,'#fff')}</g>`+[112,84,56].map((r,i)=>{const on=i<k,a=on?0:(i+1)*50+f*60*(i%2?1:-1);return`<g transform="rotate(${ff(a)} ${cx} ${cy})">${arcp(cx,cy,r,20,340,on?'#ffe08a':'#c9764a',13)}</g>`}).join('')+(k===3?ln(`M${cx} ${cy}H700`,'#ffe08a',2,dash):'')+rc(cx-8,cy+118,16,20,'#c9764a',st)+girl(130,204,win&&f>.3)+(win?[...Array(12)].map((_,i)=>ci(ff(cx+(120+40*f)*Math.cos(i*.524+f)),ff(cy+(110+30*f)*Math.sin(i*.524+f)),3.5,Y_)).join(''):'')+hp(302,14,boss)},
+ read:(S,f,b)=>[['rings open',b.hp>0?b.hp+' of 3':'none: aligned'],['ring 1 stands at',S.q+'°']]}
+],
+ idea:'An inverse function runs a machine backwards. But sine gives the same height for endless many angles. So everybody agreed on one home piece. Everything difficult in this chapter is the same question again and again: is my angle at home? If not, find its twin. That is where every π and every minus sign comes from.',
+ teach:{q:'Type sin(150) into a calculator and then sin⁻¹ of the result. Ask somebody: where did the 150 go? Then explain the answer 30 with a door that swings open: at 30° and at 150° its edge is equally far from the wall.',a:'The distance from the wall is the sine. 30° and 150° give the same distance, one half. From the distance alone nobody can know how far the door was open. The calculator has one rule: always answer with an angle from −90° to 90°. So it says 30. Information is not lost in the calculator, it was lost when you took the sine.'},
+ reward:{t:'A sundial as high as a house',p:'In Jaipur, in India, stands the largest stone sundial of the world, about 27 m high, built around 1734. Its edge rises at 27°, just the latitude of the city: so it is parallel to the axis of the Earth, and the shadow walks evenly, 15° every hour. The shadow is so large that you can see it move: about one millimetre each second. And long before, around 1400, Madhava in Kerala found the endless sum for tan⁻¹ and with it π to eleven decimal places.'}});
+
+}
+</script></body></html>

@@ -1,0 +1,121 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8">
+<title>The robot village</title>
+<meta name="claude:search" content="An interactive game on sets, relations and functions for JEE students in a village of robots: find the overlap of two clubs, count team plans, slide a parabola to its lamp, run a machine backwards, balance stairs and teeth, then a boss question on equivalence classes. Each stage has a guess, a simulator, steps and a question with new numbers. Hand-written notebook look.">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<link rel="stylesheet" href="quest.css"></head><body>
+<header class="w"><h1>The robot village</h1><p>In the robot village everything runs by rules: clubs, teams, lamps, machines. Five jobs for you, then the Guardian of the drawers asks his three questions.</p><div id="xp"></div></header>
+<nav class="w" id="map" aria-label="Stages"></nav>
+<main class="w"><section id="sim" aria-label="Simulator"><svg id="riv" viewBox="0 0 720 366" role="img" aria-label="Moving picture of this stage"></svg>
+<div id="ctl"><div id="read"></div><div id="sl"></div><div><button class="go" id="run">Launch</button></div><div id="say" role="status"></div><div id="key"></div></div></section>
+<section id="les"></section></main>
+<div class="w foot"><button id="free">Revision mode: open all stages</button><a href="../index.html">All games and flash sheets</a></div>
+<script src="quest.js"></script>
+<script>
+{
+const C={b:'#1d5fb8',s:'#0c7d74',g:'#b3202a',i:'#1c2454',m:'#59608a'},
+ mid=(x,y,s,c=C.i)=>txt(x,y,s,`text-anchor="middle" style="fill:${c}"`),
+ lab=(x,y,s,c=C.i,a='start')=>txt(x,y,s,`text-anchor="${a}" style="fill:${c}"`),
+ rc=(x,y,w,h,c,o='')=>`<rect x="${x}" y="${y}" width="${Math.max(0,w)}" height="${Math.max(0,h)}" fill="${c}" ${o}/>`,
+ ci=(x,y,r,c,o='')=>`<circle cx="${x}" cy="${y}" r="${r}" fill="${c}" ${o}/>`,
+ ln=(d,c=C.i,w=2.5,o='')=>`<path d="${d}" fill="none" stroke="${c}" stroke-width="${w}" stroke-linecap="round" stroke-linejoin="round" ${o}/>`,
+ dash='stroke-dasharray="7 7"',hp=(x,y,b)=>[0,1,2].map(i=>rc(x+i*39,y,33,14,i<b.hp?'#d2452c':'#fff',`rx="7" stroke="#1c2454" stroke-width="2"`)).join('');
+const bg=()=>rc(0,0,720,366,'#dff1ee')+ci(640,50,26,'#ffe58a',`stroke="#e0a000" stroke-width="3"`)+`<path d="M0 270Q160 236 340 262T720 250V366H0z" fill="#a9d6a2"/>`+ln('M0 270Q160 236 340 262T720 250','#5f9a5a',3),
+ card=(x,y,w,h)=>rc(x,y,w,h,'#fffdf5',`rx="10" stroke="${C.i}" stroke-width="2.5"`),
+ bot=(x,y,c='#a9d3f2',s=1)=>`<g transform="translate(${(+x).toFixed(1)} ${(+y).toFixed(1)}) scale(${s})"><path d="M0 -24V-32" stroke="${C.i}" stroke-width="2.5"/><circle cx="0" cy="-34" r="3.5" fill="${C.g}"/><rect x="-13" y="-24" width="26" height="20" rx="5" fill="${c}" stroke="${C.i}" stroke-width="2.5"/><circle cx="-5" cy="-15" r="3" fill="${C.i}"/><circle cx="5" cy="-15" r="3" fill="${C.i}"/><rect x="-10" y="-3" width="20" height="19" rx="4" fill="${c}" stroke="${C.i}" stroke-width="2.5"/></g>`,
+ axes=(x0,y0,x1,y1,X,Y)=>ln(`M${x0} ${Y}H${x1}M${X} ${y0}V${y1}`,C.i,2.5),sg=v=>String(v).replace('-','−');
+Quest({key:'sets-functions',rank:['Visitor','Club counter','Team planner','Graph pusher','Machinist','Stair walker','Mayor of the robots'],levels:[
+{n:'Two clubs',btn:'Count',sec:3,v:{q:0},sl:{q:['Robots in both clubs',0,16,1,'']},
+ story:'30 robots live here. 18 are in the music club, 16 in the chess club, 4 in no club at all. The mayor has lost the list of those who are in <b>both</b>. Find the number.',
+ calc(S){S.sum=18+16-S.q+4;S.T=2.8},keep:S=>({}),
+ draw(S,f){const g=Math.min(1,f*1.4),ok=S.q===8,b=S.q,put=(n,cx,cy,w,c)=>Array.from({length:n},(_,i)=>{const col=i%w,row=Math.floor(i/w),rows=Math.ceil(n/w);return i<Math.ceil(n*(f?g:1))?ci(cx+(col-(w-1)/2)*20,cy+(row-(rows-1)/2)*20,8,c,`stroke="${C.i}" stroke-width="1.6"`):''}).join('');
+  return bg()+card(26,26,440,250)+ci(185,150,104,'#a9d3f2',`fill-opacity=".45" stroke="${C.b}" stroke-width="3"`)+ci(305,150,104,'#f6b8a6',`fill-opacity=".45" stroke="${C.g}" stroke-width="3"`)+lab(40,54,'music 18',C.b)+`<text x="452" y="54" text-anchor="end" class="hand" style="fill:${C.g}">chess 16</text>`+put(18-b,130,150,4,C.b)+put(b,245,150,2,'#8e44ad')+put(16-b,360,150,4,C.g)+put(4,245,264,4,'#8fa3c4')+card(494,80,200,150)+mid(594,112,'robots together')+txt(594,170,f>.8?S.sum:'…',`text-anchor="middle" style="font-size:44px;fill:${ok&&f>.8?C.s:C.g}"`)+mid(594,210,'wanted: 30')+bot(660,300,'#f4dd94',1.2)},
+ read:S=>[['only music',18-S.q],['only chess',16-S.q],['together',S.sum]],key:'Violet: in both clubs.',
+ guess:{q:'You add 18 + 16. What happens to the robots in both clubs?',o:['They are missing','They are counted twice'],c:1,r:'So one count too many must be subtracted.'},
+ go:'Find the overlap that gives 30 robots.',ok:S=>S.q===8,hit:'8 robots play music and chess. 18 + 16 − 8 + 4 = 30.',miss:S=>`That gives ${S.sum} robots, not 30.`,
+ pic:S=>{const w=8.6;return lab(20,34,'18 music',C.b)+rc(20,42,18*w,24,'#a9d3f2')+lab(20,92,'16 chess',C.g)+rc(20+(18-S.q)*w,100,16*w,24,'#f6b8a6')+rc(20+(18-S.q)*w,42,S.q*w,82,'#8e44ad','fill-opacity=".25"')+ln(`M20 140H${20+(34-S.q)*w}`,C.i,4)+lab(20,164,(34-S.q)+' are in a club')+rc(20,180,26*w,20,'#bfe3c8')+lab(20,222,'must be 30 − 4 = 26',C.s)},alt:'Two bars that overlap',sync:'q',
+ steps:[{p:'30 − 4 = 26 robots are in at least one club.'},
+ {p:'18 + 16 = 34 counts the double ones twice.',q:'So both clubs have …',o:['34 − 26 = 8','34 + 26 = 60'],c:0,r:'8 are counted too often.'},
+ {p:'And with three clubs?',q:'After "+ singles − pairs" the robots in all three are counted …',o:['once','not at all','three times'],c:1,r:'3 − 3 = 0. So add them once more.'}],
+ res:'n(A ∪ B) = n(A) + n(B) − n(A ∩ B)',
+ ck:[()=>{const b=pick([5,7,9,12]),x=b+pick([8,11,15]),y=b+pick([6,10,14]),z=pick([3,5,8]),N=x+y-b+z;return pick([0,1])?{q:`${N} robots: ${x} can swim, ${y} can fly, ${z} can do neither. How many can do <b>both</b>?`,a:b,u:'',h:'Swim + fly + neither is too much by the double ones.',s:`${x} + ${y} + ${z} − ${N} = ${b}.`,t:[[x+y-N,'The ones who can do neither are missing.']]}:{q:`${x} robots can swim, ${y} can fly, ${b} can do both. How many can do <b>exactly one</b> of them?`,a:x+y-2*b,u:'',h:'Take the double ones out of both groups.',s:`${x-b} + ${y-b} = ${x+y-2*b}.`,t:[[x+y-b,'That is at least one.'],[x+y,'The double ones must go out twice.']]}}]},
+{n:'Red, blue or bench',btn:'List all plans',sec:3,v:{q:2},sl:{q:['Number of robots',1,8,1,'']},
+ story:'For the ball game each robot goes to team Red, to team Blue, or sits on the bench. The trainer says: "There are exactly 81 different plans." How many robots does he have?',
+ calc(S){S.n=3**S.q;S.T=2.8},keep:S=>({}),
+ draw(S,f){const k=Math.floor((f>0&&f<1?f:0)*40),d=(i)=>Math.floor(k/3**i+i)%3,ok=S.q===4;let s=bg()+card(26,36,200,214)+card(252,36,200,214)+card(478,36,216,214)+mid(126,62,'Red',C.g)+mid(352,62,'Blue',C.b)+mid(586,62,'bench',C.m);const c=[0,0,0];
+  for(let i=0;i<S.q;i++){const t=d(i),j=c[t]++,cx=[66,292,518][t]+(j%3)*(t===2?64:60),cy=112+Math.floor(j/3)*58;s+=bot(cx,cy,['#f6b8a6','#a9d3f2','#dfe6f2'][t])}
+  return s+card(210,262,300,46)+mid(360,293,f>.85?`${S.n} plans`:f>0?'plan '+Math.min(S.n,1+Math.floor(S.n*f)):'how many plans?',f>.85?(ok?C.s:C.g):C.i)},
+ read:S=>[['robots',S.q],['plans',S.n],['wanted','81']],key:'',
+ guess:{q:'One more robot comes. The number of plans becomes …',o:['3 more','3 times as large'],c:1,r:'Each old plan can go on in three ways.'},
+ go:'Find the number of robots for 81 plans.',ok:S=>S.q===4,hit:'3 · 3 · 3 · 3 = 81. Each robot has three places.',miss:S=>`${S.q} robots have ${S.n} plans.`,
+ pic:S=>{let s='',row=[[200,20]];const L=Math.min(4,S.q);for(let k=1;k<=L;k++){const nr=[];row.forEach(([x,y])=>{for(const j of[-1,0,1]){const X=x+j*380/3**k,Y=20+44*k;s+=ln(`M${x} ${y}L${X.toFixed(1)} ${Y}`,C.m,k>3?.8:1.6);nr.push([X,Y,j])}});s+=nr.map(([x,y,j])=>ci(x.toFixed(1),y,k>3?2.2:k>2?4:6,[C.g,C.b,'#8fa3c4'][j+1])).join('');row=nr}return s+lab(20,226,`3${['','','²','³','⁴','⁵','⁶','⁷','⁸'][S.q]} = ${S.n}${S.q>4?' (drawn: the first 4)':''}`,C.s)},alt:'Tree with three branches',sync:'q',
+ steps:[{p:'Ask one robot: three places. The next one again three. Multiply.'},
+ {p:'In the language of sets: Red and Blue are subsets without a common element.',q:'Pairs (A, B) with A ∩ B = ∅ in a set of 5?',o:['3⁵ = 243','2⁵ = 32','5³ = 125'],c:0,r:'Only A, only B, none: three places for each.'},
+ {p:'Now a robot may be in both teams, too.',q:'Places for each?',o:['3','4'],c:1,r:'4ⁿ pairs without any condition.'}],
+ res:'number of plans = placesⁿ',
+ ck:[()=>{const n=pick([3,4,5]),[t,k,w]=pick([['subsets has it',2,n*2],['pairs (A, B) of subsets have A ∩ B = ∅',3,2**n],['pairs (A, B) of subsets have A ⊆ B',3,4**n],['pairs (A, B) of subsets have A ∪ B = whole set',3,2**n],['pairs (A, B) of any subsets are there',4,3**n]]);return{q:`A set has ${n} elements. How many ${t}?`,a:k**n,u:'',h:'How many places may one element choose?',s:`${k} places each: ${k}<sup>${n}</sup> = ${k**n}.`,t:[[w,'Count the allowed places of one element again.'],[n**k,'Places to the power of elements, not the other way.']].filter(x=>x[0]!==k**n)}}]},
+{n:'The lamp and the curve',btn:'Slide',sec:2.8,v:{q:0},sl:{q:['Number inside: (x + q)²',-6,6,1,'']},
+ story:'The street lamp hangs at x = 4. The village curve y = x² has its lowest point at 0. Write a number into the bracket, y = (x + q)², so that the lowest point comes right under the lamp.',
+ calc(S){S.v=-S.q;S.T=2.6},keep:S=>({}),
+ draw(S,f){const g=Math.min(1,f*1.3),h=S.v*g,X=x=>330+44*x,Y=y=>258-22*y,ok=S.q===-4;let d='';for(let u=-3.05;u<=3.06;u+=.15)d+=(d?'L':'M')+X(h+u).toFixed(1)+' '+Y(u*u).toFixed(1);let d0='';for(let u=-3.05;u<=3.06;u+=.15)d0+=(d0?'L':'M')+X(u).toFixed(1)+' '+Y(u*u).toFixed(1);
+  return bg()+rc(20,24,680,262,'#fffdf5',`rx="10" opacity=".93" stroke="${C.i}" stroke-width="2.5"`)+axes(36,34,684,276,X(0),Y(0))+[-6,-4,-2,2,4,6].map(v=>mid(X(v),276,sg(v),C.m)).join('')+ln(d0,C.m,2,dash)+ln(d,C.b,5)+ln(`M${X(4)} 24V52`,C.i,3)+`<path d="M${X(4)-20} 74L${X(4)-9} 52H${X(4)+9}L${X(4)+20} 74z" fill="${C.i}"/>`+(ok&&f>.9?`<path d="M${X(4)-16} 74L${X(4)-54} ${Y(0)}H${X(4)+54}L${X(4)+16} 74z" fill="#ffe58a" opacity=".6"/>`:'')+ci(X(4),77,7,'#ffe58a',`stroke="${C.i}" stroke-width="2"`)+ci(X(h).toFixed(1),Y(0),9,C.g)+lab(40,54,`y = (x ${S.q<0?'− '+-S.q:'+ '+S.q})²`,C.b)},
+ read:S=>[['inside','x '+(S.q<0?'− '+-S.q:'+ '+S.q)],['lowest point at','x = '+sg(S.v)],['lamp at','x = 4']],key:'',
+ guess:{q:'(x + 4)² instead of x². Where does the curve go?',o:['4 to the left','4 to the right'],c:0,r:'The lowest point needs x + 4 = 0, so x = −4. Inside acts the other way round.'},
+ go:'Bring the lowest point under the lamp.',ok:S=>S.q===-4,hit:'(x − 4)²: minus inside, to the right.',miss:S=>S.q===4?'Wrong side! Inside acts the other way round.':`The lowest point is at x = ${sg(S.v)}.`,
+ pic:S=>{const v=[-2,-1,0,1,2].map(d=>S.v+d);return lab(20,34,'x',C.m)+lab(20,80,`x ${S.q<0?'− '+-S.q:'+ '+S.q}`,C.b)+lab(20,126,'squared',C.g)+v.map((x,i)=>{const X=130+58*i;return(i===2?rc(X-26,12,52,126,'#ffe58a','rx="8"'):'')+mid(X,34,sg(x),C.m)+mid(X,80,sg(x+S.q),C.b)+mid(X,126,(x+S.q)**2,C.g)}).join('')+lab(20,180,`0 comes out at x = ${sg(S.v)}`,C.s)},alt:'Table of values of the shifted square',sync:'q',
+ steps:[{p:'The square is smallest when the bracket is 0.',q:'x + q = 0 at x = 4. So q = …',o:['−4','4'],c:0,r:'(x − 4)².'},
+ {p:'Outside the bracket is easy: (x − 4)² + 2 goes 2 up.'},
+ {p:'x² − 6x + 11 = (x − 3)² + 2.',q:'Its smallest value?',o:['2','11','3'],c:0,r:'And so its range is [2, ∞).'}],
+ res:'f(x − k): to the right by k &nbsp; f(x) + k: up by k',
+ ck:[()=>{const h=pick([-5,-3,-2,2,3,4,5]),k=pick([1,2,4,7]),b=-2*h,c=h*h+k,t=pick([0,1]);return{q:`y = x² ${b<0?'− '+-b:'+ '+b}x + ${c}. ${t?'What is its smallest value?':'At which x is it smallest?'}`,a:t?k:h,u:'',h:'Complete the square.',s:`(x ${h<0?'+ '+-h:'− '+h})² + ${k}.`,t:t?[[c,'That is the value at x = 0.'],[h,'That is the place, not the value.']]:[[-h,'Inside acts the other way round.'],[k,'That is the value, not the place.']].filter(x=>x[0]!==h)}}]},
+{n:'The machine runs backwards',btn:'Send the 5',sec:3.2,v:{q:3},sl:{q:['The machine adds',-8,8,1,'']},
+ story:'A machine doubles each number and then adds q. The engineer wants: if I put in 5, it must come out as 5, forwards <b>and</b> backwards. Which q must he set?',
+ calc(S){S.o=10+S.q;S.b=(5-S.q)/2;S.T=3},keep:S=>({}),
+ draw(S,f){const ok=S.q===-5,X=v=>470+14*v,Y=v=>200-14*v,cl=(a,b)=>{let d='',on=0;for(let x=-4;x<=14;x+=.5){const y=a*x+b;if(y>=-4&&y<=11.5){d+=(on?'L':'M')+X(x)+' '+Y(y);on=1}}return d},x=40+f*360;
+  return bg()+rc(60,110,300,110,'#8fa3c4',`rx="14" stroke="${C.i}" stroke-width="4"`)+rc(90,130,100,70,'#fffdf5',`rx="8" stroke="${C.i}" stroke-width="3"`)+rc(230,130,100,70,'#fffdf5',`rx="8" stroke="${C.i}" stroke-width="3"`)+mid(140,172,'× 2',C.b)+mid(280,172,S.q<0?'− '+-S.q:'+ '+S.q,C.g)+arrow(194,165,226,165,C.i,4)+[120,300].map(a=>ln(`M${a} 220v24`,C.i,8)).join('')+(f>0?ci(Math.min(386,x),90+4*Math.sin(f*30),17,ok?'#bfe3c8':'#ffe58a',`stroke="${C.i}" stroke-width="2.5"`)+mid(Math.min(386,x),96,sg(f<.4?5:f<.75?10:S.o)):ci(40,90,17,'#ffe58a',`stroke="${C.i}" stroke-width="2.5"`)+mid(40,96,5))+card(414,30,286,232)+axes(420,40,692,256,X(0),Y(0))+ln(`M${X(-3.5)} ${Y(-3.5)}L${X(11)} ${Y(11)}`,C.m,2,dash)+ln(cl(2,S.q),C.b,4)+ln(cl(.5,-S.q/2),C.g,4)+(-S.q>=-4&&-S.q<=11?ci(X(-S.q),Y(-S.q),8,ok?C.s:'#ffe58a',`stroke="${C.i}" stroke-width="2"`):'')+lab(612,250,'mirror: y = x',C.m).replace('x="612"','x="596"')},
+ read:S=>[['5 goes in, out comes',sg(S.o)],['backwards from 5',sg(S.b)],['wanted','5 and 5']],key:'Blue: the machine. Red: backwards.',
+ guess:{q:'Forwards: double, then add 3. Backwards: …',o:['halve, then subtract 3','subtract 3, then halve'],c:1,r:'Like shoes and socks: what came last must go first.'},
+ go:'Set q so that 5 stays 5.',ok:S=>S.q===-5,hit:'f(x) = 2x − 5. The graph and its mirror image meet on the line y = x, at (5, 5).',miss:S=>`5 becomes ${sg(S.o)}.`,
+ pic:S=>{const bx=(x,y,t,c)=>rc(x,y,64,36,'#fffdf5',`rx="8" stroke="${c}" stroke-width="3"`)+mid(x+32,y+25,t,c);return lab(20,30,'forwards',C.b)+bx(20,42,5,C.i)+arrow(90,60,140,60,C.b,3)+bx(150,42,10,C.b)+arrow(220,60,270,60,C.b,3)+bx(280,42,sg(S.o),C.b)+mid(115,48,'× 2',C.b)+mid(245,48,S.q<0?'− '+-S.q:'+ '+S.q,C.b)+lab(20,130,'backwards',C.g)+bx(280,142,5,C.i)+arrow(270,160,220,160,C.g,3)+bx(150,142,sg(5-S.q),C.g)+arrow(140,160,90,160,C.g,3)+bx(20,142,sg(S.b),C.g)+mid(245,148,S.q<0?'+ '+-S.q:'− '+S.q,C.g)+mid(115,148,': 2',C.g)},alt:'The machine forwards and backwards',sync:'q',
+ steps:[{p:'2 · 5 + q = 5.',q:'q = …',o:['−5','5','0'],c:0,r:'10 − 5 = 5.'},
+ {p:'Backwards: y = 2x − 5, so x = (y + 5) ÷ 2. Swap the names.',q:'f⁻¹(x) = …',o:['(x + 5) ÷ 2','2x + 5'],c:0,r:'Check: f⁻¹(5) = 5.'},
+ {p:'The machine y = x² on all real numbers.',q:'Can it run backwards?',o:['yes','no'],c:1,r:'4 comes from 2 and from −2. It is not one-one.'}],
+ res:'f⁻¹: solve y = f(x) for x. Only for one-one and onto.',
+ ck:[()=>{const a=pick([2,3,4,5]),b=pick([-7,-3,1,4,9]),x=pick([-2,1,3,4,6]),t=pick([0,1]),c=pick([1,2,3]);if(t)return{q:`f(x) = ${a}x ${b<0?'− '+-b:'+ '+b}. Find f⁻¹(${sg(a*x+b)}).`,a:x,u:'',h:'Which x gives this number?',s:`(${sg(a*x+b)} ${b<0?'+ '+-b:'− '+b}) ÷ ${a} = ${sg(x)}.`,t:[[a*(a*x+b)+b,'That is f, not f⁻¹.'],[(a*x+b)/a-b,'First undo what came last.']].filter(z=>z[0]!==x)};return{q:`f(x) = ${a}x ${b<0?'− '+-b:'+ '+b} and g(x) = x². Find f(g(${c})).`,a:a*c*c+b,u:'',h:'First g, then f.',s:`g(${c}) = ${c*c}, f(${c*c}) = ${sg(a*c*c+b)}.`,t:[[(a*c+b)**2,'You took f first. g stands inside, so it goes first.']].filter(z=>z[0]!==a*c*c+b)}}]},
+{n:'Stairs and ramp',btn:'Walk',sec:3.2,v:{q:.5},sl:{q:['Place x',0,4.9,.1,'']},
+ story:'The robot walks along x. Its battery shows x + {x}: the place plus the bit behind the last whole number. The gate opens only at 3.4. Where must it stop? (There are two places!)',
+ calc(S){S.x=Math.round(S.q*10)/10;S.I=Math.floor(S.x+1e-9);S.t=Math.round((S.x-S.I)*10)/10;S.b=Math.round((S.x+S.t)*10)/10;S.T=3},keep:S=>({}),
+ draw(S,f){const X=x=>60+120*x,ok=S.b===3.4,x=S.x*Math.min(1,f*1.15),I=Math.floor(x+1e-9),t=x-I,Y=n=>268-26*n;let s=bg();for(let n=0;n<5;n++)s+=`<path d="M${X(n)} 290V${Y(n)}L${X(n+1)} ${Y(n)-44}V290z" fill="${n%2?'#e9c98a':'#f2dba8'}" stroke="${C.i}" stroke-width="3"/>`+mid(X(n),314,n);
+  const yy=Y(I)-44*t;return s+mid(X(5),314,5)+ln('M40 292H680',C.i,3)+bot(X(x),yy-18,ok&&f>.9?'#bfe3c8':'#a9d3f2')+card(40,24,290,64)+lab(56,50,`[x] = ${f?I:S.I}   {x} = ${(f?t:S.t).toFixed(1)}`,C.b)+lab(56,76,`x + {x} = ${(f?x+t:S.b).toFixed(1)}`,C.g)+card(360,24,120,64)+mid(420,50,'gate')+mid(420,76,'3.4',ok&&f>.9?C.s:C.g)},
+ read:S=>[['whole part',S.I],['rest {x}',S.t.toFixed(1)],['x + {x}',S.b.toFixed(1)]],key:'',
+ guess:{q:'Is {x} a whole number or a rest?',o:['the rest behind the whole number','the whole number'],c:0,r:'2.7 = 2 + 0.7. And it is never 1 or more.'},
+ go:'Find a place where the battery shows 3.4.',ok:S=>S.b===3.4,hit:'Right! The two places are 2.7 and 3.2.',miss:S=>`${S.x.toFixed(1)} + ${S.t.toFixed(1)} = ${S.b.toFixed(1)}, not 3.4.`,
+ pic:S=>{const X=x=>40+68*x,Y=y=>210-32*y;let d='';for(let n=0;n<5;n++)d+=`M${X(n)} ${Y(n)}L${X(n+1)} ${Y(n+2)}`;return ln('M40 210H390M40 210V10')+ln(d,C.b,3.5)+ln(`M40 ${Y(3.4)}H385`,C.g,2,dash)+ci(X(2.7),Y(3.4),5,C.s)+ci(X(3.2),Y(3.4),5,C.s)+ci(X(S.x),Y(S.b),8,C.g)+[1,2,3,4,5].map(n=>mid(X(n),230,n)).join('')+lab(48,24,'x + {x}')+lab(350,Y(3.4)-8,'3.4',C.g)},alt:'Graph of x plus its fractional part',sync:'q',
+ steps:[{p:'Split x = I + t. Then x + {x} = I + 2t = 3.4, with 0 ≤ t &lt; 1.'},
+ {p:'Try I = 3.',q:'t = …',o:['0.2','0.4','1.7'],c:0,r:'2t = 0.4. So x = 3.2.'},
+ {p:'I = 2: 2t = 1.4, t = 0.7, x = 2.7. Good.',q:'And I = 1?',o:['t = 1.2, forbidden','t = 1.2, fine'],c:0,r:'t must stay below 1. So only two places.'}],
+ res:'x = [x] + {x}, &nbsp; 0 ≤ {x} &lt; 1',
+ ck:[()=>{const n=pick([1,2,3,4]),d=pick([2,3,4,6,7,8]),x=-(n+d/10),t=pick([0,1]);return{q:t?`Find [${sg(x.toFixed(1))}].`:`Find {${sg(x.toFixed(1))}}.`,a:t?-n-1:+((10-d)/10).toFixed(1),u:'',h:'Go to the left on the number line to the next whole number.',s:`${sg(x.toFixed(1))} = ${sg(-n-1)} + ${((10-d)/10).toFixed(1)}.`,t:t?[[-n,'That lies above. [x] is never larger than x.']]:[[d/10,'{x} is x − [x], and [x] = '+sg(-n-1)+'.'],[-d/10,'{x} is never negative.']]}}]},
+{n:'The Guardian of the drawers',boss:1,btn:'Answer',sec:3.8,v:{},
+ wait:'A robot with many drawers in his chest blocks the gate. Two numbers are friends for him if they leave the same remainder. Three questions.',won:'All drawers are in order. Open the gate!',freed:'He gives you the golden key. "At last somebody who thinks in drawers!"',
+ make(S){const k=pick([3,4]),n=pick(k===3?[8,10,11,13]:[9,10,11,13,14]),big=Math.ceil(n/k),r=n%k,sz=Array.from({length:k},(_,i)=>Math.floor(n/k)+(i<r?1:0)),P=sz.reduce((a,b)=>a+b*b,0);Object.assign(S,{k,n,big,sz,P});return{
+  text:`<p>Take the numbers <b>1, 2, …, ${n}</b>. a and b are friends if <b>a − b is divisible by ${k}</b>.</p><p>Three hits to win.</p>`,
+  hits:[{q:'<b>Hit 1.</b> How many numbers lie in the drawer of 1 (remainder 1)?',a:sz[0],u:'',h:`1, ${1+k}, ${1+2*k}, …`,s:`${Array.from({length:sz[0]},(_,i)=>1+i*k).join(', ')}: ${sz[0]} numbers.`,t:[[sz[0]-1,'1 itself counts, too.'],[k,'That is the number of drawers.']].filter(x=>x[0]!==sz[0])},
+  {q:'<b>Hit 2.</b> How many pairs (a, b) does the whole relation have?',a:P,u:'',h:'A drawer with k numbers holds k² pairs.',s:`${sz.map(x=>x+'²').join(' + ')} = ${P}.`,t:[[n,'Those are only the pairs (a, a).'],[n*n,'Not everybody is a friend of everybody.'],[(P-n)/2,'Pairs have an order, and (a, a) counts.']]},
+  {q:`<b>Hit 3.</b> The numbers in the drawer of 1 form two teams, Red and Blue, and some may sit on the bench. How many plans?`,a:3**sz[0],u:'',h:'Three places for each.',s:`3 to the power of ${sz[0]}: ${3**sz[0]}.`,t:[[2**sz[0],'Do not forget the bench.'],[3*sz[0],'Multiply again and again: a power.']].filter(x=>x[0]!==3**sz[0])}]}},
+ calc(S){S.T=3.8},
+ draw(S,f,{boss}){const d=boss.hp>0,w=f*9,u=d?0:Math.min(1,f*1.4),by=d?3*Math.sin(w):-4*Math.abs(Math.sin(w*1.5)),c=d?'#b0584a':'#6fa86a',K=S.k||3;
+  let h=bg()+`<path d="M560 290V150Q560 96 610 96Q660 96 660 150V290z" fill="${d?'#8a5a2b':'#ffe58a'}" stroke="${C.i}" stroke-width="5"/>`+(d?ln('M592 100V290M626 100V290',C.i,4):'');
+  const arm=d?10*Math.sin(w):-40;
+  h+=ln(`M250 150L170 ${190+arm}L140 ${150+arm*1.5}M430 150L508 ${190-arm*(d?1:-1)}L536 ${150+(d?-arm:arm*1.5)}`,C.i,24)+ln(`M250 150L170 ${190+arm}L140 ${150+arm*1.5}M430 150L508 ${190-arm*(d?1:-1)}L536 ${150+(d?-arm:arm*1.5)}`,c,15);
+  h+=rc(262,262,44,40,c,`stroke="${C.i}" stroke-width="4"`)+rc(374,262,44,40,c,`stroke="${C.i}" stroke-width="4"`)+`<g transform="translate(0 ${by.toFixed(1)})">`+rc(240,128,200,140,c,`rx="14" stroke="${C.i}" stroke-width="5"`);
+  const W=168/K;h+=Array.from({length:K},(_,i)=>{const o=u*18;return rc(256+W*i+3,146+o,W-6,86,'#f2dba8',`rx="5" stroke="${C.i}" stroke-width="3"`)+ci(256+W*i+W/2,218+o,5,C.i)+mid(256+W*i+W/2,188+o,(i+1)%K)}).join('');
+  h+=rc(284,56,112,68,c,`rx="14" stroke="${C.i}" stroke-width="5"`)+ln('M340 56V38',C.i,4)+ci(340,34,7,d?C.g:'#ffe58a',`stroke="${C.i}" stroke-width="2"`)+rc(302,76,26,18,d?'#ffe58a':'#fff',`stroke="${C.i}" stroke-width="3"`)+rc(352,76,26,18,d?'#ffe58a':'#fff',`stroke="${C.i}" stroke-width="3"`)+ci(315+3*Math.sin(w*.6),85,5,C.i)+ci(365+3*Math.sin(w*.6),85,5,C.i)+ln(d?'M318 112H362':'M316 106Q340 122 364 106',C.i,4)+'</g>';
+  return h+(d?hp(60,40,boss):card(30,40,170,66)+lab(44,66,'drawers: '+(S.sz||[]).join(', '),C.b)+lab(44,92,'pairs: '+S.P,C.s))},
+ read:(S,f,b)=>b.hp?[['drawer of 1','?'],['pairs','?'],['team plans','?']]:[['drawer of 1',S.sz[0]],['pairs',S.P],['team plans',3**S.sz[0]]],key:''}],
+idea:'Ask one element: where may it go, how often is it counted, in which drawer does it lie? Then multiply, repair or square.',
+teach:{q:'A friend says: "(x + 4)² must lie further to the right, there is a plus." Explain in two sentences why not.',a:'The curve has its lowest point where the bracket becomes zero, and x + 4 is zero at x = −4. So plus inside pushes it to the left: inside the bracket everything works the other way round.'},
+reward:{t:'Reward: drawers in the sky',p:'Around 1900 Annie Jump Cannon in Harvard sorted about 350 000 stars into drawers by their light, more than anybody before or after her by hand. The drawers O, B, A, F, G, K, M are still used. "Same class" is an equivalence relation: every star lies in exactly one drawer. Later it turned out that the drawers are in order of temperature: O stars are blue and over 30 000 degrees hot, M stars red and only about 3000. The Sun lies in drawer G.'}});
+
+}
+</script></body></html>

@@ -1,0 +1,122 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8">
+<title>The roller coaster without brakes</title>
+<meta name="claude:search" content="Flux, moving rod, eddy brake, generator, coil with resistor">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<link rel="stylesheet" href="quest.css"></head><body>
+<header class="w"><h1>The roller coaster without brakes</h1><p>The theme park of your uncle has no money for batteries, brakes or timers. But it has magnets and copper. That is enough, if you know the law of induction.</p><div id="xp"></div></header>
+<nav class="w" id="map" aria-label="Stages"></nav>
+<main class="w"><section id="sim" aria-label="Simulator"><svg id="riv" viewBox="0 0 720 366" role="img" aria-label="Moving picture of this stage"></svg>
+<div id="ctl"><div id="read"></div><div id="sl"></div><div><button class="go" id="run">Launch</button></div><div id="say" role="status"></div><div id="key"></div></div></section>
+<section id="les"></section></main>
+<div class="w foot"><button id="free">Revision mode: open all stages</button><a href="../index.html">All games and flash sheets</a></div>
+<script src="quest.js"></script>
+<script>
+{
+const C={b:'#1d5fb8',s:'#0c7d74',g:'#b3202a',i:'#1c2454',m:'#59608a'},
+ mid=(x,y,s,c=C.i)=>txt(x,y,s,`text-anchor="middle" style="fill:${c}"`),
+ lab=(x,y,s,c=C.i,a='start')=>txt(x,y,s,`text-anchor="${a}" style="fill:${c}"`),
+ rc=(x,y,w,h,c,o='')=>`<rect x="${x}" y="${y}" width="${Math.max(0,w)}" height="${Math.max(0,h)}" fill="${c}" ${o}/>`,
+ ci=(x,y,r,c,o='')=>`<circle cx="${x}" cy="${y}" r="${r}" fill="${c}" ${o}/>`,
+ ln=(d,c=C.i,w=2.5,o='')=>`<path d="${d}" fill="none" stroke="${c}" stroke-width="${w}" stroke-linecap="round" stroke-linejoin="round" ${o}/>`,
+ dash='stroke-dasharray="7 7"',hp=(x,y,b)=>[0,1,2].map(i=>rc(x+i*39,y,33,14,i<b.hp?'#d2452c':'#fff',`rx="7" stroke="#1c2454" stroke-width="2"`)).join('');
+const W='#fff',Y_='#ffe08a',lw=(x,y,s,c=C.i,a='start')=>txt(x,y,s,`text-anchor="${a}" style="fill:${c}"`),ff=x=>x.toFixed(1),
+ park=(n=0)=>rc(0,0,720,366,n?'#1d2b55':'#bfe3f5')+(n?[[60,40],[180,70],[300,30],[470,60],[640,36],[560,90]].map(([x,y])=>ci(x,y,2,W)).join(''):ci(640,56,26,'#ffd35c')+[[120,60],[400,44]].map(([x,y])=>ci(x,y,16,W)+ci(x+20,y-6,20,W)+ci(x+42,y,15,W)).join(''))+`<path d="M0 290Q160 220 330 276T720 250V366H0z" fill="${n?'#2c4a4a':'#9bcf8f'}"/>`+rc(0,300,720,66,n?'#24403c':'#7dbb78'),
+ cart=(x,y,c='#d2452c',n=2)=>`<path d="M${ff(x-44)} ${ff(y-34)}H${ff(x+44)}L${ff(x+36)} ${ff(y-8)}H${ff(x-36)}z" fill="${c}" stroke="${C.i}" stroke-width="3"/>`+ci(ff(x-22),ff(y-5),7,C.i)+ci(ff(x+22),ff(y-5),7,C.i)+[-18,14].slice(0,n).map((d,i)=>ci(ff(x+d),ff(y-46),10,'#f3d3ae',`stroke="${C.i}" stroke-width="2"`)+ln(`M${ff(x+d-10)} ${ff(y-49)}q10 -12 20 0`,i?'#6b4226':'#1c2454',4)).join(''),
+ bulb=(x,y,g,r=16)=>(g>0?ci(x,y,r*2.4,'#ffe08a',`opacity="${ff(Math.min(.7,g*.7))}"`):'')+ci(x,y,r,g>.05?`rgb(255,${Math.round(200+40*Math.min(1,g))},${Math.round(90+110*Math.min(1,g))})`:'#e3e7f0',`stroke="${C.i}" stroke-width="2.5"`)+rc(x-r*.42,+y+r-1,r*.84,r*.6,'#8f9bb5',`stroke="${C.i}" stroke-width="2"`),
+ coilv=(x,y,n,h=60)=>Array.from({length:n},(_,i)=>`<ellipse cx="${x+i*9}" cy="${y}" rx="6" ry="${h/2}" fill="none" stroke="#c9782c" stroke-width="3.5"/>`).join('');
+Quest({key:'induction',rank:['Visitor','Coil winder','Rail driver','Brake master','Wheel keeper','Time keeper','Park director'],levels:[
+{n:'The bell at the gate',btn:'Send the wagon',sec:3,v:{q:100},sl:{q:['Turns of the coil',50,500,50,'']},
+ story:'A bell shall ring when a wagon passes. There is a magnet under the wagon and a coil beside the track. In 0.1 s the flux through each turn grows by 2 mWb. The bell needs 6 V. How many turns?',
+ calc(S){S.e=S.q*.02;S.T=2.6},keep:S=>({}),
+ draw(S,f){const x=60+600*f,d=(x-380)/50,v=-d*Math.exp(-d*d/2)*1.65,ok=S.q===300,rg=f>0&&Math.abs(v)>.35&&S.e>=5.9?Math.sin(f*300)*6:0;
+  return park()+ln('M0 300H720','#6b4226',6)+Array.from({length:19},(_,i)=>rc(i*40,302,18,7,'#6b4226')).join('')+coilv(366,262,Math.max(2,Math.round(S.q/80)),70)+cart(x,300)+rc(x-16,ff(286),16,10,'#4a9fd0')+rc(x,286,16,10,'#e8796a')
+   +ln(`M${366+9*Math.max(1,Math.round(S.q/80)-1)} 228V150H470M366 228V120H470`,C.i,2.5)+`<g transform="rotate(${ff(rg)} 500 110)"><path d="M474 158Q484 150 484 128Q484 104 500 104T516 128Q516 150 526 158z" fill="#f2c94c" stroke="${C.i}" stroke-width="3"/>${ci(500,163,6,C.i)}</g>`+(Math.abs(rg)>2?lw(546,120,'ring!',C.g):'')+(f>.95&&S.e<5.9?lw(546,120,'silence …',C.m):'')+(f>.95&&S.e>6.1?lw(546,120,'much too loud!',C.g):'')
+   +rc(40,40,210,110,'#fffdf5','rx="8"')+ln('M50 95H240',C.m,1.5)+(f>0?ln(Array.from({length:Math.max(2,Math.round(60*f))},(_,i)=>{const q=(60+600*i/60-380)/50;return(i?'L':'M')+ff(50+190*i/60)+' '+ff(95+q*Math.exp(-q*q/2)*1.65*Math.min(48,S.e*6))}).join(''),C.g,3):'')+lab(56,60,'voltage')},
+ read:S=>[['change of flux','2 mWb in 0.1 s'],['one turn','0.02 V'],['coil',n1(S.e)+' V']],key:'',
+ guess:{q:'The wagon stops exactly beside the coil. What does the bell do?',o:['It keeps ringing','Nothing'],c:1,r:'Strong flux, but no change. Only change makes a voltage.'},
+ go:'Wind the coil for 6 V.',ok:S=>S.q===300,hit:'300 × 0.02 V = 6 V. Ding!',miss:S=>S.e<6?'Not enough voltage.':'Too much: the bell will break.',
+ pic:S=>{const k=.3;return ln('M40 20V200H388')+ln('M40 180H120L240 60H380',C.b,3.5)+lab(48,30,'flux per turn',C.b)+lab(300,222,'time')+ln('M120 180H240V60',C.m,2,dash)+mid(180,196,'0.1 s')+lab(248,126,'2 mWb')+lab(60,110,'slope 0.02 V',C.g)+lab(60,134,'× '+S.q+' turns',C.g)+lab(60,158,'= '+n1(S.e)+' V',C.g)},alt:'Flux against time, slope',sync:'q',
+ steps:[{p:'Flux: field × area, if the field goes straight through. 1 Wb = 1 T m².'},
+ {p:'Voltage of one turn = change ÷ time = 0.002 ÷ 0.1.',q:'= ?',o:['0.02 V','0.0002 V','20 V'],c:0,r:'2 mWb ÷ 0.1 s = 20 mV.'},
+ {p:'All turns are in a row, so their voltages add. Now the wagon passes at double speed.',q:'The voltage …',o:['stays','doubles','halves'],c:1,r:'The same change in half the time.'}],
+ res:'voltage = N · ΔΦ ÷ Δt &nbsp; charge = N ΔΦ ÷ R',
+ ck:[()=>{const t=pick([0,1]),N=pick([50,100,200]),A=pick([10,20,50]),B=pick([.2,.5]),d=pick([.05,.1,.2]),R=pick([2,5,10]),F=N*A*1e-4*B;return t?{q:`A coil (${N} turns, ${A} cm²) is pulled out of a field of ${B} T in ${d} s. The field went straight through. Mean voltage?`,a:+(F/d).toFixed(4),u:'V',h:'N B A ÷ Δt, area in m².',s:`${N} × ${B} × ${A/1e4} ÷ ${d} = ${+(F/d).toFixed(3)} V.`,t:[[F/d/N,'That is one turn.'],[F,'Divide by the time.']]}:{q:`A coil (${N} turns, ${A} cm², resistance ${R} Ω) lies in a field of ${B} T that goes straight through. You <b>turn it over</b> (180°). How much charge flows, in mC?`,a:+(2*F/R*1000).toFixed(4),u:'mC',h:'The flux goes from +BA to −BA.',s:`${N} × 2 × ${B} × ${A/1e4} ÷ ${R} = ${+(2*F/R*1000).toFixed(2)} mC.`,t:[[F/R*1000,'The change is 2BA.']]}}]},
+{n:'The shining rail',btn:'Roll',sec:3,v:{q:2},sl:{q:['Speed',1,10,1,' m/s']},
+ story:'On the night ride a metal rod under the wagon slides over two rails, 1.5 m apart. Magnets make a field of 2 T at a right angle. The lamps at the end of the rails need exactly 12 V.',
+ calc(S){S.e=3*S.q;S.T=2.8},keep:S=>({}),
+ draw(S,f){const x=150+Math.min(1,f*(S.q/5+.4))*470,g=f>0?S.e/12:0,X=ff(x);let s='';for(let i=0;i<12;i++)for(let j=0;j<4;j++){const a=170+42*i,b=130+42*j;s+=`M${a-5} ${b-5}l10 10M${a-5} ${b+5}l10 -10`}
+  return rc(0,0,720,366,'#1d2b55')+ln(s,'#4d5f94',2)+ln('M90 106H660M90 282H660','#c3cbdc',7)+ln('M90 106V160M90 228V282','#c3cbdc',4)+bulb(90,186,g>1.15?0:g*(g>1.15?0:1),20)+(g>1.15&&f>.2?lw(120,200,'burnt out!','#ffb0a0'):'')+ln(`M${X} 106V282`,'#e8796a',11)+(f>0?[0,1,2,3].map(k=>ci(X,ff(276-164*((f*S.q*.6+k/4)%1)),5,Y_)).join(''):'')+arrow(x+10,194,x+10+12*S.q,194,'#8ff0c0',5)+mid(x,92,'+',"#ffb0a0")+mid(x,312,'−',"#a9d3f2")+lw(20,346,'seen from above, field into the picture','#a9b4cc')+lw(600,346,S.q+' m/s','#8ff0c0')},
+ read:S=>[['B · l','3 V for each m/s'],['voltage',S.e+' V'],['lamps need','12 V']],key:'',
+ guess:{q:'Who pushes the charges through the lamps?',o:['The magnetic force on charges that move with the rod','Friction on the rails'],c:0,r:'The charges fly with the rod through the field. The force q v B points along the rod: the rod becomes a battery.'},
+ go:'Drive so that the lamps get 12 V.',ok:S=>S.q===4,hit:'2 × 1.5 × 4 = 12 V. Beautiful light.',miss:S=>S.e<12?'The lamps are too dark.':'The lamps burn out!',
+ pic:S=>{const X=v=>40+32*v,Y=e=>205-5.8*e;return ln('M40 15V205H388')+ln(`M40 205L${X(10)} ${Y(30)}`,C.g,3.5)+ln(`M40 ${Y(12)}H380`,C.s,2,dash)+ci(X(S.q),ff(Y(S.e)),8,C.b)+lab(48,26,'voltage')+lab(330,228,'speed')+lab(50,Y(12)-8,'12 V',C.s)},alt:'Voltage against speed',sync:'q',
+ steps:[{p:'In each second the rod sweeps the area l × v. So the flux changes by B l v each second.'},
+ {p:'emf = B l v = 2 × 1.5 × v.',q:'For 12 V: v = ?',o:['4 m/s','6 m/s','36 m/s'],c:0,r:'12 ÷ 3.'},
+ {p:'A current flows now. The rod feels the force B I l …',q:'… in which direction?',o:['forwards','backwards'],c:1,r:'Lenz: always a brake. The wagon pays for the light.'}],
+ res:'emf = B l v &nbsp; brake F = B I l = B² l² v ÷ R',
+ ck:[()=>{const B=pick([.5,1,2]),l=pick([.5,1,2]),v=pick([2,4,6]),R=pick([2,4,5]),t=pick([0,1]);return t?{q:`A rod (${l} m) slides with ${v} m/s on rails, B = ${B} T, total resistance ${R} Ω. Which current flows?`,a:+(B*l*v/R).toFixed(4),u:'A',h:'emf first.',s:`${B} × ${l} × ${v} = ${B*l*v} V, ÷ ${R} = ${+(B*l*v/R).toFixed(2)} A.`,t:[[B*l*v,'That is the voltage.']]}:{q:`A rod (${l} m) slides with ${v} m/s on rails, B = ${B} T, total resistance ${R} Ω. Which force do you need to keep the speed?`,a:+(B*B*l*l*v/R).toFixed(4),u:'N',h:'F = B I l with I = B l v ÷ R',s:`I = ${+(B*l*v/R).toFixed(2)} A, F = ${B} × ${+(B*l*v/R).toFixed(2)} × ${l} = ${+(B*B*l*l*v/R).toFixed(3)} N.`,t:[[B*l*v/R,'That is the current.'],[B*l*v,'That is the voltage.']]}}]},
+{n:'The drop tower',btn:'Let it fall',sec:3.6,v:{q:2},sl:{q:['Pairs of magnets',1,10,1,'']},
+ story:'The cabin (1000 kg) falls freely, then its copper fins run between magnets. Each pair of magnets brakes with 500 N for every m/s. The cabin must arrive with 4 m/s.',
+ calc(S){S.k=500*S.q;S.v=1e4/S.k;S.T=3},keep:S=>({}),
+ draw(S,f){const vt=S.v,k=S.k/1000;let y=0,v=0,t=0;const T=f*3.2;let h=0;while(t<T&&h<13){const a=10-(h>6?k*v:0);v+=a*.01;h+=v*.01;t+=.01}const Y=40+Math.min(13,h)/13*226,end=h>=13,ve=v;
+  return park()+rc(330,20,60,290,'#c3cbdc',`stroke="${C.i}" stroke-width="3"`)+Array.from({length:9},(_,i)=>ln(`M330 ${30+i*31}L390 ${61+i*31}`,'#8f9bb5',2)).join('')+Array.from({length:S.q},(_,i)=>{const y=150+i*14.5;return rc(316,y,12,10,'#d2452c',`stroke="${C.i}" stroke-width="1.5"`)+rc(392,y,12,10,'#4a9fd0',`stroke="${C.i}" stroke-width="1.5"`)}).join('')+rc(300,ff(Y),120,34,'#f2c94c',`rx="6" stroke="${C.i}" stroke-width="3"`)+[318,346,374,402].map(x=>ci(x,ff(Y+12),8,'#f3d3ae',`stroke="${C.i}" stroke-width="1.5"`)+ln(`M${x-7} ${ff(Y+9)}l-2 ${f>0&&v>6?-14:2}M${x+7} ${ff(Y+9)}l2 ${f>0&&v>6?-14:2}`,C.i,2)).join('')
+   +(f>0&&h>6&&!end?[0,1].map(i=>`<ellipse cx="${i?404:316}" cy="${ff(Y+17)}" rx="5" ry="${ff(9+Math.min(8,v))}" fill="none" stroke="#c9782c" stroke-width="3"/>`).join(''):'')+lab(450,90,'speed',C.m)+lab(450,120,n1(v)+' m/s',C.g)+(end?lab(450,170,Math.abs(vt-4)<.1?'soft as a feather':vt>4?'bumm!':'so slow: boring',C.b):'')+lab(150,180,S.q+' pairs',C.b)},
+ read:S=>[['brake',S.k+' N per m/s'],['weight','10 000 N'],['steady speed',n1(S.v)+' m/s']],key:'',
+ guess:{q:'The cabin stands still between the magnets. How strong is the brake?',o:['as strong as the weight','zero'],c:1,r:'No motion, no change of flux, no current. Such a brake can slow down, but never hold.'},
+ go:'Arrive with 4 m/s.',ok:S=>S.q===5,hit:'2500 × 4 = 10 000 N: brake and weight are equal.',miss:S=>S.v>4?'Ouch, too fast.':'Too slow, the people at the gate fall asleep.',
+ pic:S=>{const X=v=>40+30*v,Y=F=>205-11*F;return ln('M40 15V205H388')+ln(`M40 ${Y(10)}H388`,C.b,3)+ln(`M40 205L${ff(X(Math.min(11.4,16/S.k*1000)))} ${ff(Y(S.k/1000*Math.min(11.4,16/S.k*1000)))}`,C.g,3.5)+(S.v<11.4?ci(ff(X(S.v)),Y(10),8,C.s)+ln(`M${ff(X(S.v))} 205V${Y(10)}`,C.s,2,dash)+mid(ff(X(S.v)),224,n1(S.v),C.s):'')+lab(300,Y(10)-8,'weight',C.b)+lab(50,26,'force (kN)')+lab(300,186,'brake: k · v',C.g)+lab(336,224,'speed')},alt:'Weight and brake against speed',sync:'q',
+ steps:[{p:'In the copper fins the flux changes. Currents run in rings: eddy currents.'},
+ {p:'Their force is always against the motion, and it grows with the speed.',q:'The speed stays constant when …',o:['the brake is zero','brake = weight'],c:1,r:'No total force, no acceleration.'},
+ {p:'k v = m g: 2500 × v = 10 000. And for a rod on rails k = B² l² ÷ R.',q:'Double field B: the steady speed becomes …',o:['half','a quarter','double'],c:1,r:'B² is below.'}],
+ res:'steady speed: m g = B² l² v ÷ R',
+ ck:[()=>{const B=pick([.5,1,2]),l=pick([.5,1]),R=pick([.5,1,2]),m=pick([.05,.1,.2]),v=m*10*R/(B*B*l*l);return{q:`A rod (${m*1000} g, ${l} m long) slides down two vertical rails. B = ${B} T, R = ${R} Ω. What is its greatest speed? (g = 10 m/s²)`,a:+v.toFixed(4),u:'m/s',h:'m g = B² l² v ÷ R',s:`${m*10} × ${R} ÷ (${B*B} × ${l*l}) = ${+v.toFixed(3)} m/s.`,t:[[v*B*l,'B and l are squared.'],[v/10,'Weight, not mass.']]}}]},
+{n:'The light wheel',btn:'Turn the wheel',sec:3.4,v:{q:2},sl:{q:['Turns per second',1,10,1,'']},
+ story:'Behind the Ferris wheel stands an old generator: 100 turns, 200 cm², field 0.5 T. The string of lamps needs a peak voltage of 31.4 V. How fast must the coil turn?',
+ calc(S){S.w=2*Math.PI*S.q;S.e=S.w;S.T=3},keep:S=>({}),
+ draw(S,f){const a=f*S.q*2*Math.PI*.6,sn=Math.sin(a),e=f>0?Math.abs(sn)*S.e/31.4:0,w=f*.5,ok=S.q===5;let wh=ci(160,170,112,'none',`stroke="#dfe6f2" stroke-width="7"`);for(let i=0;i<8;i++){const q=w+i*Math.PI/4,x=160+112*Math.cos(q),y=170+112*Math.sin(q);wh+=ln(`M160 170L${ff(x)} ${ff(y)}`,'#8f9bb5',2)+rc(ff(x-12),ff(y),24,18,['#d2452c','#f2c94c','#4a9fd0','#7dbb78'][i%4],`rx="4" stroke="${C.i}" stroke-width="2"`)}
+  return park(1)+ln('M110 300L160 170L210 300','#8f9bb5',6)+wh+rc(330,170,46,92,'#4a9fd0',`stroke="${W}" stroke-width="2"`)+mid(353,222,'N',W)+rc(500,170,46,92,'#e8796a',`stroke="${W}" stroke-width="2"`)+mid(523,222,'S',W)+ln(`M${ff(438-42*Math.sin(a))} ${ff(216-42*Math.cos(a))}L${ff(438+42*Math.sin(a))} ${ff(216+42*Math.cos(a))}`,'#f0a050',9)+ci(438,216,6,W)+ln('M300 60Q400 96 500 60T700 60',W,2)+[320,364,408,452,496,540,584,628,672].map((x,i)=>{const y=i<5?60+18*Math.sin(Math.PI*(x-300)/200):60-16*Math.sin(Math.PI*(x-500)/200);return bulb(x,ff(y+10),f>0&&S.e>34?0:e,8)}).join('')+(f>.5&&S.e>34?lw(590,130,'too much: all dark','#ffb0a0','middle'):f>.5&&S.e<30?lw(590,130,'only a weak glow',Y_,'middle'):f>.5?lw(590,130,'what a light!','#8ff0c0','middle'):'')+lw(590,220,'now '+n1(f>0?S.e*sn:0)+' V',W)},
+ read:S=>[['N · B · A','1 Wb'],['ω = 2π f',n1(S.w)+' per s'],['peak voltage',n1(S.e)+' V']],key:'',
+ guess:{q:'At which moment does the turning coil give the greatest voltage?',o:['When the flux through it is greatest','When the flux through it is zero'],c:1,r:'At zero flux the flux changes fastest. At the greatest flux it stands still for a moment.'},
+ go:'Make a peak of 31.4 V.',ok:S=>S.q===5,hit:'5 turns per second: 2π × 5 × 1 Wb = 31.4 V.',miss:S=>S.e<31?'Too slow: the lamps stay dark.':'Too fast: the lamps go out.',
+ pic:S=>{const X=t=>40+1.7*t,Y=v=>110-1.35*v;let d='',e='';for(let t=0;t<=200;t+=1){const q=S.w*t/1000;d+=(t?'L':'M')+ff(X(t))+' '+ff(Y(S.e*Math.sin(q)));e+=(t?'L':'M')+ff(X(t))+' '+ff(110-42*Math.cos(q))}return ln('M40 15V205M40 110H388')+ln(e,C.b,2.5,dash)+ln(d,C.g,3)+ln(`M40 ${Y(31.4)}H380`,C.s,1.5,dash)+lab(392,114,'t')+lab(48,26,'red: voltage',C.g)+lab(150,26,'blue: flux',C.b)+lab(300,Y(31.4)-6,'31.4 V',C.s)},alt:'Voltage and flux against time',sync:'q',
+ steps:[{p:'Flux of the turning coil: N B A cos ωt = 1 Wb × cos ωt.'},
+ {p:'Its change: N B A ω sin ωt.',q:'Peak voltage at 5 turns per second?',o:['5 V','31.4 V','3.1 V'],c:1,r:'ω = 2π × 5 = 31.4.'},
+ {p:'You turn twice as fast.',q:'What doubles?',o:['only the frequency','only the voltage','both'],c:2,r:'ω stands in front of the sine and inside it.'}],
+ res:'peak = N B A ω &nbsp; turning rod: ½ B ω l²',
+ ck:[()=>{const t=pick([0,1]);if(t){const B=pick([.1,.2,.5]),l=pick([.5,1,2]),f=pick([2,5,10]),e=.5*B*2*Math.PI*f*l*l;return{q:`A metal rod of ${l} m turns about one end, ${f} times a second, at a right angle to ${B} T. Voltage between its ends?`,a:+e.toFixed(4),u:'V',h:'½ B ω l²',s:`½ × ${B} × ${(2*Math.PI*f).toFixed(1)} × ${l*l} = ${e.toFixed(2)} V.`,t:[[2*e,'The inner parts are slower: factor ½.'],[e/2/Math.PI,'ω = 2π f.']]}}
+  const N=pick([50,100,200]),A=pick([50,100,200]),B=pick([.1,.2,.5]),f=pick([10,25,50]),e=N*A*1e-4*B*2*Math.PI*f;return{q:`A generator: ${N} turns, ${A} cm², ${B} T, ${f} turns per second. Peak voltage?`,a:+e.toFixed(3),u:'V',h:'N B A ω',s:`${N} × ${B} × ${A/1e4} × 2π × ${f} = ${e.toFixed(1)} V.`,t:[[e/2/Math.PI,'ω = 2π f.']]}}]},
+{n:'The lazy gate',btn:'Close the switch',sec:3.4,v:{q:8},sl:{q:['Resistance',1,10,1,' Ω']},
+ story:'The start gate opens as soon as the current in its big coil (2 H) has reached 63 % of its final value. The wagon arrives after 0.5 s. Choose the resistance so that the gate opens exactly then.',
+ calc(S){S.t=2/S.q;S.T=3},keep:S=>({}),
+ draw(S,f){const t=f*1.6,i=1-Math.exp(-t/S.t),op=f>0&&t>=S.t,o=op?Math.min(1,(t-S.t)*6):0,x=t<.5?60+270*t/.5:330,go=S.q===4,X=q=>430+160*q,Y=q=>150-100*q,cr=!go&&t>=.5&&!op,cx=op&&t>=.5?Math.min(640,330+220*(t-Math.max(.5,S.t))):x;let d='';for(let u=0;u<=Math.min(1.6,t);u+=.02)d+=(d?'L':'M')+ff(X(u))+' '+ff(Y(1-Math.exp(-u/S.t)));
+  return park()+ln('M0 300H720','#6b4226',6)+rc(382,ff(200-90*o),16,98,'#d2452c',`stroke="${C.i}" stroke-width="2.5"`)+rc(376,150,28,20,'#8f9bb5',`stroke="${C.i}" stroke-width="2"`)+cart(f>0?cx:60,300,'#1d5fb8')+(cr?lw(300,214,'bumm!',C.g,'middle'):'')+(f>0&&op&&S.t<.45&&t<.5?lw(300,214,'open too early',C.g,'middle'):'')+(f>.9&&go?lw(540,214,'just in time!',C.s,'middle'):'')
+   +rc(416,24,280,146,'#fffdf5','rx="8"')+ln('M430 36V150H690')+ln(`M430 ${Y(.632)}H690`,C.s,2,dash)+lab(436,Y(.632)-6,'63 %',C.s)+ln(`M${X(.5)} 150V36`,C.b,2,dash)+mid(X(.5),166,'0.5 s',C.b)+(d?ln(d,C.g,3.5)+ci(ff(X(t)),ff(Y(i)),6,C.g):'')+rc(40,40,70,40,'#fffdf5',`stroke="${C.i}" stroke-width="2.5"`)+mid(75,66,S.q+' Ω',C.g)+ln('M110 60H150M222 60H262V104H40V60',C.i,2.5)+coilv(156,60,8,36)+lab(170,98-4,'2 H')},
+ read:(S,f)=>[['time',(f*1.6).toFixed(2)+' s'],['current',Math.round(100*(1-Math.exp(-f*1.6/S.t)))+' %'],['opens after',f<1?'…':S.t.toFixed(2)+' s']],key:'',
+ guess:{q:'In the very first moment after the switch is closed, the coil acts like …',o:['a plain wire','an open switch'],c:1,r:'Its current cannot jump. It starts at zero, and the whole voltage lies on the coil.'},
+ go:'Open the gate after 0.5 s.',ok:S=>S.q===4,hit:'τ = 2 H ÷ 4 Ω = 0.5 s.',miss:S=>S.t>.5?'The gate opens too late!':'The gate opens too early.',
+ pic:S=>{const X=t=>40+155*t,Y=i=>200-165*i;let d='';for(let t=0;t<=2.2;t+=.02)d+=(d?'L':'M')+ff(X(t))+' '+ff(Y(1-Math.exp(-t/S.t)));return ln('M40 15V200H388')+ln(d,C.g,3.5)+ln(`M40 ${Y(1)}H388`,C.m,1.5,dash)+ln(`M40 ${ff(Y(.632))}H${ff(X(Math.min(2.2,S.t)))}V200`,C.s,2,dash)+ci(ff(X(Math.min(2.2,S.t))),ff(Y(.632)),7,C.b)+mid(ff(X(Math.min(2.1,S.t))),222,'τ = '+S.t.toFixed(2)+' s',C.b)+lab(300,Y(1)+20,'final')+lab(48,26,'current')},alt:'Current in the coil against time',sync:'q',
+ steps:[{p:'A coil is inertia for the current: V = L × ΔI/Δt.'},
+ {p:'The time constant is τ = L ÷ R.',q:'More resistance makes it …',o:['slower','faster'],c:1,r:'The final current is smaller and is reached sooner.'},
+ {p:'Long after:',q:'The coil is now …',o:['a plain wire, with energy ½ L I²','an open switch'],c:0,r:'Constant current, no voltage, but the field is there.'}],
+ res:'τ = L ÷ R &nbsp; after τ: 63 % &nbsp; U = ½ L I²',
+ ck:[()=>{const t=pick([0,1,2]),L=pick([.5,1,2,4]),R=pick([5,10,20]),V=pick([10,20,40]);if(t===0)return{q:`A coil of ${L} H and ${R} Ω is joined to ${V} V. Long after: how much energy is in its field?`,a:+(.5*L*(V/R)**2).toFixed(4),u:'J',h:'Final current V ÷ R.',s:`I = ${V/R} A, ½ × ${L} × ${(V/R)**2} = ${+(.5*L*(V/R)**2).toFixed(3)} J.`,t:[[L*(V/R)**2,'The ½ is missing.']]};
+  if(t===1)return{q:`A coil of ${L} H (without resistance) and ${R} Ω in a row are joined to ${V} V. How fast does the current grow in the first moment?`,a:V/L,u:'A/s',h:'First moment: the whole voltage is at the coil.',s:`V ÷ L = ${V} ÷ ${L} = ${V/L} A/s.`,t:[[V/R,'That is the final current.']]};
+  const I=pick([2,4,5]),ms=pick([5,10,20]);return{q:`The current in a coil of ${L} H is cut off from ${I} A to zero in ${ms} ms. Mean voltage at the coil?`,a:L*I/ms*1000,u:'V',h:'L × ΔI ÷ Δt',s:`${L} × ${I} ÷ ${ms/1000} = ${L*I/ms*1000} V: a spark.`,t:[[L*I/ms,'Time in seconds.']]}}]},
+{n:'The runaway wagon',boss:1,btn:'Magnets on',sec:4.6,wait:'A wagon without a driver races to the lake!',won:'The magnets catch it, without touching it.',freed:'Stopped right before the water. The ducks are amazed.',
+ make(S){const B=pick([1,2]),l=pick([1,2]),v=pick([5,10,20]),R=pick([.01,.02,.05]),m=pick([100,200,400]);S.q=v;const e=B*l*v,F=e/R*B*l,x=m*R*v/(B*B*l*l);
+  return{text:`The wagon (${m} kg, ${v} m/s) carries a very long upright copper frame, ${l} m high. Its front side runs into a field of ${B} T, its back side stays outside. The resistance of the frame is ${R} Ω. No friction.`,hits:[
+  {q:'<b>Hit 1.</b> Voltage in the first moment?',a:e,u:'V',h:'B l v',s:`${B} × ${l} × ${v} = ${e} V.`,t:[]},
+  {q:'<b>Hit 2.</b> Brake force in the first moment, in N?',a:+F.toFixed(3),u:'N',h:'I = V ÷ R, then B I l',s:`I = ${+(e/R).toFixed(0)} A, F = ${B} × ${+(e/R).toFixed(0)} × ${l} = ${+F.toFixed(0)} N.`,t:[[e/R,'That is the current.']]},
+  {q:'<b>Hit 3.</b> The field is long enough. After how many metres does the wagon stop?',a:+x.toFixed(4),u:'m',h:'Momentum: m v = B l q, and q = B l x ÷ R.',s:`x = m v R ÷ (B² l²) = ${m} × ${v} × ${R} ÷ ${B*B*l*l} = ${+x.toFixed(2)} m.`,t:[[x/2,'The brake is not constant: it gets weaker with the speed.'],[x*B*l,'B and l are squared.']]}]}},
+ calc(S){S.T=4},
+ draw(S,f,{boss}){const win=boss.hp<=0,x=f>0?(win?70+440*(1-Math.exp(-4*f)):70+600*f):70;let s='';for(let i=0;i<8;i++)for(let j=0;j<2;j++){const a=270+34*i,b=262+24*j;s+=`M${a-5} ${b-5}l10 10M${a-5} ${b+5}l10 -10`}
+  return park()+rc(250,246,300,54,'#fffdf5','opacity=".55"')+ln(s,C.b,2)+ln('M0 300H600','#6b4226',6)+`<path d="M600 300H720V366H590z" fill="#4a9fd0" stroke="${C.i}" stroke-width="2"/>`+[620,660].map((d,i)=>`<ellipse cx="${d+8}" cy="318" rx="13" ry="7" fill="#f2c94c" stroke="${C.i}" stroke-width="1.5"/>`+ci(d+20,308,6.5,'#f2c94c',`stroke="${C.i}" stroke-width="1.5"`)+ci(d+22,307,1.4,C.i)+ln(`M${d+26} 309h6`,'#e8796a',3)).join('')+cart(x,300,'#d2452c',0)+(win&&f>.06&&f<.75?rc(ff(x-44),266,88,26,'none',`stroke="#c9782c" stroke-width="${ff(2+6*(1-f))}"`):'')+arrow(x+52,270,x+52+60*(win?Math.exp(-4*f):1),270,C.s,5)+hp(302,60,boss)+(f>.9&&win?lab(560,230,'quack!',C.b):'')},
+ read:(S,f,b)=>[['to do',b.hp>0?b.hp+' more':'done'],['first speed',S.q+' m/s']]}
+],
+ idea:'Whenever the magnetic flux through a loop changes, a voltage appears, and its current works against the change. So a moving rod becomes a battery, copper becomes a brake, a turning coil becomes a power station and a coil becomes inertia for the current.',
+ teach:{q:'Let a strong magnet slide down a tilted copper (or thick aluminium) plate, and then down a wooden board. Explain to your family why it glides so slowly on the metal, although it does not stick to it.',a:'Under the moving magnet the flux through the metal changes. Currents run in rings. In front they push the magnet back, behind they pull it back. At rest there is no current: so the magnet never sticks. The lost height becomes a little heat in the metal.'},
+ reward:{t:'A moon that makes a current of millions of amperes',p:'Jupiter\'s moon Io moves through the strong field of the planet like a rod on rails. Between its two sides there is a voltage of about 400 000 V, and a current of millions of amperes flows along the field lines to Jupiter. Where it arrives, a bright spot glows in the auroras of Jupiter: the footprint of Io.'}});
+
+}
+</script></body></html>

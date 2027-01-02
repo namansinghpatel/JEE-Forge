@@ -1,0 +1,121 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8">
+<title>The thief of electrons</title>
+<meta name="claude:search" content="Photoelectric effect, stopping voltage, photon counting, de Broglie, crystal">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<link rel="stylesheet" href="quest.css"></head><body>
+<header class="w"><h1>The thief of electrons</h1><p>In the city museum someone steals electrons out of the metal statues every night. You are the inspector. The thief leaves only one trace: light.</p><div id="xp"></div></header>
+<nav class="w" id="map" aria-label="Stages"></nav>
+<main class="w"><section id="sim" aria-label="Simulator"><svg id="riv" viewBox="0 0 720 366" role="img" aria-label="Moving picture of this stage"></svg>
+<div id="ctl"><div id="read"></div><div id="sl"></div><div><button class="go" id="run">Launch</button></div><div id="say" role="status"></div><div id="key"></div></div></section>
+<section id="les"></section></main>
+<div class="w foot"><button id="free">Revision mode: open all stages</button><a href="../index.html">All games and flash sheets</a></div>
+<script src="quest.js"></script>
+<script>
+{
+const C={b:'#1d5fb8',s:'#0c7d74',g:'#b3202a',i:'#1c2454',m:'#59608a'},
+ mid=(x,y,s,c=C.i)=>txt(x,y,s,`text-anchor="middle" style="fill:${c}"`),
+ lab=(x,y,s,c=C.i,a='start')=>txt(x,y,s,`text-anchor="${a}" style="fill:${c}"`),
+ rc=(x,y,w,h,c,o='')=>`<rect x="${x}" y="${y}" width="${Math.max(0,w)}" height="${Math.max(0,h)}" fill="${c}" ${o}/>`,
+ ci=(x,y,r,c,o='')=>`<circle cx="${x}" cy="${y}" r="${r}" fill="${c}" ${o}/>`,
+ ln=(d,c=C.i,w=2.5,o='')=>`<path d="${d}" fill="none" stroke="${c}" stroke-width="${w}" stroke-linecap="round" stroke-linejoin="round" ${o}/>`,
+ dash='stroke-dasharray="7 7"',hp=(x,y,b)=>[0,1,2].map(i=>rc(x+i*39,y,33,14,i<b.hp?'#d2452c':'#fff',`rx="7" stroke="#1c2454" stroke-width="2"`)).join('');
+const W='#fff',Y_='#ffe08a',G2='#8ff0c0',lw=(x,y,s,c=W,a='start')=>txt(x,y,s,`text-anchor="${a}" style="fill:${c}"`),ff=x=>x.toFixed(1),
+ mus=()=>rc(0,0,720,366,'#2a2740')+[20,150,560,690].map(x=>rc(x-16,20,32,280,'#3b3757')+rc(x-24,14,48,12,'#4a466b')+rc(x-24,290,48,14,'#4a466b')).join('')+rc(0,302,720,64,'#1b192c')+ln('M0 302H720','#4a466b',4),
+ colr=l=>l<380?'#b79be0':l<450?'#8a6fe8':l<490?'#5a8fff':l<570?'#6fe08a':l<600?'#ffe04c':l<640?'#ff9a3c':'#ff5a4a',
+ ph=(x,y,a,L,c,A=9,w=3,len=52)=>{let d='';for(let i=0;i<=40;i++){const u=i/40-.5,q=A*Math.exp(-((u*3.4)**2))*Math.sin(2*Math.PI*u*len/L);d+=(i?'L':'M')+ff(x+len*u*Math.cos(a)-q*Math.sin(a))+' '+ff(y+len*u*Math.sin(a)+q*Math.cos(a))}return ln(d,c,w)},
+ el=(x,y,r=7)=>ci(ff(x),ff(y),r,'#4fb8e8',`stroke="${W}" stroke-width="2"`);
+Quest({key:'dual-nature',rank:['Night guard','Colour detective','Voltage catcher','Photon counter','Wave hunter','Crystal reader','Chief inspector'],levels:[
+{n:'The weapon',btn:'Shine',sec:2.8,v:{q:600},sl:{q:['Wavelength of the light',250,700,25,' nm']},
+ story:'A bronze statue has lost electrons. It costs 2.48 eV to take one out. The lab wants to know: which is the longest wavelength that can still do it?',
+ calc(S){S.E=1240/S.q;S.K=S.E-2.48;S.T=2.4},keep:S=>({}),
+ draw(S,f){const ok=S.q===500,out=S.K>-1e-9,c=colr(S.q),L=5+S.q*.022;let s='';if(f>0)for(let k=0;k<6;k++){const t=(f*2.4+k/6)%1,x=80+250*t+k*8,y=40+k*14+110*t;if(t<.95)s+=ph(x,y,.42,L,c)}
+  let e='';if(f>.3&&out)for(let k=0;k<5;k++){const t=((f-.3)*2+k/5)%1,v=.12+Math.sqrt(Math.max(0,S.K)/2.5);e+=el(360-t*200*v*Math.cos(k*.5-.2),170+k*16-t*190*v)}
+  return mus()+rc(20,20,70,46,'#55698a',`rx="8" stroke="${W}" stroke-width="2.5"`)+`<path d="M346 300V258H480V300zM372 258q-10 -50 6 -84q-22 -10 -14 -34l16 10q-2 -40 34 -40t32 42q26 14 16 46q14 32 2 60z" fill="#b9803f" stroke="${C.i}" stroke-width="3"/>`+ci(402,132,3,C.i)+ci(424,132,3,C.i)+ln('M404 146q10 6 20 0',C.i,2.5)+s+e+lw(590,110,S.E.toFixed(2)+' eV',c,'middle')+lw(590,134,'each photon',W,'middle')+lw(590,180,'price: 2.48 eV',Y_,'middle')+(f>.8?lw(360,344,out?(ok?'just enough: the electrons crawl out':'electrons fly out, but a longer wave is enough'):'nothing happens, even if you wait for years',out?G2:'#ffb0a0','middle'):'')},
+ read:S=>[['photon',S.E.toFixed(2)+' eV'],['price φ','2.48 eV'],['left over',S.K>-1e-9?S.K.toFixed(2)+' eV':'not enough']],key:'',
+ guess:{q:'Red light does nothing. You make the red lamp 1000 times brighter. Now …',o:['electrons come out','still nothing happens'],c:1,r:'Brighter means more photons, not larger ones. Each electron meets only one photon.'},
+ go:'Find the longest wavelength that still works.',ok:S=>S.q===500,hit:'1240 ÷ 2.48 = 500 nm.',miss:S=>S.q>500?'These photons are too small.':'It works, but there is a longer wave that works too.',
+ pic:S=>{const Y=e=>205-36*e,x=70;return ln('M30 205H380')+rc(x,Y(S.E),60,36*S.E,colr(S.q),`stroke="${C.i}" stroke-width="2.5"`)+mid(x+30,224,'photon')+rc(190,Y(2.48),60,36*2.48,'#f6b8a6',`stroke="${C.g}" stroke-width="2.5"`)+mid(220,Y(1.1),'φ',C.g)+(S.K>.01?rc(190,Y(S.E),60,36*S.K,'#b9e6dc',`stroke="${C.s}" stroke-width="2.5"`):'')+mid(220,224,'price + rest')+ln(`M40 ${Y(2.48)}H300`,C.g,2,dash)+lab(270,Y(2.48)-8,'2.48 eV',C.g)+(S.K>.01?lab(262,Math.max(20,Y(S.E)+16),'K = '+S.K.toFixed(2)+' eV',C.s):'')},alt:'Photon energy, price and rest',sync:'q',
+ steps:[{p:'Energy of a photon in eV: 1240 ÷ (wavelength in nm).'},
+ {p:'It must pay the price φ = 2.48 eV.',q:'Longest wavelength: 1240 ÷ 2.48 = ?',o:['500 nm','307 nm','620 nm'],c:0,r:'This is the threshold wavelength.'},
+ {p:'With 250 nm the photon has 4.96 eV.',q:'The fastest electrons then have …',o:['4.96 eV','2.48 eV','7.44 eV'],c:1,r:'Photon minus price.'}],
+ res:'K<sub>max</sub> = h ν − φ &nbsp; λ₀ = 1240 ÷ φ',
+ ck:[()=>{const t=pick([0,1]),p=pick([2,2.5,3.1,4]);if(t)return{q:`A metal has φ = ${p} eV. What is its threshold wavelength in nm?`,a:+(1240/p).toFixed(3),u:'nm',h:'1240 ÷ φ',s:`1240 ÷ ${p} = ${+(1240/p).toFixed(0)} nm.`,t:[[1240*p,'Divide.']]};
+  const l=pick([200,248,310].filter(x=>1240/x>p+.3)),E=1240/l;return{q:`Light of ${l} nm falls on a metal with φ = ${p} eV. Greatest kinetic energy of the electrons in eV?`,a:+(E-p).toFixed(3),u:'eV',h:'Photon minus price.',s:`${E.toFixed(2)} − ${p} = ${(E-p).toFixed(2)} eV.`,t:[[E,'That is the photon. The price is still to pay.'],[E+p,'Subtract the price.']]}}]},
+{n:'The trap',btn:'Switch on the trap',sec:3,v:{q:.5},sl:{q:['Voltage against the electrons',0,4,.25,' V']},
+ story:'The thief uses light of 248 nm on a metal with φ = 2 eV. You build a trap: a voltage that turns all electrons back. Find the smallest voltage that stops even the fastest one.',
+ calc(S){S.T=2.8},keep:S=>({}),
+ draw(S,f){const ok=S.q===3,K=[3,2.4,1.7,1,.4];let e='',n=0;if(f>0)K.forEach((k,i)=>{for(let j=0;j<2;j++){const t=(f*2.6+j/2+i*.13)%1,m=S.q>k-1e-9?k/Math.max(S.q,.01):1,y=110+i*34;let x;if(m>=1&&S.q<k)x=150+380*t;else x=150+380*Math.min(.995,m)*(1-(1-2*t)**2);if(S.q<k)n++;e+=el(x,y,6)}});
+  return mus()+ph(60+50*((f*5)%1),60+40*((f*5)%1),.7,10,colr(248),8,3,46)+rc(132,84,16,186,'#c3cbdc',`stroke="${C.i}" stroke-width="2.5"`)+rc(532,84,16,186,'#c3cbdc',`stroke="${C.i}" stroke-width="2.5"`)+e+ln('M140 270V322H300M380 322H540V270',W,3)+rc(300,306,80,32,'#f2c94c',`rx="6" stroke="${C.i}" stroke-width="2.5"`)+mid(340,328,S.q+' V')+lw(160,78,'0 to 3 eV at the start','#a9b4cc')+lw(620,150,'arrive:',W,'middle')+lw(620,178,f>.2?(n/2)+' of 5':'…',n?'#ffb0a0':G2,'middle')+(f>.8?lw(620,220,ok?'all caught!':n?'some escape':'too much',ok?G2:'#ffb0a0','middle'):'')},
+ read:S=>[['photon','5 eV'],['price','2 eV'],['fastest','3 eV']],key:'',
+ guess:{q:'You make the light brighter, same colour. The stopping voltage …',o:['grows','stays the same'],c:1,r:'More photons free more electrons, but each electron still gets only one photon.'},
+ go:'Stop all electrons with the smallest voltage.',ok:S=>S.q===3,hit:'5 − 2 = 3 eV, so 3 V.',miss:S=>S.q<3?'The fastest electrons still get through.':'It works, but a smaller voltage is enough.',
+ pic:S=>{const X=v=>200-44*v,Y=i=>190-110*i;let d='';const I=v=>v>3?0:v>0?Math.pow(1-v/3,1.6)*.8:1-.2*Math.exp(v*1.5);for(let v=4;v>=-4;v-=.1)d+=(d?'L':'M')+ff(X(v))+' '+ff(Y(I(v)));return ln('M20 190H388M200 20V190')+ln(d,C.g,3.5)+ci(X(S.q),ff(Y(I(S.q))),8,C.b)+lab(206,34,'current')+mid(X(3),212,'−3 V',C.s)+ln(`M${X(3)} 182V198`,C.s,3)+lab(300,212,'voltage')+lab(290,70,'saturation',C.g)},alt:'Current against voltage',sync:'q',
+ steps:[{p:'1240 ÷ 248 = 5 eV. Price 2 eV. So the fastest have 3 eV. Deeper electrons come out slower.'},
+ {p:'To cross a voltage V against them costs e V.',q:'3 eV are used up by …',o:['3 V','3 × 1.6 × 10⁻¹⁹ V','2 V'],c:0,r:'That is exactly how the unit eV is made.'},
+ {p:'Draw V₀ against the frequency for many metals.',q:'What do all lines have in common?',o:['the start','the slope h/e'],c:1,r:'So Millikan measured Planck\'s constant.'}],
+ res:'e V₀ = K<sub>max</sub> = h ν − φ',
+ ck:[()=>{const t=pick([0,1]);if(t){const [a,b]=pick([[310,1],[248,2],[200,2.5],[248,1.5],[310,.8]]);return{q:`With light of ${a} nm the stopping voltage is ${b} V. What is the work function of the metal in eV?`,a:+(1240/a-b).toFixed(3),u:'eV',h:'φ = photon − e V₀',s:`${+(1240/a).toFixed(2)} − ${b} = ${+(1240/a-b).toFixed(2)} eV.`,t:[[1240/a+b,'Subtract.'],[b,'e V₀ is the rest, not the price.']]}}
+  const E=pick([3,4,5]),p=pick([1,1.5,2]);return{q:`Photons of ${E} eV give a stopping voltage of ${E-p} V. Now the <b>frequency is doubled</b>. New stopping voltage?`,a:2*E-p,u:'V',h:'The price stays.',s:`φ = ${p} eV. 2 × ${E} − ${p} = ${2*E-p} V.`,t:[[2*(E-p),'Only the photon doubles, not the rest.']]}}]},
+{n:'How busy is the thief?',btn:'Measure',sec:3,v:{q:1},sl:{q:['Power of the thief\'s lamp',.5,8,.5,' mW']},
+ story:'A hidden meter shows that 2 µA flow out of the statue. The light has 310 nm, and only one photon in 500 frees an electron. How strong is the thief\'s lamp?',
+ calc(S){S.i=S.q/4/500*1000;S.N=S.q*1e-3/(4*1.6e-19)/1e15;S.T=2.8},keep:S=>({}),
+ draw(S,f){const ok=S.q===4,n=Math.round(S.q*3);let s='';if(f>0)for(let k=0;k<n;k++){const t=(f*2+k*.618)%1,y=90+((k*37)%90);s+=ph(110+270*t,y+20*t,.07,9,'#b79be0',6,2.2,34)}let e='';if(f>.15)for(let k=0;k<Math.max(1,Math.round(S.q));k++){const t=((f-.15)*2+k*.37)%1;e+=el(400+ (k%2?40:10)*t,120+k*9-90*t,5)}
+  const a=f>0?Math.min(1,f*2)*S.i/4:0,r=(-50+100*a)/57.3;return mus()+`<path d="M30 100H90L112 84V196L90 180H30z" fill="#1b192c" stroke="${W}" stroke-width="2.5"/>`+ci(54,76,18,'#2a2740',`stroke="${W}" stroke-width="2"`)+rc(36,70,36,9,'#0c0b16')+s+rc(390,80,20,130,'#b9803f',`stroke="${C.i}" stroke-width="3"`)+e+ln('M400 210V270H560V236',W,3)+rc(500,120,150,116,'#fffdf5',`rx="12" stroke="${C.i}" stroke-width="4"`)+[0,1,2,3,4].map(i=>{const q=(-50+25*i)/57.3;return ln(`M${ff(575+62*Math.sin(q))} ${ff(212-62*Math.cos(q))}L${ff(575+70*Math.sin(q))} ${ff(212-70*Math.cos(q))}`,i===2?C.s:C.i,i===2?4:2.5)+mid(ff(575+82*Math.sin(q)),ff(216-78*Math.cos(q)),i,i===2?C.s:C.i)}).join('')+ln(`M575 212L${ff(575+60*Math.sin(r))} ${ff(212-60*Math.cos(r))}`,C.g,4)+mid(630,228,'µA')+lw(72,222,S.q+' mW',Y_,'middle')+(f>.8?lw(360,344,ok?'exactly 2 µA. Written down, inspector!':S.i<2?'too little current':'too much current',ok?G2:'#ffb0a0','middle'):'')},
+ read:S=>[['one photon','4 eV'],['photons per second',S.N.toFixed(2)+' × 10¹⁵'],['current',n1(S.i)+' µA']],key:'',
+ guess:{q:'The thief takes another lamp: the same power, but photons of 8 eV. The number of photons each second is …',o:['double','half','the same'],c:1,r:'Each photon costs twice as much energy. So for the same power there are only half as many.'},
+ go:'Find the power that gives 2 µA.',ok:S=>S.q===4,hit:'4 mW ÷ 4 eV = 1 mA, one in 500: 2 µA.',miss:S=>S.i<2?'Too weak.':'Too strong.',
+ pic:S=>{const X=p=>40+40*p,Y=i=>205-44*i;return ln('M40 15V205H388')+ln(`M40 205L${X(8)} ${Y(4)}`,C.g,3.5)+ln(`M40 ${Y(2)}H380`,C.s,2,dash)+ci(X(S.q),ff(Y(S.i)),8,C.b)+lab(48,26,'current')+lab(320,226,'power')+lab(50,Y(2)-8,'2 µA',C.s)},alt:'Current against power',sync:'q',
+ steps:[{p:'2 µA = 2 × 10⁻⁶ ÷ 1.6 × 10⁻¹⁹ electrons each second.',q:'= ?',o:['1.25 × 10¹³','3.2 × 10⁻²⁵','8 × 10¹³'],c:0,r:'Charge ÷ e.'},
+ {p:'Photons: 500 times more: 6.25 × 10¹⁵ each second.'},
+ {p:'Each has 4 eV = 6.4 × 10⁻¹⁹ J.',q:'Power = ?',o:['4 mW','4 W','25 mW'],c:0,r:'6.25 × 10¹⁵ × 6.4 × 10⁻¹⁹ = 4 × 10⁻³.'}],
+ res:'photons per second = P ÷ (hc/λ) &nbsp; p = h ÷ λ = E ÷ c',
+ ck:[()=>{const t=pick([0,1]);if(t){const E=pick([2,2.5,4,5]),P=pick([1,2,5,10]),n=P*1e-3/(E*1.6e-19)/1e15;return{q:`A laser of ${P} mW sends photons of ${E} eV. How many each second, in 10¹⁵?`,a:+n.toFixed(4),u:'× 10¹⁵',h:'eV into joule first.',s:`${P} × 10⁻³ ÷ (${E} × 1.6 × 10⁻¹⁹) = ${+n.toFixed(2)} × 10¹⁵.`,t:[[P/E,'1 eV = 1.6 × 10⁻¹⁹ J.']]}}
+  const P=pick([3,6,15,30]);return{q:`A light beam of ${P} W is thrown back by a perfect mirror. Force on the mirror in 10⁻⁸ N?`,a:+(2*P/3).toFixed(4),u:'× 10⁻⁸ N',h:'2 P ÷ c',s:`2 × ${P} ÷ 3 × 10⁸ = ${+(2*P/3).toFixed(2)} × 10⁻⁸ N.`,t:[[P/3,'The mirror turns the momentum round: 2.']]}}]},
+{n:'The thief is a wave',btn:'Shoot the electrons',sec:3,v:{q:50},sl:{q:['Accelerating voltage',25,400,25,' V']},
+ story:'The thief escapes through a gate that lets only waves of 0.1227 nm pass. Electrons are waves, too! Which voltage gives your electrons this wavelength?',
+ calc(S){S.l=1.227/Math.sqrt(S.q);S.T=2.6},keep:S=>({}),
+ draw(S,f){const ok=S.q===100,L=S.l*220,x=150+Math.min(1,f*1.3)*(ok?520:300),hit=f>.77;let gate='';for(let i=0;i<5;i++)gate+=rc(470,70+i*48,22,30,'#8f9bb5',`stroke="${W}" stroke-width="2"`);
+  return mus()+rc(30,130,70,60,'#55698a',`rx="8" stroke="${W}" stroke-width="2.5"`)+rc(120,110,10,38,'#e8796a')+rc(120,172,10,38,'#e8796a')+lw(80,226,S.q+' V',Y_,'middle')+gate+(f>0&&(ok||!hit)?ph(x,160,0,L,G2,22,3.5,120)+(x<690?el(x,160,6):''):'')+(f>0&&!ok&&hit?[0,1,2,3].map(k=>{const t=(f-.77)/.23;return ph(450-90*t,160+(k-1.5)*60*t,.5*(k-1.5),L*.7,'#ffb0a0',8,2,40)}).join(''):'')+lw(480,54,'0.1227 nm',W,'middle')+ph(600,70,0,.1227*220,Y_,14,3,90)+(f>.85?lw(360,344,ok?'through the gate!':S.l>.1227?'wave too long: thrown back':'wave too short: thrown back',ok?G2:'#ffb0a0','middle'):'')},
+ read:S=>[['energy',S.q+' eV'],['wavelength',S.l.toFixed(4)+' nm']],key:'',
+ guess:{q:'Faster electrons have …',o:['a longer wave','a shorter wave'],c:1,r:'λ = h ÷ (m v). Slow and light means long wave.'},
+ go:'Give the electrons a wavelength of 0.1227 nm.',ok:S=>S.q===100,hit:'1.227 ÷ √100 = 0.1227 nm.',miss:S=>S.l>.1227?'The wave is still too long. More voltage.':'The wave is too short. Less voltage.',
+ pic:S=>{const X=v=>40+.84*v,Y=l=>205-700*l;let d='';for(let v=22;v<=400;v+=4)d+=(d?'L':'M')+ff(X(v))+' '+ff(Y(1.227/Math.sqrt(v)));return ln('M40 15V205H388')+ln(d,C.g,3.5)+ln(`M40 ${ff(Y(.1227))}H380`,C.s,2,dash)+ci(X(S.q),ff(Y(S.l)),8,C.b)+lab(48,24,'wavelength')+lab(320,226,'voltage')+lab(290,ff(Y(.1227)-8),'0.1227 nm',C.s)},alt:'Wavelength against voltage',sync:'q',
+ steps:[{p:'Energy e V = p² ÷ 2m, so p = √(2 m e V).'},
+ {p:'λ = h ÷ p = 1.227 nm ÷ √V for electrons.',q:'Four times the voltage: λ becomes …',o:['a quarter','half','double'],c:1,r:'The root.'},
+ {p:'A proton with the same voltage is 1836 times heavier.',q:'Its wave is …',o:['about 43 times shorter','1836 times shorter','the same'],c:0,r:'√1836.'}],
+ res:'λ = h ÷ (m v) = h ÷ √(2 m q V) &nbsp; electron: 1.227 nm ÷ √V',
+ ck:[()=>{const t=pick([0,1]);if(t){const V=pick([25,64,81,144,150,225]);return{q:`Electrons run through ${V} V. Their wavelength in nm?`,a:+(1.227/Math.sqrt(V)).toFixed(5),u:'nm',h:'1.227 ÷ √V',s:`1.227 ÷ ${+Math.sqrt(V).toFixed(2)} = ${(1.227/Math.sqrt(V)).toFixed(3)} nm.`,t:[[1240/V,'That is for a photon.'],[1.227/V,'The root is missing.']]}}
+  const [n,m,q]=pick([['an alpha particle (mass 4, charge 2)',4,2],['a deuteron (mass 2, charge 1)',2,1],['a triton (mass 3, charge 1)',3,1]]),k=Math.sqrt(m*q);return{q:`A proton and ${n} run through the <b>same voltage</b>. How many times longer is the wave of the proton?`,a:+k.toFixed(4),u:'×',h:'λ goes with 1 ÷ √(m q).',s:`√(${m} × ${q}) = ${k.toFixed(2)}.`,t:[[m*q,'The root is missing.'],[Math.sqrt(m),q>1?'The charge counts, too: more energy.':'']].filter(x=>x[1])}}]},
+{n:'The crystal door',btn:'Turn and shoot',sec:3,v:{q:60},sl:{q:['Angle to the crystal planes',10,80,5,'°']},
+ story:'The last door is a crystal with planes 0.2 nm apart. Your electron waves now have 0.2 nm. Only at one angle do all layers throw the wave back together. Find it.',
+ calc(S){const d=2*.2*Math.sin(S.q/57.29578)/.2;let a=0,b=0;for(let k=0;k<8;k++){a+=Math.cos(2*Math.PI*k*d);b+=Math.sin(2*Math.PI*k*d)}S.g=(a*a+b*b)/64;S.d=d;S.T=2.6},keep:S=>({}),
+ draw(S,f){const ok=S.q===30,a=S.q/57.29578,c=[360,190],R=170,g=f>0?S.g:0,x0=c[0]-R*Math.cos(a),y0=c[1]-R*Math.sin(a),x1=c[0]+R*Math.cos(a),y1=c[1]-R*Math.sin(a);let at='';for(let j=0;j<4;j++)for(let i=0;i<11;i++)at+=ci(210+i*30,196+j*30,6,'#8f9bb5',`stroke="${W}" stroke-width="1"`);
+  let s='';if(f>0)for(let k=0;k<3;k++){const t=(f*2.5+k/3)%1;s+=ph(x0+(c[0]-x0)*t,y0+(c[1]-y0)*t,a,13,Y_,8,2.5,44);s+=`<g opacity="${ff(Math.max(.06,g))}">${ph(c[0]+(x1-c[0])*t,c[1]+(y1-c[1])*t,-a,13,G2,4+6*g,2+3*g,44)}</g>`}
+  return mus()+at+ln(`M200 196H520`,'#a9b4cc',1,dash)+ln(`M${ff(x0)} ${ff(y0)}L${c}`,Y_,1.5,dash)+ln(`M${c}L${ff(x1)} ${ff(y1)}`,G2,1.5,dash)+s+ci(ff(x1),ff(y1),18,f>.4&&g>.8?'#6fe08a':'#55698a',`stroke="${W}" stroke-width="3"`)+lw(300,184,'',W)+lw(560,240,'0.2 nm',W)+ln('M540 196V226M534 196H546M534 226H546',W,2)+(f>.8?lw(360,344,ok?'click: the door opens!':'the layers cancel each other',ok?G2:'#ffb0a0','middle'):'')},
+ read:S=>[['way difference','2 d sin θ = '+(S.d*.2).toFixed(3)+' nm'],['in waves',S.d.toFixed(2)],['signal',Math.round(100*S.g)+' %']],key:'',
+ guess:{q:'You use faster electrons (shorter wave). The angle of the strong beam …',o:['gets smaller','gets larger'],c:0,r:'2 d sin θ = λ: a shorter wave needs a smaller way difference.'},
+ go:'Find the angle where all layers work together.',ok:S=>S.q===30,hit:'2 × 0.2 × sin 30° = 0.2 nm: one whole wave.',miss:S=>'The way difference is no whole wave.',
+ pic:S=>{const a=S.q/57.29578,x=200,y=70,d=90,dx=d*Math.sin(a)*Math.cos(a),dy=d*Math.sin(a)**2;const P=[x,y],Q=[x,y+d];return ln('M40 70H360M40 160H360',C.m,2)+ci(x,y,7,C.i)+ci(x,y+d,7,C.i)+ln(`M${ff(x-110*Math.cos(a))} ${ff(y-110*Math.sin(a))}L${x} ${y}L${ff(x+110*Math.cos(a))} ${ff(y-110*Math.sin(a))}`,'#e0a020',2.5)+ln(`M${ff(x-190*Math.cos(a))} ${ff(y+d-190*Math.sin(a))}L${x} ${y+d}L${ff(x+190*Math.cos(a))} ${ff(y+d-190*Math.sin(a))}`,'#e0a020',2.5)+ln(`M${ff(x-dx)} ${ff(y+d-dy)}L${x} ${y+d}L${ff(x+dx)} ${ff(y+d-dy)}`,C.g,6)+ln(`M${x} ${y}L${ff(x-dx)} ${ff(y+d-dy)}M${x} ${y}L${ff(x+dx)} ${ff(y+d-dy)}`,C.b,2,dash)+lab(40,196,'red: extra way = 2 d sin θ = '+(S.d*.2).toFixed(2)+' nm',C.g)+lab(40,220,'needed: 0.20 nm',C.s)},alt:'Two layers and the extra way',sync:'q',
+ steps:[{p:'The wave that goes one layer deeper has the extra way 2 d sin θ. The angle is measured from the planes.'},
+ {p:'All layers work together if this is one whole wave.',q:'2 × 0.2 × sin θ = 0.2. θ = ?',o:['30°','60°','45°'],c:0,r:'sin θ = ½.'},
+ {p:'Davisson and Germer found a strong beam in 1927 with electrons of 54 V. What did they prove?',q:'',o:['Electrons are waves, too','Nickel is a metal'],c:0,r:'And the wavelength fitted de Broglie\'s formula.'}],
+ res:'Bragg: 2 d sin θ = n λ',
+ ck:[()=>{const t=pick([0,1]);if(t){const d=pick([.1,.2,.25,.3]),a=pick([30,90,19.47,14.48]),s=Math.sin(a/57.29578);return{q:`Crystal planes ${d} nm apart give the first strong beam at θ = ${a}° (from the planes). Wavelength in nm?`,a:+(2*d*s).toFixed(4),u:'nm',h:'2 d sin θ',s:`2 × ${d} × ${s.toFixed(3)} = ${(2*d*s).toFixed(3)} nm.`,t:[[d*s,'Down and up again: 2d.']]}}
+  const L=pick([.5,1,2]),E=.376/L/L,n=pick([2,3]);return{q:`An electron is locked in a box of ${L} nm. Its lowest energy is ${E.toFixed(3)} eV. What is the energy of step n = ${n} in eV?`,a:+(E*n*n).toFixed(4),u:'eV',h:'E grows with n².',s:`${n*n} × ${E.toFixed(3)} = ${(E*n*n).toFixed(2)} eV.`,t:[[E*n,'n squared.']]}}]},
+{n:'The thief unmasked',boss:1,btn:'Catch the thief',sec:4.6,wait:'A shadow stands at the last statue …',won:'The trap snaps shut. The mask falls.',freed:'It is a sunbeam from the roof window! Nobody had closed it.',
+ make(S){const l=pick([200,248,310]),E=1240/l,p=pick([2,2.5,3].filter(x=>E-x>=.9)),K=E-p,U=pick([50,97,144].map(v=>v)),V=Math.round(K+U);S.q=l;S.p=p;
+  return{text:`The light has ${l} nm. The statue has φ = ${p} eV.`,hits:[
+  {q:'<b>Hit 1.</b> Stopping voltage in V?',a:+K.toFixed(3),u:'V',h:'1240 ÷ λ − φ',s:`${E.toFixed(2)} − ${p} = ${K.toFixed(2)} V.`,t:[[E,'The price φ is missing.']]},
+  {q:`<b>Hit 2.</b> Speed of the fastest electrons in 10⁵ m/s? (K = ½ m v², 1 eV gives 5.93 × 10⁵ m/s)`,a:+(5.93*Math.sqrt(K)).toFixed(3),u:'× 10⁵ m/s',h:'v goes with the root of K.',s:`5.93 × √${K.toFixed(2)} = ${(5.93*Math.sqrt(K)).toFixed(2)} × 10⁵ m/s.`,t:[[5.93*K,'The root is missing.']]},
+  {q:`<b>Hit 3.</b> These fastest electrons then run through ${U} V more. Their wavelength in nm?`,a:+(1.227/Math.sqrt(K+U)).toFixed(5),u:'nm',h:'Add the energies, then 1.227 ÷ √V.',s:`${(K+U).toFixed(1)} eV: 1.227 ÷ ${Math.sqrt(K+U).toFixed(2)} = ${(1.227/Math.sqrt(K+U)).toFixed(3)} nm.`,t:[[1240/(K+U),'That is for a photon.']]}]}},
+ calc(S){S.T=4},
+ draw(S,f,{boss}){const win=boss.hp<=0,g=win?Math.min(1,f*1.6):0;return mus()+`<path d="M300 0H420V${ff(20+0)}H300z" fill="${win?'#ffe9a0':'#1b2a55'}"/>`+(win?`<path d="M300 20H420L${ff(560+20*Math.sin(f*8))} 302H${ff(240)}z" fill="#ffe08a" opacity="${ff(.35*g)}"/>`:'')+`<path d="M420 300V264H530V300zM440 264q-8 -40 4 -70q-16 -10 -10 -28l14 8q0 -32 28 -32t26 34q20 12 12 38q10 26 0 50z" fill="#b9803f" stroke="${C.i}" stroke-width="3"/>`+(win&&g>.7?ci(300,170,46,'#ffd35c',`stroke="#f2a03c" stroke-width="5"`)+ci(286,162,4,C.i)+ci(314,162,4,C.i)+ln('M282 180q18 14 36 0',C.i,4):`<g opacity="${ff(1-g)}"><path d="M250 300Q240 190 300 150Q360 190 350 300z" fill="#0c0b16"/>${ci(300,150,30,'#0c0b16')}${rc(272,138,56,16,'#1b192c')}${ci(288,146,4,Y_)}${ci(312,146,4,Y_)}</g>`)+hp(302,34,boss)},
+ read:(S,f,b)=>[['to do',b.hp>0?b.hp+' more':'done'],['light',S.q+' nm'],['price',S.p+' eV']]}
+],
+ idea:'Light flies as a wave but gives its energy in portions: one photon, one electron. The colour decides how large the portion is, the brightness only how many there are. And what flies as a particle, an electron, is a wave, too: with λ = h ÷ p.',
+ teach:{q:'Somebody at home says: „A strong red lamp must give more energy than a weak violet one. So it must knock out electrons better.“ Explain with coins and a ticket machine why this is wrong.',a:'The machine takes only one coin for each ticket, and the ticket costs 3 rupees. With thousands of 2-rupee coins you get no ticket, with a single 5-rupee coin you get one, and even 2 rupees change: that is the kinetic energy. More coins of 5 give more tickets, but never more change on each.'},
+ reward:{t:'Dust that floats on the Moon',p:'The Sun throws electrons out of the dust on the Moon, because there is no air to stop the ultraviolet light. So the day side becomes a few volts positive, and the finest dust can be pushed up by the charge. Astronauts of Apollo saw a strange glow at the edge of the Moon before sunrise. Dust like this could be one of its reasons, and engineers of future stations must think about it.'}});
+
+}
+</script></body></html>

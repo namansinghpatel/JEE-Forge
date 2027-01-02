@@ -1,0 +1,125 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8">
+<title>Mount Volt</title>
+<meta name="claude:search" content="An interactive game on electrostatic potential and capacitance for JEE students on an electric mountain: roll a charged ball up a potential hill, join two metal balls, charge a heart machine, share a voltage between two capacitors, read a fuel gauge with a dielectric, then an electric eel boss question. Each stage has a guess, a simulator, steps and a question with new numbers. Hand-written notebook look.">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<link rel="stylesheet" href="quest.css"></head><body>
+<header class="w"><h1>Mount Volt</h1><p>Electricity has mountains, valleys and lakes. Climb them in five stages. In the last lake lives an electric eel.</p><div id="xp"></div></header>
+<nav class="w" id="map" aria-label="Stages"></nav>
+<main class="w"><section id="sim" aria-label="Simulator"><svg id="riv" viewBox="0 0 720 366" role="img" aria-label="Moving picture of this stage"></svg>
+<div id="ctl"><div id="read"></div><div id="sl"></div><div><button class="go" id="run">Launch</button></div><div id="say" role="status"></div><div id="key"></div></div></section>
+<section id="les"></section></main>
+<div class="w foot"><button id="free">Revision mode: open all stages</button><a href="../index.html">All games and flash sheets</a></div>
+<script src="quest.js"></script>
+<script>
+{
+const C={b:'#1d5fb8',s:'#0c7d74',g:'#b3202a',i:'#1c2454',m:'#59608a'},
+ mid=(x,y,s,c=C.i)=>txt(x,y,s,`text-anchor="middle" style="fill:${c}"`),
+ lab=(x,y,s,c=C.i,a='start')=>txt(x,y,s,`text-anchor="${a}" style="fill:${c}"`),
+ rc=(x,y,w,h,c,o='')=>`<rect x="${x}" y="${y}" width="${Math.max(0,w)}" height="${Math.max(0,h)}" fill="${c}" ${o}/>`,
+ ci=(x,y,r,c,o='')=>`<circle cx="${x}" cy="${y}" r="${r}" fill="${c}" ${o}/>`,
+ ln=(d,c=C.i,w=2.5,o='')=>`<path d="${d}" fill="none" stroke="${c}" stroke-width="${w}" stroke-linecap="round" stroke-linejoin="round" ${o}/>`,
+ dash='stroke-dasharray="7 7"',hp=(x,y,b)=>[0,1,2].map(i=>rc(x+i*39,y,33,14,i<b.hp?'#d2452c':'#fff',`rx="7" stroke="#1c2454" stroke-width="2"`)).join('');
+const fx=x=>x<10?(+x.toFixed(1)).toString():Math.round(x).toString(),bg=(c='#e9eef8',g=310)=>rc(0,0,720,366,c)+rc(0,g,720,366-g,'#a9bf9a')+ln(`M0 ${g}H720`,C.i,2.5),
+ capv=(x,y,w,g,c1=C.g,c2=C.b)=>rc(x-w/2,y-g/2-7,w,7,c1)+rc(x-w/2,y+g/2,w,7,c2);
+Quest({key:'potential',rank:['Walker','Hill climber','Balancer','Life saver','Divider','Gauge reader','Lord of volts'],levels:[
+{n:'The invisible hill',btn:'Roll it',sec:3.4,v:{q:.5},sl:{q:['Speed at the start',.4,2,.1,' m/s']},
+ story:'A charged dome (1 µC) makes an invisible hill. Roll a charged ball (60 g, 1 µC) from far away straight towards it. It must turn round exactly at the flower, 30 cm from the centre.',
+ calc(S){S.E=.03*S.q**2;S.r=30/S.q**2;S.T=3.2},keep:S=>({r:S.r}),
+ draw(S,f,{stage}){const X=r=>80+3.4*r,Y=r=>300-2300/r*1.05,r0=170;let d='';for(let r=11;r<=184;r+=2)d+=(d?'L':'M')+n1(X(r))+' '+n1(Y(r));
+  const u=f===0?0:f,w=u<.5?1-(1-2*u)**1.7*0-0:0,g=u<.5?1-Math.pow(1-2*u,1.55):1-Math.pow(2*u-1,1.55),rm=Math.max(13,S.r),r=u===0?r0:r0-(r0-rm)*g,hit=S.r<14;
+  return bg()+`<path d="${d}V306H${X(11)}z" fill="#f6b8a6" opacity=".45"/>`+ln(d,C.g,2.5,dash)+ci(80,300,34,'#8f9bb5',`stroke="${C.i}" stroke-width="3"`)+txt(80,307,'+','text-anchor="middle" style="font-size:30px"')+ln(`M${X(30)} 306V272`,'#4c8a3c',4)+[0,72,144,216,288].map(a=>ci(X(30)+9*Math.cos(a/57.3),264+9*Math.sin(a/57.3),6,'#f08ab0')).join('')+ci(X(30),264,5,'#ffe08a')
+   +ln(`M${n1(X(r))} 300V${n1(Y(r))}`,C.b,1.3,dash)+ci(n1(X(r)),n1(Y(r)),6,C.b)+ci(n1(X(r)),296,13,C.g,`stroke="${C.i}" stroke-width="2"`)+ln(`M${n1(X(r)-6)} 296h12M${n1(X(r))} 290v12`,'#fff',2.5)+[30,60,120,180].map(c=>mid(X(c),336,c+(c===180?' cm':''))).join('')+rc(470,40,210,76,'#fffdf5',`rx="8" stroke="${C.m}" stroke-width="1.5"`)+lab(482,62,'speed energy',C.b)+rc(590,50,Math.max(0,80*(1-rm/r)*Math.min(1,1))*(u?1:1),14,C.b)+lab(482,96,'height q V',C.g)+rc(590,84,80*rm/r,14,C.g)},
+ read:(S,f)=>[['energy at the start',fx(S.E*1e3)+' mJ'],['turns round at',f<1?'…':n1(S.r)+' cm'],['flower','30 cm']],key:'The red line is the height of the electric hill. You cannot see it, but the ball feels it.',
+ guess:{q:'You roll the ball twice as fast. How near does it come?',o:['half the distance','a quarter of the distance','it touches the dome'],c:1,r:'Four times the energy climbs four times as high. And the height goes with 1/r.'},
+ go:'Roll it so that it turns round at the flower.',ok:S=>S.q===1,hit:'Exactly at the flower, with 1 m/s.',miss:S=>S.r>30?`It turns round at ${n1(S.r)} cm already.`:`It comes as near as ${n1(S.r)} cm: over the flower!`,
+ pic:S=>{const X=r=>30+2.6*r,Y=r=>200-4300/r;let d='';for(let r=25;r<=130;r+=1)d+=(d?'L':'M')+n1(X(r))+' '+n1(Y(r));const rr=Math.max(25,Math.min(130,S.r));return ln('M30 20V200H375')+ln(d,C.g,3.5)+ln(`M370 ${Y(rr)}H${X(rr)}`,C.b,3)+ci(X(rr),Y(rr),7,C.b)+lab(210,Math.max(40,Y(rr)-10),'energy '+fx(S.E*1e3)+' mJ',C.b)+lab(38,24,'height q V',C.g)+mid(X(30),222,'30')+mid(X(100),222,'100 cm')},alt:'Energy against the height map',sync:'q',
+ steps:[{p:'Far away: only speed, ½ m v². At the turning point: only height, q V.',q:'How high is the hill at r? V = …',o:['kQ/r²','kQ/r','kQ r'],c:1,r:'One power of r. With the square it would be the field.'},
+ {p:'V at 30 cm: 9·10⁹ × 10⁻⁶ ÷ 0.3 = 30 000 V. Height of the ball: q V = 0.03 J.'},
+ {p:'½ × 0.06 × v² = 0.03.',q:'v = ?',o:['1 m/s','0.5 m/s','1.4 m/s'],c:0,r:'0.03 v² = 0.03.'},
+ {p:'In the same way Rutherford found how small an atomic nucleus is.'}],
+ res:'V = kQ ÷ r (a number!) &nbsp; ½ m v² + q V stays',
+ ck:[()=>{const t=pick([0,1]),q=pick([2,3,5]),a=pick([100,200,400]),b=pick([500,700,900]);if(t){return{q:`How many <b>mJ</b> of work move a charge of ${q} µC from a place with ${a} V to a place with ${b} V?`,a:q*(b-a)/1000,u:'mJ',h:'W = q ΔV.',s:`${q}·10⁻⁶ × ${b-a} = ${q*(b-a)/1000} mJ.`,t:[[q*b/1000,'Only the <b>difference</b> of the heights counts.'],[q*(b-a),'µC × V = µJ.']]}}const r=pick([30,60,90]);return{q:`Three charges of ${q} µC stand at the corners of a triangle with sides of ${r} cm. How many <b>J</b> did it take to build it? (k = 9·10⁹)`,a:3*9e9*q*q*1e-12/r*100,u:'J',h:'Three pairs, each once.',s:`3 × 9·10⁹ × ${q*q}·10⁻¹² ÷ ${r/100} = ${+(2.7*q*q/r).toFixed(3)} J.`,t:[[9e9*q*q*1e-12/r*100,'That is one pair.'],[6*9e9*q*q*1e-12/r*100,'You counted every pair twice.']]}}]},
+{n:'Two balls and a wire',btn:'Connect the wire',sec:3,v:{q:20},sl:{q:['Charge on the small ball',0,40,2,' nC']},
+ story:'40 nC shall be shared by two metal balls, one with 10 cm radius, one with 30 cm. Share them so cleverly that nothing flows when the wire is connected.',
+ calc(S){S.Vs=S.q*90;S.Vb=(40-S.q)*30;S.T=2.8},keep:S=>({}),
+ draw(S,f,{stage}){const k=.062,q=f*1.3,same=Math.abs(S.Vs-S.Vb)<1,cur=f>0&&!same&&q<1?1:0,a=S.Vs>S.Vb?1:-1,g=1-Math.exp(-4*f),Ve=300*1,vs=f?S.Vs+(900-S.Vs)*g*(same?0:1):S.Vs,vb=f?S.Vb+(900-S.Vb)*g*(same?0:1):S.Vb;
+  const tank=(x,w,V)=>rc(x,300-V*k,w,V*k,'#f6b8a6')+ln(`M${x} 60V300H${x+w}V60`,C.i,3);
+  return bg()+ci(110,220,26,'#c9d1e2',`stroke="${C.i}" stroke-width="3"`)+ci(290,200,78,'#c9d1e2',`stroke="${C.i}" stroke-width="3"`)+rc(105,246,10,64,'#8a5a2b')+rc(285,278,10,32,'#8a5a2b')+(f>0?ln('M136 218H212',C.i,3.5):ln('M136 218l30 -30',C.i,3.5))+mid(110,226,Math.round(vs/90))+mid(290,207,Math.round(vb/30)+' nC')+(cur?Array.from({length:4},(_,i)=>ci(140+((i*18+f*300*a)%70+70)%70,218,4,C.g)).join('')+(f<.5?`<path d="M168 196l8 12h-6l6 12" fill="none" stroke="#f2a53c" stroke-width="4"/>`:''):'')
+   +tank(450,40,vs)+tank(550,120,vb)+mid(470,330,'small')+mid(610,330,'large')+lab(440,48,'height = potential',C.g)+(f>0?rc(490,290,60,8,'#f6b8a6')+ln('M490 290H550M490 298H550',C.i,2):'')},
+ read:S=>[['small ball',S.Vs+' V'],['large ball',S.Vb+' V'],['in the wire',S.Vs===S.Vb?'nothing flows':S.Vs>S.Vb?'flows to the large one':'flows to the small one']],key:'Right: the same as two vessels with water. Width = radius.',
+ guess:{q:'When does no charge flow?',o:['When both balls have the same charge','When both have the same potential','When both are neutral only'],c:1,r:'Charge runs downhill, like water. Equal heights: rest.'},
+ go:'Share the 40 nC so that nothing flows.',ok:S=>S.q===10,hit:'Silence in the wire. 10 and 30 nC, like the radii.',miss:S=>S.Vs>S.Vb?'Charge flows from the small to the large ball.':'Charge flows from the large to the small ball.',
+ pic:S=>{const h=V=>V*.04;return lab(20,26,'V = k Q ÷ R',C.g)+rc(60,190-h(S.Vs),40,h(S.Vs),'#f6b8a6',`stroke="${C.g}" stroke-width="2"`)+rc(160,190-h(S.Vb),120,h(S.Vb),'#f6b8a6',`stroke="${C.g}" stroke-width="2"`)+ln('M40 190H320')+mid(80,212,S.q+' nC')+mid(220,212,(40-S.q)+' nC')+lab(296,90,S.Vs+' V')+lab(296,116,S.Vb+' V')},alt:'Two vessels',sync:'q',
+ steps:[{p:'Ball: V = kQ/R. The same charge on a smaller ball makes a higher mountain.'},
+ {p:'Q₁/10 = Q₂/30.',q:'So how are the 40 nC shared?',o:['20 and 20','10 and 30','30 and 10'],c:1,r:'Charge like radius.'},
+ {p:'Which ball has the denser charge?',q:'σ = Q ÷ area',o:['the small one, 3 times','the large one, 3 times','both equal'],c:0,r:'10/1 against 30/9. So sharp points make sparks, and lightning rods are pointed.'},
+ {p:'And inside a metal ball the potential is the same as on its surface, not zero. Only the field is zero.'}],
+ res:'joined metals: equal V &nbsp; earthed: V = 0 (not Q = 0)',
+ ck:[()=>{const [a,b]=pick([[10,20],[5,20],[10,30],[10,40],[20,30]]),Q=pick([2,4,6,8]);return{q:`A metal shell of ${a} cm radius sits in the middle of a shell of ${b} cm that carries +${Q} µC. The inner shell is connected to <b>earth</b>. How many µC does it get? (with sign)`,a:-Q*a/b,u:'µC',h:'Its potential must be zero: kq/a + kQ/b = 0.',s:`q = −${Q} × ${a}/${b} = ${+(-Q*a/b).toFixed(2)} µC.`,t:[[Q*a/b,'The size is right. But it must pull the height down: minus.'],[0,'Earthed means V = 0, not Q = 0.'],[-Q,'That would be too much: the outer shell is farther away.']]}}]},
+{n:'The heart machine',btn:'Charge and press',sec:3.4,v:{q:800},sl:{q:['Voltage',500,4000,100,' V']},
+ story:'A hiker lies on the path, his heart has lost its rhythm. The heart machine has a capacitor of 100 µF. It must give exactly 200 J. To which voltage do you charge it?',
+ calc(S){S.U=.5*1e-4*S.q**2;S.T=3.2},keep:S=>({}),
+ draw(S,f){const g=Math.min(1,f*2),ok=Math.abs(S.U-200)<1,sh=f>.55&&f<.7;let e='M470 90';for(let i=0;i<=60;i++){const t=i/60,x=470+t*210,p=f>.7&&ok?(t*4)%1:null;let y=90;if(p!==null)y=90-(p>.3&&p<.36?-10:p>=.36&&p<.44?42:p>=.44&&p<.5?-16:0);else y=90-10*Math.sin(t*50+f*30)*Math.sin(t*17+f*9);if(t<=1)e+=`L${n1(x)} ${n1(y)}`}
+  return bg()+rc(460,40,230,100,'#1f3b2f',`rx="8" stroke="${C.i}" stroke-width="3"`)+ln(e,'#8ff0c0',2.5)+rc(60,60,220,130,'#f2c94c',`rx="12" stroke="${C.i}" stroke-width="3"`)+capv(170,128,80,14)+Array.from({length:Math.round(S.q/500*g)},(_,i)=>txt(138+i*9,106,'+',`text-anchor="middle" style="fill:${C.g}"`)+txt(138+i*9,160,'−',`text-anchor="middle" style="fill:${C.b}"`)).join('')+mid(170,84,Math.round(S.q*g)+' V')+ln('M90 190Q90 260 236 262M250 190Q270 240 300 262',C.i,3)
+   +`<g transform="translate(${sh?0:0} ${sh?-8:0})"><path d="M200 300Q200 272 250 270L470 272Q500 274 520 300z" fill="#5b8fd6" stroke="${C.i}" stroke-width="2.5"/>${ci(168,284,20,'#f3d3ae',`stroke="${C.i}" stroke-width="2.5"`)}${f>.75&&ok?ci(162,280,2,C.i)+ci(174,280,2,C.i)+ln('M162 290q6 6 12 0',C.i,2):ln('M158 280h7M171 280h7M163 291h10',C.i,2)}</g>`+rc(226,258,26,14,C.g,'rx="3"')+rc(290,258,26,14,C.b,'rx="3"')+(sh?ln('M240 250l-8 -14M262 246v-16M300 250l8 -14','#f2a53c',4):'')+(f>.75?lab(480,180,ok?'heart beats!':S.U<200?'too weak':'burns!',ok?C.s:C.g):'')},
+ read:S=>[['charge',fx(S.q*.1)+' mC'],['energy',Math.round(S.U)+' J'],['needed','200 J']],key:'',
+ guess:{q:'You double the voltage. The stored energy gets …',o:['2 times','4 times','the same'],c:1,r:'Twice the charge, and each charge is lifted twice as high.'},
+ go:'Choose the voltage for 200 J.',ok:S=>S.q===2000,hit:'His heart beats! 2000 V, for a few thousandths of a second.',miss:S=>S.U<200?`Only ${Math.round(S.U)} J.`:`${Math.round(S.U)} J: too much.`,
+ pic:S=>{const a=S.q/4000*300,b=S.q/4000*160;return ln('M40 20V200H370')+`<path d="M40 200H${n1(40+a)}V${n1(200-b)}z" fill="#f6b8a6" stroke="${C.g}" stroke-width="2"/>`+ln('M40 200L340 40',C.b,2,dash)+lab(48,26,'V')+lab(350,222,'Q')+lab(190,70,'area = ½ Q V',C.g)+lab(190,96,Math.round(S.U)+' J',C.g)},alt:'Energy as the area of a triangle',sync:'q',
+ steps:[{p:'Q = C V. The first charge climbs nothing, the last one climbs V. On average V/2.',q:'So the stored energy is …',o:['Q V','½ Q V','2 Q V'],c:1,r:'A triangle. ½QV = ½CV².'},
+ {p:'200 = ½ × 10⁻⁴ × V².',q:'V² = ?',o:['4·10⁶','2·10⁶','4·10⁴'],c:0,r:'400 ÷ 10⁻⁴. So V = <b>2000 V</b>.'},
+ {p:'The battery gives Q V = 400 J, twice as much. The other half becomes heat on the way, however good the wires are.'}],
+ res:'U = ½ Q V = ½ C V² = Q² ÷ 2C',
+ ck:[()=>{const [a,V,b]=pick([[2,100,3],[4,30,2],[6,50,4],[1,200,3],[5,60,10],[3,80,1]]);return{q:`A capacitor of ${a} µF is charged to ${V} V and taken off the battery. Then it is joined with an empty one of ${b} µF. Which voltage do both have now?`,a:a*V/(a+b),u:'V',h:'The charge stays. It spreads over both.',s:`${a*V} µC ÷ ${a+b} µF = ${+(a*V/(a+b)).toFixed(2)} V.`,t:[[V/2,'Only for two equal capacitors.'],[V*Math.sqrt(a/(a+b)),'The charge stays, not the energy. Some of it becomes heat.'],[a*V/b,'The charge spreads over <b>both</b>.']]}}]},
+{n:'The little lamp',btn:'Switch on',sec:3,v:{q:9},sl:{q:['Capacitor beside the lamp',1,12,1,' µF']},
+ story:'You have 90 V, but the neon lamp of the cabin burns only with exactly 60 V. Put two capacitors in a row: the lamp hangs beside the first one. The second has 6 µF. How large must the first be?',
+ calc(S){S.V=90*6/(S.q+6);S.Q=S.q*S.V;S.T=2.8},keep:S=>({}),
+ draw(S,f){const g=Math.min(1,f*1.6),V=S.V*g,ok=Math.abs(S.V-60)<.1,br=f>.5?(ok?1:S.V<60?.12:0):0,x=230;const Y=v=>290-2.4*v;
+  return bg('#3a4466',330)+ln(`M70 80H${x}V112M${x} 128V216M${x} 232V290H70V80`,'#fff',3)+rc(50,150,40,70,'#f2c94c',`rx="5" stroke="${C.i}" stroke-width="2.5"`)+mid(70,192,'90 V')+capv(x,120,64,12)+capv(x,224,64,12)+txt(x+44,106,S.q+' µF','style="fill:#fff"')+txt(x+44,232,'6 µF','style="fill:#fff"')+ln(`M${x} 92H340V104M340 152V172H${x}`,'#fff',2.5)+(br?ci(340,128,24+46*br,'#ffd9a0',`opacity="${.5*br}"`):'')+ci(340,128,22,br>.5?'#ffb14d':f>.5&&S.V>60.1?'#55596e':'#8f9bb5','stroke="#fff" stroke-width="2.5"')+ln('M332 118v20M348 118v20','#fff',3)+(f>.5&&S.V>60.1?ln('M326 114l28 28','#ff6a50',4)+txt(370,120,'burst!','style="fill:#ff9d8a"'):'')
+   +rc(450,40,230,270,'#fffdf5',`rx="8" stroke="${C.m}" stroke-width="1.5"`)+ln(`M490 ${Y(0)}V60`,C.i,2)+[0,30,60,90].map(v=>ln(`M484 ${Y(v)}h12`,C.i,2)+lab(456,Y(v)+6,v)).join('')+rc(530,Y(90*g),60,(90-S.V)*0+S.V*g*2.4,'#f6b8a6',`stroke="${C.g}" stroke-width="2"`)+rc(530,Y(90*g)+S.V*g*2.4,60,(90-S.V)*g*2.4,'#a9d3f2',`stroke="${C.b}" stroke-width="2"`)+lab(600,Y(90*g)+20,Math.round(V)+' V',C.g)+lab(600,Y(6),Math.round((90-S.V)*g)+' V',C.b)},
+ read:S=>[['at the lamp',n1(S.V)+' V'],['at 6 µF',n1(90-S.V)+' V'],['charge on both',Math.round(S.Q)+' µC']],key:'In a row both carry the same charge.',
+ guess:{q:'Two capacitors in a row, a small and a large one. Which one gets the larger voltage?',o:['the small one','the large one','both the same'],c:0,r:'Same charge in both. The small one needs more height for it: V = Q/C.'},
+ go:'Choose the capacitor so that the lamp burns.',ok:S=>S.q===3,hit:'Light! 60 V and 30 V.',miss:S=>S.V<60?`Only ${n1(S.V)} V: it stays dark.`:`${n1(S.V)} V: too much for the lamp.`,
+ pic:S=>lab(20,30,'same charge in both',C.s)+rc(40,50,S.q*14,24,'#f6b8a6',`stroke="${C.g}" stroke-width="2"`)+lab(50+S.q*14,68,S.q+' µF')+rc(40,84,84,24,'#a9d3f2',`stroke="${C.b}" stroke-width="2"`)+lab(134,102,'6 µF')+lab(20,146,'voltages the other way round')+rc(40,160,S.V*3,24,'#f6b8a6',`stroke="${C.g}" stroke-width="2"`)+lab(50+S.V*3,178,n1(S.V)+' V')+rc(40,194,(90-S.V)*3,24,'#a9d3f2',`stroke="${C.b}" stroke-width="2"`)+lab(50+(90-S.V)*3,212,n1(90-S.V)+' V'),alt:'Capacitance and voltage',sync:'q',
+ steps:[{p:'The metal between both is an island. It was neutral and stays neutral: so both have the same charge.'},
+ {p:'60 V here, so 30 V at the 6 µF.',q:'Charge on it?',o:['180 µC','360 µC','540 µC'],c:0,r:'6 × 30.'},
+ {p:'The first has the same 180 µC at 60 V.',q:'C = ?',o:['12 µF','3 µF','2 µF'],c:1,r:'180 ÷ 60.'},
+ {p:'Both together: 180 µC at 90 V = 2 µF. In a row the total is smaller than the smallest.'}],
+ res:'in a row: same Q, 1/C adds &nbsp; side by side: same V, C adds',
+ ck:[()=>{const [a,b,c]=pick([[2,3,5],[1,2,2],[4,4,2],[3,2,5],[6,2,2]]),[V1,V2]=pick([[10,20],[30,10],[20,40],[60,0]]),x=(a*V1+b*V2)/(a+b+c);return{q:`Three empty capacitors of ${a}, ${b} and ${c} µF meet at a point P. Their other ends are put to ${V1} V, ${V2} V and 0 V. Find the potential of P.`,a:x,u:'V',h:'P is an island: the sum of C(x − V) is zero.',s:`(${a}×${V1} + ${b}×${V2}) ÷ ${a+b+c} = ${+x.toFixed(2)} V.`,t:[[(V1+V2)/3,'The mean with weights: large capacitors count more.'],[(a*V1+b*V2)/(a+b),'The third one, at 0 V, counts, too.']]}}]},
+{n:'The fuel gauge',btn:'Fill and read',sec:3,v:{q:80},sl:{q:['Height of the fuel',0,100,5,' %']},
+ story:'The rescue helicopter has a gauge without moving parts: two plates stand in the tank. Empty, they have 100 pF. The fuel has K = 2. Now the display says 140 pF. How full is the tank?',
+ calc(S){S.C=100+S.q;S.T=2.8},keep:S=>({}),
+ draw(S,f){const H=200,y0=300,h=H*S.q/100*Math.min(1,f*1.6),x=170,Cn=100+S.q*Math.min(1,f*1.6),a=(-120+240*(Cn-100)/100-90)/57.3;
+  return bg('#e9eef8',330)+rc(90,90,180,216,'#fff',`stroke="${C.i}" stroke-width="5"`)+rc(93,y0-h+3,174,h,'#f2c46a')+rc(150,y0-H,8,H,C.g)+rc(202,y0-H,8,H,C.b)+Array.from({length:7},(_,i)=>{const y=y0-14-i*28,inn=y>y0-h;return inn?[0,1].map(j=>`<g transform="translate(${169+j*20} ${y})">${ci(-4,0,3.5,C.b)}${ci(4,0,3.5,C.g)}</g>`).join(''):ln(`M160 ${y}H200`,'#9fc0e6',2)}).join('')+ln('M154 100V60H430M206 100V76H430',C.i,2.5)+ci(510,170,88,'#fff',`stroke="${C.i}" stroke-width="5"`)+[100,120,140,160,180,200].map(c=>{const b=(-120+240*(c-100)/100-90)/57.3;return ln(`M${510+72*Math.cos(b)} ${170+72*Math.sin(b)}L${510+82*Math.cos(b)} ${170+82*Math.sin(b)}`,C.i,3)+txt(510+56*Math.cos(b),176+56*Math.sin(b),c,'text-anchor="middle" style="font-size:15px"')}).join('')+ln(`M510 170L${510+66*Math.cos(a)} ${170+66*Math.sin(a)}`,C.g,5)+ci(510,170,7,C.i)+mid(510,232,'pF')+mid(510,292,Math.round(Cn)+' pF',C.g)},
+ read:S=>[['part in the fuel',S.q*2+' pF'],['part in the air',(100-S.q)+' pF'],['together',S.C+' pF']],key:'The molecules of the fuel turn and weaken the field.',
+ guess:{q:'The fuel stands between the plates in the lower part, air in the upper part. These two parts are …',o:['in a row','side by side'],c:1,r:'Both touch both plates, so both have the same voltage. Their capacitances add.'},
+ go:'Find the height that gives 140 pF.',ok:S=>S.q===40,hit:'40 % full. Enough to fly to the hut.',miss:S=>S.C<140?`That would give only ${S.C} pF.`:`That would give ${S.C} pF.`,
+ pic:S=>{const h=150,x=h*S.q/100;return rc(30,30,90,h-x,'#eef6fd',`stroke="${C.b}" stroke-width="2"`)+rc(30,30+h-x,90,x,'#f2c46a',`stroke="#a87400" stroke-width="2"`)+lab(140,60,`air: ${100-S.q} % of 100 pF`,C.b)+lab(140,86,`= ${100-S.q} pF`,C.b)+lab(140,130,`fuel: 2 × ${S.q} % of 100 pF`,'#a87400')+lab(140,156,`= ${2*S.q} pF`,'#a87400')+lab(30,212,`sum: ${S.C} pF`,C.g)},alt:'Two parts side by side',sync:'q',
+ steps:[{p:'Let x be the full part. Air: 100 (1 − x). Fuel: 2 · 100 x.'},
+ {p:'Together 100 + 100 x = 140.',q:'x = ?',o:['0.4','0.7','1.4'],c:0,r:'40 %.'},
+ {p:'Why does the fuel double it? Its molecules turn and make a field against the plates.',q:'The field gets …',o:['half','twice as strong'],c:0,r:'E/K. Half the voltage for the same charge means twice the capacitance.'},
+ {p:'If a slab lies <b>flat</b> on one plate, it is in a row with the air gap. Then it acts like an air gap of only t/K.'}],
+ res:'C = K C₀ &nbsp; beside each other: add &nbsp; slab t acts like t/K',
+ ck:[()=>{const on=pick([0,1]),K=pick([2,3,4,5]),V=pick([60,120,240]),U=pick([60,120]);return{q:`A capacitor stores ${U} µJ. ${on?`It <b>stays connected</b> to the battery`:`It is <b>taken off</b> the battery`} and a slab with K = ${K} fills it completely. How many µJ does it store now?`,a:on?U*K:U/K,u:'µJ',h:on?'V stays: U = ½CV².':'Q stays: U = Q²/2C.',s:on?`C and U get ${K} times as large: ${U*K} µJ.`:`C gets ${K} times as large, U ${K} times as small: ${+(U/K).toFixed(2)} µJ.`,t:[[on?U/K:U*K,on?'The battery holds V, not Q.':'Without a battery Q stays, not V.'],[U,'C has changed.']]}}]},
+{n:'The electric eel',boss:1,btn:'Switch on the lights',sec:4,v:{},
+ wait:'The eel guards the lake in the cave. It is a living battery. Three right answers, and it lends you its power.',won:'You understand it. Lights on!',freed:'The whole cave shines. The eel is proud.',
+ make(S){const [n,V]=pick([[4000,600],[2000,300],[2000,300],[3000,450]]),Cc=pick([10,20,40]),[k,nm]=pick([[1,'an equal one'],[2,'one twice as large'],[3,'one three times as large']]),U=.5*Cc*1e-6*V*V;Object.assign(S,{n,V,C:Cc,k,U,W:V/(1+k)});return{
+  text:`<p>In its body <b>${n}</b> tiny cells stand in a row, each with <b>0.15 V</b>. It charges your capacitor of <b>${Cc} µF</b>.</p><p>Three hits to win.</p>`,
+  hits:[{q:'<b>Hit 1.</b> Which voltage does the eel have?',a:V,u:'V',h:'In a row the heights add.',s:`${n} × 0.15 = ${V} V.`,t:[[n/.15,'Times, not divided by.'],[.15,'Side by side, yes. But they stand in a row.']]},
+  {q:'<b>Hit 2.</b> How many <b>joules</b> does the capacitor store?',a:U,u:'J',h:'½ C V², with C in farad.',s:`½ × ${Cc}·10⁻⁶ × ${V}² = ${+U.toFixed(3)} J.`,t:[[2*U,'The battery gives this. Half of it is stored.'],[U*1e6,'µF: 10⁻⁶.']]},
+  {q:`<b>Hit 3.</b> You take it off and join it with ${nm}, which is empty. Which voltage do both have?`,a:V/(1+k),u:'V',h:'The charge stays and spreads.',s:`${V} ÷ ${1+k} = ${+(V/(1+k)).toFixed(1)} V.`,t:[[V/Math.sqrt(1+k),'The charge stays, not the energy.'],[V/k,'The charge is on <b>both</b>.'],[V,'The charge has to spread.']]}]}},
+ calc(S){S.T=4},
+ draw(S,f,{boss}){const d=boss.hp>0,g=d?0:Math.min(1,f*2),w=f*10;let h=rc(0,0,720,366,d?'#232a45':`rgb(${Math.round(35+130*g)},${Math.round(42+120*g)},${Math.round(69+90*g)})`)+`<path d="M0 0H720V60L680 40L640 84L590 46L540 96L500 50L440 80L400 44L340 90L300 48L240 74L190 40L140 96L100 50L50 80L0 52z" fill="${d?'#171c30':'#5a5f7e'}"/>`+rc(0,210,720,156,d?'#1c4a66':'#3f8fb8')+ln('M0 210H720','#9fd0ff',2);
+  let b='M90 300';for(let i=1;i<=40;i++)b+=`L${90+i*9.6} ${n1(290+22*Math.sin(i*.34+w)*(1-i/60))}`;const hx=90+40*9.6,hy=290+22*Math.sin(40*.34+w)*(1-40/60);
+  h+=ln(b,C.i,42)+ln(b,'#7a8f4a',36)+ln(b,'#d9c46a',8,'stroke-dasharray="3 11"')+`<g transform="translate(${hx+8} ${n1(hy)})"><path d="M-16 -22Q40 -30 58 -4Q50 22 -16 22z" fill="#7a8f4a" stroke="${C.i}" stroke-width="3"/>${ci(24,-10,7,'#fff',`stroke="${C.i}" stroke-width="2"`)}${ci(26,-9,3,C.i)}${d?ln('M12 -22l20 6',C.i,4)+ln('M52 6Q36 2 24 8',C.i,3):ln('M54 2Q40 16 24 8',C.i,3)}</g>`+(g>0?Array.from({length:5},(_,i)=>`<path d="M${130+i*80} ${250+(i%2)*10}l10 -18l-4 16h10l-14 22l4 -16z" fill="#ffe08a" opacity="${(.5+.5*Math.sin(f*50+i*2)).toFixed(2)}"/>`).join(''):'');
+  h+=ln('M560 210V150H150',"#8f9bb5",3)+[170,250,330,410,490].map((x,i)=>{const on=g>i*.18;return ln(`M${x} 150v12`,'#8f9bb5',3)+(on?ci(x,178,38,'#ffe9a0','opacity=".35"'):'')+ci(x,178,15,on?'#fff3b0':'#55596e',`stroke="${C.i}" stroke-width="2"`)}).join('')+rc(596,150,70,60,'#f2c94c',`rx="6" stroke="${C.i}" stroke-width="2.5"`)+capv(631,178,40,10)+mid(631,140,S.C+' µF','#fff');
+  return h+(d?hp(590,90,boss):'')},
+ read:(S,f,b)=>b.hp?[['eel','?'],['stored','?'],['after joining','?']]:[['eel',S.V+' V'],['stored',+S.U.toFixed(2)+' J'],['after joining',+S.W.toFixed(1)+' V']],key:''}],
+idea:'Potential is a height, a plain number. In metals the heights get equal. And a capacitor: ask first what stays, Q or V.',
+teach:{q:'A friend says: "If a metal ball is connected to the earth, all its charge is gone." Explain in two sentences.',a:'Earthing only makes its potential zero, like opening a lake to the sea. If other charges are near, the ball needs some charge of its own to reach zero, so it takes that charge from the earth and keeps it.'},
+reward:{t:'Reward: the Sun burns through a wall',p:'Protons repel each other. To join, two of them would have to climb an electric wall of about a million volts, and in the Sun they can climb only a few thousand. By the old physics the Sun should be dark. But a particle is also a wave, and waves leak a little through walls. It happens so rarely that a proton waits billions of years. Therefore the Sun does not explode, but shines quietly, long enough for life.'}});
+
+}
+</script></body></html>

@@ -1,0 +1,125 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8">
+<title>The northern lights station</title>
+<meta name="claude:search" content="Magnetic force, circle, selector, force on a wire, coil, ammeter">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<link rel="stylesheet" href="quest.css"></head><body>
+<header class="w"><h1>The northern lights station</h1><p>You spend the winter in a research station near the North Pole. Outside the sky glows green, inside the instruments wait for you. Five jobs, then the great solar storm.</p><div id="xp"></div></header>
+<nav class="w" id="map" aria-label="Stages"></nav>
+<main class="w"><section id="sim" aria-label="Simulator"><svg id="riv" viewBox="0 0 720 366" role="img" aria-label="Moving picture of this stage"></svg>
+<div id="ctl"><div id="read"></div><div id="sl"></div><div><button class="go" id="run">Launch</button></div><div id="say" role="status"></div><div id="key"></div></div></section>
+<section id="les"></section></main>
+<div class="w foot"><button id="free">Revision mode: open all stages</button><a href="../index.html">All games and flash sheets</a></div>
+<script src="quest.js"></script>
+<script>
+{
+const C={b:'#1d5fb8',s:'#0c7d74',g:'#b3202a',i:'#1c2454',m:'#59608a'},
+ mid=(x,y,s,c=C.i)=>txt(x,y,s,`text-anchor="middle" style="fill:${c}"`),
+ lab=(x,y,s,c=C.i,a='start')=>txt(x,y,s,`text-anchor="${a}" style="fill:${c}"`),
+ rc=(x,y,w,h,c,o='')=>`<rect x="${x}" y="${y}" width="${Math.max(0,w)}" height="${Math.max(0,h)}" fill="${c}" ${o}/>`,
+ ci=(x,y,r,c,o='')=>`<circle cx="${x}" cy="${y}" r="${r}" fill="${c}" ${o}/>`,
+ ln=(d,c=C.i,w=2.5,o='')=>`<path d="${d}" fill="none" stroke="${c}" stroke-width="${w}" stroke-linecap="round" stroke-linejoin="round" ${o}/>`,
+ dash='stroke-dasharray="7 7"',hp=(x,y,b)=>[0,1,2].map(i=>rc(x+i*39,y,33,14,i<b.hp?'#d2452c':'#fff',`rx="7" stroke="#1c2454" stroke-width="2"`)).join('');
+const W='#fff',Y_='#ffe08a',lw=(x,y,s,c=W,a='start')=>txt(x,y,s,`text-anchor="${a}" style="fill:${c}"`),ff=x=>x.toFixed(1),
+ sky=(f=0,gl=.5)=>{const w=(y,a,k,c,o)=>{let d='',e='';for(let i=0;i<=24;i++){const x=i*30,v=y+a*Math.sin(x/70+k+f*3);d+=(i?'L':'M')+x+' '+ff(v);e=`L${x} ${ff(v-46-14*Math.sin(x/40+k))}`+e}return`<path d="${d}${e}z" fill="${c}" opacity="${o*gl}"/>`};return rc(0,0,720,366,'#101a3c')+[[40,30],[130,70],[260,20],[330,60],[470,34],[560,80],[650,24],[700,70],[200,96]].map(([x,y])=>ci(x,y,1.8,W)).join('')+w(76,14,0,'#6fe08a',.5)+w(104,12,1.4,'#4fd0a8',.4)},
+ snow=(y=300)=>`<path d="M0 ${y}Q180 ${y-16} 360 ${y}T720 ${y}V366H0z" fill="#e8f0fa"/>`,
+ xs=(x0,y0,nx,ny,d,c='#55698a')=>{let s='';for(let i=0;i<nx;i++)for(let j=0;j<ny;j++){const x=x0+i*d,y=y0+j*d;s+=`M${x-5} ${y-5}l10 10M${x-5} ${y+5}l10 -10`}return ln(s,c,2)},
+ wall=()=>rc(0,0,720,366,'#26324f')+rc(0,310,720,56,'#1b2440')+ln('M0 310H720','#0f1730',4)+rc(560,30,130,80,'#101a3c','rx="10" stroke="#8f9bb5" stroke-width="6"')+`<path d="M566 84Q600 54 630 74T686 60V44Q650 40 630 52T566 58z" fill="#6fe08a" opacity=".6"/>`+ci(580,46,1.6,W)+ci(660,92,1.6,W);
+Quest({key:'moving-charges',rank:['Visitor','Beam turner','Gate keeper','Cable lifter','Compass master','Meter builder','Storm watcher'],levels:[
+{n:'The beam that turns back',btn:'Fire the beam',sec:3,v:{q:160},sl:{q:['Magnetic field',40,200,10,' mT']},
+ story:'A source shoots protons upwards with 2 × 10⁶ m/s into a magnetic field. They fly half a circle and come back. The detector sits 41.6 cm beside the source. Which field brings them exactly there?',
+ calc(S){S.r=2080/S.q;S.T=2.6},keep:S=>({}),
+ draw(S,f){const k=4.6,x0=560,y0=290,R=S.r*k,a=Math.PI*Math.min(1,f*1.15),p=t=>[x0-R+R*Math.cos(t),y0-R*Math.sin(t)],[x,y]=p(a),ok=S.q===100;
+  return rc(0,0,720,366,'#26324f')+xs(40,30,17,6,42)+rc(0,290,720,76,'#1b2440')+ln('M0 290H720','#8f9bb5',4)+rc(x0-18,292,36,40,'#f2c94c',`rx="5" stroke="${C.i}" stroke-width="2.5"`)+mid(x0,354,'source').replace(C.i,W)+rc(x0-41.6*k-16,286,32,16,ok&&f>.88?'#6fe08a':'#e8796a',`rx="4" stroke="${W}" stroke-width="2"`)+lw(x0-41.6*k,326,'detector',W,'middle')+lw(x0-20.8*k,354,'41.6 cm',Y_,'middle')
+   +(f>0?ln(poly(p,0,Math.max(a,.02),40),'#ffe08a',3)+(y>-20?ci(ff(x),ff(y),8,'#e8796a',`stroke="${W}" stroke-width="2"`):''):'')+lw(30,340,'field into the picture','#a9b4cc')+(f>.9&&!ok?lw(ff(Math.max(40,x)),270,'missed','#ffb0a0','middle'):'')},
+ read:S=>[['radius',n1(S.r)+' cm'],['comes back at',n1(2*S.r)+' cm'],['speed','2 × 10⁶ m/s, always']],key:'',
+ guess:{q:'You make the magnetic field stronger. The circle becomes …',o:['smaller','larger','the protons get faster'],c:0,r:'More force to the side: a tighter curve. The speed never changes, because the force does no work.'},
+ go:'Bring the protons to the detector.',ok:S=>S.q===100,hit:'Exactly half a circle of 20.8 cm radius.',miss:S=>S.r>20.8?'The circle is too wide. Turn the protons more.':'The circle is too narrow.',
+ pic:S=>{const X=q=>40+1.7*q,Y=r=>205-3.6*r;let d='';for(let q=40;q<=200;q+=4)d+=(d?'L':'M')+ff(X(q))+' '+ff(Y(2080/q));return ln('M40 15V205H388')+ln(d,C.g,3.5)+ln(`M40 ${Y(20.8)}H380`,C.s,2,dash)+ci(ff(X(S.q)),ff(Y(S.r)),8,C.b)+lab(48,24,'radius')+lab(300,228,'field B')+lab(290,Y(20.8)-8,'20.8 cm',C.s)},alt:'Radius against field',sync:'q',
+ steps:[{p:'The force q v B always points to the centre.',q:'It must be equal to …',o:['m g','m v² ÷ r','½ m v²'],c:1,r:'That is what every circle needs.'},
+ {p:'q v B = m v²/r gives r = m v ÷ (q B).',q:'Double speed, same field: the radius …',o:['doubles','stays','becomes 4 times'],c:0,r:'r grows like v.'},
+ {p:'Time for a round: 2πr ÷ v = 2πm ÷ (qB).',q:'Double speed: the time …',o:['halves','stays the same','doubles'],c:1,r:'Twice the way with twice the speed. The speed cancels.'}],
+ res:'r = m v ÷ (q B) &nbsp; T = 2π m ÷ (q B)',
+ ck:[()=>{const t=pick([0,1]);if(t){const [n,k,w]=pick([['a deuteron (mass 2, charge 1)',Math.SQRT2,'√(2 ÷ 1)'],['an alpha particle (mass 4, charge 2)',Math.SQRT2,'√(4 ÷ 2)'],['a triton (mass 3, charge 1)',Math.sqrt(3),'√(3 ÷ 1)']]),r=pick([10,20,30]);return{q:`Both start from rest and run through the <b>same voltage</b>. A proton makes a circle of ${r} cm. What is the radius for ${n} in the same field?`,a:+(r*k).toFixed(3),u:'cm',h:'r grows like √(m/q).',s:`${r} × ${w} = ${(r*k).toFixed(1)} cm.`,t:[[r*k*k,'That is m/q. Take the square root, because the speeds differ too.'],[r,'Not the same particle!']]}}
+  const v=pick([1,2,3,5]),B=pick([50,100,200,250]);return{q:`A proton (m/q = 1.04 × 10⁻⁸ kg/C) flies with ${v} × 10⁶ m/s at a right angle into ${B} mT. Radius in cm?`,a:+(1040*v/B).toFixed(3),u:'cm',h:'r = (m/q) · v ÷ B',s:`1.04 × 10⁻⁸ × ${v} × 10⁶ ÷ ${B/1000} = ${(10.4*v/B).toFixed(3)} m = ${(1040*v/B).toFixed(1)} cm.`,t:[[2080*v/B,'That is the diameter.'],[10.4*v/B,'That is in metres.']]}}]},
+{n:'The speed gate',btn:'Open the gate',sec:3,v:{q:35},sl:{q:['Electric field',5,40,5,' kV/m']},
+ story:'The station wants only protons with 4 × 10⁵ m/s. The gate has a magnetic field of 50 mT into the picture, and two plates with an electric field. Only the right protons may fly straight through the slit.',
+ calc(S){S.v=S.q/.05/100;S.T=2.4},keep:S=>({}),
+ draw(S,f){const sp=[2,4,6],col=['#a9d3f2','#8ff0c0','#ffb0a0'],P=v=>{const a=(S.v-v)*.00085*(4/v);return x=>[x,180+Math.max(-104,Math.min(104,a*Math.max(0,x-130)**2))]};let s='';
+  sp.forEach((v,i)=>{const g=P(v);let d='',e=[0,0],stop=0;for(let x=40;x<=40+640*Math.min(1,f*1.1)&&!stop;x+=6){const y=g(x)[1];e=[x,y];d+=(d?'L':'M')+x+' '+ff(y);if(Math.abs(y-180)>=104||x>=566&&Math.abs(y-180)>11)stop=1}if(d&&f>0)s+=ln(d,col[i],3)+ci(e[0],ff(e[1]),8,col[i],`stroke="${W}" stroke-width="2"`)});
+  return rc(0,0,720,366,'#26324f')+xs(150,100,10,5,42)+rc(130,58,410,18,'#e8796a',`stroke="${C.i}" stroke-width="2"`)+rc(130,284,410,18,'#4a9fd0',`stroke="${C.i}" stroke-width="2"`)+lw(335,48,'+ + + + + + + + +','#ffb0a0','middle')+lw(335,328,'− − − − − − − − −','#a9d3f2','middle')+rc(566,70,16,99,'#8f9bb5')+rc(566,191,16,101,'#8f9bb5')+s+lw(20,120,'2',col[0])+lw(44,120,'4',col[1])+lw(68,120,'6',col[2])+lw(20,142,'× 10⁵ m/s',W)+lw(608,150,'slit',W)+(f>.9&&S.v===4?lw(608,220,'only 4!','#8ff0c0'):'')},
+ read:S=>[['straight speed',S.v+' × 10⁵ m/s'],['plates push','down'],['magnet pushes','up']],key:'',
+ guess:{q:'The gate lets a certain speed fly straight. Now come alpha particles with the same speed. They …',o:['fly straight too','are bent upwards','are bent downwards'],c:0,r:'qE = qvB: the charge cancels, and the mass never appears.'},
+ go:'Let only the 4 × 10⁵ m/s protons through.',ok:S=>S.q===20,hit:'The green one goes straight. The others hit the wall.',miss:S=>`Now protons with ${S.v} × 10⁵ m/s would go straight.`,
+ pic:S=>{const X=v=>40+42*v,Y=F=>205-4.4*F;return ln('M40 15V205H388')+ln(`M40 205L${X(8)} ${Y(40)}`,C.g,3.5)+ln(`M40 ${Y(S.q)}H${X(8)}`,C.b,3.5)+ci(X(S.v),Y(S.q),8,C.s)+lab(52,24,'force')+lab(330,228,'speed')+lab(X(8)+4,Y(40)+6,'v B',C.g)+lab(X(8)+4,Y(S.q)+(S.q>34?24:6),'E',C.b)+ln(`M${X(S.v)} 205V${Y(S.q)}`,C.s,2,dash)},alt:'Two forces against speed',sync:'q',
+ steps:[{p:'The electric force qE is the same for every speed. The magnetic force qvB grows with the speed.'},
+ {p:'Too fast:',q:'Which force wins?',o:['the electric one','the magnetic one'],c:1,r:'It grows with v.'},
+ {p:'Equal: E = v B = 4 × 10⁵ × 0.05.',q:'= ?',o:['20 000 V/m','8 000 000 V/m','2000 V/m'],c:0,r:'20 kV/m.'}],
+ res:'straight on: v = E ÷ B',
+ ck:[()=>{const v=pick([2,3,5,8]),B=pick([20,40,50,100]),t=pick([0,1]);return t?{q:`A selector has B = ${B} mT and E = ${v*B/10} kV/m. Which speed goes straight? Answer in 10⁵ m/s.`,a:v,u:'× 10⁵ m/s',h:'E ÷ B in basic units.',s:`${v*B*100} ÷ ${B/1000} = ${v} × 10⁵ m/s.`,t:[[v*B*B/1e4,'Divide, do not multiply.']]}:{q:`Protons with ${v} × 10⁵ m/s shall go straight through a field of ${B} mT. Which electric field is needed, in kV/m?`,a:v*B/10,u:'kV/m',h:'E = v B',s:`${v} × 10⁵ × ${B/1000} = ${v*B*100} V/m = ${v*B/10} kV/m.`,t:[[v*B*100,'That is in V/m.']]}}]},
+{n:'The floating cable',btn:'Switch on the current',sec:3,v:{q:9},sl:{q:['Current',1,10,1,' A']},
+ story:'A bare cable must not touch the ice. It weighs 20 g per metre. Strong magnets give a field of 50 mT into the picture. Which current lets the cable float quietly? (g = 10 m/s²)',
+ calc(S){S.F=S.q*.05;S.a=(S.F-.2)/.02;S.T=2.6},keep:S=>({}),
+ draw(S,f){const t=f*2.6,d=S.q===4?34*Math.min(1,t/1.2):S.q<4?0:Math.min(150,34+18*(S.q-4)*t*t/2+0),y=f>0?270-(S.q===4?d:S.q<4?0:Math.min(170,(S.q-4)*9*t*t)):270,el=ff(y);let m='';for(let k=0;k<7;k++){const x=130+460*((f*S.q*.5+k/7)%1);m+=f>0?ci(ff(x),el,4,'#ffe08a'):''}
+  return sky(f)+snow(286)+xs(140,130,11,4,44,'#8fa3cc')+ln('M110 120V300M610 120V300','#8f9bb5',8)+ln(`M110 ${el}H610`,'#e8796a',9)+m+(f>0?[200,360,520].map(x=>arrow(x,y-6,x,y-6-18*Math.min(3.4,S.F/.1),'#8ff0c0',5)+arrow(x+22,y+4,x+22,y+4+36*.9,'#a9d3f2',4)).join(''):'')+(f>.85?lw(360,S.q===4?206:100,S.q===4?'it floats':S.q<4?'still on the ice':'too strong: it flies up!',S.q===4?'#8ff0c0':Y_,'middle'):'')+lw(20,350,'current to the right →',C.i)},
+ read:S=>[['force up',S.F.toFixed(2)+' N per m'],['weight','0.20 N per m'],['together',Math.abs(S.F-.2)<.001?'0':S.F>.2?'up':'down']],key:'',
+ guess:{q:'You turn the current round. The force on the cable …',o:['stays upwards','points downwards','becomes zero'],c:1,r:'F = I L × B: turn one of them round and the force turns round.'},
+ go:'Let the cable float.',ok:S=>S.q===4,hit:'0.2 N up, 0.2 N down. It hangs in the air.',miss:S=>S.F<.2?'The weight still wins.':'The magnets throw it upwards.',
+ pic:S=>{const h=S.F*300;return ln('M30 200H380')+rc(90,200-60,60,60,'#a9d3f2',`stroke="${C.b}" stroke-width="3"`)+mid(120,222,'weight',C.b)+rc(230,ff(200-h),60,ff(h),'#b9e6dc',`stroke="${C.s}" stroke-width="3"`)+mid(260,222,'I · B',C.s)+ln('M70 140H320',C.g,2,dash)+lab(325,146,'0.2 N',C.g)+mid(260,Math.max(18,192-h),S.F.toFixed(2)+' N',C.s)},alt:'Weight and magnetic force per metre',sync:'q',
+ steps:[{p:'In each metre many electrons drift. All their little forces together: F = I L B.'},
+ {p:'Weight of one metre: 0.020 kg × 10 = 0.2 N.',q:'I × 1 m × 0.05 T = 0.2 N. I = ?',o:['0.01 A','4 A','10 A'],c:1,r:'0.2 ÷ 0.05.'},
+ {p:'And if the cable is bent like a half circle in the same field?',q:'Which length counts?',o:['the whole bent length','the straight line from end to end'],c:1,r:'Sideways parts cancel in pairs.'}],
+ res:'F = I L B sin θ &nbsp; bent wire: straight line from end to end',
+ ck:[()=>{if(pick([0,1])){const R=pick([5,10,20]),I=pick([2,4,5]),B=pick([.2,.5]);return{q:`A wire is bent to a <b>half circle</b> with R = ${R} cm. It carries ${I} A and lies at a right angle to a field of ${B} T. Force?`,a:+(2*R/100*I*B).toFixed(5),u:'N',h:'From end to end: the diameter.',s:`${I} × ${2*R/100} × ${B} = ${+(2*R/100*I*B).toFixed(4)} N.`,t:[[Math.PI*R/100*I*B,'You took the bent length πR.'],[R/100*I*B,'The diameter is 2R.']]}}
+  const m=pick([10,15,30,40]),B=pick([.05,.1,.2,.5]);return{q:`A wire weighs ${m} g per metre. In which current does it float in ${B} T? (g = 10 m/s²)`,a:+(m/100/B).toFixed(4),u:'A',h:'I B = weight per metre',s:`${m/100} N ÷ ${B} T = ${+(m/100/B).toFixed(2)} A.`,t:[[m/1000/B,'Mass is not weight: times g.'],[m*10/B,'Grams to kilograms first.']]}}]},
+{n:'The compass and the coil',btn:'Connect the coil',sec:2.8,v:{q:20},sl:{q:['Turns of wire',2,24,2,'']},
+ story:'How strong is the field of the Earth here? You wind a coil (radius 10 cm, current 0.5 A) around a compass. The needle points north. When the coil is as strong as the Earth, the needle stands at exactly 45°.',
+ calc(S){S.B=Math.PI*S.q;S.a=Math.atan(S.q/10)*57.2958;S.T=2.4},keep:S=>({}),
+ draw(S,f){const a=f>0?S.a*(1-Math.exp(-5*f)*Math.cos(f*26)):0,c=[300,190],L=92,r=a/57.3,x=c[0]+L*Math.sin(r),y=c[1]-L*Math.cos(r);
+  return wall()+ci(...c,132,'#fffdf5',`stroke="${C.i}" stroke-width="5"`)+[0,30,45,60,90].map(d=>{const q=d/57.3;return ln(`M${ff(c[0]+118*Math.sin(q))} ${ff(c[1]-118*Math.cos(q))}L${ff(c[0]+130*Math.sin(q))} ${ff(c[1]-130*Math.cos(q))}`,C.i,3)+mid(ff(c[0]+104*Math.sin(q)),ff(c[1]-104*Math.cos(q)+6),d+'°',d===45?C.g:C.m)}).join('')
+   +rc(286,44,28,292,'#d98a3c',`rx="6" opacity=".55"`)+Array.from({length:Math.min(6,S.q/4|0)+1},(_,i)=>ln(`M${289+i*4} 44V336`,'#a85a1c',2)).join('')+`<path d="M${ff(x)} ${ff(y)}L${ff(c[0]+11*Math.cos(r))} ${ff(c[1]+11*Math.sin(r))}L${ff(c[0]-11*Math.cos(r))} ${ff(c[1]-11*Math.sin(r))}z" fill="#d2452c" stroke="${C.i}" stroke-width="2"/><path d="M${ff(2*c[0]-x)} ${ff(2*c[1]-y)}L${ff(c[0]+11*Math.cos(r))} ${ff(c[1]+11*Math.sin(r))}L${ff(c[0]-11*Math.cos(r))} ${ff(c[1]-11*Math.sin(r))}z" fill="#8f9bb5" stroke="${C.i}" stroke-width="2"/>`+ci(...c,6,C.i)
+   +arrow(110,250,110,150,'#a9d3f2',6)+lw(110,140,'Earth','#a9d3f2','middle')+(f>0?arrow(480,190,480+6*S.q,190,'#ffb070',6):'')+lw(480,170,'coil','#ffb070')+lw(480,240,S.q+' turns',W)+lw(480,268,'0.5 A',W)+(f>.85&&S.q===10?lw(480,300,'45°: equal!','#8ff0c0'):'')},
+ read:S=>[['field of the coil',n1(S.B)+' µT'],['needle',n1(S.a)+'°']],key:'',
+ guess:{q:'You take the same piece of wire and wind it into twice as many turns (half the radius). The field in the middle becomes …',o:['twice as strong','4 times as strong','the same'],c:1,r:'Twice the turns and half the radius: 2 × 2.'},
+ go:'Wind so many turns that the needle stands at 45°.',ok:S=>S.q===10,hit:'The Earth has 31.4 µT here. You measured a planet with a piece of wire!',miss:S=>S.q<10?'The Earth is still stronger.':'Now the coil is stronger than the Earth.',
+ pic:S=>{const e=110,b=11*S.q,x=60,y=200,k=Math.min(1,250/b);return arrow(x,y,x,y-e*k,C.b,5)+arrow(x,y,x+b*k,y,'#c96a1c',5)+arrow(x,y,x+b*k,y-e*k,C.g,5)+ln(`M${x} ${y-e*k}H${ff(x+b*k)}V${y}`,C.m,2,dash)+lab(20,y-e*k-10,'Earth',C.b)+lab(ff(x+b*k*.4),224,'coil',"#c96a1c")+lab(200,40,'needle follows the sum',C.g)},alt:'Two fields add as vectors',sync:'q',
+ steps:[{p:'Centre of a coil: B = μ₀ N I ÷ (2R).',q:'One turn with 0.5 A, R = 0.1 m gives about …',o:['3.14 µT','0.5 T','31 mT'],c:0,r:'4π × 10⁻⁷ × 0.5 ÷ 0.2.'},
+ {p:'The needle follows the sum of both fields: tan(angle) = coil ÷ Earth.',q:'45° means …',o:['the coil is half as strong','both are equal','the Earth is off'],c:1,r:'tan 45° = 1.'},
+ {p:'10 turns × 3.14 µT = 31.4 µT.',q:'A long straight wire instead of a ring: the formula has …',o:['2R below','2πr below'],c:1,r:'Wire: μ₀I/2πr. Ring: μ₀I/2R. The ring is π times stronger.'}],
+ res:'ring: μ₀ N I ÷ 2R &nbsp; long wire: μ₀ I ÷ 2πr &nbsp; long solenoid: μ₀ n I',
+ ck:[()=>{const t=pick([0,1,2]);if(t===0){const I=pick([5,10,20]),r=pick([2,5,10]);return{q:`A long straight wire carries ${I} A. Field at a distance of ${r} cm, in µT?`,a:+(20*I/r).toFixed(3),u:'µT',h:'2 × 10⁻⁷ × I ÷ r',s:`2 × 10⁻⁷ × ${I} ÷ ${r/100} = ${+(20*I/r).toFixed(1)} µT.`,t:[[20*Math.PI*I/r,'That is the formula of a ring.']]}}
+  if(t===1){const n=pick([500,1000,2000]),I=pick([1,2,4]),a=+(4*Math.PI*1e-4*n*I).toFixed(4);return{q:`A long solenoid has ${n} turns per metre and ${I} A. Field in its middle, in mT?`,a,u:'mT',h:'μ₀ n I',s:`4π × 10⁻⁷ × ${n} × ${I} = ${a.toFixed(2)} mT.`,t:[[a/2,'Half is right at the <b>end</b>.']]}}
+  const a=pick([90,180,270]),I=pick([2,4,8]),R=pick([5,10]),v=+(20*Math.PI*I/R*a/360).toFixed(4);return{q:`An <b>arc of ${a}°</b> with radius ${R} cm carries ${I} A. Field at its centre, in µT?`,a:v,u:'µT',h:'A full ring, times the share of the angle.',s:`Ring ${(20*Math.PI*I/R).toFixed(1)} µT × ${a}/360 = ${v.toFixed(1)} µT.`,t:[[20*Math.PI*I/R,'That is the full ring.']]}}]},
+{n:'The tiny pointer',btn:'Send the current',sec:2.8,v:{q:4},sl:{q:['Shunt',.5,5,.5,' Ω']},
+ story:'The pointer instrument shows full scale at only 1 mA. Its coil has 99 Ω. The heater takes 100 mA. Put a small resistor (shunt) beside the coil, so that 100 mA is exactly full scale.',
+ calc(S){S.ig=100*S.q/(S.q+99);S.T=2.4},keep:S=>({}),
+ draw(S,f){const k=S.ig,g=f>0?1-Math.exp(-5*f)*Math.cos(f*22):0,a=Math.min(66,-50+100*Math.min(k,1.16)*g),c=[330,214],r=a/57.3,fl=(x0,y0,x1,y1,n,sp,col)=>f>0?Array.from({length:n},(_,i)=>{const u=(f*sp+i/n)%1;return ci(ff(x0+(x1-x0)*u),ff(y0+(y1-y0)*u),4,col)}).join(''):'';let sc='';for(let i=0;i<=10;i++){const q=(-50+10*i)/57.3;sc+=ln(`M${ff(c[0]+104*Math.sin(q))} ${ff(c[1]-104*Math.cos(q))}L${ff(c[0]+(i%5?112:118)*Math.sin(q))} ${ff(c[1]-(i%5?112:118)*Math.cos(q))}`,i>9?C.g:C.i,3)}
+  return wall()+rc(190,58,280,178,'#fffdf5',`rx="16" stroke="${C.i}" stroke-width="5"`)+sc+mid(222,150,'0')+mid(436,150,'100')+mid(330,186,'mA')+ln(`M${c[0]} ${c[1]}L${ff(c[0]+100*Math.sin(r))} ${ff(c[1]-100*Math.cos(r))}`,C.g,4)+ci(...c,9,C.i)+ln('M40 262H220V240M440 240V262H620M220 262V320H290M370 320H440V262',W,4)+rc(290,306,80,28,'#fffdf5',`stroke="${C.s}" stroke-width="3"`)+mid(330,326,S.q+' Ω',C.s)+lw(50,250,'100 mA',Y_)+lw(486,326,'shunt','#8ff0c0')+lw(486,250,'coil 99 Ω',W)
+   +fl(40,262,220,262,8,2,'#ffe08a')+fl(220,320,290,320,4,2,'#ffe08a')+fl(370,320,440,320,4,2,'#ffe08a')+fl(440,262,620,262,8,2,'#ffe08a')+(f>.85?lw(580,160,k>1.01?'over the end!':k>.99?'full scale':'too little',k>.99&&k<1.01?'#8ff0c0':Y_,'middle'):'')},
+ read:S=>[['through the coil',S.ig.toFixed(2)+' mA'],['through the shunt',n1(100-S.ig)+' mA'],['full scale needs','1.00 mA']],key:'',
+ guess:{q:'What must the resistance of a good ammeter be?',o:['very large','very small','100 Ω'],c:1,r:'It sits in the circuit. A large resistance would change the current it should measure. The shunt makes it small.'},
+ go:'Make 100 mA the full scale.',ok:S=>S.q===1,hit:'1 mA through the coil, 99 mA through the shunt.',miss:S=>'More than 1 mA goes through the coil: the pointer hits the end.'.replace(/.*/,m=>S.ig>1?m:'The pointer does not reach the end.'),
+ pic:S=>{const h=Math.min(170,S.ig*34);return ln('M40 200H380')+rc(80,200-34,60,34,'#a9d3f2',`stroke="${C.b}" stroke-width="3"`)+mid(110,222,'allowed',C.b)+mid(110,156,'1 mA',C.b)+rc(230,ff(200-h),60,ff(h),'#f6b8a6',`stroke="${C.g}" stroke-width="3"`)+mid(260,222,'in the coil',C.g)+mid(260,ff(190-h),S.ig.toFixed(2)+' mA',C.g)+ln('M60 166H360',C.s,2,dash)},alt:'Allowed and real coil current',sync:'q',
+ steps:[{p:'The coil turns in its field until the spring holds it: angle = N A B I ÷ k. So the angle shows the current.'},
+ {p:'Coil and shunt lie side by side: same voltage.',q:'1 mA × 99 Ω = 99 mA × S. S = ?',o:['1 Ω','99 Ω','0.01 Ω'],c:0,r:'The shunt takes 99 times the current, so it has 99 times less resistance.'},
+ {p:'For a <b>voltmeter</b> you want little current.',q:'The extra resistor goes …',o:['side by side, small','in a row, large'],c:1,r:'R = V ÷ Ig − G.'}],
+ res:'S = Ig G ÷ (I − Ig) &nbsp; voltmeter: R = V ÷ Ig − G',
+ ck:[()=>{const t=pick([0,1]);if(t){const G=pick([50,80,100]),i=pick([1,2,5]),V=pick([5,10,20]);return{q:`A galvanometer (${G} Ω, full scale ${i} mA) shall become a <b>voltmeter</b> up to ${V} V. Which resistor in a row?`,a:V*1000/i-G,u:'Ω',h:'Whole resistance V ÷ Ig, minus the coil.',s:`${V} ÷ ${i/1000} − ${G} = ${V*1000/i-G} Ω.`,t:[[V*1000/i,'The coil is already a part of it: subtract G.']]}}
+  const n=pick([10,20,51,101]),G=pick([18,36,50,90]),i=pick([1,2,5]);return{q:`A galvanometer (${G} Ω, full scale ${i} mA) shall show up to ${i*n} mA. Which <b>shunt</b>?`,a:+(G/(n-1)).toFixed(4),u:'Ω',h:`The shunt takes ${i*n-i} mA.`,s:`${i} × ${G} ÷ ${i*n-i} = ${+(G/(n-1)).toFixed(3)} Ω.`,t:[[G/n,`The shunt does not take the whole ${i*n} mA.`]]}}]},
+{n:'The great solar storm',boss:1,btn:'Launch',sec:4.6,wait:'The storm comes closer …',won:'The protons spiral along the field and hit the target cloud.',freed:'The sky explodes in green light!',
+ make(S){const v=pick([2,4,5,8]),B1=pick([20,50,100]),B=pick([40,50,80,100]),an=pick([30,60]),sn=an===30?.5:Math.sqrt(3)/2,cs=an===30?Math.sqrt(3)/2:.5,r=1.04e-8*v*1e5*sn/(B/1000)*100,p=v*1e5*cs*2*Math.PI*1.04e-8/(B/1000)*100;S.q=an;
+  return{text:`You test the storm with your own protons (m/q = 1.04 × 10⁻⁸ kg/C). First the speed gate: E = ${v*B1/10} kV/m, B = ${B1} mT. Then they enter a field of ${B} mT at ${an}° to the field lines and fly in a helix.`,hits:[
+  {q:'<b>Hit 1.</b> Which speed comes through the gate? In 10⁵ m/s.',a:v,u:'× 10⁵ m/s',h:'v = E ÷ B',s:`${v*B1*100} ÷ ${B1/1000} = ${v} × 10⁵ m/s.`,t:[[v*B1*B1/1e4,'Divide E by B.']]},
+  {q:`<b>Hit 2.</b> The <b>radius</b> of the helix in cm?`,a:+r.toFixed(3),u:'cm',h:`Only the part across the field: v · sin ${an}°.`,s:`1.04 × 10⁻⁸ × ${v} × 10⁵ × ${sn.toFixed(3)} ÷ ${B/1000} = ${r.toFixed(2)} cm.`,t:[[r/sn*cs,'cos is for the part along the field.'],[r/sn,'Only the part across the field makes the circle.']]},
+  {q:'<b>Hit 3.</b> The <b>pitch</b> in cm (way along the field in one round)?',a:+p.toFixed(3),u:'cm',h:`v · cos ${an}° · T with T = 2π m ÷ (qB)`,s:`T = ${(2*Math.PI*1.04e-8/(B/1000)*1e6).toFixed(3)} µs, times ${v} × 10⁵ × ${cs.toFixed(3)}: ${p.toFixed(1)} cm.`,t:[[p/cs*sn,'sin is for the circle.'],[p/2/Math.PI,'The 2π is missing.']]}]}},
+ calc(S){S.T=4},
+ draw(S,f,{boss}){const win=boss.hp<=0,A=34,ph=x=>(x-120)/11.5,y=x=>200-A*Math.sin(ph(x));let d='',X=120+440*Math.min(1,f*1.1);for(let x=120;x<=X;x+=2)d+=(d?'L':'M')+x+' '+ff(y(x));
+  return sky(f,win?1+1.0*f:.5)+snow(318)+[160,200,240].map(u=>ln(`M90 ${u}H630`,'#55698a',2)).join('')+lw(560,284,'field →','#a9b4cc')+`<path d="M40 318V230Q40 196 76 196T112 230V318z" fill="#e8796a" stroke="${W}" stroke-width="3"/>`+rc(62,262,28,56,'#26324f')+ci(76,226,12,Y_)+(f>0&&d?ln(d,'#ffe08a',3)+ci(ff(X),ff(y(X)),8,'#e8796a',`stroke="${W}" stroke-width="2"`):'')+`<g opacity="${win?Math.max(.35,1-f*.3):1}">${ci(600,190,34,win&&f>.9?'#8ff0c0':'#59608a')}${ci(630,204,26,win&&f>.9?'#6fe08a':'#4d5478')}${ci(574,208,24,win&&f>.9?'#6fe08a':'#4d5478')}</g>`+lw(600,140,'target cloud',W,'middle')+hp(302,24,boss)},
+ read:(S,f,b)=>[['to do',b.hp>0?b.hp+' more':'done'],['angle to the field',S.q+'°']]}
+],
+ idea:'A magnetic field never makes a charge faster or slower. It only turns it. Out of this single rule come circles, helices, the speed gate and the northern lights. Currents are moving charges: so they feel fields, and they make fields.',
+ teach:{q:'Hold your right hand with the thumb up. The thumb is the current in a wire. Now explain to somebody why two wires with currents in the same direction pull at each other, with your fingers only.',a:'The fingers show the field of the first wire. At the second wire it points, for example, into the table. Current up, field into the table: the force on the second wire (L × B) points back to the first one. By symmetry the first is pulled as well. Turn one current round and both forces turn round.'},
+ reward:{t:'Lights of other planets',p:'The green of the northern lights comes from oxygen atoms more than 100 km above the ground. Jupiter has auroras too, much larger than the whole Earth, and they never go out: its volcano moon Io throws charged particles into the field all the time. Without the field of the Earth, the solar wind could slowly blow our air into space, as it did on Mars.'}});
+
+}
+</script></body></html>

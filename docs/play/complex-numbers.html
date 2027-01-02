@@ -1,0 +1,121 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8">
+<title>The lighthouse island</title>
+<meta name="claude:search" content="An interactive game on complex numbers for JEE students on a lighthouse island: turn a lamp by quarter turns, find a ship by its distance, climb a spiral staircase of powers, set a lagoon at the right distance, turn a side to find the third corner of a treasure triangle, then a whirlpool boss question on polar form. Each stage has a guess, a simulator, steps and a question with new numbers. Hand-written notebook look.">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<link rel="stylesheet" href="quest.css"></head><body>
+<header class="w"><h1>The lighthouse island</h1><p>On this island everything turns: the lamp, the ship, the stairs, the treasure map. Find out how numbers turn arrows, before the Whirlpool comes.</p><div id="xp"></div></header>
+<nav class="w" id="map" aria-label="Stages"></nav>
+<main class="w"><section id="sim" aria-label="Simulator"><svg id="riv" viewBox="0 0 720 366" role="img" aria-label="Moving picture of this stage"></svg>
+<div id="ctl"><div id="read"></div><div id="sl"></div><div><button class="go" id="run">Launch</button></div><div id="say" role="status"></div><div id="key"></div></div></section>
+<section id="les"></section></main>
+<div class="w foot"><button id="free">Revision mode: open all stages</button><a href="../index.html">All games and flash sheets</a></div>
+<script src="quest.js"></script>
+<script>
+{
+const C={b:'#1d5fb8',s:'#0c7d74',g:'#b3202a',i:'#1c2454',m:'#59608a'},
+ mid=(x,y,s,c=C.i)=>txt(x,y,s,`text-anchor="middle" style="fill:${c}"`),
+ lab=(x,y,s,c=C.i,a='start')=>txt(x,y,s,`text-anchor="${a}" style="fill:${c}"`),
+ rc=(x,y,w,h,c,o='')=>`<rect x="${x}" y="${y}" width="${Math.max(0,w)}" height="${Math.max(0,h)}" fill="${c}" ${o}/>`,
+ ci=(x,y,r,c,o='')=>`<circle cx="${x}" cy="${y}" r="${r}" fill="${c}" ${o}/>`,
+ ln=(d,c=C.i,w=2.5,o='')=>`<path d="${d}" fill="none" stroke="${c}" stroke-width="${w}" stroke-linecap="round" stroke-linejoin="round" ${o}/>`,
+ dash='stroke-dasharray="7 7"',hp=(x,y,b)=>[0,1,2].map(i=>rc(x+i*39,y,33,14,i<b.hp?'#d2452c':'#fff',`rx="7" stroke="#1c2454" stroke-width="2"`)).join('');
+const sea=()=>rc(0,0,720,366,'#bfe2f0')+[40,120,200,280].map((y,i)=>ln(`M0 ${y}q30 -8 60 0${'t60 0'.repeat(11)}`,'#a5d3e6',3,`transform="translate(${i*17} 0)"`)).join(''),
+ card=(x,y,w,h)=>rc(x,y,w,h,'#fffdf5',`rx="10" stroke="${C.i}" stroke-width="2.5"`),sg=v=>String(v).replace('-','−'),
+ isl=(x,y,r)=>ci(x,y,r,'#f2dba8',`stroke="#b58a3a" stroke-width="3"`)+ci(x,y,r*.72,'#a9d6a2'),
+ ax2=(x0,y0,x1,y1,X,Y)=>ln(`M${x0} ${Y}H${x1}M${X} ${y0}V${y1}`,C.i,2),
+ pol=(x,y,r,a)=>[x+r*Math.cos(a/57.29578),y-r*Math.sin(a/57.29578)],
+ ship=(x,y,c='#d2452c')=>`<g transform="translate(${(+x).toFixed(1)} ${(+y).toFixed(1)})"><path d="M-20 4H20L13 16H-13z" fill="#8a5a2b" stroke="${C.i}" stroke-width="2.5"/><path d="M0 4V-22L16 -2z" fill="${c}" stroke="${C.i}" stroke-width="2.5"/></g>`,
+ beam=(x,y,r,a,o=.75)=>{const [p,q]=pol(x,y,r,a-7),[u,v]=pol(x,y,r,a+7);return `<path d="M${x} ${y}L${p.toFixed(1)} ${q.toFixed(1)}L${u.toFixed(1)} ${v.toFixed(1)}z" fill="#ffe58a" opacity="${o}"/>`},
+ lamp=(x,y)=>ci(x,y,15,'#fff',`stroke="${C.g}" stroke-width="7"`)+ci(x,y,6,'#ffd34d',`stroke="${C.i}" stroke-width="2"`);
+Quest({key:'complex-numbers',rank:['Castaway','Lamp keeper','Pilot','Stair climber','Lagoon guard','Treasure finder','Lord of the turns'],levels:[
+{n:'The old lamp',btn:'Press the switch',sec:3.4,v:{q:1},sl:{q:['Presses',0,12,1,'']},
+ story:'The lamp of the lighthouse points to the east, to 1. Each press turns it by a quarter: times i. It needs <b>more than 8</b> presses to get warm, and then it must point south, to −i. How often do you press?',
+ calc(S){S.n=['1','i','−1','−i'][S.q%4];S.T=3.2},keep:S=>({}),
+ draw(S,f){const u=Math.min(1,f*1.15)*S.q,k=Math.floor(u),a=90*(k+Math.min(1,(u-k)*1.6)),x=270,y=160,ok=S.q===11;
+  return sea()+isl(x,y,64)+beam(x,y,250,a)+ax2(60,14,490,300,x,y)+[['1',500,166],['i',x+12,26],['−1',36,166],['−i',x+12,300]].map(([t,p,q])=>txt(p,q,t,`style="font-size:26px;fill:${t===S.n&&f>.95?C.g:C.i}"`)).join('')+lamp(x,y)+ship(x,266,ok&&f>.95?'#3f9a5a':'#d2452c')+card(530,60,170,150)+lab(546,92,'press '+(f?k:0))+lab(546,124,f>.95?`i${S.q}`.replace(/\d/g,d=>'⁰¹²³⁴⁵⁶⁷⁸⁹'[d])+' = '+S.n:'…',C.b)+lab(546,164,S.q>8?'lamp is warm':'lamp is cold',S.q>8?C.s:C.m)+lab(546,194,'wanted: −i',C.g)},
+ read:S=>[['presses',S.q],['remainder by 4',S.q%4],['points to',S.n]],key:'',
+ guess:{q:'Two presses, i · i, turn the lamp by …',o:['a quarter','a half turn, to −1','a full turn'],c:1,r:'That is the whole secret of i² = −1.'},
+ go:'More than 8 presses, and pointing to −i.',ok:S=>S.q===11,hit:'i¹¹ = i³ = −i. Two full turns and three quarters.',miss:S=>S.q<=8?'The lamp is still cold.':`i to the power ${S.q} points to ${S.n}.`,
+ pic:S=>{return lab(20,30,'put the presses into rows of 4',C.m)+Array.from({length:12},(_,i)=>{const r=Math.floor(i/4),c=i%4;return rc(20+70*c,44+48*r,60,38,i<S.q?'#a9d3f2':'#fff',`rx="6" stroke="${i===S.q-1?C.g:C.i}" stroke-width="${i===S.q-1?4:1.5}"`)+mid(50+70*c,70+48*r,['i','−1','−i','1'][c])}).join('')+lab(20,216,`${S.q} = 4 · ${Math.floor(S.q/4)} + ${S.q%4}, points to ${S.n}`,C.g)},alt:'Powers of i in rows of four',sync:'q',
+ steps:[{p:'Four presses are a full turn: i⁴ = 1. They change nothing.'},
+ {p:'So only the remainder counts.',q:'i²⁰²⁷ = …',o:['−i','i','−1','1'],c:0,r:'2027 = 4 · 506 + 3, like i³.'},
+ {p:'1/i means: one quarter back.',q:'So 1/i = …',o:['−i','i'],c:0,r:'i · (−i) = 1. Right.'}],
+ res:'i, −1, −i, 1 and again from the beginning',
+ ck:[()=>{const n=pick([13,18,23,27,35,42,50,61,75,98]),r=n%4,t=pick([0,1]);return t?{q:`z = i<sup>${n}</sup>. Find the <b>imaginary part</b> of z.`,a:[0,1,0,-1][r],u:'',h:`Remainder of ${n} by 4.`,s:`Remainder ${r}: z = ${['1','i','−1','−i'][r]}.`,t:[[[1,0,-1,0][r],'That is the real part.']]}:{q:`Find the smallest n &gt; 0 for which i<sup>${n}</sup> · i<sup>n</sup> = 1.`,a:4-r||4,u:'',h:'The powers must add up to a multiple of 4.',s:`${n} + ${4-r||4} = ${n+(4-r||4)}.`,t:[[r,'That is the remainder. What is missing?']].filter(x=>x[0]!==(4-r||4))}}]},
+{n:'The lost ship',btn:'Send the signal',sec:2.8,v:{q:3},sl:{q:['Steps to the north',0,15,1,'']},
+ story:'A ship calls: "We are 5 km east of you and some way north, z = 5 + qi. Our radar says the distance to the lighthouse is exactly <b>13 km</b>." How far north is it?',
+ calc(S){S.r=Math.hypot(5,S.q);S.T=2.6},keep:S=>({}),
+ draw(S,f){const u=16,x=130,y=272,X=x+5*u,Y=y-S.q*u,g=Math.min(1,f*1.4),ok=S.q===12,R=(S.r*g);const px=x+(X-x)*g,py=y+(Y-y)*g;
+  return sea()+isl(x,y,40)+ax2(40,16,420,300,x,y)+Array.from({length:15},(_,i)=>ln(`M${x-4} ${y-u*(i+1)}h8`,C.i,1.5)).join('')+ln(`M${x} ${y}H${X}V${Y}`,C.m,3,dash)+mid((x+X)/2,y+24,'5')+lab(X+28,(y+Y)/2+6,S.q)+(f>0?ln(`M${x} ${y}L${px.toFixed(1)} ${py.toFixed(1)}`,C.g,5):'')+ship(X,Y-4)+lamp(x,y)+card(460,80,230,120)+lab(476,112,`z = 5 + ${S.q}i`,C.b)+lab(476,144,f>.9?`|z| = ${S.r.toFixed(2)} km`:'|z| = …',ok&&f>.9?C.s:C.g)+lab(476,176,'radar: 13 km')},
+ read:S=>[['east',5],['north',S.q],['distance',S.r.toFixed(2)]],key:'',
+ guess:{q:'How long is the arrow z = x + iy?',o:['x + y','√(x² + y²)','x · y'],c:1,r:'Pythagoras: the arrow is the long side of a right triangle.'},
+ go:'Find the place with the distance 13.',ok:S=>S.q===12,hit:'5 + 12i: 25 + 144 = 169 = 13².',miss:S=>`The distance would be ${S.r.toFixed(2)} km.`,
+ pic:S=>{const k=9;const a=5*k,b=S.q*k;return rc(20,206-a,a,a,'#a9d3f2',`stroke="${C.i}" stroke-width="2"`)+mid(20+a/2,206-a/2+6,25)+rc(90,206-b,b,b,'#f6b8a6',`stroke="${C.i}" stroke-width="2"`)+(S.q?mid(90+b/2,Math.min(200,206-b/2+6),S.q**2):'')+lab(266,60,`25 + ${S.q**2}`)+lab(266,90,`= ${25+S.q**2}`,C.g)+lab(266,130,'wanted:')+lab(266,160,'13² = 169',C.s)},alt:'Squares on the two sides',sync:'q',
+ steps:[{p:'|z|² = 25 + q² = 169.',q:'q = …',o:['12','8','144'],c:0,r:'q² = 144.'},
+ {p:'The mirror image z̄ = 5 − 12i is a ship in the south.',q:'z · z̄ = …',o:['169','25 − 144'],c:0,r:'(5 + 12i)(5 − 12i) = 25 + 144 = |z|².'},
+ {p:'This trick makes divisions easy: 1/z = z̄ ÷ |z|².',q:'The length of 1/z?',o:['1/13','1/169','13'],c:0,r:'Lengths divide.'}],
+ res:'|z|² = x² + y² = z · z̄',
+ ck:[()=>{const T=[[3,4,5],[5,12,13],[8,15,17],[6,8,10],[7,24,25]],[a,b,c]=pick(T),t=pick([0,1,2]);if(t===0){const [d,e,g]=pick(T);return{q:`Find |(${a} + ${b}i)(${d} − ${e}i)|.`,a:c*g,u:'',h:'Do not multiply out. Lengths multiply.',s:`${c} · ${g} = ${c*g}.`,t:[[c+g,'Lengths multiply, they do not add.']]}}if(t===1)return{q:`z = ${a} + ${b}i. Find z · z̄.`,a:c*c,u:'',h:'|z|².',s:`${a*a} + ${b*b} = ${c*c}.`,t:[[a*a-b*b,'(x + iy)(x − iy) = x² <b>+</b> y².'],[c,'That is |z|. Square it.']]};const x=pick([1,2,-3]),y=pick([1,-2,4]);return{q:`How far is ${sg(x+a)} ${y+b<0?'− '+-(y+b):'+ '+(y+b)}i from ${sg(x)} ${y<0?'− '+-y:'+ '+y}i?`,a:c,u:'',h:'Distance = length of the difference.',s:`Difference ${a} + ${b}i, length ${c}.`,t:[[a+b,'Pythagoras, please.']]}}]},
+{n:'The spiral staircase',btn:'Climb',sec:3.6,v:{q:1},sl:{q:['Steps',1,10,1,'']},
+ story:'The staircase of the lighthouse starts at 1. Each step multiplies by 1 + i: it turns by 45° and becomes √2 times as long. On which step do you look exactly to the east again (a positive real number)?',
+ calc(S){S.r=Math.SQRT2**S.q;S.a=45*S.q%360;S.T=3.4},keep:S=>({}),
+ draw(S,f){const x=300,y=178,k=7.4,g=Math.min(1,f*1.15)*S.q,ok=S.q===8,P=t=>pol(x,y,k*Math.SQRT2**t,45*t);let d='';for(let t=0;t<=10;t+=.1){const[p,q]=P(t);d+=(d?'L':'M')+p.toFixed(1)+' '+q.toFixed(1)}const[cx,cy]=P(g);
+  return sea()+isl(x,y,150).replace('opacity','o')+`<clipPath id="k3"><rect width="720" height="366"/></clipPath><g clip-path="url(#k3)">`+ax2(20,10,620,356,x,y)+ln(d,'#8fa3c4',3,dash)+Array.from({length:10},(_,i)=>{const[p,q]=P(i+1),on=i+1<=g+.01;return ln(`M${x} ${y}L${p.toFixed(1)} ${q.toFixed(1)}`,on?C.b:'#b9c4d6',on?2.5:1)+ci(p.toFixed(1),q.toFixed(1),on?8:5,on?'#a9d3f2':'#fff',`stroke="${C.i}" stroke-width="2"`)}).join('')+ln(`M${x} ${y}L${cx.toFixed(1)} ${cy.toFixed(1)}`,C.g,5)+ci(cx.toFixed(1),cy.toFixed(1),10,C.g)+'</g>'+lamp(x,y).replace('r="15"','r="6"').replace('stroke-width="7"','stroke-width="3"').replace('r="6" fill="#ffd34d"','r="3" fill="#ffd34d"')+card(540,20,164,104)+lab(554,48,'step '+Math.round(g))+lab(554,78,'angle '+Math.round(45*g)%360+'°',C.g)+lab(554,108,'length '+(Math.SQRT2**g).toFixed(1),C.b)},
+ read:S=>[['angle',45*S.q+'°'],['length',S.r.toFixed(2)],['looks','to '+['the east','the north-east','the north','the north-west','the west','the south-west','the south','the south-east'][S.q%8]]],key:'',
+ guess:{q:'You multiply two arrows. What happens to the angles?',o:['they add','they multiply'],c:0,r:'Lengths multiply, angles add.'},
+ go:'Find the step that looks to the east again.',ok:S=>S.q===8,hit:'8 · 45° = 360°, and (√2)⁸ = 16. So (1 + i)⁸ = 16.',miss:S=>`${S.q} · 45° = ${45*S.q}°. That is not a full turn.`,
+ pic:S=>{const Y=i=>206-16*i;return lab(20,26,'angle')+lab(220,26,'length')+Array.from({length:S.q},(_,i)=>`<path d="M110 120L${pol(110,120,70,45*i).map(v=>v.toFixed(1)).join(' ')}A70 70 0 0 0 ${pol(110,120,70,45*(i+1)).map(v=>v.toFixed(1)).join(' ')}z" fill="${i<8?'#ffe58a':'#f6b8a6'}" stroke="${C.i}" stroke-width="1.5"/>`).join('')+mid(110,216,S.q+' × 45°',C.g)+Array.from({length:S.q},(_,i)=>rc(220,Math.max(40,200-17*(i+1)),Math.min(165,5*Math.SQRT2**(i+1)),14,i%2?'#a9d3f2':'#bfe3c8',`stroke="${C.i}"`)).join('')+lab(220,218,`(√2)${String(S.q).replace(/\d/g,d=>'⁰¹²³⁴⁵⁶⁷⁸⁹'[d])} = ${S.q%2?S.r.toFixed(1):2**(S.q/2)}`,C.b)},alt:'Angles add, lengths multiply',sync:'q',
+ steps:[{p:'1 + i has the length √2 and the angle 45°.'},
+ {p:'After n steps: length (√2)ⁿ, angle 45° · n.',q:'(1 + i)⁴ = …',o:['−4','4','4i'],c:0,r:'Length 4, angle 180°.'},
+ {p:'1 + i√3 has the length 2 and the angle 60°.',q:'On which step is it real for the first time?',o:['3','6'],c:0,r:'180° is real, too: (1 + i√3)³ = −8.'}],
+ res:'zⁿ: length rⁿ, angle n · θ',
+ ck:[()=>{const[b,th,r2]=pick([['1 + i',45,2],['√3 + i',30,4],['1 + i√3',60,4],['−1 + i√3',120,4],['−1 + i',135,2]]),t=pick([0,1]),g=(a,b)=>b?g(b,a%b):a;if(t){const n=180/g(th,180);return{q:`Find the smallest n &gt; 0 for which (${b})ⁿ is <b>real</b>.`,a:n,u:'',h:`Angle ${th}° each. Real: 180° or 360°.`,s:`${n} · ${th}° = ${n*th}°.`,t:[[2*n,'A negative number is real, too.']]}}const n=pick([4,6,8]);return{q:`How long is (${b})<sup>${n}</sup>?`,a:r2**(n/2),u:'',h:`Length of ${b}: √${r2}.`,s:`(√${r2})<sup>${n}</sup> = ${r2**(n/2)}.`,t:[[Math.sqrt(r2)*n,'To the power, not times.'],[r2**n,'The length is √'+r2+', not '+r2+'.']].filter(x=>Math.abs(x[0]-r2**(n/2))>.01)}}]},
+{n:'The round lagoon',btn:'Measure',sec:2.8,v:{q:1},sl:{q:['Radius of the lagoon',.5,9.5,.5,'']},
+ story:'A round lagoon has its centre at c = 6 + 8i. The swimmers say: "The point of the lagoon that is nearest to the lighthouse has the distance 7." What is the radius r in |z − c| ≤ r?',
+ calc(S){S.n=10-S.q;S.m=10+S.q;S.T=2.6},keep:S=>({}),
+ draw(S,f){const k=16,x=120,y=300,X=a=>x+k*a,Y=b=>y-k*b,g=Math.min(1,f*1.4),ok=S.q===3,nx=X(.6*S.n*g),ny=Y(.8*S.n*g),ph=Math.asin(S.q/10)*57.3,a0=53.13,L=Math.sqrt(100-S.q*S.q);
+  return sea()+isl(x,y,36)+ax2(40,10,470,340,x,y)+`<clipPath id="k4"><rect width="480" height="366"/></clipPath><g clip-path="url(#k4)">`+ci(X(6),Y(8),S.q*k,'#4a9fd0',`fill-opacity=".55" stroke="${C.i}" stroke-width="3"`)+(f>.9?[1,-1].map(s=>{const[p,q]=pol(x,y,L*k,a0+s*ph);return ln(`M${x} ${y}L${p.toFixed(1)} ${q.toFixed(1)}`,C.m,2,dash)}).join(''):'')+'</g>'+ln(`M${x} ${y}L${X(6)} ${Y(8)}`,C.i,2)+ci(X(6),Y(8),5,C.i)+lab(X(6)+8,Y(8)+20,'c')+(f>0?ln(`M${x} ${y}L${nx.toFixed(1)} ${ny.toFixed(1)}`,C.g,6)+ci(nx.toFixed(1),ny.toFixed(1),7,C.g):'')+lamp(x,y)+card(490,90,210,130)+lab(506,122,'|c| = 10')+lab(506,154,f>.9?`nearest: ${S.n}`:'nearest: …',ok&&f>.9?C.s:C.g)+lab(506,186,f>.9?`farthest: ${S.m}`:'farthest: …',C.b)+lab(506,210,'wanted: 7',C.m)},
+ read:S=>[['distance of the centre','10'],['radius',S.q],['nearest point',S.n]],key:'',
+ guess:{q:'What does |z − c| mean?',o:['the distance between z and c','the length of z minus the length of c'],c:0,r:'z − c is the arrow from c to z.'},
+ go:'Find the radius for the nearest distance 7.',ok:S=>S.q===3,hit:'10 − 3 = 7. And the farthest point has the distance 13.',miss:S=>`Nearest would be 10 − ${S.q} = ${S.n}.`,
+ pic:S=>{const k=18;return ln('M20 90H390',C.i,2.5)+ci(20,90,7,'#ffd34d',`stroke="${C.i}" stroke-width="2"`)+ci(20+10*k,90,Math.min(80,S.q*k),'#4a9fd0',`fill-opacity=".4" stroke="${C.i}" stroke-width="2.5"`)+ci(20+10*k,90,4,C.i)+ln(`M20 180H${20+S.n*k}`,C.g,6)+lab(24,204,'nearest '+S.n,C.g)+ln(`M${20+S.n*k} 180H${20+10*k}`,C.b,6)+lab(Math.max(150,22+S.n*k),172,'r = '+S.q,C.b)+mid(20+10*k,120,'c')},alt:'Line through the centre of the circle',sync:'q',
+ steps:[{p:'|6 + 8i| = 10. The nearest point lies on the way to the centre.'},
+ {p:'10 − r = 7.',q:'And the farthest?',o:['13','17','10'],c:0,r:'10 + 3.'},
+ {p:'Under which greatest angle do you see a point of the lagoon? There the ray touches the circle.',q:'sin φ = …',o:['r ÷ |c| = 0.3','|c| ÷ r'],c:0,r:'Right angle at the touching point. φ is measured from the direction of c.'}],
+ res:'|c| − r ≤ |z| ≤ |c| + r',
+ ck:[()=>{const[a,b,c]=pick([[3,4,5],[5,12,13],[6,8,10],[8,15,17]]),r=pick([1,2,3,4]),t=pick([0,1,2]);if(t===2){const q=pick([[3,4,5,3,4],[6,8,10,6,8],[5,12,13,5,12]]);return{q:`|z − ${q[0]} − ${q[1]}i| = ${q[3]}. How long is the tangent from 0 to this circle?`,a:q[4],u:'',h:'Right angle at the touching point.',s:`√(${q[2]**2} − ${q[3]**2}) = ${q[4]}.`,t:[[q[2]-q[3],'That is the nearest point.']]}}return{q:`|z − ${a} ${t?'+':'−'} ${b}i| ≤ ${r}. Find the ${t?'greatest':'least'} value of |z|.`,a:t?c+r:c-r,u:'',h:'Distance of the centre first.',s:`${c} ${t?'+':'−'} ${r} = ${t?c+r:c-r}.`,t:[[t?c-r:c+r,`That is the ${t?'least':'greatest'} one.`],[a+b+(t?r:-r),'The centre has the distance √(x² + y²).']]}}]},
+{n:'The third corner',btn:'Turn the rope',sec:3,v:{q:10},sl:{q:['Turning angle',0,180,5,'°']},
+ story:'The treasure map: "From the lighthouse a rope of 10 m leads to the palm tree at P. Turn the rope round the lighthouse until <b>all three sides</b> of the triangle are equal. There you dig." By which angle do you turn?',
+ calc(S){S.d=20*Math.sin(S.q/2/57.29578);S.T=2.8},keep:S=>({}),
+ draw(S,f){const x=300,y=270,k=17,a0=8,g=Math.min(1,f*1.3)*S.q,ok=S.q===60,P=pol(x,y,10*k,a0),D=pol(x,y,10*k,a0+g);let arc='';for(let a=0;a<=S.q;a+=3)arc+=(arc?'L':'M')+pol(x,y,46,a0+Math.min(a,g)).map(v=>v.toFixed(1)).join(' ');
+  return sea()+`<ellipse cx="310" cy="220" rx="270" ry="140" fill="#f2dba8" stroke="#b58a3a" stroke-width="4"/>`+ln(`M${x} ${y}L${P.map(v=>v.toFixed(1)).join(' ')}`,'#8a5a2b',5)+(f>0?ln(`M${P.map(v=>v.toFixed(1)).join(' ')}L${D.map(v=>v.toFixed(1)).join(' ')}`,ok&&f>.8?C.s:C.g,4,ok&&f>.8?'':dash)+ln(arc,C.g,3):'')+ln(`M${x} ${y}L${D.map(v=>v.toFixed(1)).join(' ')}`,'#8a5a2b',5)+`<path d="M${P[0]-4} ${P[1]}q6 -24 0 -42q-18 -8 -26 6M${P[0]-4} ${P[1]-42}q16 -12 28 2M${P[0]-4} ${P[1]-42}q-4 -16 10 -22" fill="none" stroke="#3f8a4a" stroke-width="6" stroke-linecap="round"/>`+lab(P[0]+8,P[1]+24,'P')+lamp(x,y)+(f>.9?(ok?`<g transform="translate(${D[0].toFixed(1)} ${D[1].toFixed(1)})"><rect x="-22" y="-14" width="44" height="28" rx="4" fill="#b5803f" stroke="${C.i}" stroke-width="3"/><path d="M-22 -14Q0 -36 22 -14z" fill="#8a5a2b" stroke="${C.i}" stroke-width="3"/><circle r="5" cy="-2" fill="#ffe58a" stroke="${C.i}" stroke-width="2"/></g>`:ln(`M${D[0]-9} ${D[1]-9}l18 18m0 -18l-18 18`,C.g,5)):'')+card(560,20,144,74)+lab(574,48,'rope: 10 m')+lab(574,78,f>.9?`third: ${S.d.toFixed(1)} m`:'third: …',ok&&f>.9?C.s:C.g)},
+ read:S=>[['angle',S.q+'°'],['two sides','10 m'],['third side',S.d.toFixed(1)+' m']],key:'',
+ guess:{q:'To turn an arrow by the angle α you …',o:['add α','multiply by e^(iα)'],c:1,r:'This arrow has the length 1, so the length stays, only the angle changes.'},
+ go:'Make all three sides 10 m long.',ok:S=>S.q===60,hit:'60°. The treasure lies at P · e^(iπ/3).',miss:S=>`The third side is ${S.d.toFixed(1)} m long.`,
+ pic:S=>{const X=a=>40+1.9*a,Y=d=>206-9*d;let d='';for(let a=0;a<=180;a+=6)d+=(d?'L':'M')+X(a).toFixed(1)+' '+Y(20*Math.sin(a/2/57.29578)).toFixed(1);return ln('M40 206H390M40 206V16')+ln(d,C.b,3.5)+ln(`M40 ${Y(10)}H388`,C.g,2,dash)+ci(X(S.q),Y(S.d),8,C.g)+[0,60,90,180].map(v=>mid(X(v),226,v+'°')).join('')+lab(48,22,'third side')+lab(330,Y(10)-8,'10 m',C.g)},alt:'Third side against the angle',sync:'q',
+ steps:[{p:'In a triangle with equal sides all angles are equal.',q:'Each has …',o:['60°','45°','90°'],c:0,r:'180° ÷ 3.'},
+ {p:'If P = 2 + 2i, then the treasure is P · (½ + i√3/2).'},
+ {p:'For a square you turn by 90°: times i.',q:'(3 + i) · i = …',o:['−1 + 3i','3i + 1'],c:0,r:'3i + i² = −1 + 3i.'}],
+ res:'z₃ = z₁ + (z₂ − z₁) · e^(iα)',
+ ck:[()=>{const a=pick([2,3,4,5]),b=pick([1,-2,3,-1]),t=pick([0,1,2]);if(t===2){const c=pick([3,5,8]);return{q:`The points 0, z and iz form a triangle, |z| = ${2*c}. Find its area.`,a:2*c*c,u:'',h:'iz stands at a right angle to z and is equally long.',s:`½ · ${2*c} · ${2*c} = ${2*c*c}.`,t:[[4*c*c,'Half of it: it is a triangle.']]}}return{q:`A square has the corners 0 and ${a} ${b<0?'− '+-b:'+ '+b}i next to each other. You turn this side by 90° anticlockwise. Find the <b>${t?'imaginary':'real'} part</b> of the new corner.`,a:t?a:-b,u:'',h:'Multiply by i.',s:`i(${a} ${b<0?'− '+-b:'+ '+b}i) = ${sg(-b)} + ${a}i.`,t:[[t?-b:a,'That is the other part.'],[t?-a:b,'You turned the wrong way round.']]}}]},
+{n:'The Whirlpool',boss:1,btn:'Turn with it',sec:3.8,v:{},
+ wait:'In front of the island a whirlpool opens. Every second it multiplies all ships by the same number z. Three right answers, and you know when they come out again.',won:'You turned against it. The sea is calm!',freed:'All ships float home, in a beautiful spiral.',
+ make(S){const[b,re,im,r2,th]=pick([['1 + i','1','1',2,45],['√3 + i','√3','1',4,30],['1 + i√3','1','√3',4,60],['−1 + i√3','−1','√3',4,120],['−1 + i','−1','1',2,135],['−√3 + i','−√3','1',4,150]]),g=(a,b)=>b?g(b,a%b):a,n=360/g(th,360),v=r2**(n/2);Object.assign(S,{b,r2,th,n,v});return{
+  text:`<p>Every second: times <b>z = ${b}</b>. A ship starts at 1.</p><p>Three hits to win.</p>`,
+  hits:[{q:'<b>Hit 1.</b> By how many degrees does it turn each second (the argument of z)?',a:th,u:'°',h:'Quadrant first, then the triangle.',s:`Length √${r2}, point in the ${th>90?'second':'first'} quadrant: ${th}°.`,t:[[180-th,'Look at the quadrant.'],[90-th,'Measured from the east.']].filter(x=>x[0]!==th&&x[0]>0)},
+  {q:'<b>Hit 2.</b> After how many seconds is the ship on the <b>positive real</b> axis for the first time?',a:n,u:'s',h:`n · ${th}° must be a multiple of 360°.`,s:`${n} · ${th}° = ${n*th}° = ${n*th/360} full turn${n*th>360?'s':''}.`,t:[[n/2,'That is the negative side.']]},
+  {q:'<b>Hit 3.</b> How far from 0 is it then?',a:v,u:'',h:`Length √${r2} to the power ${n}.`,s:`${r2}<sup>${n/2}</sup> = ${v}.`,t:[[r2**n,`The length is √${r2}, not ${r2}.`],[n*Math.sqrt(r2),'To the power, not times.']].filter(x=>Math.abs(x[0]-v)>.01)}]}},
+ calc(S){S.T=3.8},
+ draw(S,f,{boss}){const d=boss.hp>0,w=(d?f*-260:f*-30),x=340,y=196,c=d?'#2b5f8f':'#7dbfd8';let h=sea();
+  h+=`<g transform="translate(${x} ${y}) scale(1 .72)">`+[210,172,136,102,70,40].map((r,i)=>ci(0,0,r,['#8cc3dd','#6caed0','#4f95bf','#3a7cab','#2b6394','#1c4a78'][i],d?'':'opacity=".45"')).join('')+`<g transform="rotate(${w.toFixed(1)})">`+[0,90,180,270].map(a=>{let p='';for(let t=0;t<=1;t+=.05){const r=206*(1-t)+16,q=pol(0,0,r,a+t*300);p+=(p?'L':'M')+q.map(v=>v.toFixed(1)).join(' ')}return ln(p,'#dff1fb',d?6:3,d?'':'opacity=".5"')}).join('')+'</g></g>';
+  h+=d?ci(x-26,y-8,13,'#fff',`stroke="${C.i}" stroke-width="3"`)+ci(x+26,y-8,13,'#fff',`stroke="${C.i}" stroke-width="3"`)+ci(x-22,y-5,6,C.i)+ci(x+22,y-5,6,C.i)+ln(`M${x-44} ${y-30}L${x-14} ${y-20}M${x+44} ${y-30}L${x+14} ${y-20}`,C.i,5)+`<ellipse cx="${x}" cy="${y+22}" rx="16" ry="${9+3*Math.sin(f*20)}" fill="${C.i}"/>`:ln(`M${x-36} ${y-4}q10 -10 20 0M${x+16} ${y-4}q10 -10 20 0M${x-18} ${y+14}q18 14 36 0`,C.i,5);
+  h+=[0,1,2].map(i=>{const t=d?(f*.9+i/3)%1:i/3,r=d?200*(1-t*.55):216+f*40,q=pol(0,0,r,(d?300*t:0)+i*120+(d?-w:20));return ship(x+q[0],y+q[1]*.72-6,['#d2452c','#ffe58a','#3f9a5a'][i])}).join('');
+  return h+isl(660,320,60)+lamp(660,312)+(d?hp(40,30,boss):card(24,20,250,66)+lab(40,46,`z = ${S.b}`,C.b)+lab(40,74,`${S.n} seconds: ${S.v}`,C.s))},
+ read:(S,f,b)=>b.hp?[['angle','?'],['time','?'],['distance','?']]:[['angle',S.th+'°'],['time',S.n+' s'],['distance',S.v]],key:''}],
+idea:'A complex number is an arrow. Multiplying turns and stretches it: lengths multiply, angles add.',
+teach:{q:'A friend says: "i is imaginary, it does not exist." Explain in two sentences what i does.',a:'i is the instruction "turn by a quarter". If you do it twice, you have turned by a half and look to the other side, and that is exactly what times −1 does, so i² = −1.'},
+reward:{t:'Reward: a picture of the unseeable',p:'In 2019 people saw the shadow of a black hole for the first time, in the galaxy M87. The telescope for it was as large as the Earth: eight radio telescopes on several continents, which looked at the same moment. Each one wrote down the wave as an arrow with length and angle, a complex number. Computers multiplied them in pairs, one with the mirror image of the other, and so found the angle differences. From millions of turned arrows the picture grew.'}});
+
+}
+</script></body></html>

@@ -1,0 +1,115 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8">
+<title>The pirate queen's map room</title>
+<meta name="claude:search" content="Area and antiderivative, substitution, by parts, symmetry, moving limit">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<link rel="stylesheet" href="quest.css"></head><body>
+<header class="w"><h1>The pirate queen's map room</h1><p>Queen Marisol has hidden her treasure on five islands. Her maps are strange: no distances, only speeds, no areas, only edges. Little Finn and his parrot Bo must add up endless many tiny pieces.</p><div id="xp"></div></header>
+<nav class="w" id="map" aria-label="Stages"></nav>
+<main class="w"><section id="sim" aria-label="Simulator"><svg id="riv" viewBox="0 0 720 366" role="img" aria-label="Moving picture of this stage"></svg>
+<div id="ctl"><div id="read"></div><div id="sl"></div><div><button class="go" id="run">Launch</button></div><div id="say" role="status"></div><div id="key"></div></div></section>
+<section id="les"></section></main>
+<div class="w foot"><button id="free">Revision mode: open all stages</button><a href="../index.html">All games and flash sheets</a></div>
+<script src="quest.js"></script>
+<script>
+{
+const C={b:'#1d5fb8',s:'#0c7d74',g:'#b3202a',i:'#1c2454',m:'#59608a'},
+ mid=(x,y,s,c=C.i)=>txt(x,y,s,`text-anchor="middle" style="fill:${c}"`),
+ lab=(x,y,s,c=C.i,a='start')=>txt(x,y,s,`text-anchor="${a}" style="fill:${c}"`),
+ rc=(x,y,w,h,c,o='')=>`<rect x="${x}" y="${y}" width="${Math.max(0,w)}" height="${Math.max(0,h)}" fill="${c}" ${o}/>`,
+ ci=(x,y,r,c,o='')=>`<circle cx="${x}" cy="${y}" r="${r}" fill="${c}" ${o}/>`,
+ ln=(d,c=C.i,w=2.5,o='')=>`<path d="${d}" fill="none" stroke="${c}" stroke-width="${w}" stroke-linecap="round" stroke-linejoin="round" ${o}/>`,
+ dash='stroke-dasharray="7 7"',hp=(x,y,b)=>[0,1,2].map(i=>rc(x+i*39,y,33,14,i<b.hp?'#d2452c':'#fff',`rx="7" stroke="#1c2454" stroke-width="2"`)).join('');
+const W='#fff',Y_='#ffe08a',lw=(x,y,s,c=C.i,a='start')=>txt(x,y,s,`text-anchor="${a}" style="fill:${c}"`),ff=x=>x.toFixed(1),st=`stroke="${C.i}" stroke-width="2.5"`,tr=(f,a,b)=>Math.min(1,Math.max(0,(f-a)/(b-a))),sg=v=>String(v).replace('-','−'),
+ room=f=>rc(0,0,720,366,'#6a4630')+[...Array(7)].map((_,i)=>ln(`M0 ${i*44+20}H720`,'#5a3a26',3)).join('')+ci(60,76,40,'#8a6038',st)+ci(60,76,31,'#8fd0ee',st)+`<path d="M29 ${ff(82+2*Math.sin(f*9))}q8 -6 16 0t16 0t16 0t14 0A31 31 0 0 1 29 82z" fill="#3f8fc0"/>`+rc(0,290,720,76,'#4a2f1e')+rc(0,284,720,12,'#8a6038')+ln('M690 0V34',C.i,3)+`<path d="M678 34h24l6 26h-36z" fill="#ffd76a" ${st}/>`+ci(690,52,40,'#ffd76a','opacity=".2"'),
+ boy=(x,y,ok,f=0)=>rc(x-20,y+20,40,66,W,`rx="12" ${st}`)+[32,46,60].map(d=>rc(x-20,y+d,40,7,'#3f6fb0')).join('')+ci(x,y,20,'#d9a06a',st)+`<path d="M${x-21} ${y-3}Q${x-22} ${y-24} ${x} ${y-24}Q${x+22} ${y-24} ${x+21} ${y-3}z" fill="#c8323c" ${st}/><path d="M${x+20} ${y-6}l14 -3l-4 12z" fill="#c8323c" ${st}/>`+[[-10,-14],[2,-17],[11,-10]].map(([a,b])=>ci(x+a,y+b,2,W)).join('')+ci(x-7,y+3,2.4,C.i)+ci(x+7,y+3,2.4,C.i)+ln(ok?`M${x-8} ${y+10}q8 7 16 0`:`M${x-6} ${y+14}q6 -5 12 0`,C.i,2.5)+`<g transform="translate(${x-30} ${ff(y+6+1.5*Math.sin(f*22))})"><path d="M0 14Q-14 8 -10 -8Q-4 -18 6 -12Q12 -4 8 12L2 30z" fill="#3fa35a" ${st}/><path d="M-10 -8l-8 4l8 4z" fill="#f2a53c" ${st}/>${ci(-3,-8,2,C.i)}</g>`,
+ map_=(x,y,w,h)=>`<path d="M${x} ${y+6}q${w/4} -10 ${w/2} 0t${w/2} 0V${y+h}q-${w/4} 10 -${w/2} 0t-${w/2} 0z" fill="#f4e3b8" ${st}/>`,
+ ar=(g,a,b,X,Y,c,o=.6,n=40)=>`<path d="M${ff(X(a))} ${ff(Y(0))}L${[...Array(n+1)].map((_,i)=>{const t=a+(b-a)*i/n;return`${ff(X(t))} ${ff(Y(g(t)))}`}).join('L')}L${ff(X(b))} ${ff(Y(0))}z" fill="${c}" opacity="${o}"/>`,
+ cu=(g,a,b,X,Y,c,w=4,n=60)=>`<path d="M${[...Array(n+1)].map((_,i)=>{const t=a+(b-a)*i/n;return`${ff(X(t))} ${ff(Y(g(t)))}`}).join('L')}" fill="none" stroke="${c}" stroke-width="${w}"/>`;
+Quest({key:'integrals',rank:['Deck hand','Mile counter','Sail maker','Chest opener','Mirror reader','Sand clock keeper','Pirate queen\'s heir'],levels:[
+{n:'The voyage to the first island',btn:'Set sail',sec:3.4,v:{q:1},sl:{q:['Drop the anchor after T',0,6,.5,' h']},
+ story:'The log book of the ship contains only the speed: v(t) = 6t − t². It starts slowly, becomes fast and slow again. The first island is 18 sea miles away. After how many hours must Finn drop the anchor?',
+ calc(S){const T=S.q;S.F=3*T*T-T**3/3;S.T=3.2},keep:S=>({}),
+ draw(S,f){const ok=S.q===3,t=S.q*tr(f,.05,.9),X=x=>226+40*x,Y=y=>160-11*y,g=x=>6*x-x*x,D=3*t*t-t**3/3,sx=216+12*D;return room(f)+boy(130,204,ok&&f>.9,f)+map_(186,34,510,246)+ln(`M${X(0)} 50V160H${X(6.4)}`,C.i,2.5)+ar(g,0,t,X,Y,'#e0a02f')+cu(g,0,6,X,Y,C.b)+lw(X(.2),62,'speed v(t)',C.b)+lw(X(6)-4,178,'t',C.i)+lw(496,90,'area so far',C.i)+lw(496,116,ff(D)+' miles',C.g)+ln('M206 250H676','#5a9be0',10)+`<path d="M${216+12*18-20} 246q20 -26 40 0z" fill="#6fae5a" ${st}/>`+ln(`M${216+12*18} 234v-22`,'#6a4a2c',4)+`<path d="M${216+216} 212q-14 -6 -20 4q10 -4 20 -2q10 -2 20 4q-6 -12 -20 -6z" fill="#3f8f4a" ${st}/>`+`<path d="M${ff(sx-18)} 240h36l-8 12h-20z" fill="#8f4a1e" ${st}/><path d="M${ff(sx)} 238V212L${ff(sx+16)} 234z" fill="${W}" ${st}/>`+lw(400,274,'18 miles',C.i)+(f>.93?lw(400,344,ok?'exactly at the island':S.F<18?ff(S.F)+' miles: still at sea':ff(S.F)+' miles: sailed past it',W,'middle'):'')},
+ read:S=>[['F(T) = 3T² − T³/3',ff(S.F)],['speed at the end',ff(6*S.q-S.q*S.q)]],key:'',
+ guess:{q:'You know the speed at every moment. The distance is …',o:['the area under the speed curve','the height of the speed curve'],c:0,r:'In a tiny time dt the ship moves v · dt: a narrow strip.'},
+ go:'Exactly 18 miles.',ok:S=>S.q===3,hit:'∫₀³ (6t − t²) dt = 27 − 9 = 18.',miss:S=>S.F<18?'Sail longer.':'Too long.',
+ pic:S=>{const X=x=>40+56*x,Y=y=>206-5*y,F=t=>3*t*t-t**3/3;return ln('M20 206H392M40 220V12',C.m,1.5)+cu(F,0,6,X,Y,C.g,3.5)+ci(X(S.q),ff(Y(F(S.q))),7,C.g)+ln(`M40 ${Y(18)}H390`,C.s,2,dash)+lab(50,30,'F: miles so far',C.g)+lab(330,Y(18)-6,'18',C.s)+lab(220,170,'slope of F = speed',C.b)},alt:'Distance curve',sync:'q',
+ steps:[{p:'Find F with F′(t) = 6t − t²: F = 3t² − t³/3.'},
+ {p:'∫₀³ v dt = F(3) − F(0)',q:'= ?',o:['18','27','9'],c:0,r:'27 − 9.'},
+ {p:'Why is there no + C here?',q:'',o:['it cancels: F(b) − F(a)','C is always 0'],c:0,r:'(F(b) + C) − (F(a) + C).'}],
+ res:'∫ₐᵇ f dx = F(b) − F(a)',
+ ck:[()=>{const a=pick([2,3,4]),n=pick([1,2,3]);return{q:`∫ from 0 to ${a} of ${n+1}x${n===1?'':n===2?'²':'³'} dx = ?`,a:a**(n+1),u:'',h:`antiderivative x to the power ${n+1}`,s:`${a}^${n+1} = ${a**(n+1)}.`,t:[[(n+1)*a**n,'That is the height, not the area.']]}},
+ ()=>{const a=pick([2,4,6]),b=pick([1,3,5]),c=pick([1,2]),y=pick([7,10]);return{q:`f′(x) = ${a}x + ${b} and f(0) = ${y}. f(${c}) = ?`,a:a/2*c*c+b*c+y,u:'',h:`f = ${a/2}x² + ${b}x + C`,s:`${a/2*c*c} + ${b*c} + ${y}.`,t:[[a/2*c*c+b*c,'C = '+y+' is missing.']]}}]},
+{n:'The magic sail',btn:'Pull the sail',sec:3.2,v:{q:1},sl:{q:['New upper limit b',1,12,1,'']},
+ story:'The sail under y = 2x(x² + 1)² from x = 0 to x = 3 is too crooked to measure. Bo whispers: "Put t = x² + 1!" Then the sail becomes y = t², and the left limit becomes 1. Which right limit b does the new sail need so that the area stays the same?',
+ calc(S){S.A=(S.q**3-1)/3;S.T=3},keep:S=>({}),
+ draw(S,f){const ok=S.q===10,u=tr(f,.1,.8),X=x=>204+56*x,Y=y=>262-.265*y,g=x=>2*x*(x*x+1)**2,X2=t=>430+21*t,Y2=y=>262-1.55*y,b=1+(S.q-1)*u;return room(f)+boy(130,204,ok&&f>.9,f)+map_(186,40,200,240)+map_(404,40,300,240)+ar(g,0,3,X,Y,'#e0a02f',.75)+cu(g,0,3,X,Y,C.i,3)+ln(`M${X(0)} 262H${X(3.15)}`,C.i,2.5)+lw(X(0)+4,78,'2x(x² + 1)²',C.i)+lw(X(0)+4,102,'area 333',C.g)+lw(X(3)-4,278,'3',C.i,'middle')+ar(t=>t*t,1,b,X2,Y2,'#8fc4ff',.85)+cu(t=>t*t,0,11.3,X2,Y2,'#b9c3d6',2)+(u>0?cu(t=>t*t,1,b,X2,Y2,C.b,4):'')+ln(`M${X2(0)} 262H${X2(12.5)}`,C.i,2.5)+[1,5,10].map(t=>lw(X2(t),278,t,C.i,'middle')).join('')+lw(X2(.4),78,'t²',C.b)+lw(X2(.4),102,'area '+ff((b**3-1)/3),C.g)+(f>.88?lw(400,344,ok?'t = 3² + 1 = 10: both sails are equally large':S.q===3?'3 is the limit for x, not for t!':'the areas are different',W,'middle'):'')},
+ read:S=>[['old area','333'],['new area (b³ − 1)/3',ff(S.A)]],key:'',
+ guess:{q:'t = x² + 1. What is dt?',o:['2x dx','dx'],c:0,r:'That is why the factor 2x in front is so useful.'},
+ go:'The same area.',ok:S=>S.q===10,hit:'x = 3 gives t = 10. (1000 − 1)/3 = 333.',miss:S=>S.q<10?'The new sail is too small.':'The new sail is too large.',
+ pic:S=>{const X=x=>40+100*x,T=t=>40+27*t;return ln('M20 70H380',C.b,3)+ln('M20 170H392',C.g,3)+[0,1,2,3].map(x=>ln(`M${X(x)} 62V78M${X(x)} 78L${ff(T(x*x+1))} 162`,C.m,1.5)+mid(X(x),52,'x = '+x,C.b)+ci(ff(T(x*x+1)),170,5,C.g)+mid(ff(T(x*x+1)),196,x*x+1,C.g)).join('')+ci(ff(T(S.q)),170,9,'none',`stroke="${S.q===10?C.s:C.i}" stroke-width="3"`)+lab(20,222,'t = x² + 1 carries every limit along',C.s)},alt:'Limits mapped by the substitution',sync:'q',
+ steps:[{p:'Part with its derivative beside it: x² + 1 and 2x.'},
+ {p:'∫ 2x (x² + 1)² dx',q:'= ?',o:['(x² + 1)³/3 + C','(x² + 1)³ + C','x²(x² + 1)² + C'],c:0,r:'∫ t² dt.'},
+ {p:'∫ 2x/(x² + 1) dx',q:'= ?',o:['ln(x² + 1) + C','1/(x² + 1)² + C'],c:0,r:'g′/g gives the logarithm.'}],
+ res:'new variable: new limits',
+ ck:[()=>{const n=pick([1,2,3]),b=pick([1,2]),v=((b*b+1)**(n+1)-1)/(n+1);return{q:`∫ from 0 to ${b} of 2x(x² + 1)${n===1?'':n===2?'²':'³'} dx = ?`,a:+v.toFixed(3),tol:.02,u:'',h:`t from 1 to ${b*b+1}`,s:`(${b*b+1}^${n+1} − 1) ÷ ${n+1} = ${+v.toFixed(2)}.`,t:[[(b**(n+1))/(n+1),'The limits must change, too.']]}},
+ ()=>{const c=pick([2,3,4,5]),_=0;return{q:`∫ from 0 to 1 of e^(${c}x) · ${c} dx = e^k − 1. k = ?`,a:c,u:'',h:'t = '+c+'x',s:`t from 0 to ${c}.`,t:[[1,'The limit changes.']]}}]},
+{n:'The two chests',btn:'Fill the chests',sec:3.2,v:{q:1},sl:{q:['Right wall at x = b',1,5,.5,'']},
+ story:'The golden wall map shows the curve y = ln x. Under it lies the gold, beside it (on the left) the silver. Together they fill the rectangle up to the wall at x = b. The Queen allows exactly <b>3 parts of silver</b>. Where does the wall stand, and how much gold is there then? Hint: read from the left, the curve is x = e^y.',
+ calc(S){const b=S.q;S.R=b*Math.log(b);S.s=b-1;S.g=S.R-S.s;S.T=3},keep:S=>({}),
+ draw(S,f){const ok=S.q===4,X=x=>236+78*x,Y=y=>258-106*y,b=S.q,h=Math.log(b),u=tr(f,.1,.5),v=tr(f,.5,.85);return room(f)+boy(130,204,ok&&f>.9,f)+map_(196,36,500,248)+ln(`M${X(0)} 54V258H${X(5.3)}`,C.i,2.5)+`<path d="M${X(0)} ${Y(0)}L${[...Array(31)].map((_,i)=>{const y=h*u*i/30;return`${ff(X(Math.exp(y)))} ${ff(Y(y))}`}).join('L')}L${X(0)} ${ff(Y(h*u))}z" fill="#b9c6da" opacity=".95"/>`+(v>0?ar(Math.log,1,1+(b-1)*v,X,Y,'#f2b53c',.95):'')+cu(Math.log,1,5.2,X,Y,C.i,3.5)+ln(`M${X(b)} ${Y(0)}V${ff(Y(h))}H${X(0)}`,C.m,2.5,dash)+(u>.5&&h>.3?lw(X(.35),ff(Y(h/2)+5),'silver b − 1',C.i):'')+(v>.6&&b>2?lw(ff(X((1+b)/2+.35)),Y(.3),'gold',C.i,'middle'):'')+lw(X(b),276,'b = '+b,C.i,'middle')+lw(X(4.9),Y(1.75),'ln x',C.b)+(f>.88?lw(400,344,ok?'silver 3, gold 4 · ln 4 − 3 = 2.55':'silver '+(b-1)+' instead of 3',W,'middle'):'')},
+ read:S=>[['rectangle b · ln b',S.R.toFixed(2)],['silver b − 1',ff(S.s)],['gold',S.g.toFixed(2)]],key:'',
+ guess:{q:'∫ ln x dx: what do you choose for by parts?',o:['u = ln x, v′ = 1','u = 1, v′ = ln x'],c:0,r:'The logarithm becomes simple when you differentiate it.'},
+ go:'Exactly 3 parts of silver.',ok:S=>S.q===4,hit:'Silver: ∫ e^y dy from 0 to ln b = b − 1. Gold: the rest of the rectangle.',miss:S=>S.q<4?'Move the wall to the right.':'Move the wall to the left.',
+ pic:S=>{const X=x=>40+62*x,Y=y=>206-100*y,b=S.q,h=Math.log(b);return ln('M20 206H392M40 220V14',C.m,1.5)+rc(40,ff(Y(h)),ff(62*b),ff(100*h),'#b9c6da')+(b>1?ar(Math.log,1,b,X,Y,'#f2b53c',1):'')+cu(Math.log,1,5.4,X,Y,C.i,3)+lab(60,24,'rectangle b · ln b = '+S.R.toFixed(2))+lab(250,140,'silver b − 1 = '+(b-1),C.b)+lab(250,164,'gold = '+S.g.toFixed(2),C.g)},alt:'Rectangle divided by the curve ln x',sync:'q',
+ steps:[{p:'Rectangle: u · v = ln b · b. Silver: ∫ v du = ∫ x · (1/x) dx = b − 1.'},
+ {p:'∫ ln x dx',q:'= ?',o:['x ln x − x + C','1/x + C','(ln x)²/2 + C'],c:0,r:'Rectangle minus silver.'},
+ {p:'∫ x eˣ dx: u = ?',q:'',o:['x','eˣ'],c:0,r:'ILATE: algebraic before exponential. Result (x − 1)eˣ.'}],
+ res:'∫ u v′ = uv − ∫ u′ v',
+ ck:[()=>{const b=pick([1,2,3]);return{q:`∫ x eˣ dx = (x − 1)eˣ + C. The integral from 0 to ${b} is k · e^${b} + 1. k = ?`,a:b-1,u:'',h:'Put in both limits.',s:`(${b} − 1)e^${b} − (−1).`,t:[[b,'x − 1, not x.']]}},
+ ()=>{const [q,a,h]=pick([['∫₀^π x sin x dx = k·π. k = ?',1,'−x cos x + sin x'],['∫₀^π x² · cos x dx = k·π. k = ?',-2,'x² sin x + 2x cos x − 2 sin x'],['∫₁^e ln x dx = ?',1,'x ln x − x'],['∫₀¹ x eˣ dx = ?',1,'(x − 1)eˣ']]);return{q,a,u:'',h,s:`${sg(a)}.`,t:[]}}]},
+{n:'The mirror map',btn:'Turn the map over',sec:3.2,v:{q:2},sl:{q:['Right limit b',2,10,1,'']},
+ story:'A horrible formula decides about the next door: √x / (√x + √(10 − x)), integrated from 10 − b to b. Nobody finds an antiderivative. But if you lay the map upside down on itself, both halves fill a rectangle of height 1. The lock wants the area 3. Which b?',
+ calc(S){S.a=10-S.q;S.I=(S.q-S.a)/2;S.T=3},keep:S=>({}),
+ draw(S,f){const ok=S.q===8,X=x=>226+42*x,Y=y=>236-150*y,g=x=>Math.sqrt(x)/(Math.sqrt(x)+Math.sqrt(10-x)),lo=Math.min(S.a,S.q),hi=Math.max(S.a,S.q),u=tr(f,.25,.8),P=[...Array(41)].map((_,i)=>{const x=lo+(hi-lo)*i/40,x1=x+(10-x-x)*u,y=g(x)*(1-u)+(1-g(x))*u;return`${ff(X(x1))} ${ff(Y(y))}`}).join('L'),e0=`${ff(X(hi+(lo-hi)*u))} ${ff(Y(u))}`,e1=`${ff(X(lo+(hi-lo)*u))} ${ff(Y(u))}`;return room(f)+boy(130,204,ok&&f>.9,f)+map_(196,36,500,248)+ln(`M${X(0)} 60V236H${X(10.4)}`,C.i,2.5)+rc(ff(X(lo)),Y(1),ff(42*(hi-lo)),150,'none',`stroke="${C.i}" stroke-width="2" stroke-dasharray="6 5"`)+ar(g,lo,hi,X,Y,'#8fc4ff',.9)+(f>.2?`<path d="M${P}L${e0}L${e1}z" fill="#ff9a7a" opacity=".7"/>`:'')+cu(g,0,10,X,Y,C.b,3.5)+lw(ff(X(lo)),256,10-S.q,C.i,'middle')+lw(ff(X(hi)),256,S.q,C.i,'middle')+lw(X(.2),80,'height 1',C.m)+(f>.88?lw(400,344,S.q<5?'the limits are the wrong way round: negative':ok?'rectangle 6 · 1, half of it is 3':'rectangle '+(S.q-S.a)+' · 1, half of it is '+S.I,W,'middle'):'')},
+ read:S=>[['limits',`${10-S.q} … ${S.q}`],['2I = b − a',sg(2*S.I)],['I',sg(S.I)]],key:'',
+ guess:{q:'∫ₐᵇ f(x) dx = ∫ₐᵇ f(a + b − x) dx. Why?',o:['the same area, walked backwards','only for even functions'],c:0,r:'It is only turned round.'},
+ go:'Area 3.',ok:S=>S.q===8,hit:'2I = 8 − 2 = 6.',miss:S=>S.I<3?'Too small.':'Too large.',
+ pic:S=>{const X=x=>40+34*x,Y=y=>196-140*y,g=x=>Math.sqrt(x)/(Math.sqrt(x)+Math.sqrt(10-x)),lo=Math.min(S.a,S.q),hi=Math.max(S.a,S.q);return ln('M20 196H392M40 212V20',C.m,1.5)+rc(ff(X(lo)),Y(1),ff(34*(hi-lo)),140,'#ff9a7a','opacity=".45"')+ar(g,lo,hi,X,Y,'#8fc4ff',1)+cu(g,0,10,X,Y,C.b,3)+cu(x=>1-g(x),0,10,X,Y,C.g,2)+lab(60,34,'f(x) + f(10 − x) = 1',C.i)},alt:'Curve and its mirror image',sync:'q',
+ steps:[{p:'Replace x by 10 − x: √(10 − x)/(√(10 − x) + √x).'},
+ {p:'Add both:',q:'f(x) + f(10 − x) = ?',o:['1','√10','0'],c:0,r:'Same denominator.'},
+ {p:'∫ from −3 to 3 of (x³ + 2) dx',q:'= ?',o:['12','0','27'],c:0,r:'x³ is odd: 0. And 2 · 6.'}],
+ res:'2I = ∫ (f(x) + f(a + b − x)) dx',
+ ck:[()=>{const a=pick([1,2,3]),b=a+pick([2,4,6]);return{q:`∫ from ${a} to ${b} of √x / (√x + √(${a+b} − x)) dx = ?`,a:(b-a)/2,u:'',h:'f(x) + f(a + b − x) = 1',s:`(${b} − ${a})/2 = ${(b-a)/2}.`,t:[[b-a,'Half of it.']]}},
+ ()=>{const a=pick([1,2,3]),c=pick([2,4,5]),k=pick([0,1]);return k?{q:`∫ from −${a} to ${a} of (x⁵ + x·cos x + ${c}) dx = ?`,a:2*a*c,u:'',h:'Odd parts give 0.',s:`${c} · ${2*a} = ${2*a*c}.`,t:[[0,'The '+c+' is even.']]}:{q:`∫ from 0 to ${a+c} of |x − ${a}| dx = ?`,a:(a*a+c*c)/2,u:'',h:'two triangles',s:`${a*a}/2 + ${c*c}/2 = ${(a*a+c*c)/2}.`,t:[[((a+c)**2)/2-a*(a+c),'Cut at x = '+a+'.']]}}]},
+{n:'The sand clock',btn:'Turn the sand clock',sec:3.4,v:{q:0},sl:{q:['Stop at x = t',0,6,.5,'']},
+ story:'A magic sand clock: between the moments x sand flows in with the speed (x − 2)(x − 5). Where this is negative, sand flows out again. The secret flap opens only if the sand stands at its <b>highest point</b> between 0 and 5. When must Finn stop it?',
+ calc(S){const t=S.q;S.F=t**3/3-3.5*t*t+10*t;S.r=(t-2)*(t-5);S.T=3.2},keep:S=>({}),
+ draw(S,f){const ok=S.q===2,t=S.q*tr(f,.05,.88),g=x=>(x-2)*(x-5),F=x=>x**3/3-3.5*x*x+10*x,X=x=>214+44*x,Y=y=>150-9*y,h=F(t)*12;return room(f)+boy(130,204,ok&&f>.9,f)+map_(190,36,320,246)+ln(`M${X(0)} 54V262M${X(0)} 150H${X(6.5)}`,C.i,2.5)+(t>0?ar(g,0,Math.min(t,2),X,Y,'#e0a02f',.8)+(t>2?ar(g,2,Math.min(t,5),X,Y,'#d2452c',.6):'')+(t>5?ar(g,5,t,X,Y,'#e0a02f',.8):''):'')+cu(g,0,6.3,X,Y,C.b)+[2,5].map(a=>lw(X(a)-4,170,a,C.i,'middle')).join('')+lw(X(1.6),76,'flows in: f(x)',C.b)+rc(560,62,100,216,'none',`rx="16" stroke="#8a6038" stroke-width="9"`)+rc(566,68,88,204,'#dff0fa','rx="10"')+rc(566,ff(272-h),88,ff(h),'#e0b060','rx="6"')+(g(t)>0&&f<.88?ln('M610 72V'+ff(268-h),'#e0b060',5,'6 5'):'')+(g(t)<0&&f<.88?ln('M654 262h26v20','#e0b060',5,'6 5'):'')+ln(`M560 ${272-12*26/3}H660`,C.g,2.5,dash)+lw(610,ff(264-h-4),ff(F(t)),C.i,'middle')+(f>.92?lw(400,344,ok?'the flap opens: from here on the sand flows out':S.r>0&&S.q<2?'sand is still flowing in':S.q<=5?'sand has already flowed out again':'not the highest point between 0 and 5',W,'middle'):'')},
+ read:S=>[['F(t) = ∫₀ᵗ f dx',S.F.toFixed(2)],['F′(t) = f(t)',sg(+S.r.toFixed(2))]],key:'',
+ guess:{q:'F(t) = ∫₀ᵗ f(x) dx. What is F′(t)?',o:['f(t)','f′(t)','F(t) − F(0)'],c:0,r:'The sand level grows just as fast as sand flows in at this moment.'},
+ go:'Stop at the highest level.',ok:S=>S.q===2,hit:'F′ = f changes from + to − at 2.',miss:S=>S.q<2?'f is still positive.':'f has already been negative.',
+ pic:S=>{const X=x=>40+56*x,Y=y=>200-18*y,F=x=>x**3/3-3.5*x*x+10*x;return ln('M20 200H392M40 216V12',C.m,1.5)+cu(F,0,6.2,X,Y,C.g,3.5)+ci(X(S.q),ff(Y(S.F)),8,C.i)+mid(X(2),Y(8.667)-12,'f: + → −',C.s)+mid(X(5),Y(4.17)+24,'f: − → +',C.s)+lab(300,30,'level F(t)',C.g)},alt:'Level of the sand',sync:'q',
+ steps:[{p:'F′(t) = f(t): no antiderivative needed.'},
+ {p:'d/dx ∫ from 0 to x² of cos t dt',q:'= ?',o:['cos(x²) · 2x','cos(x²)','−sin(x²)'],c:0,r:'Upper limit put in, times its derivative.'},
+ {p:'(1/n) Σ f(r/n) for n → ∞',q:'= ?',o:['∫₀¹ f(x) dx','f(1)'],c:0,r:'1/n is the width of the strips.'}],
+ res:'(∫₀ˣ f(t) dt)′ = f(x)',
+ ck:[()=>{const a=pick([2,3]),x=pick([1,2]),n=pick([2,3]);return{q:`G(x) = ∫ from 0 to x${n===2?'²':'³'} of (${a}t + 1) dt. G′(${x}) = ?`,a:(a*x**n+1)*n*x**(n-1),u:'',h:'f(upper limit) · derivative of the upper limit',s:`${a*x**n+1} · ${n*x**(n-1)}.`,t:[[a*x**n+1,'The derivative of the upper limit is missing.']]}},
+ ()=>{const p=pick([1,2,3,4]);return{q:`Limit for n → ∞ of (1${['','²','³','⁴'][p-1]} + 2${['','²','³','⁴'][p-1]} + … + n${['','²','³','⁴'][p-1]})/n${['²','³','⁴','⁵'][p-1]}? (decimal)`,a:+(1/(p+1)).toFixed(3),tol:.006,u:'',h:`∫₀¹ x^${p} dx`,s:`1/${p+1}.`,t:[]}}]},
+{n:'The treasure chamber',boss:1,btn:'Turn the key',sec:4.6,wait:'The iron door of Queen Marisol has three locks.',won:'Click, clack, clonk …',freed:'Behind the door lies no gold, but all the maps of the Queen, and a letter: "Who can add up endless many small pieces needs no treasure."',
+ make(S){const b=pick([1,2,3]),c=pick([2,3]),a=pick([2,4,6]),k=pick([3,5]),m=pick([1,2]);S.q=c;
+  return{text:`Lock 1 is a sail, lock 2 a mirror, lock 3 a sand clock.`,hits:[
+  {q:`<b>Hit 1.</b> ∫ from 0 to ${b} of 2x(x² + ${c}) dx = ?`,a:((b*b+c)**2-c*c)/2,u:'',h:`t from ${c} to ${b*b+c}`,s:`(${(b*b+c)**2} − ${c*c})/2 = ${((b*b+c)**2-c*c)/2}.`,t:[[((b*b+c)**2)/2,'The lower limit changes, too.']]},
+  {q:`<b>Hit 2.</b> ∫ from −${a} to ${a} of (x³·cos x + ${k}) dx = ?`,a:2*a*k,u:'',h:'Which part is odd?',s:`0 + ${k} · ${2*a}.`,t:[[0,'The constant is even.'],[a*k,'Both sides count.']]},
+  {q:`<b>Hit 3.</b> F(x) = ∫ from 0 to x of (t − ${m})(t − ${m+3}) dt. At which x has F a local minimum?`,a:m+3,u:'',h:'F′ = f changes from − to +',s:`x = ${m+3}.`,t:[[m,'There it is a maximum.']]}]}},
+ calc(S){S.T=4},
+ draw(S,f,{boss}){const win=boss.hp<=0,k=3-boss.hp,o=win?tr(f,0,.5):0;return room(f)+rc(290,46,250,240,'#241812',st)+(win?ci(415,190,120,'#ffe9a0','opacity=".35"')+[...Array(7)].map((_,i)=>rc(316+i*29,150+(i%2)*26,20,90-(i%2)*26,'#f4e3b8',`rx="9" ${st}`)+ci(326+i*29,150+(i%2)*26,9,'#d9b878',st)).join('')+rc(300,240,230,46,'#8a6038',st):'')+`<g transform="translate(${ff(-150*o)} 0)">${rc(290,46,125,240,'#7a8499',st)}${[70,262].map(y=>[304,352,400].map(x=>ci(x,y,5,'#4a5468')).join('')).join('')}</g><g transform="translate(${ff(150*o)} 0)">${rc(415,46,125,240,'#7a8499',st)}${[70,262].map(y=>[430,478,526].map(x=>ci(x,y,5,'#4a5468')).join('')).join('')}</g>`+(win?'':[110,164,218].map((y,i)=>ci(415,y,20,i<k?'#8fd9a0':'#d2452c',st)+`<path d="M415 ${y-8}a5 5 0 0 1 3 9l2 9h-10l2 -9a5 5 0 0 1 3 -9z" fill="${C.i}"/>`).join(''))+boy(130,204,win&&f>.3,f)+hp(302,14,boss)},
+ read:(S,f,b)=>[['locks',b.hp>0?b.hp+' closed':'open']]}
+],
+ idea:'An integral adds up endless many tiny pieces. Going the way back from the slope gives the same number as adding up the strips: that is the great surprise of this chapter. And before you calculate, look: does a derivative stand beside its function? Is the picture symmetric? Often the answer is already there.',
+ teach:{q:'In a car or on a bus write down the speed every minute for ten minutes. How can you find the distance from these numbers, without looking at the kilometre counter? Explain why more frequent reading makes it better.',a:'Each reading times one minute (1/60 hour) is a short piece of the way. Add all pieces: that is the distance. Between two readings the speed changes a little, so there is a small mistake. With a reading every second the strips become narrower and the mistake smaller. In the limit it is the integral of the speed. Ships, aeroplanes and space probes really find their way like this.'},
+ reward:{t:'Out of the Earth\'s grip',p:'How much energy does it take to fly away from the Earth for ever? The way is endless, so one could think: endless much energy. But gravity becomes weaker with 1/r², and the integral from R to infinity is finite: GMm/R. So there is a speed that is enough for ever: 11.2 km/s. Voyager 1, launched in 1977, even got enough to leave the Sun. It is now more than 24 billion kilometres away and still sends data, although it will never come back.'}});
+
+}
+</script></body></html>

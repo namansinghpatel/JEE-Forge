@@ -1,0 +1,118 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8">
+<title>The cartoon studio</title>
+<meta name="claude:search" content="Row times column, powers, order of factors, inverse, no way back">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<link rel="stylesheet" href="quest.css"></head><body>
+<header class="w"><h1>The cartoon studio</h1><p>Tomorrow is the premiere, and the computer of the studio has forgotten everything. Only a box with matrices is left. Help Mila to bring her paper fox back to life: push him, turn him, mirror him, and above all: undo what went wrong.</p><div id="xp"></div></header>
+<nav class="w" id="map" aria-label="Stages"></nav>
+<main class="w"><section id="sim" aria-label="Simulator"><svg id="riv" viewBox="0 0 720 366" role="img" aria-label="Moving picture of this stage"></svg>
+<div id="ctl"><div id="read"></div><div id="sl"></div><div><button class="go" id="run">Launch</button></div><div id="say" role="status"></div><div id="key"></div></div></section>
+<section id="les"></section></main>
+<div class="w foot"><button id="free">Revision mode: open all stages</button><a href="../index.html">All games and flash sheets</a></div>
+<script src="quest.js"></script>
+<script>
+{
+const C={b:'#1d5fb8',s:'#0c7d74',g:'#b3202a',i:'#1c2454',m:'#59608a'},
+ mid=(x,y,s,c=C.i)=>txt(x,y,s,`text-anchor="middle" style="fill:${c}"`),
+ lab=(x,y,s,c=C.i,a='start')=>txt(x,y,s,`text-anchor="${a}" style="fill:${c}"`),
+ rc=(x,y,w,h,c,o='')=>`<rect x="${x}" y="${y}" width="${Math.max(0,w)}" height="${Math.max(0,h)}" fill="${c}" ${o}/>`,
+ ci=(x,y,r,c,o='')=>`<circle cx="${x}" cy="${y}" r="${r}" fill="${c}" ${o}/>`,
+ ln=(d,c=C.i,w=2.5,o='')=>`<path d="${d}" fill="none" stroke="${c}" stroke-width="${w}" stroke-linecap="round" stroke-linejoin="round" ${o}/>`,
+ dash='stroke-dasharray="7 7"',hp=(x,y,b)=>[0,1,2].map(i=>rc(x+i*39,y,33,14,i<b.hp?'#d2452c':'#fff',`rx="7" stroke="#1c2454" stroke-width="2"`)).join('');
+const W='#fff',Y_='#ffe08a',lw=(x,y,s,c=C.i,a='start')=>txt(x,y,s,`text-anchor="${a}" style="fill:${c}"`),ff=x=>x.toFixed(1),st=`stroke="${C.i}" stroke-width="2.5"`,tr=(f,a,b)=>Math.min(1,Math.max(0,(f-a)/(b-a))),sg=v=>String(v).replace('-','−'),
+ room=()=>rc(0,0,720,366,'#3d2f4f')+`<path d="M0 0H720V16Q690 34 660 16T600 16T540 16T480 16T420 16T360 16T300 16T240 16T180 16T120 16T60 16T0 16z" fill="#a5303c"/>`+rc(0,290,720,76,'#6b4a35')+rc(0,284,720,12,'#8f6547')+rc(18,214,44,72,'#55617a',st)+ci(40,198,20,'#8a93a5',st)+ci(40,198,8,'#3a3f5c'),
+ girl=(x,y,ok)=>rc(x-20,y+20,40,66,'#e0a02f',`rx="12" ${st}`)+rc(x-12,y+34,24,26,'#fff',`rx="4" ${st}`)+ci(x-20,y+2,13,'#7a3f1e',st)+ci(x+20,y+2,13,'#7a3f1e',st)+ci(x,y,20,'#f0c9a0',st)+`<path d="M${x-20} ${y-2}Q${x-18} ${y-24} ${x} ${y-23}Q${x+18} ${y-24} ${x+20} ${y-2}Q${x} ${y-16} ${x-20} ${y-2}z" fill="#7a3f1e"/>`+ci(x-7,y+1,2.4,C.i)+ci(x+7,y+1,2.4,C.i)+ln(ok?`M${x-8} ${y+9}q8 7 16 0`:`M${x-6} ${y+12}q6 -5 12 0`,C.i,2.5),
+ mu=(A,B)=>[[A[0][0]*B[0][0]+A[0][1]*B[1][0],A[0][0]*B[0][1]+A[0][1]*B[1][1]],[A[1][0]*B[0][0]+A[1][1]*B[1][0],A[1][0]*B[0][1]+A[1][1]*B[1][1]]],
+ I2=[[1,0],[0,1]],mix=(A,B,u)=>A.map((r,i)=>r.map((v,j)=>v+(B[i][j]-v)*u)),rot=a=>[[Math.cos(a),-Math.sin(a)],[Math.sin(a),Math.cos(a)]],
+ fox=(cx,cy,k,M,op=1,gh=0)=>{const T=([x,y])=>`${ff(cx+k*(M[0][0]*x+M[0][1]*y))} ${ff(cy-k*(M[1][0]*x+M[1][1]*y))}`,P=(a,c,s=2.5)=>`<path d="M${a.map(T).join('L')}z" fill="${gh?'none':c}" stroke="${gh?'#9aa5c4':C.i}" stroke-width="${s}" ${gh?'stroke-dasharray="6 5"':''}/>`;
+  return`<g opacity="${op}">`+P([[.3,-.7],[.95,-1],[1.25,-.35],[1,0],[.85,-.5],[.4,-.45]],'#e8792b')+P([[-.45,-1],[.45,-1],[.35,0],[-.35,0]],'#e8792b')+P([[-.2,-1],[.2,-1],[.15,-.3],[-.15,-.3]],'#fff3df',1.5)+P([[-.75,1.3],[-.35,.8],[.35,.8],[.75,1.3],[.7,.35],[0,-.25],[-.7,.35]],'#f08a35')+P([[-.7,.35],[-.3,.4],[0,-.25]],'#fff3df',1.5)+P([[.7,.35],[.3,.4],[0,-.25]],'#fff3df',1.5)+P([[-.38,.52],[-.24,.62],[-.16,.48],[-.28,.4]],'#1c2454',1)+P([[.38,.52],[.24,.62],[.16,.48],[.28,.4]],'#1c2454',1)+P([[-.1,-.1],[.1,-.1],[0,-.25]],'#1c2454',1)+'</g>'},
+ mt=(x,y,A,c=C.i,w=44)=>`<path d="M${x+7} ${y}H${x}V${y+60}H${x+7}M${x+2*w-7} ${y}H${x+2*w}V${y+60}H${x+2*w-7}" fill="none" stroke="${c}" stroke-width="2.5"/>`+A.map((r,i)=>r.map((v,j)=>lw(x+w*(j+.5),y+24+28*i,sg(v),c,'middle')).join('')).join(''),
+ scr=(x,y,w,h)=>rc(x,y,w,h,'#fffdf5',`rx="8" stroke="#20182c" stroke-width="7"`);
+Quest({key:'matrices',rank:['Pencil sharpener','Colour mixer','Wind maker','Mirror keeper','Time turner','Paper folder','Director'],levels:[
+{n:'The colour jars',btn:'Mix the colours',sec:2.8,v:{q:1},sl:{q:['Number of foxes',0,8,1,'']},
+ story:'One fox needs 2 jars of orange and 1 jar of blue. One owl needs 1 orange and 3 blue. Four owls are ordered. The store has exactly 14 jars of orange, and all of them should be used. How many foxes can you paint?',
+ calc(S){S.o=2*S.q+4;S.b=S.q+12;S.T=2.6},keep:S=>({}),
+ draw(S,f){const ok=S.q===5,jar=(x,y,c)=>rc(x-8,y-20,16,20,c,`rx="3" ${st}`)+rc(x-9,y-25,18,6,'#d8dbe4',st),n=tr(f,.1,.5),m=tr(f,.5,.9);return room()+girl(112,204,ok&&f>.9)+scr(180,40,520,110)+mt(200,64,[[2,1],[1,3]],C.b)+`<path d="M307 64H300V124H307M337 64H344V124H337" fill="none" stroke="${C.g}" stroke-width="2.5"/>`+lw(322,88,S.q,C.g,'middle')+lw(322,116,4,C.g,'middle')+lw(366,102,'=')+`<path d="M391 64H384V124H391M653 64H660V124H653" fill="none" stroke="${C.i}" stroke-width="2.5"/>`+lw(396,88,`2 · ${S.q} + 1 · 4 = ${f>.5?S.o:'?'}`,'#c4601a')+lw(396,116,`1 · ${S.q} + 3 · 4 = ${f>.9?S.b:'?'}`,C.b)+rc(180,216,520,6,'#8f6547')+[...Array(20)].map((_,i)=>i<Math.round(S.o*n)?jar(196+i*26,216,i<14?'#f08a35':'#d2452c'):i<14?rc(188+i*26,196,16,20,'none','rx="3" stroke="#a594b8" stroke-width="1.5" stroke-dasharray="3 3"'):'').join('')+[...Array(20)].map((_,i)=>i<Math.round(S.b*m)?jar(196+i*26,282,'#5a9be0'):'').join('')+(f>.9?lw(400,344,ok?'14 orange and 17 blue jars':S.o<14?(14-S.o)+' jars of orange are left over':(S.o-14)+' jars of orange are missing',W,'middle'):'')},
+ read:S=>[['foxes, owls',S.q+', 4'],['orange',S.o],['blue',S.b]],key:'',
+ guess:{q:'One number of the product is always …',o:['one row times one row','one row times one column'],c:1,r:'Row: needs of one colour. Column: how many of each animal.'},
+ go:'Use exactly 14 orange jars.',ok:S=>S.q===5,hit:'(2 1) times (5, 4): 10 + 4 = 14.',miss:S=>S.o<14?'Jars are left over.':'Not enough orange.',
+ pic:S=>mt(40,70,[[2,1],[1,3]],C.b)+rc(44,74,80,26,C.g,'opacity=".2"')+`<path d="M153 70H146V130H153M183 70H190V130H183" fill="none" stroke="${C.g}" stroke-width="2.5"/>`+mid(168,94,S.q,C.g)+mid(168,122,4,C.g)+mid(212,106,'=')+`<path d="M239 70H232V130H239M279 70H286V130H279" fill="none" stroke="${C.i}" stroke-width="2.5"/>`+mid(259,94,S.o)+mid(259,122,S.b)+lab(40,166,'row 1 · column = 2 · '+S.q+' + 1 · 4',C.g)+lab(40,196,'(2 × 2)(2 × 1) = 2 × 1',C.s),alt:'Matrix times column',sync:'q',
+ steps:[{p:'Row of orange: (2, 1). Column of animals: (foxes, 4).'},
+ {p:'Blue jars for 5 foxes and 4 owls:',q:'?',o:['17','19','23'],c:0,r:'1 · 5 + 3 · 4.'},
+ {p:'A is 2 × 3 and B is 3 × 4. Order of AB?',q:'',o:['2 × 4','3 × 3','4 × 2'],c:0,r:'Inner numbers agree, outer numbers remain.'}],
+ res:'row i · column j = number in place (i, j)',
+ ck:[()=>{const r=()=>pick([0,1,2,3,-1]),A=[[r()+1,2],[3,r()]],B=[[r(),1],[2,r()+2]],i=pick([0,1]),j=pick([0,1]),P=mu(A,B)[i][j],Q=mu(B,A)[i][j];return{q:`A = (${A.map(x=>x.map(sg).join(' ')).join(' ; ')}), B = (${B.map(x=>x.map(sg).join(' ')).join(' ; ')}), rows divided by ";". Which number stands in row ${i+1}, column ${j+1} of AB?`,a:P,u:'',h:`row ${i+1} of A, column ${j+1} of B`,s:`${sg(A[i][0])} · ${sg(B[0][j])} + ${sg(A[i][1])} · ${sg(B[1][j])} = ${sg(P)}.`,t:Q!==P?[[Q,'That is BA.']]:[]}},
+ ()=>{const [n,a]=pick([[2,8],[3,64]]);return{q:`How many symmetric ${n} × ${n} matrices have only the numbers 0 and 1?`,a,u:'',h:`free places: diagonal and one half`,s:`2 to the power ${n*(n+1)/2} = ${a}.`,t:[[2**(n*n),'Mirror places must be equal.']]}}]},
+{n:'The wind',btn:'Run the film',sec:3.2,v:{q:2},sl:{q:['Number of pictures n',1,10,1,'']},
+ story:'In every picture the wind pushes the fox a little: matrix (1  0.25 ; 0  1). In the last picture the fox must lean just like the grass: 1.5 to the side for 1 up. After how many pictures?',
+ calc(S){S.k=.25*S.q;S.T=3},keep:S=>({}),
+ draw(S,f){const ok=S.q===6,k=Math.min(S.q,Math.floor(tr(f,.05,.88)*(S.q+.999)))*.25;return room()+girl(112,204,ok&&f>.9)+scr(180,40,370,236)+ln('M190 226H540',C.m,2)+[0,1,2,3,4,5,6,7].map(i=>ln(`M${206+i*44} 226L${206+i*44+33} 204`,'#4f9a3f',3)).join('')+fox(ff(256+62*k)*1,164,62,[[1,k],[0,1]])+ln(`M256 226L349 164`,C.s,2.5,dash)+ln(`M256 226L${ff(256+62*k)} 164`,C.g,3.5)+ci(ff(256+62*k),164,6,C.g,st)+mt(576,60,[[1,k],[0,1]],W,56)+lw(632,146,'after '+Math.round(k*4)+' pictures',Y_,'middle')+[0,1,2].map(i=>ln(`M${560+((f*400+i*50)%130)} ${180+i*26}h34q12 -10 4 -16`,'#bfe3ff',2.5)).join('')+(f>.9?lw(400,344,ok?'6 · 0.25 = 1.5: just like the grass':k<1.5?'not yet pushed far enough':'the fox lies flatter than the grass',W,'middle'):'')},
+ read:S=>[['pictures n',S.q],['top right number','n · 0.25 = '+S.k]],key:'',
+ guess:{q:'(1 a ; 0 1) times itself: what becomes of a?',o:['a²','2a'],c:1,r:'1 · a + a · 1 = 2a. The pushes add up.'},
+ go:'Push of exactly 1.5.',ok:S=>S.q===6,hit:'Pushing n times: n · a.',miss:S=>S.q<6?'Too little wind.':'Too much wind.',
+ pic:S=>{const k=S.k,x=90,y=190,q=64;return ln('M20 190H390')+[...Array(S.q+1)].map((_,i)=>`<path d="M${x} ${y}L${ff(x+.25*i*q)} ${y-q}H${ff(x+.25*i*q+q)}L${x+q} ${y}z" fill="${i===S.q?'#ffd27a':'none'}" stroke="${i===S.q?C.i:'#b9c3d6'}" stroke-width="${i===S.q?3:1.2}"/>`).join('')+arrow(x,112,x+k*q,112,C.g,3.5)+mid(x+k*q/2,98,k,C.g)+lab(30,40,'base and height stay: the area stays',C.s)},alt:'Sheared square',sync:'q',
+ steps:[{p:'(1 a ; 0 1)² = (1 2a ; 0 1).'},
+ {p:'(1 3 ; 0 1) to the power 50: top right?',q:'',o:['150','3⁵⁰','53'],c:0,r:'50 · 3.'},
+ {p:'A turn by 40°, 9 times:',q:'= ?',o:['I: a full circle','a turn by 49°'],c:0,r:'9 · 40° = 360°.'}],
+ res:'pushes add up, turns add their angles',
+ ck:[()=>{const a=pick([2,3,4,7]),n=pick([10,25,50]);return{q:`(1  ${a} ; 0  1) to the power ${n}: top right number?`,a:a*n,u:'',h:'n · a',s:`${n} · ${a} = ${a*n}.`,t:[[a+n,'Multiply.']]}},
+ ()=>{const k=pick([2,3]),n=pick([3,4,5]);return{q:`(${k}  1 ; 0  ${k}) to the power ${n}: top right number?`,a:n*k**(n-1),u:'',h:`(${k}I + N)ⁿ with N² = O: n · ${k}ⁿ⁻¹`,s:`${n} · ${k**(n-1)} = ${n*k**(n-1)}.`,t:[[n,'The factor '+k+' to the power n − 1 is missing.'],[k**n,'That is the diagonal.']]}}]},
+{n:'Mirror and turn',btn:'Start both projectors',sec:3.4,v:{q:60},sl:{q:['Angle of the turn',30,330,30,'°']},
+ story:'Two projectors. The left one first turns the fox, then mirrors him left to right. The right one first mirrors, then turns. For the premiere both must show the same picture. Which angle works?',
+ calc(S){S.T=3.2},keep:S=>({}),
+ draw(S,f){const ok=S.q===180,a=S.q*Math.PI/180,u=tr(f,.05,.45),v=tr(f,.5,.9),Mi=[[-1,0],[0,1]],L=mu(mix(I2,Mi,v),rot(a*u)),R=mu(rot(a*v),mix(I2,Mi,u));return room()+girl(112,204,ok&&f>.9)+[[180,L,'first turn, then mirror'],[450,R,'first mirror, then turn']].map(([x,M,t])=>scr(x,40,248,216)+`<clipPath id="k${x}"><rect x="${x+4}" y="44" width="240" height="208"/></clipPath><g clip-path="url(#k${x})">`+ln(`M${x+124} 46V250`,'#c7d6ea',2,dash)+fox(x+124,148,62,M)+'</g>'+lw(x+124,278,t,Y_,'middle')).join('')+(f>.93?lw(400,344,ok?'MR = RM: both foxes stand on their heads':'MR ≠ RM: the order matters',W,'middle'):'')},
+ read:S=>[['left: turn in the end','mirror of '+S.q+'°'],['right: the same as','mirror of '+(360-S.q)+'°']],key:'',
+ guess:{q:'AB means for the picture:',o:['first A, then B','first B, then A'],c:1,r:'B stands next to the picture: A(Bx).'},
+ go:'Both screens show the same.',ok:S=>S.q===180,hit:'Only for 180°: the turn matrix is −I, and that commutes with everything.',miss:()=>'The two foxes lean to different sides.',
+ pic:S=>{const a=S.q*Math.PI/180,p=(cx,al,c)=>ci(cx,110,70,'#eef4fb',`stroke="${C.m}" stroke-width="2"`)+ln(`M${cx} 110V40`,'#b9c3d6',2,dash)+arrow(cx,110,cx+64*Math.cos(al),110-64*Math.sin(al),c,4.5);return p(110,Math.PI-(Math.PI/2+a),C.b)+p(290,Math.PI/2+a,C.g)+mid(110,206,'turned, then mirrored',C.b)+mid(290,206,'mirrored, then turned',C.g)+mid(200,24,'where is the head?')},alt:'Head arrows of both orders',sync:'q',
+ steps:[{p:'Mirror M = (−1 0 ; 0 1), turn by 90°: R = (0 −1 ; 1 0).'},
+ {p:'MR, top right number: row (−1, 0), column (−1, 0)',q:'= ?',o:['1','−1','0'],c:0,r:'(−1) · (−1).'},
+ {p:'RM, top right number: row (0, −1), column (0, 1)',q:'= ?',o:['−1','1','0'],c:0,r:'So MR ≠ RM.'}],
+ res:'in general AB ≠ BA',
+ ck:[()=>{const a=pick([1,2,3]),b=pick([2,4,5]);return{q:`A = (0 ${a} ; 0 0), B = (0 0 ; ${b} 0). In (A + B)² = A² + B² + AB + BA: what is the trace of AB + BA?`,a:2*a*b,u:'',h:'tr(AB) = tr(BA)',s:`tr(AB) = ${a*b}, twice: ${2*a*b}.`,t:[[a*b,'Both products count.']]}},
+ ()=>{const v=[pick([1,2]),pick([-1,3]),pick([0,2]),pick([-2,1])],s=v.reduce((p,x)=>p+x*x,0);return{q:`A = (${sg(v[0])} ${sg(v[1])} ; ${sg(v[2])} ${sg(v[3])}). Trace of A · Aᵀ?`,a:s,u:'',h:'sum of the squares of all numbers',s:`${v.map(x=>x*x).join(' + ')} = ${s}.`,t:[]}}]},
+{n:'Undo!',btn:'Turn the time back',sec:3,v:{q:-1},sl:{q:['Missing number k',-2,5,1,'']},
+ story:'Somebody has sent the fox through A = (2 1 ; 1 1). He looks terrible. The undo matrix B = (1 −1 ; −1 k) is almost complete, only one number has been scratched out. Which k gives Mila her fox back?',
+ calc(S){S.P=mu([[1,-1],[-1,S.q]],[[2,1],[1,1]]);S.T=2.8},keep:S=>({}),
+ draw(S,f){const ok=S.q===2,A=[[2,1],[1,1]],u=tr(f,.15,.8),M=mix(A,S.P,u);return room()+girl(112,204,ok&&f>.9)+scr(180,40,350,236)+`<clipPath id="kk"><rect x="184" y="44" width="342" height="228"/></clipPath><g clip-path="url(#kk)">`+fox(355,160,46,I2,1,1)+fox(355,160,46,M,.93)+'</g>'+lw(620,60,'B · A =',W,'middle')+mt(572,72,f>.8?S.P:[['?','?'],['?','?']],Y_,48)+lw(620,166,'I =',W,'middle')+mt(572,178,I2,'#8ff0c0',48)+(f>.9?lw(400,344,ok?'B · A = I: as if nothing had happened':'still crooked: the second row is not (0, 1)',W,'middle'):'')},
+ read:S=>[['ad − bc of A','2 · 1 − 1 · 1 = 1'],['second row of BA','('+sg(S.P[1][0])+', '+sg(S.P[1][1])+')']],key:'',
+ guess:{q:'You put on socks, then shoes. To undo AB you need …',o:['B⁻¹A⁻¹','A⁻¹B⁻¹'],c:0,r:'(AB)⁻¹ = B⁻¹A⁻¹: the last step is undone first.'},
+ go:'B · A = I.',ok:S=>S.q===2,hit:'Swap a and d, minus at b and c, divide by 1.',miss:()=>'Second row of B times the columns of A must be (0, 1).',
+ pic:S=>mt(30,60,[[1,-1],[-1,S.q]],C.b)+mt(140,60,[[2,1],[1,1]],C.i)+mid(246,96,'=')+mt(266,60,S.P,S.q===2?C.s:C.g,50)+lab(30,154,`−1 · 2 + ${sg(S.q)} · 1 = ${sg(S.P[1][0])}`,C.g)+lab(30,180,`−1 · 1 + ${sg(S.q)} · 1 = ${sg(S.P[1][1])}`,C.g)+lab(30,212,'swap a and d, minus at b and c, divide by ad − bc',C.s),alt:'Product with the undo matrix',sync:'q',
+ steps:[{p:'A = (a b ; c d): A⁻¹ = (d −b ; −c a)/(ad − bc).'},
+ {p:'A = (3 1 ; 2 1): A⁻¹',q:'= ?',o:['(1 −1 ; −2 3)','(1 −2 ; −1 3)','(3 −1 ; −2 1)'],c:0,r:'ad − bc = 1.'},
+ {p:'AX = B. X',q:'= ?',o:['A⁻¹B','BA⁻¹'],c:0,r:'A⁻¹ from the left, on both sides.'}],
+ res:'A⁻¹A = I',
+ ck:[()=>{const [a,b,c,d]=pick([[3,1,4,2],[2,3,1,4],[5,2,3,2],[4,3,2,2]]),D=a*d-b*c,[n,v]=pick([['top left',d/D],['bottom right',a/D],['top right',-b/D]]);return{q:`A = (${a} ${b} ; ${c} ${d}). The ${n} number of A⁻¹? (decimal)`,a:+v.toFixed(3),tol:.006,u:'',h:`ad − bc = ${D}`,s:`${sg(Math.round(v*D))} ÷ ${D} = ${sg(+v.toFixed(3))}.`,t:[[v*D,'Divide by ad − bc.']]}},
+ ()=>{const t=pick([5,6,7]),D=pick([2,3,4]);return{q:`A² − ${t}A + ${D}I = O. Then A⁻¹ = (pI − A)/q. What is p + q?`,a:t+D,u:'',h:'Multiply with A⁻¹: A − '+t+'I + '+D+'A⁻¹ = O',s:`A⁻¹ = (${t}I − A)/${D}: ${t} + ${D}.`,t:[]}}]},
+{n:'Under the door',btn:'Fold him flat',sec:3,v:{q:5},sl:{q:['Number k',-1,6,1,'']},
+ story:'The fox must slip through the narrow crack under the door into the secret film room. So he must become completely flat: no thickness at all. The machine has the matrix (2 4 ; 1 k). Which k presses him onto a line?',
+ calc(S){S.D=2*S.q-4;S.T=2.8},keep:S=>({}),
+ draw(S,f){const ok=S.q===2,k=S.q,A=[[2*.42,4*.42],[1*.42,k*.42]],u=tr(f,.1,.6),M=mix(I2,A,u);return room()+girl(112,204,ok&&f>.9)+scr(180,40,350,236)+`<clipPath id="kd"><rect x="184" y="44" width="342" height="228"/></clipPath><g clip-path="url(#kd)">`+ln(`M195 238L515 78`,'#c7d6ea',2,dash)+(u>=1&&ok?ln('M240 215.5L470 100.5',C.g,7):fox(355,158,44,M,.95))+'</g>'+rc(566,60,110,226,'#8a5a34',st)+ci(584,180,6,'#e0c04a',st)+rc(566,278,110,8,'#1c1424')+(ok&&f>.7?ln(`M${ff(530+60*tr(f,.7,1))} 282h70`,'#f08a35',5):'')+(f>.9?lw(400,344,ok?'flat as a line: but nobody can unfold him again':Math.abs(S.D)+' times the area: far too thick',W,'middle'):'')},
+ read:S=>[['ad − bc','2 · '+sg(S.q)+' − 4 · 1 = '+sg(S.D)],['area',Math.abs(S.D)+' times']],key:'',
+ guess:{q:'A picture is pressed onto one line. Is there an undo matrix?',o:['yes, always','no: many points lie on top of each other'],c:1,r:'Nobody knows who came from where: no inverse.'},
+ go:'No thickness at all.',ok:S=>S.q===2,hit:'ad − bc = 0: the columns (2, 1) and (4, 2) point the same way.',miss:()=>'ad − bc is not zero yet.',
+ pic:S=>{const x=110,y=150,q=30,k=S.q;return ln('M20 150H390',C.m,1.5)+ln('M110 226V10',C.m,1.5)+`<path d="M${x} ${y}L${x+2*q} ${y-q*.8}L${x+6*q} ${y-(k+1)*q*.8}L${x+4*q} ${y-k*q*.8}z" fill="#ffd27a" ${st}/>`.replace(/NaN/g,0)+arrow(x,y,x+2*q,y-q*.8,C.g,4)+arrow(x,y,x+4*q,y-k*q*.8,C.b,4)+lab(220,214,'area: |2k − 4| = '+Math.abs(S.D),C.s)+lab(24,24,'column 1',C.g)+lab(24,46,'column 2',C.b)},alt:'Parallelogram of the columns',sync:'q',
+ steps:[{p:'The unit square becomes the parallelogram of the two columns.'},
+ {p:'Its area:',q:'',o:['|ad − bc|','a + d','ab + cd'],c:0,r:'This number has a name: determinant. The next chapter!'},
+ {p:'AB = O, but A ≠ O and B ≠ O: then …',q:'',o:['both have no inverse','both have an inverse'],c:0,r:'With an inverse you could cancel.'}],
+ res:'ad − bc = 0: flat, no inverse',
+ ck:[()=>{const a=pick([2,3,4]),b=pick([6,12]),c=pick([1,2]);return{q:`(${a} ${b} ; ${c} k) has no inverse. k = ?`,a:b*c/a,u:'',h:'ad = bc',s:`k = ${b*c} ÷ ${a} = ${+(b*c/a).toFixed(2)}.`,tol:.01,t:[[-b*c/a,'ad − bc = 0.']]}},
+ ()=>{const a=pick([1,2,3]),d=pick([2,4,5]),b=pick([1,2]),c=pick([1,3]);return{q:`A = (${a} ${b} ; ${c} ${d}). A² = pA + qI. What is q?`,a:b*c-a*d,u:'',h:'q = −(ad − bc)',s:`${b*c} − ${a*d} = ${sg(b*c-a*d)}.`,t:[[a*d-b*c,'Minus sign: A² = tA − DI.'],[a+d,'That is p.']]}}]},
+{n:'The premiere',boss:1,btn:'Curtain up',sec:4.6,wait:'The hall is full, and the last reel is locked with three numbers.',won:'The reel begins to turn, the light goes on …',freed:'The fox runs, leaps and bows, and the whole hall claps. In the first row sits a small owl and claps loudest.',
+ make(S){const a=pick([2,3]),b=pick([1,4]),n=pick([6,8,12]),[p,q,r,s]=pick([[2,1,3,2],[3,2,4,3],[2,3,1,2]]),x=pick([2,3]),y=pick([1,5]),c=p*x+q*y,d=r*x+s*y;S.q=`${p} ${q} ; ${r} ${s}`;
+  return{text:`The lock shows A = (${S.q}) and a push matrix.`,hits:[
+  {q:`<b>Hit 1.</b> A = (${S.q}), B = (${a} 0 ; ${b} 1). Number in row 2, column 1 of AB?`,a:r*a+s*b,u:'',h:'Row 2 of A, column 1 of B',s:`${r} · ${a} + ${s} · ${b} = ${r*a+s*b}.`,t:[[b*p+r,'That is BA.']]},
+  {q:`<b>Hit 2.</b> (1 ${a+b} ; 0 1) to the power ${n}: top right number?`,a:n*(a+b),u:'',h:'Pushes add up.',s:`${n} · ${a+b}.`,t:[[(a+b)**2,'n times, not squared.']]},
+  {q:`<b>Hit 3.</b> A · (x ; y) = (${c} ; ${d}). Find x.`,a:x,u:'',h:`A⁻¹ = (${s} −${q} ; −${r} ${p}), because ad − bc = 1`,s:`${s} · ${c} − ${q} · ${d} = ${x}.`,t:[[y,'That is y.']]}]}},
+ calc(S){S.T=4},
+ draw(S,f,{boss}){const win=boss.hp<=0,k=3-boss.hp,o=win?tr(f,0,.3):k*.12;return room()+scr(170,40,430,236)+(win?rc(174,44,422,228,'#bfe3ff')+`<path d="M174 220Q280 180 384 222T596 214V272H174z" fill="#8fcf7a"/>`+fox(230+290*f,190-34*Math.abs(Math.sin(f*16)),40,mu([[1,.15*Math.sin(f*16)],[0,1]],rot(.2*Math.sin(f*16))))+[...Array(12)].map((_,i)=>ci(190+i*34,ff(60+((i*47+f*160)%130)),4,['#ffe08a','#ff9a7a','#8ff0c0'][i%3])).join(''):'')+rc(174,44,ff(211*(1-o)),228,'#a5303c')+rc(ff(385+211*o),44,ff(211*(1-o)),228,'#a5303c')+(win?'':[0,1,2].map(i=>rc(330+i*40,140,30,38,i<k?'#8fd9a0':'#ffe08a',st)+mid(345+i*40,166,i<k?'✓':i+1)).join(''))+girl(112,204,win&&f>.3)+hp(302,14,boss)},
+ read:(S,f,b)=>[['locks',b.hp>0?b.hp+' closed':'open'],['A','('+S.q+')']]}
+],
+ idea:'Four numbers, and a whole picture moves. The columns tell where the two arrows go, and everything else follows. Two matrices one after the other: row times column, and the order matters. If the picture still has area, there is a way back. If it has been pressed flat, no power in the world brings it back.',
+ teach:{q:'Take a playing card. First turn it by a quarter to the left, then flip it over like a page. Mark how it lies. Now the other way round: first flip, then turn. Is it the same? Show it to somebody and explain what this has to do with AB and BA.',a:'The two results differ by half a turn. A turn and a flip are two matrices, and doing one after the other is their product. So AB and BA are different. Only with a half turn instead of a quarter the order does not matter: that is the matrix −I.'},
+ reward:{t:'How a picture crosses the Solar System',p:'A photo from a probe at Neptune is a matrix of numbers: one for the brightness of each pixel. On its way the weak signal is disturbed, and some numbers arrive wrong. So the probe multiplies its data with a cleverly chosen matrix first and sends more numbers than necessary. On Earth another matrix tests them: if the product is zero, everything is right. If not, the result even shows which number was wrong. In this way Voyager 2 sent us clear pictures in 1989 from more than four billion kilometres away.'}});
+
+}
+</script></body></html>

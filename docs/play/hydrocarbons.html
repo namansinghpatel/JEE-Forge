@@ -1,0 +1,123 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8">
+<title>Expedition to Titan</title>
+<meta name="claude:search" content="An interactive game on hydrocarbons for JEE students as an expedition to Saturn's moon Titan: find the heater gas from its oxygen, choose a picky halogen, cut a chain with ozone, weigh the calmness of benzene, break methane with light, then a sea monster boss question on gas analysis. Each stage has a guess, a simulator, steps and a question with new numbers. Hand-written notebook look.">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<link rel="stylesheet" href="quest.css"></head><body>
+<header class="w"><h1>Expedition to Titan</h1><p>You have landed on the largest moon of Saturn. It rains methane, and the lakes are full of fuel. Five tasks for your crew, then something moves in the Kraken sea.</p><div id="xp"></div></header>
+<nav class="w" id="map" aria-label="Stages"></nav>
+<main class="w"><section id="sim" aria-label="Simulator"><svg id="riv" viewBox="0 0 720 366" role="img" aria-label="Moving picture of this stage"></svg>
+<div id="ctl"><div id="read"></div><div id="sl"></div><div><button class="go" id="run">Launch</button></div><div id="say" role="status"></div><div id="key"></div></div></section>
+<section id="les"></section></main>
+<div class="w foot"><button id="free">Revision mode: open all stages</button><a href="../index.html">All games and flash sheets</a></div>
+<script src="quest.js"></script>
+<script>
+{
+const C={b:'#1d5fb8',s:'#0c7d74',g:'#b3202a',i:'#1c2454',m:'#59608a'},
+ mid=(x,y,s,c=C.i)=>txt(x,y,s,`text-anchor="middle" style="fill:${c}"`),
+ lab=(x,y,s,c=C.i,a='start')=>txt(x,y,s,`text-anchor="${a}" style="fill:${c}"`),
+ rc=(x,y,w,h,c,o='')=>`<rect x="${x}" y="${y}" width="${Math.max(0,w)}" height="${Math.max(0,h)}" fill="${c}" ${o}/>`,
+ ci=(x,y,r,c,o='')=>`<circle cx="${x}" cy="${y}" r="${r}" fill="${c}" ${o}/>`,
+ ln=(d,c=C.i,w=2.5,o='')=>`<path d="${d}" fill="none" stroke="${c}" stroke-width="${w}" stroke-linecap="round" stroke-linejoin="round" ${o}/>`,
+ dash='stroke-dasharray="7 7"',hp=(x,y,b)=>[0,1,2].map(i=>rc(x+i*39,y,33,14,i<b.hp?'#d2452c':'#fff',`rx="7" stroke="#1c2454" stroke-width="2"`)).join('');
+const sky=()=>rc(0,0,720,366,'#e6b268')+ci(600,58,30,'#f3dfae',`stroke="#a8743a" stroke-width="2"`)+`<ellipse cx="600" cy="58" rx="58" ry="10" fill="none" stroke="#a8743a" stroke-width="5" transform="rotate(-14 600 58)"/>`+`<path d="M0 250L70 196L150 244L250 190L340 246L460 204L560 250L720 200V366H0z" fill="#c88a48"/>`+rc(0,290,720,76,'#9a6232')+ln('M0 290H720',C.i,3),
+ card=(x,y,w,h)=>rc(x,y,w,h,'#fffdf5',`rx="10" stroke="${C.i}" stroke-width="2.5"`),
+ sub=s=>String(s).replace(/\d/g,x=>'₀₁₂₃₄₅₆₇₈₉'[x]),
+ at=(x,y,r,c='#4a5068')=>ci((+x).toFixed(1),(+y).toFixed(1),r,c,`stroke="${C.i}" stroke-width="2"`);
+Quest({key:'hydrocarbons',rank:['Passenger','Heater engineer','Mixer','Chain cutter','Ring expert','Light reader','Commander of Titan'],levels:[
+{n:'The cold cabin',btn:'Burn 10 mL',sec:3,v:{q:1},sl:{q:['Carbon atoms in the alkane',1,6,1,'']},
+ story:'−180 °C outside. Your gas bottle has lost its label. A test: 10 mL of the gas burn up completely with 50 mL of oxygen. Which alkane is it?',
+ calc(S){S.o=(3*S.q+1)/2;S.T=2.8},keep:S=>({}),
+ draw(S,f){const ok=S.q===3,g=Math.min(1,f*1.3),on=f>0&&f<1;
+  return sky()+`<path d="M60 290V190Q60 130 130 130H250Q320 130 320 190V290z" fill="#dfe6f2" stroke="${C.i}" stroke-width="4"/>`+rc(84,170,70,50,ok&&f>.8?'#ffe58a':'#8fa3c4',`rx="8" stroke="${C.i}" stroke-width="3"`)+rc(210,206,70,84,'#8fa3c4',`stroke="${C.i}" stroke-width="3"`)+`<rect x="170" y="240" width="28" height="50" rx="10" fill="#d2452c" stroke="${C.i}" stroke-width="3"/>`+(on||f>=1?`<path d="M245 ${206}Q${228+4*Math.sin(f*50)} 184 245 ${160+6*Math.sin(f*40)}Q${262+4*Math.sin(f*44)} 184 245 206z" fill="#1d5fb8" opacity=".8"/>`:'')+card(370,110,320,160)+Array.from({length:S.q},(_,i)=>(i?ln(`M${400+(i-1)*44} 150H${400+i*44}`,C.i,4):'')).join('')+Array.from({length:S.q},(_,i)=>at(400+i*44,150,13)).join('')+lab(386,192,`C${sub(S.q)}H${sub(2*S.q+2)}`)+lab(386,222,f>.05?`oxygen needed: ${(10*S.o*g).toFixed(0)} mL`:'oxygen needed: …',C.b)+lab(386,252,f>.9?(ok?'exactly 50 mL!':'measured: 50 mL'):'measured: 50 mL',ok&&f>.9?C.s:C.g)},
+ read:S=>[['gas',`C${sub(S.q)}H${sub(2*S.q+2)}`],['oxygen for 10 mL',10*S.o+' mL'],['measured','50 mL']],key:'',
+ guess:{q:'What does one molecule CₓH_y need to burn?',o:['x + y/4 molecules O₂','x + y molecules O₂'],c:0,r:'Each C takes a whole O₂. Four H share one O₂, because 4 H make 2 H₂O.'},
+ go:'Find the alkane that needs 50 mL of oxygen.',ok:S=>S.q===3,hit:'Propane, C₃H₈. The heater runs.',miss:S=>`This one needs ${10*S.o} mL, not 50.`,
+ pic:S=>lab(20,34,`C: ${S.q} × 1 O₂ = ${S.q}`)+Array.from({length:S.q},(_,i)=>rc(20+40*i,46,34,26,'#4a5068')).join('')+lab(20,110,`H: ${2*S.q+2} ÷ 4 = ${(S.q+1)/2} O₂`,C.b)+Array.from({length:2*S.q+2},(_,i)=>rc(20+10*i,122,9,26,'#a9d3f2',`stroke="${C.b}"`)).join('')+lab(20,190,`together ${S.o} O₂ for each molecule`,C.s)+lab(20,218,'wanted: 5',C.g),alt:'Oxygen for carbon and hydrogen',sync:'q',
+ steps:[{p:'C₃H₈: three C need 3 O₂, eight H need 2 O₂.',q:'Together?',o:['5','11','4'],c:0,r:'3 + 8/4 = 5. And 10 mL need 50 mL.'},
+ {p:'Equal volumes of gas hold equal numbers of molecules. So mL work like moles.'},
+ {p:'After the fire you cool the gas and lead it over KOH.',q:'What does KOH swallow?',o:['oxygen','carbon dioxide'],c:1,r:'Its loss tells you the number of C atoms.'}],
+ res:'CₓH_y needs x + y/4 O₂, gives x CO₂ and y/2 H₂O',
+ ck:[()=>{const [x,y]=pick([[1,4],[2,4],[2,6],[3,6],[4,8],[4,10],[2,2],[5,12],[3,4]]),V=pick([10,20]);return{q:`How many mL of oxygen do ${V} mL of C${sub(x)}H${sub(y)} gas need?`,a:V*(x+y/4),u:'mL',h:'x + y/4 for each molecule.',s:`${V} × (${x} + ${y}/4) = ${V*(x+y/4)} mL.`,t:[[V*(x+y/2),'Four H need one O₂, not two.'],[V*(x+y),'H counts only a quarter.'],[x+y/4,'That is for 1 mL.']]}}]},
+{n:'The picky guest',btn:'Shine light',sec:3.2,v:{q:1},sl:{q:['How picky (second : first)',1,100,1,'']},
+ story:'You need 2-halopropane as a solvent, at least 90 % pure. Propane has 6 H at the ends and only 2 in the middle. How many times faster must a middle H react than an end H?',
+ calc(S){S.p=100*2*S.q/(2*S.q+6);S.T=3},keep:S=>({}),
+ draw(S,f){const g=Math.min(1,f*1.2),n=Math.floor(40*g),m=Math.round(.4*S.p*g),ok=S.p>=90;let b='';for(let i=0;i<n;i++){const mid1=i*S.p/100%1+S.p/100>=1;b+=''}
+  const A=m,B_=n-m>0?n-m:0;const box1=(x,c,k,t)=>card(x,110,130,176)+Array.from({length:k},(_,i)=>ci(x+18+(i%6)*19,272-Math.floor(i/6)*19,8,c,`stroke="${C.i}" stroke-width="1.5"`)).join('')+mid(x+65,134,t);
+  return sky()+card(30,110,290,150)+ln('M110 200L175 160L240 200',C.i,6)+[[110,200,3],[175,160,2],[240,200,3]].map(([x,y,k],j)=>Array.from({length:k},(_,i)=>{const a=(j===1?-90+(i?30:-30):j===0?[100,165,230][i]:[-50,15,80][i])/57.2958;return ln(`M${x} ${y}L${(x+34*Math.cos(a)).toFixed(1)} ${(y+34*Math.sin(a)).toFixed(1)}`,C.i,2)+at(x+34*Math.cos(a),y+34*Math.sin(a),j===1?10:7,j===1?C.g:'#fff')}).join('')+at(x,y,13)).join('')+box1(360,'#e8796a',Math.min(40,A),'middle')+box1(530,'#dfe6f2',Math.min(40,B_),'end')+(f>.9?lab(40,90,`${S.p.toFixed(0)} % in the middle`,ok?C.s:C.g):'')},
+ read:(S,f)=>[['middle : end',S.q+' : 1'],['middle product',f>.9?S.p.toFixed(1)+' %':'?'],['wanted','90 % or more']],key:'Red: the two H in the middle.',
+ guess:{q:'The middle H and the end H react equally fast. How much 2-halopropane forms?',o:['50 %','25 %','75 %'],c:1,r:'2 of 8 H sit in the middle.'},
+ go:'Make it picky enough for 90 %.',ok:S=>S.p>=90,hit:'From 27 upward it works. Chlorine has only 3.8 (56 %), bromine 82 (96 %). Take bromine!',miss:S=>`Only ${S.p.toFixed(0)} %. The six H at the ends win by number.`,
+ pic:S=>{const X=q=>40+3.4*q,Y=p=>205-1.8*p;let d='';for(let q=1;q<=100;q++)d+=(d?'L':'M')+X(q).toFixed(1)+' '+Y(200*q/(2*q+6)).toFixed(1);return ln('M40 205H388M40 205V20')+ln(`M40 ${Y(90)}H388`,C.g,2,dash)+lab(300,Y(90)+18,'90 %',C.g)+ln(d,C.b,3.5)+ci(X(3.8),Y(56),6,C.s)+lab(X(3.8)+12,Y(56)+8,'chlorine',C.s)+ci(X(82),Y(96.5),6,C.m)+lab(X(66),Y(96.5)-8,'bromine',C.m)+ci(X(S.q),Y(S.p),8,C.g)+lab(190,226,'middle : end')},alt:'Share of the middle product',sync:'q',
+ steps:[{p:'Amount = number of H × rate. Ends 6 × 1, middle 2 × r.'},
+ {p:'90 % means 2r is nine times 6.',q:'So r = …',o:['27','54','9'],c:0,r:'2r = 54.'},
+ {p:'Why does the middle H go more easily?',q:'',o:['a better radical is left','it is smaller'],c:0,r:'Second radical beats first. Third beats both.'}],
+ res:'share = number of H × rate ÷ sum',
+ ck:[()=>{const [nm,a,ra,b,rb,t]=pick([['propane with chlorine',2,3.8,6,1,'2-chloro product (rates 3.8 : 1)'],['propane with bromine',2,82,6,1,'2-bromo product (rates 82 : 1)'],['2-methylpropane with chlorine',1,5,9,1,'2-chloro product (rates third : first = 5 : 1)'],['butane with chlorine',4,3.8,6,1,'2-chloro product (rates 3.8 : 1)'],['2-methylpropane with bromine',1,1600,9,1,'2-bromo product (rates 1600 : 1)']]),p=100*a*ra/(a*ra+b*rb);return{q:`Take ${nm}. How many % of the ${t} form?`,a:+p.toFixed(2),u:'%',h:'Count the H of each kind, multiply with the rate.',s:`${a} × ${ra} = ${+(a*ra).toFixed(1)} against ${b}. Share ${p.toFixed(1)} %.`,t:[[100*ra/(ra+rb),'You forgot to multiply with the number of H.'],[100-p,'That is the other product.']]}}]},
+{n:'Ozone scissors',btn:'Cut!',sec:3,v:{q:1},sl:{q:['Double bond begins at C',1,5,1,'']},
+ story:'In the sample box is a straight hexene. With ozone and zinc it gives <b>only one</b> product. Where was the double bond?',
+ calc(S){S.a=S.q;S.b=6-S.q;S.T=2.8},keep:S=>({}),
+ draw(S,f){const g=Math.max(0,Math.min(1,(f-.35)*2.2)),P=Array.from({length:6},(_,i)=>[110+100*i,i%2?140:185]),X=i=>P[i][0]+(i<S.q?-26:26)*g,ok=S.q===3,nm=['methanal','ethanal','propanal','butanal','pentanal'];let s=sky()+card(30,86,660,150);
+  for(let i=0;i<5;i++){if(i===S.q-1){if(g<.05)s+=ln(`M${X(i)} ${P[i][1]-5}L${X(i+1)} ${P[i+1][1]-5}M${X(i)} ${P[i][1]+6}L${X(i+1)} ${P[i+1][1]+6}`,C.g,5);else{const dx=34,sl=(P[i+1][1]-P[i][1])/100*dx;s+=ln(`M${X(i)} ${P[i][1]-4}l${dx} ${sl}M${X(i)} ${P[i][1]+5}l${dx} ${sl}M${X(i+1)} ${P[i+1][1]-4}l${-dx} ${-sl}M${X(i+1)} ${P[i+1][1]+5}l${-dx} ${-sl}`,C.g,4)+(g>.5?at(X(i)+dx+4,P[i][1]+sl,12,'#e8796a')+at(X(i+1)-dx-4,P[i+1][1]-sl,12,'#e8796a'):'')}}else s+=ln(`M${X(i)} ${P[i][1]}L${X(i+1)} ${P[i+1][1]}`,C.i,6)}
+  s+=P.map((p,i)=>at(X(i),p[1],15)+txt(X(i),p[1]+6,i+1,'text-anchor="middle" style="fill:#fff;font-size:16px"')).join('');
+  if(f>0&&f<.45){const x=(P[S.q-1][0]+P[S.q][0])/2,y=60+f*170,w=.5-.9*Math.min(1,f*2);s+=ln(`M${x} ${y}L${x-30*w-8} ${y+60}M${x} ${y}L${x+30*w+8} ${y+60}`,'#8f9bb5',8)+ci(x-14,y-14,11,'none',`stroke="${C.i}" stroke-width="5"`)+ci(x+14,y-14,11,'none',`stroke="${C.i}" stroke-width="5"`)}
+  return s+(f>.85?card(60,246,270,38)+card(390,246,270,38)+mid(195,271,nm[S.a-1],ok?C.s:C.i)+mid(525,271,nm[S.b-1],ok?C.s:C.i):'')},
+ read:S=>[['left piece',S.a+' C'],['right piece',S.b+' C'],['wanted','one product']],key:'',
+ guess:{q:'What does ozone with zinc do to C=C?',o:['It cuts only one of the two bonds','It cuts both, each C gets an O'],c:1,r:'That is why it shows where the double bond was.'},
+ go:'Find the place where both halves are equal.',ok:S=>S.q===3,hit:'Hex-3-ene: twice propanal, CH₃–CH₂–CHO.',miss:S=>`A piece with ${S.a} C and one with ${S.b} C: two different products.`,
+ pic:S=>{return lab(20,36,'six carbons, cut after number '+S.q)+Array.from({length:6},(_,i)=>rc(20+48*i+(i>=S.q?50:0),54,42,34,i<S.q?'#a9d3f2':'#f6b8a6',`rx="6" stroke="${C.i}" stroke-width="2"`)+mid(41+48*i+(i>=S.q?50:0),78,i+1)).join('')+lab(20,128,S.a+' C and '+S.b+' C',C.b)+lab(20,166,S.a===S.b?'equal: one product':'not equal: two products',S.a===S.b?C.s:C.g)+lab(20,204,'pieces together: always 6 C',C.m)},alt:'Cutting a chain of six carbons',sync:'q',
+ steps:[{p:'One product: both halves must be equal. The alkene is symmetrical.'},
+ {p:'What does an end =CH₂ become?',q:'',o:['CH₂O (methanal)','CO₂'],c:0,r:'With ozone and zinc methanal. Hot KMnO₄ would go on to CO₂.'},
+ {p:'Backwards: acetone and ethanal come out.',q:'The alkene was …',o:['pent-2-ene','2-methylbut-2-ene'],c:1,r:'Take the O away and join: (CH₃)₂C=CH–CH₃.'}],
+ res:'cut C=C, each half gets an O',
+ ck:[()=>{if(pick([0,1])){const [n,a,b]=pick([['propene',2,1],['but-1-ene',2,1],['pent-1-ene',2,1],['hex-1-ene',2,1]]),p=pick([0,1]);return{q:`HBr is added to ${n}${p?' <b>with peroxide</b>':' in the dark, without peroxide'}. On which carbon number does Br end up?`,a:p?1:2,u:'',h:p?'Br• comes first and leaves the better radical.':'H⁺ comes first and leaves the better plus.',s:p?'Br goes to the end: C1.':'The plus sits on C2, and Br goes there.',t:[[p?2:1,p?'With peroxide it goes the other way round.':'H goes to the end, Br to the better plus.']]}}const n=pick([5,6,7,8]),k=pick([1,2,3].filter(k=>2*k!==n));return{q:`A straight chain alkene with ${n} C has its double bond between C${k} and C${k+1}. Ozone and zinc: how many C has the <b>longer</b> piece?`,a:Math.max(k,n-k),u:'',h:'Cut and count.',s:`${k} and ${n-k} carbons.`,t:[[Math.min(k,n-k),'That is the shorter one.'],[n,'The chain is cut.']]}}]},
+{n:'The calm ring',btn:'Add hydrogen',sec:3.2,v:{q:0},sl:{q:['Extra calmness',0,240,4,' kJ']},
+ story:'Hydrogen on one double bond of a six-ring sets 120 kJ/mol free. Benzene looks like three of them. But the meter shows only 208 kJ/mol. How much calmer is benzene than three lonely double bonds?',
+ calc(S){S.h=360-S.q;S.T=3},keep:S=>({}),
+ draw(S,f){const ok=S.q===152,g=Math.min(1,f*1.3),Y=e=>270-.5*e,hx=(x,y,r)=>'M'+Array.from({length:6},(_,i)=>[(x+r*Math.cos((90+60*i)/57.2958)).toFixed(1),(y-r*Math.sin((90+60*i)/57.2958)).toFixed(1)].join(' ')).join('L')+'z';
+  return sky()+card(30,60,470,222)+ln(`M60 ${Y(0)}H470`,C.i,4)+lab(360,Y(0)-8,'cyclohexane')+ln(`M70 ${Y(360)}H210`,C.m,4)+lab(66,Y(360)-8,'3 lonely C=C',C.m)+ln(`M230 ${Y(S.h)}H350`,C.s,6)+ln(hx(290,Y(S.h)-26,18),C.i,3)+ci(290,Y(S.h)-26,10,'none',`stroke="${C.g}" stroke-width="2.5"`)+arrow(140,Y(360),140,Y(360-360*g),C.m,3)+lab(150,200,'360',C.m)+(f>0?arrow(290,Y(S.h),290,Y(S.h-S.h*g),C.g,4)+lab(300,Math.min(250,Y(S.h/2)+6),Math.round(S.h*g),C.g):'')+(S.q>0?ln(`M222 ${Y(360)}V${Y(S.h)}`,C.b,3,dash)+lab(318,Y(S.h)-20,S.q+' calmer',C.b):'')+card(530,120,160,150)+mid(610,150,'heat')+txt(610,204,f>.9?S.h:'…',`text-anchor="middle" style="font-size:38px;fill:${ok&&f>.9?C.s:C.g}"`)+mid(610,246,'meter: 208',C.b)},
+ read:S=>[['three lonely bonds','360 kJ'],['with calmness',S.h+' kJ'],['measured','208 kJ']],key:'',
+ guess:{q:'Benzene gives less heat than expected. So it lies …',o:['higher than expected','lower than expected'],c:1,r:'Who stands lower falls less deep.'},
+ go:'Find the extra calmness that fits 208 kJ.',ok:S=>S.q===152,hit:'152 kJ/mol. This is why benzene swaps an H instead of adding.',miss:S=>`Then the meter would show ${S.h} kJ, not 208.`,
+ pic:S=>rc(20,40,360,30,'#dfe6f2')+lab(28,62,'360 expected')+rc(20,90,S.h,30,'#f6b8a6')+rc(20+S.h,90,S.q,30,'#a9d3f2')+lab(28,112,S.h)+(S.q>40?lab(28+S.h,112,S.q,C.b):'')+rc(20,140,208,30,'#bfe3c8')+lab(28,162,'208 measured',C.s)+lab(20,204,'blue: what is missing = the calmness',C.b),alt:'Bars of heat',sync:'q',
+ steps:[{p:'Expected: 3 × 120 = 360. Measured: 208.',q:'Calmness?',o:['152','568','88'],c:0,r:'360 − 208.'},
+ {p:'If bromine were added, the ring would lose this calmness.',q:'So what does benzene do?',o:['It swaps H for Br (with FeBr₃)','It adds Br₂ like an alkene'],c:0,r:'After the swap the six electrons are whole again.'},
+ {p:'A group is already there. Pushing groups send the next one to ortho and para, pulling groups to meta.',q:'NO₂ sends to …',o:['ortho and para','meta'],c:1,r:'It pulls.'}],
+ res:'calmness = expected heat − measured heat',
+ ck:[()=>{const n=pick([2,3,5]),e=pick([118,120]),c=pick([14,152,255].filter((_,i)=>i===[2,3,5].indexOf(n))),m=n*e-c;return{q:`A ring system has ${n} conjugated double bonds. One lonely double bond gives ${e} kJ/mol with H₂. Measured are ${m} kJ/mol for all ${n}. How much calmer is it?`,a:c,u:'kJ/mol',h:'Expected minus measured.',s:`${n} × ${e} − ${m} = ${c} kJ/mol.`,t:[[m,'That is what was measured.'],[m-e,`Expected is ${n} times one bond.`],[-c,'Turn it round.']]}}]},
+{n:'Light breaks methane',btn:'Shine',sec:3,v:{q:380},sl:{q:['Wavelength',160,400,4,' nm']},
+ story:'High in the sky of Titan sunlight breaks methane, and ethane rains down. A C–H bond needs 439 kJ/mol. One light packet brings 119 600 ÷ λ. What is the longest wavelength that still has enough?',
+ calc(S){S.e=119600/S.q;S.T=2.8},keep:S=>({}),
+ draw(S,f){const go=S.e>=439,g=Math.max(0,Math.min(1,(f-.45)*2)),x=430,y=190,hu=S.q>380?'#7a3fb0':S.q>300?'#5a4ac0':'#2f3a8f';let w='M';const L=Math.min(1,f*2.2);for(let u=0;u<=L;u+=.02)w+=(u?'L':'')+(60+320*u).toFixed(1)+' '+(110+68*u+12*Math.sin(u*320/(S.q/18))).toFixed(1);
+  return sky()+ci(40,100,26,'#ffe58a',`stroke="#e0a000" stroke-width="3"`)+(f>.02?ln(w,hu,4):'')+[[0,-1],[-1,.35],[.6,.9]].map(([a,b])=>ln(`M${x} ${y}l${52*a} ${52*b}`,C.i,4)+at(x+52*a,y+52*b,14,'#fff')).join('')+ln(`M${x} ${y}L${x+54+(go?100*g:0)} ${y+(go?-20*g:0)}`,C.i,4,go&&g>.05?'opacity="0"':'')+at(x+54+(go?100*g:6*Math.sin(f*40)*(f>.45&&f<.9?1:0)),y-(go?30*g:0),14,'#fff')+at(x,y,24)+(go&&g>.3?ci(x+32,y-8,6,C.g)+ci(x+34+100*g,y-26-30*g+20,6,C.g):'')+(f>.9?card(470,236,230,42)+mid(585,263,go?'CH₃• + H•':'only shaken',go?C.s:C.g):'')+card(60,216,250,66)+lab(74,242,`packet: ${S.e.toFixed(0)} kJ/mol`,C.b)+lab(74,270,'bond: 439 kJ/mol',C.g)},
+ read:S=>[['light',S.q+' nm'],['one packet',S.e.toFixed(0)+' kJ/mol'],['bond','439 kJ/mol']],key:'',
+ guess:{q:'Which light has the strong packets?',o:['short waves','long waves'],c:0,r:'Energy = 119 600 ÷ λ. Short wave, much energy.'},
+ go:'Find the longest wave that still breaks the bond.',ok:S=>S.q===272,hit:'272 nm, ultraviolet. (Methane really swallows only light below about 145 nm, so nature needs even shorter waves.)',miss:S=>S.e<439?`${S.e.toFixed(0)} kJ/mol is too little.`:'This breaks it, but a longer wave is enough, too.',
+ pic:S=>{const X=l=>40+1.45*(l-160),Y=e=>215-.26*e;let d='';for(let l=160;l<=400;l+=6)d+=(d?'L':'M')+X(l).toFixed(1)+' '+Y(119600/l).toFixed(1);return ln('M40 215H396M40 215V16')+ln(d,C.b,3.5)+ln(`M40 ${Y(439)}H396`,C.g,2,dash)+lab(290,Y(439)-8,'439: C–H',C.g)+ci(X(S.q),Y(S.e),8,C.g)+lab(48,20,'kJ/mol')+lab(330,234,'λ in nm')},alt:'Photon energy against wavelength',sync:'q',
+ steps:[{p:'λ = 119 600 ÷ 439.',q:'About …',o:['272 nm','367 nm','525 nm'],c:0,r:'272.4 nm.'},
+ {p:'Now there are CH₃• radicals. Two of them meet.',q:'What forms?',o:['ethane','ethene'],c:0,r:'CH₃• + •CH₃ → C₂H₆. So it rains ethane, too.'},
+ {p:'In a flask with chlorine light breaks Cl–Cl (242 kJ/mol) instead.',q:'Is visible light enough?',o:['yes','no'],c:0,r:'119 600 ÷ 242 = 494 nm, blue-green. Then the chain runs by itself.'}],
+ res:'packet in kJ/mol = 119 600 ÷ λ in nm',
+ ck:[()=>{const [b,e]=pick([['Cl–Cl',242],['Br–Br',193],['I–I',151],['C–Br',285],['C–C',347],['H–H',436],['C–Cl',339],['O=O',498]]);return{q:`A ${b} bond needs ${e} kJ/mol. Longest wavelength that breaks it? (119 600 kJ nm/mol)`,a:+(119600/e).toFixed(2),u:'nm',tol:.01,h:'λ = 119 600 ÷ energy.',s:`119 600 ÷ ${e} = ${(119600/e).toFixed(0)} nm.`,t:[[e/119.6,'Turned round.']]}}]},
+{n:'The monster of the Kraken sea',boss:1,btn:'Dive',sec:3.8,v:{},
+ wait:'The largest sea on Titan is really called Kraken Mare. Something rises out of it and blows a strange gas at you! Find out what it breathes: three right answers.',won:'You know its breath. Surface!',freed:'It only wanted a light for its dark sea. You have made friends at −180 °C.',
+ make(S){const [x,y,nm,du]=pick([[2,4,'ethene',1],[3,6,'propene',1],[4,8,'a butene',1],[4,6,'butadiene or a butyne',2],[2,2,'ethyne',2],[3,4,'propyne',2]]),V=pick([10,20]),o=V*(x+y/4),O=Math.ceil(o/10+2)*10,aft=O-o+V*x,left=O-o;Object.assign(S,{x,y,nm,du});return{
+  text:`<p><b>${V} mL</b> of its breath (a hydrocarbon without a ring) burn in <b>${O} mL</b> of oxygen. After cooling <b>${aft} mL</b> of gas are left, after KOH only <b>${left} mL</b>.</p><p>Three hits to win.</p>`,
+  hits:[{q:'<b>Hit 1.</b> How many C atoms has one molecule?',a:x,u:'',h:'KOH takes the CO₂.',s:`CO₂: ${aft} − ${left} = ${V*x} mL. ÷ ${V} = ${x}.`,t:[[V*x,`That is for ${V} mL.`]]},
+  {q:'<b>Hit 2.</b> How many H atoms?',a:y,u:'',h:`Oxygen used: ${O} − ${left}. Each molecule needs x + y/4.`,s:`${o} ÷ ${V} = ${o/V} = ${x} + y/4. So y = ${y}.`,t:[[y/4,'That is y/4.'],[y/2,'Four H for each O₂.']]},
+  {q:`<b>Hit 3.</b> How many mL of H₂ do ${V} mL of it take up at most?`,a:du*V,u:'mL',h:'One H₂ for each π bond.',s:`C${sub(x)}H${sub(y)} has ${du} π bond${du>1?'s':''}: ${du} × ${V} = ${du*V} mL. It is ${nm}.`,t:[[du,`For each molecule. You have ${V} mL.`]]}]}},
+ calc(S){S.T=3.8},
+ draw(S,f,{boss}){const d=boss.hp>0,w=f*9,u=d?0:Math.min(1,f*1.4),c=d?'#7a4a9a':'#5a9a8a',c2=d?'#b58ad0':'#a9dcc8';let h=rc(0,0,720,366,'#e6b268')+ci(600,58,30,'#f3dfae',`stroke="#a8743a" stroke-width="2"`)+`<ellipse cx="600" cy="58" rx="58" ry="10" fill="none" stroke="#a8743a" stroke-width="5" transform="rotate(-14 600 58)"/>`+`<path d="M0 220L90 180L190 224L300 196L420 226L560 190L720 224V366H0z" fill="#c88a48"/>`;
+  const ten=(x0,s,k)=>{let p='M'+x0+' 290';for(let i=1;i<=14;i++){const t=i/14;p+='L'+(x0+s*(20*i*.42)+16*Math.sin(t*5+w+k)*t).toFixed(1)+' '+(290-118*Math.sin(t*2.2)*(1-.15*k)).toFixed(1)}return ln(p,C.i,22)+ln(p,c,15)};
+  h+=[[250,-1.5,0],[290,-.9,1],[430,.9,.5],[470,1.5,1.3]].map(a=>ten(...a)).join('');
+  h+=`<path d="M270 300Q262 120 360 96Q458 120 450 300z" fill="${c}" stroke="${C.i}" stroke-width="4"/>`+[[310,150,9],[410,140,7],[400,262,10],[322,262,7]].map(([x,y,r])=>ci(x,y,r,c2)).join('')+[[328,1],[392,1]].map(([x])=>ci(x,196,23,'#fff',`stroke="${C.i}" stroke-width="3.5"`)+ci(x+6*Math.sin(w*.5),d?200:194,10,C.i)).join('')+(d?ln('M300 168L344 178M420 168L376 178',C.i,6)+`<path d="M330 248Q360 ${226+4*Math.sin(w)} 390 248" fill="none" stroke="${C.i}" stroke-width="5"/>`:`<path d="M326 236Q360 268 394 236" fill="none" stroke="${C.i}" stroke-width="5"/>`);
+  h+=`<path d="M0 ${282+3*Math.sin(w)}Q90 270 180 284T360 284T540 284T720 282V366H0z" fill="#3a4a5a"/>`+ln(`M0 ${282+3*Math.sin(w)}Q90 270 180 284T360 284T540 284T720 282`,'#8fa3c4',3);
+  h+=[0,1,2].map(i=>{const t=(f*2+i/3)%1;return d?ci((390+190*t).toFixed(1),(244-60*t-16*i).toFixed(1),6+16*t,'#dfe6f2',`opacity="${(1-t)*.85}"`):''}).join('');
+  return h+(d?hp(300,40,boss):card(226,26,268,52)+txt(360,61,`C${sub(S.x)}H${sub(S.y)}: ${S.nm}`,`text-anchor="middle" style="font-size:22px;fill:${C.s}"`))},
+ read:(S,f,b)=>b.hp?[['C atoms','?'],['H atoms','?'],['takes H₂','?']]:[['gas',`C${sub(S.x)}H${sub(S.y)}`],['π bonds',S.du],['name',S.nm]],key:''}],
+idea:'In every reaction ask what is formed in the middle: a plus, or a radical. The way over the calmest middle stage gives the main product.',
+teach:{q:'A friend asks: "Why does benzene swap an H, while ethene simply adds bromine?" Explain in two sentences.',a:'Benzene has six electrons that run round the whole ring, and this makes it very calm. If it added bromine, it would lose this calmness, so it rather throws out an H⁺ and gets its ring of six back.'},
+reward:{t:'Reward: seas on another world',p:'Titan is the only other place we know where rivers run into seas. But it is so cold that the water is hard as rock, and the rivers are liquid methane. Radar pictures from the Cassini probe show seas as large as the Caspian. Because Titan pulls weakly and its air is thick, a person with wings on the arms could fly there. NASA is building a flying robot, Dragonfly, to look for the chemistry from which life may begin.'}});
+
+}
+</script></body></html>

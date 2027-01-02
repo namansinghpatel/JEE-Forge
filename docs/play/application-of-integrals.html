@@ -1,0 +1,118 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8">
+<title>The surveyor of the floating islands</title>
+<meta name="claude:search" content="Signed area, between curves, circle caps, smallest area, equal areas">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<link rel="stylesheet" href="quest.css"></head><body>
+<header class="w"><h1>The surveyor of the floating islands</h1><p>High above the clouds float islands with curved shores. Pim measures them for the great atlas, and Woolly, a small cloud sheep, carries the strips. Every shore is a function, and every mistake costs grass.</p><div id="xp"></div></header>
+<nav class="w" id="map" aria-label="Stages"></nav>
+<main class="w"><section id="sim" aria-label="Simulator"><svg id="riv" viewBox="0 0 720 366" role="img" aria-label="Moving picture of this stage"></svg>
+<div id="ctl"><div id="read"></div><div id="sl"></div><div><button class="go" id="run">Launch</button></div><div id="say" role="status"></div><div id="key"></div></div></section>
+<section id="les"></section></main>
+<div class="w foot"><button id="free">Revision mode: open all stages</button><a href="../index.html">All games and flash sheets</a></div>
+<script src="quest.js"></script>
+<script>
+{
+const C={b:'#1d5fb8',s:'#0c7d74',g:'#b3202a',i:'#1c2454',m:'#59608a'},
+ mid=(x,y,s,c=C.i)=>txt(x,y,s,`text-anchor="middle" style="fill:${c}"`),
+ lab=(x,y,s,c=C.i,a='start')=>txt(x,y,s,`text-anchor="${a}" style="fill:${c}"`),
+ rc=(x,y,w,h,c,o='')=>`<rect x="${x}" y="${y}" width="${Math.max(0,w)}" height="${Math.max(0,h)}" fill="${c}" ${o}/>`,
+ ci=(x,y,r,c,o='')=>`<circle cx="${x}" cy="${y}" r="${r}" fill="${c}" ${o}/>`,
+ ln=(d,c=C.i,w=2.5,o='')=>`<path d="${d}" fill="none" stroke="${c}" stroke-width="${w}" stroke-linecap="round" stroke-linejoin="round" ${o}/>`,
+ dash='stroke-dasharray="7 7"',hp=(x,y,b)=>[0,1,2].map(i=>rc(x+i*39,y,33,14,i<b.hp?'#d2452c':'#fff',`rx="7" stroke="#1c2454" stroke-width="2"`)).join('');
+const W='#fff',Y_='#ffe08a',lw=(x,y,s,c=C.i,a='start')=>txt(x,y,s,`text-anchor="${a}" style="fill:${c}"`),ff=x=>x.toFixed(1),st=`stroke="${C.i}" stroke-width="2.5"`,tr=(f,a,b)=>Math.min(1,Math.max(0,(f-a)/(b-a))),sg=v=>String(v).replace('-','−'),
+ cloud=(x,y,s=1,o=.95)=>`<g opacity="${o}" transform="translate(${ff(x)} ${ff(y)}) scale(${s})">${ci(0,0,16,W)}${ci(20,-8,20,W)}${ci(44,0,16,W)}${rc(-4,-2,52,17,W,'rx="8"')}</g>`,
+ isle=(x,y,w,s=1)=>`<path d="M${x-w} ${y}H${x+w}L${x+w*.55} ${y+w*.4}L${x+w*.15} ${y+w*.5}L${x-w*.05} ${y+w*.85}L${x-w*.4} ${y+w*.42}z" fill="#a98250" ${st}/><path d="M${x-w-3} ${y}q${w*.5} -14 ${w+3} -3t${w+3} 3q-${w*.5} 8 -${w} 4t-${w+3} -4z" fill="#7cc16a" ${st}/>`,
+ sky=f=>`<rect width="720" height="366" fill="#bfe4f7"/>`+rc(0,200,720,166,'#dff2fb')+ci(660,48,24,'#ffd76a')+ci(660,48,36,'#ffd76a','opacity=".3"')+cloud(30+14*Math.sin(f*3),60,.8)+cloud(560-10*f,110,.6,.8)+[...Array(9)].map((_,i)=>cloud(-20+i*92+12*Math.sin(f*4+i),346+(i%2)*8,1.5)).join(''),
+ pim=(x,y,ok,f=0)=>isle(x+4,y+86,58)+rc(x-20,y+20,40,66,'#3f8f6a',`rx="12" ${st}`)+ln(`M${x+20} ${y+30}L${x-16} ${y+64}`,'#ffe08a',5)+ci(x,y,20,'#e6b58a',st)+`<path d="M${x-32} ${y-7}Q${x} ${y-16} ${x+32} ${y-7}L${x+18} ${y-12}Q${x+14} ${y-32} ${x} ${y-31}Q${x-14} ${y-32} ${x-18} ${y-12}z" fill="#d9b060" ${st}/>`+ci(x-7,y+2,2.4,C.i)+ci(x+7,y+2,2.4,C.i)+ln(ok?`M${x-8} ${y+9}q8 7 16 0`:`M${x-6} ${y+13}q6 -5 12 0`,C.i,2.5)+ln(`M${x+30} ${y+86}V${y-10}`,'#8a5a34',5)+[0,1,2,3,4].map(i=>ln(`M${x+27} ${y+4+i*18}h6`,W,2.5)).join('')+`<g transform="translate(${ff(x-44)} ${ff(y-34+4*Math.sin(f*12))}) scale(.75)">${[[-14,0],[0,-9],[14,-2],[6,8],[-8,8]].map(([a,b])=>ci(a,b,12,W,'stroke="#9fb6c8" stroke-width="2"')).join('')}${ci(0,0,13,W)}${ci(22,-2,8,'#55506a',st)}${ci(24,-4,1.8,W)}${ln('M-6 18v9M6 18v9','#55506a',3)}</g>`,
+ pan=(x,y,w,h)=>rc(x,y,w,h,'#fffdf5',`rx="10" ${st}`),
+ P=(g,a,b,X,Y,n=50)=>[...Array(n+1)].map((_,i)=>{const t=a+(b-a)*i/n;return`${ff(X(t))} ${ff(Y(g(t)))}`}).join('L'),
+ cu=(g,a,b,X,Y,c,w=4)=>`<path d="M${P(g,a,b,X,Y)}" fill="none" stroke="${c}" stroke-width="${w}"/>`,
+ ar=(g,h,a,b,X,Y,c,o=.8)=>`<path d="M${P(g,a,b,X,Y)}L${P(h,b,a,X,Y)}z" fill="${c}" opacity="${o}"/>`,Z=()=>0;
+Quest({key:'application-of-integrals',rank:['Chain carrier','Earth mover','Grass counter','Fence builder','Well finder','Sky measurer','Author of the atlas'],levels:[
+{n:'Hill into pit',btn:'Move the earth',sec:3.4,v:{q:1.5},sl:{q:['Level the ground up to x = b',0,5,.5,'']},
+ story:'The ground of the first island follows y = x² − 4x + 3. At the beginning there is a hill, then a pit. Pim shovels the whole hill into the pit, from x = 0 to x = b. Up to which b can he go, so that hill and pit exactly cancel and everything is flat?',
+ calc(S){const b=S.q;S.I=b**3/3-2*b*b+3*b;S.T=3.2},keep:S=>({}),
+ draw(S,f){const ok=S.q===3,g=x=>x*x-4*x+3,X=x=>250+82*x,Y=y=>186-33*y,b=S.q,m=b?S.I/b:0,u=tr(f,.15,.85),h=x=>g(x)*(1-u)+m*u,z=Math.min(b,1),w=Math.min(b,3);return sky(f)+pim(112,178,ok&&f>.9,f)+pan(206,30,490,262)+ln(`M${X(0)} 50V280M216 ${Y(0)}H690`,C.i,2)+(b>0?`<path d="M${X(0)} 284L${P(h,0,b,X,Y)}L${X(b)} 284z" fill="#b98a5a" opacity=".9"/><path d="M${P(h,0,b,X,Y)}" fill="none" stroke="#4f9a3f" stroke-width="6"/>`:'')+cu(g,0,4.35,X,Y,'#8fa0b8',2)+(u<.5?ar(g,Z,0,z,X,Y,'#e0a02f',.6)+(b>1?ar(g,Z,1,w,X,Y,'#d2452c',.45):''):'')+lw(X(.16),Y(2.4),'hill',C.i)+lw(X(2),Y(-1)+24,'pit',C.i,'middle')+ln(`M${X(b)} 50V284`,C.g,2.5,dash)+lw(X(b)+8,66,'b = '+b,C.g)+(f>.9?lw(400,324,ok?'4/3 up and 4/3 down: flat ground at height 0':b<3?'earth is left over: height '+ff(m):b===0?'':'there is still a hill: height '+ff(m),C.i,'middle'):'')},
+ read:S=>[['integral from 0 to b',sg(+S.I.toFixed(2))],['hill',S.q>=1?'4/3':'…'],['area from 0 to 3','8/3']],key:'',
+ guess:{q:'Below the axis the integral counts …',o:['negative','positive'],c:0,r:'So integral 0 does not mean area 0.'},
+ go:'Integral exactly 0 (with b > 0).',ok:S=>S.q===3,hit:'b³/3 − 2b² + 3b = b(b − 3)²/3 = 0.',miss:S=>S.q<3?'The pit is not yet full.':'Behind x = 3 a new hill begins.',
+ pic:S=>{const X=x=>40+70*x,Y=v=>190-60*v,F=b=>b**3/3-2*b*b+3*b;return ln('M20 190H392M40 210V14',C.m,1.5)+cu(F,0,4.6,X,Y,C.b,3.5)+ci(X(S.q),ff(Y(Math.min(3,S.I))),7,C.g)+lab(150,40,'integral from 0 to b',C.b)+mid(X(3),210,'3',C.s)+mid(X(1),Y(1.33)-12,'4/3',C.m)},alt:'Integral as a function of b',sync:'q',
+ steps:[{p:'Zeros of x² − 4x + 3: x = 1 and x = 3.'},
+ {p:'∫₀¹ = 4/3, ∫₁³ = −4/3. The area?',q:'',o:['8/3','0','4/3'],c:0,r:'Add the absolute values.'},
+ {p:'cos x from 0 to 2π: integral and area?',q:'',o:['0 and 4','4 and 0','0 and 0'],c:0,r:'1 + 2 + 1.'}],
+ res:'area = ∫ |f(x)| dx: cut at the zeros',
+ ck:[()=>{const a=pick([1,2,3]),b=pick([1,2,3]);return{q:`Area between y = x and the x-axis from −${a} to ${b}?`,a:(a*a+b*b)/2,u:'',h:'two triangles',s:`${a*a}/2 + ${b*b}/2 = ${(a*a+b*b)/2}.`,t:a!==b?[[(b*b-a*a)/2,'That is the integral.']]:[[0,'That is the integral.']]}},
+ ()=>{const k=pick([1,2,3]),n=pick([2,3,4]);return{q:`Area between y = ${k>1?k+' ':''}sin x and the x-axis from 0 to ${n}π?`,a:2*k*n,u:'',h:`one arch: ${2*k}`,s:`${n} · ${2*k} = ${2*k*n}.`,t:[[0,'Arches below the axis count, too.'],[2*k,'That is one arch.']]}}]},
+{n:'Grass between two shores',btn:'Sow the grass',sec:3,v:{q:1},sl:{q:['Slope m of the path',.5,5,.5,'']},
+ story:'The south shore of the second island is the parabola y = x², the north border will be a straight path y = m·x. Woolly has grass seeds for exactly 4.5 area units. Which slope must the path have?',
+ calc(S){S.A=S.q**3/6;S.T=2.8},keep:S=>({}),
+ draw(S,f){const ok=S.q===3,m=S.q,k=Math.min(48,210/Math.max(9.5,m*m)),sc=m>3.1?.42:1,X=x=>300+78*x*(m>3.1?.75:1),Y=y=>270-23*y*(m>3.1?.38:1),u=tr(f,.1,.85),n=Math.max(6,Math.round(m*6));return sky(f)+pim(112,178,ok&&f>.9,f)+pan(206,30,490,262)+ln(`M${X(0)} 44V284M216 ${Y(0)}H690`,C.i,2)+[...Array(n)].map((_,i)=>{const a=m*i/n,b=m*(i+1)/n,c=(a+b)/2;return (i+1)/n<=u+.001?`<path d="M${ff(X(a))} ${ff(Y(m*a))}L${ff(X(b))} ${ff(Y(m*b))}L${ff(X(b))} ${ff(Y(b*b))}L${ff(X(a))} ${ff(Y(a*a))}z" fill="${i%2?'#7cc16a':'#94d182'}" stroke="#fff" stroke-width="1"/>`:''}).join('')+cu(x=>x*x,-.6,m+.06,X,Y,C.b)+ln(`M${ff(X(-.3))} ${ff(Y(-.3*m))}L${ff(X(m+.2))} ${ff(Y(m*(m+.2)))}`,'#c9945a',6)+ci(ff(X(m)),ff(Y(m*m)),6,Y_,st)+lw(ff(X(m)),ff(Y(0)+18),'x = '+m,C.i,'middle')+lw(222,64,'area '+ff(S.A*u*u*(3-2*u)),'#2a6a34')+(f>.9?lw(400,324,ok?'m³/6 = 27/6 = 4.5: every seed is used':S.A<4.5?'seeds are left over: only '+S.A.toFixed(2):S.A.toFixed(2)+': not enough seeds',C.i,'middle'):'')},
+ read:S=>[['common points','0 and '+S.q],['area m³/6',S.A.toFixed(2)]],key:'',
+ guess:{q:'How long is a vertical strip at x?',o:['mx − x²','x² − mx','mx + x²'],c:0,r:'Upper minus lower.'},
+ go:'Area exactly 4.5.',ok:S=>S.q===3,hit:'∫₀³ (3x − x²) dx = 27/2 − 9 = 4.5.',miss:S=>S.A<4.5?'Steeper.':'Flatter.',
+ pic:S=>{const m=S.q,X=x=>40+62*x,Y=y=>196-150*y/Math.max(1,m*m/4);return ln('M20 196H392M40 212V14',C.m,1.5)+`<path d="M${P(x=>m*x-x*x,0,m,X,Y)}z" fill="#bfe6d8" stroke="${C.s}" stroke-width="3.5"/>`+lab(160,30,'strip length mx − x²',C.s)+mid(X(m),214,m)+lab(210,60,`1/6 · ${m}³ = ${S.A.toFixed(2)}`,C.g)},alt:'Difference of line and parabola',sync:'q',
+ steps:[{p:'Meet: x² = mx: x = 0 and x = m.'},
+ {p:'∫₀ᵐ (mx − x²) dx',q:'= ?',o:['m³/6','m²/2','m³/3'],c:0,r:'m³/2 − m³/3.'},
+ {p:'y² = 4x and y = 2x − 4: which strips?',q:'',o:['flat ones: ∫ (right − left) dy','vertical ones'],c:0,r:'Flat: only one piece. Area 9.'}],
+ res:'parabola and line: |a|/6 · (x₂ − x₁)³',
+ ck:[()=>{const a=pick([-1,-2,0]),b=pick([1,2,3,4]),k=pick([1,2]);return{q:`y = ${k>1?k:''}x² and a line meet at x = ${sg(a)} and x = ${b}. Area between them? (2 decimals)`,a:+(k*(b-a)**3/6).toFixed(2),tol:.02,u:'',h:'|a|/6 · (x₂ − x₁)³',s:`${k}/6 · ${b-a}³ = ${+(k*(b-a)**3/6).toFixed(2)}.`,t:k>1?[[+((b-a)**3/6).toFixed(2),'The factor '+k+' is missing.']]:[]}},
+ ()=>{const a=pick([1,2,3]);return{q:`Area between y² = ${4*a===4?'4':4*a}x and the line x = ${a}? (2 decimals)`,a:+(8*a*a/3).toFixed(2),tol:.02,u:'',h:'two branches: 2 ∫ 2√(ax) dx',s:`8 · ${a*a}/3 = ${+(8*a*a/3).toFixed(2)}.`,t:[[+(4*a*a/3).toFixed(2),'Both branches count.']]}}]},
+{n:'The fence on the round island',btn:'Build the fence',sec:2.8,v:{q:150},sl:{q:['Angle θ of the slice',30,180,15,'°']},
+ story:'The third island is a circle with radius 2. For Woolly a straight fence shall cut off a cap with the area π − 2 (about 1.14). Seen from the centre, the fence has the angle θ. How large must θ be?',
+ calc(S){const t=S.q*Math.PI/180;S.s=2*t;S.t=2*Math.sin(t);S.A=S.s-S.t;S.T=2.6},keep:S=>({}),
+ draw(S,f){const ok=S.q===90,cx=430,cy=168,R=112,t=S.q*Math.PI/180*tr(f,.05,.45),a0=Math.PI/2-t/2,A=a=>`${ff(cx+R*Math.cos(a))} ${ff(cy-R*Math.sin(a))}`,arc=[...Array(31)].map((_,i)=>A(a0+t*i/30)).join('L'),g=tr(f,.5,.8);return sky(f)+pim(112,178,ok&&f>.9,f)+`<path d="M${cx-R} ${cy+20}L${cx-40} ${cy+R+36}L${cx+10} ${cy+R+64}L${cx+60} ${cy+R+30}L${cx+R} ${cy+20}z" fill="#a98250" ${st}/>`+ci(cx,cy,R,'#94d182',st)+`<path d="M${cx} ${cy}L${arc}z" fill="#ffe08a" opacity=".85"/>`+(g>0?`<path d="M${cx} ${cy}L${A(a0)}L${A(a0+t)}z" fill="#8fc4ff" opacity="${ff(g)}"/><path d="M${arc}z" fill="#ff9a7a" opacity="${ff(g)}"/>`:'')+(f>.6?`<path d="M${A(a0)}L${A(a0+t)}" stroke="#6a4a2c" stroke-width="6"/>`:'')+ci(cx,cy,5,C.i)+lw(cx,cy+22,'θ = '+S.q+'°',C.i,'middle')+lw(566,110,'slice '+S.s.toFixed(2),'#8a6a00')+lw(566,134,'triangle '+S.t.toFixed(2),C.b)+lw(566,158,'cap '+S.A.toFixed(2),C.g)+(f>.88?lw(400,330,ok?'π − 2: just right for Woolly':S.A<1.14?'too small: '+S.A.toFixed(2):'too large: '+S.A.toFixed(2),C.i,'middle'):'')},
+ read:S=>[['slice ½ r²θ',S.s.toFixed(2)],['triangle ½ r² sin θ',S.t.toFixed(2)],['cap',S.A.toFixed(2)]],key:'',
+ guess:{q:'In ½ r² θ the angle must be given in …',o:['degrees','radians'],c:1,r:'90° is π/2.'},
+ go:'A cap of π − 2.',ok:S=>S.q===90,hit:'½ · 4 · (π/2 − 1) = π − 2.',miss:S=>S.A<1.14?'A larger angle.':'A smaller angle.',
+ pic:S=>{const X=d=>40+1.85*d,Y=a=>200-27*a;return ln('M20 200H392M40 216V14',C.m,1.5)+cu(d=>2*d*Math.PI/180,0,180,X,Y,'#9a6a00',3)+cu(d=>2*Math.sin(d*Math.PI/180),0,180,X,Y,C.b,3)+ln(`M${X(S.q)} ${ff(Y(S.s))}V${ff(Y(S.t))}`,C.g,6)+lab(60,40,'slice','#9a6a00')+lab(60,62,'triangle',C.b)+lab(60,84,'difference = cap',C.g)+mid(X(90),218,'90°',C.m)},alt:'Slice and triangle area',sync:'q',
+ steps:[{p:'Slice: θ/(2π) of πr² = ½ r² θ.'},
+ {p:'Triangle with two sides r and the angle θ:',q:'',o:['½ r² sin θ','½ r² cos θ'],c:0,r:'½ a b sin γ.'},
+ {p:'Ellipse x²/9 + y²/4 = 1: area?',q:'',o:['6π','36π','13π'],c:0,r:'π a b.'}],
+ res:'cap = ½ r² (θ − sin θ)',
+ ck:[()=>{const r=pick([2,4,6]),[d,t,s]=pick([[90,'π/2',Math.PI/2-1],[180,'π',Math.PI]]);return{q:`Circle with radius ${r}: cap for θ = ${d}°? (2 decimals)`,a:+(r*r/2*s).toFixed(2),tol:.03,u:'',h:`½ · ${r*r} · (${t} − sin θ)`,s:`${(r*r/2*s).toFixed(2)}.`,t:[[+(r*r/2*(s+(d===90?1:0))).toFixed(2),d===90?'Take away the triangle.':'Half a circle.']].filter(([a])=>Math.abs(a-r*r/2*s)>.05)}},
+ ()=>{const a=pick([3,4,5]),b=pick([1,2]);return pick([0,1])?{q:`Ellipse x²/${a*a} + y²/${b*b} = 1: area = k·π. k = ?`,a:a*b,u:'',h:'π a b',s:`${a} · ${b} = ${a*b}.`,t:[[a*a*b*b,'a and b, not their squares.']]}:{q:`|x| + |y| ≤ ${a}: area?`,a:2*a*a,u:'',h:'a square standing on its corner',s:`2 · ${a*a} = ${2*a*a}.`,t:[[a*a,'Four triangles with ½ a² each.']]}}]},
+{n:'The line through the well',btn:'Draw the border',sec:3,v:{q:0},sl:{q:['Slope m of the border',-1,5,.5,'']},
+ story:'On the fourth island the sea comes up in the parabola y = x². The border runs straight through the well at (1, 3). The piece between border and parabola belongs to the grumpy neighbour, so Pim wants to keep it <b>as small as possible</b>. Which slope?',
+ calc(S){S.D=S.q*S.q-4*S.q+12;S.A=S.D**1.5/6;S.T=2.8},keep:S=>({}),
+ draw(S,f){const ok=S.q===2,m=S.q*tr(f,.1,.6)+0*(1-tr(f,.1,.6)),D=m*m-4*m+12,a=(m-Math.sqrt(D))/2,b=(m+Math.sqrt(D))/2,X=x=>410+46*x,Y=y=>276-9.6*y,L=x=>3+m*(x-1);return sky(f)+pim(112,178,ok&&f>.9,f)+pan(206,30,490,262)+`<clipPath id="cv"><rect x="208" y="32" width="486" height="258"/></clipPath><g clip-path="url(#cv)">`+ar(x=>x*x,()=>40,-5,5.4,X,Y,'#a9d3f2',.35)+ln(`M${X(0)} 44V284M216 ${Y(0)}H690`,C.m,1.5)+ar(L,x=>x*x,a,b,X,Y,'#ff9a7a',.75)+cu(x=>x*x,-4.5,5.2,X,Y,C.b)+ln(`M${ff(X(a-.3))} ${ff(Y(L(a-.3)))}L${ff(X(b+.3))} ${ff(Y(L(b+.3)))}`,'#8a5a34',5)+ci(ff(X(a)),ff(Y(a*a)),6,Y_,st)+ci(ff(X(b)),ff(Y(b*b)),6,Y_,st)+'</g>'+ci(X(1),Y(3),9,'#3f6fb0',st)+lw(X(1)+14,Y(3)+18,'well','#26407a')+lw(222,62,'neighbour: '+(D**1.5/6).toFixed(2),C.g)+lw(222,86,'best: 3.77',C.s)+(f>.88?lw(400,324,ok?'the well is exactly the middle of the border':'the neighbour gets '+S.A.toFixed(2)+': too much',C.i,'middle'):'')},
+ read:S=>[['D = m² − 4m + 12',S.D],['area D^(3/2)/6',S.A.toFixed(2)]],key:'',
+ guess:{q:'Parabola y = x² and a line, D of the difference. The area is …',o:['D^(3/2)/6','D/6'],c:0,r:'x₂ − x₁ = √D, and (√D)³/6.'},
+ go:'The smallest area.',ok:S=>S.q===2,hit:'D = (m − 2)² + 8: smallest at m = 2.',miss:S=>S.q<2?'Steeper.':'Flatter.',
+ pic:S=>{const X=m=>90+52*m,Y=a=>204-16*a,A=m=>(m*m-4*m+12)**1.5/6;return ln('M20 204H392M90 218V12',C.m,1.5)+cu(A,-1,5,X,Y,C.b,3.5)+ci(X(S.q),ff(Y(S.A)),7,C.g)+mid(X(2),222,'2',C.s)+lab(150,30,'area as a function of m',C.b)},alt:'Area as a function of the slope',sync:'q',
+ steps:[{p:'x² = 3 + m(x − 1): x² − mx + m − 3 = 0.'},
+ {p:'D',q:'= ?',o:['m² − 4m + 12','m² + 4m − 12'],c:0,r:'m² − 4(m − 3).'},
+ {p:'Middle of the two points: (x₁ + x₂)/2',q:'= ?',o:['m/2 = 1: the well','0'],c:0,r:'The point is the middle of the chord.'}],
+ res:'smallest area: the point halves the chord',
+ ck:[()=>{const k=pick([2,3,6]);return{q:`The area under y = x² from 0 to k is ${k**3/3}. k = ?`,a:k,u:'',h:'k³/3',s:`k³ = ${k**3}.`,t:[[k**3,'Take the cube root.']]}},
+ ()=>{const c=pick([1,4,9]),r=Math.sqrt(c);return{q:`The line y = ${c} cuts a piece off y = x². Its area? (2 decimals)`,a:+((2*r)**3/6).toFixed(2),tol:.02,u:'',h:`from −${r} to ${r}`,s:`${2*r}³/6 = ${((2*r)**3/6).toFixed(2)}.`,t:[[+(2*r**3/3).toFixed(2),'That is the area under the parabola.']]}}]},
+{n:'The island in orbit',btn:'Let it fly',sec:4,v:{q:12},sl:{q:['Speed v at the far point',1,12,1,'']},
+ story:'The fifth island circles the great lamp on an ellipse. At the near point (distance 2) it flies with the speed 12. Its line to the lamp must sweep <b>equal areas in equal times</b>, or it leaves its path. How fast must it be at the far point, at the distance 6?',
+ calc(S){S.n=12;S.f=S.q*3;S.T=3.8},keep:S=>({}),
+ draw(S,f){const ok=S.q===4,e=.5,a=128,b=a*Math.sqrt(1-e*e),cx=430,cy=158,sx=cx+a*e,E=M=>{let x=M;for(let i=0;i<30;i++)x=M+e*Math.sin(x);return x},pt=M=>{const q=E(M);return[cx+a*Math.cos(q),cy-b*Math.sin(q)]},k=S.q/4,M=ok?f*2*Math.PI:Math.min(f*2*Math.PI,Math.PI),pos=ok||f<.5?pt(M):(()=>{const p=pt(Math.PI),u=(f-.5)*2,d=S.q<4?1:-1;return[p[0]-(d<0?170*u:-200*u),p[1]+(d>0?60*u*u+30*u:110*u)]})(),sl=(m0,c)=>`<path d="M${sx} ${cy}L${[...Array(13)].map((_,i)=>pt(m0-.26+.52*i/12).map(ff).join(' ')).join('L')}z" fill="${c}" opacity=".75"/>`;return rc(0,0,720,366,'#26305e')+[...Array(40)].map((_,i)=>ci((i*157)%720,8+(i*67)%300,1.2,W)).join('')+[...Array(9)].map((_,i)=>cloud(-20+i*92,356,1.4,.5)).join('')+pim(112,178,ok&&f>.9,f)+`<ellipse cx="${cx}" cy="${cy}" rx="${a}" ry="${ff(b)}" fill="none" stroke="#8fa0d8" stroke-width="2.5" stroke-dasharray="6 6"/>`+(f>.1?sl(0,'#ffb07a'):'')+(f>.5&&ok?sl(Math.PI,'#8ff0c0'):'')+ci(sx,cy,15,'#ffe08a',st)+ci(sx,cy,28,'#ffe08a','opacity=".3"')+ln(`M${sx} ${cy}L${ff(pos[0])} ${ff(pos[1])}`,W,1.5)+isle(ff(pos[0])*1,ff(pos[1])*1,15)+lw(cx+a+10,cy+5,'12','#ffb07a')+lw(cx-a-12,cy+5,S.q,ok?'#8ff0c0':'#ff9a7a','end')+lw(sx+6,cy+44,'lamp',Y_,'middle')+(f>.9?lw(400,324,ok?'2 · 12 = 6 · 4: both slices are equally large':S.q<4?'too slow: it falls towards the lamp':'too fast: it flies away',Y_,'middle'):'')},
+ read:S=>[['near: ½ r v','½ · 2 · 12 = 12'],['far: ½ r v',`½ · 6 · ${S.q} = ${S.f}`]],key:'',
+ guess:{q:'Near the lamp the slice is short. So in the same time it must be …',o:['wide: the island is fast','narrow: the island is slow'],c:0,r:'Kepler found this in 1609 for the planet Mars.'},
+ go:'Equal areas per second.',ok:S=>S.q===4,hit:'r₁v₁ = r₂v₂: 24 = 6v.',miss:S=>S.q<4?'Faster.':'Slower.',
+ pic:S=>{const t=(x,y,r,v,c)=>`<path d="M${x} ${y}L${x+r} ${ff(y-v/2)}L${x+r} ${ff(y+v/2)}z" fill="${c}" ${st}/>`;return t(40,70,60,96,'#ffb07a')+lab(120,50,'r = 2, v = 12')+lab(120,74,'area 12',C.g)+t(40,176,180,S.q*8,'#8ff0c0')+lab(236,164,'r = 6, v = '+S.q)+lab(236,188,'area '+S.f,S.q===4?C.s:C.g)},alt:'Two triangles with equal area',sync:'q',
+ steps:[{p:'In a short time the line sweeps a thin triangle: ½ · r · v · dt.'},
+ {p:'Whole ellipse in the time T:',q:'area per second?',o:['π a b / T','2π a / T'],c:0,r:'Area of the ellipse divided by T.'},
+ {p:'Halley: nearest 0.6, farthest 35 (AU). Ratio of the speeds?',q:'',o:['about 60','about 3400','1'],c:0,r:'35 ÷ 0.6.'}],
+ res:'½ r v = π a b / T',
+ ck:[()=>{const r=pick([1,2,3]),k=pick([2,3,5]),v=pick([2,4,6]);return{q:`Nearest point: distance ${r}, speed ${k*v}. Farthest point: distance ${k*r}. Speed there?`,a:v,u:'',h:'r₁v₁ = r₂v₂',s:`${r*k*v} ÷ ${k*r} = ${v}.`,t:[[k*k*v,'Far away it is slower.']]}},
+ ()=>{const [q,a,h,s]=pick([['y = √x from 0 to 6, turned about the x-axis: volume = k·π. k = ?',18,'π ∫ x dx','36/2 = 18.'],['Mean value of x² on [0, 6]?',12,'(1/6) ∫ x² dx','72/6 = 12.'],['v = 6t − t² from t = 0 to 9: distance?',72,'zero at 6: 36 + 36','Displacement 0, distance 72.'],['A planet covers 1/400 of the disc of its star. Ratio of the radii r/R?',.05,'area ratio = (r/R)²','√(1/400) = 1/20.']]);return{q,a,u:'',h,s,t:[]}}]},
+{n:'The last page of the atlas',boss:1,btn:'Draw the map',sec:4.6,wait:'The last island is hidden in fog. Three areas will blow it away.',won:'The fog tears open …',freed:'There it lies: an island shaped like a sheep. Woolly cannot believe it. Pim writes one word under the map: "Home".',
+ make(S){const m=pick([3,6]),k=pick([1,2]),r=pick([2,4]),c=pick([1,2,3]);S.q=m;
+  return{text:`Fog 1 lies between line and parabola, fog 2 crosses the axis, fog 3 lies on its side.`,hits:[
+  {q:`<b>Hit 1.</b> Area between y = x² and y = ${m}x?`,a:m**3/6,u:'',h:'m³/6',s:`${m**3}/6 = ${m**3/6}.`,t:[[m**3/2,'Take away the parabola.'],[m**3/3,'Upper minus lower.']]},
+  {q:`<b>Hit 2.</b> Area between y = ${4*k}x³ and the x-axis from −1 to ${c}?`,a:k+k*c**4,u:'',h:'cut at 0',s:`${k} + ${k*c**4} = ${k+k*c**4}.`,t:[[k*c**4-k,'That is the integral.']]},
+  {q:`<b>Hit 3.</b> Area between x = y² and x = ${r*r}? (2 decimals)`,a:+((2*r)**3/6).toFixed(2),tol:.03,u:'',h:`y from −${r} to ${r}`,s:`${2*r}³/6 = ${((2*r)**3/6).toFixed(2)}.`,t:[[+((2*r)**3/12).toFixed(2),'Both branches.']]}]}},
+ calc(S){S.T=4},
+ draw(S,f,{boss}){const win=boss.hp<=0,k=3-boss.hp,o=win?tr(f,0,.5):0;return sky(f)+`<path d="M330 130q-34 -4 -34 26q-30 20 0 40q-2 30 34 26q20 24 48 6q30 20 54 -4q34 8 38 -22q34 -14 12 -42q0 -32 -36 -30q-22 -26 -50 -8q-36 -22 -66 8z" fill="#94d182" ${st}/><path d="M476 150q34 -16 52 8q12 22 -8 32q-28 10 -44 -10z" fill="#6a8f5a" ${st}/>`+ci(508,160,4,W)+rc(360,222,14,34,'#a98250',st)+rc(430,222,14,34,'#a98250',st)+(win?ci(400,160,10,'#8fc4ff',st):'')+[0,1,2].map(i=>i<k&&!win?'':[...Array(4)].map((_,j)=>cloud(300+i*78+(j%2)*26-(win?260*o*(i<1?1:-1):0)+6*Math.sin(f*6+j+i),110+j*40,1.5,win?1-o:.97)).join('')).join('')+pim(112,178,win&&f>.3,f)+hp(302,14,boss)},
+ read:(S,f,b)=>[['fog banks',b.hp>0?b.hp:'none'],['path','y = '+S.q+'x']]}
+],
+ idea:'Every area is a pile of thin strips, and every strip has only one question: how long is it? Upper minus lower, or right minus left. Where the border changes, you cut. Some shapes come so often that you know their area by heart: the sixth part of the parabola, the cap of the circle.',
+ teach:{q:'Draw the parabola y = x² from −2 to 2 on squared paper, cut it off at the height 4 and draw the box around it. Count the little squares inside the arch and in the whole box. Ask somebody to guess the fraction first.',a:'The box has 4 · 4 = 16 units, the arch about 10.7: two thirds. Archimedes proved this more than 2200 years ago, without integrals: he put a triangle into the arch, then two smaller ones, then four … Their areas are 8 + 2 + 1/2 + …, each step a quarter of the one before. The sum is 8 · 4/3 = 32/3.'},
+ reward:{t:'Equal areas in the sky',p:'For years Johannes Kepler calculated with the observations of Tycho Brahe, always again with Mars, and with pen and paper. In 1609 he published what he had found: the line from the Sun to the planet covers equal areas in equal times. Without knowing why. Later Newton could show: it must be so for every force that always points to the Sun. Today this law tells us when a comet will be back, and even how large planets around other stars are: from the area of starlight they cover.'}});
+
+}
+</script></body></html>

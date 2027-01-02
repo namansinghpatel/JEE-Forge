@@ -1,0 +1,119 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8">
+<title>The space station with six arms</title>
+<meta name="claude:search" content="Coordination number, isomers, spin, colour, stability">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<link rel="stylesheet" href="quest.css"></head><body>
+<header class="w"><h1>The space station with six arms</h1><p>Station Cobalt-3 floats in the dark. Its shape is that of a complex: one centre, six arms. A storm of dust has torn everything off. Rebuild it.</p><div id="xp"></div></header>
+<nav class="w" id="map" aria-label="Stages"></nav>
+<main class="w"><section id="sim" aria-label="Simulator"><svg id="riv" viewBox="0 0 720 366" role="img" aria-label="Moving picture of this stage"></svg>
+<div id="ctl"><div id="read"></div><div id="sl"></div><div><button class="go" id="run">Launch</button></div><div id="say" role="status"></div><div id="key"></div></div></section>
+<section id="les"></section></main>
+<div class="w foot"><button id="free">Revision mode: open all stages</button><a href="../index.html">All games and flash sheets</a></div>
+<script src="quest.js"></script>
+<script>
+{
+const C={b:'#1d5fb8',s:'#0c7d74',g:'#b3202a',i:'#1c2454',m:'#59608a'},
+ mid=(x,y,s,c=C.i)=>txt(x,y,s,`text-anchor="middle" style="fill:${c}"`),
+ lab=(x,y,s,c=C.i,a='start')=>txt(x,y,s,`text-anchor="${a}" style="fill:${c}"`),
+ rc=(x,y,w,h,c,o='')=>`<rect x="${x}" y="${y}" width="${Math.max(0,w)}" height="${Math.max(0,h)}" fill="${c}" ${o}/>`,
+ ci=(x,y,r,c,o='')=>`<circle cx="${x}" cy="${y}" r="${r}" fill="${c}" ${o}/>`,
+ ln=(d,c=C.i,w=2.5,o='')=>`<path d="${d}" fill="none" stroke="${c}" stroke-width="${w}" stroke-linecap="round" stroke-linejoin="round" ${o}/>`,
+ dash='stroke-dasharray="7 7"',hp=(x,y,b)=>[0,1,2].map(i=>rc(x+i*39,y,33,14,i<b.hp?'#d2452c':'#fff',`rx="7" stroke="#1c2454" stroke-width="2"`)).join('');
+const W='#fff',Y_='#ffe08a',lw=(x,y,s,c=W,a='start')=>txt(x,y,s,`text-anchor="${a}" style="fill:${c}"`),ff=x=>x.toFixed(1),st=`stroke="${C.i}" stroke-width="2.5"`,ss=`stroke="#dfe6f5" stroke-width="2"`,
+ sky=()=>rc(0,0,720,366,'#141a3a')+[...Array(40)].map((_,i)=>ci((i*137)%720,(i*89)%330,1+(i%3)*.6,'#fff',`opacity="${ff(.4+(i%5)*.12)}"`)).join('')+`<path d="M0 366Q360 268 720 366z" fill="#3f7fb8"/><path d="M90 346Q200 306 300 322Q260 344 190 350z" fill="#5fa868"/><path d="M420 322Q520 312 600 342Q500 346 420 322z" fill="#5fa868"/>`,
+ P6=(R,sq=.42)=>[[0,-R],[0,R],[R*.94,-R*.3],[-R*.94,R*.3],[R*.6,R*sq],[-R*.6,-R*sq]],
+ hub=(x,y,t='Co')=>ci(x,y,32,'#8e44ad',ss)+ci(x,y,32,'none',`stroke="#c9a6dd" stroke-width="2" stroke-dasharray="5 7"`)+mid(x,y+6,t,W),
+ pod=(x,y,t,c)=>ci(ff(x),ff(y),20,c,ss)+`<text x="${ff(x)}" y="${ff(y+5)}" text-anchor="middle" style="fill:${c==='#cfe86a'?C.i:'#fff'};font-size:15px">${t}</text>`,
+ arm=(x,y,a,b)=>ln(`M${x} ${y}L${ff(a)} ${ff(b)}`,'#9fb0d0',5),
+ astro=(x,y,ok,t=0)=>`<g transform="translate(${ff(x)} ${ff(y+4*Math.sin(t*8))})">${rc(-20,18,40,44,'#e9eef5',`rx="12" ${st}`)}${rc(-12,26,24,14,'#d2452c','rx="3"')}${ci(0,0,24,'#e9eef5',st)}${ci(0,1,17,'#f3d3ae',st)}${ci(-6,-1,2.2,C.i)}${ci(6,-1,2.2,C.i)}${ln(ok?'M-6 7q6 6 12 0':'M-5 10q5 -5 10 0',C.i,2.2)}${ln('M-20 30L-34 42M20 30L34 20','#e9eef5',8)}${ln('M-8 62V76M8 62V76','#e9eef5',9)}</g>`,
+ tr=(f,a,b)=>Math.min(1,Math.max(0,(f-a)/(b-a))),
+ comp=l=>l<430?['yellow-green','#b9cf3a']:l<470?['yellow','#f0d030']:l<490?['orange','#ee8a2a']:l<510?['red','#d8362e']:l<550?['purple','#9a3fb0']:l<570?['violet','#6a45c0']:l<610?['blue','#2a62d0']:['blue-green','#2aa5a8'],
+ spec=l=>l<430?'#6a2fb0':l<480?'#1d4fd0':l<500?'#1d9ab0':l<560?'#3fa34d':l<590?'#e8d030':l<620?'#e0902a':'#d2332c';
+Quest({key:'coordination-compounds',rank:['Cadet','Dock worker','Space fitter','Spin officer','Light officer','Claw master','Captain of Cobalt-3'],levels:[
+{n:'What is bolted, what floats?',btn:'Fire the silver',sec:2.8,v:{q:6},sl:{q:['Ammonia for each CoCl₃',3,6,1,'']},
+ story:'The station needs two free chloride ions for its engine: only ions outside the bracket can fly. The store gives you CoCl₃ with 3, 4, 5 or 6 NH₃. Cobalt always holds exactly six partners. How many NH₃ do you take?',
+ calc(S){S.o=S.q-3;S.T=2.6},keep:S=>({}),
+ draw(S,f){const ok=S.q===5,x=300,y=150,Q=P6(96),n=S.q,u=tr(f,.1,.5);return sky()+astro(90,170,ok&&f>.7,f)+Q.map(([a,b])=>arm(x,y,x+a,y+b)).join('')+[0,3,5,2,4,1].map((i,k)=>{const [a,b]=Q[i];return k<n?pod(x+a,y+b,'NH₃','#1d5fb8'):pod(x+a,y+b,'Cl','#3f9a4a')}).join('')+hub(x,y)+[...Array(3)].map((_,k)=>{if(k>=S.o)return'';const a=470+30*Math.sin(f*9+k*2),b=70+70*k;return pod(a*(1-u)+590*u,b,'Cl⁻','#3f9a4a')}).join('')+[0,1,2].map(k=>u>0?pod(700-72*u+(k<S.o?0:0),70+70*k,'Ag⁺','#9aa3b5'):'').join('')+(f>.85?lw(360,344,S.o?S.o+' AgCl, '+(S.o+1)+' ions'+(ok?': the engine starts':''):'nothing happens: all chloride is bolted on',W,'middle'):'')},
+ read:S=>[['formula',`[Co(NH₃)${S.q===6?'₆':['₃','₄','₅'][S.q-3]}${S.q<6?'Cl'+(S.q===5?'':S.q===4?'₂':'₃'):''}]${S.o?'Cl'+(S.o===1?'':S.o===2?'₂':'₃'):''}`],['outside',S.o+' Cl⁻']],key:'',
+ guess:{q:'[Co(NH₃)₆]Cl₃ falls in water into …',o:['10 particles','4 ions'],c:1,r:'The bracket stays one particle. Three Cl⁻ come off.'},
+ go:'Get exactly two free chloride ions.',ok:S=>S.q===5,hit:'5 NH₃ + 1 Cl = 6 places. Two Cl⁻ are outside.',miss:S=>S.q>5?'Too many free ions.':'Too few free ions.',
+ pic:S=>lab(20,34,'six places:')+[...Array(6)].map((_,i)=>ci(44+56*i,72,22,i<S.q?'#1d5fb8':'#3f9a4a',`stroke="${C.i}" stroke-width="2"`)+mid(44+56*i,77,i<S.q?'NH₃':'Cl',W)).join('')+lab(20,136,'outside:')+[...Array(3)].map((_,i)=>ci(44+56*i,172,22,i<S.o?'#3f9a4a':'#eef2f8',`stroke="${C.i}" stroke-width="2"`)+mid(44+56*i,177,i<S.o?'Cl⁻':'',W)).join('')+lab(210,177,(S.o+1)+(S.o?' ions':' particle'),C.g),alt:'Places inside and outside',sync:'q',
+ steps:[{p:'Cobalt(III) wants six donor atoms.'},
+ {p:'5 NH₃: one place is free.',q:'Who takes it?',o:['a Cl⁻','nobody'],c:0,r:'It is then held by both valencies.'},
+ {p:'And with en (two teeth): how many en fill the six places?',q:'',o:['3','6'],c:0,r:'Count donor atoms.'}],
+ res:'AgCl = Cl⁻ outside the bracket; CN = donor atoms',
+ ck:[()=>{const [f,a,s]=pick([['[Co(en)₃]³⁺',6,'3 × 2'],['[Cr(ox)₂(H₂O)₂]⁻',6,'2 × 2 + 2'],['[Ca(EDTA)]²⁻',6,'1 × 6'],['[Ag(NH₃)₂]⁺',2,'2 × 1'],['[PtCl₂(en)]',4,'2 + 2'],['[Fe(CO)₅]',5,'5 × 1']]);return{q:`Coordination number in ${f}?`,a,u:'',h:'en, ox: 2 teeth. EDTA: 6.',s:`${s} = ${a}.`,t:[]}},
+ ()=>{const [f,a]=pick([['K₄[Fe(CN)₆]',2],['K₃[Fe(CN)₆]',3],['[Ni(CO)₄]',0],['[Co(NH₃)₅Cl]Cl₂',3],['K₂[PtCl₆]',4],['[Cr(H₂O)₄Cl₂]Cl',3],['K₃[Co(C₂O₄)₃]',3]]);return{q:`Oxidation number of the metal in ${f}?`,a,u:'',h:'CN⁻, Cl⁻: −1. C₂O₄²⁻: −2. NH₃, CO, H₂O: 0.',s:`${a>0?'+':''}${a}.`,t:[]}}]},
+{n:'Opposite, please!',btn:'Dock',sec:2.6,v:{q:60},sl:{q:['Angle between the two sails',60,180,30,'°']},
+ story:'The two solar sails (Cl) must sit trans to each other, otherwise the station tumbles. The first sail is already on. At which angle do you dock the second?',
+ calc(S){S.T=2.4},keep:S=>({}),
+ draw(S,f){const ok=S.q===180,bad=S.q%90,x=340,y=168,R=104,u=tr(f,.05,.5),w=f>.55&&!ok?(bad?0:10*Math.sin(f*30)):0,an=-90+S.q,r=an*Math.PI/180,D=R+(1-u)*150+(bad&&f>.5?(f-.5)*300:0),sail=(a,t)=>`<g transform="translate(${ff(x+a[0])} ${ff(y+a[1])}) rotate(${ff(t)})">${rc(-34,-46,68,44,'#3f9a4a',ss)}${ln('M-34 -24H34M-11 -46V-2M11 -46V-2','#bfe6c8',2)}${ci(0,0,14,'#3f9a4a',ss)}</g>`;return sky()+astro(90,170,ok&&f>.7,f)+`<g transform="rotate(${ff(w)} ${x} ${y})">`+[[R*.94,-R*.1],[-R*.94,R*.1],[R*.5,R*.42],[-R*.5,-R*.42],[0,-R],[0,R]].map(([a,b])=>arm(x,y,x+a,y+b)).join('')+[[R*.94,-R*.1],[-R*.94,R*.1],[-R*.5,-R*.42]].map(([a,b])=>pod(x+a,y+b,'NH₃','#1d5fb8')).join('')+(ok?pod(x+R*.5,y+R*.42,'NH₃','#1d5fb8'):'')+sail([0,-R],0)+hub(x,y)+sail([D*Math.cos(r),D*Math.sin(r)*(ok?.95:1)],an+90)+`</g>`+lw(560,60,S.q+'°',Y_)+(f>.85?lw(360,352,ok?'trans: everything in balance':S.q===90?'cis: the station tumbles':'there is no place at this angle',W,'middle'):'')},
+ read:S=>[['angle',S.q+'°'],['name',S.q===180?'trans':S.q===90?'cis':'no arm there']],key:'',
+ guess:{q:'How many cis and trans forms has a tetrahedral Ma₂b₂?',o:['two: cis and trans','only one form'],c:1,r:'In a tetrahedron every corner is a neighbour of every other one: 109.5°.'},
+ go:'Dock the second sail trans.',ok:S=>S.q===180,hit:'Opposite ends of one axis: 180°.',miss:S=>S.q===90?'That is cis: neighbours.':'The arms of an octahedron stand at 90° and 180° only.',
+ pic:S=>[['cis',90],['trans',180]].map(([t,a],i)=>{const x=100+190*i,y=112;return[[0,-58],[0,58],[58,0],[-58,0],[32,26],[-32,-26]].map(([p,q],k)=>ln(`M${x} ${y}L${x+p} ${y+q}`,C.i,2.5)+ci(x+p,y+q,12,k===0||(a===90?k===2:k===1)?'#3f9a4a':'#1d5fb8')).join('')+ci(x,y,15,'#8e44ad')+mid(x,206,t+' '+a+'°',S.q===a?C.g:C.m)}).join('')+lab(150,226,'green: Cl'),alt:'Cis and trans',sync:'q',
+ steps:[{p:'[Co(NH₃)₄Cl₂]⁺: cis (violet) and trans (green).'},
+ {p:'Three equal ones, Ma₃b₃:',q:'How many forms?',o:['2: fac and mer','3'],c:0,r:'On one face, or along a belt.'},
+ {p:'[Co(en)₂Cl₂]⁺: which form has a mirror twin?',q:'',o:['cis','trans'],c:0,r:'Trans has a mirror plane through both rings.'}],
+ res:'cis 90°, trans 180°; rings make propellers',
+ ck:[()=>{const [f,a,s]=pick([['[Co(NH₃)₄Cl₂]⁺ (geometrical)',2,'cis, trans'],['[Co(NH₃)₃Cl₃] (geometrical)',2,'fac, mer'],['[Pt(NH₃)(py)ClBr], square (geometrical)',3,'three partners can stand opposite to NH₃'],['[Co(en)₂Cl₂]⁺ (all, with mirror images)',3,'trans, and cis as a pair'],['[Co(en)₃]³⁺ (all, with mirror images)',2,'a left and a right propeller'],['[Pt(NH₃)₂Cl₂], square (geometrical)',2,'cis, trans'],['Ma₂b₂c₂, octahedron (geometrical)',5,'aa bb cc, three with one pair, one with none']]);return{q:`How many stereoisomers: ${f}?`,a,u:'',h:'Who can be opposite? Is there a mirror plane?',s:`${a}: ${s}.`,t:f.includes('en)₂')?[[2,'The cis form is a pair of twins.']]:[]}}]},
+{n:'The magnet dock',btn:'Switch on',sec:2.8,v:{q:80},sl:{q:['Gap Δ made by the ligands',80,400,40,' kJ/mol']},
+ story:'The iron core (Fe²⁺, d⁶) is a magnet and pulls scrap towards the station. Only if all its electrons are paired does it let go. Pairing costs P = 210 kJ/mol. Choose ligands with a gap that is large enough, but below 320: stronger ones are not on board.',
+ calc(S){S.lo=S.q>210;S.T=2.6},keep:S=>({}),
+ draw(S,f){const ok=S.lo&&S.q<320,u=tr(f,.1,.45),g=S.q*.34*u,x=300,y=170,t=tr(f,.5,.7),lo=S.lo,B5=[[0,0],[1,0],[2,0],[.5,1],[1.5,1]],X=i=>x-66+66*B5[i][0],Yb=i=>y+30*u-(B5[i][1]?g+30*u*0+30*u:0)+12,e=(i,d)=>{const a=X(i)+(d>0?-8:8),b=Yb(i)-8;return arrow(ff(a),ff(b+(d>0?13:-13)),ff(a),ff(b-(d>0?13:-13)),d>0?'#ffe08a':'#8ff0c0',3)},E=lo&&t>.5?[[0,1],[0,-1],[1,1],[1,-1],[2,1],[2,-1]]:[[0,1],[1,1],[2,1],[3,1],[4,1],[0,-1]],n=lo?0:4,pull=f>.6?tr(f,.6,1)*(n?1:-.4):0;
+  return sky()+astro(90,170,ok&&f>.7,f)+rc(x-120,26,300,280,'#232c55',`rx="16" ${ss}`)+[0,1,2,3,4].map(i=>ln(`M${ff(X(i)-24)} ${ff(Yb(i)+8)}h48`,i>2?'#ff8a7a':'#8fc4ff',5)).join('')+E.map(([i,d])=>e(i,d)).join('')+arrow(x+116,ff(y+30*u+8),x+116,ff(y-g+8),W,2.5)+lw(x+124,ff(y+10-g/2),'Δ',Y_)+[[560,80],[640,140],[600,230],[670,250]].map(([a,b],i)=>`<path d="M${ff(a-110*pull)} ${ff(b+(165-b)*pull*.5)}l16 -8l10 12l-14 12z" fill="#8f9bb5" ${ss} transform="rotate(${ff(f*80+i*40)} ${ff(a-110*pull)} ${ff(b+(165-b)*pull*.5)})"/>`).join('')+(f>.85?lw(360,344,ok?'low spin: no magnet any more, the scrap drifts away':lo?'strong enough, but not on board':'high spin: 4 lonely electrons, the scrap comes!',W,'middle'):'')},
+ read:S=>[['Δ against P',S.q+(S.lo?' > ':' < ')+210],['lonely electrons',S.lo?0:4],['moment',S.lo?'0 BM':'4.90 BM']],key:'',
+ guess:{q:'Which d orbitals go up when six ligands come along the axes?',o:['those that point at the ligands','those that lie between them'],c:0,r:'Electrons near the ligands feel more pushing: e<sub>g</sub> up, t<sub>2g</sub> down.'},
+ go:'Low spin, with a gap below 320.',ok:S=>S.lo&&S.q<320,hit:'Δ > P: pairing below is cheaper than climbing.',miss:S=>S.q<210?'Climbing is still cheaper than pairing.':'Too strong: you do not have such ligands.',
+ pic:S=>{const X=d=>50+.8*(d-80),Y=e=>72-.25*e,hi=d=>-.4*d,lo=d=>-2.4*d+420;return ln('M44 10V215H388')+ln(`M${X(80)} ${ff(Y(hi(80)))}L${X(400)} ${ff(Y(hi(400)))}`,C.g,3.5)+ln(`M${X(80)} ${ff(Y(lo(80)))}L${X(400)} ${ff(Y(lo(400)))}`,C.b,3.5)+ln(`M${X(210)} 20V215`,C.s,2,dash)+ci(X(S.q),ff(Y(S.lo?lo(S.q):hi(S.q))),8,C.i)+lab(260,86,'high: −0.4 Δ',C.g)+lab(162,196,'low: −2.4 Δ + 2P',C.b)+lab(262,30,'low energy: down',C.m)+mid(X(210),232,'Δ = P',C.s)},alt:'Energy of high and low spin',sync:'q',
+ steps:[{p:'High spin d⁶: 4 below, 2 above: 4 lonely. Low spin: 6 below.'},
+ {p:'Low spin costs two extra pairs, but saves two climbs.',q:'It wins if …',o:['Δ > P','Δ < P'],c:0,r:'2Δ against 2P.'},
+ {p:'And in a tetrahedron?',q:'',o:['always high spin: the gap is only 4/9','always low spin'],c:0,r:'Four ligands, and none points at an orbital.'}],
+ res:'E = (−0.4 n<sub>t2g</sub> + 0.6 n<sub>eg</sub>) Δ',
+ ck:[()=>{const [f,n,s]=pick([['[Fe(CN)₆]³⁻ (d⁵, low spin)',1,'5 in three boxes'],['[FeF₆]³⁻ (d⁵, high spin)',5,'one in each'],['[Co(NH₃)₆]³⁺ (d⁶, low spin)',0,'all paired'],['[CoF₆]³⁻ (d⁶, high spin)',4,'4 below, 2 above'],['[Ni(CN)₄]²⁻ (d⁸, square)',0,'all paired'],['[NiCl₄]²⁻ (d⁸, tetrahedron)',2,'two lonely'],['[Cr(NH₃)₆]³⁺ (d³)',3,'no choice']]);return{q:`Lonely electrons in ${f}?`,a:n,u:'',h:'Draw the boxes.',s:`${s}: ${n}.`,t:[]}},
+ ()=>{const [n,a,b]=pick([['d³',3,0],['low-spin d⁵',5,0],['low-spin d⁶',6,0],['high-spin d⁶',4,2],['high-spin d⁷',5,2],['high-spin d⁴',3,1],['d⁸',6,2]]),e=.4*a-.6*b;return{q:`Octahedron, ${n}: by how many Δ is the energy lowered (give a positive number, without pairing)?`,a:+e.toFixed(2),u:'Δ',h:'0.4 for each below, minus 0.6 for each above',s:`0.4 × ${a} − 0.6 × ${b} = ${e.toFixed(1)}.`,t:b?[[.4*a,'The upper ones cost.']]:[]}}]},
+{n:'The signal lamp',btn:'Light on',sec:2.6,v:{q:400},sl:{q:['Gap Δ of the lamp complex',180,400,10,' kJ/mol']},
+ story:'The rescue ship looks for a <b>purple</b> light. White light goes through your complex, which swallows one colour. Which gap do you need? (wavelength in nm = 119 600 ÷ Δ)',
+ calc(S){S.l=119600/S.q;S.c=S.l<395?['colourless','#e9eef5']:comp(S.l);S.T=2.4},keep:S=>({}),
+ draw(S,f){const ok=S.c[0]==='purple',on=f>.3,u=tr(f,.3,.7);return sky()+astro(90,170,ok&&f>.6,f)+rc(180,120,70,70,'#8f9bb5',`rx="10" ${ss}`)+ci(215,155,22,'#fffdf5',ss)+[...Array(12)].map((_,i)=>{const l=405+25*i,y=128+i*5;return ln(`M240 ${y}H${ff(240+70*Math.min(1,f*3))}`,spec(l),4)}).join('')+rc(310,112,40,90,on?S.c[1]:'#dfe6ee',ss)+(u>0?`<path d="M350 124L${ff(350+360*u)} ${ff(124-60*u)}V${ff(190+60*u)}L350 190z" fill="${S.c[1]}" opacity=".55"/>`:'')+`<g transform="translate(600 60)"><path d="M0 0L60 16L0 32L10 16z" fill="#e9eef5" ${st}/>${ok&&f>.7?ci(-8,16,5,'#8ff0c0'):''}</g>`+lw(330,100,'Δ = '+S.q,Y_,'middle')+lw(330,228,S.l<395?'swallows only ultraviolet':'swallows '+Math.round(S.l)+' nm',W,'middle')+(f>.85?lw(360,344,ok?'purple! The ship turns towards you':'the light looks '+S.c[0],W,'middle'):'')},
+ read:S=>[['swallowed',Math.round(S.l)+' nm'],['you see',S.c[0]]],key:'',
+ guess:{q:'You replace water by CN⁻ (stronger). The swallowed light gets …',o:['a longer wave','a shorter wave'],c:1,r:'Larger gap, more energy, shorter wave.'},
+ go:'Make the light purple.',ok:S=>S.c[0]==='purple',hit:'Green light (510 to 550 nm) is swallowed: purple is left.',miss:S=>S.l<510?'The gap is too large.':'The gap is too small.',
+ pic:S=>{const X=l=>40+1.05*(l-380);return[...Array(32)].map((_,i)=>rc(ff(X(400+i*10)),80,11.5,40,spec(405+i*10))).join('')+(S.l>380?ln(`M${ff(X(S.l))} 66V134`,C.i,5):'')+mid(X(400),150,'400')+mid(X(550),150,'550')+mid(X(700),150,'700 nm')+lab(40,46,'swallowed: 119 600 ÷ '+S.q+' = '+Math.round(S.l)+' nm',C.g)+lab(40,196,'you see:')+rc(120,176,90,30,S.c[1],st)+lab(224,197,S.c[0])},alt:'Spectrum with the swallowed line',sync:'q',
+ steps:[{p:'Δ = 119 600 ÷ λ (kJ/mol and nm).'},
+ {p:'[Ti(H₂O)₆]³⁺ swallows 498 nm.',q:'Δ = ?',o:['240','498','595'],c:0,r:'119 600 ÷ 498.'},
+ {p:'Dry copper sulphate is white. Why?',q:'',o:['Without water as a ligand there is no such splitting','Copper has gone'],c:0,r:'Add a drop of water: blue.'}],
+ res:'Δ = 119 600 ÷ λ; you see the rest',
+ ck:[()=>{const l=pick([310,400,475,498,520,600]),e=119600/l;return{q:`A complex swallows light of ${l} nm. Δ in kJ/mol?`,a:+e.toFixed(2),u:'kJ/mol',h:'119 600 ÷ λ',s:`${e.toFixed(0)} kJ/mol.`,t:[[l/119.6,'The other way round.']]}},
+ ()=>{const d=pick([[250,'octahedral'],[270,'octahedral'],[180,'octahedral']]),t=+(d[0]*4/9).toFixed(3);return{q:`Same metal, same ligands: the octahedral gap is ${d[0]} kJ/mol. How large is the tetrahedral gap?`,a:t,u:'kJ/mol',h:'4/9',s:`${d[0]} × 4/9 = ${t.toFixed(0)} kJ/mol.`,t:[[d[0]*9/4,'It is smaller.'],[d[0]*2/3,'4/9, not 4/6.']]}}]},
+{n:'Claws against the storm',btn:'Let the storm come',sec:3,v:{q:0},sl:{q:['Ligands with two teeth (en)',0,3,1,'']},
+ story:'The storm comes back. Single hands (NH₃) let go, claws (en, two teeth) hold. Each en replaces two NH₃. Nickel has six places. How many claws give the strongest station?',
+ calc(S){S.b=[8.6,13.0,16.2,18.3][S.q];S.T=2.8},keep:S=>({}),
+ draw(S,f){const ok=S.q===3,x=330,y=160,R=92,A=i=>(60*i-60)*Math.PI/180,w=6*Math.sin(f*40)*(f>.1?1:0);return sky()+astro(90,170,ok&&f>.7,f)+[...Array(14)].map((_,i)=>{const a=((i*57+f*1400)%900)-100;return ln(`M${ff(a)} ${ff(20+(i*43)%290)}l34 6`,'#c9b48a',3)}).join('')+`<g transform="translate(${ff(w)} 0)">`+[...Array(6)].map((_,i)=>{const cl=Math.floor(i/2)<S.q,go=!cl?tr(f,.3+.08*i,.7+.08*i)*420:0;const a=x+R*Math.cos(A(i))+go,b=y+R*Math.sin(A(i))-go*.15;return(go?'':arm(x,y,a,b))+pod(a,b,cl?'N':'NH₃','#1d5fb8')}).join('')+[...Array(S.q)].map((_,k)=>{const a=A(2*k),b=A(2*k+1),m=(a+b)/2;return`<path d="M${ff(x+(R+18)*Math.cos(a))} ${ff(y+(R+18)*Math.sin(a))}Q${ff(x+(R+62)*Math.cos(m))} ${ff(y+(R+62)*Math.sin(m))} ${ff(x+(R+18)*Math.cos(b))} ${ff(y+(R+18)*Math.sin(b))}" fill="none" stroke="#45d0a0" stroke-width="9" stroke-linecap="round"/>`}).join('')+hub(x,y,'Ni')+'</g>'+lw(540,60,'log β = '+S.b,Y_)+(f>.88?lw(360,344,ok?'nothing moves: 10¹⁸':6-2*S.q+' hands have let go',W,'middle'):'')},
+ read:S=>[['complex',['[Ni(NH₃)₆]²⁺','[Ni(en)(NH₃)₄]²⁺','[Ni(en)₂(NH₃)₂]²⁺','[Ni(en)₃]²⁺'][S.q]],['particles set free',2*S.q],['log β',S.b]],key:'',
+ guess:{q:'[Ni(NH₃)₆]²⁺ + 3 en → [Ni(en)₃]²⁺ + 6 NH₃. Why does it run?',o:['More particles become free: entropy','en is heavier'],c:0,r:'4 particles become 7. The bonds Ni–N are nearly equally strong.'},
+ go:'Build the most stable station.',ok:S=>S.q===3,hit:'Three claws, six donor atoms.',miss:()=>'There are still single hands.',
+ pic:S=>[0,1,2,3].map(i=>{const b=[8.6,13,16.2,18.3][i],on=i===S.q;return rc(50+84*i,ff(200-9*b),54,ff(9*b),on?'#8fd9b6':'#dfe6f2',`stroke="${on?C.s:C.m}" stroke-width="2"`)+mid(77+84*i,220,i+' en')+mid(77+84*i,ff(192-9*b),b,C.g)}).join('')+lab(40,26,'log β',C.g),alt:'Stability with number of chelate ligands',sync:'q',
+ steps:[{p:'β = K₁ · K₂ · … : the overall constant.'},
+ {p:'log β: 18.3 against 8.6.',q:'How many times more stable?',o:['about 10¹⁰','about 2 times'],c:0,r:'10 to the power of 9.7.'},
+ {p:'Which ligand has six teeth and takes lead out of the blood?',q:'',o:['EDTA','CO'],c:0,r:'It also softens water.'}],
+ res:'claws win: entropy and the second tooth',
+ ck:[()=>{const [a,b,x,y]=pick([['[Ni(NH₃)₆]²⁺',8.6,'[Ni(en)₃]²⁺',18.3],['[Cu(NH₃)₄]²⁺',12.6,'[Cu(en)₂]²⁺',20]]);return{q:`log β: ${a} ${b}, ${x} ${y}. What is log K for the exchange from the first to the second?`,a:+(y-b).toFixed(2),u:'',h:'K = β₂ ÷ β₁',s:`${y} − ${b} = ${(y-b).toFixed(1)}.`,t:[[y+b,'Divide the constants: subtract the logs.']]}},
+ ()=>{const [m,z,l,a]=pick([['Ni',28,'Ni(CO)ₓ',4],['Fe',26,'Fe(CO)ₓ',5],['Cr',24,'Cr(CO)ₓ',6]]);return{q:`18 electrons rule: ${l}. x = ? (Z = ${z}, outer electrons ${z-18})`,a,u:'',h:'(18 − outer electrons) ÷ 2',s:`(18 − ${z-18}) ÷ 2 = ${a}.`,t:[[2*a,'Each CO brings two electrons.']]}}]},
+{n:'The captain\'s test',boss:1,btn:'Start the engine',sec:4.6,wait:'Station Cobalt-3 is whole again. Three questions before it may fly.',won:'All six arms light up, one after the other …',freed:'The station turns slowly into the sunrise. Well done, Captain!',
+ make(S){const [f,ag,nm,on,d,n]=pick([['CrCl₃ · 5 NH₃',2,'[Cr(NH₃)₅Cl]²⁺',3,'d³',3],['CoCl₃ · 4 NH₃',1,'[Co(NH₃)₄Cl₂]⁺',3,'d⁶, low spin',0],['CoCl₃ · 3 en',3,'[Co(en)₃]³⁺',3,'d⁶, low spin',0],['CrCl₃ · 6 NH₃',3,'[Cr(NH₃)₆]³⁺',3,'d³',3]]),c=pick([.1,.2,.5]),l=pick([475,520,460]);S.q=f;
+  return{text:`The drive salt is ${f}. The metal holds six donor atoms.`,hits:[
+  {q:`<b>Hit 1.</b> ${c} mol of it and plenty of silver nitrate: how many moles of AgCl?`,a:+(c*ag).toFixed(3),u:'mol',h:'Only Cl⁻ outside the bracket.',s:`${nm}: ${ag} outside: ${+(c*ag).toFixed(2)} mol.`,t:ag<3?[[c*3,'Some Cl is bolted on.']]:[[c*0,'en has two teeth: all Cl are outside.']]},
+  {q:`<b>Hit 2.</b> How many lonely electrons has the metal (${d})?`,a:n,u:'',h:'Draw the boxes.',s:`${n}.`,t:[[n?0:4,'Strong ligand or no choice?']]},
+  {q:`<b>Hit 3.</b> The complex swallows ${l} nm. Δ in kJ/mol?`,a:+(119600/l).toFixed(2),u:'kJ/mol',h:'119 600 ÷ λ',s:`${(119600/l).toFixed(0)} kJ/mol.`,t:[]}]}},
+ calc(S){S.T=4},
+ draw(S,f,{boss}){const win=boss.hp<=0,x=360,y=168,rot=win?f*200:f*10,lit=win?Math.floor(f*9):3-boss.hp;return sky()+(win?ci(360,360,ff(60+70*f),'#ffb84a',`opacity="${ff(.3+.4*f)}"`)+`<path d="M0 366Q360 268 720 366z" fill="#3f7fb8"/>`:'')+[...Array(6)].map((_,i)=>{const a=(60*i+rot)*Math.PI/180,sq=.62,X=x+120*Math.cos(a),Y=y+120*sq*Math.sin(a);return arm(x,y,X,Y)+(i<lit?ci(ff(X),ff(Y),32,'#ffe08a','opacity=".4"'):'')+pod(X,Y,['N','N','Cl','N','N','Cl'][i],i%3===2?'#3f9a4a':'#1d5fb8')}).join('')+hub(x,y)+astro(90,170,win&&f>.3,f)+(win?[0,1,2].map(k=>`<path d="M${352-6*k} ${206+18*k}q8 ${ff(30+10*Math.sin(f*60))} 16 0z" fill="#ffb84a" opacity=".8"/>`).join(''):'')+hp(302,14,boss)},
+ read:(S,f,b)=>[['to do',b.hp>0?b.hp+' more':'done'],['salt',S.q]]}
+],
+ idea:'A complex is a small building: a metal in the middle, partners at fixed places around it. First count (bracket, donor atoms, charge), then look at the directions (cis, trans, mirror), then at what the partners do to the d electrons (gap, spin, colour). And partners with several teeth hold best.',
+ teach:{q:'Take a potato as a metal and six toothpicks. Build with your family an octahedron with two red and four green grapes. How many different forms can you find? Then put two toothpicks at a time together with a strip of paper: can you build two propellers that do not fit on each other?',a:'With two red and four green there are exactly two: red ones side by side (cis) or opposite (trans). Everything else becomes one of these two when you turn it. With three paper rings you get a left and a right propeller, as with your gloves: no turning makes them equal. That is optical activity.'},
+ reward:{t:'Green light from leaves, seen from space',p:'Chlorophyll is a complex: one magnesium ion in a claw with four nitrogen teeth. It swallows red and blue light, but just beyond red, leaves throw nearly everything back. Seen from space the brightness of a forest jumps at 700 nm: the "red edge". In 1990 the probe Galileo flew past the Earth on its way to Jupiter, looked back, and found this jump, together with oxygen and methane. It was the first time that a spacecraft discovered life on a planet: ours. With the same trick we will look for forests on worlds around other stars.'}});
+
+}
+</script></body></html>

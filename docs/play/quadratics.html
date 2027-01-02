@@ -1,0 +1,119 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8">
+<title>The fountain garden</title>
+<meta name="claude:search" content="An interactive game on quadratic equations for JEE students in a garden of fountains: complete the square with a missing corner, set the width of a jet with sum and product, let the water just touch a bell, keep both feet of a jet in the pool, fence the largest area, then a dragon boss question. Each stage has a guess, a simulator, steps and a question with new numbers. Hand-written notebook look.">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<link rel="stylesheet" href="quest.css"></head><body>
+<header class="w"><h1>The fountain garden</h1><p>Each jet of water in this garden is a parabola. Repair five fountains, and then wake the Water Dragon.</p><div id="xp"></div></header>
+<nav class="w" id="map" aria-label="Stages"></nav>
+<main class="w"><section id="sim" aria-label="Simulator"><svg id="riv" viewBox="0 0 720 366" role="img" aria-label="Moving picture of this stage"></svg>
+<div id="ctl"><div id="read"></div><div id="sl"></div><div><button class="go" id="run">Launch</button></div><div id="say" role="status"></div><div id="key"></div></div></section>
+<section id="les"></section></main>
+<div class="w foot"><button id="free">Revision mode: open all stages</button><a href="../index.html">All games and flash sheets</a></div>
+<script src="quest.js"></script>
+<script>
+{
+const C={b:'#1d5fb8',s:'#0c7d74',g:'#b3202a',i:'#1c2454',m:'#59608a'},
+ mid=(x,y,s,c=C.i)=>txt(x,y,s,`text-anchor="middle" style="fill:${c}"`),
+ lab=(x,y,s,c=C.i,a='start')=>txt(x,y,s,`text-anchor="${a}" style="fill:${c}"`),
+ rc=(x,y,w,h,c,o='')=>`<rect x="${x}" y="${y}" width="${Math.max(0,w)}" height="${Math.max(0,h)}" fill="${c}" ${o}/>`,
+ ci=(x,y,r,c,o='')=>`<circle cx="${x}" cy="${y}" r="${r}" fill="${c}" ${o}/>`,
+ ln=(d,c=C.i,w=2.5,o='')=>`<path d="${d}" fill="none" stroke="${c}" stroke-width="${w}" stroke-linecap="round" stroke-linejoin="round" ${o}/>`,
+ dash='stroke-dasharray="7 7"',hp=(x,y,b)=>[0,1,2].map(i=>rc(x+i*39,y,33,14,i<b.hp?'#d2452c':'#fff',`rx="7" stroke="#1c2454" stroke-width="2"`)).join('');
+const gd=()=>rc(0,0,720,366,'#d8eefa')+ci(660,44,24,'#ffe58a',`stroke="#e0a000" stroke-width="3"`)+[60,150,590,680].map((x,i)=>`<path d="M${x} 262V230" stroke="#8a5a2b" stroke-width="9"/><ellipse cx="${x}" cy="${206-i%2*8}" rx="32" ry="38" fill="#7dbb78" stroke="#4f8a4c" stroke-width="2.5"/>`).join('')+rc(0,262,720,104,'#a9d6a2')+ln('M0 262H720','#4f8a4c',3),
+ card=(x,y,w,h)=>rc(x,y,w,h,'#fffdf5',`rx="10" stroke="${C.i}" stroke-width="2.5"`),sg=v=>String(v).replace('-','−'),
+ jet=(X,Y,f,a,b,g)=>{let d='';for(let i=0;i<=40;i++){const x=a+(b-a)*g*i/40;d+=(i?'L':'M')+X(x).toFixed(1)+' '+Y(f(x)).toFixed(1)}return ln(d,'#1d5fb8',11,'opacity=".35" stroke-linecap="round"')+ln(d,'#3f8fdd',6,'stroke-linecap="round"')},
+ drops=(X,Y,f,a,b,t)=>Array.from({length:9},(_,i)=>{const u=(i/9+t)%1,x=a+(b-a)*u;return ci(X(x).toFixed(1),Y(f(x)).toFixed(1),4,'#fff')}).join('');
+Quest({key:'quadratics',rank:['Garden helper','Square layer','Jet setter','Bell ringer','Pool keeper','Fence builder','Master of fountains'],levels:[
+{n:'The missing corner',btn:'Lay the tiles',sec:2.8,v:{q:4},sl:{q:['Small tiles for the corner',0,36,1,'']},
+ story:'A square flower bed is to be built. There is one big square x² and there are two strips, together 8x. The corner is still empty. How many small tiles make the whole thing a square?',
+ calc(S){S.T=2.6},keep:S=>({}),
+ draw(S,f){const ok=S.q===16,u=17,x0=170,y0=50,B=128,n=Math.floor(S.q*Math.min(1,f*1.25));
+  return gd()+card(130,30,250,232)+rc(x0,y0,B,B,'#a9d3f2',`stroke="${C.i}" stroke-width="3"`)+rc(x0+B,y0,4*u,B,'#bfe3c8',`stroke="${C.i}" stroke-width="3"`)+rc(x0,y0+B,B,4*u,'#bfe3c8',`stroke="${C.i}" stroke-width="3"`)+mid(x0+64,y0+72,'x²')+mid(x0+B+34,y0+72,'4x')+mid(x0+64,y0+B+42,'4x')+rc(x0+B,y0+B,4*u,4*u,'none',`stroke="${C.g}" stroke-width="3" stroke-dasharray="6 5"`)+Array.from({length:n},(_,i)=>{const r=Math.floor(i/4),c=i%4;return i<16?rc(x0+B+c*u+1,y0+B+r*u+1,u-2,u-2,'#f6b8a6',`stroke="${C.g}"`):rc(400+((i-16)%5)*20,206+Math.floor((i-16)/5)*18,u-2,u-2,'#f6b8a6',`stroke="${C.g}"`)}).join('')+card(430,70,250,110)+lab(446,104,`x² + 8x + ${S.q}`,C.b)+lab(446,138,f>.9?(ok?'= (x + 4)²':S.q<16?'a hole is left':'too many tiles'):'is it a square?',ok&&f>.9?C.s:C.g)+lab(446,166,'sides: x and x + 4',C.m)},
+ read:S=>[['strips','4x and 4x'],['corner',S.q+' tiles'],['missing',S.q>16?'0':16-S.q]],key:'',
+ guess:{q:'(x + 4)² = …',o:['x² + 16','x² + 8x + 16'],c:1,r:'Two strips of 4x do not disappear.'},
+ go:'Fill the corner exactly.',ok:S=>S.q===16,hit:'x² + 8x + 16 = (x + 4)². The corner is half of 8, squared.',miss:S=>S.q<16?`${16-S.q} tiles are missing.`:`${S.q-16} tiles are left over.`,
+ pic:S=>{const D=64-4*S.q,X=x=>300+36*x,Y=y=>130-7*y;let d='';for(let x=-8;x<=.05;x+=.2){const y=x*x+8*x+S.q;if(y<=14.5&&y>=-14)d+=(d?'L':'M')+X(x).toFixed(1)+' '+Y(y).toFixed(1)}return ln('M10 130H388')+ln(d,C.b,4)+(D>=0?[-1,1].map(s=>ci(X(-4+s*Math.sqrt(D)/2).toFixed(1),130,7,C.g)).join(''):'')+lab(20,230,'D = 64 − 4 · '+S.q+' = '+sg(D),C.g)+lab(312,28,D>0?'two roots':D===0?'a square!':'no root',D===0?C.s:C.m)},alt:'Parabola x squared plus 8x plus q',sync:'q',
+ steps:[{p:'Each strip is 4 wide. So the corner is 4 by 4.',q:'Tiles?',o:['16','8','4'],c:0,r:'Half of 8 is 4, and 4² = 16.'},
+ {p:'Use it: x² + 8x = 20. Add 16 on both sides: (x + 4)² = 36.',q:'x = …',o:['only 2','2 or −10'],c:1,r:'x + 4 = 6 or −6.'},
+ {p:'The square touches the axis once: D = 64 − 64 = 0.',q:'And with more than 16 tiles?',o:['no real root','two roots'],c:0,r:'D is negative: the curve floats above the axis.'}],
+ res:'x² + bx + (b/2)² = (x + b/2)² &nbsp; D = b² − 4ac',
+ ck:[()=>{if(pick([0,1])){const h=pick([3,5,6,7,9]);return{q:`For which number k is x² − ${2*h}x + k a perfect square?`,a:h*h,u:'',h:'Half of the middle number, squared.',s:`(${2*h} ÷ 2)² = ${h*h}.`,t:[[h,'Square it, too.'],[4*h*h,'Take half first.']]}}const h=pick([1,2,3,5]),r=pick([4,6,7]);return{q:`x² + ${2*h}x = ${r*r-h*h}. Find the <b>positive</b> root.`,a:r-h,u:'',h:`Add ${h*h} on both sides.`,s:`(x + ${h})² = ${r*r}, x = ${r} − ${h} = ${r-h}.`,t:[[r,'Now take away '+h+'.'],[r+h,'x + h = r, so subtract.']]}}]},
+{n:'The width of the jet',btn:'Water on',sec:3,v:{q:0},sl:{q:['Number c',-8,15,1,'']},
+ story:'The pump follows the rule x² − 8x + c: at its two roots the water leaves the ground and falls back. The gardener wants a jet that is exactly <b>4 m wide</b>. Set c.',
+ calc(S){S.w=2*Math.sqrt(16-S.q);S.a=4-S.w/2;S.b=4+S.w/2;S.T=2.8},keep:S=>({}),
+ draw(S,f){const X=x=>110+62*x,Y=y=>262-8.6*y,F=x=>-(x*x-8*x+S.q),g=Math.min(1,f*1.3),ok=S.q===12;
+  return gd()+Array.from({length:10},(_,i)=>ln(`M${X(i)} 262v8`,C.i,2)+mid(X(i),288,i)).join('')+(f>0?jet(X,Y,F,S.a,S.b,g)+(f>.8?drops(X,Y,F,S.a,S.b,f*2):''):'')+[S.a,S.b].map(x=>rc(X(x)-9,252,18,14,'#8fa3c4',`stroke="${C.i}" stroke-width="2.5"`)).join('')+(f>.85?ln(`M${X(S.a)} 306H${X(S.b)}M${X(S.a)} 300v12M${X(S.b)} 300v12`,ok?C.s:C.g,3)+mid(X(4),330,S.w.toFixed(1)+' m',ok?C.s:C.g):'')+card(24,24,230,66)+lab(40,50,`x² − 8x ${S.q<0?'− '+-S.q:'+ '+S.q}`,C.b)+lab(40,78,'wanted: 4 m wide',C.g)},
+ read:S=>[['roots',sg(S.a.toFixed(1))+' and '+S.b.toFixed(1)],['sum','8'],['product',sg(S.q)]],key:'',
+ guess:{q:'You change c. What stays the same?',o:['the sum of the roots','the product of the roots'],c:0,r:'Sum = 8 comes from the middle number. The product is c.'},
+ go:'Make the jet 4 m wide.',ok:S=>S.q===12,hit:'Roots 2 and 6: sum 8, product 12, difference 4.',miss:S=>`Now it is ${S.w.toFixed(1)} m wide.`,
+ pic:S=>{const X=q=>40+14*(q+8),Y=w=>206-18*w;let d='';for(let q=-8;q<=16;q+=.25)d+=(d?'L':'M')+X(q).toFixed(1)+' '+Y(2*Math.sqrt(16-q)).toFixed(1);return ln('M40 206H388M40 206V16')+ln(d,C.b,3.5)+ln(`M40 ${Y(4)}H388`,C.g,2,dash)+lab(48,Y(4)-6,'4 m',C.g)+ci(X(S.q),Y(S.w),8,C.g)+mid(X(0),226,0)+mid(X(8),226,8)+mid(X(16),226,16)+lab(300,226,'c')+lab(48,20,'width')},alt:'Width against c',sync:'q',
+ steps:[{p:'Sum s = 8, product p = c. (β − α)² = s² − 4p.'},
+ {p:'4² = 64 − 4c.',q:'c = …',o:['12','16','48'],c:0,r:'64 − 16 = 48, and 48 ÷ 4 = 12.'},
+ {p:'And α² + β²?',q:'For s = 8, p = 12:',o:['40','64','52'],c:0,r:'s² − 2p = 64 − 24. Check: 4 + 36.'}],
+ res:'α + β = −b/a &nbsp; αβ = c/a &nbsp; (α − β)² = s² − 4p',
+ ck:[()=>{const s=pick([5,6,7,9]),p=pick([1,2,3,4]),[t,a,h,l]=pick([['α² + β²',s*s-2*p,'s² − 2p',[[s*s,'2αβ must go out.'],[s*s-4*p,'That is (α − β)².']]],['(α − β)²',s*s-4*p,'s² − 4p',[[s*s-2*p,'That is α² + β².']]],['α³ + β³',s**3-3*p*s,'s³ − 3ps',[[s**3,'3ps must go out.']]],['(α + 1)(β + 1)',p+s+1,'p + s + 1',[[p+1,'Multiply out: αβ + α + β + 1.']]]]);return{q:`x² − ${s}x + ${p} = 0 has the roots α and β. Find ${t}.`,a,u:'',h,s:`s = ${s}, p = ${p}: ${h} = ${a}.`,t:l}}]},
+{n:'Touch the bell',btn:'Water on',sec:3,v:{q:3},sl:{q:['Height of the bell rope',0,12,.5,' m']},
+ story:'This jet has the height y = 6x − x². A rope with bells is stretched at the height q. The water shall <b>just touch</b> it, at one single place. How high must the rope hang?',
+ calc(S){S.D=36-4*S.q;S.T=2.8},keep:S=>({}),
+ draw(S,f){const X=x=>150+70*x,Y=y=>262-19*y,F=x=>6*x-x*x,g=Math.min(1,f*1.3),ok=S.q===9,r=S.D>=0?Math.sqrt(S.D)/2:0;
+  return gd()+ln(`M60 262V${Y(12.3)}M660 262V${Y(12.3)}`,'#8a5a2b',8)+ln(`M60 ${Y(S.q)}H660`,C.g,4)+[110,220,360,500,610].map(x=>`<path d="M${x-10} ${Y(S.q)+18}Q${x-8} ${Y(S.q)+2} ${x} ${Y(S.q)+2}Q${x+8} ${Y(S.q)+2} ${x+10} ${Y(S.q)+18}z" fill="#ffd34d" stroke="${C.i}" stroke-width="2"/>`).join('')+(f>0?jet(X,Y,F,0,6,g)+(f>.8?drops(X,Y,F,0,6,f*2):''):'')+(f>.85&&S.D>=0?(r?[-1,1]:[0]).map(s=>ci(X(3+s*r),Y(S.q),9,ok?C.s:C.g,`stroke="#fff" stroke-width="2.5"`)).join(''):'')+rc(X(0)-10,252,20,14,'#8fa3c4',`stroke="${C.i}" stroke-width="2.5"`)},
+ read:(S,f)=>[['rope',S.q+' m'],['D = 36 − 4q',sg(S.D)],['meeting points',f>.85?(S.D>0?2:S.D===0?1:0):'?']],key:'',
+ guess:{q:'"Just touches" means for the equation …',o:['D = 0','D > 0','D < 0'],c:0,r:'One single meeting point: a double root.'},
+ go:'Hang the rope so that the water just touches it.',ok:S=>S.q===9,hit:'9 m. 6x − x² = 9 is (x − 3)² = 0: one point, x = 3.',miss:S=>S.D>0?'The water crosses the rope twice, up and down.':'The water never comes so high.',
+ pic:S=>{const X=q=>40+28*q,Y=d=>120-2.3*d;return ln('M40 120H390M40 210V16')+ln(`M${X(0)} ${Y(36)}L${X(12)} ${Y(-12)}`,C.b,3.5)+ci(X(9),120,6,C.s)+ci(X(S.q),Y(S.D),8,C.g)+lab(48,24,'D')+lab(360,110,'q')+mid(X(9),142,9,C.s)+lab(70,190,'D > 0: twice',C.b)+lab(250,190,'D < 0: never',C.g)+lab(180,60,'D = 0: once',C.s)},alt:'Discriminant against rope height',sync:'q',
+ steps:[{p:'Put them equal: 6x − x² = q, so x² − 6x + q = 0.'},
+ {p:'D = 36 − 4q = 0.',q:'q = …',o:['9','36','6'],c:0,r:'36 ÷ 4.'},
+ {p:'Or with the vertex: 9 − (x − 3)² is largest at x = 3.',q:'The greatest height is …',o:['9','3'],c:0,r:'The same answer. Two ways, one result.'}],
+ res:'D > 0: twice, D = 0: touches, D < 0: never',
+ ck:[()=>{const m=pick([2,4,6,8]),t=pick([0,1]),k=pick([1,2,3,5]);if(t)return{q:`The line y = ${m}x + c just touches the parabola y = x² + ${k}. Find c.`,a:k-m*m/4,u:'',h:'Put equal, then D = 0.',s:`x² − ${m}x + ${k} − c = 0: ${m*m} = 4(${k} − c), c = ${sg(k-m*m/4)}.`,t:[[m*m/4-k,'Look at the sign again.'],[m*m/4,'Do not forget the + '+k+'.']].filter(x=>x[0]!==k-m*m/4)};const a=pick([2,3]),b=pick([6,12,18]);return{q:`For which k has ${a}x² − ${b}x + k = 0 two equal roots?`,a:b*b/(4*a),u:'',h:'D = 0.',s:`k = ${b*b} ÷ ${4*a} = ${b*b/(4*a)}.`,t:[[b*b/4,'4<b>a</b>c: do not forget a.']]}}]},
+{n:'Both feet in the pool',btn:'Water on',sec:3,v:{q:7},sl:{q:['Number m',0,8,1,'']},
+ story:'The pool reaches from x = 1 to x = 12. The pump has the rule x² − 2m·x + 9. Both feet of the jet, the two roots, must lie <b>inside</b> the pool. Choose m.',
+ calc(S){S.D=S.q*S.q-9;S.a=S.q-Math.sqrt(Math.max(0,S.D));S.b=S.q+Math.sqrt(Math.max(0,S.D));S.T=2.8;S.good=S.q>=3&&S.q<5},keep:S=>({}),
+ draw(S,f){const X=x=>60+40*x,Y=y=>262-3.6*y,F=x=>-(x*x-2*S.q*x+9),g=Math.min(1,f*1.3);
+  return gd()+rc(X(1),262,X(12)-X(1),40,'#8fd0f0',`stroke="${C.i}" stroke-width="3"`)+[0,1,3,6,9,12,15].map(i=>mid(X(i),330,i)).join('')+(S.D>=0?(f>0?jet(X,Y,F,S.a,S.b,g)+(f>.8&&S.D>0?drops(X,Y,F,S.a,S.b,f*2):''):'')+[S.a,S.b].map(x=>rc(X(x)-8,252,16,14,x>1&&x<12?'#bfe3c8':'#f6b8a6',`stroke="${C.i}" stroke-width="2.5"`)).join(''):card(250,150,220,50)+mid(360,182,'no water: D < 0',C.g))+card(24,24,230,40)+lab(40,51,`x² − ${2*S.q}x + 9`,C.b)},
+ read:S=>[['feet',S.D<0?'none':S.a.toFixed(1)+' and '+S.b.toFixed(1)],['D ÷ 4',sg(S.D)],['f(1)',sg(10-2*S.q)]],key:'',
+ guess:{q:'The edge x = 1 shall lie to the left of <b>both</b> roots. Then the parabola x² − 2mx + 9 is at x = 1 …',o:['above the axis','below the axis'],c:0,r:'Outside the roots it is positive, between them negative.'},
+ go:'Put both feet into the pool.',ok:S=>S.good,hit:'m = 3 and m = 4 work. In formulas: 3 ≤ m < 5.',miss:S=>S.D<0?'D is negative: there are no roots at all.':S.q===5?'One foot stands exactly on the edge, not inside.':'One foot is outside on the left.',
+ pic:S=>{const X=x=>40+26*x,Y=y=>110-4.2*y;let d='';for(let x=0;x<=13.05;x+=.15){const y=x*x-2*S.q*x+9;if(y>=-26&&y<=22)d+=(d?'L':'M')+X(x).toFixed(1)+' '+Y(y).toFixed(1);}const y1=10-2*S.q;return ln('M30 110H396')+ln(d,C.b,3.5)+ln(`M${X(1)} 16V220M${X(12)} 16V220`,C.s,2.5,dash)+ci(X(1),Y(y1),7,C.g)+lab(X(1)+12,Math.min(214,Y(y1)+(y1>0?-4:16)),'f(1) = '+sg(y1),C.g)+mid(X(12)-14,214,12,C.s)+lab(150,30,S.D<0?'D < 0':y1>0?'both feet right of 1':'one foot left of 1',S.good?C.s:C.g)},alt:'Parabola and the two edges',sync:'q',
+ steps:[{p:'1. Are there roots? 4m² − 36 ≥ 0.',q:'So (with m > 0) …',o:['m ≥ 3','m ≥ 9'],c:0,r:'m² ≥ 9.'},
+ {p:'2. Is the left edge outside? f(1) = 10 − 2m > 0.',q:'So …',o:['m < 5','m > 5'],c:0,r:'And f(12) = 153 − 24m > 0 gives m < 6.4: already fulfilled.'},
+ {p:'3. Is the vertex x = m between 1 and 12? Yes.',q:'Why do you need this question?',o:['both feet could be on the wrong side','it is only for beauty'],c:0,r:'f(1) > 0 is also true if both roots lie left of 1.'}],
+ res:'reach (D ≥ 0) · side (vertex) · height at the border (f(k))',
+ ck:[()=>{const t=pick([0,1]),s=pick([5,7,8,9]),k=pick([2,3,4]);if(t)return{q:`${k} shall lie <b>between</b> the roots of x² − ${s}x + c = 0. Then c must be smaller than which number?`,a:s*k-k*k,u:'',h:`The height at x = ${k} must be negative.`,s:`${k*k} − ${s*k} + c < 0: c < ${s*k-k*k}.`,t:[[s*s/4,'That is only D > 0.'],[k*k-s*k,'Look at the sign.']]};const h=pick([4,5,6]),b=pick([1,2]);return{q:`Both roots of x² − ${2*h}x + c = 0 shall be real and greater than ${b}. How many whole numbers c are possible?`,a:h*h-(2*h*b-b*b),u:'',h:`c ≤ ${h*h} and height at ${b} positive.`,s:`${2*h*b-b*b} < c ≤ ${h*h}: ${h*h-(2*h*b-b*b)} numbers.`,t:[[h*h,'The border '+b+' is not used yet.'],[h*h-(2*h*b-b*b)+1,`c = ${2*h*b-b*b} puts a root exactly on ${b}.`]]}}]},
+{n:'The longest fence problem',btn:'Plant',sec:2.8,v:{q:2},sl:{q:['Depth x',0,10,.5,' m']},
+ story:'The gardener has 20 m of fence for a rose bed beside the long wall. The wall needs no fence. Which depth x gives the <b>largest</b> bed?',
+ calc(S){S.w=20-2*S.q;S.A=S.q*S.w;S.T=2.6},keep:S=>({}),
+ draw(S,f){const k=18,x0=360-S.w*k/2,g=Math.min(1,f*1.3),ok=S.q===5,nx=Math.round(S.w),ny=Math.round(S.q);
+  return gd()+rc(20,60,680,34,'#c98d6a',`stroke="${C.i}" stroke-width="3"`)+Array.from({length:17},(_,i)=>ln(`M${40+40*i} 60V94`,C.i,1.5)).join('')+rc(x0,94,S.w*k,S.q*k,'#8ac26a')+(S.w&&S.q?Array.from({length:Math.floor(nx*ny*g)},(_,i)=>{const c=i%nx,r=Math.floor(i/nx);return ci((x0+(c+.5)*S.w*k/nx).toFixed(1),(94+(r+.5)*S.q*k/ny).toFixed(1),5,i%3?'#d2452c':'#f7a8b8')}).join(''):'')+ln(`M${x0} 94V${94+S.q*k}H${x0+S.w*k}V94`,'#8a5a2b',7)+lab(x0+S.w*k+12,94+S.q*k/2+6,S.q+' m')+mid(360,94+S.q*k+28,S.w+' m')+card(24,290,300,48)+lab(40,321,`${S.q} × ${S.w} = ${f>.8?S.A:'…'} m²`,ok?C.s:C.g)},
+ read:S=>[['depth',S.q+' m'],['length',S.w+' m'],['area',S.A+' m²']],key:'',
+ guess:{q:'Depth twice and length once make 20 m. The area as a formula:',o:['x(20 − 2x)','x(20 − x)'],c:0,r:'Two sides of depth x, so 20 − 2x is left.'},
+ go:'Find the depth with the largest bed.',ok:S=>S.q===5,hit:'5 m × 10 m = 50 m². The length is twice the depth.',miss:S=>`${S.A} m². There is a larger one.`,
+ pic:S=>{const X=x=>40+34*x,Y=a=>206-3.4*a;let d='';for(let x=0;x<=10;x+=.25)d+=(d?'L':'M')+X(x).toFixed(1)+' '+Y(x*(20-2*x)).toFixed(1);return ln('M40 206H390M40 206V16')+ln(d,C.b,3.5)+ln(`M${X(5)} 206V${Y(50)}`,C.s,2,dash)+ci(X(S.q),Y(S.A),8,C.g)+[0,5,10].map(v=>mid(X(v),226,v)).join('')+lab(48,22,'area')+lab(350,198,'x')+lab(X(5)+8,Y(50)-4,'50',C.s)},alt:'Area against depth',sync:'q',
+ steps:[{p:'A = 20x − 2x². The parabola opens downward: it has a highest point.'},
+ {p:'Its roots are 0 and 10. The vertex lies in the middle.',q:'x = …',o:['5','10'],c:0,r:'Roots and vertex are always symmetrical.'},
+ {p:'Without the wall all four sides need fence: 2x + 2y = 20.',q:'Largest area then?',o:['25 m²','50 m²'],c:0,r:'5 × 5, a square.'}],
+ res:'vertex: x = −b/2a, in the middle of the roots',
+ ck:[()=>{const t=pick([0,1,2]);if(t===0){const L=pick([24,32,40,60]);return{q:`${L} m of fence, one long side is a wall. Largest area?`,a:L*L/8,u:'m²',h:'x(L − 2x), vertex at L/4.',s:`${L/4} × ${L/2} = ${L*L/8} m².`,t:[[L*L/16,'That is without a wall.'],[L/4,'That is the depth, not the area.']]}}if(t===1){const a=pick([1,2]),h=pick([2,3,4]),k=pick([5,7,11]);return{q:`Find the smallest value of ${a>1?a:''}x² − ${2*a*h}x + ${a*h*h+k}.`,a:k,u:'',h:'Put the vertex in.',s:`At x = ${h}: ${k}.`,t:[[h,'That is the place.'],[a*h*h+k,'That is the value at x = 0.']]}}const u=pick([20,30,40]);return{q:`A ball is thrown up: h = ${u}t − 5t² (in m). Greatest height?`,a:u*u/20,u:'m',h:`Vertex at t = ${u/10}.`,s:`${u} · ${u/10} − 5 · ${(u/10)**2} = ${u*u/20} m.`,t:[[u/10,'That is the time.']]}}]},
+{n:'The Water Dragon',boss:1,btn:'Aim',sec:3.8,v:{},
+ wait:'Out of the large lake rises the Water Dragon. Its back is a parabola, and it dives in and out at the two roots. Three right answers, and it becomes tame.',won:'It bends its neck for you!',freed:'Now the dragon is the finest fountain in the garden. Children ride on its back.',
+ make(S){const a=pick([1,2,3,4]),d=pick([2,4,6]),b=a+d,s=a+b,p=a*b;Object.assign(S,{a,b,s,p});return{
+  text:`<p>Its back has the height <b>y = −x² + ${s}x − ${p}</b>.</p><p>Three hits to win.</p>`,
+  hits:[{q:'<b>Hit 1.</b> At which x does it dive in again (the larger root)?',a:b,u:'',h:`x² − ${s}x + ${p} = 0. Sum ${s}, product ${p}.`,s:`${a} + ${b} = ${s}, ${a} · ${b} = ${p}.`,t:[[a,'That is where it comes out.'],[s,'That is the sum.']]},
+  {q:'<b>Hit 2.</b> How high is its back at the highest point?',a:d*d/4,u:'',h:'The vertex lies in the middle of the roots.',s:`At x = ${s/2}: (${s/2} − ${a})(${b} − ${s/2}) = ${d*d/4}.`,t:[[s/2,'That is the place, not the height.'],[d*d,'D = 4 × height.']].filter(x=>x[0]!==d*d/4)},
+  {q:'<b>Hit 3.</b> You stretch a rope at the height k. For how many <b>whole numbers</b> k ≥ 0 does it meet the back at two points?',a:d*d/4,u:'',h:`Two points: k below ${d*d/4}.`,s:`k = 0, …, ${d*d/4-1}: ${d*d/4} numbers.`,t:[[d*d/4-1,'k = 0 counts, too.'],[d*d/4+1,`At k = ${d*d/4} it only touches.`]]}]}},
+ calc(S){S.T=3.8},
+ draw(S,f,{boss}){const d=boss.hp>0,w=f*9,u=d?0:Math.min(1,f*1.4),c=d?'#2f8f7a':'#3f8fdd',hump=(x0,x1,h)=>{let p='';for(let i=0;i<=20;i++){const t=i/20;p+=(i?'L':'M')+(x0+(x1-x0)*t).toFixed(1)+' '+(286-4*h*t*(1-t)+3*Math.sin(w+x0)).toFixed(1)}return ln(p,C.i,40)+ln(p,c,32)+ln(p,d?'#bfe3c8':'#dff1fb',6,'stroke-dasharray="3 14" transform="translate(0 6)"')};
+  let h=rc(0,0,720,366,'#d8eefa')+ci(660,44,24,'#ffe58a',`stroke="#e0a000" stroke-width="3"`)+`<path d="M0 250Q120 200 260 240T520 226T720 246V300H0z" fill="#7dbb78"/>`;
+  h+=hump(40,130,54)+hump(180,430,166)+[0,1,2,3,4].map(i=>{const t=.2+i*.15,x=180+250*t,y=266-4*166*t*(1-t)+3*Math.sin(w+180);return `<path d="M${x-12} ${y+2}L${x} ${y-22}L${x+12} ${y+2}z" fill="#d2452c" stroke="${C.i}" stroke-width="2.5"/>`}).join('');
+  const nx=560,ny=120+5*Math.sin(w*.8);h+=ln(`M480 290Q470 170 ${nx-14} ${ny+16}`,C.i,42)+ln(`M480 290Q470 170 ${nx-14} ${ny+16}`,c,34)+`<path d="M${nx-50} ${ny-6}Q${nx-30} ${ny-44} ${nx+20} ${ny-30}L${nx+74} ${ny-4}Q${nx+84} ${ny+14} ${nx+60} ${ny+20}L${nx-20} ${ny+28}Q${nx-54} ${ny+20} ${nx-50} ${ny-6}z" fill="${c}" stroke="${C.i}" stroke-width="4"/><path d="M${nx-34} ${ny-30}l-22 -30l34 16M${nx-10} ${ny-38}l-6 -32l24 28" fill="#ffe58a" stroke="${C.i}" stroke-width="3"/>`+ci(nx+10,ny-10,11,'#fff',`stroke="${C.i}" stroke-width="3"`)+ci(nx+13,ny-10,5,C.i)+ln(d?`M${nx+70} ${ny+10}Q${nx+40} ${ny+4} ${nx+18} ${ny+14}`:`M${nx+68} ${ny+6}Q${nx+44} ${ny+22} ${nx+18} ${ny+10}`,C.i,4);
+  if(d)h+=Array.from({length:8},(_,i)=>{const t=(f*3+i/8)%1;return ci((nx+78+70*t).toFixed(1),(ny+12+60*t*t-10*Math.sin(i)).toFixed(1),4+5*t,'#3f8fdd',`opacity="${1-t}"`)}).join('');else h+=Array.from({length:12},(_,i)=>{const t=(f*2+i/12)%1,s=i%2?1:-1;return ci((nx-22+s*70*t).toFixed(1),(ny-60-90*t*(1-t)*4*.6+90*t).toFixed(1),5,'#3f8fdd')}).join('');
+  h+=rc(0,284,720,82,'#4a9fd0')+ln(`M0 286Q45 ${280+4*Math.sin(w)} 90 286T180 286T270 286T360 286T450 286T540 286T630 286T720 286`,'#dff1fb',4);
+  return h+(d?hp(40,40,boss):card(24,24,260,62)+lab(40,50,`dives at ${S.a} and ${S.b}`,C.b)+lab(40,76,`height ${(S.b-S.a)**2/4}`,C.s))},
+ read:(S,f,b)=>b.hp?[['larger root','?'],['height','?'],['ropes','?']]:[['roots',S.a+' and '+S.b],['sum, product',S.s+', '+S.p],['height',(S.b-S.a)**2/4]],key:''}],
+idea:'Every quadratic is a parabola. Ask: where are its feet (roots), where is its top (vertex), does it reach (D)? Nearly each question is one of these three.',
+teach:{q:'A friend asks: "Why does D tell how many roots there are?" Explain in two sentences.',a:'If you complete the square, the equation says: something squared equals D. A positive number has two roots, zero has one, and no real square is negative, so then there is none.'},
+reward:{t:'Reward: the dish that hears the sky',p:'If a parabola opens upward, all rays that come straight down are sent to one single point, the focus. That is why your TV dish is a parabola, and the mirrors of large telescopes, too. In the hills near Nainital, at Devasthal, there is a telescope whose mirror is liquid: a slowly turning bowl of mercury, 4 m wide. The turning alone makes the parabola. It always looks straight up and waits for what the sky brings along.'}});
+
+}
+</script></body></html>

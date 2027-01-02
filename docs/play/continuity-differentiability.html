@@ -1,0 +1,115 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8">
+<title>The railway of the night mail</title>
+<meta name="claude:search" content="Continuity, limits, smooth joints, chain rule, mean value">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<link rel="stylesheet" href="quest.css"></head><body>
+<header class="w"><h1>The railway of the night mail</h1><p>Midnight. The old mail train has to cross the mountains, and after the storm the tracks are broken in five places. Nora, the signal girl, knows: a train does not forgive a gap, and it does not forgive a corner.</p><div id="xp"></div></header>
+<nav class="w" id="map" aria-label="Stages"></nav>
+<main class="w"><section id="sim" aria-label="Simulator"><svg id="riv" viewBox="0 0 720 366" role="img" aria-label="Moving picture of this stage"></svg>
+<div id="ctl"><div id="read"></div><div id="sl"></div><div><button class="go" id="run">Launch</button></div><div id="say" role="status"></div><div id="key"></div></div></section>
+<section id="les"></section></main>
+<div class="w foot"><button id="free">Revision mode: open all stages</button><a href="../index.html">All games and flash sheets</a></div>
+<script src="quest.js"></script>
+<script>
+{
+const C={b:'#1d5fb8',s:'#0c7d74',g:'#b3202a',i:'#1c2454',m:'#59608a'},
+ mid=(x,y,s,c=C.i)=>txt(x,y,s,`text-anchor="middle" style="fill:${c}"`),
+ lab=(x,y,s,c=C.i,a='start')=>txt(x,y,s,`text-anchor="${a}" style="fill:${c}"`),
+ rc=(x,y,w,h,c,o='')=>`<rect x="${x}" y="${y}" width="${Math.max(0,w)}" height="${Math.max(0,h)}" fill="${c}" ${o}/>`,
+ ci=(x,y,r,c,o='')=>`<circle cx="${x}" cy="${y}" r="${r}" fill="${c}" ${o}/>`,
+ ln=(d,c=C.i,w=2.5,o='')=>`<path d="${d}" fill="none" stroke="${c}" stroke-width="${w}" stroke-linecap="round" stroke-linejoin="round" ${o}/>`,
+ dash='stroke-dasharray="7 7"',hp=(x,y,b)=>[0,1,2].map(i=>rc(x+i*39,y,33,14,i<b.hp?'#d2452c':'#fff',`rx="7" stroke="#1c2454" stroke-width="2"`)).join('');
+const W='#fff',Y_='#ffe08a',lw=(x,y,s,c=C.i,a='start')=>txt(x,y,s,`text-anchor="${a}" style="fill:${c}"`),ff=x=>x.toFixed(1),st=`stroke="${C.i}" stroke-width="2.5"`,tr=(f,a,b)=>Math.min(1,Math.max(0,(f-a)/(b-a))),sg=v=>String(v).replace('-','−'),
+ night=f=>rc(0,0,720,366,'#16213f')+[...Array(40)].map((_,i)=>ci((i*173)%720,6+(i*59)%150,1+(i%3)*.5,'#fff',`opacity="${ff(.35+.5*Math.abs(Math.sin(i+f*3)))}"`)).join('')+ci(80,56,24,'#f6efd2')+ci(90,50,21,'#16213f')+`<path d="M0 250L90 150L170 230L280 130L390 236L500 150L610 226L720 140V300H0z" fill="#27365f"/><path d="M280 130L304 152L284 160L262 148z M500 150L520 166L498 172L484 162z M90 150L106 168L88 174L74 168z" fill="#dfe7f6"/>`+rc(0,290,720,76,'#2c4a3c')+rc(0,284,720,10,'#3c6350'),
+ girl=(x,y,ok)=>rc(x-20,y+20,40,66,'#2f5fa8',`rx="12" ${st}`)+[34,48,62].map(d=>ci(x,y+d,2.6,Y_)).join('')+ci(x,y,20,'#e9c19a',st)+`<path d="M${x-20} ${y}Q${x-30} ${y+22} ${x-18} ${y+26}M${x+20} ${y}Q${x+30} ${y+22} ${x+18} ${y+26}" stroke="#c4682a" stroke-width="7" fill="none"/>`+`<path d="M${x-23} ${y-7}H${x+28}L${x+18} ${y-12}V${y-24}H${x-18}V${y-12}z" fill="#1f3f78" ${st}/>`+ci(x-7,y+2,2.4,C.i)+ci(x+7,y+2,2.4,C.i)+ln(ok?`M${x-8} ${y+9}q8 7 16 0`:`M${x-6} ${y+13}q6 -5 12 0`,C.i,2.5)+ln(`M${x+20} ${y+36}H${x+40}V${y+44}`,C.i,3)+rc(x+32,y+44,16,20,ok?'#8ff0c0':'#ffb347',st)+ci(x+40,y+54,17,ok?'#8ff0c0':'#ffb347','opacity=".25"'),
+ loc=(x,y,a=0,f=0)=>`<g transform="translate(${ff(x)} ${ff(y)}) rotate(${ff(a)})"><path d="M-30 -8H18V-22H6V-26H-2V-34H-26V-8z" fill="#a5303c" ${st}/>${rc(-22,-30,12,10,'#ffe9a0')}${rc(8,-36,7,14,'#3a3f5c',st)}${ci(18,-15,4,'#fff2a8')}${[-22,-8,8].map(d=>ci(d,-5,6,'#3a3f5c',st)+ln(`M${d} -5L${ff(d+5*Math.cos(f*60))} ${ff(-5+5*Math.sin(f*60))}`,'#c8d0e0',2)).join('')}</g>`+[0,1,2].map(i=>ci(ff(x+6-i*15),ff(y-46-i*9),5+i*3,'#c8d0e0',`opacity="${.5-.13*i}"`)).join(''),
+ trk=(P,c='#c9a25a')=>{const d=P.map(p=>`${ff(p[0])} ${ff(p[1])}`).join('L');return ln('M'+d,'#5a3f2a',9)+ln('M'+d,c,3.5)},
+ path=(g,a,b,X,Y,n=50)=>[...Array(n+1)].map((_,i)=>{const t=a+(b-a)*i/n;return[X(t),Y(g(t))]}),ang=(g,t,X,Y)=>Math.atan2(Y(g(t+.01))-Y(g(t-.01)),X(t+.01)-X(t-.01))*180/Math.PI;
+Quest({key:'continuity-differentiability',rank:['Ticket puncher','Gap finder','Limit reader','Track smoother','Clock keeper','Signal chief','Master of the night mail'],levels:[
+{n:'The missing bolt',btn:'Let the train go',sec:3.2,v:{q:2},sl:{q:['Height k of the bolt',0,10,1,'']},
+ story:'The track follows f(x) = (x² − 9)/(x − 3). At x = 3 you get 0/0: there is a hole in the rail. One bolt, at exactly the right height k, closes it. Which k?',
+ calc(S){S.T=3},keep:S=>({}),
+ draw(S,f){const ok=S.q===6,g=x=>x+3,X=x=>210+78*x,Y=y=>284-17*y,t=ok?6*f:Math.min(3.05,6*f),fall=!ok&&6*f>3.05?(6*f-3.05)*60:0;return night(f)+girl(104,204,ok&&f>.9)+trk(path(g,0,2.93,X,Y))+trk(path(g,3.07,6,X,Y))+[.5,1.5,2.5,3.5,4.5,5.5].map(x=>ln(`M${X(x)} ${Y(g(x))+5}V284`,'#5a3f2a',5)).join('')+ci(X(3),Y(6),9,'none','stroke="#ffe08a" stroke-width="2.5" stroke-dasharray="3 3"')+ci(X(3),Y(S.q),7,'#8a93a5',st)+lw(X(3)+14,Y(S.q)+20,'k = '+S.q,Y_)+loc(X(t),Y(g(t))-4+fall,fall?Math.min(80,fall*1.2):-12,f)+(f>.92?lw(400,344,ok?'the hole is closed':'the bolt sits at the wrong height',W,'middle'):'')},
+ read:S=>[['f(2.99)','5.99'],['f(3.01)','6.01'],['f(3) = k',S.q]],key:'',
+ guess:{q:'Continuous at a means: three numbers are equal. Which?',o:['limit from the left, limit from the right, value','f(a), f(−a), 0'],c:0,r:'Hole: the two limits agree, only the value is missing.'},
+ go:'Close the hole.',ok:S=>S.q===6,hit:'(x − 3)(x + 3)/(x − 3) = x + 3 → 6.',miss:()=>'To which height do both rails run?',
+ pic:S=>{const X=x=>60+52*x,Y=y=>200-17*y;return ln('M40 200H390M60 215V14',C.m,1.5)+ln(`M${X(0)} ${Y(3)}L${X(2.9)} ${Y(5.9)}M${X(3.1)} ${Y(6.1)}L${X(6)} ${Y(9)}`,C.b,3.5)+ci(X(3),Y(6),7,W,`stroke="${C.b}" stroke-width="3"`)+ci(X(3),Y(S.q),6,S.q===6?C.s:C.g)+ln(`M${X(3)} 200V${Y(10)}`,C.m,1.5,dash)+mid(X(3),220,'3')+lab(230,180,'limit 6, value '+S.q,S.q===6?C.s:C.g)},alt:'Line with a hole',sync:'q',
+ steps:[{p:'Factor: x² − 9 = (x − 3)(x + 3). Cancel.'},
+ {p:'|x|/x at 0: what kind of break?',q:'',o:['a jump from −1 to 1','a hole'],c:0,r:'No bolt can repair a jump.'},
+ {p:'[x] is not continuous at …',q:'',o:['every whole number','0 only'],c:0,r:'It jumps by 1 each time.'}],
+ res:'left = right = value',
+ ck:[()=>{const a=pick([2,4,5,7]);return{q:`f(x) = (x² − ${a*a})/(x − ${a}), x ≠ ${a}. Which f(${a}) makes f continuous?`,a:2*a,u:'',h:'Factor and cancel.',s:`x + ${a} → ${2*a}.`,t:[[0,'0/0 is not 0.']]}},
+ ()=>{const a=pick([2,3]),b=pick([1,4]),c=pick([1,2]);return{q:`f(x) = ${a}x + ${b} for x ≤ ${c}, k·x² for x > ${c}. For which k is f continuous?`,a:+((a*c+b)/(c*c)).toFixed(3),tol:.01,u:'',h:`both sides at x = ${c}`,s:`${a*c+b} = ${c*c}k.`,t:[]}}]},
+{n:'The tunnel of the cosine',btn:'Drive through',sec:3.2,v:{q:2},sl:{q:['Number k in the formula',1,6,1,'']},
+ story:'Before the tunnel the track has the height (1 − cos kx)/x². Nobody can calculate it at x = 0, and just there the tunnel begins. Behind it the track runs at the height 8. Which k makes the train come out without a jolt?',
+ calc(S){S.L=S.q*S.q/2;S.T=3},keep:S=>({}),
+ draw(S,f){const ok=S.q===4,k=S.q,g=x=>Math.abs(x)<1e-4?k*k/2:(1-Math.cos(k*x))/(x*x),X=x=>400+110*x,Y=y=>280-15*y,L=S.L,top=14.5,t=-1.7+4.2*f,y=t<0?g(t):8,bad=!ok&&t>0;return night(f)+girl(104,204,ok&&f>.9)+`<clipPath id="tc"><rect x="196" y="40" width="520" height="250"/></clipPath><g clip-path="url(#tc)">`+trk(path(g,-1.75,-.02,X,Y,80))+trk([[X(.02),Y(8)],[X(2.8),Y(8)]])+[-1.5,-1.1,-.7,.8,1.4,2].map(x=>ln(`M${X(x)} ${Y(x<0?g(x):8)+5}V284`,'#5a3f2a',5)).join('')+'</g>'+`<path d="M${X(-.22)} 284V${Math.max(46,Y(Math.max(L,8))-44)}H${X(.22)}V284z" fill="#4a5a86" ${st} opacity=".93"/>`+lw(X(0),70,'?',Y_,'middle')+(bad?loc(X(.02)-34,Y(Math.min(L,top)),0,0)+lw(X(0)-60,Y(Math.min(L,12))-50,'stop!','#ff9a7a','middle'):loc(X(t),Y(Math.min(y,top))-4,0,f))+(f>.92?lw(400,344,ok?'limit 16/2 = 8: no jolt':'the train arrives at '+ff(L)+', the tunnel goes on at 8',W,'middle'):'')},
+ read:S=>[['height at x = 0.01',((1-Math.cos(S.q*.01))/1e-4).toFixed(3)],['limit k²/2',ff(S.L)],['behind',8]],key:'',
+ guess:{q:'For small u: 1 − cos u is about …',o:['u','u²/2','0'],c:1,r:'So (1 − cos kx)/x² → k²/2.'},
+ go:'Come out at the height 8.',ok:S=>S.q===4,hit:'k²/2 = 8.',miss:S=>S.L<8?'The train arrives too low.':'The train arrives too high.',
+ pic:S=>{const k=S.q,X=x=>200+80*x,Y=y=>206-9.5*y,g=x=>Math.abs(x)<1e-4?k*k/2:(1-Math.cos(k*x))/(x*x);return ln('M20 206H390M200 220V10',C.m,1.5)+`<path d="M${[...Array(91)].map((_,i)=>{const x=-2.25+i*.05;return`${ff(X(x))} ${ff(Y(Math.min(20,g(x))))}`}).join('L')}" fill="none" stroke="${C.b}" stroke-width="3"/>`+ln(`M20 ${Y(8)}H390`,C.s,2,dash)+ci(200,ff(Y(Math.min(20,S.L))),7,W,`stroke="${C.g}" stroke-width="3"`)+lab(250,30,'hole at '+ff(S.L),C.g)+lab(330,Y(8)-6,'8',C.s)},alt:'Curve with a hole at zero',sync:'q',
+ steps:[{p:'sin ax / x → a. (eᵃˣ − 1)/x → a.'},
+ {p:'sin 6x / (3x) for x → 0',q:'= ?',o:['2','6','1/2'],c:0,r:'6x/(3x).'},
+ {p:'(1 + 2x)^(1/x)',q:'→ ?',o:['e²','1','2e'],c:0,r:'e to the power a.'}],
+ res:'find k = find the limit',
+ ck:[()=>{const a=pick([3,4,6,8]),b=pick([2,5]);return{q:`f(x) = sin ${a}x / (${b}x), f(0) = k. Continuous for k = ?`,a:a/b,u:'',h:'sin u ≈ u',s:`${a} ÷ ${b} = ${a/b}.`,t:[[1,'The factors '+a+' and '+b+' remain.']]}},
+ ()=>{const a=pick([2,3,4]),c=pick([1,2]);const [q,v,h]=pick([[`(e^(${2*a}x) − 1)/(${c}x)`,2*a/c,'eᵘ − 1 ≈ u'],[`(1 − cos ${2*a}x)/(${c}x²)`,2*a*a/c,'1 − cos u ≈ u²/2'],[`ln(1 + ${2*a}x)/(${c}x)`,2*a/c,'ln(1 + u) ≈ u']]);return{q:`Limit of ${q} for x → 0?`,a:v,u:'',h,s:`${v}.`,t:[]}}]},
+{n:'The dangerous joint',btn:'Full steam',sec:3.2,v:{q:.5},sl:{q:['Slope a of the new rail',-1,4,.5,'']},
+ story:'The old rail is the parabola y = x² up to x = 1. Nora screws on a straight rail y = ax + b. It always begins at the right height, so there is no gap. But at a corner the train jumps off! Which slope a is smooth?',
+ calc(S){S.b=1-S.q;S.T=3},keep:S=>({}),
+ draw(S,f){const ok=S.q===2,a=S.q,g=x=>x<=1?x*x:a*x+1-a,X=x=>300+130*x,Y=y=>262-48*y,t=-.6+3.3*f,off=!ok&&t>1,u=t-1,sl=2;let L;if(off){const yy=1+sl*u-3.4*u*u*(a<2?.5:1.4);L=a>2?loc(X(1)-26,Y(1),-44,0)+[0,1,2,3].map(i=>ln(`M${X(1)+8} ${Y(1)-16}l${ff(14*Math.cos(i*1.2+f*9))} ${ff(14*Math.sin(i*1.2+f*9))}`,'#ffb347',3)).join(''):loc(X(t),Math.min(276,Y(Math.max(g(t),yy)))-4,-30+70*u,f)}else L=loc(X(t),Y(g(t))-4,ang(g,t,X,Y),f);return night(f)+girl(104,204,ok&&f>.9)+`<clipPath id="tj"><rect x="196" y="30" width="520" height="256"/></clipPath><g clip-path="url(#tj)">`+[-.4,0,.5].map(x=>ln(`M${X(x)} ${Y(g(x))+5}V284`,'#5a3f2a',5)).join('')+trk(path(x=>x*x,-.75,1,X,Y))+trk([[X(1),Y(1)],[X(3.3),Y(g(3.3))]],'#ff9a7a')+ci(X(1),Y(1),6,Y_,st)+L+'</g>'+(f>.92?lw(400,344,ok?'slope 2 from the left, slope 2 from the right':a<2?'the rail falls away: the train flies off':'the rail rises too suddenly: crash',W,'middle'):'')},
+ read:S=>[['slope from the left','2 · 1 = 2'],['slope from the right',sg(S.q)],['b = 1 − a',sg(S.b)]],key:'',
+ guess:{q:'No gap at the joint. Is the function then differentiable?',o:['yes, always','not always: there can be a corner'],c:1,r:'Smooth ⇒ no gap, but not the other way round.'},
+ go:'No corner.',ok:S=>S.q===2,hit:'f′ from the left: 2x = 2. So a = 2 and b = −1.',miss:S=>S.q<2?'Too flat.':'Too steep.',
+ pic:S=>{const X=x=>90+110*x,Y=y=>200-50*y;return ln('M20 200H390M90 216V12',C.m,1.5)+`<path d="M${[...Array(31)].map((_,i)=>{const x=-.5+i*.05;return`${ff(X(x))} ${ff(Y(x*x))}`}).join('L')}" fill="none" stroke="${C.b}" stroke-width="4"/>`+ln(`M${X(1)} ${Y(1)}L${X(2.6)} ${ff(Y(1+1.6*S.q))}`,C.g,4)+ln(`M${X(.5)} ${Y(0)}L${X(2.4)} ${Y(3.8)}`,C.s,2,dash)+ci(X(1),Y(1),7,C.i)+lab(20,24,'green: tangent, slope 2',C.s)},alt:'Parabola joined to a line',sync:'q',
+ steps:[{p:'First the gap: 1 = a + b.'},
+ {p:'Then the slopes: 2 · 1 = a. So b',q:'= ?',o:['−1','1','3'],c:0,r:'1 − 2.'},
+ {p:'x · |x| at 0:',q:'',o:['smooth, slope 0','a corner'],c:0,r:'h|h|/h = |h| → 0.'}],
+ res:'two equations: height and slope',
+ ck:[()=>{const c=pick([1,2,3]),p=pick([1,2]);return{q:`f(x) = ${p>1?p:''}x² for x ≤ ${c}, ax + b for x > ${c}, differentiable. b = ?`,a:-p*c*c,u:'',h:`a = ${2*p*c}`,s:`${p*c*c} = ${2*p*c*c} + b: b = −${p*c*c}.`,t:[[2*p*c,'That is a.'],[p*c*c,'Check the sign.']]}},
+ ()=>{const [q,a,h]=pick([['|x − 1| + |x − 2| + |x|',3,'one corner for each bar'],['||x| − 2|',3,'0, 2 and −2'],['|x² − 4|',2,'−2 and 2'],['(x − 1)·|x − 1|',0,'the factor in front is 0 there'],['(x² − 1)·|x² − 3x + 2|',1,'only x = 2'],['max(x, x²)',2,'0 and 1'],['|(x − 3)²|',0,'double zero']]);return{q:`At how many points is ${q} not differentiable?`,a,u:'',h,s:`${a}.`,t:[]}}]},
+{n:'The clockwork of the signal',btn:'Wind it up',sec:3,v:{q:1},sl:{q:['Gear number k',1,6,1,'']},
+ story:'The signal arm is moved by two gears, one inside the other: y = (kx + 1)². At the moment x = 1 the arm must rise with exactly the speed 24. Careful: the inner gear counts, too. Which k?',
+ calc(S){S.o=2*(S.q+1);S.v=S.o*S.q;S.T=2.8},keep:S=>({}),
+ draw(S,f){const ok=S.q===3,ge=(x,y,r,n,a,c)=>`<g transform="translate(${x} ${y}) rotate(${ff(a)})">`+[...Array(n)].map((_,i)=>`<rect x="-5" y="${-r-8}" width="10" height="14" fill="${c}" ${st} transform="rotate(${360/n*i})"/>`).join('')+ci(0,0,r,c,st)+ci(0,0,r*.35,'#16213f',st)+ln(`M0 ${-r*.4}V${-r*.9}`,C.i,4)+'</g>',up=Math.min(70,S.v*1.25*tr(f,.1,.9)*2);return night(f)+girl(104,204,ok&&f>.9)+rc(220,84,270,170,'#3a2c22',`rx="14" ${st}`)+ge(286,172,44,14,f*60*S.q,'#8fc4ff')+ge(408,172,52,16,-f*12*S.v,'#ff9a7a')+lw(286,112,'kx + 1',W,'middle')+lw(286,246,'speed '+S.q,'#8fc4ff','middle')+lw(408,106,'( )²',W,'middle')+lw(408,246,'· '+S.o,'#ff9a7a','middle')+rc(586,90,14,196,'#8a93a5',st)+`<g transform="rotate(${ff(Math.max(-55,-S.v*55/24*tr(f,.1,.9)))} 593 110)">`+rc(593,100,90,20,'#d2452c',st)+rc(656,100,12,20,W)+'</g>'+ci(593,110,8,Y_,st)+lw(640,180,'speed '+ff(S.v*tr(f,.1,.9)),Y_,'middle')+(f>.9?lw(400,344,ok?'2 · 4 · 3 = 24: green light':'speed '+S.v+': '+(S.v<24?'too slow':'too fast'),W,'middle'):'')},
+ read:S=>[['outer gear 2(k + 1)',S.o],['inner gear k',S.q],['product',S.v]],key:'',
+ guess:{q:'((3x + 1)²)′ = …',o:['2(3x + 1)','2(3x + 1) · 3'],c:1,r:'Outer slope times inner slope.'},
+ go:'Speed 24.',ok:S=>S.q===3,hit:'y′ = 2(kx + 1) · k.',miss:S=>S.v<24?'Too slow.':'Too fast.',
+ pic:S=>{const b=(x,t,c,r)=>rc(x,60,92,54,'#fff',`rx="10" stroke="${c}" stroke-width="3"`)+mid(x+46,93,t,c)+mid(x+46,140,r,c);return ln('M10 87H390',C.m,2.5)+b(40,'· k + 1',C.b,'slope '+S.q)+b(190,'( )²',C.g,'slope '+S.o)+lab(302,93,'y')+mid(200,186,S.q+' · '+S.o+' = '+S.v,C.s)+mid(200,212,'small changes multiply',C.m)},alt:'Two machines in a row',sync:'q',
+ steps:[{p:'From outside to inside, layer by layer.'},
+ {p:'(sin(x²))′',q:'= ?',o:['cos(x²) · 2x','cos(2x)','2 sin x cos x'],c:0,r:'Outer: cos of the same inside.'},
+ {p:'(xˣ)′',q:'= ?',o:['xˣ(1 + ln x)','x · xˣ⁻¹'],c:0,r:'First the logarithm: ln y = x ln x.'}],
+ res:'(f(g(x)))′ = f′(g(x)) · g′(x)',
+ ck:[()=>{const a=pick([2,3,5]),b=pick([1,-1]),n=pick([2,3,4]),v=n*(a+b)**(n-1)*a;return{q:`y = (${a}x ${b>0?'+':'−'} 1) to the power ${n}. y′ at x = 1?`,a:v,u:'',h:'outer · inner',s:`${n} · ${a+b}^${n-1} · ${a} = ${v}.`,t:[[v/a,'The inner factor '+a+' is missing.']]}},
+ ()=>{const [q,a,h]=pick([['x² + y² = 25: slope at (3, 4)?',-.75,'−x/y'],['x² + xy + y² = 7: slope at (1, 2)?',-.8,'−(2x + y)/(x + 2y)'],['x = t², y = t³: dy/dx at t = 2?',3,'3t²/(2t)'],['y = xˣ: y′ at x = 1?',1,'xˣ(1 + ln x)'],['y³ + y = x: y′ at (10, 2)? (two decimals)',1/13,'1/(3y² + 1)']]);return{q,a:+a.toFixed(3),tol:.01,u:'',h,s:`${sg(+a.toFixed(3))}.`,t:[]}}]},
+{n:'Hand over the bag',btn:'Both trains start',sec:3.6,v:{q:1},sl:{q:['Moment c',0,8,1,'']},
+ story:'The night mail starts from rest: s = t². Beside it runs a local train with constant speed. They start together and arrive together after 8 minutes. The heavy mail bag can be handed over only when both have exactly the <b>same speed</b>. At which moment c?',
+ calc(S){S.v=2*S.q;S.T=3.4},keep:S=>({}),
+ draw(S,f){const ok=S.q===4,t=Math.min(1,f*1.12)*8,X=s=>214+6.6*s,a=t*t,b=8*t,at=t>=S.q,hx=X(S.q*S.q),hb=X(8*S.q),near=Math.abs(t-S.q)<.6;return night(f)+girl(104,204,ok&&f>.9)+trk([[200,176],[712,176]])+trk([[200,262],[712,262]])+loc(X(b),172,0,f*3)+`<g transform="translate(${ff(X(a))} 258)">`+loc(0,0,0,f*2).replace(/#a5303c/,'#2f8f83')+'</g>'+lw(206,126,'local train: 8 per minute','#ff9a7a')+lw(206,222,'night mail: 2t = '+ff(2*t),'#8ff0c0')+lw(640,84,'t = '+ff(t),Y_,'middle')+(at?(ok?ln(`M${ff(X(a)+10)} 232L${ff(X(b)-20)} 180`,'#ffe08a',near?4:0.01)+rc(ff((near?X(a)+(X(b)-X(a))*tr(t,S.q,S.q+.5):X(b)-24)-10),ff(near?226-60*tr(t,S.q,S.q+.5):148),20,16,'#d9a860',st):rc(ff(hx),266+12*tr(t,S.q,S.q+.5),20,16,'#d9a860',st)):rc(ff(X(a)-20),212,20,16,'#d9a860',st))+(f>.94?lw(400,344,ok?'same speed: the bag flies over quietly':S.q<4?'the night mail is still slower: the bag falls':'the night mail is already faster: the bag falls',W,'middle'):'')},
+ read:S=>[['speed of the night mail',S.v],['speed of the local train','64/8 = 8']],key:'',
+ guess:{q:'Equal start and equal arrival. Is there always such a moment?',o:['yes, that is Lagrange','only with luck'],c:0,r:'f′(c) = (f(b) − f(a))/(b − a) for some c, if f is smooth.'},
+ go:'Hand over at the same speed.',ok:S=>S.q===4,hit:'2c = 64/8.',miss:S=>S.q<4?'Too early.':'Too late.',
+ pic:S=>{const X=t=>50+40*t,Y=s=>206-2.9*s,c=S.q;return ln('M30 206H390M50 220V12',C.m,1.5)+`<path d="M${[...Array(41)].map((_,i)=>`${X(i/5)} ${ff(Y(i*i/25))}`).join('L')}" fill="none" stroke="${C.s}" stroke-width="3.5"/>`+ln(`M${X(0)} ${Y(0)}L${X(8)} ${Y(64)}`,C.g,3)+ln(`M${X(c-1.6)} ${ff(Y(c*c-3.2*c))}L${X(c+1.6)} ${ff(Y(c*c+3.2*c))}`,C.b,3)+ci(X(c),ff(Y(c*c)),7,C.b)+lab(64,30,'red: average slope 8',C.g)+lab(64,52,'blue: slope '+S.v,C.b)},alt:'Parabola with chord and tangent',sync:'q',
+ steps:[{p:'Average speed: (64 − 0)/(8 − 0) = 8.'},
+ {p:'f(x) = x³ on [0, 3]: 3c² = 9',q:'c = ?',o:['√3','3','1.5'],c:0,r:'Not always the middle!'},
+ {p:'f(1) = 2 and f′ ≤ 3. f(5) is at most …',q:'',o:['14','15','12'],c:0,r:'2 + 3 · 4.'}],
+ res:'average slope = slope at some point',
+ ck:[()=>{const a=pick([0,1,2]),b=pick([5,6,8]);return{q:`f(x) = x² + 3x on [${a}, ${b}]. c of Lagrange?`,a:(a+b)/2,u:'',h:'For a parabola: the middle.',s:`2c + 3 = ${a+b+3}: c = ${(a+b)/2}.`,t:[[a+b,'Divide by 2.']]}},
+ ()=>{const m=pick([2,3,4]),d=pick([3,5]),f0=pick([1,4]);return pick([0,1])?{q:`f(0) = ${f0} and f′(x) ≤ ${m} everywhere. Largest possible f(${d})?`,a:f0+m*d,u:'',h:'f(b) − f(a) ≤ M(b − a)',s:`${f0} + ${m} · ${d}.`,t:[[m*d,'The start is missing.']]}:{q:`f(x) = x³ + ${m}x. f takes the value ${1+m} at x = 1. Slope of f⁻¹ at ${1+m}? (decimal)`,a:+(1/(3+m)).toFixed(3),tol:.006,u:'',h:'1/f′(1)',s:`1/${3+m}.`,t:[[3+m,'Turn it over.']]}}]},
+{n:'The last pass',boss:1,btn:'Over the pass',sec:4.6,wait:'The highest pass lies ahead, and three rails are loose. Each one needs a number.',won:'The rails hold, the wheels sing …',freed:'The train rolls into the station just at sunrise. Nora hands down the bag: not one letter is missing.',
+ make(S){const a=pick([2,3,4]),c=pick([1,2]),k=pick([2,3]),n=pick([1,2]),[b0,b1]=pick([[1,5],[2,6],[0,8]]);S.q=a;
+  return{text:`First a hole, then a joint, then a slope on the way.`,hits:[
+  {q:`<b>Hit 1.</b> (1 − cos ${2*a}x)/x² for x ≠ 0, and f(0) = k. Continuous for k = ?`,a:2*a*a,u:'',h:'u²/2 with u = '+2*a+'x',s:`${4*a*a}/2 = ${2*a*a}.`,t:[[2*a,'The square!'],[4*a*a,'Half of it.']]},
+  {q:`<b>Hit 2.</b> f(x) = x² + ${k}x for x ≤ ${c}, ax + b for x > ${c}, smooth. b = ?`,a:-c*c,u:'',h:`a = ${2*c+k}`,s:`${c*c+k*c} = ${(2*c+k)*c} + b.`,t:[[2*c+k,'That is a.']]},
+  {q:`<b>Hit 3.</b> f(x) = x² on [${b0}, ${b1}]: at which c is the slope equal to the average slope?`,a:(b0+b1)/2,u:'',h:`2c = (${b1*b1} − ${b0*b0})/${b1-b0}`,s:`2c = ${b0+b1}.`,t:[[b0+b1,'Divide by 2.']]}]}},
+ calc(S){S.T=4},
+ draw(S,f,{boss}){const win=boss.hp<=0,k=3-boss.hp,g=x=>2.6*Math.exp(-((x-3.4)**2)/2.2)+.4,X=x=>200+78*x,Y=y=>280-62*y,t=win?6.3*f:.25;return night(f)+(win?ci(600,ff(250-120*f),40,'#ffd27a','opacity=".8"'):'')+girl(104,204,win&&f>.3)+[.6,1.2,1.9,2.6,3.4,4.2,4.9,5.6].map(x=>ln(`M${X(x)} ${ff(Y(g(x)))}V284`,'#5a3f2a',5)).join('')+trk(path(g,0,1.55,X,Y))+trk(path(g,1.85,3.1,X,Y))+trk(path(g,3.4,4.7,X,Y))+trk(path(g,5,6.5,X,Y))+[[1.55,1.85],[3.1,3.4],[4.7,5]].map(([a,b],i)=>i<k?trk(path(g,a,b,X,Y,6),'#8ff0c0'):ci(X((a+b)/2),ff(Y(g((a+b)/2))),11,'#d2452c',st)+mid(X((a+b)/2),ff(Y(g((a+b)/2))+6),i+1,W)).join('')+loc(X(t),Y(g(t))-4,ang(g,t,X,Y),win?f*2:0)+hp(302,14,boss)},
+ read:(S,f,b)=>[['loose rails',b.hp>0?b.hp:'none'],['rail 1',`(1 − cos ${2*S.q}x)/x²`]]}
+],
+ idea:'A train feels every function. A gap: three numbers that do not agree. A corner: two slopes that do not agree. For everything in between there are rules, layer by layer. And if you know only start and arrival, you still know one thing for sure: somewhere on the way the speed was exactly the average.',
+ teach:{q:'Roll a marble over two rulers that touch each other. First lay them as a flat bend without a gap, then with a tiny step. Ask somebody: where is it not continuous, and where is it only not differentiable?',a:'At the step the height itself jumps: not continuous, and so not differentiable either. At the bend the height agrees, but the direction changes suddenly: continuous, but not differentiable. The marble hops a little. Real railway tracks therefore go over from straight to curve very slowly, so that even the bend of the curve has no jump.'},
+ reward:{t:'The slope that measures the universe',p:'Some stars explode as supernovae and shine for weeks as brightly as a whole galaxy. In 1993 Mark Phillips noticed: those that fade slowly after the peak are really brighter, those that fade fast are really fainter. So the slope of the light curve tells the true brightness, and from the brightness we see follows the distance. In 1998 astronomers used this for very distant supernovae and found something nobody had expected: the universe expands faster and faster.'}});
+
+}
+</script></body></html>

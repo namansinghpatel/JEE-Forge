@@ -1,0 +1,119 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8">
+<title>The lighthouse at the edge of space</title>
+<meta name="claude:search" content="Wavelength, E and B, intensity, light pressure, spectrum">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<link rel="stylesheet" href="quest.css"></head><body>
+<header class="w"><h1>The lighthouse at the edge of space</h1><p>You are alone on a small station far from the Earth. All you have is light: to measure, to talk, to warm you and to fly home.</p><div id="xp"></div></header>
+<nav class="w" id="map" aria-label="Stages"></nav>
+<main class="w"><section id="sim" aria-label="Simulator"><svg id="riv" viewBox="0 0 720 366" role="img" aria-label="Moving picture of this stage"></svg>
+<div id="ctl"><div id="read"></div><div id="sl"></div><div><button class="go" id="run">Launch</button></div><div id="say" role="status"></div><div id="key"></div></div></section>
+<section id="les"></section></main>
+<div class="w foot"><button id="free">Revision mode: open all stages</button><a href="../index.html">All games and flash sheets</a></div>
+<script src="quest.js"></script>
+<script>
+{
+const C={b:'#1d5fb8',s:'#0c7d74',g:'#b3202a',i:'#1c2454',m:'#59608a'},
+ mid=(x,y,s,c=C.i)=>txt(x,y,s,`text-anchor="middle" style="fill:${c}"`),
+ lab=(x,y,s,c=C.i,a='start')=>txt(x,y,s,`text-anchor="${a}" style="fill:${c}"`),
+ rc=(x,y,w,h,c,o='')=>`<rect x="${x}" y="${y}" width="${Math.max(0,w)}" height="${Math.max(0,h)}" fill="${c}" ${o}/>`,
+ ci=(x,y,r,c,o='')=>`<circle cx="${x}" cy="${y}" r="${r}" fill="${c}" ${o}/>`,
+ ln=(d,c=C.i,w=2.5,o='')=>`<path d="${d}" fill="none" stroke="${c}" stroke-width="${w}" stroke-linecap="round" stroke-linejoin="round" ${o}/>`,
+ dash='stroke-dasharray="7 7"',hp=(x,y,b)=>[0,1,2].map(i=>rc(x+i*39,y,33,14,i<b.hp?'#d2452c':'#fff',`rx="7" stroke="#1c2454" stroke-width="2"`)).join('');
+const W='#fff',Y_='#ffe08a',G2='#8ff0c0',lw=(x,y,s,c=W,a='start')=>txt(x,y,s,`text-anchor="${a}" style="fill:${c}"`),ff=x=>x.toFixed(1),
+ st=[[40,30],[100,90],[170,40],[240,110],[310,24],[380,70],[450,36],[520,96],[590,30],[660,80],[700,140],[30,170],[140,200],[560,180],[690,230]],
+ space=(c='#101a3c')=>rc(0,0,720,366,c)+st.map(([x,y],i)=>ci(x,y,1+i%3*.5,W)).join(''),
+ earth=(x,y,r)=>ci(x,y,r+4,'#8fd0ef','opacity=".35"')+ci(x,y,r,'#4a9fd0')+`<path d="M${x-r*.6} ${y-r*.3}q${r*.5} ${-r*.5} ${r*.8} ${-r*.1}q${r*.1} ${r*.4} ${-r*.3} ${r*.5}q${-r*.5} ${r*.1} ${-r*.5} ${-r*.4}z" fill="#7dbb78"/>`,
+ sta=(x,y)=>rc(x-60,y-16,120,32,'#c3cbdc',`rx="14" stroke="${C.i}" stroke-width="3"`)+[-36,-8,20].map(d=>ci(x+d,y,7,'#ffe08a',`stroke="${C.i}" stroke-width="2"`)).join('')+ln(`M${x} ${y-16}V${y-34}`,'#8f9bb5',4),
+ wv=(x0,x1,y,A,L,ph,c,w=3)=>{let d='';for(let x=x0;x<=x1;x+=2)d+=(d?'L':'M')+ff(x)+' '+ff(y-A*Math.sin(2*Math.PI*(x-x0)/L-ph));return d?ln(d,c,w):''};
+const B8=[['radio','#c9d2e6'],['micro','#a9c4e6'],['infrared','#f2a08f'],['light','#9bdc8f'],['UV','#b79be0'],['X','#8fa3cc'],['gamma','#6b7a99']];
+Quest({key:'em-waves',rank:['Lost in space','Antenna builder','Lamp keeper','Glass reader','Photon counter','Sail master','Keeper of the lighthouse'],levels:[
+{n:'The antenna',btn:'Send',sec:2.8,v:{q:60},sl:{q:['Length of the antenna',5,80,5,' cm']},
+ story:'You want to call the Earth on 300 MHz. An antenna sends best when it is half a wavelength long. How long must yours be?',
+ calc(S){const u=S.q/50;S.g=Math.exp(-((Math.log(u))**2)*14);S.T=2.4},keep:S=>({}),
+ draw(S,f){const a=Math.sin(f*40),h=S.q*1.7,g=f>0?S.g:0,ok=S.q===50;return space()+earth(650,90,40)+sta(120,260)+ln(`M120 ${226-h}V226`,'#f2c94c',7)+(f>0?ln(`M108 ${ff(226-h/2)}h-14`,'#8ff0c0',0)+ci(120,ff(226-h/2-h*.42*a),7,'#e8796a'):'')+(f>0?[0,1,2,3,4,5].map(k=>{const u=(f*1.6+k/6)%1,r=40+u*480;return`<path d="M${ff(120+r*.94)} ${ff(226-h/2-r*.36)}A${ff(r)} ${ff(r)} 0 0 1 ${ff(120+r*.94)} ${ff(226-h/2+r*.34)}" fill="none" stroke="#ffe08a" stroke-width="${ff(1+5*g)}" opacity="${ff((.1+.9*g)*(1-u))}"/>`}).join(''):'')+lw(150,ff(226-h/2+6),S.q+' cm',Y_)+(f>.8?lw(620,160,ok?'„We hear you!“':'krrrr …',ok?G2:'#ffb0a0','middle'):'')},
+ read:S=>[['frequency','300 MHz'],['antenna',S.q+' cm'],['signal',Math.round(100*S.g)+' %']],key:'',
+ guess:{q:'You send with double the frequency. The wavelength becomes …',o:['double','half','the same'],c:1,r:'c = f λ, and c is fixed. More waves each second must be shorter.'},
+ go:'Build the antenna that is half a wavelength long.',ok:S=>S.q===50,hit:'λ = 3 × 10⁸ ÷ 3 × 10⁸ = 1 m. Half of it: 50 cm.',miss:S=>S.q<50?'Too short for this wave.':'Too long for this wave.',
+ pic:S=>{const k=3.1;return rc(40,100,S.q*k,14,'#f2c94c',`stroke="${C.i}" stroke-width="2"`)+wv(40,350,60,26,310,0,C.g,3.5)+ln('M40 150H350M40 142V158M350 142V158',C.b,2)+mid(195,174,'λ = 1 m',C.b)+lab(40,206,'antenna '+S.q+' cm')+ln('M195 30V130',C.s,2,dash)+lab(202,136,'half',C.s)},alt:'Antenna and wavelength',sync:'q',
+ steps:[{p:'Charges that swing up and down in the metal shake their field. The shake runs away with c.'},
+ {p:'λ = c ÷ f = 3 × 10⁸ ÷ 3 × 10⁸.',q:'= ?',o:['1 m','100 m','1 cm'],c:0,r:'300 million waves each second share 300 million metres.'},
+ {p:'And a charge that flies with constant speed on a straight line?',q:'It …',o:['also sends waves','sends nothing'],c:1,r:'Only accelerated charges radiate.'}],
+ res:'c = f λ = 1 ÷ √(μ₀ ε₀)',
+ ck:[()=>{const t=pick([0,1]);if(t){const f=pick([75,100,150,600,1500]);return{q:`A station sends on ${f} MHz. Wavelength in m?`,a:300/f,u:'m',h:'300 ÷ (f in MHz)',s:`3 × 10⁸ ÷ ${f} × 10⁶ = ${+(300/f).toFixed(3)} m.`,t:[[f/300,'Turned round: c ÷ f.'],[150/f,'That is the antenna, half a wave.']]}}
+  const d=pick([5,6,6.25,7.5]);return{q:`In an oven the hot spots of the standing wave lie ${d} cm apart. Which frequency, in GHz?`,a:+(15/d).toFixed(4),u:'GHz',h:'Hot spots: half a wavelength apart.',s:`λ = ${2*d} cm, f = 3 × 10⁸ ÷ ${2*d/100} = ${(15/d).toFixed(2)} GHz.`,t:[[30/d,'The distance is only λ/2.']]}}]},
+{n:'The flower in the dark',btn:'Lamp on',sec:2.8,v:{q:3.5},sl:{q:['Distance to the lamp',.5,4,.5,' m']},
+ story:'Your only plant needs 20 W of light on each square metre. More burns it, less starves it. The lamp sends 1005 W evenly in all directions. Where do you put the plant?',
+ calc(S){S.I=1005/(4*Math.PI*S.q*S.q);S.E=27.44*Math.sqrt(S.I);S.T=2.4},keep:S=>({}),
+ draw(S,f){const x=130+130*S.q,g=f>0?Math.min(1,f*1.6):0,ok=S.q===2,b=S.I>25,d=S.I<15,h=70*(ok?.7+.5*g:b?.8-.3*g:.8),col=b&&g>.5?'#a8762c':d&&g>.5?'#b9c98a':'#5c9e5f';
+  return space('#1b2447')+rc(0,300,720,66,'#55698a')+ln('M0 300H720',C.i,4)+ln('M130 300V200',C.i,8)+(f>0?[0,1,2,3].map(k=>{const u=(f*2+k/4)%1;return ci(130,186,ff(20+u*460),'none',`stroke="#ffe08a" stroke-width="5" opacity="${ff((1-u)*.8)}"`)}).join(''):'')+ci(130,186,20,f>0?'#fff6c0':'#8f9bb5',`stroke="${C.i}" stroke-width="3"`)+`<path d="M${x-20} 300L${x-26} 262H${x+26}L${x+20} 300z" fill="#d98a3c" stroke="${C.i}" stroke-width="2.5"/>`+ln(`M${x} 262V${ff(262-h)}`,col,5)+[0,1].map(i=>`<ellipse cx="${x+(i?16:-16)}" cy="${ff(262-h*(.35+.25*i))}" rx="15" ry="7" fill="${col}"/>`).join('')+(ok&&g>.7?[0,1,2,3,4].map(i=>ci(ff(x+12*Math.cos(i*1.257)),ff(262-h+12*Math.sin(i*1.257)),8,'#e8796a')).join('')+ci(x,ff(262-h),7,Y_):ci(x,ff(262-h),8,col))+ln(`M130 330H${x}M130 322V338M${x} 322V338`,W,2)+lw((130+x)/2,354,S.q+' m',W,'middle')+(f>.8?lw(Math.min(600,x),110,ok?'it blooms!':b?'burnt':'too dark',ok?G2:'#ffb0a0','middle'):'')},
+ read:S=>[['intensity',n1(S.I)+' W/m²'],['peak field E₀',Math.round(S.E)+' V/m'],['B₀',(S.E/300).toFixed(2)+' µT']],key:'',
+ guess:{q:'You move the plant to twice the distance. The peak field E₀ becomes …',o:['a quarter','half','the same'],c:1,r:'The intensity becomes a quarter, and it goes with the square of the field.'},
+ go:'Find the place with 20 W/m².',ok:S=>S.q===2,hit:'1005 ÷ (4π × 4) = 20 W/m².',miss:S=>S.I>20?'Too bright here.':'Too dark here.',
+ pic:S=>{const X=r=>40+80*r,Y=i=>205-2.2*i;let d='';for(let r=.97;r<=4.2;r+=.04)d+=(d?'L':'M')+ff(X(r))+' '+ff(Y(80/r/r));return ln('M40 15V205H388')+ln(d,C.g,3.5)+ln(`M40 ${Y(20)}H380`,C.s,2,dash)+ci(ff(X(S.q)),ff(Math.max(14,Y(S.I))),8,C.b)+lab(48,24,'intensity')+lab(300,226,'distance')+lab(310,Y(20)-8,'20 W/m²',C.s)},alt:'Intensity against distance',sync:'q',
+ steps:[{p:'At distance r the light is spread over the sphere 4π r².'},
+ {p:'1005 ÷ (4π r²) = 20.',q:'r² = ?',o:['4','2','16'],c:0,r:'1005 ÷ 251.'},
+ {p:'I = ½ ε₀ c E₀². With 20 W/m² E₀ = 123 V/m.',q:'And B₀ = ?',o:['123 T','0.41 µT','41 mT'],c:1,r:'E₀ ÷ c: tiny, but it carries just as much energy as E.'}],
+ res:'I = P ÷ 4π r² = ½ ε₀ c E₀² &nbsp; E₀ = c B₀',
+ ck:[()=>{const t=pick([0,1]);if(t){const E=pick([30,60,90,120,300]);return{q:`In a light wave E₀ = ${E} V/m. How large is B₀, in 10⁻⁷ T?`,a:E/30,u:'× 10⁻⁷ T',h:'E₀ ÷ c',s:`${E} ÷ 3 × 10⁸ = ${E/30} × 10⁻⁷ T.`,t:[[E/3,'Count the powers of ten again.']]}}
+  const P=pick([100,400,800,1600]),r=pick([2,4,5]),I=P/4/Math.PI/r/r;return{q:`A lamp sends ${P} W of light evenly in all directions. Intensity at ${r} m?`,a:+I.toFixed(4),u:'W/m²',h:'Divide by the whole sphere.',s:`${P} ÷ (4π × ${r*r}) = ${I.toFixed(2)} W/m².`,t:[[4*I,'The sphere is 4πr², not πr².'],[I*r,'r squared.']]}}]},
+{n:'The crystal window',btn:'Shine through',sec:3,v:{q:1.25},sl:{q:['ε of the crystal (relative)',1,4,.25,'']},
+ story:'You need a new window. The old sensor behind it only works if the red light (600 nm in space) has a wavelength of 400 nm inside the crystal. Which relative ε must the crystal have?',
+ calc(S){S.n=Math.sqrt(S.q);S.l=600/S.n;S.T=3},keep:S=>({}),
+ draw(S,f){const ok=S.q===2.25,a=230,b=520,L=72,L2=L/S.n,ph=f*36;let d='';const X=40+Math.min(1,f*1.5)*640;if(f>0)for(let x=40;x<=X;x+=2){const q=x<a?(x-40)/L:x<b?(a-40)/L+(x-a)/L2:(a-40)/L+(b-a)/L2+(x-b)/L;d+=(d?'L':'M')+x+' '+ff(180-44*Math.sin(2*Math.PI*q-ph))}
+  return space()+rc(a,80,b-a,200,'#8fd0ef',`opacity="${ff(.15+.12*S.q)}" stroke="${W}" stroke-width="3"`)+`<path d="M${a} 80l24 -22h${b-a}l-24 22zM${b} 80l24 -22v200l-24 22z" fill="#bfe8fb" opacity=".35" stroke="${W}" stroke-width="2"/>`+(d?ln(d,'#ff8a70',5):'')+rc(640,140,50,80,ok&&f>.7?'#6fe08a':'#55698a',`rx="8" stroke="${W}" stroke-width="3"`)+lw(130,110,'600 nm',Y_,'middle')+lw(375,310,Math.round(S.l)+' nm inside',Y_,'middle')+lw(665,250,'sensor',W,'middle')+lw(375,346,'the rhythm stays, the colour stays','#a9b4cc','middle')},
+ read:S=>[['n = √ε',S.n.toFixed(2)],['speed inside',(3/S.n).toFixed(2)+' × 10⁸ m/s'],['wavelength',Math.round(S.l)+' nm']],key:'',
+ guess:{q:'What does NOT change when light goes into the crystal?',o:['the speed','the frequency','the wavelength'],c:1,r:'The electrons in the crystal swing in the rhythm of the wave. So the rhythm stays.'},
+ go:'Make the wavelength inside 400 nm.',ok:S=>S.q===2.25,hit:'n = 600 ÷ 400 = 1.5, and ε = 1.5² = 2.25.',miss:S=>S.l>400?'Still too long inside.':'Too short inside.',
+ pic:S=>{const X=e=>40+80*e,Y=l=>205-.28*l;let d='';for(let e=1;e<=4.2;e+=.05)d+=(d?'L':'M')+ff(X(e))+' '+ff(Y(600/Math.sqrt(e)));return ln('M40 15V205H388')+ln(d,C.g,3.5)+ln(`M40 ${Y(400)}H380`,C.s,2,dash)+ci(X(S.q),ff(Y(S.l)),8,C.b)+lab(48,24,'wavelength')+lab(370,226,'ε')+lab(310,Y(400)-8,'400 nm',C.s)},alt:'Wavelength against epsilon',sync:'q',
+ steps:[{p:'In matter v = 1 ÷ √(ε μ) = c ÷ √(ε<sub>r</sub> μ<sub>r</sub>).'},
+ {p:'600 nm becomes 400 nm.',q:'n = ?',o:['1.5','0.67','2.25'],c:0,r:'λ ÷ n.'},
+ {p:'n = √ε<sub>r</sub>.',q:'So ε<sub>r</sub> = ?',o:['1.22','2.25','1.5'],c:1,r:'Square it.'}],
+ res:'n = √(ε<sub>r</sub> μ<sub>r</sub>) &nbsp; λ ÷ n &nbsp; f stays',
+ ck:[()=>{const t=pick([0,1]);if(t){const [n,k]=pick([[1.5,1.5],[2,2],[1.25,1.25],[2.5,2.5]]);return{q:`A wave in a non-magnetic medium: E = 20 sin(${k} × 10⁷ x − 3 × 10¹⁵ t) in SI units. What is the refractive index?`,a:n,u:'',h:'v = ω ÷ k',s:`v = 3 × 10¹⁵ ÷ ${k} × 10⁷ = ${+(3/k).toFixed(2)} × 10⁸ m/s, n = ${n}.`,t:[[1/n,'n = c ÷ v.'],[n*n,'That is ε.']]}}
+  const e=pick([1.44,2.25,4,6.25]),l=pick([450,600,720]),n=Math.sqrt(e);return{q:`Light of ${l} nm enters a non-magnetic medium with ε = ${e}. Its wavelength inside, in nm?`,a:+(l/n).toFixed(3),u:'nm',h:'n = √ε',s:`n = ${n.toFixed(1)}, ${l} ÷ ${n.toFixed(1)} = ${(l/n).toFixed(0)} nm.`,t:[[l/e,'Take the root of ε first.'],[l*n,'Shorter in matter, not longer.']]}}]},
+{n:'The right photon',btn:'Shoot the photon',sec:3,v:{q:900},sl:{q:['Wavelength',100,1000,10,' nm']},
+ story:'A rescue signal wakes up only if one single photon gives it exactly 4 eV. Less does nothing, more breaks it. Which wavelength do you choose?',
+ calc(S){S.E=1240/S.q;S.T=2.4},keep:S=>({}),
+ draw(S,f){const ok=S.q===310,l=S.q,col=l<380?'#b79be0':l<450?'#6f6fe8':l<500?'#4a9fe0':l<570?'#6fd07a':l<600?'#f2d94c':l<700?'#f0743c':'#a04038',x=120+Math.min(1,f*1.7)*400,hit=f>.59,L=10+l*.045;
+  return space()+sta(110,200)+rc(168,188,40,24,'#8f9bb5',`stroke="${C.i}" stroke-width="2"`)+(f>0&&!hit?(()=>{let d='';for(let i=0;i<=60;i++){const u=i/60,q=x-70+140*u;d+=(i?'L':'M')+ff(q)+' '+ff(200-26*Math.exp(-((u-.5)**2)*18)*Math.sin(2*Math.PI*(q-x)/L))}return ln(d,col,4)})():'')+ci(570,200,44,hit?(ok?'#6fe08a':S.E>4?'#55403c':'#55698a'):'#55698a',`stroke="${W}" stroke-width="4"`)+(hit&&ok?[0,1,2].map(k=>ci(570,200,ff(50+((f*3+k/3)%1)*60),'none',`stroke="#6fe08a" stroke-width="4" opacity="${ff(1-((f*3+k/3)%1))}"`)).join(''):'')+(hit&&S.E>4.05?ln('M550 170l16 26l-12 10l22 30',W,4):'')+mid(570,206,hit?(ok?'SOS':'…'):'zzz',W)+lw(570,300,'needs 4 eV',W,'middle')+lw(188,250,S.E.toFixed(2)+' eV',Y_,'middle')+(f>.8?lw(570,120,ok?'it is awake!':S.E<4?'nothing happens':'broken!',ok?G2:'#ffb0a0','middle'):'')},
+ read:S=>[['band',S.q<400?'ultraviolet':S.q<=700?'visible light':'infrared'],['one photon',S.E.toFixed(2)+' eV']],key:'',
+ guess:{q:'Your photons have only 2 eV. You send a thousand times more of them. The signal …',o:['wakes up, the energies add','stays asleep'],c:1,r:'It takes one photon at a time. Brighter light means more photons, not larger ones.'},
+ go:'Give exactly 4 eV with one photon.',ok:S=>S.q===310,hit:'1240 ÷ 310 = 4 eV: ultraviolet.',miss:S=>S.E<4?'The photon is too small.':'The photon is too large.',
+ pic:S=>{let s='';B8.forEach(([t,c],i)=>{s+=rc(20+54*i,40,54,40,c,`stroke="${C.i}" stroke-width="1.5"`)+txt(47+54*i,66,t,`text-anchor="middle" style="fill:${C.i};font-size:14px"`)});const x=S.q<400?236+54*(400-S.q)/300*.8:S.q<=700?182+54*(700-S.q)/300:182-54*(S.q-700)/300*.3;return s+`<polygon points="${ff(x-8)},100 ${ff(x+8)},100 ${ff(x)},82" fill="${C.g}"/>`+mid(ff(Math.min(330,Math.max(60,x))),122,S.q+' nm',C.g)+lab(20,164,'E = 1240 ÷ '+S.q+' = '+S.E.toFixed(2)+' eV',C.b)+lab(20,200,'long wave, small photon')+lab(214,200,'→ short wave, large photon')},alt:'Spectrum with the chosen wavelength',sync:'q',
+ steps:[{p:'Light comes in portions: one photon has E = h f = h c ÷ λ.'},
+ {p:'In handy units: E in eV = 1240 ÷ (λ in nm).',q:'For 4 eV: λ = ?',o:['310 nm','4960 nm','124 nm'],c:0,r:'1240 ÷ 4.'},
+ {p:'From long to short waves:',q:'Which order is right?',o:['radio, infrared, light, UV, X, gamma','radio, UV, light, infrared, X'],c:0,r:'And the photons grow in this order.'}],
+ res:'E (eV) = 1240 ÷ λ (nm)',
+ ck:[()=>{const t=pick([0,1]);if(t){const E=pick([2,2.5,3.1,5,10]);return{q:`A photon has ${E} eV. Its wavelength in nm?`,a:+(1240/E).toFixed(3),u:'nm',h:'1240 ÷ E',s:`1240 ÷ ${E} = ${+(1240/E).toFixed(0)} nm.`,t:[[1240*E,'Divide.']]}}
+  const P=pick([1,2,4,8]),l=pick([620,310,400,496]),E=1240/l,n=P*1e-3/(E*1.6e-19)/1e15;return{q:`A laser sends ${P} mW with ${l} nm. How many photons each second, in 10¹⁵? (1 eV = 1.6 × 10⁻¹⁹ J)`,a:+n.toFixed(4),u:'× 10¹⁵',h:'Power ÷ energy of one photon in joule.',s:`One photon ${+E.toFixed(2)} eV = ${(E*1.6).toFixed(2)} × 10⁻¹⁹ J. ${P} × 10⁻³ ÷ that = ${n.toFixed(1)} × 10¹⁵.`,t:[[P/E*1e-3*1e3,'Change eV into joule.']]}}]},
+{n:'The solar sail',btn:'Open the sail',sec:3.2,v:{q:300},sl:{q:['Side of the square sail',100,800,50,' m']},
+ story:'The way home needs no fuel, only a mirror sail. Sunlight here brings 1500 W to each square metre. Your ship needs a push of 2.5 N. How large must the square sail be?',
+ calc(S){S.F=2*1500/3e8*S.q*S.q;S.T=3},keep:S=>({}),
+ draw(S,f){const ok=S.q===500,x=250+(f>0?Math.min(1,S.F/2.5)*300*f*f*(ok||S.F>2.5?1:.25):0),h=S.q*.3;return space()+ci(-20,180,90,'#ffd35c')+ci(-20,180,120,'#ffd35c','opacity=".25"')+(f>0?[90,130,170,210,250].map((y,i)=>{const u=(f*4+i*.23)%1,X=80+u*(x-90);return Math.abs(y-170)<h/2+4?ln(`M${ff(X)} ${y}h22`,Y_,3)+ln(`M${ff(x-10-u*120)} ${y+5}h-14`,'#ffb070',2,'opacity=".8"'):ln(`M${ff(80+u*560)} ${y}h22`,Y_,2,'opacity=".5"')}).join(''):'')+`<path d="M${ff(x)} ${ff(170-h/2)}Q${ff(x+26)} 170 ${ff(x)} ${ff(170+h/2)}Q${ff(x+14)} 170 ${ff(x)} ${ff(170-h/2)}z" fill="#e6ecf7" stroke="${W}" stroke-width="3"/>`+ln(`M${ff(x)} ${ff(170-h/2)}L${ff(x+70)} 170L${ff(x)} ${ff(170+h/2)}`,'#8f9bb5',1.5)+rc(ff(x+66),158,40,24,'#e8796a',`rx="8" stroke="${W}" stroke-width="2"`)+ci(ff(x+92),170,5,Y_)+earth(680,300,30)+arrow(x+112,170,x+112+22*S.F,170,G2,5)+(f>.8?lw(360,340,ok?'off we go!':S.F<2.5?'too weak a push':'it works, but the sail is too heavy to fold',ok?G2:'#ffb0a0','middle'):'')},
+ read:S=>[['area',(S.q*S.q/1e4)+' × 10⁴ m²'],['pressure','10 µPa'],['push',S.F.toFixed(2)+' N']],key:'',
+ guess:{q:'Which sail gets the stronger push from the same light?',o:['a black one that swallows the light','a mirror'],c:1,r:'The mirror throws the light back: its momentum turns round. That is twice the change.'},
+ go:'Get a push of exactly 2.5 N.',ok:S=>S.q===500,hit:'2 × 1500 ÷ 3 × 10⁸ × 500² = 2.5 N.',miss:S=>S.F<2.5?'Too small.':'Larger than needed.',
+ pic:S=>{const X=a=>40+.42*a,Y=F=>205-29*F;let d='';for(let a=0;a<=800;a+=10)d+=(d?'L':'M')+ff(X(a))+' '+ff(Y(1e-5*a*a));return ln('M40 10V205H388')+ln(d,C.g,3.5)+ln(`M40 ${Y(2.5)}H380`,C.s,2,dash)+ci(X(S.q),ff(Y(S.F)),8,C.b)+lab(48,24,'push')+lab(300,226,'side of the sail')+lab(50,Y(2.5)-8,'2.5 N',C.s)},alt:'Push against side length',sync:'q',
+ steps:[{p:'Light with the energy U has the momentum U ÷ c.'},
+ {p:'Pressure on a mirror: 2 I ÷ c = 3000 ÷ 3 × 10⁸.',q:'= ?',o:['10⁻⁵ Pa','10⁵ Pa','10⁻¹¹ Pa'],c:0,r:'Ten millionths of a pascal. The air presses 10¹⁰ times more.'},
+ {p:'2.5 N ÷ 10⁻⁵ Pa = 250 000 m².',q:'Side?',o:['250 m','500 m','1000 m'],c:1,r:'√250 000.'}],
+ res:'black: P = I ÷ c &nbsp; mirror: P = 2 I ÷ c &nbsp; p = U ÷ c',
+ ck:[()=>{const t=pick([0,1]);if(t){const P=pick([30,60,90,300]),m=pick([0,1]);return{q:`A light beam of ${P} W falls straight on a ${m?'perfect mirror':'black plate'}. Force in 10⁻⁷ N?`,a:+(P/30*(1+m)).toFixed(3),u:'× 10⁻⁷ N',h:m?'2 P ÷ c':'P ÷ c',s:`${m?'2 × ':''}${P} ÷ 3 × 10⁸ = ${P/30*(1+m)} × 10⁻⁷ N.`,t:[[P/30*(2-m),m?'A mirror turns the momentum round: 2.':'Black: the light is swallowed, no factor 2.']]}}
+  const I=pick([15,18,30]),A=pick([10,20]),n=pick([10,20,30]),U=I*A*n*60;return{q:`Light with ${I} W/cm² falls straight on a black area of ${A} cm² for ${n} minutes. Which momentum does it give, in 10⁻³ kg m/s?`,a:+(U/3e8*1e3).toFixed(4),u:'× 10⁻³',h:'Energy ÷ c',s:`U = ${I} × ${A} × ${n*60} = ${U} J, ÷ 3 × 10⁸ = ${(U/3e8*1e3).toFixed(2)} × 10⁻³ kg m/s.`,t:[[U/60/3e8*1e3,'Minutes to seconds.'],[2*U/3e8*1e3,'Black, not a mirror.']]}}]},
+{n:'The message from home',boss:1,btn:'Decode',sec:4.6,wait:'A wave comes in. Read it before it is gone!',won:'The message is clear: a ship is on its way.',freed:'„We see your light. Keep it burning!“',
+ make(S){const E=pick([30,60,90,120]),k=pick([2,4,5,8]),w=3*k,I=.5*2.655e-3*E*E;S.q=E;
+  return{text:`The receiver writes: E = ${E} sin(${k} × 10⁶ x + ${w} × 10¹⁴ t), all in SI units. The wave is swallowed by a black plate.`,hits:[
+  {q:'<b>Hit 1.</b> Wavelength in nm?',a:+(2*Math.PI/k*1000).toFixed(3),u:'nm',h:'2π ÷ k',s:`2π ÷ ${k} × 10⁶ = ${(2*Math.PI/k*1000).toFixed(0)} nm. Same signs: it runs to −x.`,t:[[1000/k,'λ = 2π ÷ k.']]},
+  {q:'<b>Hit 2.</b> Peak magnetic field in 10⁻⁷ T?',a:E/30,u:'× 10⁻⁷ T',h:'E₀ ÷ c',s:`${E} ÷ 3 × 10⁸ = ${E/30} × 10⁻⁷ T.`,t:[[E/3,'Count the powers of ten.']]},
+  {q:'<b>Hit 3.</b> Intensity in W/m²? (½ ε₀ c E₀², with ε₀ c = 2.66 × 10⁻³)',a:+I.toFixed(4),u:'W/m²',h:'Square the field.',s:`½ × 2.66 × 10⁻³ × ${E*E} = ${I.toFixed(2)} W/m².`,t:[[2*I,'The ½ belongs to the peak value.']]}]}},
+ calc(S){S.T=4},
+ draw(S,f,{boss}){const win=boss.hp<=0;return space()+earth(610,90,46)+`<path d="M90 300L106 150H154L170 300z" fill="#f4f0e6" stroke="${C.i}" stroke-width="3"/>`+rc(99,200,62,30,'#d2452c')+rc(104,124,52,28,win?Y_:'#8f9bb5',`stroke="${C.i}" stroke-width="3"`)+`<path d="M100 124L130 100L160 124z" fill="#d2452c" stroke="${C.i}" stroke-width="3"/><path d="M0 366Q130 230 270 366z" fill="#6b7488"/>`+(win?`<path d="M156 130L720 ${ff(30+60*Math.sin(f*9))}V${ff(150+60*Math.sin(f*9))}L156 146z" fill="#ffe08a" opacity=".35"/>`:'')+wv(180+(f>0?0:60),560,200,26,64,-(f>0?f*40:0),win?G2:'#ffb070',3.5)+(win&&f>.4?`<g transform="translate(${ff(620-260*(f-.4)/.6)} ${ff(250)})"><path d="M0 0L34 -14H90V14H34z" fill="#e6ecf7" stroke="${C.i}" stroke-width="2.5"/>${ci(50,0,7,'#4a9fd0')}<path d="M90 -8L${ff(112+8*Math.sin(f*80))} 0L90 8z" fill="#ffb347"/></g>`:'')+hp(302,24,boss)},
+ read:(S,f,b)=>[['to do',b.hp>0?b.hp+' more':'done'],['peak field',S.q+' V/m']]}
+],
+ idea:'Shake a charge, and its electric and magnetic field leave it and fly on alone, each making the other new. Radio, heat, light and X-rays are all this one wave. It carries energy, it pushes, and its rhythm never changes, whatever matter it goes through.',
+ teach:{q:'You see lightning, and the radio crackles in the same moment, but the thunder comes later. Explain to somebody at home what this tells about light, radio and sound.',a:'The lightning current shakes charges. That sends light and radio waves at the same time. Both are the same kind of wave, with the same speed c, so they come together. Sound is a wave in the air and nearly a million times slower: 3 seconds for each kilometre.'},
+ reward:{t:'The oldest light',p:'The sky glows weakly in all directions with microwaves of about 1 mm wavelength. This light started as orange and red heat glow when the universe was 380 000 years old. Since then space has stretched, and the waves with it, about 1100 times. In an old television with an antenna about one percent of the snow on the screen came from this light.'}});
+
+}
+</script></body></html>
