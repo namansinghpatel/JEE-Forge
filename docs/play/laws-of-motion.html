@@ -1,0 +1,134 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8">
+<title>Mountain rescue</title>
+<meta name="claude:search" content="An interactive Laws of Motion game for JEE students. Save a climber: pull a sledge over snow, find the angle where a crate slips, lift with a counterweight, keep a crate on a pushed ramp, take an icy bend, then solve a boss problem with a lift, friction and a pulley. Each stage has a guess, a simulator, steps and a question with new numbers. Hand-written notebook look.">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<link rel="stylesheet" href="quest.css"></head><body>
+<header class="w"><h1>Mountain rescue</h1><p>A climber is stuck in the hut on the peak. Five stages, one boss: friction, slopes, pulleys, seats and curves.</p><div id="xp"></div></header>
+<nav class="w" id="map" aria-label="Stages"></nav>
+<main class="w"><section id="sim" aria-label="Simulator"><svg id="riv" viewBox="0 0 720 366" role="img" aria-label="Moving picture of this stage"></svg>
+<div id="ctl"><div id="read"></div><div id="sl"></div><div><button class="go" id="run">Launch</button></div><div id="say" role="status"></div><div id="key"></div></div></section>
+<section id="les"></section></main>
+<div class="w foot"><button id="free">Revision mode: open all stages</button><a href="../index.html">All games and flash sheets</a></div>
+<script src="quest.js"></script>
+<script>
+{
+const C={b:'#1d5fb8',s:'#0c7d74',g:'#b3202a',i:'#1c2454',m:'#59608a'},
+ sky=(c='#d9eefb')=>`<rect width="720" height="366" fill="${c}"/><path d="M0 300L130 120L210 210L330 70L470 230L560 140L720 300z" fill="#b9cfe6"/><path d="M330 70l-42 48l24 -6l18 14l22 -16l26 8zM130 120l-30 42l24 -8l22 12l16 -8zM560 140l-28 34l24 -6l16 10l20 -10z" fill="#fff"/>`,
+ crate=(x,y,w=50,h=42)=>`<rect x="${x-w/2}" y="${y-h}" width="${w}" height="${h}" rx="4" fill="#d9963a" stroke="#1c2454" stroke-width="2"/><path d="M${x-w/2} ${y-h}L${x+w/2} ${y}M${x+w/2} ${y-h}L${x-w/2} ${y}" stroke="#8a5a1e" stroke-width="3"/>`,
+ mid=(x,y,s,c=C.i)=>txt(x,y,s,`text-anchor="middle" style="fill:${c}"`),
+ lab=(x,y,s,c=C.i,a='start')=>txt(x,y,s,`text-anchor="${a}" fill="${c}"`);
+Quest({key:'laws-of-motion',
+rank:['Helper','Sledge puller','Loader','Winch keeper','Driver','Ice pilot','Head of rescue'],
+levels:[
+/* 1 friction */
+{n:'The sledge',btn:'Pull',sec:3.6,v:{F:45,m:10,us:.5,uk:.4},sl:{F:['Your pull',30,90,1,' N']},
+ story:'A 10 kg sledge stands on the snow (μₛ = 0.5, μₖ = 0.4). It must reach the lift, 16 m away, in exactly 4 s.',
+ calc(S){S.T=4;S.mv=S.F>50;S.f=S.mv?40:S.F;S.a=(S.F-S.f)/S.m;S.D=8*S.a},keep:S=>({D:S.D}),
+ draw(S,f,{stage}){const x=90+27*Math.min(S.D*f*f,21),y=300;let h=sky()+`<rect y="${y}" width="720" height="66" fill="#fff"/><path d="M${90+27*16} 180v120" stroke="${C.i}" stroke-width="5"/><path d="M${92+27*16} 182h54l-12 16l12 16h-54z" fill="#d2452c"/>`;
+  for(const m of[0,4,8,12,16,20])h+=`<path d="M${90+27*m} ${y}v8" stroke="${C.i}" stroke-width="2"/>`+mid(90+27*m,y+28,m+(m?'':' m'));
+  h+=crate(x,y-8)+`<path d="M${x-36} ${y-2}h74q10 0 12 -12" stroke="#8a3418" stroke-width="5" fill="none"/>`;
+  if(stage)h+=arrow(x+28,y-30,x+28+1.6*S.F,y-30,C.b)+arrow(x-36,y-8,x-36-1.6*S.f,y-8,C.g);return h},
+ read:(S,f)=>[['time',n1(4*f)+' s'],['friction',n1(S.f)+' N'],['distance',n1(S.D*f*f)+' m']],
+ key:'<span class="b">blue: your pull</span> &nbsp; <span class="g">red: friction</span>',
+ guess:{q:'You pull with only 30 N and nothing moves. How large is the friction now?',o:['50 N, because μₛN = 50 N','30 N','0 N, it does not move'],c:1,r:'With 50 N it would push the sledge backwards! It gives only what is needed.'},
+ go:'Reach the flag at 16 m in 4 s.',ok:S=>Math.abs(S.D-16)<.5,hit:'At the lift in time. Why 60 N?',miss:S=>S.mv?`After 4 s it was at ${n1(S.D)} m. ${S.D>16?'Too strong.':'Too weak.'}`:`It does not move. Friction holds with ${S.F} N.`,
+ pic:S=>{const X=F=>50+3.6*F,Y=f=>200-2.9*f;return`<path d="M50 20V200H395" fill="none" stroke="${C.i}" stroke-width="2"/><path d="M50 200L${X(50)} ${Y(50)}V${Y(40)}H${X(90)}" fill="none" stroke="${C.g}" stroke-width="4"/><circle cx="${X(S.F)}" cy="${Y(S.f)}" r="8" fill="${C.b}"/>${lab(58,26,'friction')}${lab(392,224,'pull',C.i,'end')}${lab(46,Y(50)+5,'50',C.i,'end')}${lab(46,Y(40)+5,'40',C.i,'end')}`},alt:'Friction against pull',sync:'F',
+ steps:[{p:'Up and down nothing happens, so N = mg = 100 N. Friction can hold at most μₛN = <b>50 N</b>.'},
+ {p:'You pull with 50 N or less.',q:'What does the friction do?',o:['It is always 50 N','It is exactly as large as your pull','It is always 40 N'],c:1,r:'The sum is zero and the sledge rests. That is the slanted line in the picture.'},
+ {p:'It slips. Now f = μₖN = <b>40 N</b>, however strongly you pull.',q:'Which force speeds the sledge up?',o:['Your whole pull','Pull minus 40 N'],c:1,r:'The sum of the forces counts: F − 40 = ma.'},
+ {p:'16 m in 4 s from rest: 16 = ½ a · 16, so a = 2 m/s². Then F = 40 + 10 × 2 = <b>60 N</b>.'}],
+ res:'holds: f = what is needed, at most μₛN &nbsp; slips: f = μₖN',
+ ck:[()=>{const m=pick([5,10,20]),s=pick([.5,.6]),k=pick([.2,.3,.4]),slip=Math.random()<.6,F=slip?k*10*m+m*pick([4,5,6]):Math.round(s*10*m*pick([.4,.6,.8])),f=slip?k*10*m:F;return{q:`A ${m} kg box on a flat floor: μₛ = ${s}, μₖ = ${k}. You pull flat with ${F} N. How large is the friction? (g = 10 m/s²)`,a:f,u:'N',h:'First the limit μₛN. Is your pull above or below it?',s:F>s*10*m?`Limit ${n1(s*10*m)} N. ${F} N is more: it slips, f = μₖN = ${n1(f)} N.`:`Limit ${n1(s*10*m)} N. ${F} N is less: it holds, f = ${F} N.`,t:[[s*10*m,'That is the most it can give. Is it needed?'],[k*10*m,'μₖ counts only when it slips.'],[F,'It would hold only below the limit μₛN.']]}}]},
+/* 2 slope */
+{n:'The ramp',btn:'Tilt and wait',sec:2.4,v:{th:20,us:.75},sl:{th:['Tilt of the ramp',10,55,1,'°']},
+ story:'The crate must slide off the ramp, but as gently as possible. μₛ = 0.75. Tilt the ramp only as far as needed.',
+ calc(S){const a=rad(S.th);S.go=Math.sin(a)>.75*Math.cos(a);S.T=2;S.need=100*Math.sin(a);S.lim=75*Math.cos(a)},keep:S=>({}),
+ draw(S,f,{stage}){const a=rad(S.th),x0=150,y0=310,d=S.go?300-260*f*f:300,px=x0+d*Math.cos(a),py=y0-d*Math.sin(a);
+  let h=sky()+`<rect y="310" width="720" height="56" fill="#fff"/><path d="M${x0} ${y0}L${x0+430*Math.cos(a)} ${y0-430*Math.sin(a)}V${y0}z" fill="#c9b18b" stroke="${C.i}" stroke-width="3"/><g transform="translate(${px} ${py}) rotate(${-S.th})">${crate(0,0)}</g>${lab(x0+62,y0-8,S.th+'°')}`;
+  if(stage){const X=px-21*Math.sin(a),Y=py-21*Math.cos(a),u=[Math.cos(a),-Math.sin(a)];h+=arrow(X,Y,X-S.need*u[0],Y-S.need*u[1],C.b)+arrow(px,py,px+Math.min(S.need,S.lim)*u[0],py+Math.min(S.need,S.lim)*u[1],C.g)}return h},
+ read:S=>[['pulls down',n1(S.need)+' N'],['friction limit',n1(S.lim)+' N'],['crate',S.go?'slides':'holds']],
+ key:'<span class="b">blue: part of the weight along the ramp</span> &nbsp; <span class="g">red: friction</span>',
+ guess:{q:'You load a crate that is twice as heavy. Does it slip at a smaller angle?',o:['Yes, more weight pulls it','No, the same angle','It slips later'],c:1,r:'Twice the pull down, but also twice the friction limit.'},
+ go:'Find the smallest whole angle at which the crate slides.',ok:S=>S.th===37,hit:'37° is the edge. What is special about it?',miss:S=>S.go?`It slides, but ${S.th-37>6?'far too fast':'a smaller angle is enough'}.`:`It holds: needed ${n1(S.need)} N, possible ${n1(S.lim)} N.`,
+ pic:S=>{const a=rad(S.th),x=200,y=40,g=150,c=g*Math.cos(a),s=g*Math.sin(a);return`${arrow(x,y,x,y+g,C.m)}${arrow(x,y,x+c*Math.sin(a),y+c*Math.cos(a),C.s)}${arrow(x,y,x-s*Math.cos(a),y+s*Math.sin(a),C.b)}${lab(x+8,y+g+16,'weight 100',C.m)}${lab(x+c*Math.sin(a)+8,y+c*Math.cos(a),'into it '+n1(100*Math.cos(a)),C.s)}${lab(x-s*Math.cos(a)-8,y+s*Math.sin(a)+4,'along '+n1(100*Math.sin(a)),C.b,'end')}`},alt:'Weight split along the slope and into it',sync:'th',
+ steps:[{p:'Turn the axes with the ramp. The weight splits into a part along it and a part into it.',q:'Which one pulls the crate down the ramp?',o:['mg sin θ','mg cos θ'],c:0,r:'At θ = 0 nothing pulls it, and sin 0 = 0.'},
+ {p:'The other part presses it on the ramp: N = mg cos θ. So N gets <b>smaller</b> on a steep ramp, and with it the friction limit.'},
+ {p:`At the edge: mg sin θ = μₛ mg cos θ. The mass goes away: <b>tan θ = μₛ</b>.`,q:'Why does a heavy crate slip at the same angle?',o:['m stands on both sides','Heavy things do not slip','By chance'],c:0,r:'Pull and limit grow together.'},
+ {p:'tan θ = 0.75 gives θ = <b>37°</b>. With a single angle you can measure μₛ: no scale needed.'}],
+ res:'slips when tan θ = μₛ &nbsp; then a = g (sin θ − μₖ cos θ)',
+ ck:[()=>{const m=pick([2,5,10]),k=pick([.25,.5]);return{q:`A ${m} kg crate slides down a 37° ramp (sin = 0.6, cos = 0.8), μₖ = ${k}. Find its acceleration. (g = 10 m/s²)`,a:6-8*k,u:'m/s²',h:'Along the ramp: which force drives, which one brakes? N is not mg here.',s:`a = g sin θ − μₖ g cos θ = 6 − ${8*k} = ${6-8*k} m/s². The mass does not matter.`,t:[[6,'That is the smooth ramp. Friction is missing.'],[6-10*k,'N is mg cos θ on a ramp, not mg.'],[8-6*k,'Sine and cosine are swapped.'],[m*(6-8*k),'That is the force. Divide by m.']]}}]},
+/* 3 pulley */
+{n:'The winch',btn:'Let go',sec:3.2,v:{M:32,m:30},sl:{M:['Counterweight',24,70,1,' kg']},
+ story:'The load (30 kg) hangs on a rope over a pulley. On the other side hangs a counterweight. The ledge is 9 m up. The load must arrive in 3 s.',
+ calc(S){S.a=10*(S.M-S.m)/(S.M+S.m);S.H=4.5*S.a;S.T=3;S.P=S.m*(10+S.a)},keep:S=>({}),
+ draw(S,f,{stage}){const k=15,d=Math.max(-2.2,Math.min(13,S.H*f*f)),y=282-k*d,Y=110+k*d,hh=34+S.M*.5;
+  let h=sky()+`<rect y="306" width="720" height="60" fill="#fff"/><path d="M460 306V${282-k*9}H720V306z" fill="#8a93a8"/><path d="M460 ${282-k*9}H720" stroke="#fff" stroke-width="10"/>${lab(480,282-k*9-12,'ledge, 9 m')}<path d="M300 34h120" stroke="${C.i}" stroke-width="7"/><path d="M360 34v26" stroke="${C.i}" stroke-width="4"/><path d="M314 62V${Y}M406 62V${y-42}" stroke="${C.s}" stroke-width="4"/><circle cx="360" cy="62" r="46" fill="#dcedfb" stroke="${C.i}" stroke-width="3"/><circle cx="360" cy="62" r="5" fill="${C.i}"/>${crate(406,y)}<rect x="${314-24}" y="${Y}" width="48" height="${hh}" rx="5" fill="#4b5573" stroke="${C.i}" stroke-width="2"/>${txt(314,Y+hh/2+6,S.M,'text-anchor="middle" style="fill:#fff"')}`;
+  if(stage)h+=arrow(440,y-20,440,y-20-S.P*.14,C.s)+arrow(440,y-16,440,y-16+42,C.b);return h},
+ read:(S,f)=>[['time',n1(3*f)+' s'],['load',n1(S.H*f*f)+' m'],['rope pulls',n1(S.P)+' N']],
+ key:'<span class="s">green: pull of the rope on the load</span> &nbsp; <span class="b">blue: weight of the load</span>',
+ guess:{q:'The counterweight is heavier and sinks. How strongly does the rope pull?',o:['With the weight of the heavy side','With the weight of the light side','Something between the two'],c:2,r:'More than the light weight, or the load would not speed up. Less than the heavy one, or that would not sink.'},
+ go:'Choose the counterweight so that the load is 9 m up after 3 s.',ok:S=>Math.abs(S.H-9)<.25,hit:'On the ledge. Why 45 kg?',miss:S=>S.H<=0?'The load does not rise at all.':`After 3 s it is ${n1(S.H)} m up. ${S.H>9?'Too heavy.':'Too light.'}`,
+ pic:S=>{const q=.24;return`${mid(110,24,'counterweight '+S.M+' kg')}${mid(300,24,'load 30 kg')}${[[110,S.M],[300,30]].map(([x,m])=>`<circle cx="${x}" cy="130" r="13" fill="#d9963a" stroke="${C.i}" stroke-width="2"/>${arrow(x,118,x,118-S.P*q*.55,C.s)}${arrow(x,142,x,142+m*10*q*.55,C.b)}${lab(x+14,104,n1(S.P),C.s)}${lab(x+14,186,m*10,C.b)}`).join('')}`},alt:'Forces on both bodies',sync:'M',
+ steps:[{p:'Rope and pulley are light. So the rope pulls with the same T on both sides. Its length is fixed, so both sides have the same a.'},
+ {p:'Draw each body alone. Load: T − 300 = 30 a. Counterweight: 10 M − T = M a.',q:'What happens when you add both equations?',o:['a goes away','T goes away','Nothing useful'],c:1,r:'T is an inner force of the whole system. Left: 10 M − 300 = (M + 30) a.'},
+ {p:'9 m in 3 s from rest: 9 = ½ a · 9, so a = 2 m/s².'},
+ {p:'10 M − 300 = 2 M + 60 gives 8 M = 360, M = <b>45 kg</b>. The rope: T = 30 × 12 = 360 N, between 300 N and 450 N.'}],
+ res:`system: a = ${fr('M − m','M + m')} g &nbsp; cut: T = m (g + a)`,
+ ck:[()=>{const [M,m,a]=pick([[3,2,2],[6,4,2],[7,3,4],[12,8,2],[9,6,2],[14,6,4]]);return{q:`${M} kg and ${m} kg hang over a light smooth pulley. Find the tension of the rope. (g = 10 m/s²)`,a:m*(10+a),u:'N',h:'First the system for a. Then cut: look at one mass alone.',s:`a = (${M} − ${m})/(${M} + ${m}) × 10 = ${a} m/s². Light side: T = ${m} × (10 + ${a}) = ${m*(10+a)} N.`,t:[[M*10,'Then the heavy side would be in balance.'],[m*10,'Then the light side would be in balance.'],[(M-m)*10,'That force drives the whole system. It is not the tension.'],[2*m*(10+a),'That is the force on the axle.']]}}]},
+/* 4 seat */
+{n:'The pushed ramp',btn:'Drive',sec:3,v:{a:3},sl:{a:['Acceleration of the truck',0,14,.5,' m/s²']},
+ story:'The truck carries an icy ramp of 37° (no friction). The crate must stay where it is on the ramp while the truck speeds up.',
+ calc(S){S.T=2;S.r=.8*S.a-6},keep:S=>({}),
+ draw(S,f,{stage}){const a=rad(37),sh=70*f*f*Math.min(S.a,10)/5,x=180+sh,q=Math.max(-95,Math.min(95,S.r*17*f*f)),d=125+q,px=x+280-d*Math.cos(a),py=286-d*Math.sin(a);
+  let h=sky()+`<rect y="320" width="720" height="46" fill="#8d8f9c"/><path d="M${x-10} 286h340v14h-340z" fill="#4b5573"/><path d="M${x+330} 300v-70h34l20 34v36z" fill="#d9a520"/><path d="M${x+344} 262v-22h16l12 22z" fill="#dff0fb"/><circle cx="${x+40}" cy="306" r="16" fill="${C.i}"/><circle cx="${x+290}" cy="306" r="16" fill="${C.i}"/><circle cx="${x+360}" cy="306" r="16" fill="${C.i}"/><path d="M${x+280} 286L${x+40} ${286-240*Math.tan(a)}V286z" fill="#cfe6f5" stroke="${C.i}" stroke-width="3"/><g transform="translate(${px} ${py}) rotate(37)">${crate(0,0)}</g>`;
+  if(stage){const X=px+13,Y=py-17;h+=arrow(X,Y,X,Y+70,C.b)+arrow(X,Y,X-7*S.a,Y,C.g)}return h},
+ read:S=>[['down the ramp','6 m/s²'],['up the ramp',n1(.8*S.a)+' m/s²'],['crate',Math.abs(S.r)<.1?'rests':S.r>0?'climbs':'slides down']],
+ key:'<span class="b">blue: weight</span> &nbsp; <span class="g">red: helper force −ma, seen from the truck</span>',
+ guess:{q:'No friction at all. Can the crate rest on the ramp while the truck speeds up?',o:['No, ice never holds','Yes, at one certain acceleration','Yes, if the truck is fast enough'],c:1,r:'The ramp pushes the crate forward. At exactly one acceleration this fits.'},
+ go:'Find the acceleration at which the crate rests on the ramp.',ok:S=>S.a===7.5,hit:'It rests on pure ice. Why 7.5?',miss:S=>S.r<0?'It slides down. More acceleration.':'It climbs up the ramp! Less.',
+ pic:S=>{const x=230,y=60,k=12;return`${arrow(x,y,x,y+10*k,C.b)}${arrow(x,y+10*k,x-S.a*k,y+10*k,C.g)}${arrow(x,y,x-S.a*k,y+10*k,C.i)}${lab(x+8,y+70,'g = 10',C.b)}${lab(x-S.a*k/2,y+146,'a = '+S.a,C.g,'middle')}${lab(x-S.a*k-8,y+90,'g felt',C.i,'end')}${lab(20,24,'g felt must stand at a right angle on the ramp')}<g transform="translate(330 110)"><path d="M-36 -27L36 27" stroke="${C.m}" stroke-width="5"/>${lab(-20,56,'ramp',C.m)}</g>`},alt:'Gravity as felt on the truck',sync:'a',
+ steps:[{p:'Sit on the truck. From there the crate should simply <b>rest</b>. But your seat speeds up.',q:'What must you add to every body in such a seat?',o:['A helper force −ma, backwards','A helper force +ma, forwards','Nothing'],c:0,r:'It has no giver. It only repairs the view from a seat that speeds up.'},
+ {p:'Along the ramp: the weight pulls down with mg sin θ. The helper force pushes up with ma cos θ.'},
+ {p:'Balance: ma cos θ = mg sin θ, so a = g tan θ = 10 × 0.75 = <b>7.5 m/s²</b>. The mass goes away again.'},
+ {p:'Or in one look: in the truck gravity feels tilted and stronger, √(10² + 7.5²) = 12.5. The crate rests when this "new gravity" stands at a right angle on the ramp.',q:'What does a lamp on a string do in this truck?',o:['It hangs straight down','It hangs at a right angle to the ramp','It swings for ever'],c:1,r:'It shows the direction of the new gravity: 37° backwards.'}],
+ res:'in the seat: add −ma &nbsp; rest on a smooth ramp: a = g tan θ',
+ ck:[()=>{const m=pick([50,60,80]),a=pick([2,3,4]),up=Math.random()<.5;return{q:`A climber (${m} kg) stands on a scale in a lift. The lift goes <b>up</b> and ${up?'gets faster':'brakes'} with ${a} m/s². What does the scale show? (g = 10 m/s²)`,a:m*(up?10+a:10-a),u:'N',h:'The direction of the acceleration counts, not of the motion.',s:up?`Acceleration up: N = ${m} × (10 + ${a}) = ${m*(10+a)} N.`:`It brakes on the way up: the acceleration points down. N = ${m} × (10 − ${a}) = ${m*(10-a)} N.`,t:[[m*10,'That is a lift with constant speed.'],[m*(up?10-a:10+a),'Check the direction of the acceleration.'],[m*a,'That is only the sum of the forces.']]}}]},
+/* 5 curve */
+{n:'The icy bend',btn:'Drive',sec:3.2,v:{v:8,r:30},sl:{v:['Speed',5,25,1,' m/s']},
+ story:'The road to the hut is pure ice. The bend (radius 30 m) is banked at 37°. Too slow, and the car slides down. Too fast, and it slides up.',
+ calc(S){S.T=3;S.ac=S.v*S.v/S.r;S.r1=S.ac-7.5},keep:S=>({}),
+ draw(S,f,{stage}){const a=rad(37),q=Math.max(-120,Math.min(120,S.r1*26*f*f)),d=190+q,x0=90,px=x0+d*Math.cos(a),py=320-d*Math.sin(a);
+  let h=sky()+`<path d="M0 320H${x0}L${x0+400*Math.cos(a)} ${320-400*Math.sin(a)}H440V366H0z" fill="#e6f3fb" stroke="${C.i}" stroke-width="3"/><g transform="translate(${px} ${py}) rotate(-37)"><rect x="-34" y="-36" width="68" height="28" rx="8" fill="#c8512a"/><rect x="-22" y="-54" width="44" height="20" rx="6" fill="#dff0fb" stroke="#c8512a" stroke-width="4"/><rect x="-32" y="-10" width="14" height="10" fill="${C.i}"/><rect x="18" y="-10" width="14" height="10" fill="${C.i}"/></g>`;
+  const A=f*2.6,cx=580,cy=230,R=82+q*.16;h+=`<circle cx="${cx}" cy="${cy}" r="82" fill="none" stroke="#fff" stroke-width="30"/><circle cx="${cx}" cy="${cy}" r="82" fill="none" stroke="#9fb0d8" stroke-width="2" stroke-dasharray="6 7"/><circle cx="${cx}" cy="${cy}" r="4" fill="${C.i}"/><circle cx="${cx+R*Math.cos(A)}" cy="${cy-R*Math.sin(A)}" r="10" fill="#c8512a"/>${mid(cx,cy+26,'from above')}`;
+  if(stage){const X=px-18,Y=py-24;h+=arrow(X,Y,X,Y+75,C.b)+arrow(X,Y,X-56,Y-75,C.s)}return h},
+ read:S=>[['needed inward',n1(S.ac)+' m/s²'],['given','7.5 m/s²'],['car',Math.abs(S.r1)<.1?'stays':S.r1>0?'slides up':'slides down']],
+ key:'<span class="b">blue: weight</span> &nbsp; <span class="s">green: push of the road</span>',
+ guess:{q:'The car turns at constant speed. Which force pulls it to the centre?',o:['A special centripetal force','A part of the push of the road','Nothing, the speed is constant'],c:1,r:'The road pushes at a right angle to itself, so it also pushes inward.'},
+ go:'Find the speed at which the car keeps its lane without any friction.',ok:S=>S.v===15,hit:'It stays in the lane on pure ice. You know this 7.5 already!',miss:S=>S.r1<0?'Too slow, it slides down.':'Too fast, it slides up and out.',
+ pic:S=>{const x=150,y=120,k=8;return`${arrow(x,y,x,y+10*k,C.b)}${arrow(x,y,x-7.5*k,y-10*k,C.s)}${arrow(x,y,x-7.5*k,y,C.g)}${lab(x+8,y+70,'mg',C.b)}${lab(x-50,y-84,'N',C.s)}${lab(x-7.5*k-8,y+6,'inward 7.5',C.g,'end')}${lab(215,90,'needed: v²/r')}<rect x="215" y="104" width="${Math.min(170,S.ac*9)}" height="16" fill="${C.g}"/><path d="M${215+67.5} 96v34" stroke="${C.i}" stroke-width="3"/>${lab(215,150,n1(S.ac)+' m/s²',C.g)}`},alt:'Forces on the car and the needed inward acceleration',sync:'v',
+ steps:[{p:'The direction of the velocity changes. That needs an acceleration v²/r towards the centre, flat, not along the slope.'},
+ {p:'Who can give it? On ice there is only the weight (down) and N (at a right angle to the road).',q:'Which part of N points to the centre?',o:['N sin θ','N cos θ'],c:0,r:'On a flat road (θ = 0) nothing points inward, and sin 0 = 0.'},
+ {p:'Up and down: N cos θ = mg. Inward: N sin θ = mv²/r. Divide: tan θ = v²/(rg).'},
+ {p:'v² = 30 × 10 × 0.75 = 225, v = <b>15 m/s</b>.',q:'Where have you seen g tan 37° = 7.5 before?',o:['On the pushed ramp','On the sledge','Nowhere'],c:0,r:'The same picture, the same forces: the car and the crate are twins.'}],
+ res:`inward: sum of the real forces = ${fr('mv²','r')} &nbsp; smooth bank: v² = r g tan θ`,
+ ck:[()=>{const [u,r,v]=pick([[.5,20,10],[.8,50,20],[.5,80,20],[.9,25,15],[.4,25,10]]);return{q:`A flat bend has r = ${r} m and μₛ = ${u}. What is the greatest safe speed? (g = 10 m/s²)`,a:v,u:'m/s',h:'On a flat road friction does the job. How much can it give?',s:`mv²/r = μₛmg, so v² = ${u} × 10 × ${r} = ${v*v}, v = ${v} m/s.`,t:[[v*v,'That is v². Take the root.'],[Math.sqrt(10*r),'You forgot μₛ.'],[u*10,'That is the greatest inward acceleration. Now the speed.']]}}]},
+/* boss */
+{n:'The yeti',boss:1,btn:'Start the lift',sec:3.4,v:{},
+ wait:'The yeti blocks the lift. Three right answers send him home.',won:'The yeti waves and goes. Start the lift.',freed:'The climber is down in the valley, with hot tea.',
+ make(S){const [a0,A,B,u,a]=pick([[2,3,3,.5,3],[2.5,3,2,.4,2],[5,2,3,.5,6],[2,4,2,.25,2]]),G=10+a0,T=B*(G-a);Object.assign(S,{a0,A,B,u,a});return{
+  text:`<p>A lift goes <b>up</b> with <b>${a0} m/s²</b>. In it stands a table with a <b>${A} kg</b> crate A on it (μₖ = ${u}). A rope leads over a smooth pulley at the edge to a <b>${B} kg</b> bag B, which hangs freely.</p><p>A slides over the table and B sinks. (g = 10 m/s²)</p><p>Draw both bodies first. Three hits to win.</p>`,
+  hits:[{q:'<b>Hit 1.</b> How large is the friction on A?',a:u*A*G,u:'N',h:'Sit in the lift (stage 4). How large are g and N there?',s:`In the lift g feels like 10 + ${a0} = ${G}. N = ${A} × ${G} = ${n1(A*G)} N, friction ${u} × ${n1(A*G)} = ${n1(u*A*G)} N.`,t:[[u*A*10,'N is not mg here. The lift speeds up.'],[A*G,'That is N. Friction is a part of it.'],[u*A*(10-a0),'The lift speeds up upward: things feel heavier.'],[u*B*G,'Friction acts on A, so N of A counts.']]},
+  {q:'<b>Hit 2.</b> With which acceleration does A slide, seen from the lift?',a,u:'m/s²',h:'System: B drives, friction brakes, both masses move (stages 1 and 3).',s:`B pulls with ${B} × ${G} = ${n1(B*G)} N. (${n1(B*G)} − ${n1(u*A*G)}) ÷ ${A+B} = ${a} m/s².`,t:[[(B*G-u*A*G)/A,'B has to be moved, too.'],[B*G/(A+B),'Friction is missing.'],[(B*10-u*A*G)/(A+B),'In the lift B is heavier, too.']]},
+  {q:'<b>Hit 3.</b> How large is the tension of the rope?',a:T,u:'N',h:'Cut the rope. Look at A alone, or at B alone.',s:`On A: T − ${n1(u*A*G)} = ${A} × ${a}, so T = ${n1(T)} N. Test with B: ${n1(B*G)} − ${n1(T)} = ${n1(B*a)} = ${B} × ${a}.`,t:[[B*G,'Then B would not sink faster and faster.'],[A*a,'T must also beat the friction.'],[B*(G+a),'B sinks: the rope pulls less than its weight.'],[B*10,'B speeds up, and the lift does, too.']]}]}},
+ calc(S){S.T=3},
+ draw(S,f,{boss}){const d=boss.hp>0,up=60*f*f,x=250+70*f*f,y=180+70*f*f;
+  let h=sky(d?'#c3cfe2':'#d9eefb')+`<rect y="330" width="720" height="36" fill="#fff"/><path d="M${300} 0V${52-up*.4}" stroke="${C.i}" stroke-width="5"/><g transform="translate(0 ${-up*.4})"><rect x="140" y="52" width="320" height="276" rx="8" fill="#fffdf5" stroke="${C.i}" stroke-width="6"/><path d="M170 160H380M190 160V322M360 160V322" stroke="#8a5a2b" stroke-width="9"/>${crate(x-20,155,54,44)}${mid(x-20,104,'A')}<path d="M${x+8} 134H396M410 148V${y}" stroke="${C.s}" stroke-width="4"/><path d="M380 158L396 148" stroke="${C.i}" stroke-width="5"/><circle cx="396" cy="148" r="14" fill="#dcedfb" stroke="${C.i}" stroke-width="3"/><rect x="388" y="${y}" width="44" height="42" rx="8" fill="#4b5573" stroke="${C.i}" stroke-width="2"/>${txt(410,y+28,'B','text-anchor="middle" style="fill:#fff"')}</g>${arrow(490,150-up*.4,490,90-up*.4,C.g)}`;
+  if(d)h+=`<g transform="translate(600 210)"><ellipse cy="118" rx="84" ry="12" fill="#a9bcd3"/><path d="M-66 112Q-92 0 -46 -44Q-40 -96 0 -96Q40 -96 46 -44Q92 0 66 112Q50 122 30 112Q0 104 -30 112Q-50 122 -66 112z" fill="#fff" stroke="${C.i}" stroke-width="3"/><path d="M-60 -10Q-104 20 -86 62M60 -10Q104 20 86 62" stroke="#fff" stroke-width="30" stroke-linecap="round" fill="none"/><path d="M-30 -62Q0 -84 30 -62Q40 -24 0 -18Q-40 -24 -30 -62z" fill="#a9c9e8"/><circle cx="-13" cy="-54" r="7" fill="#fff"/><circle cx="13" cy="-54" r="7" fill="#fff"/><circle cx="-11" cy="-53" r="3.5"/><circle cx="11" cy="-53" r="3.5"/><path d="M-16 -32Q0 -40 16 -32l-5 8l-5 -6l-6 7l-6 -7l-5 6z" fill="${C.i}"/>${[0,1,2].map(i=>`<rect x="${-56+i*39}" y="-124" width="33" height="14" rx="7" stroke="${C.i}" stroke-width="2" fill="${i<boss.hp?'#d2452c':'#fff'}"/>`).join('')}</g>`;return h},
+ read:(S,f,b)=>b.hp?[['friction','?'],['acceleration','?'],['rope','?']]:[['lift',S.a0+' m/s² up'],['A and B',S.a+' m/s²'],['rope',n1(S.B*(10+S.a0-S.a))+' N']],
+ key:'<span class="g">red: acceleration of the lift</span>'}],
+idea:'Name every force. Choose the body. Choose the seat.',
+teach:{q:'A friend writes N = mg in every problem. Tell him in two sentences when this is wrong, and how to find N.',a:'N is not a formula but an answer: the surface pushes as strongly as needed. On a ramp, in a lift that speeds up, or when you pull upward, it is not mg. So draw the body alone and add up all forces at a right angle to the surface.'},
+reward:{t:'Reward: why astronauts float',p:'In the space station gravity is still about 90 % as strong as on the ground. Astronauts float because the station, the scale and the people all fall together round the Earth with the same acceleration. In that seat you add −mg to mg, and nothing is left. It is your lift with a cut cable, only that it never hits the ground.'}});
+}
+</script></body></html>
