@@ -22,6 +22,8 @@
 8. [Steering in a moving river](#7-river)
 9. [What bends a path](#9-bending)
 10. [The bottom: everything together](#bottom)
+11. [Check your answer in ten seconds](#8-checks)
+12. [Exam traps checklist](#9-exam-traps)
 
 New here? Begin with [Learn](./00-learn.md). Related: [Concepts](./01-concepts.md) · [Solved Numericals](./02-solved-numericals.md) · [Formula Sheet](./05-formula-recap.md)
 
@@ -63,6 +65,17 @@ $$\Delta x=\int v\ dt\qquad \Delta v=\int a\ dt$$
 - Area below the axis counts minus: the body goes back.
 
 </details>
+
+> [!IMPORTANT]
+> **Key idea:** Slope goes down the stairs, area goes up. Every motion graph is read with these two moves.
+
+> [!TIP]
+> **Tip:** "Starts from rest, stops at rest"? Draw the $v$–$t$ triangle or trapezium first. Its area is the distance.
+
+> [!WARNING]
+> **Careful:** The $x$–$t$ curve is **not** the road. The road is straight, the curve only tells **when** the car is where.
+
+
 
 ### ✋ Your turn
 
@@ -141,9 +154,19 @@ The graph is a triangle again, with the unknown height $V$. Each side of the tri
 **📎 Also useful.**
 
 - $\frac{u+v}2$ is the average velocity **and** the velocity at the middle of the **time**.
-- Only for constant $a$. If $a$ changes, go to depth 3.
 
 </details>
+
+> [!IMPORTANT]
+> **Key idea:** Five letters, three known, one wanted. The missing letter chooses the equation.
+
+> [!TIP]
+> **Tip:** Distance in one second (the "$n$-th second")? It is the speed at the **middle** of this second. No formula needed.
+
+> [!WARNING]
+> **Careful:** $s$ is the **displacement**, with sign. And all five equations are only for **constant** $a$.
+
+
 
 ### ✋ Your turn
 
@@ -221,12 +244,22 @@ Time asked: first form. Distance asked: second form.
 
 **📎 Also useful.**
 
-- Given $x(t)$: differentiate twice. Given $v(x)$: $a=v\frac{dv}{dx}$ at once.
 - $a=-kv^2$: $v=ue^{-kx}$. Here the distance has **no** limit.
 - Falling with drag: the speed grows until drag balances gravity: **terminal speed**.
 - Thrown up with drag: it rises less than $\frac{u^2}{2g}$, comes back slower, and needs longer for the way down.
 
 </details>
+
+> [!IMPORTANT]
+> **Key idea:** Given $x(t)$: **differentiate**. Given $a$: **integrate** and use the starting values. Given $v(x)$: $a=v\dfrac{dv}{dx}$ at once.
+
+> [!TIP]
+> **Tip:** "Longer on the way down" needs no calculation. At each height the ball is slower coming down than going up, because drag keeps taking energy away.
+
+> [!WARNING]
+> **Careful:** Never put a changing $a$ into $s=ut+\frac12at^2$.
+
+
 
 ### ✋ Your turn
 
@@ -307,6 +340,17 @@ Two questions, two forms. Separate: all $v$ on one side.
 
 </details>
 
+> [!IMPORTANT]
+> **Key idea:** Without gravity the ball would stay on the straight line of the throw. Gravity only drops it by $\frac12gt^2$ below this line.
+
+> [!NOTE]
+> **Note:** The change of velocity in the time $t$ is always $gt$, straight down. It does not depend on the angle.
+
+> [!WARNING]
+> **Careful:** At the top the speed is **not** zero. It is $u\cos\theta$, and $a=g$ is still there.
+
+
+
 ### ✋ Your turn
 
 A ball leaves the ground with $15$ m/s sideways and $20$ m/s upward. Where is it after $1$ s? Where does it land?
@@ -382,6 +426,17 @@ $$h=\frac12gt_1t_2\qquad T_1T_2=\frac{2R}g\qquad t_0=\sqrt{t_1t_2}$$
 - For the two angles also: $H_1H_2=\frac{R^2}{16}$ and $H_1+H_2=\frac{u^2}{2g}$.
 
 </details>
+
+> [!IMPORTANT]
+> **Key idea:** Two times or two angles are the two roots of **one** quadratic.
+
+> [!TIP]
+> **Tip:** Use the sum and the product of the roots. They often give the answer without solving the quadratic.
+
+> [!NOTE]
+> **Note:** The top lies exactly in the middle between $t_1$ and $t_2$.
+
+
 
 ### ✋ Your turn
 
@@ -459,10 +514,20 @@ Least speed for a point: $u^2=g\left(y+\sqrt{x^2+y^2}\right)$, with $\tan\theta=
 
 **📎 Also useful.**
 
-- "Least speed" means: the point lies on the border.
 - The best direction halves the angle between the vertical and the line to the target.
 
 </details>
+
+> [!IMPORTANT]
+> **Key idea:** Inside the border: two angles. On the border: one. Outside: none.
+
+> [!NOTE]
+> **Note:** The least-speed formula says exactly that the target lies **on** this border.
+
+> [!WARNING]
+> **Careful:** $45^\circ$ gives the longest throw only on **level** ground. For a higher target the best angle is steeper.
+
+
 
 ### ✋ Your turn
 
@@ -548,6 +613,17 @@ Then B stands still, and one body is left.
 
 </details>
 
+> [!IMPORTANT]
+> **Key idea:** Two moving bodies are hard. One body and one fixed point are easy.
+
+> [!TIP]
+> **Tip:** Take away the velocity **and** the acceleration of B. Many students forget the acceleration.
+
+> [!WARNING]
+> **Careful:** Lengths, times and "do they meet?" are the same for both observers. Speeds and distances travelled are **not**. Go back to the ground for those.
+
+
+
 ### ✋ Your turn
 
 A bus stands $16$ m in front of a runner and starts with $2\ \mathrm{m/s^2}$. He runs $10$ m/s. Does he catch it? When?
@@ -624,12 +700,21 @@ The smaller speed always stands on top.
 
 **📎 Also useful.**
 
-- "Reach the other bank fastest" and "reach the point opposite" are two different questions.
-- An aeroplane in the wind is the same problem.
 - Rain is the same with a minus: rain seen by you $=$ rain $-$ you.
 - Want to steer yourself? 🎮 [River training](https://namansinghpatel.github.io/JEE-Forge/play/kinematics-river.html)
 
 </details>
+
+> [!IMPORTANT]
+> **Key idea:** "Reach the opposite bank fastest" and "reach the point exactly opposite" are different questions with different headings.
+
+> [!NOTE]
+> **Note:** An aeroplane in a wind is the same problem. Replace the stream by the wind.
+
+> [!WARNING]
+> **Careful:** Measure $\theta$ from the right line. Many questions ask for the angle with the **stream**, not with straight across.
+
+
 
 ### ✋ Your turn
 
@@ -709,6 +794,17 @@ Slower than the stream: use the circle. And watch from where the question measur
 - Angle between $\vec v$ and $\vec a$: below $90^\circ$ faster, above $90^\circ$ slower, $90^\circ$ only turning.
 
 </details>
+
+> [!IMPORTANT]
+> **Key idea:** Along the path: faster or slower. Across the path: only turning.
+
+> [!TIP]
+> **Tip:** Radius of a path: take the speed at this point, and only the part of $\vec a$ **across** the velocity.
+
+> [!WARNING]
+> **Careful:** $\left|\dfrac{d\vec v}{dt}\right|$ is the whole acceleration. $\dfrac{d|\vec v|}{dt}$ is only the part along the path.
+
+
 
 ### ✋ Your turn
 
@@ -795,8 +891,14 @@ A ball is thrown with $25$ m/s at $53^\circ$ ($\sin=0.8$, $\cos=0.6$). At the sa
 
 🎮 **Solved it alone? Now play the boss:** [Rescue run](https://namansinghpatel.github.io/JEE-Forge/play/kinematics.html)
 
+---
+
 <a id="8-checks"></a>
-### 🔍 Check your answer in ten seconds
+## 🔍 11. Check your answer in ten seconds
+
+<img src="./assets/deep/checks.webp" width="600" alt="Check your answer in ten seconds">
+
+<details><summary>📝 Text version (copy / search)</summary>
 
 - **Units.** A range must come out in metres: $\frac{u^2}g$ yes, $\frac ug$ no.
 - **Special angle.** A slope formula must become the level formula at $\alpha=0$.
@@ -804,19 +906,34 @@ A ball is thrown with $25$ m/s at $53^\circ$ ($\sin=0.8$, $\cos=0.6$). At the sa
 - **Sign.** A negative time: before the start, or the other throw (depth 5). A negative velocity: the other way.
 - **Size.** A ball thrown with $20$ m/s cannot go farther than $40$ m on level ground.
 
-<a id="9-exam-traps"></a>
-### ⚠️ Exam traps checklist
+</details>
 
-- [ ] **Distance or displacement?** Look for a point where $v=0$.
-- [ ] **Negative acceleration** is not always slowing down. Compare the signs of $v$ and $a$.
-- [ ] **Average velocity $=\frac{u+v}2$** only for constant acceleration.
-- [ ] **Is the acceleration constant?** If it depends on $t$, $x$ or $v$: depth 3.
-- [ ] **At the top** of a path the speed is $u\cos\theta$, not zero, and $a=g$.
-- [ ] **$T$, $H$, $R$ formulas** only for landing at the launch level.
-- [ ] **Slope:** is $\theta$ measured from the horizontal or from the slope?
-- [ ] **Released from a moving body:** it keeps the velocity of that body.
-- [ ] **Rope pulling a boat:** $\frac u{\cos\theta}$, not $u\cos\theta$.
-- [ ] **Read the value of $g$** in the question.
+> [!TIP]
+> **Tip:** Do the special-angle check on every formula you are not sure of. It catches most wrong memories, including wrong formulas printed in books and on posters.
+
+---
+
+<a id="9-exam-traps"></a>
+## ⚠️ 12. Exam traps checklist
+
+<img src="./assets/deep/traps.webp" width="600" alt="Exam traps checklist">
+
+<details><summary>📝 Text version (copy / search)</summary>
+
+> [!WARNING]
+> **Careful:**
+> - [ ] **Distance or displacement?** Look for a point where $v=0$.
+> - [ ] **Negative acceleration** is not always slowing down. Compare the signs of $v$ and $a$.
+> - [ ] **Average velocity $=\frac{u+v}2$** only for constant acceleration.
+> - [ ] **Is the acceleration constant?** If it depends on $t$, $x$ or $v$: depth 3.
+> - [ ] **At the top** of a path the speed is $u\cos\theta$, not zero, and $a=g$.
+> - [ ] **$T$, $H$, $R$ formulas** only for landing at the launch level.
+> - [ ] **Slope:** is $\theta$ measured from the horizontal or from the slope?
+> - [ ] **Released from a moving body:** it keeps the velocity of that body.
+> - [ ] **Rope pulling a boat:** $\frac u{\cos\theta}$, not $u\cos\theta$.
+> - [ ] **Read the value of $g$** in the question.
+
+</details>
 
 ---
 
