@@ -67,11 +67,11 @@ Smooth slope: $a=g\sin\theta$, $N=mg\cos\theta$
 
 </details>
 
-> 🔑 **Key idea:** Cannot name the giver of a force? Then the force does not exist.
+> 🟡 **Key idea:** Cannot name the giver of a force? Then the force does not exist.
 
-> 💡 **Tip:** Most mistakes in this chapter are a missing or an extra force. Count the things that touch the body, then add the Earth.
+> 🟢 **Tip:** Most mistakes in this chapter are a missing or an extra force. Count the things that touch the body, then add the Earth.
 
-> ⚠️ **Careful:** $N$ is an unknown. It is **not** automatically $mg$.
+> 🔴 **Careful:** $N$ is an unknown. It is **not** automatically $mg$.
 
 
 
@@ -150,11 +150,11 @@ $$T=(\text{mass behind the cut})\cdot a$$
 
 </details>
 
-> 🔑 **Key idea:** You choose the body. It may be one block, two blocks or half a rope.
+> 🟡 **Key idea:** You choose the body. It may be one block, two blocks or half a rope.
 
-> 💡 **Tip:** Ask at each point: "What must be moved and held up from here?" That gives the tension in one line.
+> 🟢 **Tip:** Ask at each point: "What must be moved and held up from here?" That gives the tension in one line.
 
-> ⚠️ **Careful:** This short form needs **one common** acceleration. With a movable pulley or a sliding wedge write separate equations.
+> 🔴 **Careful:** This short form needs **one common** acceleration. With a movable pulley or a sliding wedge write separate equations.
 
 
 
@@ -236,11 +236,11 @@ Take man and platform as one body. How many ropes pull this body up?
 
 </details>
 
-> 🔑 **Key idea:** Friction works against the **sliding** between two surfaces, not against the motion.
+> 🟡 **Key idea:** Friction works against the **sliding** between two surfaces, not against the motion.
 
-> 💡 **Tip:** "Find the **range** of $F$ (or $m$, $a$, $v$)" means two limits. At one limit friction points one way, at the other it has turned round.
+> 🟢 **Tip:** "Find the **range** of $F$ (or $m$, $a$, $v$)" means two limits. At one limit friction points one way, at the other it has turned round.
 
-> ⚠️ **Careful:** $f=\mu_sN$ is true only at the last moment before it slips.
+> 🔴 **Careful:** $f=\mu_sN$ is true only at the last moment before it slips.
 
 
 
@@ -319,11 +319,11 @@ What moves the upper block at all? How strongly can this force speed it up at mo
 
 </details>
 
-> 🔑 **Key idea:** Choose the seat in which the body **rests**. Then a hard problem becomes a balance of forces.
+> 🟡 **Key idea:** Choose the seat in which the body **rests**. Then a hard problem becomes a balance of forces.
 
-> 📝 **Note:** The direction of the **acceleration** counts, not of the motion. A lift that goes up and brakes feels light.
+> 🔵 **Note:** The direction of the **acceleration** counts, not of the motion. A lift that goes up and brakes feels light.
 
-> ⚠️ **Careful:** Do not mix. If you write $m\frac{v^2}r$ outward as a force **and** use it again as $ma$, you have counted it twice.
+> 🔴 **Careful:** Do not mix. If you write $m\frac{v^2}r$ outward as a force **and** use it again as $ma$, you have counted it twice.
 
 
 
@@ -406,11 +406,11 @@ Sit on the wedge. The helper force is horizontal. Split everything along the slo
 
 </details>
 
-> 🔑 **Key idea:** Write the length of the string, then take the slope twice. That gives the link between the accelerations.
+> 🟡 **Key idea:** Write the length of the string, then take the slope twice. That gives the link between the accelerations.
 
-> 💡 **Tip:** First find $m_{eq}$ of the lowest pair. Then only a simple pulley is left.
+> 🟢 **Tip:** First find $m_{eq}$ of the lowest pair. Then only a simple pulley is left.
 
-> ⚠️ **Careful:** Only for **light** strings and **light, smooth** pulleys. Otherwise $T$ is not the same on both sides.
+> 🔴 **Careful:** Only for **light** strings and **light, smooth** pulleys. Otherwise $T$ is not the same on both sides.
 
 
 
@@ -496,11 +496,11 @@ Full circle on a string: $v_{bottom}^2\ge5gr$
 
 </details>
 
-> 🔑 **Key idea:** "Centripetal force" is a **job**, not a force. Some real force must do it.
+> 🟡 **Key idea:** "Centripetal force" is a **job**, not a force. Some real force must do it.
 
-> 💡 **Tip:** Contact is lost: put $N=0$. The string goes slack: put $T=0$. The condition appears by itself.
+> 🟢 **Tip:** Contact is lost: put $N=0$. The string goes slack: put $T=0$. The condition appears by itself.
 
-> ⚠️ **Careful:** Never draw $\frac{mv^2}r$ into the free-body diagram.
+> 🔴 **Careful:** Never draw $\frac{mv^2}r$ into the free-body diagram.
 
 
 
@@ -584,11 +584,11 @@ Road: $a_h=\dfrac{v^2}r$. Wedge: $a_h=a$.
 
 </details>
 
-> 🔑 **Key idea:** Same free-body diagram, same equations. Learn pictures, not formulas.
+> 🟡 **Key idea:** Same free-body diagram, same equations. Learn pictures, not formulas.
 
-> 📝 **Note:** $\lambda\ge\theta$: no lower limit, the car can even stand there. $\theta+\lambda\ge90^\circ$: no upper limit from slipping.
+> 🔵 **Note:** $\lambda\ge\theta$: no lower limit, the car can even stand there. $\theta+\lambda\ge90^\circ$: no upper limit from slipping.
 
-> ⚠️ **Careful:** On a banked road $N\ne mg\cos\theta$. The acceleration is horizontal, not along the slope.
+> 🔴 **Careful:** On a banked road $N\ne mg\cos\theta$. The acceleration is horizontal, not along the slope.
 
 
 
@@ -665,11 +665,11 @@ Two limits: friction points up the slope in one case and down in the other.
 
 </details>
 
-> 🔑 **Key idea:** Spring forces need time. Contact and string forces do not.
+> 🟡 **Key idea:** Spring forces need time. Contact and string forces do not.
 
-> 💡 **Tip:** Draw two pictures, "before" and "just after". Copy the spring force from the first into the second.
+> 🟢 **Tip:** Draw two pictures, "before" and "just after". Copy the spring force from the first into the second.
 
-> ⚠️ **Careful:** Do not say "the block was at rest, so $a=0$". Its velocity is zero, its acceleration is not.
+> 🔴 **Careful:** Do not say "the block was at rest, so $a=0$". Its velocity is zero, its acceleration is not.
 
 
 
@@ -749,11 +749,11 @@ Before: balance in two directions. After: the bob can only start at a right angl
 
 </details>
 
-> 🔑 **Key idea:** Ask "how much momentum changes in one second?" Streams, hits and rockets become one-line problems.
+> 🟡 **Key idea:** Ask "how much momentum changes in one second?" Streams, hits and rockets become one-line problems.
 
-> 💡 **Tip:** For a rebound use signs. $20$ m/s in and $30$ m/s back is a change of $50$ m/s.
+> 🟢 **Tip:** For a rebound use signs. $20$ m/s in and $30$ m/s back is a change of $50$ m/s.
 
-> ⚠️ **Careful:** Momentum stays only in a direction **without** outer force.
+> 🔴 **Careful:** Momentum stays only in a direction **without** outer force.
 
 
 
@@ -862,7 +862,7 @@ In a lift that goes up with $2.5\ \mathrm{m/s^2}$ stands a table. On it lies a $
 
 </details>
 
-> 💡 **Tip:** After every friction result put it back: is the friction really at most $\mu_sN$? This one check saves most lost marks.
+> 🟢 **Tip:** After every friction result put it back: is the friction really at most $\mu_sN$? This one check saves most lost marks.
 
 ---
 
@@ -873,7 +873,7 @@ In a lift that goes up with $2.5\ \mathrm{m/s^2}$ stands a table. On it lies a $
 
 <details><summary>📝 Text version (copy / search)</summary>
 
-> ⚠️ **Careful:**
+> 🔴 **Careful:**
 >
 > - [ ] **Weight and normal force are no third-law pair.** Both act on the same body.
 > - [ ] **$N$ is not always $mg$.** Work it out.

@@ -1,0 +1,128 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8">
+<title>Harbour of the kraken</title>
+<meta name="claude:search" content="An interactive fluid mechanics game for JEE students in an old harbour: load a raft until it just floats, hit a fire with a water jet, focus starlight with a turning liquid mirror, build an oil clock with a falling steel ball, lift water in a thin tube, then a kraken boss question on pressure, upthrust and a leak. Each stage has a guess, a simulator, steps and a question with new numbers. Hand-written notebook look.">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<link rel="stylesheet" href="quest.css"></head><body>
+<header class="w"><h1>Harbour of the kraken</h1><p>You are the new harbour master. Load rafts, put out fires, turn a mirror of mercury. And something big lives below.</p><div id="xp"></div></header>
+<nav class="w" id="map" aria-label="Stages"></nav>
+<main class="w"><section id="sim" aria-label="Simulator"><svg id="riv" viewBox="0 0 720 366" role="img" aria-label="Moving picture of this stage"></svg>
+<div id="ctl"><div id="read"></div><div id="sl"></div><div><button class="go" id="run">Launch</button></div><div id="say" role="status"></div><div id="key"></div></div></section>
+<section id="les"></section></main>
+<div class="w foot"><button id="free">Revision mode: open all stages</button><a href="../index.html">All games and flash sheets</a></div>
+<script src="quest.js"></script>
+<script>
+{
+const C={b:'#1d5fb8',s:'#0c7d74',g:'#b3202a',i:'#1c2454',m:'#59608a'},
+ mid=(x,y,s,c=C.i)=>txt(x,y,s,`text-anchor="middle" style="fill:${c}"`),
+ lab=(x,y,s,c=C.i,a='start')=>txt(x,y,s,`text-anchor="${a}" style="fill:${c}"`),
+ rc=(x,y,w,h,c,o='')=>`<rect x="${x}" y="${y}" width="${Math.max(0,w)}" height="${Math.max(0,h)}" fill="${c}" ${o}/>`,
+ ci=(x,y,r,c,o='')=>`<circle cx="${x}" cy="${y}" r="${r}" fill="${c}" ${o}/>`,
+ ln=(d,c=C.i,w=2.5,o='')=>`<path d="${d}" fill="none" stroke="${c}" stroke-width="${w}" stroke-linecap="round" stroke-linejoin="round" ${o}/>`,
+ dash='stroke-dasharray="7 7"',hp=(x,y,b)=>[0,1,2].map(i=>rc(x+i*39,y,33,14,i<b.hp?'#d2452c':'#fff',`rx="7" stroke="#1c2454" stroke-width="2"`)).join('');
+const wave=(y,c,A=5,o=0)=>{let d=`M0 366V${y}`;for(let x=0;x<=720;x+=12)d+=`L${x} ${n1(y+A*Math.sin(x/38+o))}`;return `<path d="${d}V366z" fill="${c}"/>`},
+ sea=(c='#dff0fb')=>rc(0,0,720,366,c)+ci(650,50,24,'#ffe08a')+[[90,54],[420,40]].map(([x,y])=>ci(x,y,17,'#fff')+ci(x+21,y+4,21,'#fff')+ci(x+44,y+6,14,'#fff')).join(''),
+ wl=(x,y,t,a='start',c='#fff')=>txt(x,y,t,`text-anchor="${a}" style="fill:${c}"`);
+Quest({key:'fluids',rank:['Deckhand','Raft loader','Fire fighter','Mirror turner','Clock maker','Tube master','Harbour master'],levels:[
+{n:'The gold raft',btn:'Put it into the water',sec:3,v:{n:6},sl:{n:['Chests of 50 kg each',2,26,1,'']},
+ story:'A wooden raft (4 m² wide, 0.5 m thick, 600 kg/m³) shall carry as many gold chests as possible. Its upper side must just stay dry.',
+ calc(S){S.m=1200+50*S.n;S.d=S.m/4000;S.sink=S.d>.5001;S.T=3},keep:S=>({}),
+ draw(S,f,{stage}){const H=90,sy=216,q=Math.min(1,f*1.6),b=f>0&&!S.sink?7*Math.exp(-4*f)*Math.sin(18*f):0,y=sy-H*1.25*(1-q)*(f?1:1)-(q)*H+(q)*S.d/.5*H*(S.sink?1:1)+b+(S.sink&&f>.5?(f-.5)**2*420:0)-(f===0?0:0),x=230,w=260;
+  let h=sea()+wave(sy+26,'#9fd0ee',4,1);const row=9;
+  h+=Array.from({length:S.n},(_,i)=>{const r=Math.floor(i/row),c=i%row;return rc(x+4+c*28,y-20-r*20,26,18,'#d9a520',`rx="3" stroke="${C.i}" stroke-width="1.5"`)+rc(x+15+c*28,y-14-r*20,5,7,C.i)}).join('')+rc(x,y,w,H,'#b5803f',`stroke="${C.i}" stroke-width="2.5"`)+ln(`M${x} ${y+H/3}h${w}M${x} ${y+2*H/3}h${w}`,'#8a5a2b',1.5);
+  h+=`<g opacity=".62">${wave(sy,'#4f97cc',3)}</g>`+ln(`M0 ${sy}H720`,'#1d5fb8',1.5);
+  return h+(stage&&f>.5&&!S.sink?arrow(x+w+40,y+H,x+w+40,y+H-S.m*.06,C.s)+wl(x+w+54,y+40,'water pushes'):'')},
+ read:S=>[['raft and gold',S.m+' kg'],['lies in the water',S.sink?'sinks!':Math.round(S.d*100)+' cm of 50'],['upper side',S.sink?'under water':Math.round(50-S.d*100)+' cm dry']],key:'',
+ guess:{q:'The empty raft floats. How much of it is under water?',o:['40 %','60 %','100 %'],c:1,r:'Ratio of the densities: 600 to 1000.'},
+ go:'Load as much gold as possible. The top must just stay dry.',ok:S=>S.n===16,hit:'16 chests, 800 kg. Not one more!',miss:S=>S.sink?'Glug! The raft can push away no more water.':`There is still room: ${Math.round(50-S.d*100)} cm are dry.`,
+ pic:S=>{const k=.14;return lab(20,30,'the raft can push away 2000 kg of water')+rc(20,42,2000*k,40,'#a9d3f2',`stroke="${C.b}" stroke-width="2"`)+lab(20,116,'it must carry')+rc(20,128,1200*k,40,'#b5803f',`stroke="${C.i}" stroke-width="2"`)+rc(20+1200*k,128,50*S.n*k,40,'#f2c94c',`stroke="${C.i}" stroke-width="2"`)+wl(28,154,'wood 1200')+lab(20,206,'gold '+50*S.n+' kg'+(S.sink?': too much!':''),S.sink?C.g:C.i)},alt:'Weight of the water against the load',sync:'n',
+ steps:[{p:'The water pushes up with the weight of the water that had to go away.',q:'When is this push the greatest?',o:['When the raft is just fully under','When it lies very deep','When it hardly touches the water'],c:0,r:'More than its whole volume it cannot push away. Deeper does not help.'},
+ {p:'Volume 4 × 0.5 = 2 m³: that is 2000 kg of water.'},
+ {p:'The wood itself: 2 m³ × 600 = 1200 kg.',q:'So how much gold?',o:['2000 kg','1200 kg','800 kg'],c:2,r:'(1000 − 600) × 2 m³ = 800 kg.'},
+ {p:'800 ÷ 50 = <b>16 chests</b>. Gold hung <b>below</b> the raft would allow a little more: then the gold also pushes water away.'}],
+ res:'upthrust = ρ(liquid) · V(in the liquid) · g',
+ ck:[()=>{const [a,w]=pick([[10,6],[12,9],[8,5],[15,10],[27,17],[20,16]]);return{q:`A stone weighs ${a} N in air and ${w} N when it hangs fully in water. Find its density in kg/m³.`,a:a/(a-w)*1000,u:'kg/m³',h:'The loss is the weight of an equal volume of water.',s:`${a} ÷ ${a-w} × 1000 = ${Math.round(a/(a-w)*1000)} kg/m³.`,t:[[a/w*1000,'Divide by the <b>loss</b>, not by the weight in water.'],[a/(a-w),'In units of water. Times 1000.']]}}]},
+{n:'The fire',btn:'Open the hole',sec:4,v:{h:2.5},sl:{h:['Hole, depth below the water level',.25,4.75,.25,' m']},
+ story:'A barrel burns 4 m beside the water tower. The tank stands on the ground and is filled 5 m high. Where do you open a hole?',
+ calc(S){S.v=Math.sqrt(20*S.h);S.R=2*Math.sqrt(S.h*(5-S.h));S.T=3.6},keep:S=>({}),
+ draw(S,f){const k=54,x0=180,g=320,top=g-5*k,hy=top+S.h*k,ho=Math.abs(S.R-4)<.05,tf=Math.sqrt((5-S.h)/5),q=Math.min(1,f*3);let d='';for(let i=0;i<=30*q;i++){const u=i/30;d+=(d?'L':'M')+n1(x0+S.R*k*u)+' '+n1(hy+(5-S.h)*k*u*u)}
+  const fx=x0+4*k,out=ho&&f>.75,s=out?0:1+.12*Math.sin(f*60);
+  return sea()+rc(0,g,720,46,'#d9c49a')+rc(x0-110,top,110,5*k,'#6fb6e2')+ln(`M${x0-110} ${top-16}V${g}H${x0}V${top-16}`,C.i,5)+[0,1,2,3,4,5].map(m=>ln(`M${x0-124} ${g-m*k}h10`,C.m,2)+lab(x0-164,g-m*k+6,m+' m',C.m)).join('')+[1,2,3,4,5,6,7].map(m=>mid(x0+m*k,g+24,m)).join('')+(d?ln(d,'#3f8fd6',7):'')+ci(x0,hy,6,C.g)+rc(fx-18,g-40,36,40,'#8a5a2b',`stroke="${C.i}" stroke-width="2"`)+ln(`M${fx-18} ${g-27}h36M${fx-18} ${g-13}h36`,'#4b5573',3)+(out?[0,1,2].map(i=>ci(fx-12+i*12,g-60-i*9,9+i*2,'#b9bfca')).join(''):`<g transform="translate(${fx} ${g-38}) scale(${s})"><path d="M-17 0q-12 -26 4 -42q0 12 8 14q-4 -24 10 -34q0 18 10 26q10 16 0 36z" fill="#f08a3c"/><path d="M-8 0q-6 -14 4 -24q8 10 10 24z" fill="#ffe08a"/></g>`)},
+ read:(S,f)=>[['speed at the hole',n1(S.v)+' m/s'],['height of the hole',n1(5-S.h)+' m'],['lands at',f<.3?'…':n1(S.R)+' m']],key:'',
+ guess:{q:'The deeper the hole, the faster the jet. So does the lowest hole throw farthest?',o:['Yes','No, the one in the middle','No, the highest'],c:1,r:'The lowest jet is the fastest, but it has no time to fly.'},
+ go:'Hit the barrel at 4 m. There is more than one way!',ok:S=>S.h===1||S.h===4,hit:'Out! Now look: the other hole hits, too. Which one?',miss:S=>S.R>4?`${n1(S.R)} m: over the fire.`:`${n1(S.R)} m: too short.`,
+ pic:S=>{const X=h=>40+60*h,Y=r=>200-32*r;let d='';for(let h=0;h<=5.001;h+=.1)d+=(d?'L':'M')+n1(X(h))+' '+n1(Y(2*Math.sqrt(Math.max(0,h*(5-h)))));return ln('M40 30V200H360')+ln(d,C.b,3.5)+ln(`M40 ${Y(4)}H350`,C.g,2,dash)+lab(300,Y(4)-8,'4 m',C.g)+ci(X(S.h),Y(S.R),7,C.g)+[1,2,3,4,5].map(h=>mid(X(h),222,h)).join('')+lab(48,26,'range')+lab(366,206,'h')},alt:'Range as a function of the depth of the hole',sync:'h',
+ steps:[{p:'Energy of a cubic metre: at the top ρ g h, at the hole ½ ρ v².',q:'How fast is the water?',o:['√(2 g h), as after a fall','g h','It depends on the size of the hole'],c:0,r:'Torricelli. h from the water level down to the hole.'},
+ {p:'Then it flies like a thrown ball: time to fall t = √(2(5 − h)/g).'},
+ {p:'Range = v t = 2 √(h(5 − h)).',q:'For which other depth do you get the same range as for h = 1?',o:['2.5','4','5'],c:1,r:'1 × 4 = 4 × 1. Both are equally far from the middle.'},
+ {p:'2 √(h(5 − h)) = 4 gives h(5 − h) = 4: <b>h = 1 m or 4 m</b>. The farthest is 5 m, with the hole in the middle.'}],
+ res:'v = √(2 g h) &nbsp; range = 2 √(h(H − h)) &nbsp; A₁v₁ = A₂v₂',
+ ck:[()=>{const n=pick([2,3,4]),v=pick([1,2,3]);return{q:`Water flows with ${v} m/s through a level pipe. In one place its area is only a ${['','','half','third','quarter'][n]} as large. By how many <b>kPa</b> is the pressure lower there?`,a:.5*(n*n-1)*v*v,u:'kPa',h:`There it runs ${n} times as fast. Then ½ρ(v₂² − v₁²).`,s:`½ × 1000 × (${n*v*n*v} − ${v*v}) = ${500*(n*n-1)*v*v} Pa = ${.5*(n*n-1)*v*v} kPa.`,t:[[.5*n*n*v*v,'Subtract the speed it had before.'],[.5*(n-1)*(n-1)*v*v,'Square first, then subtract.'],[500*(n*n-1)*v*v,'That is in Pa.']]}}]},
+{n:'The turning mirror',btn:'Turn the dish',sec:3.4,v:{w:1},sl:{w:['Angular speed',.8,3.6,.1,' rad/s']},
+ story:'The lighthouse keeper watches stars. His mirror is a dish of mercury that turns slowly. The camera hangs 1.25 m above its middle. There the light must meet.',
+ calc(S){S.f=5/S.w**2;S.T=3.2},keep:S=>({}),
+ draw(S,f){const cx=300,y0=300,k=150,q=Math.min(1,f*1.8),c=q/(4*S.f),X=u=>cx+k*u,Y=u=>y0-k*c*u*u*1;let d=`M${X(-1)} ${y0+26}`;for(let u=-1;u<=1.001;u+=.05)d+=`L${n1(X(u))} ${n1(Y(u))}`;d+=`L${X(1)} ${y0+26}z`;const cam=y0-1.25*k,Fy=y0-S.f*k;
+  let h=rc(0,0,720,366,'#1b2450')+Array.from({length:30},(_,i)=>ci((i*157)%720,(i*67)%230,i%6?1.3:2.4,'#e6ebff')).join('');
+  if(q>=1)for(const u of[-.85,-.6,-.35,.35,.6,.85]){const yy=Y(u),hh=Math.max(-60,Fy);h+=ln(`M${X(u)} 0V${yy}`,'#ffe08a',1.8)+ln(`M${X(u)} ${yy}L${cx} ${Fy}`,'#ff9d8a',1.8)}
+  const e=4*Math.cos(f*20);return h+`<path d="${d}" fill="#c9d1e2" stroke="#fff" stroke-width="2"/>`+ln(`M${X(-1)-6} ${y0-96}V${y0+30}H${X(1)+6}V${y0-96}`,'#8fa0c8',6)+rc(cx-8,y0+32,16,34,'#8fa0c8')+rc(cx-60+e*4,y0+40,34,6,'#8ff0c0')+rc(cx-15,cam-12,30,24,'#2f3b73','rx="4" stroke="#8ff0c0" stroke-width="2.5"')+ci(cx,cam,5,'#8ff0c0')+wl(cx+24,cam-16,'camera','start','#8ff0c0')+(q>=1&&Fy>0?ci(cx,Fy,6,'#ff6a50'):'')+wl(520,60,'yellow: starlight')+wl(520,86,'red: reflected')+(Fy<0&&q>=1?wl(520,126,'meets above'):'')},
+ read:S=>[['focus at',S.f.toFixed(2)+' m'],['one turn',n1(6.283/S.w)+' s'],['camera at','1.25 m']],key:'The dish is 2 m wide.',
+ guess:{q:'Which shape has the surface of a turning liquid?',o:['Part of a ball','A parabola','A cone'],c:1,r:'And a parabola sends all parallel light into one point. What luck!'},
+ go:'Turn so fast that the light meets in the camera.',ok:S=>S.w===2,hit:'Sharp! 2 rad/s, one turn in 3 s.',miss:S=>S.w<2?`The light meets at ${n1(S.f)} m: too high. The dish is too flat.`:`It meets at ${n1(S.f)} m: too low. Too curved.`,
+ pic:S=>{const a=S.w*S.w*.5;return lab(20,26,'felt: down 10, outwards ω² r')+ln('M60 60h240',C.m,1.5,dash)+[0,.5,1].map(u=>{const x=70+u*110;return arrow(x,60,x,120,C.b)+(u?arrow(x,60,x+a*u*26*.5+6,60,C.s)+arrow(x,60,x+(S.w**2*u*6),120,C.g):'')}).join('')+lab(20,160,'outwards at the rim: '+n1(S.w**2)+' m/s²',C.s)+lab(20,186,'rim higher by '+n1(S.w**2/20*100)+' cm',C.g)},alt:'Felt gravity in the turning dish',sync:'w',
+ steps:[{p:'Sit on the liquid: you feel g downwards and ω²r outwards.',q:'The surface stands …',o:['at a right angle to the felt gravity','level','along the felt gravity'],c:0,r:'Otherwise the liquid would flow sideways.'},
+ {p:'Slope: dy/dr = ω²r/g. Adding up gives y = ω² r² ÷ (2g).'},
+ {p:'A parabola r² = 4 f y has its focus at the height f.',q:'Compare: f = ?',o:['g ÷ (2ω²)','2ω² ÷ g','ω² ÷ g'],c:0,r:'4f = 2g/ω².'},
+ {p:'1.25 = 10 ÷ (2ω²): ω² = 4, ω = <b>2 rad/s</b>. Real telescopes with mercury mirrors up to 6 m wide have been built like this.'}],
+ res:'tan θ = a ÷ g &nbsp; y = ω² r² ÷ (2g)',
+ ck:[()=>{const [w,r]=pick([[10,.1],[20,.1],[10,.2],[5,.4],[20,.05]]),y=w*w*r*r/20*100;return{q:`A glass with water (radius ${r*100} cm) turns with ${w} rad/s. By how many <b>cm</b> is the water at the rim higher than in the middle?`,a:y,u:'cm',h:'y = ω² r² ÷ (2g), r in metres.',s:`${w*w} × ${+(r*r).toFixed(4)} ÷ 20 = ${+(y/100).toFixed(4)} m = ${+y.toFixed(2)} cm.`,t:[[2*y,'The ½ from adding up is missing.'],[y/100,'That is in metres.'],[y/2,'That is how much the rim rises above the old level.']]}}]},
+{n:'The oil clock',btn:'Drop the ball',sec:5,v:{r:1.5},sl:{r:['Radius of the steel ball',1,5,.5,' mm']},
+ story:'The harbour clock: a steel ball (8100 kg/m³) falls 50 cm through thick oil (900 kg/m³, η = 1 Pa s). When it rings below, 5 s must have passed.',
+ calc(S){S.v=.016*S.r*S.r;S.t=.5/S.v;S.T=Math.min(5,Math.max(1,S.t))},keep:S=>({}),
+ draw(S,f,{stage}){const p=Math.min(1,S.v*Math.min(S.t,S.T*1)*f/.5*(S.t>5?1:1)),y=70+226*(S.t>5?f*5/S.t:f),t=Math.min(S.t,5)*f,R=5+S.r*3;
+  return rc(0,0,720,366,'#f3e6cf')+rc(0,330,720,36,'#b5803f')+rc(200,40,110,290,'#f0c24a',`stroke="${C.i}" stroke-width="3" opacity=".9"`)+ln('M190 40H320',C.i,5)+[0,10,20,30,40,50].map(c=>ln(`M312 ${70+c*4.52}h10`,C.m,2)+lab(328,76+c*4.52,c+' cm',C.m)).join('')+rc(215,300,80,8,C.s)+ci(255,y-R+4,R,'#7d879c',`stroke="${C.i}" stroke-width="2"`)+(stage&&f?arrow(255+R+10,y-8,255+R+10,y+36,C.b)+arrow(255-R-10,y,255-R-10,y-44,C.g):'')+ci(540,170,84,'#fff',`stroke="${C.i}" stroke-width="4"`)+[0,1,2,3,4,5,6,7].map(i=>{const a=(i/8*360-90)*Math.PI/180;return txt(540+66*Math.cos(a),176+66*Math.sin(a),i,'text-anchor="middle"')}).join('')+(a=>ln(`M540 170L${540+54*Math.cos(a)} ${170+54*Math.sin(a)}`,C.g,4))((t/8*360-90)*Math.PI/180)+mid(540,286,n1(t)+' s')},
+ read:S=>[['speed',n1(S.v*100)+' cm/s'],['time for 50 cm',n1(S.t)+' s'],['needed','5 s']],key:'<span class="b">blue: weight − upthrust</span> &nbsp; <span class="g">red: drag</span>. They are equal almost at once.',
+ guess:{q:'A ball with twice the radius: how does it fall in the oil?',o:['Equally fast','Twice as fast','Four times as fast'],c:2,r:'Weight grows with r³, the drag only with r · v.'},
+ go:'Choose the ball for exactly 5 s.',ok:S=>S.r===2.5,hit:'Ding at 5 s! 2.5 mm.',miss:S=>S.t>5?`It needs ${n1(S.t)} s: too slow.`:`Only ${n1(S.t)} s: too quick.`,
+ pic:S=>{const X=r=>40+62*r,Y=v=>200-4.2*v;let d='';for(let r=0;r<=5;r+=.1)d+=(d?'L':'M')+n1(X(r))+' '+n1(Y(1.6*r*r));return ln('M40 20V200H366')+ln(d,C.b,3.5)+ci(X(S.r),Y(1.6*S.r*S.r),7,C.g)+ln(`M${X(S.r)} ${Y(1.6*S.r*S.r)}V200`,C.g,1.5,dash)+[1,2,3,4,5].map(r=>mid(X(r),222,r)).join('')+lab(48,26,'speed')+lab(250,240,'radius in mm')},alt:'Terminal speed grows with the square of the radius',sync:'r',
+ steps:[{p:'Three forces: weight down, upthrust and drag up. The drag 6πηrv grows with the speed.',q:'How does this end?',o:['The ball stops','The speed stays constant','It gets faster and faster'],c:1,r:'As soon as the drag has grown enough, nothing is left over.'},
+ {p:'6πη r v = 4/3 π r³ (ρ − ρ<sub>oil</sub>) g, so v = 2r²(ρ − ρ<sub>oil</sub>)g ÷ (9η).'},
+ {p:'Needed: 0.5 m in 5 s, v = 0.1 m/s.',q:'With 8100 − 900 = 7200: r² = ?',o:['6.25·10⁻⁶ m²','2.5·10⁻³ m²'],c:0,r:'0.1 × 9 ÷ (2 × 7200 × 10) = 6.25·10⁻⁶.'},
+ {p:'r = 2.5·10⁻³ m = <b>2.5 mm</b>.'}],
+ res:'v = 2 r² (ρ − ρ<sub>f</sub>) g ÷ (9η) &nbsp; v ∝ r²',
+ ck:[()=>{const n=pick([8,27,64]),v=pick([1,2,3,5]),k=Math.cbrt(n);return{q:`${n} equal droplets, each falling with ${v} cm/s (terminal speed, Stokes), join to one drop. How fast does it fall in the end?`,a:v*Math.round(k)**2,u:'cm/s',h:`The volume is ${n} times as large. And the radius?`,s:`Radius ${Math.round(k)} times, speed ${Math.round(k)}² = ${Math.round(k)**2} times: ${v*Math.round(k)**2} cm/s.`,t:[[v*n,'v goes with r², not with the volume.'],[v*Math.round(k),'v ∝ r², so square it.'],[v,'A bigger drop falls faster.']]}}]},
+{n:'The thin tube',btn:'Dip it in',sec:3.4,v:{r:.4},sl:{r:['Inner radius of the tube',.05,.5,.05,' mm']},
+ story:'The wall garden has no pump. Water must climb by itself to the roots, 7 cm up in a glass tube. (T = 0.07 N/m, contact angle 0)',
+ calc(S){S.h=1.4/S.r;S.T=3.2},keep:S=>({}),
+ draw(S,f){const k=22,y0=290,e=1-Math.exp(-5*f),h=Math.min(12.4,S.h)*e*k,w=4+S.r*46,x=280,ok=Math.abs(S.h-7)<.01&&f>.9;
+  return rc(0,0,720,366,'#e9f5ea')+rc(90,y0,420,60,'#8cc4ec')+ln(`M90 ${y0-20}V350H510V${y0-20}`,C.i,4)+[0,2,4,6,8,10,12].map(c=>ln(`M176 ${y0-c*k}h10`,C.m,2)+lab(128,y0-c*k+6,c+' cm',C.m)).join('')+rc(x-w,y0-h,2*w,h+30,'#8cc4ec')+`<path d="M${x-w} ${y0-h-w*.7}Q${x} ${y0-h+w*.7} ${x+w} ${y0-h-w*.7}V${y0-h+2}H${x-w}z" fill="#8cc4ec" stroke="${C.b}" stroke-width="1.5"/>`+ln(`M${x-w} 8V${y0+30}M${x+w} 8V${y0+30}`,C.i,3)+ln(`M${x+w+6} ${y0-7*k}H500`,C.s,2.5,dash)+`<g transform="translate(540 ${y0-7*k})">${ln('M-38 4q20 -12 36 0M-30 14q14 -4 28 -8','#8a5a2b',3)}${ln('M0 4V-50','#4c8a3c',5)}<path d="M0 -20q-30 -4 -34 -26q28 0 34 26zM0 -30q30 -4 34 -26q-28 0 -34 26z" fill="#6bb04f"/>${ok?[0,60,120,180,240,300].map(a=>ci(12*Math.cos(a/57.3),-60+12*Math.sin(a/57.3),8,'#f08ab0')).join('')+ci(0,-60,8,'#ffe08a'):ci(0,-54,6,'#6bb04f')}</g>`+lab(590,y0-7*k+6,'7 cm',C.s)},
+ read:(S,f)=>[['water climbs',n1(S.h*(1-Math.exp(-5*f)))+' cm'],['edge',(2*Math.PI*S.r).toFixed(2)+' mm'],['needed','7 cm']],key:'The width of the tube is drawn much too large.',
+ guess:{q:'You take a tube with half the radius. The water climbs …',o:['half as high','equally high','twice as high'],c:2,r:'The edge is half as long, but the column has only a quarter of the area.'},
+ go:'Choose the tube so that the water just reaches the roots.',ok:S=>Math.abs(S.h-7)<.01,hit:'The flower opens. 0.2 mm.',miss:S=>S.h>7?`${n1(S.h)} cm: higher than needed.`:`Only ${n1(S.h)} cm.`,
+ pic:S=>{const s=S.r*200;return lab(20,26,'pulls up: the edge ∝ r')+rc(20,38,s*3,24,'#cdeae6',`stroke="${C.s}" stroke-width="2"`)+lab(20,96,'hangs on it: 1 cm of column ∝ r²')+rc(20,108,Math.max(3,s*s/33),24,'#f6b8a6',`stroke="${C.g}" stroke-width="2"`)+lab(20,170,`so it carries ${n1(S.h)} cm`,C.b)+lab(20,206,'r × h = 1.4 for every tube')},alt:'Edge and weight',sync:'r',
+ steps:[{p:'The skin of the water pulls at the glass, all along the edge 2πr, with T per metre.',q:'What hangs on it?',o:['The water column π r² h','The whole glass of water'],c:0,r:'Its weight is π r² h ρ g.'},
+ {p:'2π r T = π r² h ρ g, so h = 2T ÷ (ρ g r).'},
+ {p:'r = 2 × 0.07 ÷ (1000 × 10 × 0.07) = 2·10⁻⁴ m = <b>0.2 mm</b>.',q:'The tube is cut off at 5 cm. Does the water run over?',o:['Yes, a fountain','No, its skin just gets flatter'],c:1,r:'A fountain without a pump would be energy from nothing.'},
+ {p:'The same skin presses a drop together: 2T/r more inside. A soap bubble has two skins: 4T/r.'}],
+ res:'h = 2T cos θ ÷ (ρ g r) &nbsp; drop 2T/r, soap bubble 4T/r',
+ ck:[()=>{const r=pick([1,2,5,10]),b=pick([0,1]);return{q:`By how many pascal is the pressure inside a ${b?'<b>soap bubble</b> (T = 0.03 N/m)':'<b>water drop</b> (T = 0.07 N/m)'} with the radius ${r} mm larger than outside?`,a:(b?.12:.14)/r*1000,u:'Pa',h:b?'A soap bubble has two surfaces.':'One surface: 2T ÷ r.',s:`${b?'4 × 0.03':'2 × 0.07'} ÷ ${r/1000} = ${+((b?.12:.14)/r*1000).toFixed(1)} Pa.`,t:[[(b?.06:.28)/r*1000,b?'It has an inner <b>and</b> an outer skin.':'A drop has only one surface.'],[(b?.12:.14)/r,'Radius in metres.']]}}]},
+{n:'The kraken',boss:1,btn:'Blow the tanks',sec:4,v:{},
+ wait:'The kraken holds our submarine. Three right answers, and it lets go.',won:'It lets go. Up you go!',freed:'Fresh air! The kraken waves good-bye.',
+ make(S){const [h,A,V,m]=pick([[20,.5,5,4000],[45,.4,8,6500],[80,.5,10,9000],[5,2,6,4800],[20,2,12,10800]]),v=Math.sqrt(20*h);Object.assign(S,{h,A,V,m,v,F:1e4*h*A/1000,U:(1000*V-m)*10});return{
+  text:`<p>The submarine lies <b>${h} m</b> deep: volume <b>${V} m³</b>, mass <b>${m} kg</b>. The kraken sucks at its hatch of <b>${A} m²</b>. Inside there is air with normal pressure.</p><p>Take water with 1000 kg/m³ and g = 10 m/s².</p>`,
+  hits:[{q:'<b>Hit 1.</b> With how many <b>kN</b> does the water press on the hatch (more than the air inside)?',a:1e4*h*A/1000,u:'kN',h:'Pressure of the water: ρ g h. Then times the area.',s:`10 000 × ${h} × ${A} = ${1e4*h*A} N = ${1e4*h*A/1000} kN.`,t:[[1e4*h*A,'That is in N.'],[10*h,'That is the pressure in kPa. Times the area.'],[(1e5+1e4*h)*A/1000,'The air inside presses back with the normal pressure.']]},
+  {q:'<b>Hit 2.</b> With how many newton is the free submarine pushed upwards (after its weight is subtracted)?',a:(1000*V-m)*10,u:'N',h:'Upthrust ρ V g minus m g. The depth does not matter.',s:`(${1000*V} − ${m}) × 10 = ${(1000*V-m)*10} N.`,t:[[1e4*V,'Subtract the weight.'],[1000*V-m,'Those are kilograms. Times g.']]},
+  {q:'<b>Hit 3.</b> A tooth has made a small hole in the hull. How fast does the water shoot in?',a:v,u:'m/s',h:'Bernoulli from the sea surface to the hole.',s:`√(2 × 10 × ${h}) = ${v} m/s.`,t:[[v*v,'That is v². Take the root.'],[Math.sqrt(10*h),'½ v² = g h: the 2 is missing.']]}]}},
+ calc(S){S.T=4},
+ draw(S,f,{boss}){const d=boss.hp>0,y=190-(d?0:f*f*146),x=330;let h=rc(0,0,720,60,'#dff0fb')+rc(0,40,720,326,d?'#1f5488':'#3475ad')+rc(0,150,720,216,d?'#163f6b':'#2a659c')+wave(330,'#a88f62',5)+ln('M0 40H720','#fff',2);
+  const arm=(x1,y1,x2,y2,b)=>ln(`M${x1} ${y1}Q${(x1+x2)/2+b} ${(y1+y2)/2+30} ${x2} ${y2}`,'#a8446a',15),w=Math.sin(f*16)*16;
+  h+=`<g transform="translate(${x} ${y})">${rc(-84,-28,168,56,'#f2c94c',`rx="28" stroke="${C.i}" stroke-width="3"`)}${rc(-24,-50,44,24,'#f2c94c',`rx="5" stroke="${C.i}" stroke-width="3"`)}${ln('M10 -50V-66H24',C.i,4)}${[-44,0,44].map(a=>ci(a,0,11,'#cfe6fa',`stroke="${C.i}" stroke-width="2.5"`)).join('')}${ln('M-84 -14L-102 -24M-84 14L-102 24',C.i,5)}</g>`;
+  if(!d&&f>0)h+=Array.from({length:10},(_,i)=>ci(x-60+i*13,y+50+(i*37%60)+f*20,3+i%4,'#cfe6fa')).join('');
+  const kx=d?330:330+f*200,ky=300;h+=(d?arm(300,290,258,196,-60)+arm(360,290,402,196,60)+arm(315,290,300,206,-20)+arm(345,290,362,206,20):arm(kx-30,290,kx-96,250,-30)+arm(kx+30,290,kx+96,226+w,30))+arm(kx-30,310,kx-130,326,0)+arm(kx+30,310,kx+130,326,0)+`<path d="M${kx-52} ${ky+30}Q${kx-62} ${ky-44} ${kx} ${ky-48}Q${kx+62} ${ky-44} ${kx+52} ${ky+30}z" fill="#c2557f" stroke="${C.i}" stroke-width="3"/>`+ci(kx-19,ky-10,12,'#fff',`stroke="${C.i}" stroke-width="2"`)+ci(kx+19,ky-10,12,'#fff',`stroke="${C.i}" stroke-width="2"`)+ci(kx-17,ky-9,5,C.i)+ci(kx+17,ky-9,5,C.i)+(d?ln(`M${kx-34} ${ky-30}l24 8M${kx+34} ${ky-30}l-24 8`,C.i,4)+ln(`M${kx-14} ${ky+16}q14 -12 28 0`,C.i,3):ln(`M${kx-14} ${ky+10}q14 14 28 0`,C.i,3));
+  return h+wl(20,80,S.h+' m deep')+(d?hp(590,90,boss):'')},
+ read:(S,f,b)=>b.hp?[['on the hatch','?'],['push upwards','?'],['leak','?']]:[['on the hatch',n1(S.F)+' kN'],['push upwards',S.U+' N'],['leak',S.v+' m/s']],key:''}],
+idea:'At rest: weight above you. Flowing: energy of a cubic metre. Thick or tiny: rubbing and pulling.',
+teach:{q:'A friend says: "Steel is heavier than water, so a steel ship must be held up by its engine." Explain in two sentences.',a:'What counts is not the steel but the ship with all the air in it: its mean density is smaller than that of water. It sinks in only until the water it pushes away weighs as much as the whole ship, and that works without any engine.'},
+reward:{t:'Reward: a telescope that you pour',p:'A turning liquid makes a perfect parabola by itself. Astronomers in Canada built a telescope with a 6 m wide dish of mercury that turned once in 8 to 9 seconds. Large glass mirrors are made in the same way: the whole oven turns while the glass cools. And on Titan, a moon of Saturn, there are lakes of liquid methane. Rain falls there as slowly as snow.'}});
+
+}
+</script></body></html>

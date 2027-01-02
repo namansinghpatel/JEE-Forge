@@ -1,0 +1,122 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8">
+<title>Mission control</title>
+<meta name="claude:search" content="An interactive gravitation game for JEE students as a space mission: park a station where Earth and Moon pull equally, throw a probe to an exact height, hang a satellite above a city, reach a station on an ellipse, catch up by braking, then a boss question on weighing an invisible star. Each stage has a guess, a simulator, steps and a question with new numbers. Hand-written notebook look.">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<link rel="stylesheet" href="quest.css"></head><body>
+<header class="w"><h1>Mission control</h1><p>You run the control room tonight. Five missions, then something dark that nobody can see.</p><div id="xp"></div></header>
+<nav class="w" id="map" aria-label="Stages"></nav>
+<main class="w"><section id="sim" aria-label="Simulator"><svg id="riv" viewBox="0 0 720 366" role="img" aria-label="Moving picture of this stage"></svg>
+<div id="ctl"><div id="read"></div><div id="sl"></div><div><button class="go" id="run">Launch</button></div><div id="say" role="status"></div><div id="key"></div></div></section>
+<section id="les"></section></main>
+<div class="w foot"><button id="free">Revision mode: open all stages</button><a href="../index.html">All games and flash sheets</a></div>
+<script src="quest.js"></script>
+<script>
+{
+const C={b:'#1d5fb8',s:'#0c7d74',g:'#b3202a',i:'#1c2454',m:'#59608a'},
+ mid=(x,y,s,c=C.i)=>txt(x,y,s,`text-anchor="middle" style="fill:${c}"`),
+ lab=(x,y,s,c=C.i,a='start')=>txt(x,y,s,`text-anchor="${a}" style="fill:${c}"`),
+ rc=(x,y,w,h,c,o='')=>`<rect x="${x}" y="${y}" width="${Math.max(0,w)}" height="${Math.max(0,h)}" fill="${c}" ${o}/>`,
+ ci=(x,y,r,c,o='')=>`<circle cx="${x}" cy="${y}" r="${r}" fill="${c}" ${o}/>`,
+ ln=(d,c=C.i,w=2.5,o='')=>`<path d="${d}" fill="none" stroke="${c}" stroke-width="${w}" stroke-linecap="round" stroke-linejoin="round" ${o}/>`,
+ dash='stroke-dasharray="7 7"',hp=(x,y,b)=>[0,1,2].map(i=>rc(x+i*39,y,33,14,i<b.hp?'#d2452c':'#fff',`rx="7" stroke="#1c2454" stroke-width="2"`)).join('');
+const sky=()=>rc(0,0,720,366,'#16204a')+Array.from({length:46},(_,i)=>ci((i*157)%720,(i*83+i*i*7)%366,i%7?1.2:2.2,i%5?'#cdd8f5':'#ffe08a')).join(''),
+ wl=(x,y,t,a='start',c='#fff')=>txt(x,y,t,`text-anchor="${a}" style="fill:${c}"`),
+ globe=(x,y,r,t=0)=>ci(x,y,r,'#6aa6e0','stroke="#dbe9fb" stroke-width="2"')+`<g transform="translate(${x} ${y}) rotate(${-t}) scale(${r/44})"><path d="M-26 -13q22 -22 35 -4q-4 22 -22 26q-18 -4 -13 -22zM8 14q16 -8 22 2q-6 14 -18 16z" fill="#7fae52"/></g>`,
+ craft=(x,y,c='#ffd24d',a=0)=>`<g transform="translate(${x} ${y}) rotate(${a})">${rc(-19,-4,10,8,'#8fb9f0')}${rc(9,-4,10,8,'#8fb9f0')}${rc(-9,-7,18,14,c,'rx="3" stroke="#fff" stroke-width="1.5"')}</g>`,
+ kep=(a,M)=>{const e=(a-1)/a,b=a*Math.sqrt(1-e*e);let E=M;for(let i=0;i<60;i++)E=M+e*Math.sin(E);return[a*Math.cos(E)+1-a,b*Math.sin(E)]},
+ ring=(x,y,r,c,d=dash)=>`<circle cx="${x}" cy="${y}" r="${r}" fill="none" stroke="${c}" stroke-width="2" ${d}/>`;
+Quest({key:'gravitation',rank:['Visitor','Station builder','Launch officer','Orbit keeper','Navigator','Docking pilot','Flight director'],levels:[
+{n:'The quiet place',btn:'Engines off',sec:3,v:{x:30},sl:{x:['Distance from the centre of the Earth',30,58,1,' R']},
+ story:'A station shall float between Earth and Moon without engines. The Moon is 60 Earth radii (R) away. The Earth has 81 times its mass.',
+ calc(S){S.e=1e4/S.x**2;S.m=1e4/81/(60-S.x)**2;S.d=S.m-S.e;S.T=3},keep:S=>({}),
+ draw(S,f,{stage}){const X=x=>50+10.4*x,p=S.x+Math.max(-9,Math.min(60-S.x-3.4,S.d*1.6))*f*f,k=v=>Math.min(150,12+v*9);
+  return sky()+globe(50,190,38)+ci(X(60),190,20,'#cfd3df')+ci(X(60)-6,184,4,'#a9aebd')+ln(`M50 250H${X(60)}`,'#8fa3d8',1.5,dash)+[0,10,20,30,40,50,60].map(m=>ln(`M${X(m)} 245v10`,'#8fa3d8',1.5)+wl(X(m),276,m+(m===60?' R':''),'middle','#b9c6ee')).join('')+craft(X(p),190)+(stage?arrow(X(p)-20,160,X(p)-20-k(S.e),160,'#7db7ff')+arrow(X(p)+20,160,X(p)+20+Math.min(k(S.m),62),160,'#ff9d8a'):'')+wl(360,330,'sizes of Earth and Moon are drawn too large','middle','#8fa3d8')},
+ read:S=>[['Earth pulls',n1(S.e)+' mm/s²'],['Moon pulls',n1(S.m)+' mm/s²'],['station',S.x===54?'stays':S.d<0?'falls to the Earth':'falls to the Moon']],key:'The blue arrow is the pull of the Earth, the red one of the Moon.',
+ guess:{q:'Where do both pulls cancel?',o:['Exactly in the middle','Near the Moon','Near the Earth'],c:1,r:'The Earth is heavier. You must go far away from it.'},
+ go:'Find the place where the station stays.',ok:S=>S.x===54,hit:'Quiet! 54 R from the Earth, 6 R from the Moon. Why just 9 to 1?',miss:S=>S.x<54?'The Earth wins. Farther out.':'Now the Moon wins. Back a bit.',
+ pic:S=>{const w=340,a=S.x/60*w;return lab(20,40,'distance')+rc(20,52,a,34,'#cfe6fa',`stroke="${C.b}" stroke-width="2"`)+rc(20+a,52,w-a,34,'#f6c9bd',`stroke="${C.g}" stroke-width="2"`)+lab(20,118,`${S.x} R from the Earth, ${60-S.x} R from the Moon`)+lab(20,160,`ratio ${n1(S.x/(60-S.x))}`,C.s)+lab(20,190,`ratio squared ${n1((S.x/(60-S.x))**2)}  (needed: 81)`,C.g)},alt:'Distances and their ratio',sync:'x',
+ steps:[{p:'The pull per kilogram is GM/r². Twice as far: a quarter.',q:'The Earth is 81 times as heavy. How many times farther away must the station be from it?',o:['81 times','9 times','40 times'],c:1,r:'9² = 81. The square does the work.'},
+ {p:'81/x² = 1/(60 − x)². Take the root on both sides: 9/x = 1/(60 − x).',q:'Why may we take the root?',o:['Both sides are positive between the bodies','It is always allowed'],c:0,r:'The other root would give a place behind the Moon, where both pull in the same direction.'},
+ {p:'9(60 − x) = x gives x = <b>54 R</b>.'},
+ {p:'Is it a good place to stay? A little too near to the Moon, and you fall there. It is like a ball on top of a hill.'}],
+ res:'g = GM ÷ r² &nbsp; fields add with their direction',
+ ck:[()=>{const n=pick([1,2,3,4,1.5]),g=pick([10,10,20,5]);return{q:`On the ground of a planet g = ${g} m/s². How large is it at a height of ${n} planet radi${n===1?'us':'i'}?`,a:g/(1+n)**2,u:'m/s²',h:'Count from the centre: height plus one radius.',s:`r = ${1+n} R, g = ${g} ÷ ${(1+n)**2} = ${+(g/(1+n)**2).toFixed(2)} m/s².`,t:[[g/n/n,'You counted from the ground. Count from the centre.'],[g/(1+n),'The square is missing.'],[g*(1-2*n),'That formula is only for small heights.']]}}]},
+{n:'The throw',btn:'Launch',sec:3.6,v:{v:5},sl:{v:['Launch speed',4,11,.5,' km/s']},
+ story:'A probe is shot straight up, without an engine. Its highest point shall be exactly one Earth radius above the ground: 6400 km.',
+ calc(S){const g=1;let r=1,v=S.v/8,t=0,o=[1];while(v>0&&t<9){for(let i=0;i<10;i++){const a=-1/r/r;v+=a*.002;r+=v*.002;t+=.002}o.push(r)}S.p=o;S.h=S.v**2/(128-S.v**2);S.T=Math.min(5,1.6+t*.6)},keep:S=>({h:S.h}),
+ draw(S,f){const q=S.p[Math.min(S.p.length-1,Math.floor((1-(1-f)*(1-f))*(S.p.length-1))|0)],k=92,y0=306,y=y0-(q-1)*k,K=S.v**2/2-64+64/q,U=64/q;
+  return sky()+`<circle cx="230" cy="${y0+420}" r="420" fill="#6aa6e0" stroke="#dbe9fb" stroke-width="3"/>`+ln(`M60 ${y0-k}H400`,'#8ff0c0',3,dash)+wl(404,y0-k+6,'1 R','start','#8ff0c0')+ln(`M60 ${y0-2*k}H400`,'#6b7cb5',1.5,dash)+wl(404,y0-2*k+6,'2 R','start','#b9c6ee')+ln(`M230 ${y0}V${Math.max(-10,y)}`,'#ffd24d',2,dash)+(y>-20?`<path d="M230 ${y-22}l9 16v14h-18v-14z" fill="#fff" stroke="#ff9d8a" stroke-width="2"/>`:wl(230,26,'out of the picture','middle'))+wl(500,60,'energy of speed')+rc(500,70,Math.max(0,K)*2.6,22,'#ff9d8a')+wl(500,140,'still missing to get free')+rc(500,150,U*2.6,22,'#7db7ff')},
+ read:(S,f)=>[['launch',S.v+' km/s'],['highest point',f<1?'…':Math.round(S.h*6400)+' km'],['escape speed','11.3 km/s']],key:'',
+ guess:{q:'With 5.6 km/s the school formula v²/(2g) gives 1570 km. And the truth?',o:['Exactly that','Higher','Lower'],c:1,r:'On the way up g gets weaker, so the brake gets weaker.'},
+ go:'Launch so that it turns round exactly at the green line.',ok:S=>S.v===8,hit:'6400 km, with 8 km/s. Remember this number!',miss:S=>S.v<8?`Only ${Math.round(S.h*6400)} km.`:`${Math.round(S.h*6400)} km: too high.`,
+ pic:S=>{const X=q=>40+62*(q-1),Y=q=>40+150/q,m=Math.min(6,1+S.h);let d='';for(let q=1;q<=6;q+=.1)d+=(d?'L':'M')+X(q)+' '+Y(q);return ln('M40 40H380',C.m,1.5,dash)+lab(380,30,'free',C.m,'end')+ln(d,C.b,3.5)+ln(`M${X(1)} ${Y(1+S.h)}H${X(m)}`,C.g,3)+ln(`M${X(1)} 190V${Y(1+S.h)}`,C.s,5)+lab(X(1)+8,186,'speed energy',C.s)+ci(X(m),Y(1+S.h),7,C.g)+lab(Math.min(270,X(m)+8),Y(1+S.h)+24,'turns here',C.g)},alt:'The gravity well',sync:'v',
+ steps:[{p:'Zero is far away. Then U = −GMm/r: a well.',q:'Why is it negative?',o:['Gravity is negative','You must pay energy to get out'],c:1,r:'On the ground you sit deepest: −mgR.'},
+ {p:'At the highest point the probe rests: ½v² − gR = −gR²/r.',q:'With which trick do G and M disappear?',o:['GM = gR²','G is small','M = 1'],c:0,r:'On the ground GM/R² = g.'},
+ {p:'r = 2R: ½v² = gR − gR/2 = ½gR. So v = √(gR) = √64 = <b>8 km/s</b>.'},
+ {p:'And for ever: r → ∞ gives ½v² = gR, v = √128 = <b>11.3 km/s</b>. Only √2 times more.'}],
+ res:'½v² − GM/R = −GM/r &nbsp; escape: √(2gR)',
+ ck:[()=>{const v=pick([12,13,14,15,18,20]);return{q:`A probe leaves the Earth with ${v} km/s, no engine after that. How fast is it very far away? (gR = 64 km²/s²)`,a:Math.sqrt(v*v-128),u:'km/s',h:'Energies subtract, speeds do not: v² − 2gR.',s:`v² = ${v*v} − 128 = ${v*v-128}, v = ${Math.sqrt(v*v-128).toFixed(2)} km/s.`,t:[[v-Math.sqrt(128),'You subtracted speeds. Subtract the squares.'],[Math.sqrt(v*v-64),'2gR = 128, not 64.'],[v,'The Earth pulls it back all the way.']]}}]},
+{n:'Above the city',btn:'Run one day',sec:5,v:{r:3},sl:{r:['Radius of the orbit',2,9,.1,' R']},
+ story:'A TV satellite must always stand above the same city (red) on the equator. The Earth turns once in 24 hours.',
+ calc(S){S.t=1.3963*S.r**1.5;S.v=8/Math.sqrt(S.r);S.T=5},keep:S=>({}),
+ draw(S,f){const k=18,cx=300,cy=183,a=f*6.2832,b=f*24/S.t*6.2832,p=[cx+k*S.r*Math.cos(b),cy-k*S.r*Math.sin(b)],q=[cx+k*Math.cos(a),cy-k*Math.sin(a)];
+  return sky()+ring(cx,cy,k*S.r,'#8fa3d8')+globe(cx,cy,k,f*360)+ln(`M${q}L${p}`,'#8ff0c0',1.5,dash)+ci(q[0],q[1],5,'#ff6a50')+craft(p[0],p[1])+wl(560,70,'seen from')+wl(560,94,'above the pole')+wl(560,150,n1(f*24)+' h','start','#ffd24d')},
+ read:S=>[['one turn takes',n1(S.t)+' h'],['speed',n1(S.v)+' km/s'],['city turns in','24 h']],key:'The red dot is the city.',
+ guess:{q:'A satellite farther out: is it faster or slower?',o:['Faster, it has a longer way','Slower','Same speed'],c:1,r:'Out there the pull is weak. A slow flight is enough to fall round the Earth.'},
+ go:'Find the orbit on which the satellite stays above the city.',ok:S=>Math.abs(S.t-24)<.4,hit:'It hangs there day and night. All TV dishes look at this ring.',miss:S=>S.t<24?`${n1(S.t)} h: it runs ahead. Farther out.`:`${n1(S.t)} h: it stays behind. Nearer.`,
+ pic:S=>{const k=150/S.r**2*4;return lab(20,30,'pull at r = '+S.r+' R')+rc(20,42,Math.max(3,320/S.r/S.r),26,'#f6b8a6',`stroke="${C.g}" stroke-width="1.5"`)+lab(20,98,'speed '+n1(S.v)+' km/s')+rc(20,110,S.v*40,26,'#cfe6fa',`stroke="${C.b}" stroke-width="1.5"`)+lab(20,166,'one turn '+n1(S.t)+' h')+rc(20,178,S.t*8.5,26,'#cdeae6',`stroke="${C.s}" stroke-width="1.5"`)},alt:'Pull, speed and period',sync:'r',
+ steps:[{p:'Something must bend the path into a circle.',q:'What gives the inward force?',o:['An engine','Only gravity','The outward force'],c:1,r:'The satellite falls all the time, but past the Earth.'},
+ {p:'v²/r = GM/r², so v = √(GM/r). At the ground: √(gR) = 8 km/s, and there one turn takes 84 min.',q:'What follows for a larger r?',o:['v smaller','v larger'],c:0,r:'r stands below.'},
+ {p:'Longer way and slower: T = 2πr/v ∝ r · √r = r<sup>1.5</sup>. That is Kepler: T² ∝ r³.'},
+ {p:'24 h is 17 times 84 min (1.4 h). r<sup>1.5</sup> = 17 gives r = <b>6.6 R</b>, about 42 000 km from the centre.'}],
+ res:'v = √(GM/r) &nbsp; T² = 4π² r³ ÷ (GM)',
+ ck:[()=>{const k=pick([4,9,2.25,6.25,16]),T=pick([2,3,4,10]);return{q:`Two moons circle a planet. The inner one needs ${T} days. The outer one is ${k} times as far from the centre. How many days does it need?`,a:T*k**1.5,u:'days',h:'T ∝ r to the power 1.5: take the root of the factor, then the third power.',s:`√${k} = ${Math.sqrt(k)}, ${Math.sqrt(k)}³ = ${+(k**1.5).toFixed(2)}, so ${+(T*k**1.5).toFixed(2)} days.`,t:[[T*k,'It is also slower out there.'],[T*Math.sqrt(k),'That is only the slower speed. The way is longer, too.'],[T*k*k,'T² ∝ r³, not T ∝ r².']]}}]},
+{n:'To the station',btn:'Short burn',sec:4.4,v:{v:4.2},sl:{v:['Speed after the burn',4,5.6,.1,' km/s']},
+ story:'Your ship circles with 4 km/s. The station circles three times as far out. One short burn, and then you coast without an engine. You must just touch the orbit of the station.',
+ calc(S){const q=(S.v/4)**2;S.a=1/(2-q);S.far=2*S.a-1;S.T=4.4},keep:S=>({}),
+ draw(S,f){const k=50,cx=340,cy=183,p=kep(S.a,Math.PI*f),x=cx-k*p[0],y=cy+k*p[1],w=3**-1.5,th=-(1-f)*Math.PI*S.a**1.5*w,sx=cx+3*k*Math.cos(th),sy=cy-3*k*Math.sin(th);let d='';for(let i=0;i<=60*f;i++){const q=kep(S.a,Math.PI*i/60);d+=(d?'L':'M')+n1(cx-k*q[0])+' '+n1(cy+k*q[1])}
+  return sky()+ring(cx,cy,k,'#8fa3d8')+ring(cx,cy,3*k,'#8ff0c0')+globe(cx,cy,13)+(d?ln(d,'#ffd24d',2.5):'')+ci(cx-k,cy,f>0&&f<.08?11:4,'#ff9d8a')+craft(sx,sy,'#8ff0c0',0)+`<g transform="translate(${x} ${y})">${ci(0,0,7,'#fff','stroke="#ff9d8a" stroke-width="3"')}</g>`+wl(520,60,'green: station')+wl(520,86,'yellow: your way')},
+ read:(S,f)=>{const p=kep(S.a,Math.PI*f),r=Math.hypot(p[0],p[1]);return[['speed now',n1(4*Math.sqrt(2/r-1/S.a))+' km/s'],['distance now',n1(r)+' times'],['farthest point',f<1?'…':n1(S.far)+' times']]},key:'Distances are given in units of your first orbit.',
+ guess:{q:'After the burn you are too fast for the circle. What happens to your speed on the way out?',o:['It stays','It gets smaller','It gets larger'],c:1,r:'You climb out of the well. Speed is paid for height.'},
+ go:'Burn so that you just touch the orbit of the station.',ok:S=>S.v===4.9,hit:'Docked. 22 % more speed takes you three times as far!',miss:S=>S.far<3?`You turn back at ${n1(S.far)} times.`:`You fly ${n1(S.far)} times as far: beyond the station.`,
+ pic:S=>{const a=Math.min(S.a,4),k=Math.min(46,330/(2*a)),c=50+k;const X=c-k,far=X+2*a*k;let d='';for(let i=0;i<=60;i++){const q=kep(a,Math.PI*2*i/60);d+=(d?'L':'M')+n1(c-k*q[0])+' '+n1(118+k*q[1])}return ln(d,C.b,3)+ci(c,118,8,'#6aa6e0')+ln(`M${X} 118H${far}`,C.m,1.5,dash)+arrow(X,118,X,118+S.v*12,C.g)+lab(X+10,150+20,'v',C.g)+arrow(far,118,far,118-S.v*12/S.far,C.g)+lab(20,26,'near: fast, far: slow. r × v is equal.')+lab(20,230,S.a>4?'very long ellipse':'long axis = 1 + '+n1(S.far))},alt:'The ellipse with the speeds at both ends',sync:'v',
+ steps:[{p:'Two things stay: the energy, and the angular momentum, because gravity points to the centre.',q:'You are three times as far at the other end. How fast are you there?',o:['a ninth','a third','as fast as before'],c:1,r:'r × v is the same at both ends (right angles).'},
+ {p:'Energy, with v₀² = GM/r = 16: ½v² − v₀² = ½(v/3)² − v₀²/3.'},
+ {p:'½v² · (1 − 1/9) = v₀² · 2/3, so v² = 1.5 v₀².',q:'At which factor would you escape?',o:['1.5','2','3'],c:1,r:'v² = 2 v₀² is free for ever.'},
+ {p:'v = √(1.5 × 16) = √24 = <b>4.9 km/s</b>. Shorter: 2a = 1 + 3, and v² = GM(2/r − 1/a).'}],
+ res:'r₁v₁ = r₂v₂ &nbsp; v² = GM(2/r − 1/a) &nbsp; 2a = r₁ + r₂',
+ ck:[()=>{const [n,v]=pick([[2,18],[3,12],[4,20],[5,30],[3,27],[6,42]]);return{q:`A comet is ${n} times as far from the Sun at its farthest point as at its nearest. At the nearest point it flies with ${v} km/s. How fast is it at the farthest?`,a:v/n,u:'km/s',h:'Angular momentum: r × v is equal at both points.',s:`v = ${v} ÷ ${n} = ${v/n} km/s.`,t:[[v/Math.sqrt(n),'√(GM/r) is only for circles.'],[v/n/n,'The pull goes with the square, r × v does not.'],[v*n,'Far out it is slow.']]}}]},
+{n:'Catch up',btn:'Burn and wait one turn',sec:5,v:{d:3},sl:{d:['Change of your speed',-8,8,1,' %']},
+ story:'A station flies ahead of you on the <b>same</b> orbit, by 47°. You may use the engine once. After one full turn of yours you must meet it.',
+ calc(S){const q=(1+S.d/100)**2;S.a=1/(2-q);S.P=S.a**1.5;S.g=47+360*S.P-360;S.T=5},keep:S=>({}),
+ draw(S,f){const k=110,cx=300,cy=190,t=f*S.P*6.2832,p=S.a===1?[Math.cos(t),Math.sin(t)]:kep(S.a,f*6.2832),x=cx-k*p[1],y=cy-k*p[0],s=rad(47)+t,sx=cx-k*Math.sin(s),sy=cy-k*Math.cos(s);let d='';if(S.d)for(let i=0;i<=80;i++){const q=kep(S.a,6.2832*i/80);d+=(d?'L':'M')+n1(cx-k*q[1])+' '+n1(cy-k*q[0])}
+  return sky()+ring(cx,cy,k,'#8fa3d8')+(d?ln(d,'#ffd24d',1.5,dash):'')+globe(cx,cy,64,f*40)+craft(sx,sy,'#8ff0c0')+ci(x,y,8,'#fff','stroke="#ff9d8a" stroke-width="3"')+ci(cx,cy-k,3,'#ffd24d')+wl(520,70,'green: station')+wl(520,96,'white: you')+wl(520,122,S.d<0?'you braked':S.d>0?'you sped up':'no burn','start','#ffd24d')},
+ read:(S,f)=>[['your turn takes',Math.round(S.P*100)+' % of a turn'],['station ahead by',f===0?'47°':f<1?'…':Math.round(S.g)+'°'],['lowest point',S.a<1?n1((2*S.a-1)*1.6)+' R':'start']],key:'',
+ guess:{q:'The station is ahead of you. What do you do?',o:['Speed up','Brake'],c:1,r:'Sounds crazy. Try both and watch the gap!'},
+ go:'Meet the station after one turn.',ok:S=>Math.abs(S.g)<3,hit:'You braked, and you caught up! That is how real ships dock.',miss:S=>S.g>47?`Now it is ${Math.round(S.g)}° ahead: worse! You took the long way round.`:S.g>0?`Still ${Math.round(S.g)}° ahead.`:`You are ${-Math.round(S.g)}° past it.`,
+ pic:S=>{const w=300;return lab(20,34,'long axis of the orbit')+rc(20,44,w,20,'#dfe3ee')+rc(20,70,w*S.a,20,'#ffe08a',`stroke="${C.m}"`)+lab(20,122,'time for one turn')+rc(20,132,w*.9,20,'#dfe3ee')+rc(20,158,w*.9*S.P,20,'#cdeae6',`stroke="${C.s}"`)+lab(20,206,'grey: the station. below: you, '+Math.round(S.P*100)+' %')},alt:'Size and period of your orbit',sync:'d',
+ steps:[{p:'Braking makes you too slow for the circle. You sink to a <b>smaller</b> ellipse.',q:'What does a smaller orbit mean for the time of a turn?',o:['longer','shorter'],c:1,r:'T ∝ a<sup>1.5</sup>. Down there the way is shorter and you are faster.'},
+ {p:'The station needs 360° − 47° = 313° to reach your starting point: 313/360 = 0.87 of its turn. You must be there at this moment.'},
+ {p:'So a<sup>1.5</sup> = 0.87, a = 0.911 (in units of r).',q:'Which speed gives this a?',o:['v² = 2 − 1/a','v² = 1/a'],c:0,r:'That is v² = GM(2/r − 1/a) with GM = r = 1.'},
+ {p:'v² = 2 − 1.097 = 0.903, v = 0.95: <b>brake by 5 %</b>.'},
+ {p:'It is the satellite paradox: take energy away and it gets faster, because E = −GMm/2a and K = −E on a circle.'}],
+ res:'E = −GMm ÷ 2a &nbsp; less energy: smaller, faster, shorter',
+ ck:[()=>{const r=pick([1,2,4]),p=pick([['speed',-.5,'grows'],['period',1.5,'falls'],['kinetic energy',-1,'grows']]);return{q:`Thin air makes the radius of a circular orbit ${r} % smaller. By about how many per cent does the <b>${p[0]}</b> change? (give the size only)`,a:Math.abs(p[1])*r,u:'%',h:'v ∝ r^(−½), T ∝ r^(3/2), K ∝ 1/r. Small change: multiply by the power.',s:`Power ${p[1]}: it ${p[2]} by ${Math.abs(p[1])*r} %.`,t:[[r,'Each quantity has its own power of r.'],[r*1.5,'That is the power of the period.'],[r*.5,'That is the power of the speed.'],[r*2,'That is the power of g.']]}}]},
+{n:'The dark one',boss:1,btn:'Escape burn',sec:4,v:{},
+ wait:'Something dark holds your probe. Three right answers set it free.',won:'You know its mass. Now leave!',freed:'Free! You weighed something nobody can see.',
+ make(S){const [a,T]=pick([[4,2],[4,4],[9,9],[9,3],[4,1],[10,5]]),M=a**3/T/T,v=30*a/T;let x=0,y=-1,u=-Math.SQRT2,w=0,o=[];for(let i=0;i<400;i++){for(let j=0;j<4;j++){const q=(x*x+y*y)**1.5;u-=x/q*.004;w-=y/q*.004;x+=u*.004;y+=w*.004}o.push([x,y])}Object.assign(S,{a,TT:T,M,v,o});return{
+  text:`<p>Nobody sees it, but a planet circles around it: <b>${a}</b> times as far away as the Earth from the Sun, one turn in <b>${T} year${T>1?'s':''}</b>. Your probe flies with this planet, at <b>${v} km/s</b>.</p><p>Compare with our Sun and the Earth. Three hits to win.</p>`,
+  hits:[{q:'<b>Hit 1.</b> How many times heavier than the Sun is the dark body?',a:M,u:'Suns',h:'Kepler: M ∝ r³ ÷ T². For Earth and Sun that is 1 ÷ 1.',s:`${a}³ ÷ ${T}² = ${a**3} ÷ ${T*T} = ${n1(M)} Suns.`,t:[[a*a/T/T,'r to the power 3.'],[a**3/T,'T squared!'],[T*T/a**3,'Upside down: a quick turn needs a heavy star.']]},
+  {q:`<b>Hit 2.</b> A second planet is ${4*a} times as far away as the Earth from the Sun. How many years does it need for one turn?`,a:8*T,u:'years',h:'It is 4 times as far as the first planet. T ∝ r^1.5.',s:`4<sup>1.5</sup> = 8, so 8 × ${T} = ${8*T} years.`,t:[[4*T,'It is slower out there, too.'],[16*T,'T² ∝ r³.'],[2*T,'The way is longer, too.'],[(4*a)**1.5,'That is right for our Sun. This body has another mass.']]},
+  {q:`<b>Hit 3.</b> By how many km/s must your probe get faster to leave the dark body for ever? (from ${v} km/s on the circle)`,a:(Math.SQRT2-1)*v,u:'km/s',h:'Free means total energy zero: √2 times the speed of the circle.',s:`√2 × ${v} = ${n1(Math.SQRT2*v)}, so ${n1((Math.SQRT2-1)*v)} km/s more. 41 %.`,t:[[Math.SQRT2*v,'That is the new speed. Asked is how much more.'],[v,'Twice the <b>energy</b>, not twice the speed.']]}]}},
+ calc(S){S.T=4},
+ draw(S,f,{boss}){const d=boss.hp>0,cx=300,cy=190,k=120,i=Math.min(399,Math.floor(f*399)),p=d||f===0?[0,-1]:S.o[i],x=cx+k*p[0],y=cy+k*p[1],t=Math.PI/2+f*2.2;
+  return sky()+[74,64,56].map((r,j)=>`<ellipse cx="${cx}" cy="${cy}" rx="${r}" ry="${r*.42}" fill="none" stroke="${['#ff9d5c','#ffc46b','#ffe5a8'][j]}" stroke-width="5" opacity="${.5+j*.2}" transform="rotate(-14 ${cx} ${cy})"/>`).join('')+ci(cx,cy,42,'#05070f','stroke="#ffc46b" stroke-width="2"')+(d?`<path d="M${cx-24} ${cy-14}l17 8l-14 6z" fill="#ff6a50"/><path d="M${cx+24} ${cy-14}l-17 8l14 6z" fill="#ff6a50"/><path d="M${cx-18} ${cy+16}l6 -6l6 6l6 -6l6 6l6 -6l6 6" fill="none" stroke="#ff6a50" stroke-width="2.5"/>`:`<path d="M${cx-22} ${cy-6}q7 6 14 0M${cx+8} ${cy-6}q7 6 14 0" fill="none" stroke="#9aa6cf" stroke-width="2.5"/>`)+ring(cx,cy,k,'#8fa3d8')+ci(cx+k*Math.cos(t),cy-k*Math.sin(t),11,'#8ff0c0')+craft(x,y,'#ffd24d')+(d?hp(590,150,boss):'')},
+ read:(S,f,b)=>b.hp?[['mass','?'],['second planet','?'],['needed','?']]:[['mass',n1(S.M)+' Suns'],['second planet',8*S.TT+' years'],['more speed',n1((Math.SQRT2-1)*S.v)+' km/s']],key:''}],
+idea:'One pull, one over r squared. Energy says who is free. Falling round the Earth is called an orbit.',
+teach:{q:'A friend says: "Astronauts float because there is no gravity up there." Explain in two sentences.',a:'Up there g is still about 9 m/s², otherwise the station would fly away in a straight line. Station and astronauts fall together round the Earth, so the floor does not press on them, and this feels like floating.'},
+reward:{t:'Reward: the star that weighed a black hole',p:'In the middle of our galaxy a star called S2 runs round an empty, dark place once in 16 years. In 2018 it passed the nearest point with more than 7000 km/s. With the same law as in your last hit, astronomers found about four million Suns there. Reinhard Genzel and Andrea Ghez shared the Nobel Prize of 2020 for it, together with Roger Penrose.'}});
+
+}
+</script></body></html>

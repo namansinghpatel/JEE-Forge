@@ -66,11 +66,11 @@ $$\Delta x=\int v\ dt\qquad \Delta v=\int a\ dt$$
 
 </details>
 
-> 🔑 **Key idea:** Slope goes down the stairs, area goes up. Every motion graph is read with these two moves.
+> 🟡 **Key idea:** Slope goes down the stairs, area goes up. Every motion graph is read with these two moves.
 
-> 💡 **Tip:** "Starts from rest, stops at rest"? Draw the $v$–$t$ triangle or trapezium first. Its area is the distance.
+> 🟢 **Tip:** "Starts from rest, stops at rest"? Draw the $v$–$t$ triangle or trapezium first. Its area is the distance.
 
-> ⚠️ **Careful:** The $x$–$t$ curve is **not** the road. The road is straight, the curve only tells **when** the car is where.
+> 🔴 **Careful:** The $x$–$t$ curve is **not** the road. The road is straight, the curve only tells **when** the car is where.
 
 
 
@@ -154,11 +154,11 @@ The graph is a triangle again, with the unknown height $V$. Each side of the tri
 
 </details>
 
-> 🔑 **Key idea:** Five letters, three known, one wanted. The missing letter chooses the equation.
+> 🟡 **Key idea:** Five letters, three known, one wanted. The missing letter chooses the equation.
 
-> 💡 **Tip:** Distance in one second (the "$n$-th second")? It is the speed at the **middle** of this second. No formula needed.
+> 🟢 **Tip:** Distance in one second (the "$n$-th second")? It is the speed at the **middle** of this second. No formula needed.
 
-> ⚠️ **Careful:** $s$ is the **displacement**, with sign. And all five equations are only for **constant** $a$.
+> 🔴 **Careful:** $s$ is the **displacement**, with sign. And all five equations are only for **constant** $a$.
 
 
 
@@ -244,11 +244,11 @@ Time asked: first form. Distance asked: second form.
 
 </details>
 
-> 🔑 **Key idea:** Given $x(t)$: **differentiate**. Given $a$: **integrate** and use the starting values. Given $v(x)$: $a=v\dfrac{dv}{dx}$ at once.
+> 🟡 **Key idea:** Given $x(t)$: **differentiate**. Given $a$: **integrate** and use the starting values. Given $v(x)$: $a=v\dfrac{dv}{dx}$ at once.
 
-> 💡 **Tip:** "Longer on the way down" needs no calculation. At each height the ball is slower coming down than going up, because drag keeps taking energy away.
+> 🟢 **Tip:** "Longer on the way down" needs no calculation. At each height the ball is slower coming down than going up, because drag keeps taking energy away.
 
-> ⚠️ **Careful:** Never put a changing $a$ into $s=ut+\frac12at^2$.
+> 🔴 **Careful:** Never put a changing $a$ into $s=ut+\frac12at^2$.
 
 
 
@@ -331,11 +331,11 @@ Two questions, two forms. Separate: all $v$ on one side.
 
 </details>
 
-> 🔑 **Key idea:** Without gravity the ball would stay on the straight line of the throw. Gravity only drops it by $\frac12gt^2$ below this line.
+> 🟡 **Key idea:** Without gravity the ball would stay on the straight line of the throw. Gravity only drops it by $\frac12gt^2$ below this line.
 
-> 📝 **Note:** The change of velocity in the time $t$ is always $gt$, straight down. It does not depend on the angle.
+> 🔵 **Note:** The change of velocity in the time $t$ is always $gt$, straight down. It does not depend on the angle.
 
-> ⚠️ **Careful:** At the top the speed is **not** zero. It is $u\cos\theta$, and $a=g$ is still there.
+> 🔴 **Careful:** At the top the speed is **not** zero. It is $u\cos\theta$, and $a=g$ is still there.
 
 
 
@@ -415,11 +415,11 @@ $$h=\frac12gt_1t_2\qquad T_1T_2=\frac{2R}g\qquad t_0=\sqrt{t_1t_2}$$
 
 </details>
 
-> 🔑 **Key idea:** Two times or two angles are the two roots of **one** quadratic.
+> 🟡 **Key idea:** Two times or two angles are the two roots of **one** quadratic.
 
-> 💡 **Tip:** Use the sum and the product of the roots. They often give the answer without solving the quadratic.
+> 🟢 **Tip:** Use the sum and the product of the roots. They often give the answer without solving the quadratic.
 
-> 📝 **Note:** The top lies exactly in the middle between $t_1$ and $t_2$.
+> 🔵 **Note:** The top lies exactly in the middle between $t_1$ and $t_2$.
 
 
 
@@ -503,11 +503,11 @@ Least speed for a point: $u^2=g\left(y+\sqrt{x^2+y^2}\right)$, with $\tan\theta=
 
 </details>
 
-> 🔑 **Key idea:** Inside the border: two angles. On the border: one. Outside: none.
+> 🟡 **Key idea:** Inside the border: two angles. On the border: one. Outside: none.
 
-> 📝 **Note:** The least-speed formula says exactly that the target lies **on** this border.
+> 🔵 **Note:** The least-speed formula says exactly that the target lies **on** this border.
 
-> ⚠️ **Careful:** $45^\circ$ gives the longest throw only on **level** ground. For a higher target the best angle is steeper.
+> 🔴 **Careful:** $45^\circ$ gives the longest throw only on **level** ground. For a higher target the best angle is steeper.
 
 
 
@@ -595,11 +595,11 @@ Then B stands still, and one body is left.
 
 </details>
 
-> 🔑 **Key idea:** Two moving bodies are hard. One body and one fixed point are easy.
+> 🟡 **Key idea:** Two moving bodies are hard. One body and one fixed point are easy.
 
-> 💡 **Tip:** Take away the velocity **and** the acceleration of B. Many students forget the acceleration.
+> 🟢 **Tip:** Take away the velocity **and** the acceleration of B. Many students forget the acceleration.
 
-> ⚠️ **Careful:** Lengths, times and "do they meet?" are the same for both observers. Speeds and distances travelled are **not**. Go back to the ground for those.
+> 🔴 **Careful:** Lengths, times and "do they meet?" are the same for both observers. Speeds and distances travelled are **not**. Go back to the ground for those.
 
 
 
@@ -684,11 +684,11 @@ The smaller speed always stands on top.
 
 </details>
 
-> 🔑 **Key idea:** "Reach the opposite bank fastest" and "reach the point exactly opposite" are different questions with different headings.
+> 🟡 **Key idea:** "Reach the opposite bank fastest" and "reach the point exactly opposite" are different questions with different headings.
 
-> 📝 **Note:** An aeroplane in a wind is the same problem. Replace the stream by the wind.
+> 🔵 **Note:** An aeroplane in a wind is the same problem. Replace the stream by the wind.
 
-> ⚠️ **Careful:** Measure $\theta$ from the right line. Many questions ask for the angle with the **stream**, not with straight across.
+> 🔴 **Careful:** Measure $\theta$ from the right line. Many questions ask for the angle with the **stream**, not with straight across.
 
 
 
@@ -771,11 +771,11 @@ Slower than the stream: use the circle. And watch from where the question measur
 
 </details>
 
-> 🔑 **Key idea:** Along the path: faster or slower. Across the path: only turning.
+> 🟡 **Key idea:** Along the path: faster or slower. Across the path: only turning.
 
-> 💡 **Tip:** Radius of a path: take the speed at this point, and only the part of $\vec a$ **across** the velocity.
+> 🟢 **Tip:** Radius of a path: take the speed at this point, and only the part of $\vec a$ **across** the velocity.
 
-> ⚠️ **Careful:** $\left|\dfrac{d\vec v}{dt}\right|$ is the whole acceleration. $\dfrac{d|\vec v|}{dt}$ is only the part along the path.
+> 🔴 **Careful:** $\left|\dfrac{d\vec v}{dt}\right|$ is the whole acceleration. $\dfrac{d|\vec v|}{dt}$ is only the part along the path.
 
 
 
@@ -881,7 +881,7 @@ A ball is thrown with $25$ m/s at $53^\circ$ ($\sin=0.8$, $\cos=0.6$). At the sa
 
 </details>
 
-> 💡 **Tip:** Do the special-angle check on every formula you are not sure of. It catches most wrong memories, including wrong formulas printed in books and on posters.
+> 🟢 **Tip:** Do the special-angle check on every formula you are not sure of. It catches most wrong memories, including wrong formulas printed in books and on posters.
 
 ---
 
@@ -892,7 +892,7 @@ A ball is thrown with $25$ m/s at $53^\circ$ ($\sin=0.8$, $\cos=0.6$). At the sa
 
 <details><summary>📝 Text version (copy / search)</summary>
 
-> ⚠️ **Careful:**
+> 🔴 **Careful:**
 >
 > - [ ] **Distance or displacement?** Look for a point where $v=0$.
 > - [ ] **Negative acceleration** is not always slowing down. Compare the signs of $v$ and $a$.

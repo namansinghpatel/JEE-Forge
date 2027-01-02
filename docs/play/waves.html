@@ -1,0 +1,127 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8">
+<title>The lost orchestra</title>
+<meta name="claude:search" content="An interactive waves game for JEE students with real sound: tune a guitar string by its tension, find the length of a pipe, look for a silent seat between two loudspeakers, tune a piano with beats, read the speed of a siren from its tone, then an organ ghost boss question on pipes, beats and the Doppler effect. Each stage has a guess, a simulator, steps and a question with new numbers. Hand-written notebook look.">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<link rel="stylesheet" href="quest.css"></head><body>
+<header class="w"><h1>The lost orchestra</h1><p>The concert is tonight, and every sound has gone mad. Put it right, and mind the ghost in the organ. (Turn the sound on.)</p><div id="xp"></div></header>
+<nav class="w" id="map" aria-label="Stages"></nav>
+<main class="w"><section id="sim" aria-label="Simulator"><svg id="riv" viewBox="0 0 720 366" role="img" aria-label="Moving picture of this stage"></svg>
+<div id="ctl"><div id="read"></div><div id="sl"></div><div><button class="go" id="run">Launch</button></div><div id="say" role="status"></div><div id="key"></div></div></section>
+<section id="les"></section></main>
+<div class="w foot"><button id="free">Revision mode: open all stages</button><a href="../index.html">All games and flash sheets</a></div>
+<script src="quest.js"></script>
+<script>
+{
+const C={b:'#1d5fb8',s:'#0c7d74',g:'#b3202a',i:'#1c2454',m:'#59608a'},
+ mid=(x,y,s,c=C.i)=>txt(x,y,s,`text-anchor="middle" style="fill:${c}"`),
+ lab=(x,y,s,c=C.i,a='start')=>txt(x,y,s,`text-anchor="${a}" style="fill:${c}"`),
+ rc=(x,y,w,h,c,o='')=>`<rect x="${x}" y="${y}" width="${Math.max(0,w)}" height="${Math.max(0,h)}" fill="${c}" ${o}/>`,
+ ci=(x,y,r,c,o='')=>`<circle cx="${x}" cy="${y}" r="${r}" fill="${c}" ${o}/>`,
+ ln=(d,c=C.i,w=2.5,o='')=>`<path d="${d}" fill="none" stroke="${c}" stroke-width="${w}" stroke-linecap="round" stroke-linejoin="round" ${o}/>`,
+ dash='stroke-dasharray="7 7"',hp=(x,y,b)=>[0,1,2].map(i=>rc(x+i*39,y,33,14,i<b.hp?'#d2452c':'#fff',`rx="7" stroke="#1c2454" stroke-width="2"`)).join('');
+let snd=null,ac=null;
+const play=()=>{if(!snd)return;try{ac=ac||new (window.AudioContext||window.webkitAudioContext)();if(ac.state==='suspended')ac.resume();const t=ac.currentTime+.03;for(const [f,at,d,v] of snd){const o=ac.createOscillator(),g=ac.createGain();o.type='triangle';o.frequency.value=f;g.gain.setValueAtTime(0,t+at);g.gain.linearRampToValueAtTime(v||.07,t+at+.04);g.gain.setValueAtTime(v||.07,t+at+d-.08);g.gain.linearRampToValueAtTime(0,t+at+d);o.connect(g).connect(ac.destination);o.start(t+at);o.stop(t+at+d+.02)}}catch(e){}};
+document.addEventListener('click',e=>{if(e.target&&e.target.id==='run')play()},true);
+const hall=(c='#f3e3d3')=>rc(0,0,720,366,c)+`<path d="M0 0H720V34Q690 64 660 34T600 34T540 34T480 34T420 34T360 34T300 34T240 34T180 34T120 34T60 34T0 34z" fill="#a8323a"/>`+`<path d="M0 30Q40 180 0 306zM720 30Q680 180 720 306z" fill="#8f2a32"/>`+rc(0,306,720,60,'#b5803f')+ln('M0 306H720',C.i,2.5),
+ wv=(f,a,b,c,w=3,n=120)=>{let d='';for(let i=0;i<=n;i++){const x=a+(b-a)*i/n;d+=(d?'L':'M')+n1(x)+' '+n1(f(x))}return ln(d,c,w)};
+Quest({key:'waves',rank:['Listener','String tuner','Pipe maker','Silence finder','Piano tuner','Siren reader','Conductor'],levels:[
+{n:'The guitar string',btn:'Pluck',sec:2.6,v:{q:36},sl:{q:['Tension of the string',16,144,4,' N']},
+ story:'The guitar must play 400 Hz, like the flute. Its string is 50 cm long and weighs 0.4 g per metre. Pluck it: first your tone, then the flute.',
+ calc(S){S.v=Math.sqrt(S.q/4e-4);S.f=S.v;S.T=2.4},keep:S=>({}),
+ draw(S,f){snd=[[S.f,0,1.1],[400,1.25,1.1]];const x0=90,x1=590,y=170,A=f===0?0:46*Math.exp(-1.2*f),t=f*80,d=S.f-400;
+  return hall()+`<path d="M60 120Q0 170 60 220Q150 250 230 214L640 190V150L230 126Q150 90 60 120z" fill="#c98a4a" stroke="${C.i}" stroke-width="3"/>`+ci(150,170,34,'#5a3a20')+rc(640,140,50,60,'#8a5a2b',`rx="6" stroke="${C.i}" stroke-width="2.5"`)+(A>1?`<path d="M${x0} ${y}Q${(x0+x1)/2} ${y-2*A} ${x1} ${y}Q${(x0+x1)/2} ${y+2*A} ${x0} ${y}z" fill="#fff" opacity=".45"/>`:'')+wv(x=>y-A*Math.sin(Math.PI*(x-x0)/(x1-x0))*Math.cos(t),x0,x1,C.b,4)+ci(x0,y,6,C.i)+ci(x1,y,6,C.i)+rc(240,262,240,14,'#fff',`rx="7" stroke="${C.i}" stroke-width="2"`)+ln('M360 252v34',C.s,3)+ci(Math.max(246,Math.min(474,360+d*.55)),269,9,Math.abs(d)<2?C.s:C.g)+lab(196,276,'low')+lab(488,276,'high')},
+ read:S=>[['speed on the string',Math.round(S.v)+' m/s'],['your tone',Math.round(S.f)+' Hz'],['flute','400 Hz']],key:'',
+ guess:{q:'You pull the string four times as strongly. What happens to the tone?',o:['4 times as high','2 times as high','It stays'],c:1,r:'Speed goes with the root of the tension. Twice the frequency is an octave.'},
+ go:'Find the tension for 400 Hz.',ok:S=>S.q===64,hit:'In tune! 64 N.',miss:S=>S.f<400?`${Math.round(S.f)} Hz: too low. Tighter!`:`${Math.round(S.f)} Hz: too high. Looser!`,
+ pic:S=>lab(20,28,'one loop: L = λ/2, so λ = 1 m')+wv(x=>90-34*Math.sin(Math.PI*(x-20)/300),20,320,C.b,4)+wv(x=>90+34*Math.sin(Math.PI*(x-20)/300),20,320,C.m,1.5)+ci(20,90,5,C.i)+ci(320,90,5,C.i)+lab(20,160,'v = √(T/μ) = '+Math.round(S.v)+' m/s',C.s)+lab(20,190,'f = v/λ = '+Math.round(S.f)+' Hz',C.g),alt:'One loop on the string',sync:'q',
+ steps:[{p:'Both ends are tied: nodes. The lowest tone has one loop.',q:'How long is λ for a 50 cm string?',o:['50 cm','1 m','25 cm'],c:1,r:'From node to node is half a wavelength.'},
+ {p:'v = f λ = 400 × 1 = 400 m/s is needed on the string.'},
+ {p:'v = √(T/μ), so T = μ v².',q:'μ = 0.4 g per metre = 4·10⁻⁴ kg/m. T = ?',o:['64 N','0.16 N','160 N'],c:0,r:'4·10⁻⁴ × 160 000.'},
+ {p:'In the air the same tone has λ = 340/400 = 0.85 m. f stays, v and λ change.'}],
+ res:'f<sub>n</sub> = n/(2L) · √(T ÷ μ)',
+ ck:[()=>{const f=pick([200,300,400,240]),t=pick([0,1,2]);const [q,a,h]=[[`its tension gets 9 times as large`,3,'f ∝ √T.'],[`you press it at a third, so that only 2/3 of its length can swing`,1.5,'f ∝ 1/L.'],[`you take a string that is 4 times as heavy per metre (same tension)`,.5,'f ∝ 1/√μ.']][t];return{q:`A string sounds with ${f} Hz. Now ${q}. New frequency?`,a:f*a,u:'Hz',h,s:`${f} × ${a} = ${f*a} Hz.`,t:[[t===0?f*9:t===1?f*2/3:f/4,t===1?'A shorter string is <b>higher</b>.':'The root is missing.'],[t===2?f*2:f/a,'The other way round.']]}}]},
+{n:'The pipe with water',btn:'Hit the fork',sec:2.8,v:{q:30},sl:{q:['Air above the water',6,40,1,' cm']},
+ story:'The fork sings at 500 Hz. Hold it over a tube that is partly filled with water. Find the length of air at which the tube sings loudly. (v = 340 m/s)',
+ calc(S){const a=S.q/17*Math.PI/2;S.r=1/Math.sqrt(Math.cos(a)**2*60+.9);S.T=2.6},keep:S=>({}),
+ draw(S,f){snd=[[500,0,2.2,.015+.11*Math.min(1,S.r)]];const x=270,w=76,y0=70,k=5.4,yb=y0+46*k,yw=y0+S.q*k,A=S.r*(w/2-5)*(f>0&&f<1?1:f===0?0:.0),t=f*60,ph=Math.cos(t);
+  const sh=u=>Math.sin((u)/17*Math.PI/2);let g='';if(f>0)for(const s of[1,-1])g+=(()=>{let d='';for(let i=0;i<=40;i++){const u=S.q*i/40,yy=yw-u*k;d+=(d?'L':'M')+n1(x+s*S.r*(w/2-5)*Math.abs(Math.cos(t*.2)*0+1)*sh(u)*ph)+' '+n1(yy)}return ln(d,C.g,3)})();
+  return hall()+rc(x-w/2,yw,w,yb-yw,'#7db7e0')+g+ln(`M${x-w/2} ${y0}V${yb}H${x+w/2}V${y0}`,C.i,5)+`<g transform="translate(${x+100} ${y0-14})">${ln(`M0 0H-70M0 18H-70`,'#8f9bb5',7)}${ln('M0 0Q14 9 0 18M10 9H46','#8f9bb5',7)}</g>`+[0,10,20,30,40].map(c=>ln(`M${x-w/2-12} ${y0+c*k}h8`,C.m,2)+lab(x-w/2-62,y0+c*k+6,c+' cm',C.m)).join('')+(f>0?[1,2,3,4].map(i=>S.r>i*.2?`<path d="M${x+60+i*26} ${y0-46-i*8}q${14+i*3} ${30+i*6} 0 ${60+i*12}" fill="none" stroke="${C.g}" stroke-width="4" opacity="${.9-i*.12}"/>`:'').join(''):'')+lab(480,200,'how loud')+rc(480,212,160,20,'#fff',`stroke="${C.i}" stroke-width="2"`)+rc(482,214,Math.min(156,S.r*150)*(f>0?1:0),16,C.g)},
+ read:S=>[['air',S.q+' cm'],['quarter of λ','17 cm'],['tube',S.r>.9?'sings loudly':S.r>.4?'hums a little':'is nearly silent']],key:'The red curves show how strongly the air swings.',
+ guess:{q:'The water closes the tube below. What does the air do there?',o:['It swings most','It cannot swing'],c:1,r:'Closed end: node. Open end: antinode. So a quarter of a wave fits in.'},
+ go:'Find the length at which the tube sings loudest.',ok:S=>S.q===17,hit:'It sings! 17 cm, a quarter of 68 cm.',miss:S=>S.q<17?'Nearly silent. Let some water out.':'Nearly silent. Fill in some water.',
+ pic:S=>{const k=3.3;return lab(20,26,'closed')+lab(330,26,'open')+ln('M30 40v70M30 40H330M30 110H330',C.i,3)+wv(x=>75-30*Math.sin((x-30)/56*Math.PI/2),30,330,C.m,1.5)+wv(x=>75+30*Math.sin((x-30)/56*Math.PI/2),30,330,C.m,1.5)+ln(`M${30+S.q*k} 34V120`,C.g,3)+lab(Math.min(270,34+S.q*k),140,S.q+' cm',C.g)+lab(20,180,'loud where the curve is widest at the end:')+lab(20,206,'17 cm, 51 cm, 85 cm: 1, 3, 5 quarters',C.s)},alt:'Quarters of a wave',sync:'q',
+ steps:[{p:'λ = v/f = 340/500 = 0.68 m.'},
+ {p:'Water: node. Opening: antinode.',q:'Which part of λ lies between them?',o:['a half','a quarter','a whole'],c:1,r:'So L = 17 cm.'},
+ {p:'And the next length at which it sings?',q:'L = ?',o:['34 cm','51 cm','68 cm'],c:1,r:'Three quarters. Two neighbours always differ by λ/2.'},
+ {p:'If both ends are open, 2, 4, 6 … quarters fit: the same pipe sounds an octave higher.'}],
+ res:'f = quarters × v ÷ (4L) &nbsp; closed 1, 3, 5 … &nbsp; open 2, 4, 6 …',
+ ck:[()=>{const L=pick([17,34,42.5,25,50,85]),c=pick([0,1]),n=pick([1,2]),q=c?(n===1?1:3):(n===1?2:4);return{q:`A pipe of ${L} cm is ${c?'<b>closed</b> at one end':'<b>open</b> at both ends'}. Find its ${n===1?'lowest tone':'second lowest tone'}. (v = 340 m/s)`,a:q*340/4/L*100,u:'Hz',h:`Count the quarters: here ${q}.`,s:`${q} × 340 ÷ (4 × ${L/100}) = ${Math.round(q*8500/L)} Hz.`,t:[[(c?2*q:q/2)*8500/L,c?'Closed: a quarter, not a half.':'Open: a half, not a quarter.'],[c&&n===2?2*8500/L:0,'Two quarters do not fit into a closed pipe.']]}}]},
+{n:'The silent seat',btn:'Sit down and listen',sec:3,v:{q:0},sl:{q:['Seat, distance from the middle',0,2.75,.25,' m']},
+ story:'Two loudspeakers, 6 m apart, hum in step with 170 Hz (λ = 2 m). Somewhere on the line between them sits the sleeping baby and hears nothing. Where? (More than one seat is right.)',
+ calc(S){S.dx=2*S.q;S.A=Math.abs(Math.cos(Math.PI*S.dx/2));S.T=2.8},keep:S=>({}),
+ draw(S,f,{stage}){snd=[[170,0,2.4,.004+.13*S.A]];const k=92,cx=360,X=cx+S.q*k,x0=cx-3*k,x1=cx+3*k,y=150,t=f*34,A=34*(f>0?1:0),z=S.A<.02;
+  let g='';if(f>0)for(const s of[1,-1])g+=wv(x=>y+s*2*17*Math.abs(Math.cos(Math.PI*(x-cx)/k))*1,x0+16,x1-16,C.m,1.2,160);
+  g+=f>0?wv(x=>y-17*(Math.sin(t-Math.PI*(x-x0)/k)+Math.sin(t-Math.PI*(x1-x)/k)),x0+16,x1-16,C.b,3,160):'';
+  const sp=(x,s)=>`<g transform="translate(${x} ${y})">${rc(-20,-44,40,88,'#4b5573',`rx="5" stroke="${C.i}" stroke-width="2.5"`)}${ci(0,14,14,'#8f9bb5')}${ci(0,-20,8,'#8f9bb5')}</g>`;
+  return hall()+g+sp(x0-6)+sp(x1+6)+ln(`M${cx} 210v12`,C.m,2)+mid(cx,240,'middle',C.m)+`<g transform="translate(${X} 276)">${ln('M-22 -8V20M22 -8V20M-22 6H22','#8a5a2b',6)}${ci(0,-20,16,'#f3d3ae',`stroke="${C.i}" stroke-width="2"`)}${z||f===0?ln('M-8 -21q3 3 6 0M2 -21q3 3 6 0',C.i,2)+ln('M-4 -12q4 3 8 0',C.i,2):ci(-5,-22,2,C.i)+ci(5,-22,2,C.i)+`<ellipse cx="0" cy="-11" rx="5" ry="6" fill="#7a2a2a"/>`}</g>`+(f>.3?lab(X+28,250,z?'z z z':'WAAAH!',z?C.s:C.g):'')+ln(`M${X} 196V252`,C.g,1.5,dash)},
+ read:S=>[['way from the left',(3+S.q).toFixed(2)+' m'],['from the right',(3-S.q).toFixed(2)+' m'],['difference',S.dx+' m'+(S.dx%2===0?' = '+S.dx/2+' λ':S.dx%1===0?' = '+S.dx/2+' λ':'')]],key:'',
+ guess:{q:'Exactly in the middle between both: loud or silent?',o:['Loud','Silent'],c:0,r:'Both ways are equally long. Crest meets crest.'},
+ go:'Find a seat where it is silent.',ok:S=>S.dx===1||S.dx===3||S.dx===5,hit:'Silence! Two sounds make nothing. Look for the other silent seats later.',miss:S=>S.A>.98?'As loud as it can be: crest on crest.':'Still to be heard.',
+ pic:S=>{const g=(x)=>Math.sin(x/14),p=Math.PI*S.dx;return lab(20,24,'from the left',C.b)+wv(x=>52-16*g(x),20,360,C.b,2.5)+lab(20,92,'from the right',"#a87400")+wv(x=>120-16*Math.sin(x/14+p),20,360,'#a87400',2.5)+lab(20,162,'sum',C.g)+wv(x=>198-16*(g(x)+Math.sin(x/14+p)),20,360,C.g,3.5)+lab(230,162,'difference '+(S.dx/2)+' λ')},alt:'Sum of both waves',sync:'q',
+ steps:[{p:'What counts is the difference of both ways. You sit x away from the middle.',q:'How large is the difference?',o:['x','2x','3 + x'],c:1,r:'One way gets longer by x, the other one shorter by x.'},
+ {p:'Silence needs half a wavelength: 2x = 1 m.',q:'So x = ?',o:['1 m','0.5 m','2 m'],c:1,r:'Half a metre from the middle.'},
+ {p:'The next ones: 2x = 3 m and 5 m, so x = 1.5 m and 2.5 m. Silent seats are λ/2 = 1 m apart.'},
+ {p:'That is a standing wave: two equal waves that run through each other. Silent seats are its nodes.'}],
+ res:'loud: Δ = nλ &nbsp; silent: Δ = (n + ½)λ',
+ ck:[()=>{const d=pick([.5,1,2,.25]),n=pick([1,3]);return{q:`Two loudspeakers hum in step. Your distances to them differ by ${d} m. Find the ${n===1?'lowest':'<b>second</b> lowest'} frequency at which you hear nothing. (v = 340 m/s)`,a:n*340/2/d,u:'Hz',h:n===1?'The difference is λ/2.':'The difference is 3/2 λ.',s:`λ = ${+(2*d/n).toFixed(3)} m, f = ${Math.round(n*170/d)} Hz.`,t:[[n*340/d,'A whole wavelength is loud.'],[n===3?340/d:0,'That one is loud. Odd multiples of λ/2.']]}}]},
+{n:'The old piano',btn:'Play both tones',sec:4,v:{q:446},sl:{q:['Frequency of the piano string',432,448,1,' Hz']},
+ story:'The tuning fork gives 440 Hz. The display is broken: you only see and hear how the sound of both gets loud and silent. Tune the string until the beats have gone.',
+ calc(S){S.b=Math.abs(S.q-440);S.T=3.8},keep:S=>({}),
+ draw(S,f){snd=[[440,0,3.6,.06],[S.q,0,3.6,.06]];const t=f*3.6,x0=70,x1=650,L=3.6,Y=t=>Math.abs(Math.cos(Math.PI*S.b*t)),X=x0+(x1-x0)*t/L;let g='';const n=Math.floor(f*320);let d='';for(let i=0;i<=n;i++){const u=i/320*L,s=i%2?1:-1;d+=(d?'L':'M')+n1(x0+(x1-x0)*i/320)+' '+n1(140-s*56*Y(u))}
+  const A=f>0&&f<1?Y(t):0;return hall()+rc(x0-16,64,x1-x0+32,152,'#fffdf5',`rx="8" stroke="${C.m}" stroke-width="2"`)+(d?ln(d,C.g,1.8):'')+ln(`M${x0} 140H${x1}`,C.m,1)+lab(x0,234,'0')+lab(x1-60,234,'3.6 s')+`<g transform="translate(150 296)">${rc(-90,-30,180,40,'#3a2a20',`rx="5" stroke="${C.i}" stroke-width="2.5"`)}${Array.from({length:10},(_,i)=>rc(-84+i*17,-12,15,20,'#fff')).join('')}</g>`+`<g transform="translate(560 300)">${ln('M-12 -50V-16Q-12 -4 0 -4Q12 -4 12 -16V-50M0 -4V10','#8f9bb5',7)}</g>`+ci(360,286,12+22*A,C.g,`opacity="${(.25+.6*A).toFixed(2)}"`)+mid(360,346,f>0&&f<1?(A>.75?'loud':A<.3?'silent':''):'')},
+ read:(S,f)=>[['fork','440 Hz'],['loud per second',f<1?'…':S.b+' times'],['string',f<1?'…':S.b?'440 ± '+S.b:'440 Hz']],key:'The picture shows how loud both sound together.',
+ guess:{q:'The string has 443 Hz, the fork 440 Hz. How often per second does it get loud?',o:['3 times','441.5 times','1.5 times'],c:0,r:'In one second the string swings 3 times more. So it is in step again 3 times.'},
+ go:'Tune until the beats have gone.',ok:S=>S.q===440,hit:'Perfectly calm. So piano tuners work, only with their ears.',miss:S=>`${S.b} beats per second. Too high or too low? Try one step and listen.`,
+ pic:S=>{const a=20,b=360;return lab(20,26,'both tones (drawn much slower)')+wv(x=>60-18*Math.sin((x-a)*.37),a,b,C.b,1.8,240)+wv(x=>60-18*Math.sin((x-a)*(.37+S.b*.0062)),a,b,'#a87400',1.8,240)+lab(20,112,'sum',C.g)+wv(x=>160-18*(Math.sin((x-a)*.37)+Math.sin((x-a)*(.37+S.b*.0062))),a,b,C.g,2.5,240)+lab(20,226,S.b+' Hz difference: '+S.b+' beats per second')},alt:'Beats',sync:'q',
+ steps:[{p:'Both start in step: loud. The quicker one runs ahead. Half a swing ahead: silent. A whole one: loud again.',q:'So the number of beats per second is …',o:['the sum of both frequencies','the difference','the mean'],c:1,r:'|f₁ − f₂|.'},
+ {p:'5 beats with 440 Hz: the string has 435 or 445.',q:'You tighten it a bit and hear 4 beats. It had …',o:['435 Hz','445 Hz'],c:0,r:'Tighter is higher. 436 is nearer to 440, so fewer beats. 445 would have got worse.'},
+ {p:'Always write down both possibilities, and then use the second hint.'}],
+ res:'beats per second = |f₁ − f₂|',
+ ck:[()=>{const F=pick([256,320,400,512]),b=pick([4,5,6]),w=pick([0,1]),up=pick([0,1]);const a=up?F+b:F-b;return{q:`An unknown string makes ${b} beats per second with a fork of ${F} Hz. You ${w?'tighten':'loosen'} the string a little and the beats get <b>${(w?1:-1)*(up?1:-1)>0?'faster':'slower'}</b>. Which frequency did it have first?`,a,u:'Hz',h:`${F-b} or ${F+b}. ${w?'Tighter: higher.':'Looser: lower.'}`,s:`${w?'Higher':'Lower'} moves ${a} Hz ${((w?1:-1)*(up?1:-1)>0)?'away from':'towards'} ${F}. That fits. So ${a} Hz.`,t:[[up?F-b:F+b,'That is the other possibility. Check what happens when the string is changed.']]}}]},
+{n:'The siren',btn:'Listen',sec:4.2,v:{q:14},sl:{q:['Speed of the fire engine',10,60,2,' m/s']},
+ story:'The fire engine brings the last violin. Its siren has 450 Hz. You stand in front of the hall and hear 500 Hz. How fast does it come? (v = 340 m/s)',
+ calc(S){S.f=450*340/(340-S.q);S.g=450*340/(340+S.q);S.T=4},keep:S=>({}),
+ draw(S,f){snd=[[S.f,0,1.9],[S.g,2,1.7]];const u=S.q/340,X=t=>40+560*t,x=X(f),y=238,V=560/u/7.5;let g='';for(let k=-14;k<=f*26;k++){const t0=k/26,R=V*(f-t0)*.9;if(R>2&&R<300)g+=`<circle cx="${n1(X(t0))}" cy="${y}" r="${n1(R)}" fill="none" stroke="${C.b}" stroke-width="2" opacity="${n1(Math.max(0,1-R/300)*10)/10}"/>`}
+  return rc(0,0,720,366,'#dff0fb')+ci(660,50,24,'#ffe08a')+rc(0,262,720,104,'#8f9bb5')+ln('M0 306H720','#fff',4,'stroke-dasharray="26 20"')+g+`<g transform="translate(${n1(x)} 262)">${rc(-52,-34,76,32,'#c0392b',`rx="4" stroke="${C.i}" stroke-width="2.5"`)}${rc(24,-30,26,28,'#c0392b',`rx="4" stroke="${C.i}" stroke-width="2.5"`)}${rc(32,-26,12,12,'#cfe6fa')}${ci(-32,0,9,C.i)}${ci(28,0,9,C.i)}${rc(2,-42,12,8,f*30%2<1?'#4aa3ff':'#fff')}${ln('M-50 -40H-4','#8f9bb5',5)}</g>`+`<g transform="translate(330 346)">${ci(0,-58,12,'#f3d3ae',`stroke="${C.i}" stroke-width="2"`)}${ln('M0 -46V-20M0 -38l-14 10M0 -38l14 10M0 -20l-8 20M0 -20l8 20',C.s,5)}</g>`+(f>0?lab(360,300,Math.round(x<330?S.f:S.g)+' Hz',C.g):'')},
+ read:(S,f)=>[['siren','450 Hz'],['while it comes',Math.round(S.f)+' Hz'],['when it has passed',Math.round(S.g)+' Hz']],key:'In front of the engine the waves are crowded, behind it they are stretched. Drawn much more strongly than it really is.',
+ guess:{q:'The siren comes nearer with a constant speed. What do you hear on the way?',o:['A tone that rises and rises','A constant tone that is too high'],c:1,r:'It gets louder, but the tone stays. Only when it passes, the tone drops.'},
+ go:'Find the speed at which you hear 500 Hz.',ok:S=>S.q===34,hit:'34 m/s, 122 km/h! The tone is enough to know it.',miss:S=>S.f<500?`You would hear only ${Math.round(S.f)} Hz. Faster!`:`You would hear ${Math.round(S.f)} Hz. Slower!`,
+ pic:S=>{const k=320/340;return lab(20,28,'in one second the sound runs 340 m')+rc(20,40,320,28,'#a9d3f2',`stroke="${C.b}" stroke-width="2"`)+lab(20,98,`the engine follows ${S.q} m`)+rc(20,110,S.q*k,28,'#f6b8a6',`stroke="${C.g}" stroke-width="2"`)+rc(20+S.q*k,110,320-S.q*k,28,'#cdeae6',`stroke="${C.s}" stroke-width="2"`)+lab(20,168,`450 waves are packed into ${340-S.q} m`,C.s)+lab(20,200,`λ = ${((340-S.q)/450).toFixed(3)} m instead of 0.756 m`)},alt:'Packed waves',sync:'q',
+ steps:[{p:'In one second 450 crests leave. The first has run 340 m, but the engine has followed by u.',q:'All 450 crests lie on a way of …',o:['340 m','(340 − u) m','(340 + u) m'],c:1,r:'So the waves are shorter: λ′ = (340 − u)/450.'},
+ {p:'You hear f′ = 340/λ′ = 450 · 340/(340 − u).'},
+ {p:'500 = 153 000/(340 − u).',q:'340 − u = ?',o:['306','374','310'],c:0,r:'So u = <b>34 m/s</b>.'},
+ {p:'If you run towards a resting siren: f′ = f (v + u)/v. That is not the same formula! Here the waves are as always, only you meet them more often.'}],
+ res:'f′ = f (v ± u<sub>observer</sub>) ÷ (v ± u<sub>source</sub>) &nbsp; nearer: higher',
+ ck:[()=>{const t=pick([0,1,2]),[f,u]=pick([[600,34],[680,20],[1020,17],[510,40],[340,30]]);const A=[f*340/(340+u),f*(340+u)/340,f*(340-u)/340][t];return{q:[`A horn of ${f} Hz drives <b>away</b> from you with ${u} m/s. Which frequency do you hear? (v = 340 m/s)`,`A horn of ${f} Hz stands still. You drive <b>towards</b> it with ${u} m/s. What do you hear? (v = 340 m/s)`,`A horn of ${f} Hz stands still. You drive <b>away</b> from it with ${u} m/s. What do you hear? (v = 340 m/s)`][t],a:A,u:'Hz',h:t?'You move: the change stands on top.':'The source moves: the change stands below. Away means lower.',s:t?`${f} × ${t===1?340+u:340-u}/340 = ${n1(A)} Hz.`:`${f} × 340/${340+u} = ${n1(A)} Hz.`,t:[[t===0?f*340/(340-u):t===1?f*(340-u)/340:f*(340+u)/340,'Nearer: higher. Away: lower.'],[t===0?f*(340-u)/340:t===1?f*340/(340-u):f*340/(340+u),t?'That is for a moving source.':'That is for a moving observer.']]}}]},
+{n:'The ghost in the organ',boss:1,btn:'Play the last chord',sec:4.4,v:{},
+ wait:'A ghost sits in the longest pipe and howls. Three right answers, and it must sing along.',won:'It has lost. Play!',freed:'What a chord! The ghost has a beautiful voice.',
+ make(S){const [L,c]=pick([[34,1],[17,1],[42.5,1],[34,0],[85,0],[17,0]]),f=(c?1:2)*8500/L,p=pick([2,4]),u=pick([34,17,68]);Object.assign(S,{L,c,f,b:f*p/200,u,h:f*340/(340+u)});return{
+  text:`<p>Its pipe is <b>${L} cm</b> long and <b>${c?'closed at one end':'open at both ends'}</b>. Sound runs with 340 m/s.</p><p>Listen well. Three hits to win.</p>`,
+  hits:[{q:'<b>Hit 1.</b> Which is the lowest tone of the pipe?',a:f,u:'Hz',h:c?'Closed: one quarter of λ.':'Open: two quarters of λ.',s:`${c?1:2} × 340 ÷ (4 × ${L/100}) = ${Math.round(f)} Hz.`,t:[[c?2*f:f/2,c?'That is for an open pipe.':'That is for a closed pipe.'],[c?4*f:2*f,'A whole wave is too much.']]},
+  {q:`<b>Hit 2.</b> Your violin string has exactly this tone. You tighten it by <b>${p} %</b>. How many beats per second do you hear with the pipe?`,a:f*p/200,u:'per s',h:'f ∝ √T: half of the per cent.',s:`${p/2} % of ${Math.round(f)} Hz = ${n1(f*p/200)} per second.`,t:[[f*p/100,'The root: half of the per cent.'],[p,'Per cent of what?']]},
+  {q:`<b>Hit 3.</b> The ghost flees with ${u} m/s and howls the tone of the pipe. Which frequency do you hear?`,a:f*340/(340+u),u:'Hz',h:'The source runs away: lower, and its speed stands below.',s:`${Math.round(f)} × 340/${340+u} = ${n1(f*340/(340+u))} Hz.`,t:[[f*340/(340-u),'It runs <b>away</b>.'],[f*(340-u)/340,'That is for a moving listener.']]}]}},
+ calc(S){S.T=4.4},
+ draw(S,f,{boss}){const d=boss.hp>0;snd=d?null:[[262,0,1.2,.05],[330,.4,1.2,.05],[392,.8,1.4,.05],[523,1.3,2.6,.05],[262,1.3,2.6,.05],[330,1.3,2.6,.05]];
+  const hs=[150,176,206,240,206,176,150],y0=300;let h=(d?rc(0,0,720,366,'#3d3654')+rc(0,306,720,60,'#2c2640'):hall())+hs.map((H,i)=>{const x=170+i*54;return rc(x,y0-H,42,H,d?'#a8a2b8':'#d9b25a',`rx="4" stroke="${C.i}" stroke-width="2.5"`)+`<path d="M${x+10} ${y0-26}h22l-6 -14h-10z" fill="${C.i}"/>`}).join('')+rc(150,296,410,14,'#8a5a2b',`stroke="${C.i}" stroke-width="2.5"`);
+  const q=Math.min(1,f*2),gx=d?353:353+190*q,gy=d?74:74+70*q+8*Math.sin(f*20),w=Math.sin(f*18)*4;
+  h+=`<g transform="translate(${n1(gx)} ${n1(gy)})"><path d="M-36 46V-4Q-34 -46 0 -46Q34 -46 36 -4V46q-9 12 -18 0q-9 12 -18 0q-9 12 -18 0q-9 12 -18 0z" fill="#eef1fb" stroke="${C.i}" stroke-width="2.5" opacity=".95"/>${ci(-12,-14,5,C.i)}${ci(12,-14,5,C.i)}${d?ln('M-22 -28l14 6M22 -28l-14 6',C.i,3)+`<ellipse cx="0" cy="8" rx="9" ry="13" fill="${C.i}"/>`:`<ellipse cx="0" cy="6" rx="${8+w}" ry="${7+Math.abs(w)}" fill="#7a2a2a"/>`+ci(-20,-2,5,'#f2b5b5')+ci(20,-2,5,'#f2b5b5')}</g>`;
+  if(!d&&f>0)h+=Array.from({length:7},(_,i)=>{const t=(f*3+i/7)%1;return txt(n1(191+i*54),n1(y0-hs[i]-10-60*t),i%2?'♪':'♫',`text-anchor="middle" style="fill:${[C.g,C.b,C.s][i%3]};font-size:28px;opacity:${n1((1-t)*10)/10}"`)}).join('');
+  return h+(d?hp(590,60,boss):'')},
+ read:(S,f,b)=>b.hp?[['lowest tone','?'],['beats','?'],['fleeing ghost','?']]:[['lowest tone',Math.round(S.f)+' Hz'],['beats',n1(S.b)+' per s'],['fleeing ghost',n1(S.h)+' Hz']],key:''}],
+idea:'The shape runs, the material stays. Waves add, to loud or to silence. And who comes nearer sounds higher.',
+teach:{q:'A friend says: "When two sounds make silence, their energy has vanished." Explain in two sentences what is true.',a:'The energy has not vanished, it is only somewhere else: where both waves are in step the amplitude is twice as large and the intensity four times that of one source, twice as much as both together would give. The silent places pay for the loud ones.'},
+reward:{t:'Reward: the siren of the universe',p:'Light has a Doppler effect, too. If a star runs away, all its colours are a bit redder. In 1929 Edwin Hubble compared many galaxies: nearly all run away from us, and the farther they are, the faster. So the whole universe grows. And with the same trick, a tiny "wa-wa" in the colour of a star, astronomers found the first planet around another star like our Sun, in 1995.'}});
+
+}
+</script></body></html>

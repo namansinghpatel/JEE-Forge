@@ -1,0 +1,121 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8">
+<title>Spin circus</title>
+<meta name="claude:search" content="An interactive rotational motion game for JEE students in a circus: balance a seesaw, build the right barrel for a race down a slope, lower a curtain with a heavy drum, spin a skater, bowl a ball from sliding to rolling, then a lion boss question with a rolling cylinder and a hanging block. Each stage has a guess, a simulator, steps and a question with new numbers. Hand-written notebook look.">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<link rel="stylesheet" href="quest.css"></head><body>
+<header class="w"><h1>Spin circus</h1><p>The show starts tonight. Five acts, one lion: seesaw, race, curtain, skater and bowling ball.</p><div id="xp"></div></header>
+<nav class="w" id="map" aria-label="Stages"></nav>
+<main class="w"><section id="sim" aria-label="Simulator"><svg id="riv" viewBox="0 0 720 366" role="img" aria-label="Moving picture of this stage"></svg>
+<div id="ctl"><div id="read"></div><div id="sl"></div><div><button class="go" id="run">Launch</button></div><div id="say" role="status"></div><div id="key"></div></div></section>
+<section id="les"></section></main>
+<div class="w foot"><button id="free">Revision mode: open all stages</button><a href="../index.html">All games and flash sheets</a></div>
+<script src="quest.js"></script>
+<script>
+{
+const C={b:'#1d5fb8',s:'#0c7d74',g:'#b3202a',i:'#1c2454',m:'#59608a'},
+ mid=(x,y,s,c=C.i)=>txt(x,y,s,`text-anchor="middle" style="fill:${c}"`),
+ lab=(x,y,s,c=C.i,a='start')=>txt(x,y,s,`text-anchor="${a}" style="fill:${c}"`),
+ rc=(x,y,w,h,c,o='')=>`<rect x="${x}" y="${y}" width="${Math.max(0,w)}" height="${Math.max(0,h)}" fill="${c}" ${o}/>`,
+ ci=(x,y,r,c,o='')=>`<circle cx="${x}" cy="${y}" r="${r}" fill="${c}" ${o}/>`,
+ ln=(d,c=C.i,w=2.5,o='')=>`<path d="${d}" fill="none" stroke="${c}" stroke-width="${w}" stroke-linecap="round" stroke-linejoin="round" ${o}/>`,
+ dash='stroke-dasharray="7 7"',hp=(x,y,b)=>[0,1,2].map(i=>rc(x+i*39,y,33,14,i<b.hp?'#d2452c':'#fff',`rx="7" stroke="#1c2454" stroke-width="2"`)).join('');
+const tent=(c='#fff3d6',d='#f2c9bd')=>rc(0,0,720,366,c)+Array.from({length:9},(_,i)=>`<path d="M360 -60L${i*90-45} 110h45z" fill="${d}"/>`).join('')+ln('M-10 110'+Array.from({length:9},(_,i)=>`q45 34 90 0`).join(''),'#b3202a',4)+rc(0,306,720,60,'#e6c793'),
+ clown=(x,y,c='#1d5fb8')=>`<g transform="translate(${x} ${y})"><path d="M-14 0l4 -34h20l4 34z" fill="${c}"/>${ci(0,-46,12,'#f3d3ae')}${ci(3,-45,4,'#d2452c')}<path d="M-10 -55l10 -20l10 20z" fill="#d9a520"/></g>`;
+Quest({key:'rotational-motion',rank:['Guest','Balancer','Barrel builder','Curtain master','Spin artist','Bowler','Circus director'],levels:[
+{n:'The seesaw',btn:'Let go',sec:2.6,v:{x:2},sl:{x:['Place of the 40 kg clown',1,4,.25,' m']},
+ story:'A 60 kg clown sits 2 m left of the middle. Put the 40 kg clown on the right so that the plank stays level.',
+ calc(S){S.T=2;S.t=40*S.x-120},keep:S=>({}),
+ draw(S,f,{stage}){const a=Math.max(-15,Math.min(15,S.t*.5*f*f*1.2)),cx=360,cy=226,k=74;
+  return tent()+`<path d="M330 306L360 ${cy+6}L390 306z" fill="#8a5a2b"/><g transform="rotate(${a} ${cx} ${cy})">${rc(40,cy-6,640,12,'#b5803f','stroke="#1c2454" stroke-width="2"')}${[-4,-3,-2,-1,1,2,3,4].map(m=>ln(`M${cx+m*k} ${cy-6}v12`)).join('')}${clown(cx-2*k,cy-6)}${clown(cx+S.x*k,cy-6,'#0c7d74')}${mid(cx-2*k,cy+28,'60 kg')}${mid(cx+S.x*k,cy+28,'40 kg')}</g>${stage?'':''}`+mid(360,344,'metres from the middle')},
+ read:S=>[['left','600 × 2 = 1200'],['right',`400 × ${S.x} = ${400*S.x}`],['plank',S.t===0?'level':S.t>0?'right side sinks':'left side sinks']],key:'torque = force × distance, in N m',
+ guess:{q:'The light clown must balance the heavy one. Where should he sit?',o:['At the same distance','Nearer to the middle','Farther from the middle'],c:2,r:'Less force needs more distance.'},
+ go:'Find the place where the plank stays level.',ok:S=>S.t===0,hit:'Level. 3 m, and you can calculate it in your head.',miss:S=>S.t>0?'The right side sinks. Too far out.':'The left side sinks. Farther out!',
+ pic:S=>{const a=600*2,b=400*S.x;return lab(20,40,'left: 600 N, 2 m')+rc(20,52,a/5,40,'#cfe6fa',`stroke="${C.b}" stroke-width="2"`)+lab(20,130,'right: 400 N, '+S.x+' m')+rc(20,142,b/5,40,'#cdeae6',`stroke="${C.s}" stroke-width="2"`)+lab(30,78,'1200 N m')+lab(30,168,b+' N m')},alt:'Two torques compared',sync:'x',
+ steps:[{p:'A force far from the turning point turns more. Force and distance count equally: τ = F · r.',q:'Which pair turns as strongly as 600 N at 2 m?',o:['400 N at 2 m','400 N at 3 m','600 N at 3 m'],c:1,r:'600 × 2 = 400 × 3 = 1200 N m.'},
+ {p:'The support pushes up with a force we do not know.',q:'Why does it not appear in our equation?',o:['It is very small','It acts at the turning point, distance zero','It acts sideways'],c:1,r:'That is the trick of the chapter: choose the point where the unknown force acts.'},
+ {p:'400 · x = 1200 gives x = <b>3 m</b>. Want the support force, too? Use the forces: 600 + 400 = 1000 N (without the plank).'},
+ {p:'If the force acts at an angle, only the part at a right angle counts: τ = r F sin θ.'}],
+ res:'balance: sum of forces = 0 and sum of torques = 0 &nbsp; τ = r F sin θ',
+ ck:[()=>{const [m,L,h,b]=pick([[10,5,4,3],[20,5,4,3],[16,5,3,4],[24,13,12,5],[20,10,8,6]]),N=m*10*b/2/h;return{q:`A ${m} kg ladder (${L} m) leans on a <b>smooth</b> wall. Its foot is ${b} m from the wall, its top ${h} m high. How strongly does the wall push? (g = 10 m/s²)`,a:N,u:'N',h:'Turning point: the foot. The weight acts in the middle of the ladder.',s:`N × ${h} = ${m*10} × ${b/2}, N = ${+N.toFixed(1)} N.`,t:[[2*N,'The weight acts in the middle: half of the distance.'],[m*10*h/2/b,'Mix-up: which distance belongs to which force?'],[m*10,'That is the push of the floor.']]}}]},
+{n:'The barrel race',btn:'Go',sec:3.6,v:{b:1},sl:{b:['Mass at the rim: I ÷ (M R²)',0,1,.1,'']},
+ story:'Your barrel rolls down a 30° slope, 15 m long. In the show it must arrive after exactly 3 s, with the drum roll.',
+ calc(S){S.a=5/(1+S.b);S.t=Math.sqrt(30/S.a);S.T=S.t},keep:S=>({}),
+ draw(S,f,{stage}){const a=rad(30),x0=70,y0=70,k=34,d=15*f*f,R=26,cx=x0+d*k*Math.cos(a)+R*Math.sin(a),cy=y0+d*k*Math.sin(a)-R*Math.cos(a),w=d*k/R,ri=R*(1-.85*S.b);
+  return tent()+`<path d="M${x0-30} ${y0-17}L${x0+15*k*Math.cos(a)} ${y0+15*k*Math.sin(a)}H0V60z" fill="#d9b98a" stroke="${C.i}" stroke-width="3"/>`+ln(`M${x0+15*k*Math.cos(a)} ${y0+15*k*Math.sin(a)}v-60`,C.g,4)+rc(x0+15*k*Math.cos(a),y0+15*k*Math.sin(a)-60,44,26,C.g)+`<g transform="translate(${cx} ${cy}) rotate(${w*57.3})">${ci(0,0,R,S.b<.05?'#f7e6c8':'#8a5a2b',`stroke="${C.i}" stroke-width="2.5"`)}${S.b>.05&&S.b<1.01?ci(0,0,Math.max(0,S.b>.5?R*(2*S.b-1)**.5:0),'#f7e6c8'):ci(0,0,7,'#8a5a2b')}${ln(`M${-R} 0H${R}M0 ${-R}V${R}`,'#fff',2)}</g>`+lab(300,60,S.b<=.05?'all mass in the middle':S.b>.95?'all mass at the rim: a ring':Math.abs(S.b-.5)<.05?'evenly filled: a solid cylinder':S.b<.5?'mass near the middle':'mass near the rim')},
+ read:(S,f)=>[['time',n1(S.t*f)+' s'],['acceleration',n1(S.a)+' m/s²'],['speed at the end',n1(Math.sqrt(30*S.a))+' m/s']],key:'',
+ guess:{q:'A small heavy cylinder and a big light one, both solid. Which one wins the race?',o:['The heavy one','The big one','Both arrive together'],c:2,r:'Mass and radius go away. Only the shape counts.'},
+ go:'Build the barrel that arrives after 3 s.',ok:S=>Math.abs(S.t-3)<.05,hit:'On time: the solid cylinder. Why does the ring need longer?',miss:S=>S.t>3?`${n1(S.t)} s: too late. Less mass at the rim.`:`${n1(S.t)} s: too early.`,
+ pic:S=>{const w=340,m=w/(1+S.b);return lab(20,40,'energy from the height')+rc(20,56,m,46,'#f6b8a6')+rc(20+m,56,w-m,46,'#a9d3f2')+`<rect x="20" y="56" width="${w}" height="46" fill="none" stroke="${C.i}" stroke-width="2"/>`+lab(28,86,'moving on',C.g)+(S.b>.15?lab(20+m+6,86,'turning',C.b):'')+lab(20,140,'turning ÷ moving = '+S.b)},alt:'How the energy is shared',sync:'b',
+ steps:[{p:'The height gives energy. A rolling body must share it: moving on <b>and</b> turning.',q:'Which body puts most into turning?',o:['One with its mass in the middle','One with its mass at the rim'],c:1,r:'Far pieces move fast when it turns. I = Σ m r².'},
+ {p:'Moving: ½Mv². Turning: ½Iω² with ω = v/R, so ½(I/R²)v². Together ½Mv²(1 + β), where β = I/(MR²).'},
+ {p:'Mgh = ½Mv²(1 + β).',q:'What happens to M and R?',o:['They go away','Heavy bodies are faster','Small bodies are faster'],c:0,r:'M stands on both sides, and R is hidden only in β, which is a pure number of the shape.'},
+ {p:'So a = g sin θ/(1 + β) = 5/(1 + β). For 15 m in 3 s: a = 30/9 = 3.33, so 1 + β = 1.5 and β = <b>0.5</b>: the solid cylinder.'}],
+ res:'a = g sin θ ÷ (1 + β) &nbsp; ring 1, cylinder ½, ball ⅖',
+ ck:[()=>{const [n,b,bt]=pick([['ring',1,'1'],['solid cylinder',.5,'½'],['solid ball',.4,'⅖']]),h=pick([.7,1,1.5,2.1,3]),v=Math.sqrt(20*h/(1+b));return{q:`A ${n} (β = ${bt}) rolls from rest down a slope, ${h} m high, without slipping. How fast is it at the bottom? (g = 10 m/s²)`,a:v,u:'m/s',h:'Energy: gh = ½v²(1 + β).',s:`v² = 20 × ${h} ÷ ${1+b} = ${n1(20*h/(1+b))}, v = ${v.toFixed(2)} m/s.`,t:[[Math.sqrt(20*h),'That is sliding without friction. Rolling shares the energy.'],[v*v,'That is v². Take the root.']]}}]},
+{n:'The curtain',btn:'Release',sec:3.2,v:{M:6},sl:{M:['Mass of the drum',0,30,1,' kg']},
+ story:'A 2 kg weight hangs on a rope wound round a solid drum. When it sinks 9 m, the curtain is open. That must take exactly 3 s.',
+ calc(S){S.a=20/(2+S.M/2);S.t=Math.sqrt(18/S.a);S.T=S.t;S.F=S.M/2*S.a},keep:S=>({}),
+ draw(S,f,{stage}){const cx=250,cy=70,R=24+S.M,d=9*f*f,k=17,y=110+d*k,w=d*k/R,o=Math.min(1,f*f);
+  return tent()+rc(430,120,130-120*o,186,'#b3202a')+rc(570+120*o,120,130-120*o,186,'#b3202a')+ln('M425 118H705','#8a5a2b',7)+ln('M180 40H320',C.i,6)+ln(`M${cx} 40V${cy}`,C.i,4)+`<g transform="translate(${cx} ${cy}) rotate(${w*57.3})">${ci(0,0,R,'#c9a06a',`stroke="${C.i}" stroke-width="3"`)}${ln(`M${-R} 0H${R}M0 ${-R}V${R}`,'#8a5a2b',2)}</g>`+ln(`M${cx+R} ${cy}V${y}`,C.s,3.5)+rc(cx+R-18,y,36,34,'#4b5573','rx="5"')+txt(cx+R,y+23,'2','text-anchor="middle" style="fill:#fff"')+ln(`M${cx+110} 114V${110+9*k}`,C.m,1.5,dash)+lab(cx+116,200,'9 m')+(stage?arrow(cx+R+30,y+16,cx+R+30,y+16-Math.max(0,S.F)*2,C.s)+arrow(cx+R+40,y+16,cx+R+40,y+56,C.b):'')},
+ read:(S,f)=>[['time',n1(S.t*f)+' s'],['acceleration',n1(S.a)+' m/s²'],['rope pulls',n1(S.F)+' N']],key:'<span class="s">green: pull of the rope</span> &nbsp; <span class="b">blue: weight, 20 N</span>',
+ guess:{q:'The weight speeds up downward. How strongly does the rope pull?',o:['With 20 N','With less than 20 N','Not at all'],c:1,r:'With 20 N it would not speed up. With nothing it would fall freely and the drum would not turn.'},
+ go:'Choose the drum so that the weight needs 3 s for 9 m.',ok:S=>S.M===16,hit:'On time. Why 16 kg?',miss:S=>S.t>3?`${n1(S.t)} s: too slow. A lighter drum.`:`${n1(S.t)} s: too quick. A heavier drum.`,
+ pic:S=>{const k=11;return lab(20,30,'what 20 N must speed up')+rc(20,46,2*k,46,'#4b5573')+rc(20+2*k,46,S.M/2*k,46,'#c9a06a',`stroke="${C.i}" stroke-width="1.5"`)+lab(20,116,'weight 2 kg + half of the drum '+n1(S.M/2)+' kg')+lab(20,160,`a = 20 ÷ ${n1(2+S.M/2)} = ${n1(S.a)} m/s²`,C.g)},alt:'Moving masses',sync:'M',
+ steps:[{p:'Two bodies, two laws. Weight: 20 − T = 2 a. Drum: the rope gives the torque T R = I α.',q:'The drum is solid: I = ½MR². What is the link between both?',o:['a = R α','a = α','T = mg'],c:0,r:'The rope does not slip: as much rope comes off as the weight sinks.'},
+ {p:'Put it in: T R = ½MR² · a/R. R goes away: <b>T = ½M a</b>.',q:'What does this say?',o:['The drum acts like half of its mass','The drum acts like its full mass','The drum does not matter'],c:0,r:'Its mass is spread out, most of it moves more slowly than the rim.'},
+ {p:'Add: 20 = (2 + ½M) a. And 9 m in 3 s needs a = 18/9 = 2 m/s².'},
+ {p:'2 + ½M = 10, so M = <b>16 kg</b>. Rope: T = 8 × 2 = 16 N. Test: 20 − 16 = 4 = 2 × 2.'}],
+ res:'F = ma &nbsp; τ = Iα &nbsp; a = Rα &nbsp; drum: extra mass I/R²',
+ ck:[()=>{const [m,M]=pick([[3,4],[2,4],[1,8],[4,12],[3,14],[2,16]]),a=m*10/(m+M/2);return{q:`A ${m} kg block hangs on a rope wound round a solid ${M} kg drum. Find the tension of the rope. (g = 10 m/s²)`,a:M/2*a,u:'N',h:'First a: the drum counts like half its mass. Then T = ½M a.',s:`a = ${m*10} ÷ (${m} + ${M/2}) = ${+a.toFixed(2)} m/s². T = ${M/2} × ${+a.toFixed(2)} = ${+(M/2*a).toFixed(1)} N.`,t:[[m*10,'Then the block would not speed up.'],[M*m*10/(m+M),'The drum counts only half.'],[m*a,'That is the sum of the forces on the block.']]}}]},
+{n:'The skater',btn:'Spin',sec:4,v:{I:6},sl:{I:['Moment of inertia after pulling in',1,6,.5,' kg m²']},
+ story:'The skater turns once per second with open arms (6 kg m²). For the finale she must turn three times per second.',
+ calc(S){S.w=6/S.I;S.T=4;S.K=36/S.I/6},keep:S=>({}),
+ draw(S,f,{stage}){const g=Math.max(0,Math.min(1,(f-.25)/.15)),I=6+(S.I-6)*g,L=30+80*Math.sqrt((I-1)/5),cx=250,cy=200;let t=f*4,ang=0;const t1=1,t2=1.6;if(t<t1)ang=t;else if(t<t2){const u=(t-t1)/(t2-t1);ang=t1+(t-t1)*(1+(S.w-1)*u/2)}else ang=t1+(t2-t1)*(1+S.w)/2+(t-t2)*S.w;
+  const A=ang*6.283,c=Math.cos(A),s=Math.sin(A);return tent('#e3eefb','#c6d8f0')+rc(0,306,720,60,'#eef6fd')+`<ellipse cx="${cx}" cy="${cy}" rx="150" ry="150" fill="#fff" stroke="#c6d8f0" stroke-width="3"/>`+ln(`M${cx-L*c} ${cy-L*s}L${cx+L*c} ${cy+L*s}`,'#f3d3ae',14)+ci(cx-L*c,cy-L*s,10,C.g)+ci(cx+L*c,cy+L*s,10,C.g)+ci(cx,cy,30,'#1d5fb8')+ci(cx,cy,17,'#8a5a2b')+ci(cx+10*s,cy-10*c,5,'#f3d3ae')+mid(cx,44,'seen from above')+[['I',I*34,C.s,n1(I)],['ω',(6/I)*34,C.b,n1(6/I)+' turns/s'],['L = I ω',204,C.g,'stays']].map(([n,w,q,v],i)=>lab(450,110+i*66,n,q)+rc(450,118+i*66,w,22,q)+lab(456+w,135+i*66,v,q)).join('')},
+ read:S=>[['turns per second',n1(S.w)],['angular momentum','stays'],['energy',n1(S.K*1)+' times as much']],key:'She pulls in her arms after the first turn.',
+ guess:{q:'She pulls in her arms and spins faster. What happens to her energy of turning?',o:['It stays the same','It gets larger','It gets smaller'],c:1,r:'Her arms do work against the outward drag. Angular momentum stays, energy does not!'},
+ go:'How small must she make herself to reach 3 turns per second?',ok:S=>S.I===2,hit:'3 turns per second. Nobody turned her from outside.',miss:S=>S.w<3?`Only ${n1(S.w)} turns per second. Closer!`:`${n1(S.w)} turns per second: she gets dizzy.`,
+ pic:S=>{const k=46;return lab(20,26,'before')+rc(20,36,1*k,6*26,'#cdeae6',`stroke="${C.s}" stroke-width="2"`)+lab(20,214,'1 × 6')+lab(150,26,'after')+rc(150,36,S.w*k*.8,S.I*26/.8,'#cdeae6',`stroke="${C.s}" stroke-width="2"`)+lab(150,214,`${n1(S.w)} × ${S.I}`)+lab(20,236,'same area: same L',C.g)},alt:'Angular momentum as an area',sync:'I',
+ steps:[{p:'Torque changes the angular momentum: τ = dL/dt, with L = Iω.',q:'Who gives a torque about her axis?',o:['Her arms','Nobody','The ice'],c:1,r:'Arms are inner forces, they come in pairs. The ice is smooth. So L stays.'},
+ {p:'I₁ω₁ = I₂ω₂: 6 × 1 = I₂ × 3, so I₂ = <b>2 kg m²</b>.'},
+ {p:'Energy: ½Iω² = L²/(2I).',q:'I is a third. What about the energy?',o:['a third','the same','three times'],c:2,r:'L stays and I stands below.'},
+ {p:'The opposite happens when something is <b>dropped</b> on a turning disc: L stays again, but energy is lost as heat.'}],
+ res:'no outer torque: I₁ω₁ = I₂ω₂ &nbsp; energy L²/(2I)',
+ ck:[()=>{const [a,w,b]=pick([[2,12,1],[3,8,1],[4,10,1],[2,9,4],[1,15,2],[6,7,1]]);return{q:`A disc with I = ${a} kg m² turns with ${w} rad/s. A second disc with ${b} kg m², at rest, falls on it (same axle). Find the common angular speed.`,a:a*w/(a+b),u:'rad/s',h:'No outer torque about the axle. What stays?',s:`${a} × ${w} = ${a+b} × ω, ω = ${+(a*w/(a+b)).toFixed(2)} rad/s. Energy is lost as heat.`,t:[[w*Math.sqrt(a/(a+b)),'You kept the energy. Discs that rub make heat.'],[a*w/b,'Both discs turn afterwards.']]}}]},
+{n:'The bowling ball',btn:'Throw',sec:3.6,v:{v:4},sl:{v:['Speed of the throw',2,12,.5,' m/s']},
+ story:'The ball leaves the hand without spin and slides (μ = 0.2). It must start to roll exactly at the blue line, 6 m away.',
+ calc(S){S.t1=S.v/7;S.x1=6/7*S.v*S.v/7;S.v1=S.v*5/7;S.T=Math.max(S.t1+.3,S.x1>10?S.t1:S.t1+(10.5-S.x1)/S.v1)},keep:S=>({x:S.x1}),
+ draw(S,f,{stage}){const t=S.T*f,sl=t<S.t1,x=sl?S.v*t-t*t:S.x1+S.v1*(t-S.t1),k=54,X=60+k*x,w=sl?2.5*t*t:2.5*S.t1**2+S.v1*(t-S.t1),y=270,R=24,v=sl?S.v-2*t:S.v1,rw=sl?5*t:S.v1;
+  let h=tent()+rc(0,294,720,14,'#c9a06a')+[0,2,4,6,8,10].map(m=>mid(60+k*m,332,m+(m?'':' m'))).join('')+ln(`M${60+k*6} 294V230`,C.b,5)+[0,1,2].map(i=>`<path d="M${640+i*18} 294q-7 -22 0 -30q-5 -12 3 -16q8 4 3 16q7 8 0 30z" fill="#fff" stroke="${C.g}" stroke-width="2"/>`).join('');
+  h+=rc(60,296,Math.min(x,S.x1)*k,8,'#e08a7a')+(f?ci(60+k*S.x1,300,t>=S.t1?6:0,C.g):'')+`<g transform="translate(${X} ${y}) rotate(${w*57.3})">${ci(0,0,R,C.b,`stroke="${C.i}" stroke-width="3"`)}${ci(0,-12,4,'#fff')}${ci(-7,-5,3.5,'#fff')}${ci(7,-5,3.5,'#fff')}</g>`;
+  return h+(stage?arrow(X,y-36,X+13*v,y-36,C.b)+arrow(X,y-52,X+13*rw,y-52,C.s)+(sl&&f?arrow(X,y+R,X-36,y+R,C.g):''):'')},
+ read:(S,f)=>{const t=S.T*f,sl=t<S.t1;return[['speed',n1(sl?S.v-2*t:S.v1)+' m/s'],['R ω',n1(sl?5*t:S.v1)+' m/s'],['ball',f===0?'waits':sl?'slides':'rolls']]},key:'<span class="b">blue: speed</span> &nbsp; <span class="s">green: R ω</span> &nbsp; <span class="g">red: friction</span>. It rolls when blue = green.',
+ guess:{q:'Friction slows the sliding ball down. What does it do to the spin?',o:['It slows the spin','It makes the ball spin','Nothing'],c:1,r:'Friction pulls backwards at the bottom. That turns the ball forward.'},
+ go:'Throw so that rolling begins at the blue line (6 m).',ok:S=>Math.abs(S.x1-6)<.3,hit:'From the line on it rolls, with 5 m/s. Exactly 5/7 of the throw.',miss:S=>S.x1<6?`It rolls already at ${n1(S.x1)} m.`:`It slides ${n1(S.x1)} m: too far.`,
+ pic:S=>{const k=150/Math.max(1.3,S.t1*1.35),g=(t,v)=>[46+k*2*t*.9,206-15*v];return ln('M46 14V206H392')+ln(`M${g(0,S.v)}L${g(S.t1,S.v1)}L${g(S.t1*1.35,S.v1)}`,C.b,4)+ln(`M${g(0,0)}L${g(S.t1,S.v1)}`,C.s,4)+ln(`M${g(S.t1,S.v1)}V206`,C.m,1.5,dash)+lab(54,24,'speed')+lab(392,228,'time',C.i,'end')+lab(g(0,S.v)[0]+30,g(0,S.v)[1]-4,'v',C.b)+lab(g(S.t1/2,0)[0]+16,214-7*S.v1,'R ω',C.s)+mid(g(S.t1,0)[0],228,'rolls from here')},alt:'Speed falls, spin grows, until both are equal',sync:'v',
+ steps:[{p:'Two things happen at once: friction brakes the ball (a = −μg = −2 m/s²) and turns it: fR = Iα.'},
+ {p:'For a ball I = ⅖MR², so Rα = 5/2 · μg = 5 m/s². The speed of the rim grows by 5 every second.',q:'When does it begin to roll?',o:['When v = Rω','When v = 0','At once'],c:0,r:'Then the contact point stands still and friction stops.'},
+ {p:'v₀ − 2t = 5t gives t = v₀/7. Speed then: v₀ − 2v₀/7 = <b>5/7 v₀</b>.',q:'Is there a way without time and μ?',o:['Yes, angular momentum about a point on the floor','No'],c:0,r:'Friction goes through this point, no torque. M v₀ R = M v R + ⅖M R² · v/R, so v = 5/7 v₀. One line!'},
+ {p:'Way: average speed 6/7 v₀ times v₀/7 = 6v₀²/49 = 6 m. So v₀ = <b>7 m/s</b>.'}],
+ res:'it rolls when v = Rω &nbsp; end speed v₀ ÷ (1 + β)',
+ ck:[()=>{const [n,b,bt]=pick([['solid ball',.4,'⅖'],['solid cylinder',.5,'½'],['ring',1,'1']]),q=pick([2,3,4,6]),v0=n==='solid ball'?q*3.5:n==='ring'?q*2:q*1.5;return{q:`A ${n} (β = ${bt}) is put on a rough floor with ${v0} m/s, without spin. With which speed does it roll in the end?`,a:v0/(1+b),u:'m/s',h:'Angular momentum about a point on the floor: v₀ = v(1 + β).',s:`v = ${v0} ÷ ${1+b} = ${+(v0/(1+b)).toFixed(2)} m/s. Without knowing μ.`,t:[[v0/Math.sqrt(1+b),'You kept the energy. Sliding makes heat.'],[v0,'Friction slows it until it rolls.'],[v0*b/(1+b),'That part is missing at the end.']]}}]},
+{n:'The lion',boss:1,btn:'Start the act',sec:3.6,v:{},
+ wait:'The lion waits on his barrel. Three right answers, and he jumps.',won:'The lion purrs. Start the act.',freed:'Applause! The barrel rolled exactly as you said.',
+ make(S){const [M,m,a,d]=pick([[2,1,2.5,.8],[4,4,4,2],[6,1,1,2],[2,2,4,.5],[4,2,2.5,1.8]]),v=Math.sqrt(2*a*d);Object.assign(S,{M,m,a,d,v});return{
+  text:`<p>A solid <b>${M} kg</b> barrel lies on the stage. A light rope leads from its <b>axle</b>, flat over a light pulley, to a <b>${m} kg</b> bag that hangs freely. The barrel rolls without slipping. (g = 10 m/s²)</p><p>Write force, torque and link first. Three hits to win.</p>`,
+  hits:[{q:'<b>Hit 1.</b> Which acceleration does the bag have?',a,u:'m/s²',h:'The turning of a solid barrel counts like an extra half of its mass (stages 2 and 3).',s:`${m*10} = (${m} + ${M} + ${M/2}) a, a = ${a} m/s².`,t:[[m*10/(m+M),'The barrel also turns. That needs force, too.'],[m*10/M,'The bag must be speeded up, too.'],[10*m/(m+M/2),'The barrel moves on <b>and</b> turns: 1½ M.']]},
+  {q:'<b>Hit 2.</b> How large is the friction on the barrel?',a:M*a/2,u:'N',h:'Friction is the only force that turns the barrel: fR = Iα.',s:`f R = ½ M R² α, so f = ½ × ${M} × ${a} = ${n1(M*a/2)} N, backwards.`,t:[[M*a,'That is the sum of the forces on the barrel.'],[1.5*M*a,'That is the tension of the rope.'],[M*10,'Friction is not the weight. It is only as large as needed.']]},
+  {q:`<b>Hit 3.</b> How fast is the barrel after ${d} m from rest?`,a:v,u:'m/s',h:'With a, or as a check with energy.',s:`v² = 2 × ${a} × ${d} = ${n1(v*v)}, v = ${n1(v)} m/s. Energy: bag ${n1(m*v*v/2)} J + barrel ${n1(.75*M*v*v)} J = ${m} × 10 × ${d} J.`,t:[[v*v,'That is v². Take the root.'],[Math.sqrt(20*d),'That is free fall. The bag must pull the barrel.']]}]}},
+ calc(S){S.T=3},
+ draw(S,f,{boss}){const d=boss.hp>0,q=f*f,x=150+220*q,y=248+60*q,R=48;
+  let h=tent(d?'#ecd9c0':'#fff3d6')+rc(0,258,530,48,'#b5803f',`stroke="${C.i}" stroke-width="3"`)+`<g transform="translate(${x} ${258-R}) rotate(${220*q/R*57.3})">${ci(0,0,R,'#c9772e',`stroke="${C.i}" stroke-width="3"`)}${ln(`M${-R} 0H${R}M0 ${-R}V${R}`,'#8a4a14',3)}${ci(0,0,6,C.i)}</g>`+ln(`M${x} ${258-R}H540M556 226V${y}`,C.s,4)+ci(540,226,16,'#dcedfb',`stroke="${C.i}" stroke-width="3"`)+ln('M528 262L540 226',C.i,5)+rc(536,y,40,38,'#4b5573','rx="8"')+txt(556,y+26,S.m,'text-anchor="middle" style="fill:#fff"');
+  if(d)h+=`<g transform="translate(${x} ${258-2*R})"><path d="M26 -14Q74 -30 66 -62" stroke="#d9a520" stroke-width="7" fill="none"/>${ci(66,-64,7,'#8a4a14')}<path d="M-34 0Q-40 -44 0 -46Q40 -44 34 0z" fill="#e3b04b" stroke="${C.i}" stroke-width="2.5"/>${Array.from({length:12},(_,i)=>ci(-6+34*Math.cos(i*.5236),-70+34*Math.sin(i*.5236),12,'#a8571a')).join('')}${ci(-6,-70,30,'#e3b04b',`stroke="${C.i}" stroke-width="2"`)}${ci(-17,-76,4,C.i)}${ci(5,-76,4,C.i)}<path d="M-13 -64h14l-7 8z" fill="${C.i}"/><path d="M-16 -50q10 8 20 0" fill="none" stroke="${C.i}" stroke-width="2.5"/></g>${hp(590,150,boss)}`;
+  else h+=`<g transform="translate(640 306)"><path d="M-34 0Q-40 -44 0 -46Q40 -44 34 0z" fill="#e3b04b" stroke="${C.i}" stroke-width="2.5"/>${Array.from({length:12},(_,i)=>ci(34*Math.cos(i*.5236),-70+34*Math.sin(i*.5236),12,'#a8571a')).join('')}${ci(0,-70,30,'#e3b04b')}${ci(-11,-76,4,C.i)}${ci(11,-76,4,C.i)}<path d="M-7 -64h14l-7 8zM-12 -52q12 12 24 0" fill="${C.i}"/></g>`;return h},
+ read:(S,f,b)=>b.hp?[['acceleration','?'],['friction','?'],['speed','?']]:[['acceleration',S.a+' m/s²'],['friction',n1(S.M*S.a/2)+' N'],['speed',n1(S.v*f)+' m/s']],key:''}],
+idea:'Every law has a turning partner. Choose the clever point. The link joins both.',
+teach:{q:'A friend says: "The heavier ball rolls down faster." Explain in two sentences why he is wrong, and what really counts.',a:'More weight pulls harder, but there is also more mass to speed up and to turn, so the mass goes away. What counts is how the mass is spread: the more of it sits at the rim, the more energy goes into turning and the slower the body is.'},
+reward:{t:'Reward: the fastest skaters in the universe',p:'When a big star dies, its core falls together from thousands of kilometres to a ball of about 10 km. Like the skater it keeps its angular momentum, so it spins up enormously. Some of these neutron stars turn several hundred times every second. We receive a radio flash with each turn and call them pulsars.'}});
+
+}
+</script></body></html>

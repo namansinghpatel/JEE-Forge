@@ -1,0 +1,124 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8">
+<title>The bridge workshop</title>
+<meta name="claude:search" content="An interactive game on the mechanical properties of solids for JEE students: choose the thickness of a wire, tune a bungee rope, balance a plank on a steel and a brass wire, leave the right gap between rails, sink a test ball in the deep sea, then a boss question on a troll who jumps on a steel rope. Each stage has a guess, a simulator, steps and a question with new numbers. Hand-written notebook look.">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<link rel="stylesheet" href="quest.css"></head><body>
+<header class="w"><h1>The bridge workshop</h1><p>A village needs a new bridge. Five jobs in the workshop, and under the bridge lives a troll.</p><div id="xp"></div></header>
+<nav class="w" id="map" aria-label="Stages"></nav>
+<main class="w"><section id="sim" aria-label="Simulator"><svg id="riv" viewBox="0 0 720 366" role="img" aria-label="Moving picture of this stage"></svg>
+<div id="ctl"><div id="read"></div><div id="sl"></div><div><button class="go" id="run">Launch</button></div><div id="say" role="status"></div><div id="key"></div></div></section>
+<section id="les"></section></main>
+<div class="w foot"><button id="free">Revision mode: open all stages</button><a href="../index.html">All games and flash sheets</a></div>
+<script src="quest.js"></script>
+<script>
+{
+const C={b:'#1d5fb8',s:'#0c7d74',g:'#b3202a',i:'#1c2454',m:'#59608a'},
+ mid=(x,y,s,c=C.i)=>txt(x,y,s,`text-anchor="middle" style="fill:${c}"`),
+ lab=(x,y,s,c=C.i,a='start')=>txt(x,y,s,`text-anchor="${a}" style="fill:${c}"`),
+ rc=(x,y,w,h,c,o='')=>`<rect x="${x}" y="${y}" width="${Math.max(0,w)}" height="${Math.max(0,h)}" fill="${c}" ${o}/>`,
+ ci=(x,y,r,c,o='')=>`<circle cx="${x}" cy="${y}" r="${r}" fill="${c}" ${o}/>`,
+ ln=(d,c=C.i,w=2.5,o='')=>`<path d="${d}" fill="none" stroke="${c}" stroke-width="${w}" stroke-linecap="round" stroke-linejoin="round" ${o}/>`,
+ dash='stroke-dasharray="7 7"',hp=(x,y,b)=>[0,1,2].map(i=>rc(x+i*39,y,33,14,i<b.hp?'#d2452c':'#fff',`rx="7" stroke="#1c2454" stroke-width="2"`)).join('');
+const day=(g=306,c='#dff0fb')=>rc(0,0,720,366,c)+ci(640,56,26,'#ffe08a')+[[80,60],[330,40],[500,90]].map(([x,y])=>`<g fill="#fff">${ci(x,y,18,'#fff')}${ci(x+20,y+4,22,'#fff')}${ci(x+44,y+6,15,'#fff')}</g>`).join('')+(g<366?rc(0,g,720,366-g,'#b9d59a'):''),
+ wht=(x,y,t,a='middle')=>txt(x,y,t,`text-anchor="${a}" style="fill:#fff"`),
+ zig=(x,y,Y,n=12,a=9,c=C.b,w=3.5)=>{let d=`M${x} ${y}`;const L=Y-y;for(let i=0;i<n;i++)d+=`L${x+(i%2?a:-a)} ${y+L*(.06+.88*(i+.5)/n)}`;return ln(d+`L${x} ${Y}`,c,w)},
+ man=(x,y,c=C.g)=>`<g transform="translate(${x} ${y})">${ci(0,-34,9,'#f3d3ae')}${ln('M0 -25V-6M0 -20l-12 9M0 -20l12 9M0 -6l-8 14M0 -6l8 14',c,4)}</g>`;
+Quest({key:'solids',rank:['Apprentice','Wire maker','Rope tuner','Plank balancer','Rail layer','Deep-sea tester','Master builder'],levels:[
+{n:'The bell wire',btn:'Hang the bell',sec:2.6,v:{A:1},sl:{A:['Area of the steel wire',.5,8,.5,' mm²']},
+ story:'A 50 kg bell hangs on a 4 m steel wire. It must sink exactly 2.5 mm: then it touches the switch below it. This steel breaks at 400 N per mm².',
+ calc(S){S.s=500/S.A;S.d=10/S.A;S.br=S.s>400;S.T=2.6},keep:S=>({}),
+ draw(S,f){const x=300,y0=180,m=S.br&&f>.45,d=m?0:S.d*9*Math.min(1,f*1.3)*(S.br?.6:1),fall=m?Math.min(70,(f-.45)**2*600):0,Y=y0+d+fall;
+  return day(306)+ln('M180 60V306M180 64H330M180 130L240 64','#8a5a2b',12)+(m?ln(`M${x} 64q10 30 -6 60`,C.b,1.5+S.A*.9)+ln(`M${x} ${Y-20}v20`,C.b,1.5+S.A*.9):ln(`M${x} 64V${Y}`,C.b,1.5+S.A*.9))+`<path d="M${x-10} ${Y}h20q4 30 20 48h-60q16 -18 20 -48z" fill="#d9a520" stroke="${C.i}" stroke-width="2.5"/>`+ln(`M${x-60} ${y0+48+2.5*9}H${x+60}`,C.s,2,dash)+rc(x-26,y0+48+2.5*9,52,10,'#8ff0c0',`stroke="${C.s}" stroke-width="2"`)+rc(x-8,y0+58+2.5*9,16,306-y0-80,'#8a7a66')+lab(420,150,'sinking drawn')+lab(420,174,'many times too large')},
+ read:(S,f)=>[['stress',Math.round(S.s)+' N/mm²'],['sinks',S.br?'breaks!':n1(S.d*Math.min(1,f*1.3))+' mm'],['needed','2.5 mm']],key:'',
+ guess:{q:'You take a wire twice as thick in <b>diameter</b>. How much less does it stretch?',o:['Half','A quarter','An eighth'],c:1,r:'Twice the diameter is four times the area: four times as many rows of atoms.'},
+ go:'Choose the wire so that the bell just touches the switch.',ok:S=>S.A===4,hit:'Ding! 4 mm². Why exactly four?',miss:S=>S.br?'Crack! Too thin: more than 400 N per mm².':S.d>2.5?'It sinks too far and presses the switch in.':'It does not reach the switch.',
+ pic:S=>{const k=Math.min(8,Math.max(1,Math.round(S.A)));return lab(20,26,'rows that share the load: '+S.A+' mm²')+Array.from({length:k},(_,i)=>ln(`M${40+i*26} 40V${150+S.d*4}`,C.b,6)).join('')+ln(`M24 ${150+S.d*4}H${56+(k-1)*26}`,C.i,6)+lab(250,90,n1(S.s)+' N')+lab(250,114,'on each mm²')+lab(20,222,'sinks '+n1(S.d)+' mm',C.g)},alt:'The load is shared',sync:'A',
+ steps:[{p:'A wire is a spring: F = k x with k = YA/L.',q:'Which wire is the stiffest?',o:['long and thick','short and thick','long and thin'],c:1,r:'A above, L below.'},
+ {p:'Strain: 2.5 mm of 4 m is 2.5/4000 = 6.25 · 10⁻⁴.'},
+ {p:'Stress = Y × strain = 2·10¹¹ × 6.25·10⁻⁴ = 1.25·10⁸ Pa = 125 N per mm².',q:'The bell pulls with 500 N. How many mm² are needed?',o:['2','4','8'],c:1,r:'500 ÷ 125 = 4.'},
+ {p:'And it holds: 125 is far below 400.'}],
+ res:'ΔL = F L ÷ (Y A) &nbsp; stress = F ÷ A',
+ ck:[()=>{const [m,L,A]=pick([[10,2,1],[20,3,2],[40,2,2],[30,4,3],[60,1,2],[25,4,2]]),x=m*10*L/2e5/A*1000;return{q:`A ${m} kg load hangs on a steel wire, ${L} m long and ${A} mm² thick (Y = 2·10¹¹ Pa). By how many millimetres does it stretch?`,a:x,u:'mm',h:'Y A = 2·10⁵ N for each mm².',s:`${m*10} × ${L} ÷ (2·10⁵ × ${A}) = ${+(x/1000).toFixed(5)} m = ${+x.toFixed(2)} mm.`,t:[[x/10,'Weight is m g: times 10.'],[x*A*A,'A stands below, not above.'],[x/L/L,'A longer wire stretches more.'],[x/2,'No ½ here: this is not the energy.']]}}]},
+{n:'The bungee jump',btn:'Jump',sec:4.4,v:{k:140},sl:{k:['Stiffness of the rope',100,400,10,' N/m']},
+ story:'The tester (60 kg) jumps from the old bridge with a rope, 10 m long when slack. He must just reach his hat: it hangs 20 m below the bridge.',
+ calc(S){S.x=(600+Math.sqrt(36e4+12000*S.k))/S.k;S.D=10+S.x;const o=[0];let y=0,v=0,t=0;while(t<12){for(let i=0;i<10;i++){const a=10-(y>10?S.k*(y-10)/60:0);v+=a*.003;y+=v*.003;t+=.003}o.push(y);if(v<0)break}S.p=o;S.T=4},keep:S=>({}),
+ draw(S,f){const k=12,y0=44,g=Math.min(1,f*1.25),i=Math.min(S.p.length-1,Math.round(g*(S.p.length-1))),y=S.p[i],Y=y0+y*k,x=300;
+  return rc(0,0,720,366,'#dff0fb')+rc(0,330,720,36,'#7db7e0')+rc(0,30,720,14,'#8a5a2b')+[0,5,10,15,20].map(m=>ln(`M150 ${y0+m*k}h10`,C.m,2)+lab(112,y0+m*k+(m?6:16),m+' m',C.m)).join('')+ln(`M${x} ${y0+20*k}h70`,C.s,2,dash)+`<path d="M${x+54} ${y0+20*k}h44q-4 -6 -12 -6v-16h-20v16q-8 0 -12 6z" fill="${C.g}"/>`+(y>10?zig(x,y0,Y-8,16,8):ln(`M${x} ${y0}q${26*(1-y/10)} ${y*k/2+50*(1-y/10)} 0 ${Math.max(0,y*k-4)}`,C.b,3.5))+(Y>334?ci(x,336,20,'#fff')+lab(x+100,320,'splash!',C.b):man(x,Y+18))+(f>.1?arrow(x+150,150,x+150,206,C.b)+lab(x+160,182,'600 N')+(y>10.1?arrow(x+230,206,x+230,206-Math.min(150,S.k*(y-10)/600*28),C.g)+lab(x+240,182,Math.round(S.k*(y-10))+' N',C.g):''):'')},
+ read:(S,f)=>[['lowest point',f<1?'…':n1(S.D)+' m'],['rope stretched',f<1?'…':n1(S.x)+' m'],['greatest pull',f<1?'…':Math.round(S.k*S.x)+' N']],key:'<span class="b">blue: weight</span> &nbsp; <span class="g">red: pull of the rope</span>',
+ guess:{q:'At the lowest point he stands still for a moment. How strongly does the rope pull there?',o:['As strongly as his weight','Much more strongly','Not at all'],c:1,r:'At rest for a moment, but not in balance: he is thrown up again.'},
+ go:'Choose the rope so that he just reaches the hat.',ok:S=>S.k===240,hit:'Hat on! 240 N/m. Why does balance give a wrong answer?',miss:S=>S.D>20?`${n1(S.D)} m: too deep. A stiffer rope.`:`Only ${n1(S.D)} m. A softer rope.`,
+ pic:S=>{const k=Math.min(13,320/S.D),x0=30;return lab(20,26,'energy lost by falling')+rc(x0,40,S.D*k,46,'#cfe6fa',`stroke="${C.b}" stroke-width="2"`)+lab(x0+8,70,'600 N × '+n1(S.D)+' m')+lab(20,118,'energy in the rope: ½ k x²')+`<path d="M${x0+10*k} 210H${x0+S.D*k}V${210-Math.min(86,S.k*S.x/600*18)}z" fill="#f6b8a6" stroke="${C.g}" stroke-width="2"/>`+ln(`M${x0} 210H${x0+10*k}`,C.m,2)+lab(x0,234,'slack',C.m)+lab(x0+10*k+6,234,'stretch',C.g)},alt:'Energy of the fall and energy in the rope',sync:'k',
+ steps:[{p:'Top: at rest. Lowest point: at rest. So all the height energy is in the rope.',q:'How far has he fallen at the hat?',o:['10 m','20 m','30 m'],c:1,r:'10 m with a slack rope and 10 m while it stretches. His weight works all the way.'},
+ {p:'600 × 20 = 12 000 J.'},
+ {p:'In the rope: ½ k × 10² = 50 k.',q:'Why ½?',o:['The pull grows from 0, its mean is half','Half becomes heat'],c:0,r:'The area under the line is a triangle.'},
+ {p:'50 k = 12 000, k = <b>240 N/m</b>. Pull at the bottom: 240 × 10 = 2400 N, four times his weight.'},
+ {p:'With h = 0 (rope just straight) you get x = 2 mg/k: twice the calm stretch. That is the rule for a sudden load.'}],
+ res:'m g (h + x) = ½ k x² &nbsp; let go suddenly: twice the force',
+ ck:[()=>{const [m,k]=pick([[5,1e4],[10,2e4],[20,1e5],[4,8e3],[30,1e5]]),x=2*m*10/k*1000;return{q:`A ${m} kg load is tied to a straight, slack wire with k = ${k.toLocaleString('en').replace(/,/g,' ')} N/m and is let go <b>suddenly</b>. How many millimetres does it sink at most?`,a:x,u:'mm',h:'Energy: m g x = ½ k x².',s:`x = 2 m g ÷ k = ${+(x/1000).toFixed(5)} m = ${+x.toFixed(2)} mm.`,t:[[x/2,'That is the calm place. It runs on through it.'],[x/10,'Weight is m g.'],[x*2,'½ k x² = m g x gives 2 m g ÷ k.']]}}]},
+{n:'The level plank',btn:'Step on',sec:2.6,v:{x:1.5},sl:{x:['Distance of the worker from the steel wire',0,3,.1,' m']},
+ story:'A light 3 m plank hangs on two wires of equal length and thickness: steel on the left, brass on the right. Steel has twice the Young\'s modulus. The worker needs a level plank.',
+ calc(S){S.Fb=600*S.x/3;S.Fs=600-S.Fb;S.ds=S.Fs/2;S.db=S.Fb;S.T=2.4},keep:S=>({}),
+ draw(S,f,{stage}){const a=180,b=540,y=200,q=Math.min(1,f*1.3),l=S.ds*.12*q,r=S.db*.12*q,X=a+120*S.x,Y=y+l+(r-l)*S.x/3;
+  return day(330)+rc(120,24,480,16,'#8a5a2b')+ln(`M${a} 40V${y+l}`,C.b,5)+ln(`M${b} 40V${y+r}`,'#d9a520',5)+ln(`M${a-34} ${y+l-(r-l)*34/360}L${b+34} ${y+r+(r-l)*34/360}`,'#8a5a2b',12)+(f>0?man(X,Y-14,C.g):man(X,Y-40,C.g))+ln(`M${a-34} ${y+24+20}H${b+34}`,C.m,1.2,dash)+mid(a,66,'')+lab(a+12,100,'steel',C.b)+lab(b+12,100,'brass','#a87400')+(stage&&f?arrow(a-22,y+l-10,a-22,y+l-10-S.Fs*.16-4,C.b)+arrow(b+22,y+r-10,b+22,y+r-10-S.Fb*.16-4,'#a87400'):'')},
+ read:S=>[['steel carries',Math.round(S.Fs)+' N'],['brass carries',Math.round(S.Fb)+' N'],['plank',Math.abs(S.ds-S.db)<1?'level':S.ds>S.db?'steel side lower':'brass side lower']],key:'The stretch is drawn far too large.',
+ guess:{q:'Worker in the middle: both wires carry the same. Which one stretches more?',o:['Steel','Brass','Both the same'],c:1,r:'Brass has half the modulus: twice the stretch.'},
+ go:'Where must he stand so that the plank is level?',ok:S=>S.x===1,hit:'Level. 1 m from the steel wire, not in the middle.',miss:S=>S.x>1?'The brass side sinks. Nearer to the steel.':'Now the steel side is lower.',
+ pic:S=>lab(20,26,'force')+rc(20,36,S.Fs*.5,24,'#cfe6fa',`stroke="${C.b}" stroke-width="2"`)+rc(20,64,S.Fb*.5,24,'#f6e0a0','stroke="#a87400" stroke-width="2"')+lab(20,120,'stretch')+rc(20,130,S.ds*.5,24,'#cfe6fa',`stroke="${C.b}" stroke-width="2"`)+rc(20,158,S.db*.5,24,'#f6e0a0','stroke="#a87400" stroke-width="2"')+lab(20,214,Math.abs(S.ds-S.db)<1?'equal stretch: level':'not equal yet',C.g),alt:'Forces and stretches of both wires',sync:'x',
+ steps:[{p:'Level means: both wires stretch by the <b>same</b> amount.',q:'Which wire then carries more?',o:['Steel, twice as much','Brass, twice as much','Both the same'],c:0,r:'F = Y A ΔL/L, and only Y is different.'},
+ {p:'So steel 400 N, brass 200 N. Together 600 N.'},
+ {p:'Torque about the worker: 400 · x = 200 · (3 − x).',q:'x = ?',o:['1 m','1.5 m','2 m'],c:0,r:'400x = 600 − 200x, x = 1 m. Nearer to the strong wire.'},
+ {p:'Another question is "same <b>stress</b>": then F ∝ A, here 300 N each, and he stands in the middle. Read carefully!'}],
+ res:'side by side: same ΔL, forces add &nbsp; F ∝ Y A',
+ ck:[()=>{const [n,F]=pick([[2,400],[2,600],[3,500],[4,600],[3,700]]);return{q:`A load of ${F} N hangs level on three parallel wires of the same size: one of steel in the middle, two of a softer metal outside. Steel has ${n} times the Young's modulus. How much does the <b>steel</b> wire carry?`,a:F*n/(n+2),u:'N',h:`Same stretch: steel carries ${n} times as much as <b>one</b> of the others.`,s:`${n} parts + 1 + 1 = ${n+2} parts. ${F} ÷ ${n+2} × ${n} = ${+(F*n/(n+2)).toFixed(1)} N.`,t:[[F/3,'Equal shares only for equal wires.'],[F*n/(n+1),'There are two softer wires.'],[F/(n+2),'That is the share of one softer wire.']]}}]},
+{n:'The hot rails',btn:'Summer day',sec:3.4,v:{g:1},sl:{g:['Gap between two rails',0,8,.2,' mm']},
+ story:'You lay 10 m steel rails at 20 °C. In summer they reach 60 °C. The gap must just close then: no pressing, no bump. (α = 1.2 · 10⁻⁵ per K)',
+ calc(S){S.e=4.8;S.p=Math.max(0,S.e-S.g);S.s=S.p/1e4*2e5;S.T=3.2},keep:S=>({}),
+ draw(S,f,{stage}){const k=14,cx=360,T=20+40*f,e=4.8*f,g=Math.max(0,S.g-e),pr=Math.max(0,e-S.g),y=232,b=pr*13,R=s=>{const x0=s<0?0:cx+g*k/2,x1=s<0?cx-g*k/2:720;return s<0?`<path d="M0 ${y}Q${cx*.6} ${y} ${x1} ${y-b}v16Q${cx*.6} ${y+16} 0 ${y+16}z" fill="#8f9bb5" stroke="${C.i}" stroke-width="2"/>`:`<path d="M720 ${y}Q${720-cx*.6} ${y} ${x0} ${y-b}v16Q${720-cx*.6} ${y+16} 720 ${y+16}z" fill="#8f9bb5" stroke="${C.i}" stroke-width="2"/>`};
+  return day(262,f>.3?'#fdeecb':'#dff0fb')+ci(640,56,26+22*f,f>.5?'#ff9d3c':'#ffe08a')+Array.from({length:12},(_,i)=>rc(14+i*62,250,34,14,'#8a5a2b')).join('')+R(-1)+R(1)+`<g transform="translate(70 60)">${rc(0,0,14,120,'#fff',`rx="7" stroke="${C.i}" stroke-width="2"`)}${rc(3,112-T*1.5,8,T*1.5,C.g)}${ci(7,122,13,C.g)}</g>`+lab(100,110,Math.round(T)+' °C')+mid(cx,310,'gap now '+n1(g)+' mm')+(stage&&pr>.05?arrow(cx-90,200-b,cx-90+16+pr*12,200-b,C.g)+arrow(cx+90,200-b,cx+74-pr*12,200-b,C.g):'')},
+ read:(S,f)=>{const pr=Math.max(0,4.8*f-S.g);return[['rail grows by',n1(4.8*f)+' mm'],['does not fit',n1(pr)+' mm'],['stress',n1(pr/1e4*2e5)+' N/mm²']]},key:'Each gap takes up the growth of one rail (half from each side). Drawn far too large.',
+ guess:{q:'Without gaps: do 20 m rails press more strongly than 10 m rails?',o:['Yes, twice','No, equally','Half as strongly'],c:1,r:'More must be pushed back, but on a longer, softer rail. The stress is Y α ΔT.'},
+ go:'Lay the rails with the right gap.',ok:S=>Math.abs(S.g-4.8)<.05,hit:'Closed at 60 °C, without pressing. 4.8 mm.',miss:S=>S.g<4.8?`The rails press with ${Math.round(S.s)} N/mm² and bend!`:`A gap of ${n1(S.g-4.8)} mm is left: bump, bump, bump.`,
+ pic:S=>{const k=30;return lab(20,30,'wants to grow by 4.8 mm')+rc(20,42,4.8*k,34,'#f6b8a6',`stroke="${C.g}" stroke-width="2"`)+lab(20,112,'room: '+S.g+' mm')+rc(20,124,S.g*k,34,'#cdeae6',`stroke="${C.s}" stroke-width="2"`)+lab(20,196,'does not fit: '+n1(S.p)+' mm',C.g)+lab(20,222,'stress = Y × '+n1(S.p)+' mm ÷ 10 m')},alt:'Growth and room',sync:'g',
+ steps:[{p:'First let the rail grow <b>freely</b>: ΔL = α L ΔT.'},
+ {p:'1.2·10⁻⁵ × 10 m × 40 = 4.8·10⁻³ m = <b>4.8 mm</b>.',q:'Which ΔT did we use?',o:['60','40','20'],c:1,r:'Only the change counts: from 20 to 60.'},
+ {p:'If there is no room, the wall pushes it back to its old length: strain = α ΔT.',q:'The stress without a gap is …',o:['Y α ΔT = 96 N/mm²','Y α L ΔT','zero'],c:0,r:'2·10¹¹ × 1.2·10⁻⁵ × 40 = 9.6·10⁷ Pa. The length has gone.'},
+ {p:'With a small gap only the part that does not fit counts.'}],
+ res:'free: ΔL = α L ΔT, no stress &nbsp; held: stress = Y α ΔT',
+ ck:[()=>{const A=pick([1,2,5]),T=pick([10,20,25,50]);return{q:`A steel rod with ${A} cm² stands tightly between two walls and is heated by ${T} K. With how many <b>kN</b> does it press? (Y = 2·10¹¹ Pa, α = 1.2·10⁻⁵ per K)`,a:2.4*T*A/10,u:'kN',h:'F = Y A α ΔT. 1 cm² = 10⁻⁴ m².',s:`2·10¹¹ × ${A}·10⁻⁴ × 1.2·10⁻⁵ × ${T} = ${Math.round(240*T*A)} N = ${+(2.4*T*A/10).toFixed(2)} kN.`,t:[[240*T*A,'That is in newton. Asked are kN.'],[2.4*T*A/1000,'1 cm² = 10⁻⁴ m², not 10⁻⁶.']]}}]},
+{n:'The deep-sea ball',btn:'Let it sink',sec:4,v:{h:600},sl:{h:['Depth',200,4000,200,' m']},
+ story:'The bridge feet will stand in the sea. To test a new plastic, a ball (K = 2 · 10⁹ Pa) sinks into the sea. A lamp lights when its <b>radius</b> has become 0.5 % smaller. How deep?',
+ calc(S){S.p=S.h*1e4;S.v=S.p/2e9*100;S.r=S.v/3;S.T=4},keep:S=>({h:S.h}),
+ draw(S,f){const d=S.h*f,y=60+d*.068,R=30*(1-d*1e4/2e9/3*12),on=Math.abs(d-3000)<60;
+  return rc(0,0,720,366,'#8fd0f0')+[0,1,2,3,4].map(i=>rc(0,60+i*62,720,70,['#6fb6e2','#4f97cc','#3475ad','#1f5488','#123a66'][i])).join('')+rc(0,0,720,40,'#eaf6fd')+[0,1000,2000,3000,4000].map(m=>ln(`M60 ${60+m*.068}h12`,'#fff',2)+wht(80,66+m*.068,m+' m','start')).join('')+ln(`M300 40V${y-R}`,'#fff',1.5)+rc(262,26,76,14,'#8a5a2b')+[0,1,2,3,4,5,6,7].map(i=>{const a=i*Math.PI/4,l=6+d*.007;return ln(`M${300+(R+8+l)*Math.cos(a)} ${y+(R+8+l)*Math.sin(a)}L${300+(R+6)*Math.cos(a)} ${y+(R+6)*Math.sin(a)}`,'#fff',3)}).join('')+ci(300,y,30,'none','stroke="#fff" stroke-width="1" stroke-dasharray="3 4"')+ci(300,y,R,'#e08a7a',`stroke="${C.i}" stroke-width="2.5"`)+ci(300,y,7,on?'#fff36b':'#7a4a42')+wht(420,90,'shrinking is drawn','start')+wht(420,114,'12 times too large','start')},
+ read:(S,f)=>[['pressure',n1(S.p*f/1e6)+' MPa'],['volume','−'+(S.v*f).toFixed(2)+' %'],['radius','−'+(S.r*f).toFixed(2)+' %']],key:'The pressure of the water presses from all sides (ρ = 1000 kg/m³, g = 10 m/s²).',
+ guess:{q:'The radius becomes 0.5 % smaller. And the volume?',o:['0.5 %','1.5 %','0.125 %'],c:1,r:'V ∝ r³: three times the per cent.'},
+ go:'Find the depth at which the lamp lights.',ok:S=>S.h===3000,hit:'Light! 3000 m. The ball holds, and we know K is right.',miss:S=>S.h<3000?`Radius only ${S.r.toFixed(2)} % smaller. Deeper!`:`${S.r.toFixed(2)} %: too deep.`,
+ pic:S=>{const s=130*(1-S.r/100*8);return rc(40,40,130,130,'none',`stroke="${C.m}" stroke-width="1.5" stroke-dasharray="5 5"`)+rc(105-s/2,105-s/2,s,s,'#f6b8a6',`stroke="${C.g}" stroke-width="2"`)+lab(200,80,'3 directions,')+lab(200,104,'each '+S.r.toFixed(2)+' %')+lab(200,140,'volume '+S.v.toFixed(2)+' %',C.g)+lab(40,210,'pressure '+n1(S.p/1e6)+' MPa',C.b)},alt:'Three directions make the volume',sync:'h',
+ steps:[{p:'Water presses from all sides: ΔV/V = −p/K.',q:'Which change of volume belongs to 0.5 % of the radius?',o:['0.5 %','1.5 %'],c:1,r:'Length, width and height: 0.5 % each.'},
+ {p:'p = K × 1.5 % = 2·10⁹ × 0.015 = 3·10⁷ Pa.'},
+ {p:'Under water the pressure grows with ρ g h = 10⁴ Pa per metre.',q:'So h is …',o:['300 m','3000 m'],c:1,r:'3·10⁷ ÷ 10⁴.'},
+ {p:'For steel (K about 80 times larger) the same depth gives only 0.02 % of volume. Solids are hard to press.'}],
+ res:'ΔV/V = −p ÷ K &nbsp; = 3 ΔR/R &nbsp; density: +p ÷ K',
+ ck:[()=>{const s=pick([.1,.2,.05]),n=pick([.3,.25,.4,.5]);return{q:`A wire is pulled ${s} % longer. Poisson's ratio is ${n}. By how many per cent does its <b>volume</b> grow?`,a:s*(1-2*n),u:'%',h:'Longer, but thinner in two directions: ε(1 − 2ν).',s:`${s} × (1 − ${2*n}) = ${+(s*(1-2*n)).toFixed(4)} %.`,t:[[s*3,'It is pulled in one direction only.'],[s*(1-n),'It gets thinner in <b>two</b> directions.'],[s,'And it gets thinner.']]}}]},
+{n:'The troll',boss:1,btn:'Finish the bridge',sec:3.6,v:{},
+ wait:'The troll hangs on your best rope and laughs. Three right answers, and he goes.',won:'He lets go of himself. Watch the rope!',freed:'Snap and splash! The rope held the calm troll, but not the jump.',
+ make(S){const [m,L,A]=pick([[200,10,10],[100,8,4],[300,4,6],[400,6,8],[150,12,6],[240,5,4]]),k=2e11*A*1e-6/L,x=m*10/k*1000,U=.5*m*10*x/1000;Object.assign(S,{m,L,A,x,U,F:2*m*10});return{
+  text:`<p>A <b>${m} kg</b> troll hangs quietly on a steel rope: <b>${L} m</b> long, <b>${A} mm²</b>, Y = 2 · 10¹¹ Pa (g = 10 m/s²).</p><p>Know your rope, then you know how to get rid of him.</p>`,
+  hits:[{q:'<b>Hit 1.</b> By how many millimetres is the rope stretched?',a:x,u:'mm',h:'Y A = 2·10⁵ N per mm².',s:`${m*10} × ${L} ÷ (2·10⁵ × ${A}) = ${+(x/1000).toFixed(4)} m = ${n1(x)} mm.`,t:[[x/10,'Weight is m g.'],[x/2,'Not half: the force is the same everywhere.'],[x/L/L,'Longer ropes stretch more.']]},
+  {q:'<b>Hit 2.</b> How many joules are stored in the rope?',a:U,u:'J',h:'½ F ΔL, with ΔL in metres.',s:`½ × ${m*10} × ${+(x/1000).toFixed(4)} = ${+U.toFixed(2)} J.`,t:[[2*U,'The force grows from 0: take the mean, ½.'],[U*1000,'Millimetres into metres.']]},
+  {q:'<b>Hit 3.</b> He climbs up until the rope is just slack and then lets himself drop <b>suddenly</b>. How strongly is the rope pulled at most?',a:2*m*10,u:'N',h:'At the lowest point all height energy is in the rope: m g x = ½ k x².',s:`k x = 2 m g = ${2*m*10} N. Twice his weight, and it snaps.`,t:[[m*10,'That is the calm pull. He runs on through this place.'],[2*m,'Weight is m g.']]}]}},
+ calc(S){S.T=3.4},
+ draw(S,f,{boss}){const d=boss.hp>0,x=360,sn=!d&&f>.42,hang=d?0:Math.min(f/.42,1)*16,Y=196+(d?0:sn?16+(f-.42)**2*1100:hang);
+  let h=rc(0,0,720,366,d?'#cdd6e8':'#dff0fb')+rc(0,318,720,48,'#5f9ccb')+rc(0,28,720,16,'#8a5a2b')+Array.from({length:18},(_,i)=>ln(`M${20+i*40} 28V8`,'#8a5a2b',4)).join('')+ln('M0 8H720','#8a5a2b',5)+`<path d="M0 44h70v274h-90zM650 44h70v274h-90z" fill="#9aa08a"/>`;
+  h+=sn?ln(`M${x} 44q14 40 -8 70`,C.b,5):ln(`M${x} 44V${Y-52}`,C.b,5);
+  if(Y<345)h+=`<g transform="translate(${x} ${Y})">${ln('M-14 -28L0 -58L14 -28','#5e8a3c',11)}<path d="M-44 60Q-58 -30 0 -32Q58 -30 44 60z" fill="#7fae52" stroke="${C.i}" stroke-width="3"/>${ci(-15,-6,9,'#fff',`stroke="${C.i}" stroke-width="2"`)}${ci(15,-6,9,'#fff',`stroke="${C.i}" stroke-width="2"`)}${ci(-13,-5,4,C.i)}${ci(13,-5,4,C.i)}<path d="M-8 6q8 14 16 0z" fill="#5e8a3c"/>${d?`<path d="M-24 24q24 18 48 0l-6 10h-36z" fill="#3a1f1a"/><path d="M-16 29v9l5 -6zM16 29v9l-5 -6z" fill="#fff"/>`:ci(0,32,9,'#3a1f1a')}${ln('M-26 58v20M26 58v20','#5e8a3c',12)}<path d="M-28 -22q-22 -26 -8 -32q2 14 22 22z" fill="#5e8a3c"/></g>`;
+  if(sn&&Y>=300)h+=ci(x-40,312,14,'#fff')+ci(x+40,308,18,'#fff')+ci(x,300,16,'#fff')+ci(x+74,318,9,'#fff');
+  return h+(d?hp(560,90,boss):'')},
+ read:(S,f,b)=>b.hp?[['stretch','?'],['energy','?'],['greatest pull','?']]:[['stretch',n1(S.x)+' mm'],['energy',+S.U.toFixed(2)+' J'],['greatest pull',S.F+' N']],key:''}],
+idea:'A solid is a net of springs. Ask what is the same: the force or the stretch. And a jerk doubles the force.',
+teach:{q:'A friend says: "Rubber is more elastic than steel, you can pull it much longer." Explain in two sentences what physicists mean.',a:'Elastic means: how strongly a body resists and how exactly it comes back. Steel needs about a thousand times or more the stress for the same strain and returns exactly, so steel is the more elastic one.'},
+reward:{t:'Reward: why mountains on Mars are higher',p:'The rock at the foot of a mountain must carry everything above it: ρ g h. On the Earth it gives way at about 10 km. Mars pulls with only 3.7 m/s², so the same rock can carry more than twice the height. Olympus Mons, a volcano on Mars, is about 22 km high. And in bodies with more than a few hundred kilometres radius rock flows so well that they become round. Smaller ones stay potatoes.'}});
+
+}
+</script></body></html>

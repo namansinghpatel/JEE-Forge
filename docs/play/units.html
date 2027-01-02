@@ -1,0 +1,124 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8">
+<title>The measuring detective</title>
+<meta name="claude:search" content="An interactive game on units and measurements for JEE students as a detective story: set a vernier with a zero error, find the power law of an explosion from its pictures, decide how many swings to count, find how exactly a radius must be measured, and change units, then a sphinx boss question on density with its error. Each stage has a guess, a simulator, steps and a question with new numbers. Hand-written notebook look.">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<link rel="stylesheet" href="quest.css"></head><body>
+<header class="w"><h1>The measuring detective</h1><p>In the night someone broke into the laboratory. You have five clues, and each of them must be measured honestly.</p><div id="xp"></div></header>
+<nav class="w" id="map" aria-label="Stages"></nav>
+<main class="w"><section id="sim" aria-label="Simulator"><svg id="riv" viewBox="0 0 720 366" role="img" aria-label="Moving picture of this stage"></svg>
+<div id="ctl"><div id="read"></div><div id="sl"></div><div><button class="go" id="run">Launch</button></div><div id="say" role="status"></div><div id="key"></div></div></section>
+<section id="les"></section></main>
+<div class="w foot"><button id="free">Revision mode: open all stages</button><a href="../index.html">All games and flash sheets</a></div>
+<script src="quest.js"></script>
+<script>
+{
+const C={b:'#1d5fb8',s:'#0c7d74',g:'#b3202a',i:'#1c2454',m:'#59608a'},
+ mid=(x,y,s,c=C.i)=>txt(x,y,s,`text-anchor="middle" style="fill:${c}"`),
+ lab=(x,y,s,c=C.i,a='start')=>txt(x,y,s,`text-anchor="${a}" style="fill:${c}"`),
+ rc=(x,y,w,h,c,o='')=>`<rect x="${x}" y="${y}" width="${Math.max(0,w)}" height="${Math.max(0,h)}" fill="${c}" ${o}/>`,
+ ci=(x,y,r,c,o='')=>`<circle cx="${x}" cy="${y}" r="${r}" fill="${c}" ${o}/>`,
+ ln=(d,c=C.i,w=2.5,o='')=>`<path d="${d}" fill="none" stroke="${c}" stroke-width="${w}" stroke-linecap="round" stroke-linejoin="round" ${o}/>`,
+ dash='stroke-dasharray="7 7"',hp=(x,y,b)=>[0,1,2].map(i=>rc(x+i*39,y,33,14,i<b.hp?'#d2452c':'#fff',`rx="7" stroke="#1c2454" stroke-width="2"`)).join('');
+const room=(c='#e6e2d6')=>rc(0,0,720,366,c)+rc(0,300,720,66,'#a88a62')+ln('M0 300H720',C.i,2.5)+rc(560,30,120,90,'#33406e',`stroke="${C.i}" stroke-width="5"`)+ln('M620 30V120M560 75H680',C.i,4)+ci(650,52,10,'#ffe9a8'),
+ fx=(x,n)=>x.toFixed(n);
+Quest({key:'units',rank:['Visitor','Ruler reader','Law finder','Swing counter','Error hunter','Unit changer','Chief detective'],levels:[
+{n:'The key',btn:'Try the key',sec:2.8,v:{q:22.5},sl:{q:['Reading of the vernier',22.5,25,.1,' mm']},
+ story:'The lock needs a key that is exactly 23.7 mm wide. You file it with your old vernier. But look: with closed jaws it already shows +0.3 mm. At which reading do you stop?',
+ calc(S){S.w=S.q-.3;S.T=2.6},keep:S=>({}),
+ draw(S,f){const k=25,x0=70,z=x0+(S.q-20)*k,y=96;let g=rc(x0-30,y-46,590,46,'#f2ead2',`stroke="${C.i}" stroke-width="2.5"`);for(let i=0;i<=22;i++)g+=ln(`M${x0+i*k} ${y}v${i%5?-14:-24}`,C.i,2)+(i%5?'':mid(x0+i*k,y-28,20+i));
+  const n=Math.round((S.q%1)*10)%10;g+=rc(z-14,y,9*k+28,40,'#cfe6fa',`stroke="${C.b}" stroke-width="2.5"`);for(let i=0;i<=10;i++)g+=ln(`M${n1(z+i*.9*k)} ${y}v${i%5?13:22}`,i===n?C.g:C.b,i===n?4:2);g+=txt(z,y+36,'0',`text-anchor="middle" style="fill:${C.b}"`)+txt(z+4.5*k,y+36,'5',`text-anchor="middle" style="fill:${C.b}"`);
+  const d=S.w-23.7,ok=Math.abs(d)<.01,q=Math.min(1,f*1.6),kx=-10+q*(d>.01?118:150),ky=226;
+  return room()+rc(40,22,652,132,'#fffdf5',`rx="8" stroke="${C.m}" stroke-width="1.5"`)+g+rc(400,180,110,104,'#8f9bb5',`rx="8" stroke="${C.i}" stroke-width="3"`)+rc(400,226-12,70,24,'#33406e')+`<g transform="translate(${n1(230+kx)} ${ky})">${ci(-80,0,24,'#d9a520',`stroke="${C.i}" stroke-width="2.5"`)}${ci(-80,0,10,'#e6e2d6')}${rc(-58,-11-d*3,150,22+d*6,'#d9a520',`stroke="${C.i}" stroke-width="2.5"`)}</g>`+(f>.9?lab(530,240,ok?'click!':d>0?'too wide':'loose',ok?C.s:C.g):'')},
+ read:(S,f)=>[['reading',fx(S.q,1)+' mm'],['closed jaws show','+0.3 mm'],['true width',f<1?'?':fx(S.w,1)+' mm']],key:'The red line of the vernier is the one that meets a line above.',
+ guess:{q:'The vernier shows 0.3 mm although there is nothing in it. So its readings are …',o:['always too large','always too small','sometimes right'],c:0,r:'It always adds 0.3. Taking the mean of a hundred readings does not help either.'},
+ go:'Stop at the right reading and try the key.',ok:S=>Math.abs(S.q-24)<.01,hit:'Click! Reading 24.0, true width 23.7.',miss:S=>S.q<24?`The key is only ${fx(S.w,1)} mm wide.`:`The key is ${fx(S.w,1)} mm wide.`,
+ pic:S=>{const k=40,z=40+(S.q%1)*k,n=Math.round((S.q%1)*10)%10;let g=ln('M20 90H375',C.i,2.5);for(let i=0;i<=8;i++)g+=ln(`M${40+i*k} 90v-22`,C.i,2)+mid(40+i*k,60,Math.floor(S.q+.001)+i);for(let i=0;i<=9;i++)g+=ln(`M${n1(z+i*.9*k)} 90v${i?18:28}`,i===n?C.g:C.b,i===n?4.5:2.5)+(z+i*.9*k<370?txt(n1(z+i*.9*k),134,i,`text-anchor="middle" style="fill:${i===n?C.g:C.b}"`):'');return g+lab(20,170,`zero stands after ${Math.floor(S.q+.001)}, line ${n} meets:`)+lab(20,196,`reading ${fx(S.q,1)} mm`,C.g)+lab(20,222,`true ${fx(S.q,1)} − 0.3 = ${fx(S.w,1)} mm`,C.s)},alt:'Reading a vernier',sync:'q',
+ steps:[{p:'Steps above: 1 mm. Steps below: 0.9 mm. Each lower line comes 0.1 mm nearer to a line above.',q:'The zero stands after 23, the 7th line meets. Reading?',o:['23.7','30.0','23.07'],c:0,r:'Seven times 0.1 mm had to be made up.'},
+ {p:'True = reading − zero error.',q:'The zero error is +0.3. For a true 23.7 the reading must be …',o:['23.4','24.0'],c:1,r:'It shows 0.3 too much.'},
+ {p:'If closed jaws show <b>−0.3</b> (the zero stands left of the zero), you subtract −0.3, so you add.'},
+ {p:'Screw gauge: the same. Least count = pitch ÷ number of lines, for example 0.5 mm ÷ 50 = 0.01 mm.'}],
+ res:'true = reading − zero error (with its sign)',
+ ck:[()=>{const M=pick([14,23,31,8]),n=pick([2,4,6,8]),z=pick([.2,-.2,.3,-.4]);return{q:`A usual vernier (0.1 mm): the zero stands after <b>${M} mm</b>, line <b>${n}</b> meets. With closed jaws it shows <b>${z>0?'+':'−'}${Math.abs(z)} mm</b>. True length?`,a:M+n/10-z,u:'mm',h:'Reading minus zero error.',s:`${fx(M+n/10,1)} − (${z>0?'+':'−'}${Math.abs(z)}) = ${fx(M+n/10-z,1)} mm.`,t:[[M+n/10+z,'Subtract the zero error, with its sign.'],[M+n/10,'And the zero error?'],[M+n,'Each line counts 0.1 mm.']]}}]},
+{n:'The explosion',btn:'Play the film',sec:3.4,v:{q:1},sl:{q:['Power p in R = C · tᵖ',.1,1.1,.1,'']},
+ story:'The safe was blown open. A camera took pictures (white dots). The radius can only depend on the energy E, the density ρ of the air and the time t. Which power of t fits?',
+ calc(S){S.T=3.2},keep:S=>({}),
+ draw(S,f){const x0=390,y0=280,X=t=>x0+280*t,Y=r=>y0-200*r,R=120*f**.4;let d='';for(let i=0;i<=40;i++){const t=i/40;d+=(d?'L':'M')+n1(X(t))+' '+n1(Y(t**S.q))}
+  return rc(0,0,720,366,'#1f2747')+rc(0,300,720,66,'#4a4038')+(f>0?`<path d="M${n1(180-R)} 300A${n1(R)} ${n1(R)} 0 0 1 ${n1(180+R)} 300z" fill="#f08a3c" stroke="#ffe08a" stroke-width="4"/><path d="M${n1(180-R*.6)} 300A${n1(R*.6)} ${n1(R*.6)} 0 0 1 ${n1(180+R*.6)} 300z" fill="#ffe08a"/>`:rc(160,272,40,28,'#8f9bb5',`stroke="#fff" stroke-width="2"`))+ln(`M180 318H${n1(180+R)}`,'#fff',3)+txt(190,342,'R','style="fill:#fff"')
+   +ln(`M${x0} ${y0}H690M${x0} ${y0}V50`,'#b9c6ee',2.5)+txt(x0+8,58,'radius','style="fill:#b9c6ee"')+txt(640,y0+24,'time','style="fill:#b9c6ee"')+ln(d,'#ffcf5c',3)+[.05,.12,.22,.35,.5,.66,.82,1].filter(t=>t<=f+.001).map(t=>ci(n1(X(t)),n1(Y(t**.4)),6,'#fff')).join('')},
+ read:S=>[['your law','R ∝ t^'+S.q],['after 32 times the time',n1(32**S.q)+' × R'],['in the film','4 × R']],key:'White: measured. Yellow: your law.',
+ guess:{q:'How can you find a law without knowing any formula?',o:['It is impossible','Both sides must have the same dimensions'],c:1,r:'Only one combination of E, ρ and t gives metres. So nature has no choice.'},
+ go:'Find the power that fits all the dots.',ok:S=>Math.abs(S.q-.4)<.01,hit:'It fits: 2/5. Now get it without any film!',miss:S=>S.q>.4?'Your curve starts too slowly. A smaller power.':'Your curve jumps up too quickly. A larger power.',
+ pic:S=>lab(20,28,'R = C · Eᵃ · ρᵇ · tᶜ')+lab(20,66,'M:  a + b = 0',C.g)+lab(20,96,'L:  2a − 3b = 1',C.b)+lab(20,126,'T:  −2a + c = 0',C.s)+lab(20,166,'so a = 1/5, b = −1/5, c = 2/5')+rc(20,182,Math.min(340,S.q*300),20,'#ffe58a',`stroke="${C.i}" stroke-width="1.5"`)+ln(`M140 176v34`,C.g,3)+lab(20,232,'your power '+S.q+', needed 0.4'),alt:'Comparing the powers of M, L and T',sync:'q',
+ steps:[{p:'Dimensions: E = M L² T⁻², ρ = M L⁻³, t = T. We want L.'},
+ {p:'Only E and ρ contain mass.',q:'So they must stand as …',o:['E · ρ','E ÷ ρ','E + ρ'],c:1,r:'Then M goes away.'},
+ {p:'E/ρ = L⁵ T⁻².',q:'What must be added to get rid of T?',o:['t','t²','1/t²'],c:1,r:'E t²/ρ = L⁵.'},
+ {p:'Fifth root: R = C (E t²/ρ)<sup>1/5</sup>, so R ∝ t<sup>0.4</sup>. From such photos the physicist G. I. Taylor found out the secret energy of the first atomic bomb.'}],
+ res:'product of powers: compare M, L and T on both sides',
+ ck:[()=>{const t=pick([0,1,2,3]);const [q,a,h,s]=[['The frequency of a string depends on its length L, its tension F and its mass per length μ: f = C · L<sup>a</sup> F<sup>b</sup> μ<sup>c</sup>. Find <b>a</b>.',-1,'√(F/μ) is a speed.','Speed ÷ length = 1/time, so a = −1.'],['The speed of long waves in shallow water depends on g and the depth h: v = C · g<sup>a</sup> h<sup>b</sup>. Find <b>b</b>.',.5,'g h is a (speed)².','v = C √(g h), b = 0.5.'],['A drop trembles with the period T = C · ρ<sup>a</sup> r<sup>b</sup> S<sup>c</sup> (S: surface tension, M T⁻²). Find <b>b</b>.',1.5,'ρ r³ is a mass. Mass ÷ S is a time².','T = C √(ρ r³/S), b = 1.5.'],['The force of the air on a car depends on the density ρ, the area A and the speed v: F = C · ρ<sup>a</sup> A<sup>b</sup> v<sup>c</sup>. Find <b>c</b>.',2,'T is only in v. Force has T⁻².','F = C ρ A v², c = 2.']][t];return{q,a,u:'',h,s,t:[[t===0?1:t===1?1:t===2?3:1,'Check the dimensions once more.'],[t===1?-.5:t===0?-.5:t===2?.5:-2,'Check the dimensions once more.']]}}]},
+{n:'The pendulum clock',btn:'Count and stop',sec:4,v:{q:3},sl:{q:['Number of swings that you count',1,50,1,'']},
+ story:'The clock on the wall tells when it happened, if you know its period to 0.01 s. Your hand may press the stop watch 0.2 s wrong. What is the smallest number of swings?',
+ calc(S){S.e=.2/S.q;S.t=1.4*S.q;S.T=3.8},keep:S=>({}),
+ draw(S,f){const a=.35*Math.cos(f*2*Math.PI*Math.min(S.q,12)),x0=200,y0=40,L=190,x=x0+L*Math.sin(a),y=y0+L*Math.cos(a),n=Math.round(S.q*f),w=S.e*1000;
+  return room()+ln(`M${x0-50} ${y0}H${x0+50}`,C.i,7)+ln(`M${x0} ${y0}L${n1(x)} ${n1(y)}`,C.i,3)+ci(n1(x),n1(y),17,'#d9a520',`stroke="${C.i}" stroke-width="2.5"`)+mid(x0,284,'swing '+n+' of '+S.q)+ci(430,130,58,'#fff',`stroke="${C.i}" stroke-width="5"`)+rc(422,58,16,14,C.i)+(b=>ln(`M430 130L${430+44*Math.sin(b)} ${130-44*Math.cos(b)}`,C.g,4))(f*S.t/60*2*Math.PI)+mid(430,212,n1(S.t*f)+' s')+rc(330,236,340,36,'#fffdf5',`rx="6" stroke="${C.m}" stroke-width="1.5"`)+rc(500-Math.min(165,w*.8),244,2*Math.min(165,w*.8),20,S.e<=.01?'#8ff0c0':'#f6b8a6')+ln('M500 236v36',C.i,2)+ln('M492 232v44M508 232v44',C.s,2)+mid(500,292,'range of your T (green lines: ±0.01 s)')},
+ read:S=>[['error of the watch','0.2 s'],['error of one period',S.e<.0095?fx(S.e,4)+' s':fx(S.e,3)+' s'],['allowed','0.01 s']],key:'',
+ guess:{q:'You time 10 swings instead of one, with the same watch. What happens to the error of T?',o:['It stays','It gets 10 times smaller','It gets 10 times larger'],c:1,r:'The 0.2 s happen only once, at start and stop. Ten swings share them.'},
+ go:'Find the smallest number of swings for 0.01 s.',ok:S=>S.q===20,hit:'20 swings. The thief came at 2:14.',miss:S=>S.q<20?`${fx(S.e,3)} s: not exact enough.`:`${fx(S.e,4)} s: exact enough, but you count longer than needed.`,
+ pic:S=>{const n=Math.min(S.q,30);return lab(20,28,'0.2 s are shared by '+S.q+' swings')+rc(20,42,320,36,'#f6b8a6',`stroke="${C.g}" stroke-width="2"`)+Array.from({length:n-1},(_,i)=>ln(`M${20+320*(i+1)/n} 42v36`,C.g,1.2)).join('')+lab(20,116,'each gets '+fx(.2/S.q,S.q>20?4:3)+' s',C.g)+lab(20,160,'then g = 4π² L ÷ T²')+lab(20,186,`T is ${fx(S.e/1.4*100,1)} % wrong, so T² is ${fx(S.e/1.4*200,1)} %`,C.b)},alt:'The error is shared',sync:'q',
+ steps:[{p:'You measure t = n T. The error Δt = 0.2 s does not grow with n.',q:'So ΔT = ?',o:['0.2 · n','0.2 ÷ n','0.2'],c:1,r:'T = t/n, and n is exact because you count.'},
+ {p:'0.2/n = 0.01 gives n = 20.'},
+ {p:'In per cent: ΔT/T = Δt/t. The error of the <b>total</b> time counts.',q:'In g = 4π²L/T², T counts …',o:['once','twice'],c:1,r:'T². So the time is usually the weak point.'},
+ {p:'In experiment questions: "Which student gets g best?" The one with the longest pendulum and the longest total time.'}],
+ res:'ΔT = Δt ÷ n &nbsp; Δg/g = ΔL/L + 2 Δt/t',
+ ck:[()=>{const [L,dL,t,dt]=pick([[100,1,40,.2],[50,.5,50,.5],[20,.1,90,1],[100,.5,100,1],[80,.4,40,.4]]),a=dL/L*100+2*dt/t*100;return{q:`A pendulum: L = (${L} ± ${dL}) cm. 20 swings last (${t} ± ${dt}) s. By how many per cent may g be wrong?`,a,u:'%',h:'L once, time twice. The number 20 is exact.',s:`${+(dL/L*100).toFixed(2)} + 2 × ${+(dt/t*100).toFixed(2)} = ${+a.toFixed(2)} %.`,t:[[dL/L*100+dt/t*100,'T stands with a square.'],[2*dt/t*100-dL/L*100,'Errors never subtract.'],[dL/L*100+2*dt/t*100/20,'The 20 is already in it: the part of the total time counts.']]}}]},
+{n:'The fake pearl',btn:'Weigh and decide',sec:3,v:{q:5},sl:{q:['Error of the radius',.5,8,.5,' %']},
+ story:'A real pearl has 2.7 g/cm³, a fake one of glass 2.5. To tell them apart you must know the volume to 6 %. How exactly must you measure the radius, at least? (The mass is exact.)',
+ calc(S){S.v=3*S.q;S.T=2.8},keep:S=>({}),
+ draw(S,f){const q=Math.min(1,f*1.5),r=46,d=r*S.q/100*3*q,x=170,y=170,X=v=>360+ (v-2)*260,a=2.7*(1-S.v/100*q),b=2.7*(1+S.v/100*q);
+  return room()+ci(x,y,r+d,'#f6b8a6')+ci(x,y,r,'#fdfaf0',`stroke="${C.i}" stroke-width="2"`)+(d<r?ci(x,y,Math.max(4,r-d),'none',`stroke="${C.b}" stroke-width="1.5" stroke-dasharray="4 4"`):'')+ci(x-16,y-18,9,'#fff')+mid(x,y+r+d+26,'radius ± '+S.q+' %')+rc(340,150,350,112,'#fffdf5',`rx="8" stroke="${C.m}" stroke-width="1.5"`)+ln(`M${X(2)} 220H${X(3.2)}`,C.i,2)+[2,2.5,3].map(v=>ln(`M${X(v)} 214v12`,C.i,2)+mid(X(v),246,n1(v))).join('')+rc(Math.max(345,X(a)),184,Math.min(685,X(b))-Math.max(345,X(a)),20,S.v<=6.01?'#8ff0c0':'#f6b8a6')+ln(`M${X(2.7)} 176v44`,C.s,3.5)+ln(`M${X(2.5)} 176v44`,C.g,3.5)+mid(X(2.74),170,'pearl',C.s)+mid(X(2.44),170,'glass',C.g)+(f>.9?lab(360,290,S.v<=6.01?'real pearl!':'could be both',S.v<=6.01?C.s:C.g):'')},
+ read:S=>[['radius','± '+S.q+' %'],['volume','± '+n1(S.v)+' %'],['allowed','± 6 %']],key:'The bar shows all densities that are possible with your measurement.',
+ guess:{q:'The radius is 1 % too large. By how much is the volume too large?',o:['1 %','about 3 %','about 0.3 %'],c:1,r:'Three directions, each 1 % longer.'},
+ go:'Find the largest error of the radius that is still good enough.',ok:S=>S.q===2,hit:'2 % are enough. It is a real pearl, so nobody exchanged it.',miss:S=>S.q>2?`The volume is then ± ${n1(S.v)} %. Too much.`:`Good enough (± ${n1(S.v)} %), but you worked harder than needed.`,
+ pic:S=>{const s=130,d=s*S.q/100*2;return rc(40,30,s+d,s+d,'#f6b8a6',`stroke="${C.g}" stroke-width="1.5"`)+rc(40,30,s,s,'#dcedfb',`stroke="${C.b}" stroke-width="2.5"`)+lab(210,60,'two sides: two strips')+lab(210,86,'area ± '+2*S.q+' %',C.b)+lab(210,126,'three sides: three plates')+lab(210,152,'volume ± '+n1(3*S.q)+' %',C.g)+lab(40,212,'the power becomes a factor',C.s)},alt:'Strips at the sides',sync:'q',
+ steps:[{p:'V = 4/3 π r³. Constants bring no error.',q:'ΔV/V = ?',o:['Δr/r','3 Δr/r','(Δr/r)³'],c:1,r:'r · r · r: three equal parts add.'},
+ {p:'3 × ? = 6 %, so <b>2 %</b>.'},
+ {p:'If the mass were uncertain, too: Δρ/ρ = Δm/m + 3 Δr/r.',q:'With Δm/m = 1 % and Δr/r = 2 % you get …',o:['5 %','7 %','3 %'],c:1,r:'1 + 6. Parts always add, also for a division.'},
+ {p:'So look at the powers first. The quantity with the cube deserves all your care.'}],
+ res:'Z = A<sup>p</sup> B<sup>q</sup> ÷ C<sup>r</sup>: ΔZ/Z = p ΔA/A + q ΔB/B + r ΔC/C',
+ ck:[()=>{const [a,b,c,d]=[pick([1,2]),pick([1,.5]),pick([1,2,3]),pick([1,2])],e=3*a+2*b+c+d/2;return{q:`P = a³ b² ÷ (c √d). The errors are ${a} % in a, ${b} % in b, ${c} % in c and ${d} % in d. How many per cent may P be wrong?`,a:e,u:'%',h:'Power × part, and all with plus. √d has the power ½.',s:`3×${a} + 2×${b} + ${c} + ½×${d} = ${e} %.`,t:[[3*a+2*b-c-d/2,'Errors never subtract.'],[3*a+2*b+c+d,'The root counts half.'],[3*a+2*b+c+2*d,'The root counts half, not twice.'],[a+b+c+d,'Times the powers.']]}}]},
+{n:'The strange letter',btn:'Translate',sec:3,v:{q:1.2},sl:{q:['Length of one zorb',.1,1.5,.1,' m']},
+ story:'The thief left a note: "Water has the density 125 kilograms per cubic zorb." He uses our kilogram, but his own unit of length. How long is one zorb? Then we know his arm.',
+ calc(S){S.n=1000*S.q**3;S.T=2.8},keep:S=>({}),
+ draw(S,f){const k=120,a=S.q*k,x=90,y=290,o=a*.35,ok=Math.abs(S.q-.5)<.01,q=f>0?Math.min(1,f*1.4):1;
+  const cube=(x,y,a,c)=>{const o=a*.35;return `<path d="M${x} ${y}V${y-a}H${x+a}V${y}z" fill="${c}" opacity=".8" stroke="${C.i}" stroke-width="2"/><path d="M${x} ${y-a}l${o} ${-o}h${a}l${-o} ${o}zM${x+a} ${y}l${o} ${-o}v${-a}l${-o} ${o}z" fill="#8cc4ec" opacity=".8" stroke="${C.i}" stroke-width="2"/>`};
+  return room()+cube(x,y,a,'#6fb6e2')+ln(`M${x} ${y+14}H${x+a}`,C.g,3)+lab(x,y+38,'1 zorb = '+S.q+' m',C.g)+rc(x-46,y-k,10,k,'#ffe08a',`stroke="${C.i}" stroke-width="2"`)+lab(x-76,y-k-10,'1 m')+rc(400,170,280,90,'#fffdf5',`rx="8" stroke="${C.m}" stroke-width="1.5"`)+lab(416,200,'water in one cubic zorb:')+txt(540,240,Math.round(S.n*q)+' kg',`text-anchor="middle" style="font-size:26px;fill:${ok?C.s:C.g}"`)+lab(400,290,'the letter says: 125 kg')},
+ read:S=>[['1 zorb',S.q+' m'],['1 cubic zorb',S.q**3<.01?fx(S.q**3,3)+' m³':fx(S.q**3,3)+' m³'],['density of water',Math.round(S.n)+' kg per zorb³']],key:'Our value: 1000 kg per m³.',
+ guess:{q:'His number (125) is smaller than ours (1000). Is his cubic unit larger or smaller than a cubic metre?',o:['larger','smaller'],c:1,r:'Less water fits in it, so it is smaller. Careful: for a density the unit of length stands below!'},
+ go:'Find the length of one zorb.',ok:S=>Math.abs(S.q-.5)<.01,hit:'Half a metre: the length of his forearm. He must be tall.',miss:S=>S.q>.5?`In this cube fit ${Math.round(S.n)} kg. Too much.`:`Only ${Math.round(S.n)} kg fit in. Too little.`,
+ pic:S=>lab(20,30,'the water stays the same:')+lab(20,62,'1000 kg / m³ = ? kg / zorb³',C.b)+lab(20,102,`1 m = ${n1(1/S.q)} zorb`)+lab(20,130,`1 m³ = ${n1(1/S.q)}³ = ${n1(1/S.q**3)} zorb³`)+lab(20,170,`1000 ÷ ${n1(1/S.q**3)} = ${Math.round(S.n)}`,C.g)+lab(20,206,'replace each unit by its value',C.s),alt:'Changing units',sync:'q',
+ steps:[{p:'The thing itself stays. Only number and unit change: n₁ u₁ = n₂ u₂.'},
+ {p:'1000 kg/m³ = 125 kg/zorb³, so 1 zorb³ = 125/1000 m³.',q:'That is …',o:['0.125 m³','8 m³'],c:0,r:'An eighth of a cubic metre.'},
+ {p:'Third root of 0.125.',q:'1 zorb = ?',o:['0.0417 m','0.5 m','0.354 m'],c:1,r:'0.5 × 0.5 × 0.5 = 0.125.'},
+ {p:'The same for powers of ten: 1 mm³ = (10⁻³ m)³ = 10⁻⁹ m³. In 1999 a probe was lost at Mars because one team used other units than the other.'}],
+ res:'number × unit stays &nbsp; n₂ = n₁ (M₁/M₂)ᵃ (L₁/L₂)ᵇ (T₁/T₂)ᶜ',
+ ck:[()=>{const t=pick([0,1,2]);const m=pick([2,5,10]),l=pick([2,.5]),s=pick([2,10]);const [nm,val]=[['newton',1/(m*l/s/s)],['joule',1/(m*l*l/s/s)],['pascal',1/(m/l/s/s)]][t];return{q:`In a new system the units are ${m} kg, ${l} m and ${s} s. How many new units is 1 ${nm}?`,a:val,u:'units',h:['Force: kg m/s².','Energy: kg m²/s².','Pressure: kg/(m s²).'][t],s:`The new unit is ${+(1/val).toFixed(4)} ${nm}. So 1 ÷ ${+(1/val).toFixed(4)} = ${+val.toFixed(3)}.`,t:[[1/val,'Upside down. Large unit, small number.']]}}]},
+{n:'The sphinx',boss:1,btn:'Open the gate',sec:3.8,v:{},
+ wait:'The sphinx guards the way out. She eats everybody who is sloppy with digits. Three right answers.',won:'The sphinx is impressed. Open the gate!',freed:'Case closed. It was her cat.',
+ make(S){const [a,da,m,dm]=pick([[2,.02,20,.2],[2,.01,10,.1],[5,.05,250,2.5],[10,.1,2700,54],[4,.04,128,1.28],[2,.04,64,.64]]),r=m/a**3,p=dm/m*100+3*da/a*100;Object.assign(S,{a,da,m,dm,r,p,e:r*p/100});return{
+  text:`<p>"I hold a cube. Its edge is <b>(${fx(a,2)} ± ${fx(da,2)}) cm</b>, its mass <b>(${m} ± ${dm}) g</b>."</p><p>"Tell me about its density, and be honest."</p>`,
+  hits:[{q:'<b>Hit 1.</b> Density in <b>kg/m³</b>?',a:r*1000,u:'kg/m³',h:'Mass ÷ edge³ in g/cm³, then times 1000.',s:`${m} ÷ ${a**3} = ${+r.toFixed(3)} g/cm³ = ${+(r*1000).toFixed(1)} kg/m³.`,t:[[r,'That is in g/cm³.'],[m/a/a*1000,'Volume: to the power 3.'],[r*10,'1 g/cm³ = 1000 kg/m³.']]},
+  {q:'<b>Hit 2.</b> By how many <b>per cent</b> may it be wrong?',a:p,u:'%',h:'Mass once, edge three times.',s:`${+(dm/m*100).toFixed(2)} + 3 × ${+(da/a*100).toFixed(2)} = ${+p.toFixed(2)} %.`,t:[[dm/m*100+da/a*100,'The edge stands with the power 3.'],[3*da/a*100-dm/m*100,'Errors never subtract.'],[3*da/a*100,'And the mass?']]},
+  {q:'<b>Hit 3.</b> So how large is its error in <b>kg/m³</b>? (not rounded)',a:r*p*10,u:'kg/m³',h:'Per cent of the density.',s:`${+p.toFixed(2)} % of ${+(r*1000).toFixed(1)} = ${+(r*p*10).toFixed(1)} kg/m³. Written down you round it to one figure.`,t:[[r*p/100,'That is in g/cm³.'],[p,'Per cent of what?']]}]}},
+ calc(S){S.T=3.8},
+ draw(S,f,{boss}){const d=boss.hp>0,o=d?0:Math.min(1,f*1.3);let h=rc(0,0,720,366,d?'#2f3560':'#f6dfb4')+(d?Array.from({length:30},(_,i)=>ci((i*157)%720,(i*67)%200,i%5?1.3:2.4,'#fff')).join(''):ci(620,60,32,'#ffd24d'))+`<path d="M0 306L120 180L250 306zM170 306L330 130L500 306z" fill="${d?'#4b4a6a':'#e0b878'}"/>`+rc(0,300,720,66,d?'#5a5470':'#e6c98f');
+  h+=rc(540,130,20,176,'#b08a5a',`stroke="${C.i}" stroke-width="2.5"`)+rc(660,130,20,176,'#b08a5a',`stroke="${C.i}" stroke-width="2.5"`)+rc(526,112,168,22,'#b08a5a',`stroke="${C.i}" stroke-width="2.5"`)+rc(560,134,100,166,'#ffe9b0')+rc(560,134,n1(50*(1-o)),166,'#7a4a26',`stroke="${C.i}" stroke-width="2"`)+rc(n1(610+50*o),134,n1(50*(1-o)),166,'#7a4a26',`stroke="${C.i}" stroke-width="2"`);
+  h+=`<g transform="translate(250 300)"><path d="M-130 0V-54Q-120 -96 -60 -92L60 -90Q96 -84 100 0z" fill="#d9a85a" stroke="${C.i}" stroke-width="3"/><path d="M40 -6Q100 -26 150 -14Q160 0 148 2H36z" fill="#d9a85a" stroke="${C.i}" stroke-width="3"/><path d="M-130 -30Q-166 -40 -158 -76" fill="none" stroke="#d9a85a" stroke-width="12" stroke-linecap="round"/><path d="M20 -70L10 -170Q60 -214 112 -170L104 -70Q60 -50 20 -70z" fill="#3b6fb8" stroke="${C.i}" stroke-width="3"/>${[0,1,2,3].map(i=>ln(`M${14+i} ${-150+i*24}H${34-i}M${90+i} ${-150+i*24}H${109-i}`,'#f2c94c',5)).join('')}<path d="M34 -158Q62 -180 90 -158V-112Q62 -84 34 -112z" fill="#eec58c" stroke="${C.i}" stroke-width="2.5"/>${d?ln('M40 -144l14 5M84 -144l-14 5',C.i,3):''}${ci(50,-134,4,C.i)}${ci(74,-134,4,C.i)}${ln('M62 -130v12',C.i,2)}${d?ln('M52 -106h20',C.i,3):ln('M50 -110q12 12 24 0',C.i,3)}</g>`;
+  if(!d&&f>.55)h+=`<g transform="translate(${n1(330+(f-.55)*520)} 300)"><path d="M-22 0Q-26 -22 0 -22Q18 -22 18 0z" fill="#4b5573"/>${ci(20,-22,10,'#4b5573')}<path d="M13 -28l2 -12l7 8zM22 -32l7 -8l1 12z" fill="#4b5573"/>${ci(23,-24,1.8,'#ffe08a')}${ln('M-22 -8q-16 -4 -12 -22','#4b5573',5)}</g>`;
+  return h+(d?hp(590,60,boss):'')},
+ read:(S,f,b)=>b.hp?[['density','?'],['per cent','?'],['error','?']]:[['density',+(S.r*1000).toFixed(0)+' kg/m³'],['per cent',+S.p.toFixed(1)+' %'],['error',+(S.e*1000).toFixed(0)+' kg/m³']],key:''}],
+idea:'Both sides must fit. Number times unit stays. Errors add, powers multiply them, and every digit is a promise.',
+teach:{q:'A friend writes: "I measured my table with a ruler: 1.234567 m." Explain in two sentences what is wrong.',a:'With a ruler he can know the length to about a millimetre, so the digits behind 1.235 are invented. Honest is (1.235 ± 0.001) m, and with such a number everybody knows how far it can be trusted.'},
+reward:{t:'Reward: units that nobody had to invent',p:'Metre, kilogram and second come from people. But there is one length that you can build from the speed of light, the strength of gravity and the quantum: about 10⁻³⁵ m. Someone on a planet far away would find the same length, without ever having heard of us. Nobody knows yet what space looks like when you come so near. This is one of the great open questions of physics.'}});
+
+}
+</script></body></html>

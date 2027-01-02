@@ -1,0 +1,126 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8">
+<title>Air for a new planet</title>
+<meta name="claude:search" content="An interactive kinetic theory game for JEE students on a new planet: fill a cabin with gas, heat oxygen to the right speed, balance a piston between two gases, pump a tube so empty that atoms fly without a crash, find how warm the planet may be to keep its nitrogen, then a boss question on a gas mixture with Maxwell's demon. Each stage has a guess, a simulator, steps and a question with new numbers. Hand-written notebook look.">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<link rel="stylesheet" href="quest.css"></head><body>
+<header class="w"><h1>Air for a new planet</h1><p>You land on a planet without air. Five jobs until you can take off your helmet, and at the last door stands a demon.</p><div id="xp"></div></header>
+<nav class="w" id="map" aria-label="Stages"></nav>
+<main class="w"><section id="sim" aria-label="Simulator"><svg id="riv" viewBox="0 0 720 366" role="img" aria-label="Moving picture of this stage"></svg>
+<div id="ctl"><div id="read"></div><div id="sl"></div><div><button class="go" id="run">Launch</button></div><div id="say" role="status"></div><div id="key"></div></div></section>
+<section id="les"></section></main>
+<div class="w foot"><button id="free">Revision mode: open all stages</button><a href="../index.html">All games and flash sheets</a></div>
+<script src="quest.js"></script>
+<script>
+{
+const C={b:'#1d5fb8',s:'#0c7d74',g:'#b3202a',i:'#1c2454',m:'#59608a'},
+ mid=(x,y,s,c=C.i)=>txt(x,y,s,`text-anchor="middle" style="fill:${c}"`),
+ lab=(x,y,s,c=C.i,a='start')=>txt(x,y,s,`text-anchor="${a}" style="fill:${c}"`),
+ rc=(x,y,w,h,c,o='')=>`<rect x="${x}" y="${y}" width="${Math.max(0,w)}" height="${Math.max(0,h)}" fill="${c}" ${o}/>`,
+ ci=(x,y,r,c,o='')=>`<circle cx="${x}" cy="${y}" r="${r}" fill="${c}" ${o}/>`,
+ ln=(d,c=C.i,w=2.5,o='')=>`<path d="${d}" fill="none" stroke="${c}" stroke-width="${w}" stroke-linecap="round" stroke-linejoin="round" ${o}/>`,
+ dash='stroke-dasharray="7 7"',hp=(x,y,b)=>[0,1,2].map(i=>rc(x+i*39,y,33,14,i<b.hp?'#d2452c':'#fff',`rx="7" stroke="#1c2454" stroke-width="2"`)).join('');
+const tri=u=>Math.abs(((u%2)+2)%2-1),fr=x=>x-Math.floor(x),
+ land=(c='#f4d6bf',g=306)=>rc(0,0,720,366,c)+ci(620,60,34,'#fff3df')+ci(560,96,10,'#e9c3a6')+`<path d="M0 ${g}Q120 ${g-60} 250 ${g}T500 ${g}T760 ${g-20}V366H0z" fill="#dba282"/>`+rc(0,g,720,366-g,'#c9825f'),
+ gas=(x,y,w,h,n,t,v,c=C.b,r=4,s=1)=>Array.from({length:n},(_,i)=>{const a=fr(i*.618*s+.13)*2,b=fr(i*.382*s+.41)*2,k=.6+fr(i*.27)*.9,m=(i%2?1:-1);return ci(n1(x+r+(w-2*r)*tri(a+m*t*v*k)),n1(y+r+(h-2*r)*tri(b+t*v*(1.9-k))),r,c)}).join('');
+Quest({key:'kinetic-theory',rank:['Passenger','Air filler','Gas racer','Piston reader','Vacuum master','Planet doctor','Lord of molecules'],levels:[
+{n:'Fill the cabin',btn:'Open the bottle',sec:3.2,v:{q:80},sl:{q:['Amount of air',40,400,20,' mol']},
+ story:'The cabin has 5 m³ and is empty. At 300 K it needs 1 bar (10⁵ Pa), then you can breathe. How many moles of air do you let in? (R = 8.3 J per mol and K)',
+ calc(S){S.p=S.q*8.3*300/5/1e5;S.T=3},keep:S=>({}),
+ draw(S,f,{stage}){const g=Math.min(1,f*1.4),p=S.p*g,n=Math.round(S.q/4*g),a=-210+240*Math.min(1,p/2);
+  return land()+rc(150,90,330,216,'#eef6fd',`rx="16" stroke="${C.i}" stroke-width="5"`)+gas(160,100,310,196,n,f*3,1.6)+rc(60,190,46,116,'#4f9a5a',`rx="16" stroke="${C.i}" stroke-width="3"`)+rc(74,172,18,20,'#8f9bb5')+ln('M92 182H152','#8f9bb5',7)+`<g transform="translate(330 306)">${ln('M-10 0V-34M10 0V-34',C.m,8)}${rc(-20,-92,40,62,'#fff',`rx="12" stroke="${C.i}" stroke-width="2.5"`)}${ci(0,-112,20,'#fff',`stroke="${C.i}" stroke-width="2.5"`)}${ci(0,-112,13,p>.95&&p<1.05&&f>.9?'#f3d3ae':'#8fb7de')}${p>.95&&p<1.05&&f>.9?ci(-5,-114,2,C.i)+ci(5,-114,2,C.i)+ln('M-5 -106q5 5 10 0',C.i,2):''}</g>`
+   +ci(580,200,62,'#fff',`stroke="${C.i}" stroke-width="4"`)+[0,1,2].map(i=>{const b=(-210+120*i)/57.3;return txt(580+44*Math.cos(b),207+44*Math.sin(b),i,'text-anchor="middle"')}).join('')+ln(`M580 200L${580+36*Math.cos(a/57.3)} ${200+36*Math.sin(a/57.3)}`,C.g,4)+mid(580,290,n1(p)+' bar')},
+ read:(S,f)=>{const g=Math.min(1,f*1.4);return[['pressure',(S.p*g).toFixed(2)+' bar'],['molecules',(S.q*6.02/1000*g).toFixed(2)+' · 10²⁶'],['needed','1 bar']]},key:'Each dot stands for a huge number of molecules.',
+ guess:{q:'What makes the pressure on the wall?',o:['The weight of the gas','Molecules that hit the wall','Molecules that push each other away'],c:1,r:'A drumming of billions of billions of tiny hits every second.'},
+ go:'Let in the right amount of air.',ok:S=>S.q===200,hit:'1 bar. Helmet off!',miss:S=>S.q<200?`Only ${S.p.toFixed(2)} bar. Too thin to breathe.`:`${S.p.toFixed(2)} bar: your ears hurt.`,
+ pic:S=>{const n=Math.round(S.q/20);return lab(20,26,'twice the molecules: twice the hits')+rc(20,40,200,130,'#eef6fd',`stroke="${C.i}" stroke-width="3"`)+Array.from({length:n},(_,i)=>{const y=52+fr(i*.618)*106;return ci(190,y,4,C.b)+arrow(222,y,252,y,C.g)}).join('')+lab(270,110,S.p.toFixed(2)+' bar',C.g)+lab(20,206,'p V = n R T',C.s)},alt:'Hits on the wall',sync:'q',
+ steps:[{p:'One molecule hits with momentum 2mv and comes back after 2L/v. So its force is mv²/L.',q:'Twice the speed: how much more force?',o:['2 times','4 times'],c:1,r:'It hits harder <b>and</b> more often.'},
+ {p:'All together: p V = ⅓ N m v². And that is n R T.'},
+ {p:'n = p V ÷ (R T) = 10⁵ × 5 ÷ (8.3 × 300).',q:'That is …',o:['20 mol','200 mol','2000 mol'],c:1,r:'5·10⁵ ÷ 2490 = 201, so 200 mol. About 6 kg of air.'},
+ {p:'If you know the density, you even get the speed: v = √(3p/ρ), about 500 m/s for air.'}],
+ res:'p V = n R T = ⅓ N m v² &nbsp; v<sub>rms</sub> = √(3p ÷ ρ)',
+ ck:[()=>{const [a,b]=pick([[300,600],[300,450],[400,300],[250,500],[300,360]]),k=pick([.5,.25,.2]);return{q:`A steel bottle has ${n1(8)} bar at ${a} K. ${k*100} % of the gas leaks out and it is then at ${b} K. Find the pressure in bar.`,a:8*(1-k)*b/a,u:'bar',h:'Same volume: p ∝ n T.',s:`8 × ${1-k} × ${b}/${a} = ${+(8*(1-k)*b/a).toFixed(2)} bar.`,t:[[8*b/a,'Some gas is gone.'],[8*(1-k),'The temperature has changed, too.'],[8*k*b/a,'That is the part that left.'],[8*(1-k)*a/b,'Hotter means <b>more</b> pressure.']]}}]},
+{n:'The molecule race',btn:'Heat and measure',sec:3,v:{q:200},sl:{q:['Temperature of the oxygen',100,900,20,' K']},
+ story:'To make ozone your oxygen needs molecules with v<sub>rms</sub> = 600 m/s. How hot must it be? (M = 32 g per mol, R = 8.3)',
+ calc(S){S.v=Math.sqrt(3*8.3*S.q/.032);S.T=2.8},keep:S=>({}),
+ draw(S,f){const X=v=>70+.37*v,c=S.q*8.3/.032*2,M=v=>v*v/c**1.5*Math.exp(-v*v/c),Y=v=>290-M(v)*1.55e5*1.15;let d='',d0='';for(let v=0;v<=1600;v+=20){d+=(d?'L':'M')+n1(X(v))+' '+n1(Y(v))}
+  const ht=`rgb(${Math.round(150+S.q/9)},${Math.round(200-S.q/9)},${Math.round(240-S.q/5)})`;
+  return rc(0,0,720,366,'#fffdf5')+ln('M70 290H690M70 290V30',C.i,2.5)+lab(78,40,'how many')+lab(560,346,'speed in m/s')+[0,400,800,1200,1600].map(v=>mid(X(v),314,v)).join('')+ln(d+`L${X(1600)} 290H70`,C.b,3)+`<path d="${d}V290H70z" fill="#a9d3f2" opacity=".5"/>`+ln(`M${X(600)} 290V60`,C.s,2.5,dash)+lab(X(600)+6,70,'600 needed',C.s)+ln(`M${X(S.v)} 290V${Y(S.v)}`,C.g,4)+lab(X(S.v)+6,280,'rms',C.g)+rc(470,80,200,120,ht,`rx="6" stroke="${C.i}" stroke-width="3"`)+gas(474,84,192,112,14,f*3+.1,S.v/300,C.i,5)+mid(570,224,'oxygen, '+S.q+' K')},
+ read:S=>[['rms speed',Math.round(S.v)+' m/s'],['energy of one',n1(1.5*1.38*S.q/100)+' · 10⁻²¹ J'],['needed','600 m/s']],key:'The curve shows how the speeds are spread (Maxwell).',
+ guess:{q:'You heat the gas from 200 K to 800 K. How do the speeds change?',o:['4 times as fast','2 times as fast','16 times as fast'],c:1,r:'The <b>energy</b> grows with T, and the energy goes with v².'},
+ go:'Heat until the rms speed is 600 m/s.',ok:S=>S.q===460,hit:'600 m/s. That is more than twice as fast as a passenger plane.',miss:S=>S.v<600?`Only ${Math.round(S.v)} m/s.`:`${Math.round(S.v)} m/s: too fast.`,
+ pic:S=>{const e=S.q*.3;return lab(20,28,'mean energy ∝ T',C.g)+rc(20,40,e*1.2,32,'#f6b8a6',`stroke="${C.g}" stroke-width="2"`)+lab(20,106,'speed ∝ √T',C.b)+rc(20,118,S.v*.38,32,'#a9d3f2',`stroke="${C.b}" stroke-width="2"`)+lab(20,184,'hydrogen now: '+Math.round(S.v*4)+' m/s')+lab(20,210,'(16 times lighter: 4 times as fast)',C.m)},alt:'Energy and speed',sync:'q',
+ steps:[{p:'½ m v² = 3/2 k T: temperature <b>is</b> the mean energy of flying.'},
+ {p:'So v<sub>rms</sub> = √(3RT/M).',q:'Which M do you put in for oxygen?',o:['32','0.032','16'],c:1,r:'Kilograms! With 32 you get speeds of a bicycle.'},
+ {p:'T = M v² ÷ (3R) = 0.032 × 360 000 ÷ 24.9.',q:'That is …',o:['463 K','231 K','926 K'],c:0,r:'11 520 ÷ 24.9.'},
+ {p:'The most common speed is smaller (√2 instead of √3), the mean lies between (√(8/π)).'}],
+ res:'v<sub>rms</sub> = √(3RT ÷ M) &nbsp; energy of flying 3/2 kT, for every gas',
+ ck:[()=>{const [n,M,m,k]=pick([['oxygen',32,2,'hydrogen'],['methane',16,4,'helium'],['sulphur dioxide',64,4,'helium'],['nitrogen',28,4,'helium'],['neon',20,4,'helium'].map((x,i)=>x)]),v=pick([400,500,600]);return{q:`At some temperature ${n} (M = ${M}) has v<sub>rms</sub> = ${v} m/s. Find v<sub>rms</sub> of ${k} (M = ${m}) at the same temperature.`,a:v*Math.sqrt(M/m),u:'m/s',h:'Same energy: v ∝ 1/√M.',s:`${v} × √(${M}/${m}) = ${Math.round(v*Math.sqrt(M/m))} m/s.`,t:[[v*M/m,'The root is missing.'],[v*Math.sqrt(m/M),'The light gas is <b>faster</b>.'],[v,'Same energy, not same speed.']]}}]},
+{n:'The piston between two gases',btn:'Release the piston',sec:3.4,v:{q:300},sl:{q:['Temperature on the left',200,900,50,' K']},
+ story:'A tube, 1 m long, is divided by a free piston. On each side there is 1 mol of gas, on the right at 300 K. The piston must press the button at 60 cm.',
+ calc(S){S.x=S.q/(S.q+300);S.T=3.2},keep:S=>({}),
+ draw(S,f,{stage}){const e=f===0?0:1-Math.exp(-5*f)*Math.cos(16*f),x0=80,L=560,x=x0+L*(.5+(S.x-.5)*e),y=130,h=120,t=Math.max(0,Math.min(1,(S.q-200)/700)),F=S.q/(x-x0)*60,G_=300/(x0+L-x)*60;
+  return land()+rc(x0,y,L,h,'#a9d3f2')+rc(x0,y,x-x0,h,`rgb(${Math.round(169+71*t)},${Math.round(211-90*t)},${Math.round(242-150*t)})`)+gas(x0+2,y+2,x-x0-10,h-4,12,f*3,Math.sqrt(S.q/300)*1.2,C.g,5)+gas(x+8,y+2,x0+L-x-10,h-4,12,f*3,1.2,C.b,5,1.3)+rc(x-7,y+2,14,h-4,'#4b5573')+rc(x0,y,L,h,'none',`stroke="${C.i}" stroke-width="5"`)+[0,20,40,60,80,100].map(m=>ln(`M${x0+L*m/100} ${y+h+4}v9`,C.i,2)+mid(x0+L*m/100,y+h+34,m)).join('')+rc(x0+L*.6-9,y-18,18,16,Math.abs(S.x-.6)<.01&&f>.95?'#8ff0c0':'#ffe08a',`stroke="${C.i}" stroke-width="2"`)+mid(x0+L*.6,y-26,'button')+lab(x0,y-12,S.q+' K',C.g)+lab(x0+L-60,y-12,'300 K',C.b)+(stage&&f?arrow(x-12-F,y+60,x-11,y+60,C.i)+arrow(x+12+G_,y+60,x+11,y+60,C.i):'')},
+ read:(S,f)=>[['piston at',Math.round(100*(f<1?.5+(S.x-.5)*(f?1-Math.exp(-5*f)*Math.cos(16*f):0):S.x))+' cm'],['left',S.q+' K'],['right','300 K']],key:'The arrows show how strongly each gas pushes.',
+ guess:{q:'The piston comes to rest. What is then equal on both sides?',o:['the volume','the temperature','the pressure'],c:2,r:'Otherwise it would move on. The piston does not conduct heat, so the temperatures stay different.'},
+ go:'Choose the temperature so that the piston stops at 60 cm.',ok:S=>S.q===450,hit:'Click! 450 K against 300 K: 3 to 2.',miss:S=>S.x<.6?`It stops at ${Math.round(S.x*100)} cm. Hotter!`:`${Math.round(S.x*100)} cm: too far.`,
+ pic:S=>{const w=330;return lab(20,30,'temperatures')+rc(20,42,S.q*.3,28,'#f6b8a6',`stroke="${C.g}" stroke-width="2"`)+rc(20,76,90,28,'#a9d3f2',`stroke="${C.b}" stroke-width="2"`)+lab(20,138,'volumes in the same ratio')+rc(20,150,w*S.x,34,'#f6b8a6',`stroke="${C.g}" stroke-width="2"`)+rc(20+w*S.x,150,w*(1-S.x),34,'#a9d3f2',`stroke="${C.b}" stroke-width="2"`)+lab(20,212,`${S.q} : 300 = ${Math.round(S.x*100)} : ${Math.round(100-S.x*100)}`)},alt:'Volumes go with the temperatures',sync:'q',
+ steps:[{p:'Look at the walls first: the piston is free, so the pressures are equal. p is the same, n is the same.',q:'What follows from V = nRT/p?',o:['V ∝ T','V ∝ 1/T'],c:0,r:'The hot gas needs more room.'},
+ {p:'60 cm to 40 cm is 3 to 2.'},
+ {p:'So T = 300 × 3/2 = <b>450 K</b>.',q:'And with 2 mol on the right side instead of 1?',o:['also 450 K','900 K','225 K'],c:1,r:'V ∝ n T. Twice the moles push twice as hard.'},
+ {p:'If the piston conducts heat, both get the same temperature in the end. Then V ∝ n.'}],
+ res:'free piston: p₁ = p₂, so V₁ : V₂ = n₁T₁ : n₂T₂',
+ ck:[()=>{const [n1_,T1,n2_,T2]=pick([[1,600,2,300],[2,300,1,300],[3,200,1,400],[1,400,1,600],[2,300,3,300],[1,450,1,300]]),L=pick([100,60,50]);return{q:`A free piston divides a tube of ${L} cm. Left: ${n1_} mol at ${T1} K. Right: ${n2_} mol at ${T2} K. How many centimetres long is the left part?`,a:L*n1_*T1/(n1_*T1+n2_*T2),u:'cm',h:'Lengths like n T.',s:`${n1_*T1} : ${n2_*T2}, so ${L} × ${n1_*T1}/${n1_*T1+n2_*T2} = ${+(L*n1_*T1/(n1_*T1+n2_*T2)).toFixed(1)} cm.`,t:[[L*n2_*T2/(n1_*T1+n2_*T2),'That is the right part.'],[L*n1_/(n1_+n2_),'The temperatures count, too.'],[L*T1/(T1+T2),'The moles count, too.']]}}]},
+{n:'The empty tube',btn:'Shoot one atom',sec:3.4,v:{q:.08},sl:{q:['Pressure that is left',.005,.1,.005,' Pa']},
+ story:'To build a microscope you must shoot atoms through a tube of 50 cm, without a crash. In normal air (10⁵ Pa) an atom gets only 0.1 µm far. The pump is weak: which is the highest pressure at which the mean way is 50 cm?',
+ calc(S){S.l=.01/S.q;S.T=3.2},keep:S=>({}),
+ draw(S,f){const x0=90,W=520,y=170,n=Math.round(S.q*500),hit=S.l<.499,xe=x0+W*Math.min(1,S.l/.5),g=f*1.25,tg=S.l/.5*.8;let x=x0+W*g/.8*.8,yy=y+60,a=false;const u=g;
+  let px,py;if(!hit){px=x0+W*Math.min(1.08,u);py=y+60}else{const s=Math.min(1,S.l/.5);if(u<s){px=x0+W*u;py=y+60}else{px=x0+W*(s-(u-s)*.35);py=y+60-Math.min(54,(u-s)*200)}}
+  return rc(0,0,720,366,'#e9edf6')+rc(0,310,720,56,'#8f9bb5')+rc(x0,y,W,120,'#fff',`rx="10" stroke="${C.i}" stroke-width="5"`)+gas(x0+6,y+6,W-12,108,n,f*2,.25,C.b,4)+rc(x0-50,y+36,50,48,'#4b5573',`rx="6" stroke="${C.i}" stroke-width="2.5"`)+rc(x0+W,y+30,14,60,!hit&&f>.85?'#8ff0c0':'#ffe08a',`stroke="${C.i}" stroke-width="2.5"`)+lab(x0+W-6,y-14,'target')+(f>0?ln(`M${x0} ${y+60}H${Math.min(px,hit&&u>=S.l/.5?xe:px)}`,C.g,2)+ci(px,py,7,C.g):'')+(hit&&f>0&&u>=S.l/.5&&u<S.l/.5+.25?lab(xe-20,y+34,'crash!',C.g):'')+rc(300,y+120,22,40,'#8f9bb5')+ci(311,y+172,24,'#c0392b',`stroke="${C.i}" stroke-width="2.5"`)+lab(346,y+166,'pump: '+S.q+' Pa left')+ln(`M${x0} 130H${x0+W}`,C.m,1.5)+mid(x0+W/2,120,'50 cm',C.m)},
+ read:S=>[['mean way',Math.round(S.l*100)+' cm'],['needed','50 cm'],['molecules per cm³',n1(S.q*241.5)+' · 10¹²']],key:'Some atoms get farther, some not so far. The mean way counts.',
+ guess:{q:'You pump until only a tenth of the pressure is left. The mean way gets …',o:['10 times as long','100 times as long','√10 times as long'],c:0,r:'A tenth of the neighbours: a tenth of the crashes.'},
+ go:'Find the highest pressure for a mean way of 50 cm.',ok:S=>Math.abs(S.q-.02)<1e-6,hit:'Target! 0.02 Pa: still 5 million million molecules in every cm³.',miss:S=>S.l<.5?`The mean way is only ${Math.round(S.l*100)} cm. Crash!`:`${Math.round(S.l*100)} cm: it works, but you pumped longer than needed.`,
+ pic:S=>{const s=Math.max(8,Math.min(300,S.l*300));return lab(20,26,'the atom sweeps a tube of area π d²')+rc(20,40,s,30,'#ffe58a',`stroke="${C.m}" stroke-width="1.5"`)+ci(20,55,10,C.g)+ci(20+s,62,10,C.b)+lab(20,104,'mean way '+Math.round(S.l*100)+' cm',C.g)+lab(20,146,'way × pressure = 0.01 Pa m, always')+lab(20,186,S.q+' Pa × '+(S.l).toFixed(2)+' m = 0.01',C.s)},alt:'Mean free path',sync:'q',
+ steps:[{p:'Two molecules touch when their centres are d apart. So one sweeps a tube of the area π d². Every molecule in it is a crash.'},
+ {p:'λ = 1 ÷ (√2 π d² N/V).',q:'What is N/V at the same temperature?',o:['∝ p','∝ 1/p'],c:0,r:'N/V = p/(kT). So λ × p is constant.'},
+ {p:'Normal air: 10⁻⁷ m × 10⁵ Pa = 0.01 Pa m.',q:'For 0.5 m you need …',o:['0.05 Pa','0.02 Pa','0.005 Pa'],c:1,r:'0.01 ÷ 0.5.'},
+ {p:'The √2 is there because the others fly, too. And heating in a closed vessel does not change λ: the crowding is the same.'}],
+ res:'λ = 1 ÷ (√2 π d² N/V) &nbsp; ∝ T ÷ p',
+ ck:[()=>{const t=pick([0,1,2]),a=pick([2,3,4]);const [q,A,h]=[[`the gas is heated to ${a} times its temperature at constant <b>pressure</b>`,a,'λ ∝ T/p.'],[`the gas is heated to ${a} times its temperature in a <b>closed</b> vessel`,1,'How crowded is it then?'],[`the gas is pressed to 1/${a} of its volume at constant temperature`,1/a,'How crowded is it then?']][t];return{q:`The mean free path is 1 unit. Now ${q}. How many units is it then?`,a:A,u:'units',h,s:t===1?'Same number in the same volume: λ stays 1.':t?`${a} times as crowded: ${+(1/a).toFixed(3)}.`:`${a} times the room for each molecule: ${a}.`,t:[[t===1?a:t?a:1/a,t===1?'They are faster, but not more crowded.':'The other way round.'],[t===1?1/a:1,t===1?'They are faster, but not more crowded.':'The crowding has changed.']]}}]},
+{n:'How warm may the planet be?',btn:'Wait a billion years',sec:4,v:{q:400},sl:{q:['Temperature of the upper air',100,600,20,' K']},
+ story:'You want a warm planet, but it must keep its nitrogen (M = 28). Its escape speed is 3 km/s. Rule: the escape speed must be at least 6 times v<sub>rms</sub>. How warm may its upper air be?',
+ calc(S){S.v=Math.sqrt(3*8.3*S.q/.028);S.r=3000/S.v;S.T=3.8},keep:S=>({}),
+ draw(S,f){const keep=S.r>=5.99,fl=keep?0:Math.min(1,(6-S.r)/2.2),left=1-fl*f,cx=250,cy=200,R=74,n=46;
+  const warm=S.q<220?'#a9cfe6':S.q<340?'#7fb27a':'#d0905a';
+  return rc(0,0,720,366,'#16204a')+Array.from({length:40},(_,i)=>ci((i*157)%720,(i*83+i*i*7)%366,i%6?1.2:2.2,'#cdd8f5')).join('')+ci(cx,cy,R+34,'#9fd0ff',`opacity="${(.34*left).toFixed(3)}"`)+ci(cx,cy,R,warm,'stroke="#dbe9fb" stroke-width="2"')+`<path d="M${cx-46} ${cy-20}q30 -36 60 -10q-4 36 -40 42q-26 -6 -20 -32zM${cx+10} ${cy+24}q26 -16 38 0q-8 24 -32 30z" fill="#e8d6a8" opacity=".7"/>`
+   +Array.from({length:n},(_,i)=>{const a=i*2.4,go=i/n>left,w=go?Math.min(1,(f-(1-i/n)/Math.max(.01,fl))*2.5):0;if(go&&w<=0)return '';const r=R+8+22*fr(i*.618)+5*Math.sin(f*20*Math.sqrt(S.q/300)+i)+(go?w*240:0);return ci(n1(cx+r*Math.cos(a)),n1(cy+r*Math.sin(a)),3.2,go?'#ff9d8a':'#fff',go?`opacity="${(1-w).toFixed(2)}"`:'')}).join('')
+   +txt(470,80,'escape speed 3000 m/s','style="fill:#fff"')+txt(470,106,`v rms ${Math.round(S.v)} m/s`,'style="fill:#ffd24d"')+txt(470,132,`ratio ${n1(S.r)}`,'style="fill:#8ff0c0"')+txt(470,170,`${n1(f*3)} billion years`,'style="fill:#b9c6ee"')},
+ read:(S,f)=>[['ratio',n1(S.r)],['needed','6'],['air left',f<1?'…':S.r>=5.99?'nearly all':Math.round(100*Math.max(0,1-Math.min(1,(6-S.r)/2.2)))+' %']],key:'The loss is only sketched. Each planet is different in detail.',
+ guess:{q:'The molecules are on average much slower than the escape speed. Can gas get lost nevertheless?',o:['No','Yes, the fastest ones leave'],c:1,r:'Maxwell\'s curve has a long tail. And hits always make new fast ones.'},
+ go:'Find the highest temperature at which the nitrogen stays.',ok:S=>S.q===280,hit:'280 K: as mild as spring, and the air stays.',miss:S=>S.r<6?`Ratio ${n1(S.r)}: the air gets lost. Colder!`:`Ratio ${n1(S.r)}: it stays, but it could be warmer.`,
+ pic:S=>{const X=u=>20+46*u,M=u=>u*u*Math.exp(-1.5*u*u);let d='';for(let u=0;u<=3;u+=.05)d+=(d?'L':'M')+n1(X(u))+' '+n1(190-360*M(u));const e=Math.min(7.4,S.r);return ln(`M20 190H370`)+ln(d,C.b,3.5)+ln(`M${X(1)} 190V${190-360*M(1)}`,C.b,2,dash)+mid(X(1),212,'v rms',C.b)+ln(`M${X(e)} 190V60`,C.g,3)+lab(Math.min(270,X(e)-40),50,'escape',C.g)+ln(`M${X(6)} 190v14`,C.s,3)+mid(X(6),222,'6',C.s)+lab(150,100,'tail: very few,')+lab(150,122,'but never zero')},alt:'Maxwell curve and escape speed',sync:'q',
+ steps:[{p:'Allowed: v<sub>rms</sub> = 3000 ÷ 6 = 500 m/s.'},
+ {p:'T = M v² ÷ (3R).',q:'With M = 0.028: T = ?',o:['281 K','93 K','500 K'],c:0,r:'0.028 × 250 000 ÷ 24.9 = 281.'},
+ {p:'And hydrogen (M = 2)?',q:'The highest temperature would be …',o:['20 K','280 K','3900 K'],c:0,r:'14 times lighter: 14 times colder. So the Earth has lost its hydrogen, and Jupiter has not.'},
+ {p:'Not the mean molecule decides, but the fastest ones.'}],
+ res:'kept for billions of years: v<sub>esc</sub> > about 6 v<sub>rms</sub>',
+ ck:[()=>{const f=pick([3,5,6,7]);const nm={3:'one atom (helium)',5:'two atoms, rigid (nitrogen)',6:'a bent molecule, rigid (water vapour)',7:'two atoms that also vibrate'}[f];return{q:`Your new air needs heating. How many J does 1 mol of a gas with <b>${nm}</b> need for 10 K at constant volume? (R = 8.3)`,a:f/2*83,u:'J',h:'Count the ways f. Then C<sub>V</sub> = f/2 · R.',s:`f = ${f}: ${f/2} × 8.3 × 10 = ${n1(f/2*83)} J.`,t:[[(f/2+1)*83,'That is at constant <b>pressure</b>.'],[f*83,'Each way gets <b>½</b> R.'],[f===7?6*41.5:f===5?124.5:207.5,f===7?'Vibration adds two.':'Count the ways of moving again.']]}}]},
+{n:'The demon at the door',boss:1,btn:'Open the door',sec:4,v:{},
+ wait:'The demon sorts molecules at the last door: fast ones to one side, slow ones to the other. He asks three questions.',won:'He loses count. Open the door!',freed:'The gases mix, and nobody can ever sort them again. Welcome home!',
+ make(S){const [a,b]=pick([[1,1],[3,1],[1,3],[2,1],[1,2]]),[g,M]=pick([['oxygen',32],['nitrogen',28]]),T=pick([300,400,500]),Cv=(1.5*a+2.5*b)/(a+b),U=(1.5*a+2.5*b)*8.3*T;Object.assign(S,{a,b,g,M,T0:T,Cv,U,ga:1+1/Cv,ra:Math.sqrt(M/4)});return{
+  text:`<p>Behind the door: <b>${a} mol helium</b> and <b>${b} mol ${g}</b> (M = ${M}, rigid), both at <b>${T} K</b>. R = 8.3.</p><p>Three right answers, and he lets you through.</p>`,
+  hits:[{q:'<b>Hit 1.</b> How many <b>kJ</b> of inner energy do both gases have together?',a:U/1000,u:'kJ',h:'U = f/2 · nRT for each gas. Helium 3 ways, '+g+' 5.',s:`(1.5 × ${a} + 2.5 × ${b}) × 8.3 × ${T} = ${Math.round(U)} J = ${(U/1000).toFixed(2)} kJ.`,t:[[1.5*(a+b)*8.3*T/1000,g+' also turns: 5 ways.'],[U,'That is in joule.'],[(2.5*a+3.5*b)*8.3*T/1000,'Inner energy takes C<sub>V</sub>, not C<sub>p</sub>.']]},
+  {q:'<b>Hit 2.</b> The door opens, they mix. Find γ of the mixture (two decimals).',a:1+1/Cv,u:'',h:'Mean of C<sub>V</sub> over the moles. Then C<sub>p</sub> = C<sub>V</sub> + R.',s:`C<sub>V</sub> = ${Cv.toFixed(2)} R, γ = ${(Cv+1).toFixed(2)} ÷ ${Cv.toFixed(2)} = ${(1+1/Cv).toFixed(2)}.`,t:[[Cv,'That is C<sub>V</sub> in units of R.']]},
+  {q:`<b>Hit 3.</b> How many times as fast (rms) are the helium atoms as the ${g} molecules?`,a:Math.sqrt(M/4),u:'times',h:'Same temperature, same energy of flying.',s:`√(${M}/4) = ${Math.sqrt(M/4).toFixed(2)}.`,t:[[M/4,'Take the root.'],[1,'Equal energy, not equal speed.'],[2/Math.sqrt(M),'Upside down: helium is lighter.']]}]}},
+ calc(S){S.T=4},
+ draw(S,f,{boss}){const d=boss.hp>0,x0=60,y0=96,w=270,h=200,m=d?0:f,o=d?0:Math.min(1,f*4);let g='';for(let i=0;i<30;i++){const he=i<15,k=he?1.5:.6,a=fr(i*.618)*.9+.05,b=fr(i*.382+.2)*2,u=(he?a:1+a)+(i%2?1:-1)*(d?0:0),xx=d||f===0?x0+5+(he?0:300)+(w-10)*tri(a*2+f*3*k*(i%2?1:-1)):x0+5+(w*2+30-10)*tri((he?a*.48:.52+a*.48)+1+f*2.4*k*(i%2?1:-1)),yy=y0+5+(h-10)*tri(b+f*3*k);g+=ci(n1(xx),n1(yy),he?4:8,he?C.g:C.b)}
+  let s=rc(0,0,720,366,d?'#d9cfe6':'#eef0fb')+rc(0,300,720,66,'#b9a5c9')+rc(x0,y0,w*2+30,h,'#fff',`stroke="${C.i}" stroke-width="5"`)+rc(x0+w,y0,30,h*.32,C.i)+rc(x0+w,y0+h*.68,30,h*.32,C.i)+g+rc(x0+w+8,y0+h*.32-o*h*.3,14,h*.36,'#a8571a',`stroke="${C.i}" stroke-width="2"`)+lab(x0,y0-12,'helium',C.g)+lab(x0+w*2-40,y0-12,S.g||'',C.b);
+  const X=x0+w+15-(d?0:f*60),Y=y0-4;
+  return s+`<g transform="translate(${X} ${Y})"><path d="M-22 0Q-30 -50 0 -52Q30 -50 22 0z" fill="#b3202a" stroke="${C.i}" stroke-width="2.5"/><path d="M-16 -46L-24 -68L-6 -52M16 -46L24 -68L6 -52" fill="#b3202a" stroke="${C.i}" stroke-width="2.5"/>${ci(-8,-32,5,'#fff')}${ci(8,-32,5,'#fff')}${ci(-7,-31,2.4,C.i)}${ci(9,-31,2.4,C.i)}${d?ln('M-9 -16q9 7 18 0',C.i,2.5):ci(0,-16,4,C.i)}${ln('M22 -14q24 4 26 -22q0 -12 12 -8','#b3202a',4)}<path d="M56 -52l14 8l-10 8z" fill="#b3202a"/></g>`+(d?hp(590,40,boss):lab(x0+w+40-f*60,y0-50,'12 … 13 … oh no!',C.g))},
+ read:(S,f,b)=>b.hp?[['energy','?'],['γ','?'],['ratio of speeds','?']]:[['energy',(S.U/1000).toFixed(2)+' kJ'],['γ',S.ga.toFixed(2)],['ratio of speeds',S.ra.toFixed(2)]],key:''}],
+idea:'Temperature is the mean energy of flying. Pressure is drumming. And one number f gives all heat capacities.',
+teach:{q:'A friend says: "Oxygen and helium have the same temperature, so their molecules are equally fast." Explain in two sentences.',a:'Equal temperature means equal mean energy of flying, ½ m v². The helium atom is eight times lighter, so it must be √8, about 2.8 times, faster to have the same energy.'},
+reward:{t:'Reward: why the demon cannot win',p:'Maxwell invented this demon in 1867. If he could sort fast and slow molecules for nothing, one side would get hot by itself and we had free energy for ever. For a hundred years nobody could say exactly what is wrong. The answer: he must remember what he saw, and sooner or later clear his memory. Clearing one bit costs at least the energy k T ln 2. So information is physics, and the second law is safe.'}});
+
+}
+</script></body></html>

@@ -1,0 +1,128 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8">
+<title>The polar station</title>
+<meta name="claude:search" content="An interactive thermal physics game for JEE students at a polar station: heat a ring until it fits on a wheel, cool tea with ice, choose the thickness of a wall, read the temperature of a star from its colour, time a bottle of milk, then a frost giant boss question on melting, heating time and radiation. Each stage has a guess, a simulator, steps and a question with new numbers. Hand-written notebook look.">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<link rel="stylesheet" href="quest.css"></head><body>
+<header class="w"><h1>The polar station</h1><p>Your first winter at the pole. Five jobs between ice and fire, and something large sleeps in the glacier.</p><div id="xp"></div></header>
+<nav class="w" id="map" aria-label="Stages"></nav>
+<main class="w"><section id="sim" aria-label="Simulator"><svg id="riv" viewBox="0 0 720 366" role="img" aria-label="Moving picture of this stage"></svg>
+<div id="ctl"><div id="read"></div><div id="sl"></div><div><button class="go" id="run">Launch</button></div><div id="say" role="status"></div><div id="key"></div></div></section>
+<section id="les"></section></main>
+<div class="w foot"><button id="free">Revision mode: open all stages</button><a href="../index.html">All games and flash sheets</a></div>
+<script src="quest.js"></script>
+<script>
+{
+const C={b:'#1d5fb8',s:'#0c7d74',g:'#b3202a',i:'#1c2454',m:'#59608a'},
+ mid=(x,y,s,c=C.i)=>txt(x,y,s,`text-anchor="middle" style="fill:${c}"`),
+ lab=(x,y,s,c=C.i,a='start')=>txt(x,y,s,`text-anchor="${a}" style="fill:${c}"`),
+ rc=(x,y,w,h,c,o='')=>`<rect x="${x}" y="${y}" width="${Math.max(0,w)}" height="${Math.max(0,h)}" fill="${c}" ${o}/>`,
+ ci=(x,y,r,c,o='')=>`<circle cx="${x}" cy="${y}" r="${r}" fill="${c}" ${o}/>`,
+ ln=(d,c=C.i,w=2.5,o='')=>`<path d="${d}" fill="none" stroke="${c}" stroke-width="${w}" stroke-linecap="round" stroke-linejoin="round" ${o}/>`,
+ dash='stroke-dasharray="7 7"',hp=(x,y,b)=>[0,1,2].map(i=>rc(x+i*39,y,33,14,i<b.hp?'#d2452c':'#fff',`rx="7" stroke="#1c2454" stroke-width="2"`)).join('');
+const snow=(c='#cfe0f2',g=300)=>rc(0,0,720,366,c)+`<path d="M0 ${g-30}L90 ${g-110}L170 ${g-50}L270 ${g-140}L390 ${g-40}L520 ${g-120}L640 ${g-50}L720 ${g-90}V366H0z" fill="#b4cbe4"/>`+rc(0,g,720,366-g,'#f6fbff')+Array.from({length:24},(_,i)=>ci((i*131)%720,(i*73)%g,2,'#fff')).join(''),
+ mixc=(a,b,t)=>{t=Math.max(0,Math.min(1,t));return 'rgb('+a.map((v,i)=>Math.round(v+(b[i]-v)*t)).join(',')+')'},
+ thermo=(x,y,h,t,lo,hi)=>{const q=Math.max(0,Math.min(1,(t-lo)/(hi-lo)));return rc(x-8,y,16,h,'#fff',`rx="8" stroke="${C.i}" stroke-width="2.5"`)+rc(x-4,y+h-8-(h-16)*q,8,(h-16)*q+10,C.g)+ci(x,y+h+6,14,C.g,`stroke="${C.i}" stroke-width="2.5"`)},
+ flame=(x,y,s)=>`<g transform="translate(${x} ${y}) scale(${s})"><path d="M-14 0q-10 -22 4 -36q0 10 7 12q-3 -20 8 -29q0 16 8 22q8 14 0 31z" fill="#f08a3c"/><path d="M-6 0q-5 -12 4 -20q7 8 8 20z" fill="#ffe08a"/></g>`;
+Quest({key:'thermal',rank:['New here','Smith','Tea master','Wall builder','Star reader','Milk nurse','Station leader'],levels:[
+{n:'The ring on the wheel',btn:'Heat and try',sec:3.6,v:{q:80},sl:{q:['Temperature of the ring',0,360,20,' °C']},
+ story:'The sled wheel measures 1000 mm. The iron ring has 998 mm at −20 °C. It must get 1000.4 mm wide, then it slides on. Too hot, and the wood burns. (α = 1.2 · 10⁻⁵ per K)',
+ calc(S){S.d=998*1.2e-5*(S.q+20);S.D=998+S.d;S.fit=S.D>1000.3;S.hot=S.q>200;S.T=3.6},keep:S=>({}),
+ draw(S,f){const T=-20+(S.q+20)*Math.min(1,f*2),d=998*1.2e-5*(T+20),R=78+(d-2)*7,c=mixc([110,118,140],[240,110,50],T/330),x=f>.5&&S.fit?190+(f-.5)*2*250:190,wx=440,y=200,inp=S.fit&&f>.95;
+  return snow()+rc(wx-8,y,16,104,'#8a5a2b')+ci(wx,y,78,'#d9a566',`stroke="${C.i}" stroke-width="2.5"`)+[0,45,90,135].map(a=>ln(`M${wx-78*Math.cos(a/57.3)} ${y-78*Math.sin(a/57.3)}L${wx+78*Math.cos(a/57.3)} ${y+78*Math.sin(a/57.3)}`,'#8a5a2b',4)).join('')+ci(wx,y,12,'#8a5a2b')+`<circle cx="${Math.min(x,wx)}" cy="${y}" r="${R+5}" fill="none" stroke="${c}" stroke-width="10"/>`+(f>0&&f<.6?flame(150,300,.9)+flame(190,304,1.1)+flame(232,300,.9):'')+(inp&&S.hot?[0,1,2].map(i=>ci(wx-20+i*20,90-i*12,12+i*3,'#8c8f99')).join(''):'')+thermo(620,70,170,T,-20,360)+lab(560,50,Math.round(T)+' °C',C.g)},
+ read:(S,f)=>{const T=-20+(S.q+20)*Math.min(1,f*2);return[['ring',(998+998*1.2e-5*(T+20)).toFixed(1)+' mm'],['needed','1000.4 mm'],['wheel','1000 mm']]},key:'The growth is drawn much too large.',
+ guess:{q:'You heat the ring. What does the hole in it do?',o:['It gets smaller, the iron grows inwards','It gets larger','It stays'],c:1,r:'Like a photo that is enlarged: everything grows, holes too.'},
+ go:'Find the temperature at which the ring just slides on.',ok:S=>S.q===180,hit:'On it goes. When it cools it sits tight, without any screw.',miss:S=>S.q<180?`Only ${S.D.toFixed(1)} mm. Hotter!`:`${S.D.toFixed(1)} mm: it fits, but it is hotter than needed and the wood smokes.`,
+ pic:S=>{const k=60;return lab(20,34,'needed: 2.4 mm more')+rc(20,46,2.4*k,34,'#cdeae6',`stroke="${C.s}" stroke-width="2"`)+lab(20,120,`${S.q+20} K warmer gives ${S.d.toFixed(2)} mm`)+rc(20,132,S.d*k,34,'#f6b8a6',`stroke="${C.g}" stroke-width="2"`)+lab(20,206,'each 20 K: 0.24 mm')},alt:'Needed growth and growth',sync:'q',
+ steps:[{p:'Each length grows by the same part: ΔL = α L ΔT. The diameter is a length, too.',q:'How much must the ring grow?',o:['2.4 mm','0.4 mm','1000.4 mm'],c:0,r:'1000.4 − 998.'},
+ {p:'ΔT = 2.4 ÷ (998 × 1.2·10⁻⁵) = 200 K.',q:'So the temperature is …',o:['200 °C','180 °C','220 °C'],c:1,r:'Start at −20 °C: −20 + 200 = 180.'},
+ {p:'Area grows with 2α, volume with 3α. A liquid in a vessel: you see only the difference β − 3α.'},
+ {p:'After cooling the ring wants to be 998 mm, but the wheel holds it: it presses with the stress Y · strain (Solids).'}],
+ res:'ΔL = α L ΔT &nbsp; area 2α, volume 3α',
+ ck:[()=>{const a=pick([[1.2e-5,'1.2','steel'],[2e-5,'2','brass'],[1.8e-5,'1.8','bronze']]),T=pick([10,20,25,30]);return{q:`A pendulum clock with a ${a[2]} rod (α = ${a[1]}·10⁻⁵ per K) is right in winter. In summer it is ${T} K warmer. How many seconds does it lose per day?`,a:.5*a[0]*T*86400,u:'s',h:'Period ∝ √L, so half of the per cent. One day has 86 400 s.',s:`½ × ${a[1]}·10⁻⁵ × ${T} × 86 400 = ${(.5*a[0]*T*86400).toFixed(1)} s.`,t:[[a[0]*T*86400,'T ∝ √L: the ½ is missing.'],[.5*a[0]*T*3600,'That is per hour.']]}}]},
+{n:'Iced tea',btn:'Ice into the tea',sec:3.6,v:{q:60},sl:{q:['Ice of 0 °C',0,400,20,' g']},
+ story:'The captain wants his tea at exactly 20 °C. You have 300 g of tea at 80 °C and ice. (Melting: 80 cal per g. Water: 1 cal per g and degree.)',
+ calc(S){const m=S.q;S.left=24000-80*m;S.E=S.left>0?S.left/(300+m):0;S.ice=S.left>0?0:m-300;S.T=3.4},keep:S=>({}),
+ draw(S,f){const q=1-Math.exp(-4*f),m=S.q,T=f===0?80:f>.97?S.E:80+(S.E-80)*q,lv=(300+m*(f>0?1:0))*.25,ic=m-(m-S.ice)*q,col=mixc([150,190,214],[176,98,38],(T+5)/85*.6+.25);
+  const n=Math.ceil(ic/20),g=`<path d="M230 110V290Q230 306 250 306H410Q430 306 430 290V110" fill="none" stroke="${C.i}" stroke-width="5"/><path d="M430 150q54 0 54 44t-54 44" fill="none" stroke="${C.i}" stroke-width="5"/>`;
+  return snow()+rc(0,306,720,60,'#b5803f')+rc(233,304-lv,194,lv,col,'rx="6"')+Array.from({length:n},(_,i)=>{const x=f===0?250+(i%8)*22:246+(i%8)*23,y=f===0?30+Math.floor(i/8)*22:300-lv-6+Math.floor(i/8)*19+2*Math.sin(f*20+i);return rc(x,y,17,16,'#eaf6ff',`rx="3" stroke="#7fb2e5" stroke-width="1.5"`)}).join('')+g+(T>45?[0,1,2].map(i=>ln(`M${280+i*50} ${290-lv-12}q12 -14 0 -28q-12 -14 0 -28`,'#fff',3)).join(''):'')+thermo(600,80,180,T,-5,85)+lab(540,60,n1(T)+' °C',C.g)+ln(`M578 ${80+172-164*25/90}h44`,C.s,3)+lab(630,86+172-164*25/90,'20',C.s)},
+ read:(S,f)=>{const on=f>.97;return[['tea gives','24 000 cal'],['melting takes',80*S.q+' cal'],['in the end',on?(S.ice>0?'0 °C, ice left':n1(S.E)+' °C'):'…']]},key:'"Gives": when the tea is cooled down to 0 °C.',
+ guess:{q:'What takes more heat: melting 1 g of ice, or warming 1 g of water from 0 to 50 °C?',o:['Melting','Warming','Both the same'],c:0,r:'80 cal against 50 cal. That is why ice cools so well.'},
+ go:'Cool the tea to exactly 20 °C.',ok:S=>S.q===180,hit:'20 °C. The captain smiles.',miss:S=>S.ice>0?`0 °C, and ${Math.round(S.ice)} g of ice swim in it.`:S.E>20?`${n1(S.E)} °C: too warm. More ice.`:`${n1(S.E)} °C: too cold. Less ice.`,
+ pic:S=>{const k=.0135,m=S.q,a=Math.min(24000,80*m);return lab(20,30,'bank book, down to 0 °C')+rc(20,42,24000*k,40,'none',`stroke="${C.i}" stroke-width="2"`)+rc(20,42,a*k,40,'#a9d3f2')+rc(20+a*k,42,(24000-a)*k,40,'#f6b8a6')+rc(20,42,24000*k,40,'none',`stroke="${C.i}" stroke-width="2"`)+lab(20,110,'blue: spent on melting '+a+' cal',C.b)+lab(20,136,'red: left '+Math.max(0,24000-80*m)+' cal',C.g)+lab(20,176,S.left>0?`left ÷ ${300+m} g = ${n1(S.E)} °C`:'nothing left: 0 °C, ice remains')},alt:'Bank book of heat',sync:'q',
+ steps:[{p:'We do not know how it ends. So first bring the tea down to 0 °C on paper: 300 × 80 = 24 000 cal.'},
+ {p:'Melting m grams costs 80 m.',q:'What happens with more than 300 g of ice?',o:['All melts, below 0 °C','Not all melts, it stays at 0 °C'],c:1,r:'300 × 80 uses up all the money.'},
+ {p:'The rest warms <b>all</b> the water, tea and melted ice: 24 000 − 80 m = (300 + m) · 20.',q:'m = ?',o:['180 g','225 g','300 g'],c:0,r:'24 000 − 6000 = 100 m.'},
+ {p:'Test: 180 g take 14 400 cal for melting and 3600 for warming. The tea gives 300 × 60 = 18 000. ✓'}],
+ res:'given = taken &nbsp; Q = m c ΔT, Q = m L &nbsp; first everything to 0 °C',
+ ck:[()=>{const [s,w]=pick([[10,0],[20,0],[5,0],[30,0]]);const ice=s*8;return{q:`${s} g of <b>steam</b> at 100 °C are led onto ice of 0 °C. How many grams of ice can it melt, if everything ends at 0 °C? (condensing: 540 cal/g, melting 80 cal/g)`,a:ice,u:'g',h:'Steam first condenses, then the water cools to 0 °C.',s:`${s} × (540 + 100) = ${s*640} cal, ÷ 80 = ${ice} g.`,t:[[s*540/80,'The hot water from the steam also cools down.'],[s*100/80,'You forgot the 540 cal of condensing.']]}}]},
+{n:'The warm wall',btn:'Winter night',sec:3.4,v:{q:6},sl:{q:['Thickness of the foam',2,40,2,' cm']},
+ story:'Outside −40 °C, inside it shall be 20 °C. The hut has 60 m² of wall, the heater gives 600 W. How thick must the foam be? (K = 0.03 W per m and K)',
+ calc(S){S.H=.03*60*60/(S.q/100);S.Ti=-40+600*S.q/100/(.03*60);S.T=3.2},keep:S=>({}),
+ draw(S,f,{stage}){const w=S.q*1.3,T=20+(S.Ti-20)*(f?1-Math.exp(-4*f):0),x=230,y=130,W=250,H=170,ok=S.q===18;
+  return snow('#3c4f7a')+[...Array(16)].map((_,i)=>ci((i*97)%720,(i*53)%160,1.6,'#fff')).join('')+rc(x-w,y-w,W+2*w,H+w,'#f4d98b',`stroke="${C.i}" stroke-width="2.5"`)+rc(x,y,W,H,mixc([150,185,225],[255,214,160],(T+20)/60))+`<path d="M${x-w-16} ${y-w}L${x+W/2} ${y-w-60}L${x+W+w+16} ${y-w}z" fill="#8a4a2e" stroke="${C.i}" stroke-width="2.5"/>`+rc(x+20,y+H-46,40,46,'#4b5573',`rx="5" stroke="${C.i}" stroke-width="2"`)+flame(x+40,y+H-6,.55)+`<g transform="translate(${x+150} ${y+H})">${ci(0,-52,11,'#f3d3ae')}${ln('M0 -41V-16M0 -34l-14 10M0 -34l14 10M0 -16l-9 16M0 -16l9 16',T<8?'#3a6fb0':C.g,5)}${T<8&&f?lab(18,-60,'brrr!',C.b):T>32&&f?lab(18,-60,'phew!',C.g):''}</g>`+(stage&&f?[0,1,2].map(i=>arrow(x+W-4,y+30+i*48,x+W+w+14+Math.min(90,S.H*.03),y+30+i*48,'#ff9d5c')).join(''):'')+thermo(640,90,150,T,-40,60)+txt(590,70,Math.round(T)+' °C','style="fill:#fff"')+txt(30,50,'outside −40 °C','style="fill:#fff"')},
+ read:(S,f)=>[['at 20 °C the wall loses',Math.round(S.H)+' W'],['heater','600 W'],['inside in the end',f<.97?'…':Math.round(S.Ti)+' °C']],key:'',
+ guess:{q:'You make the foam twice as thick. What happens to the loss of heat (same temperatures)?',o:['It falls to half','It falls to a quarter','It stays'],c:0,r:'Twice the resistance, half the current. Like Ohm\'s law.'},
+ go:'Choose the foam so that it gets exactly 20 °C inside.',ok:S=>S.q===18,hit:'Cosy! 18 cm. In = out: 600 W.',miss:S=>S.Ti<20?`It gets only ${Math.round(S.Ti)} °C inside.`:`${Math.round(S.Ti)} °C: everybody sweats.`,
+ pic:S=>{const k=.11;return lab(20,30,'heater gives 600 W')+rc(20,42,600*k*1.6,34,'#f6b8a6',`stroke="${C.g}" stroke-width="2"`)+lab(20,110,`wall loses ${Math.round(S.H)} W (at 20 °C inside)`)+rc(20,122,Math.min(360,S.H*k*1.6),34,'#cfe6fa',`stroke="${C.b}" stroke-width="2"`)+lab(20,196,'R = L ÷ (K A) = '+(S.q/100/1.8).toFixed(3)+' K per W',C.s)},alt:'Heat in and out',sync:'q',
+ steps:[{p:'Steady means: heat in = heat out. The heater gives 600 W, so the wall must lose 600 W.'},
+ {p:'H = ΔT ÷ R with R = L/(K A).',q:'How large is ΔT?',o:['20 K','40 K','60 K'],c:2,r:'From −40 to 20.'},
+ {p:'So R must be 60/600 = 0.1 K per W.',q:'L = R K A = ?',o:['0.18 m','1.8 m','0.018 m'],c:0,r:'0.1 × 0.03 × 60.'},
+ {p:'Two layers in a row: add their R. The layer with the largest R takes the largest drop of temperature.'}],
+ res:'H = ΔT ÷ R, R = L ÷ (K A) &nbsp; in a row: R add',
+ ck:[()=>{const n=pick([2,3,4,1.5]),T=pick([100,120,60,200]);return{q:`Two rods of equal size in a row. The one at the hot end (${T} °C) conducts ${n} times as well as the one at the cold end (0 °C). Temperature at the joint?`,a:T*n/(n+1),u:'°C',h:'Resistances 1 : '+n+'. The bad conductor takes the larger drop.',s:`The hot-side rod takes 1 of ${n+1} parts: ${T} − ${+(T/(n+1)).toFixed(1)} = ${+(T*n/(n+1)).toFixed(1)} °C.`,t:[[T/(n+1),'The other way round: the <b>good</b> conductor has the small drop.'],[T/2,'Only for equal rods.']]}}]},
+{n:'The star thermometer',btn:'Compare',sec:2.6,v:{q:3600},sl:{q:['Temperature of your model',3000,8000,200,' K']},
+ story:'Long night, clear sky. You measured the light of a star (white dots): most of it at 580 nm. Move your model curve until it fits.',
+ calc(S){S.l=2900/S.q*1000;S.T=2.4},keep:S=>({}),
+ draw(S,f){const X=l=>70+l*.24*1,B=(l,T)=>1/(l/1000)**5/(Math.exp(Math.min(600,14400/(l*T/1000)/1000*1))-1),b=(l,T)=>{const u=l/1000;return 1/u**5/(Math.exp(Math.min(600,14388/(u*T)))-1)},M=b(580,5000),Y=v=>300-120*v/M,pk=S.l;let d='',T=S.q;for(let l=120;l<=2400;l+=20)d+=(d?'L':'M')+n1(X(l))+' '+n1(Math.max(-20,Y(b(l,T))));
+  let h=rc(0,0,720,366,'#151b3d')+[[380,'#5a3fd0'],[450,'#3f6be0'],[500,'#35b8b0'],[550,'#4fc05a'],[590,'#e6d23c'],[620,'#f0983c'],[660,'#e04a38']].map(([l,c],i,a)=>rc(X(l),302,X((a[i+1]||[750])[0])-X(l)+.5,12,c)).join('');
+  for(let l=200;l<=2300;l+=100)h+=ci(X(l),Y(b(l,5000))+((l*7)%9-4)*.6,4,'#fff');
+  const v=T<3800?'#ff9a5c':T<4800?'#ffc27a':T<5600?'#ffe9a8':T<6800?'#fffdf0':'#cfdcff';
+  return h+ln('M70 300H640M70 300V30','#9aa6cf',2)+[500,1000,1500,2000].map(l=>txt(X(l),340,l,'text-anchor="middle" style="fill:#9aa6cf"')).join('')+txt(560,358,'wavelength in nm','style="fill:#9aa6cf"')+ln(d,'#ffcf5c',3.5)+ln(`M${X(pk)} 300V${Math.max(10,Y(b(pk,T)))}`,'#ffcf5c',1.5,dash)+ci(600,100,30+4*Math.sin(f*9),v)+txt(600,160,'your model','text-anchor="middle" style="fill:#fff"')},
+ read:S=>[['peak of your model',Math.round(S.l)+' nm'],['peak of the star','580 nm'],['power per m²',n1(5.67e-8*S.q**4/1e6)+' MW']],key:'White: the star. Yellow: your model.',
+ guess:{q:'One star looks red, another one blue. Which one is hotter?',o:['The red one','The blue one'],c:1,r:'Hotter means shorter waves. On taps it is painted the wrong way round.'},
+ go:'Make your curve fit the white dots.',ok:S=>S.q===5000,hit:'It fits: 5000 K. You read the temperature of a star!',miss:S=>S.q<5000?`Your peak is at ${Math.round(S.l)} nm: too far right, and too weak. Hotter!`:`Your peak is at ${Math.round(S.l)} nm: too far left, and too strong. Colder!`,
+ pic:S=>{const q=S.q/5000;return lab(20,30,'λ × T = 2.9 million nm K')+rc(20,44,Math.min(300,S.l*.12),30,'#f6e0a0','stroke="#a87400" stroke-width="2"')+lab(20,98,'peak '+Math.round(S.l)+' nm')+lab(20,140,'power compared with 5000 K: '+n1(q)+'⁴ = '+n1(q**4),C.g)+rc(20,152,Math.min(360,q**4*55),30,'#f6b8a6',`stroke="${C.g}" stroke-width="2"`)},alt:'Peak and power',sync:'q',
+ steps:[{p:'Every body glows. The peak moves with the temperature: λ T = 2.9·10⁻³ m K (Wien).',q:'T = ?',o:['5000 K','2000 K','5000 °C'],c:0,r:'2.9·10⁻³ ÷ 580·10⁻⁹ = 5000 K.'},
+ {p:'All light together: P = σ A T⁴ (Stefan).',q:'Twice as hot in kelvin: how much more power?',o:['2 times','4 times','16 times'],c:2,r:'2⁴.'},
+ {p:'Now the best: power and temperature give the <b>size</b>: P ∝ R² T⁴. So we know how large stars are, although they are only points.'}],
+ res:'λ T = 2.9·10⁻³ m K &nbsp; P = σ A T⁴',
+ ck:[()=>{const [t,r]=pick([[2,.1],[2,2],[3,.5],[.5,10],[.5,100],[2,10]]);return{q:`A star is ${t} times as hot as the Sun (in kelvin) and has ${r} times its radius. How many times the power of the Sun does it radiate?`,a:r*r*t**4,u:'times',h:'P ∝ R² T⁴.',s:`${r}² × ${t}⁴ = ${+(r*r).toFixed(4)} × ${t**4} = ${+(r*r*t**4).toFixed(4)}.`,t:[[r*t**4,'The area goes with R².'],[r**3*t**4,'The surface radiates, not the volume.'],[r*r*t,'T to the power 4!']]}}]},
+{n:'Milk for the seal',btn:'Wait 20 minutes',sec:4.2,v:{q:60},sl:{q:['Temperature of the milk now',40,98,2,' °C']},
+ story:'A baby seal needs milk at 30 °C. You will be there in 20 minutes. It is 10 °C in the room, and the excess over the room halves every 10 minutes. How hot must you fill the bottle?',
+ calc(S){S.E=10+(S.q-10)/4;S.T=4},keep:S=>({}),
+ draw(S,f){const t=20*f,T=10+(S.q-10)*.5**(t/10),X=t=>380+14*t,Y=T=>310-2.7*T;let d='';for(let i=0;i<=40*f;i++){const u=i/2;d+=(d?'L':'M')+n1(X(u))+' '+n1(Y(10+(S.q-10)*.5**(u/10)))}
+  const ok=Math.abs(S.E-30)<.1,end=f>.98;
+  return snow('#dfeaf6',320)+rc(360,20,340,310,'#fffdf5',`rx="8" stroke="${C.m}" stroke-width="1.5"`)+ln(`M380 310H680M380 310V40`,C.i,2)+ln(`M380 ${Y(10)}H680`,C.s,2,dash)+lab(560,Y(10)+20,'room 10 °C',C.s)+ln(`M380 ${Y(30)}H680`,'#a87400',2,dash)+lab(600,Y(30)-6,'30 °C','#a87400')+ln(`M${X(10)} 310v6M${X(20)} 310v6`,C.i,2)+mid(X(10),328,'10')+mid(X(20),328,'20 min')+(d?ln(d,C.g,3.5):'')+ci(X(t),Y(T),7,C.g)
+   +`<g transform="translate(90 318)">${rc(-22,-110,44,110,'#fff',`rx="10" stroke="${C.i}" stroke-width="2.5"`)}${rc(-19,-80,38,77,mixc([240,240,235],[246,190,150],(T-10)/80),'rx="7"')}${rc(-14,-128,28,18,'#e08a7a',`rx="4" stroke="${C.i}" stroke-width="2"`)}</g>`+mid(90,176,n1(T)+' °C')
+   +`<g transform="translate(240 318)"><path d="M-70 0Q-80 -40 -30 -52Q-20 -96 12 -96Q48 -94 44 -56Q66 -30 60 0z" fill="#e9eef5" stroke="${C.i}" stroke-width="2.5"/>${ci(2,-66,5,C.i)}${ci(28,-66,5,C.i)}${ci(15,-54,5,C.i)}<path d="M${end&&ok?'4 -46q11 12 22 0':'6 -40q9 -8 18 0'}" fill="none" stroke="${C.i}" stroke-width="2.5"/>${ln('M12 -50l-22 -4M12 -48l-22 4M18 -50l22 -4M18 -48l22 4',C.i,1.2)}</g>`},
+ read:(S,f)=>{const T=10+(S.q-10)*.5**(2*f);return[['time',Math.round(20*f)+' min'],['milk',n1(T)+' °C'],['excess over the room',n1(T-10)+' K']]},key:'',
+ guess:{q:'In the first 10 minutes it cools by 40 degrees. And in the next 10?',o:['40 degrees again','20 degrees','10 degrees'],c:1,r:'The excess halves, so the loss halves, too.'},
+ go:'Fill the bottle so that it has 30 °C after 20 minutes.',ok:S=>S.q===90,hit:'The seal drinks. 90 °C at the start.',miss:S=>`${n1(S.E)} °C: too ${S.E>30?'hot':'cold'} for the seal.`,
+ pic:S=>{const e=S.q-10,k=1.9;return lab(20,26,'excess over the room')+[e,e/2,e/4].map((v,i)=>rc(40+i*110,200-v*k,60,v*k,'#f6b8a6',`stroke="${C.g}" stroke-width="2"`)+mid(70+i*110,192-v*k,n1(v))+mid(70+i*110,222,i*10+' min')).join('')+ln('M30 200H360',C.s,3)+arrow(108,120,144,140,C.m)+arrow(218,150,254,165,C.m)},alt:'The excess halves',sync:'q',
+ steps:[{p:'The loss of heat is in proportion to the excess T − T₀ (Newton). So equal times mean equal <b>factors</b>.'},
+ {p:'In the end 30 °C in a room of 10 °C.',q:'Which excess is that?',o:['30 K','20 K','40 K'],c:1,r:'Always subtract the room first.'},
+ {p:'Go backwards: 10 minutes earlier twice as much, 40. Again 10 minutes: 80.',q:'So the milk starts at …',o:['80 °C','90 °C','120 °C'],c:1,r:'80 + 10. Do not forget to add the room again.'},
+ {p:'Where does it come from? T⁴ − T₀⁴ ≈ 4T₀³ (T − T₀) for small excess.'}],
+ res:'(T − T₀) falls by equal factors in equal times',
+ ck:[()=>{const [r,a,b]=pick([[20,80,50],[30,60,50],[20,60,40],[25,85,65],[10,90,50],[20,70,50]]),c=r+(b-r)**2/(a-r);return{q:`In a room of ${r} °C a body cools from ${a} to ${b} °C in 10 minutes. Which temperature does it have after 10 more minutes?`,a:c,u:'°C',h:`Excess ${a-r} → ${b-r}. The same factor again.`,s:`${b-r} × ${b-r}/${a-r} = ${n1(c-r)}, plus ${r}: ${n1(c)} °C.`,t:[[2*b-a,'It does not fall by equal steps, but by equal factors.'],[b*b/a,'Take the factor of the <b>excess</b>, not of the temperature.'],[c-r,'Add the room again.']]}}]},
+{n:'The frost giant',boss:1,btn:'Light the heater',sec:4,v:{},
+ wait:'The frost giant has stepped on your antenna. Three right answers melt his armour.',won:'You know his armour. Light the heater!',freed:'He is not angry at all. He was only cold!',
+ make(S){const [m,t,P]=pick([[5,40,7],[10,20,3],[2,40,2],[10,40,10],[4,20,2.1]]),[l,K]=pick([[2.9,1000],[1.45,2000],[5.8,500],[7.25,400]]),Q=m*(2.1*t+336);Object.assign(S,{m,t0:t,P,l,K,Q,mi:Q/P/60});return{
+  text:`<p>His armour is <b>${m} kg</b> of ice at <b>−${t} °C</b>. You have a heater of <b>${P} kW</b> that gives all its heat to the ice. His eye glows, strongest at <b>${l} µm</b>.</p><p>Ice: 2.1 kJ per kg and K. Melting: 336 kJ per kg.</p>`,
+  hits:[{q:'<b>Hit 1.</b> How many <b>kJ</b> are needed to turn the armour into water of 0 °C?',a:Q,u:'kJ',h:'First warm the ice up to 0 °C, then melt it.',s:`${m} × (2.1 × ${t} + 336) = ${m} × ${+(2.1*t+336).toFixed(1)} = ${Math.round(Q)} kJ.`,t:[[m*336,'The ice is colder than 0 °C. Warm it first.'],[m*(4.2*t+336),'4.2 is for water. Ice takes 2.1.'],[m*2.1*t,'Now it is at 0 °C, but still ice.']]},
+  {q:'<b>Hit 2.</b> How many <b>minutes</b> must the heater run?',a:Q/P/60,u:'min',h:'1 kW is 1 kJ per second.',s:`${Math.round(Q)} ÷ ${P} = ${Math.round(Q/P)} s = ${n1(Q/P/60)} min.`,t:[[Q/P,'Those are seconds.'],[Q*P/60,'Energy ÷ power.']]},
+  {q:'<b>Hit 3.</b> How hot is his glowing eye, in <b>kelvin</b>?',a:K,u:'K',h:'Wien: λ T = 2.9·10⁻³ m K = 2900 µm K.',s:`2900 ÷ ${l} = ${K} K.`,t:[[K-273,'Asked is kelvin. Wien needs no change.'],[2900*l,'λ <b>times</b> T is constant, so divide.']]}]}},
+ calc(S){S.T=4},
+ draw(S,f,{boss}){const d=boss.hp>0,q=d?0:Math.min(1,f*1.3),x=350,a=1-q;let h=snow(d?'#7f9cc6':'#a9c4e4',310);
+  h+=`<g transform="translate(${x} 310)"><path d="M-80 0V-150Q-76 -210 0 -214Q76 -210 80 -150V0H30V-36H-30V0z" fill="#8fb0d8" stroke="${C.i}" stroke-width="3"/><path d="M-80 -140Q-126 -110 -112 -50M80 -140Q126 -110 112 -50" stroke="#8fb0d8" stroke-width="26" fill="none" stroke-linecap="round"/>${ci(-26,-160,13,'#fff',`stroke="${C.i}" stroke-width="2"`)}${ci(26,-160,15,d?'#ff7a3c':'#fff',`stroke="${C.i}" stroke-width="2"`)}${ci(-24,-159,5,C.i)}${ci(26,-159,5,d?'#ffe08a':C.i)}${d?ln('M-44 -184l30 10M44 -184l-30 10',C.i,5)+`<path d="M-26 -122l9 -8l9 8l9 -8l9 8l9 -8l9 8" fill="none" stroke="${C.i}" stroke-width="3.5"/>`:`<path d="M-24 -130q24 22 48 0" fill="none" stroke="${C.i}" stroke-width="4"/>`}`;
+  if(a>.02)h+=`<g opacity="${a}"><path d="M-88 -6V-100L-60 -116L-20 -100L20 -116L60 -100L88 -112V-6H36V-44H-36V-6z" fill="#e6f5ff" stroke="#7fb2e5" stroke-width="3"/><path d="M-74 -196L-60 -244L-38 -208L-16 -258L8 -210L32 -250L50 -204L74 -234L72 -190Q0 -226 -74 -196z" fill="#e6f5ff" stroke="#7fb2e5" stroke-width="3"/>${[-70,-44,44,70].map((u,i)=>`<path d="M${u-7} -8h14l-7 ${22+i*3}z" fill="#e6f5ff"/>`).join('')}</g>`;
+  h+='</g>'+(q>0?`<ellipse cx="${x}" cy="316" rx="${150*q}" ry="${16*q}" fill="#8cc4ec"/>`:'')+rc(560,236,60,74,'#4b5573',`rx="6" stroke="${C.i}" stroke-width="2.5"`)+ln('M570 252H610M570 268H610M570 284H610',f>0&&!d?'#ff7a3c':'#8f9bb5',5)+(f>0&&!d?[0,1,2].map(i=>ln(`M${548-i*24} ${250+i*8}q-10 -10 0 -20q10 -10 0 -20`,'#ff9d5c',4)).join(''):'');
+  return h+(d?hp(560,90,boss):'')},
+ read:(S,f,b)=>b.hp?[['heat','?'],['time','?'],['eye','?']]:[['heat',Math.round(S.Q*f)+' kJ'],['time',n1(S.mi*f)+' min'],['eye',S.K+' K']],key:''}],
+idea:'Given = taken. Through a wall heat flows like current. And everything glows, its colour tells how hot.',
+teach:{q:'A friend says: "A woollen blanket warms the ice cream, so never wrap ice cream in wool." Explain in two sentences.',a:'Wool makes no heat, it only holds air that does not move, and resting air is a very bad conductor. So it slows the heat in both directions: you stay warm and the ice cream stays cold.'},
+reward:{t:'Reward: the oldest heat there is',p:'The whole sky glows, day and night, in all directions: like a perfect black body of 2.7 K, with its peak near 1 mm. It is the afterglow of the Big Bang, cooled down because the universe has grown. Two physicists, Penzias and Wilson, found it in 1965 as a hiss in their antenna. First they thought it came from the pigeons that lived in it.'}});
+
+}
+</script></body></html>

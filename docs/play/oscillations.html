@@ -1,0 +1,126 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8">
+<title>The clock tower</title>
+<meta name="claude:search" content="An interactive oscillations game for JEE students in a clock tower: set the length of a pendulum, open a gate at the right moment, shake a plate as strongly as possible without losing the coin, hit a figure out of its house, swing a heavy bell with small pushes, then an owl boss question on period, greatest speed and speed at a place. Each stage has a guess, a simulator, steps and a question with new numbers. Hand-written notebook look.">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<link rel="stylesheet" href="quest.css"></head><body>
+<header class="w"><h1>The clock tower</h1><p>The old clock maker has gone, and nothing swings as it should. Bring the tower back to life before the owl wakes up.</p><div id="xp"></div></header>
+<nav class="w" id="map" aria-label="Stages"></nav>
+<main class="w"><section id="sim" aria-label="Simulator"><svg id="riv" viewBox="0 0 720 366" role="img" aria-label="Moving picture of this stage"></svg>
+<div id="ctl"><div id="read"></div><div id="sl"></div><div><button class="go" id="run">Launch</button></div><div id="say" role="status"></div><div id="key"></div></div></section>
+<section id="les"></section></main>
+<div class="w foot"><button id="free">Revision mode: open all stages</button><a href="../index.html">All games and flash sheets</a></div>
+<script src="quest.js"></script>
+<script>
+{
+const C={b:'#1d5fb8',s:'#0c7d74',g:'#b3202a',i:'#1c2454',m:'#59608a'},
+ mid=(x,y,s,c=C.i)=>txt(x,y,s,`text-anchor="middle" style="fill:${c}"`),
+ lab=(x,y,s,c=C.i,a='start')=>txt(x,y,s,`text-anchor="${a}" style="fill:${c}"`),
+ rc=(x,y,w,h,c,o='')=>`<rect x="${x}" y="${y}" width="${Math.max(0,w)}" height="${Math.max(0,h)}" fill="${c}" ${o}/>`,
+ ci=(x,y,r,c,o='')=>`<circle cx="${x}" cy="${y}" r="${r}" fill="${c}" ${o}/>`,
+ ln=(d,c=C.i,w=2.5,o='')=>`<path d="${d}" fill="none" stroke="${c}" stroke-width="${w}" stroke-linecap="round" stroke-linejoin="round" ${o}/>`,
+ dash='stroke-dasharray="7 7"',hp=(x,y,b)=>[0,1,2].map(i=>rc(x+i*39,y,33,14,i<b.hp?'#d2452c':'#fff',`rx="7" stroke="#1c2454" stroke-width="2"`)).join('');
+const wall=(c='#ece3d2')=>rc(0,0,720,366,c)+Array.from({length:6},(_,r)=>Array.from({length:9},(_,i)=>rc(i*88-(r%2)*44,r*52,84,48,r%2?'#e3d8c3':'#e7ddc9','rx="3"')).join('')).join('')+rc(0,314,720,52,'#9b7a55')+ln('M0 314H720',C.i,2.5),
+ gear=(x,y,r,a,c='#c9a24a')=>`<g transform="translate(${x} ${y}) rotate(${a})">${Array.from({length:10},(_,i)=>`<rect x="-5" y="${-r-7}" width="10" height="12" fill="${c}" transform="rotate(${i*36})"/>`).join('')}${ci(0,0,r,c,`stroke="${C.i}" stroke-width="2"`)}${ci(0,0,r*.35,'#8a6a2a')}</g>`,
+ zg=(x,X,y,n=12,a=9,c=C.b)=>{let d=`M${x} ${y}`;for(let i=0;i<n;i++)d+=`L${n1(x+(X-x)*(.05+.9*(i+.5)/n))} ${y+(i%2?a:-a)}`;return ln(d+`L${X} ${y}`,c,3)};
+Quest({key:'oscillations',rank:['Visitor','Pendulum setter','Time reader','Coin keeper','Cuckoo maker','Bell ringer','Clock maker'],levels:[
+{n:'The great pendulum',btn:'Let it swing',sec:4,v:{q:.5},sl:{q:['Length of the pendulum',.25,2,.25,' m']},
+ story:'The hand of the clock moves one step in each half swing. It must be exactly one second. So the pendulum needs T = 2 s. (Take g = π² = 9.87 m/s²)',
+ calc(S){S.P=2*Math.sqrt(S.q);S.T=4},keep:S=>({}),
+ draw(S,f){const t=4*f,L=S.q*112,x0=250,y0=50,th=.3*Math.cos(2*Math.PI*t/S.P),x=x0+L*Math.sin(th),y=y0+L*Math.cos(th),n=Math.floor(t/(S.P/2)+.5*0);
+  return wall()+ln(`M${x0-60} ${y0}H${x0+60}`,C.i,7)+gear(x0-70,80,24,n*18)+ln(`M${x0} ${y0}V${y0+L+30}`,C.m,1.5,dash)+ln(`M${x0} ${y0}L${n1(x)} ${n1(y)}`,C.i,4)+ci(n1(x),n1(y),19,'#d9a520',`stroke="${C.i}" stroke-width="2.5"`)+ci(540,150,92,'#fff',`stroke="${C.i}" stroke-width="5"`)+Array.from({length:12},(_,i)=>{const a=i*Math.PI/6;return ln(`M${540+80*Math.sin(a)} ${150-80*Math.cos(a)}L${540+88*Math.sin(a)} ${150-88*Math.cos(a)}`,C.i,3)}).join('')+(a=>ln(`M540 150L${540+68*Math.sin(a)} ${150-68*Math.cos(a)}`,C.g,4))(n*Math.PI/6)+ci(540,150,6,C.i)+mid(540,272,'clock: '+n+' s')+mid(540,298,'true time: '+n1(t)+' s',C.s)},
+ read:S=>[['period',S.P.toFixed(2)+' s'],['half swing',(S.P/2).toFixed(2)+' s'],['needed','1 s']],key:'',
+ guess:{q:'You hang a heavier bob on the pendulum. What happens to its period?',o:['It gets longer','It gets shorter','It stays'],c:2,r:'Twice the weight pulls twice as strongly, but there is also twice the mass to move.'},
+ go:'Find the length for one step per second.',ok:S=>S.q===1,hit:'Tick, tock. One metre!',miss:S=>S.P<2?'The clock runs too fast. Longer!':'The clock runs too slowly. Shorter!',
+ pic:S=>{const X=L=>40+150*L,Y=T=>200-58*T;let d='';for(let L=0;L<=2.05;L+=.05)d+=(d?'L':'M')+n1(X(L))+' '+n1(Y(2*Math.sqrt(L)));return ln('M40 20V200H370')+ln(d,C.b,3.5)+ci(X(S.q),Y(S.P),7,C.g)+ln(`M${X(S.q)} ${Y(S.P)}V200`,C.g,1.5,dash)+lab(48,24,'period')+lab(300,240,'length in m')+[.25,1,2].map(L=>mid(X(L),220,L)).join('')+lab(210,150,'4 times the length:')+lab(210,172,'twice the period')},alt:'Period and length',sync:'q',
+ steps:[{p:'Near the lowest point the pendulum is called back with F = −(mg/L) x.',q:'Compare with a spring, F = −k x. So k = ?',o:['mg/L','gL','m/L'],c:0,r:'A long pendulum is a soft spring.'},
+ {p:'T = 2π √(m/k) = 2π √(L/g). The mass goes away.'},
+ {p:'2 = 2π √(L/π²) = 2 √L.',q:'L = ?',o:['0.25 m','1 m','4 m'],c:1,r:'So 1 m and 2 s belong together. Worth learning.'},
+ {p:'And the amplitude? For small swings it does not matter. At 60° the pendulum is already 7 % too slow.'}],
+ res:'T = 2π √(L ÷ g) &nbsp; no mass, no amplitude',
+ ck:[()=>{const t=pick([0,1]),a=pick([4,9,2.25,.25]),T0=pick([2,1,4]);return t?{q:`A pendulum has T = ${T0} s. It gets ${a} times as long. New period?`,a:T0*Math.sqrt(a),u:'s',h:'T ∝ √L.',s:`${T0} × √${a} = ${T0*Math.sqrt(a)} s.`,t:[[T0*a,'The root is missing.'],[T0/Math.sqrt(a),'Longer means slower.']]}:{q:`A block on a spring has T = ${T0} s. Its mass gets ${a} times as large. New period?`,a:T0*Math.sqrt(a),u:'s',h:'T = 2π √(m/k).',s:`${T0} × √${a} = ${T0*Math.sqrt(a)} s.`,t:[[T0*a,'The root is missing.'],[T0,'That is so for a pendulum. A spring does not grow with the mass.'],[T0/Math.sqrt(a),'Heavier means slower.']]}}]},
+{n:'The gate',btn:'Start from the middle',sec:3,v:{q:.9},sl:{q:['The gate opens after',0,1.5,.1,' s']},
+ story:'A weight swings up and down, 10 cm to each side, with T = 6 s. It starts in the middle and goes up. The small gate is at 5 cm: exactly half way. It opens only for a moment. When?',
+ calc(S){S.x=10*Math.sin(2*Math.PI*S.q/6);S.T=3},keep:S=>({x:S.x}),
+ draw(S,f){const t=1.6*f,a=2*Math.PI*t/6,k=11,cx=170,cy=180,R=110,px=cx+R*Math.cos(a),py=cy-R*Math.sin(a),X=400,op=f>0&&t>=S.q-.02&&t<S.q+.09,g=cy-5*k,xo=10*Math.sin(2*Math.PI*S.q/6);
+  return wall()+`<circle cx="${cx}" cy="${cy}" r="${R}" fill="#fffdf5" stroke="${C.m}" stroke-width="2"/>`+ln(`M${cx-R} ${cy}H${cx+R}`,C.m,1.5)+ln(`M${cx} ${cy}L${n1(px)} ${n1(py)}`,C.b,3.5)+ci(n1(px),n1(py),9,C.b)+(a>.1?`<path d="M${cx+40} ${cy}A40 40 0 0 0 ${n1(cx+40*Math.cos(a))} ${n1(cy-40*Math.sin(a))}" fill="none" stroke="${C.g}" stroke-width="2.5"/>`:'')+lab(cx+48,cy-10,Math.round(a*57.3)+'°',C.g)+ln(`M${n1(px)} ${n1(py)}H${X}`,C.g,1.5,dash)
+   +ln(`M${X} ${cy+R+14}V${cy-R-14}`,C.i,3)+[-10,-5,0,5,10].map(v=>ln(`M${X-6} ${cy-v*k}h12`,C.i,2)+lab(X-44,cy-v*k+6,v,C.m)).join('')+rc(X-16,n1(py-13),32,26,'#d2452c',`rx="5" stroke="${C.i}" stroke-width="2"`)
+   +rc(X+26,g-17,12,34,op?'#8ff0c0':'#8a5a2b',`stroke="${C.i}" stroke-width="2"`)+lab(X+16,g-24,op?'open!':'gate',op?C.s:C.i)+(f>0&&t>=S.q?ln(`M${X+20} ${n1(cy-xo*k)}h110`,C.g,2,dash)+lab(X+136,cy-xo*k+6,'was here',C.g):'')+mid(600,80,n1(t)+' s')},
+ read:(S,f)=>{const t=1.6*f;return[['time',t.toFixed(1)+' s'],['height now',n1(10*Math.sin(2*Math.PI*t/6))+' cm'],['gate opens at',S.q+' s']]},key:'Left: the wheel that turns evenly. Right: its shadow.',
+ guess:{q:'From the middle to the top it takes 1.5 s. When has it made half of this way?',o:['before half of the time','at half of the time','after half of the time'],c:0,r:'It is quickest in the middle and gets slower and slower.'},
+ go:'Open the gate at the moment when the weight is at 5 cm.',ok:S=>Math.abs(S.q-.5)<.01,hit:'Right through! 0.5 s, only a third of the time for half of the way.',miss:S=>S.x>5?`Too late: it is already at ${n1(S.x)} cm.`:`Too early: it is only at ${n1(S.x)} cm.`,
+ pic:S=>{const a=Math.PI*2*S.q/6,R=150;return `<path d="M40 200A${R} ${R} 0 0 0 40 200" fill="none"/>`+ln(`M40 200H240M40 200V30`,C.m,1.5)+`<path d="M190 200A150 150 0 0 0 40 50" fill="none" stroke="${C.i}" stroke-width="2"/>`+ln(`M40 200L${40+R*Math.cos(a)} ${200-R*Math.sin(a)}`,C.b,4)+ln(`M${40+R*Math.cos(a)} ${200-R*Math.sin(a)}H40`,C.g,2,dash)+ln(`M36 125h150`,C.s,2,dash)+lab(196,131,'half height',C.s)+lab(100,192,Math.round(a*57.3)+'°',C.b)+lab(250,60,'height '+n1(S.x)+' cm',C.g)+lab(250,86,S.q+' s of 6 s')},alt:'Angle and height',sync:'q',
+ steps:[{p:'The wheel turns evenly: 360° in 6 s, so 60° per second.'},
+ {p:'Height of the shadow: 10 · sin(angle).',q:'For which angle is this 5?',o:['45°','30°','60°'],c:1,r:'sin 30° = ½.'},
+ {p:'30° at 60° per second: <b>0.5 s</b>. That is T/12.',q:'And from 5 cm up to 10 cm?',o:['0.5 s','1 s','0.75 s'],c:1,r:'The remaining 60°: T/6. Twice as long for the same way.'},
+ {p:'So every question about times is a question about angles.'}],
+ res:'x = A sin(ωt) &nbsp; 0 → A/2: T/12 &nbsp; A/2 → A: T/6',
+ ck:[()=>{const T=pick([12,6,3,24,2.4]),[n,p]=pick([['from the centre to A/2',12],['from A/2 to the end point A',6],['from −A/2 to +A/2 (straight through the centre)',6],['from the centre to 0.71 A',8],['from the centre to the end point A',4]]);return{q:`A body swings harmonically with T = ${T} s. How long does it take ${n}?`,a:T/p,u:'s',h:'Draw the circle. Which angle does the point run through?',s:`${360/p}° of 360°: ${T} ÷ ${p} = ${+(T/p).toFixed(3)} s.`,t:[[p===12||p===6?T/8:T/12,'Times do not go like distances. Use the angle.'],[T/2,'A full period is four quarters.']]}}]},
+{n:'The coin',btn:'Shake',sec:3.2,v:{q:4},sl:{q:['Amplitude of the plate',2,20,1,' cm']},
+ story:'A plate shakes up and down with ω = 10 per second and a coin lies on it. Shake as strongly as possible, but the coin must not lift off! (g = 10 m/s²)',
+ calc(S){const A=S.q/100,w=10,dt=.004;let y=0,v=A*w,o=[],free=false,t=0;S.fl=false;while(t<1.9){const p=A*Math.sin(w*t),pv=A*w*Math.cos(w*t),pa=-w*w*A*Math.sin(w*t);if(!free&&pa<-10.001){free=true;S.fl=true;y=p;v=pv}if(free){v-=10*dt;y+=v*dt;if(y<=p&&v<pv){free=false;y=p}}else y=p;o.push([p,y]);t+=dt}S.o=o;S.a=100*A;S.T=3.2},keep:S=>({}),
+ draw(S,f){const i=Math.min(S.o.length-1,Math.floor(f*S.o.length)),[p,y]=S.o[i],k=480,cy=200,Y=cy-p*k,N=Math.max(0,10-100*p);
+  return wall()+rc(180,n1(Y),240,14,'#8f9bb5',`rx="3" stroke="${C.i}" stroke-width="2.5"`)+ln(`M300 ${n1(Y+14)}V330`,C.i,8)+gear(300,334,20,f*340,'#b08a3a')+`<ellipse cx="300" cy="${n1(cy-y*k-7)}" rx="26" ry="7" fill="#f2c94c" stroke="${C.i}" stroke-width="2"/>`+ln(`M150 ${cy}H450`,C.m,1.2,dash)+lab(456,cy+6,'centre',C.m)+ln(`M150 ${cy-S.q/100*k}H450M150 ${cy+S.q/100*k}H450`,C.s,1.2,dash)+(y-p>.004?lab(330,cy-y*k-14,'clack!',C.g):'')+lab(560,90,'plate pushes')+rc(600,100,30,200,'#fff',`stroke="${C.i}" stroke-width="2"`)+rc(602,298-Math.min(196,N*6.4),26,Math.min(196,N*6.4),N<.3?C.g:C.s)+ln(`M594 234h42`,C.i,2)+lab(642,240,'weight')},
+ read:S=>[['greatest acceleration',n1(S.a)+' m/s²'],['g','10 m/s²'],['coin',S.fl?'lifts off!':'stays']],key:'The bar shows how strongly the plate presses on the coin.',
+ guess:{q:'Where does the coin lift off first?',o:['In the middle, there it is fastest','At the highest point','At the lowest point'],c:1,r:'At the top the plate must speed up downwards most. The coin can only fall with g.'},
+ go:'Find the largest amplitude at which the coin stays on the plate.',ok:S=>S.q===10,hit:'10 cm. At the top it floats for a moment, without weight.',miss:S=>S.fl?'Clack, clack! The plate runs away under the coin.':`It stays, but you can shake more (${n1(S.a)} of 10 m/s²).`,
+ pic:S=>{const k=14;return lab(20,30,'at the top the plate needs: ω² A',C.b)+rc(20,42,Math.min(350,S.a*k),36,'#a9d3f2',`stroke="${C.b}" stroke-width="2"`)+lab(20,112,'gravity can give: g',C.s)+rc(20,124,10*k,36,'#cdeae6',`stroke="${C.s}" stroke-width="2"`)+lab(20,196,S.a<=10?`the plate still presses: ${n1(10-S.a)} per kg`:'not enough: it lifts off',S.a<=10?C.i:C.g)},alt:'Needed and possible acceleration',sync:'q',
+ steps:[{p:'In a harmonic swing a = −ω² x. It is greatest at the ends: ω² A.',q:'At the top it points …',o:['upwards','downwards'],c:1,r:'Always to the centre.'},
+ {p:'On the coin: mg − N = m ω² A. The plate can push, but not pull: N ≥ 0.'},
+ {p:'So the limit is ω² A = g.',q:'A = ?',o:['1 cm','10 cm','100 cm'],c:1,r:'10 ÷ 100 = 0.1 m.'},
+ {p:'The same with friction: a box on a table that shakes sideways slips when ω² A > μ g.'}],
+ res:'a<sub>max</sub> = ω² A &nbsp; lifts off when ω² A &gt; g',
+ ck:[()=>{const w=pick([5,10,20,4]),m=pick([.2,.5,.3,.4]);return{q:`A box lies on a table that shakes <b>sideways</b> with ω = ${w} per second. Friction coefficient ${m}. What is the largest amplitude (in cm) without slipping? (g = 10 m/s²)`,a:m*1000/w/w,u:'cm',h:'Friction can give at most μ g.',s:`A = μ g ÷ ω² = ${m*10} ÷ ${w*w} = ${+(m*10/w/w).toFixed(4)} m = ${+(m*1000/w/w).toFixed(2)} cm.`,t:[[1000/w/w,'Here friction does the work, not gravity: μ g.'],[m*1000/w,'ω squared.'],[m*10/w/w,'That is in metres.']]}}]},
+{n:'The cuckoo',btn:'Shoot the ball',sec:3.4,v:{q:8},sl:{q:['Speed of the ball',5,40,1,' m/s']},
+ story:'The cuckoo sits on a block (0.9 kg) at a spring (k = 100 N/m). A ball of 0.1 kg shall hit the block and stick. The cuckoo must come out exactly 20 cm, to the door.',
+ calc(S){S.u=S.q/10;S.A=S.u*10;S.T=3.2},keep:S=>({A:S.A}),
+ draw(S,f){const t=(f-.25)/.75*.95,hit=f>=.25,x=hit?S.A*Math.sin(10*t):0,k=6.2,c=360,X=c+x*k,y=220,bx=hit?X-56:20+(c-56-20)*f/.25,mx=S.A*k;
+  return wall()+rc(560,y-56,10,80,C.i)+rc(200,y+24,370,8,C.i)+zg(X+30,560,y,10,10)+rc(X-44,y-24,74,48,'#b5803f',`rx="4" stroke="${C.i}" stroke-width="2.5"`)+`<g transform="translate(${n1(X-8)} ${y-24})"><path d="M-22 0q-4 -26 16 -30q22 -2 24 18q0 10 -8 12z" fill="#5b8fd6" stroke="${C.i}" stroke-width="2"/>${ci(-4,-36,11,'#5b8fd6',`stroke="${C.i}" stroke-width="2"`)}${ci(0,-38,2.5,C.i)}<path d="M6 -38l16 ${hit&&f<1?-4:0}l-14 8z" fill="#f2a53c" stroke="${C.i}" stroke-width="1.5"/></g>`
+   +ln(`M${c+20*k} ${y-90}V${y+24}`,C.s,3,dash)+lab(c+20*k-24,y-98,'door',C.s)+ln(`M${c} ${y+36}V${y+52}`,C.i,2)+mid(c,y+72,'0')+mid(c+20*k,y+72,'20 cm')+(f>0||true?ci(n1(f===0?20:hit?X-52:bx),y,8,C.g):'')+(hit&&Math.abs(x)>S.A*.97?lab(X-20,y-82,'cuckoo!',C.g):'')+(hit&&f<.36?[0,1,2].map(i=>ln(`M${c-60-i*3} ${y-16+i*16}l-16 ${(i-1)*10}`,C.g,2.5)).join(''):'')},
+ read:S=>[['just after the hit',n1(S.u)+' m/s'],['ω','10 per s'],['amplitude',n1(S.A)+' cm']],key:'',
+ guess:{q:'The ball sticks. What stays the same in the moment of the hit?',o:['the energy of motion','the momentum'],c:1,r:'Sticking makes heat. But no outer force acts in this short moment.'},
+ go:'Choose the speed so that the cuckoo comes out 20 cm.',ok:S=>S.q===20,hit:'Cuckoo! 20 m/s, and after the hit only 2 m/s.',miss:S=>S.A<20?`Only ${n1(S.A)} cm.`:`${n1(S.A)} cm: it bangs its head.`,
+ pic:S=>{const e0=.5*.1*S.q**2,e1=.5*S.u**2,k=4;return lab(20,28,'momentum before = after: '+n1(.1*S.q),C.s)+lab(20,66,'energy before '+n1(e0)+' J')+rc(20,76,Math.min(350,e0*k),30,'#f6b8a6',`stroke="${C.g}" stroke-width="2"`)+lab(20,136,'energy after '+n1(e1)+' J')+rc(20,146,Math.min(350,e1*k),30,'#a9d3f2',`stroke="${C.b}" stroke-width="2"`)+lab(20,206,'this goes into the spring: ½ k A²')},alt:'Energy before and after the hit',sync:'q',
+ steps:[{p:'Hit: 0.1 · v = (0.9 + 0.1) · u, so u = v/10.'},
+ {p:'After that no friction: a new swing with the mass 1 kg.',q:'ω = ?',o:['10 per s','100 per s','10.5 per s'],c:0,r:'√(100/1). The ball swings, too.'},
+ {p:'It starts in the centre, with its greatest speed: u = ω A.',q:'For A = 0.2 m, u must be …',o:['2 m/s','0.2 m/s','20 m/s'],c:0,r:'10 × 0.2.'},
+ {p:'v = 10 u = <b>20 m/s</b>. If the block is not in the centre at the hit: A = √(x² + u²/ω²).'}],
+ res:'jolt: new centre, new ω, then A = √(x² + v² ÷ ω²)',
+ ck:[()=>{const [x,y,A]=pick([[3,4,5],[6,8,10],[5,12,13],[8,6,10],[4,3,5]]),w=pick([2,5,10]);return{q:`A body swings with ω = ${w} per second. At x = ${x} cm from the centre it has ${y*w} cm/s. How large is its amplitude, in cm?`,a:A,u:'cm',h:'A² = x² + (v/ω)².',s:`v/ω = ${y} cm, A = √(${x*x} + ${y*y}) = ${A} cm.`,t:[[x+y,'Add the squares, not the lengths.'],[y,'That would be right only in the centre.'],[Math.sqrt(x*x+y*y*w*w),'Divide the speed by ω first.']]}}]},
+{n:'The great bell',btn:'Pull 8 times',sec:5,v:{q:2},sl:{q:['Time between two pulls',1.5,4.5,.25,' s']},
+ story:'The bell weighs a ton and swings like a pendulum of 2.25 m (g = π²). You are light and can pull only a little. Find the rhythm in which the bell rings after 8 pulls.',
+ calc(S){const w=2*Math.PI/3,dt=.01,N=8,end=S.q*7+3;let x=0,v=0,t=0,o=[],n=0,M=0,nx=0;while(t<end){if(n<N&&t>=nx){v+=.16;n++;nx+=S.q}for(let j=0;j<2;j++){v-=w*w*x*dt;x+=v*dt;t+=dt}v*=.9992;o.push([x,n]);M=Math.max(M,Math.abs(x))}S.o=o;S.M=M;S.end=end;S.T=5},keep:S=>({}),
+ draw(S,f,{stage}){const i=Math.min(S.o.length-1,Math.floor(f*S.o.length)),[th,n]=S.o[i],x0=230,y0=60,a=th*57.3*1.25,rg=S.M>.5&&f>.7&&Math.abs(th)>.42;let d='';const X=u=>400+300*u/S.end;for(let j=0;j<=i;j+=6)d+=(d?'L':'M')+n1(X(j/S.o.length*S.end))+' '+n1(150-S.o[j][0]*110);
+  return wall()+ln(`M${x0-90} ${y0}H${x0+90}`,'#8a5a2b',14)+`<g transform="rotate(${n1(-a)} ${x0} ${y0})">${ln(`M${x0} ${y0}V${y0+40}`,C.i,7)}<path d="M${x0-26} ${y0+40}h52q6 56 42 100h-120q36 -44 42 -100z" fill="#d9a520" stroke="${C.i}" stroke-width="3"/>${ci(x0,y0+148,11,'#8a6a2a',`stroke="${C.i}" stroke-width="2"`)}${ln(`M${x0+60} ${y0+20}H${x0}`,C.i,5)}${ln(`M${x0+60} ${y0+20}V${y0+210}`,'#8a5a2b',3)}</g>`+(rg?[0,1].map(j=>`<path d="M${x0-100-j*18} ${y0+70}q-16 30 0 60M${x0+100+j*18} ${y0+70}q16 30 0 60" fill="none" stroke="${C.g}" stroke-width="3"/>`).join('')+lab(x0-150,y0+180,'DONG!',C.g):'')
+   +rc(390,50,320,210,'#fffdf5',`rx="8" stroke="${C.m}" stroke-width="1.5"`)+ln(`M400 150H700`,C.m,1.2)+ln(`M400 ${150-.5*110}H700M400 ${150+.5*110}H700`,C.s,1.5,dash)+lab(600,86,'rings',C.s)+Array.from({length:n},(_,j)=>arrow(X(j*S.q),244,X(j*S.q),226,C.g)).join('')+(d?ln(d,C.b,2.5):'')+lab(404,222,'pulls',C.g)},
+ read:(S,f)=>[['bell alone','?'],['your rhythm',S.q+' s'],['largest swing',f<1?'…':Math.round(S.M*57.3)+'°']],key:'Red arrows: your pulls. Blue: how far the bell swings.',
+ guess:{q:'How can a light child make a heavy bell ring?',o:['Pull as fast as possible','Pull a little, always at the right moment','It is impossible'],c:1,r:'Each pull in the right moment adds a bit of energy. Nothing is lost in between.'},
+ go:'Find the rhythm that makes the bell ring.',ok:S=>S.q===3,hit:'DONG! 3 s, the own rhythm of the bell.',miss:S=>`Only ${Math.round(S.M*57.3)}°. Some pulls help, the next ones brake.`,
+ pic:S=>{const w=2*Math.PI/3,r=q=>{let x=0,y=0;for(let i=0;i<8;i++){x+=Math.cos(w*q*i);y+=Math.sin(w*q*i)}return Math.hypot(x,y)},X=q=>40+(q-1.5)*108;let d='';for(let q=1.5;q<=4.5;q+=.03)d+=(d?'L':'M')+n1(X(q))+' '+n1(190-19*r(q));return ln('M40 20V190H370')+ln(d,C.b,3)+ci(X(S.q),190-19*r(S.q),7,C.g)+lab(48,24,'largest swing')+[2,3,4].map(q=>mid(X(q),212,q)).join('')+lab(250,236,'rhythm in s')+lab(245,70,'resonance',C.g)},alt:'Resonance curve',sync:'q',
+ steps:[{p:'The bell has its own period, like every pendulum: T = 2 √L = 2 × 1.5.',q:'That is …',o:['1.5 s','3 s','4.5 s'],c:1,r:'With g = π²: 2π√(L/g) = 2√L.'},
+ {p:'A pull gives energy only if it goes <b>with</b> the motion. If you come after exactly 3 s, the bell is just at the same point again, and moves in the same way.'},
+ {p:'After 8 right pulls it swings 8 times as far.',q:'And its energy is …',o:['8 times as large','64 times as large'],c:1,r:'Energy goes with the square of the amplitude.'},
+ {p:'In real life friction stops the growth. A radio does the same: it answers only to one rhythm out of many.'}],
+ res:'resonance: driver in step with the own rhythm &nbsp; E ∝ A²',
+ ck:[()=>{const A=pick([16,8,40,24]),n=pick([2,3]),t=pick([10,20,30]);return{q:`A swing is damped: every ${t} s its amplitude falls to half. It starts with ${A} cm. How many cm are left after ${n*t} s?`,a:A/2**n,u:'cm',h:`${n} times half.`,s:`${A} ÷ 2${n===2?'²':'³'} = ${A/2**n} cm.`,t:[[Math.max(0,A-n*A/2),'It falls by equal factors, not by equal steps.'],[A/2/n,'Halve it again and again.'],[A/4**n,'That is how the energy falls.']]}}]},
+{n:'The owl',boss:1,btn:'Wind up the clock',sec:4.4,v:{},
+ wait:'The owl has lived in the clock for a hundred years. Three right answers, and you may wind it up.',won:'The owl nods. Wind it up!',freed:'Twelve o\'clock! The owl swings on the pendulum and is happy.',
+ make(S){const [w,A,x,y]=pick([[10,5,3,4],[5,10,6,8],[4,25,15,20],[20,13,5,12],[2,50,30,40],[5,26,10,24]]),m=pick([.5,1,2]),k=m*w*w;Object.assign(S,{w,A,x,m,k,P:2*Math.PI/w,vm:w*A,v:w*y});return{
+  text:`<p>A weight of <b>${m} kg</b> hangs on a spring with <b>k = ${k} N/m</b>. The owl pulls it <b>${A} cm</b> down from its place of rest and lets go.</p><p>First find ω. Then it is easy.</p>`,
+  hits:[{q:'<b>Hit 1.</b> Period in seconds?',a:2*Math.PI/w,u:'s',h:'ω = √(k/m), T = 2π/ω.',s:`ω = √(${k}/${m}) = ${w}, T = 6.28 ÷ ${w} = ${(2*Math.PI/w).toFixed(2)} s.`,t:[[w,'That is ω. T = 2π/ω.'],[2*Math.PI*w,'Divide by ω.'],[2*Math.PI/w/w,'The root is missing.']]},
+  {q:'<b>Hit 2.</b> Greatest speed, in cm/s?',a:w*A,u:'cm/s',h:'In the centre: ω A.',s:`${w} × ${A} = ${w*A} cm/s.`,t:[[w*w*A,'That is the greatest acceleration.'],[A/w,'Multiply by ω.']]},
+  {q:`<b>Hit 3.</b> How fast is it when it is ${x} cm away from the place of rest (in cm/s)?`,a:w*y,u:'cm/s',h:'v = ω √(A² − x²).',s:`${w} × √(${A*A} − ${x*x}) = ${w} × ${y} = ${w*y} cm/s.`,t:[[w*(A-x),'Squares: A² − x², then the root.'],[+(w*A*(1-x/A)).toFixed(3),'It does not fall evenly with the distance.'],[y,'Times ω.'],[w*x,'That belongs to the acceleration.']]}]}},
+ calc(S){S.T=4.4},
+ draw(S,f,{boss}){const d=boss.hp>0,a=d?0:26*Math.sin(f*Math.PI*6),h0=d?'#4a4560':'#ece3d2';let h=d?rc(0,0,720,366,'#4a4560')+rc(0,314,720,52,'#332e45'):wall();
+  h+=ci(360,112,92,d?'#c9c2b0':'#fff',`stroke="${C.i}" stroke-width="6"`)+Array.from({length:12},(_,i)=>{const b=i*Math.PI/6;return ln(`M${360+76*Math.sin(b)} ${112-76*Math.cos(b)}L${360+86*Math.sin(b)} ${112-86*Math.cos(b)}`,C.i,i%3?2.5:5)}).join('')+(b=>ln(`M360 112L${360+64*Math.sin(b)} ${112-64*Math.cos(b)}`,C.i,5)+ln(`M360 112L${360+42*Math.sin(d?-.6:-.6+f*.6)} ${112-42*Math.cos(d?-.6:-.6+f*.6)}`,C.i,7))(d?-1.6:-1.6+f*1.6)+ci(360,112,7,C.g)+gear(210,110,30,d?0:f*300)+gear(510,110,36,d?0:-f*250,'#b08a3a');
+  const owl=(x,y)=>`<g transform="translate(${x} ${y})"><path d="M-44 60Q-58 -40 -34 -58L-18 -46Q0 -54 18 -46L34 -58Q58 -40 44 60Q0 82 -44 60z" fill="#8a6a4a" stroke="${C.i}" stroke-width="3"/><path d="M-26 56Q-34 6 0 4Q34 6 26 56Q0 70 -26 56z" fill="#e3cfa8"/>${ci(-17,-20,17,'#ffe9a8',`stroke="${C.i}" stroke-width="2.5"`)}${ci(17,-20,17,'#ffe9a8',`stroke="${C.i}" stroke-width="2.5"`)}${d?ln('M-32 -24h30M2 -24h30','#8a6a4a',9)+ci(-17,-16,6,C.i)+ci(17,-16,6,C.i):ci(-17,-20,8,C.i)+ci(17,-20,8,C.i)+ci(-14,-23,2.5,'#fff')+ci(20,-23,2.5,'#fff')}<path d="M-6 -8h12l-6 13z" fill="#f2a53c" stroke="${C.i}" stroke-width="1.5"/>${ln('M-16 68v8M-8 70v8M8 70v8M16 68v8','#f2a53c',4)}</g>`;
+  if(d)h+=ln('M360 204V296',C.m,4)+ci(360,300,16,'#8f8a78',`stroke="${C.i}" stroke-width="2.5"`)+owl(560,236);
+  else h+=`<g transform="rotate(${n1(a)} 360 112)">${ln('M360 204V250',C.i,5)}${owl(360,262).replace('scale(1)','')}</g>`;
+  return h+(d?hp(590,50,boss):'')+(!d&&f>.9?lab(100,250,'hoo-hoo!',C.g):'')},
+ read:(S,f,b)=>b.hp?[['period','?'],['greatest speed','?'],['speed at '+(S.x||'')+' cm','?']]:[['period',S.P.toFixed(2)+' s'],['greatest speed',S.vm+' cm/s'],['speed at '+S.x+' cm',S.v+' cm/s']],key:''}],
+idea:'Find the centre, then ω, then the amplitude. Times are angles on a circle. And small pushes in step move bells.',
+teach:{q:'A friend says: "If I pull the swing farther back, it must take longer, because the way is longer." Explain in two sentences.',a:'If you pull it back twice as far, it is also called back twice as strongly and becomes twice as fast. So it makes the longer way in the same time (exactly for springs, and nearly for small swings of a pendulum).'},
+reward:{t:'Reward: stars that breathe',p:'Some stars swell and shrink as regularly as a clock, Delta Cephei every 5.4 days. Henrietta Leavitt noticed in 1912 that the brighter ones breathe more slowly. So if you count the days, you know how bright such a star really is, and from how faint it looks you get its distance. With this clock Edwin Hubble showed that there are other galaxies far outside our own.'}});
+
+}
+</script></body></html>

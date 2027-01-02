@@ -1,0 +1,134 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8">
+<title>Coaster park</title>
+<meta name="claude:search" content="An interactive work, energy and power game for JEE students in a theme park: a spring launcher, a loop, brakes, a valley track, bumper cars and a dragon boss with energy, momentum and friction in one question. Each stage has a guess, a simulator, steps and a question with new numbers. Hand-written notebook look.">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<link rel="stylesheet" href="quest.css"></head><body>
+<header class="w"><h1>Coaster park</h1><p>Open the park safely. Five rides, one boss: springs, loops, brakes, valleys and crashes, all with energy.</p><div id="xp"></div></header>
+<nav class="w" id="map" aria-label="Stages"></nav>
+<main class="w"><section id="sim" aria-label="Simulator"><svg id="riv" viewBox="0 0 720 366" role="img" aria-label="Moving picture of this stage"></svg>
+<div id="ctl"><div id="read"></div><div id="sl"></div><div><button class="go" id="run">Launch</button></div><div id="say" role="status"></div><div id="key"></div></div></section>
+<section id="les"></section></main>
+<div class="w foot"><button id="free">Revision mode: open all stages</button><a href="../index.html">All games and flash sheets</a></div>
+<script src="quest.js"></script>
+<script>
+{
+const C={b:'#1d5fb8',s:'#0c7d74',g:'#b3202a',i:'#1c2454',m:'#59608a'},
+ mid=(x,y,s,c=C.i)=>txt(x,y,s,`text-anchor="middle" style="fill:${c}"`),
+ lab=(x,y,s,c=C.i,a='start')=>txt(x,y,s,`text-anchor="${a}" style="fill:${c}"`),
+ rc=(x,y,w,h,c,o='')=>`<rect x="${x}" y="${y}" width="${Math.max(0,w)}" height="${Math.max(0,h)}" fill="${c}" ${o}/>`,
+ ci=(x,y,r,c,o='')=>`<circle cx="${x}" cy="${y}" r="${r}" fill="${c}" ${o}/>`,
+ ln=(d,c=C.i,w=2.5,o='')=>`<path d="${d}" fill="none" stroke="${c}" stroke-width="${w}" stroke-linecap="round" stroke-linejoin="round" ${o}/>`,
+ dash='stroke-dasharray="7 7"',hp=(x,y,b)=>[0,1,2].map(i=>rc(x+i*39,y,33,14,i<b.hp?'#d2452c':'#fff',`rx="7" stroke="#1c2454" stroke-width="2"`)).join('');
+const sky=(c='#d9eefb')=>rc(0,0,720,366,c)+`<g stroke="#9fb8d8" stroke-width="3" fill="none"><circle cx="610" cy="120" r="74"/>${[0,1,2,3,4,5,6,7].map(i=>`<path d="M610 120L${610+74*Math.cos(i*.785)} ${120+74*Math.sin(i*.785)}"/>`).join('')}<path d="M610 120L570 320M610 120L650 320"/></g>${[0,1,2,3,4,5,6,7].map(i=>ci(610+74*Math.cos(i*.785),120+74*Math.sin(i*.785),8,['#d2452c','#d9a520','#2e7d8c','#6f9a45'][i%4])).join('')}`,
+ car=(x,y,a=0,c='#c8512a')=>`<g transform="translate(${x} ${y}) rotate(${a})"><path d="M-26 -8h52l6 -16h-12l-4 6h-26l-4 -12h-14z" fill="${c}"/>${ci(-14,-5,6,C.i)}${ci(14,-5,6,C.i)}${ci(0,-28,7,'#e6b06d')}<path d="M0 -22v8" stroke="#1d5fb8" stroke-width="7"/></g>`,
+ bars=(K,U,E,Q=0)=>{const H=120,z=E||1,k=K/z*H,u=U/z*H,q=Q/z*H;return rc(24,30+H-u,34,u,'#a9d3f2')+rc(24,30+H-u-k,34,k,'#f6b8a6')+rc(24,30+H-u-k-q,34,q,'#c9ccd8')+`<rect x="24" y="30" width="34" height="${H}" fill="none" stroke="#1c2454" stroke-width="2"/>`+(Q!==0?'':lab(64,30+H-6,'U',C.b))+lab(64,48,'K',C.g)+(E&&Q!==0?lab(64,90,'grey: heat',C.m):'')};
+Quest({key:'work-energy-power',rank:['Visitor','Spring loader','Loop tester','Brake master','Track planner','Crash expert','Park director'],levels:[
+{n:'The launcher',btn:'Release',sec:3,v:{x:.6,k:10000,m:50,h:10},sl:{x:['Press the spring by',.3,1.5,.1,' m']},
+ story:'A spring (k = 10 000 N/m) shoots the 50 kg car up the track. It must just reach the platform, 10 m high.',
+ calc(S){S.E=.5*S.k*S.x*S.x;S.H=S.E/(S.m*10);S.T=3},keep:S=>({H:S.H}),
+ draw(S,f,{stage}){const g=300,x1=250,a=Math.atan2(200,330),L=386,top=Math.min(S.H,11.2),p=f<.15?0:(f-.15)/.85,s0=140+30*(1-S.x),px=f<.15?s0+(170-s0)*f/.15:0;
+  let D=(x1-170)+top/10*L,d=D*(1-(1-p)**2),X,Y,r=0;if(f<.15){X=px+30;Y=g}else if(d<x1-170){X=200+d-0;Y=g;X=Math.min(X,x1)}else{const q=d-(x1-170);X=x1+q*Math.cos(a);Y=g-q*Math.sin(a);r=-a*57.3}
+  const end=f<.15?s0:170;let h=sky()+rc(0,g,720,66,'#cfe3a6')+ln(`M60 ${g}H${x1}L${x1+330} ${g-200}H716`,'#8a3418',7)+[330,420,510,580,680].map(q=>ln(`M${q} ${q>580?g-200:g-(q-x1)*200/330}V${g}`,'#c9a58f',4)).join('')+rc(60,g-44,12,44,'#4b5573')+ln('M72 '+(g-18)+Array.from({length:8},(_,i)=>`L${72+(end-72)*(i+1)/8} ${g-18+(i%2?-10:10)}`).join(''),C.s,4)+rc(end,g-34,8,34,C.s)+lab(600,g-212,'10 m')+car(X+ (f<.15?12:0),Y-3,r);
+  const U=top>0&&f>=.15?Math.max(0,(g-Y)/20*500):0;return h+bars(f<.02?0:Math.max(0,S.E-U-(f<.15?S.E*(1-f/.15):0)),U+(f<.15?S.E*(1-f/.15):0),S.E)},
+ read:(S,f)=>[['in the spring',n1(S.E/1000)+' kJ'],['needed',n1(5)+' kJ'],['height',n1(S.H)+' m']],
+ key:'red: energy of motion (K), blue: saved energy (U). The full bar never changes.',
+ guess:{q:'You press the spring twice as far. How much higher does the car go?',o:['2 times','4 times','8 times'],c:1,r:'Twice the force and twice the way: 2 × 2.'},
+ go:'Press the spring so that the car just reaches the 10 m platform.',ok:S=>Math.abs(S.H-10)<.3,hit:'Just there. Why 1 m?',miss:S=>S.H>10?`${n1(S.H)} m would be possible. Too fast for the platform!`:`It turns back at ${n1(S.H)} m.`,
+ pic:S=>{const X=180*S.x,Y=110*S.x;return ln('M50 20V200H395')+`<polygon points="50,200 ${50+X},200 ${50+X},${200-Y}" fill="#ffe58a" stroke="${C.g}" stroke-width="3"/>`+lab(58,26,'force of the spring')+lab(50+X,224,S.x+' m',C.i,'middle')+lab(50+X+8,200-Y/2,n1(S.k*S.x/1000)+' kN',C.g)+lab(60+X*.45,192,n1(S.E/1000)+' kJ')},alt:'Force over distance: a triangle',sync:'x',
+ steps:[{p:'The spring pushes with kx: strong at first, then weaker and weaker. Work is the area under force over distance.',q:'Which shape is this area?',o:['A rectangle','A triangle','A circle'],c:1,r:'From 0 up to kx in a straight line.'},
+ {p:'Area = ½ · x · kx = <b>½kx²</b>. That is what you saved in the spring.'},
+ {p:'On the way this energy becomes motion, then height. Nothing is lost.',q:'Which equation joins start and end?',o:['kx = mg','½kx² = mgh','½kx² = ½mv²'],c:1,r:'At the start all is in the spring, at the platform all is in the height. The speed between them does not matter.'},
+ {p:'5000 x² = 50 × 10 × 10 = 5000, so x = <b>1 m</b>.'}],
+ res:'work = area under F–x &nbsp; spring: ½kx² &nbsp; height: mgh',
+ ck:[()=>{const [k,x,m]=pick([[200,.2,.5],[800,.1,.2],[500,.4,2],[1000,.2,.5]]),h=k*x*x/2/m/10;return{q:`A spring with k = ${k} N/m is pressed by ${x} m and shoots a ${m} kg ball straight up. How high does it go? (g = 10 m/s²)`,a:h,u:'m',h:'Start: all in the spring. Top: all in the height.',s:`½ × ${k} × ${x}² = ${n1(k*x*x/2)} J = ${m} × 10 × h, so h = ${+h.toFixed(2)} m.`,t:[[2*h,'The ½ is missing in the energy of the spring.'],[k*x/m/10,'You set forces equal. Use energies.']]}}]},
+{n:'The loop',btn:'Start',sec:4,v:{h:14,r:8},sl:{h:['Start height',10,30,1,' m']},
+ story:'The loop has a radius of 8 m. The car starts from rest and must go round without falling off at the top. As low as possible: building is expensive.',
+ calc(S){const q=S.h/S.r;S.pass=q>=2.5;S.T=4;S.al=S.pass?Math.PI:q<=1?Math.acos(1-q):Math.acos(-(2*(q-1)/3));S.N=2*(q-2)-1},keep:S=>({}),
+ draw(S,f,{stage}){const g=310,k=8.6,R=S.r*k,cx=400,cy=g-R,H=S.h*k,x0=60,x1=300;
+  const Yt=x=>g-H*(1-Math.sin(Math.min(1,(x-x0)/(x1-x0))*Math.PI/2))**1.4;let X,Y,r=0;const al=S.al,p1=.35;
+  if(f<p1){const u=(f/p1)**1.6;X=x0+(x1-x0)*u+(u>.999?100:0);Y=Yt(X);r=Math.atan2(Yt(X+4)-Y,4)*57.3}else if(f<.42){X=x1+(cx-x1)*(f-p1)/.07;Y=g}else{const u=(f-.42)/.58;if(S.pass){if(u<.75){const t=u/.75*2*Math.PI;X=cx+R*Math.sin(t);Y=cy+R*Math.cos(t);r=-t*57.3}else{X=cx+(u-.75)*4*260;Y=g}}else{const u1=.55;if(u<u1){const t=al*(u/u1);X=cx+R*Math.sin(t);Y=cy+R*Math.cos(t);r=-t*57.3}else{const w=(u-u1)/(1-u1);if(S.h<=S.r){const t=al*(1-w);X=cx+R*Math.sin(t);Y=cy+R*Math.cos(t);r=-t*57.3}else{const v=Math.sqrt(-Math.cos(al)),tt=w*2.6,sx=cx+R*Math.sin(al),sy=cy+R*Math.cos(al);X=sx+R*v*Math.cos(al)*tt;Y=Math.min(g,sy-R*(v*Math.sin(al)*tt-.5*tt*tt));r=-al*57.3-w*90}}}}
+  let h=sky()+rc(0,g,720,56,'#cfe3a6')+ln(`M${poly(x=>[x,Yt(x)],x0,x1,40).slice(1)}L716 ${g}`,'#8a3418',7)+ci(cx,cy,R+4,'none','stroke="#8a3418" stroke-width="7"')+ln(`M${x0} ${Yt(x0)}V${g}`,'#c9a58f',4)+lab(x0+10,Math.max(24,Yt(x0)-34),S.h+' m')+mid(cx,cy+6,'r = 8 m');return h+car(X,Y-3,r)},
+ read:S=>[['speed² at the top',S.h>16?n1(20*(S.h-16)):'–'],['needed there','80'],['car',S.pass?'goes round':'falls']],
+ key:'needed at the top: v² = gr = 80 m²/s²',
+ guess:{q:'The top of the loop is 16 m high. Is a start height of 16 m enough?',o:['Yes, energy is conserved','No, it must start higher','Yes, if the car is heavy'],c:1,r:'With 16 m it would arrive at the top with no speed at all, and fall before.'},
+ go:'Find the lowest whole start height that works.',ok:S=>S.h===20,hit:'20 m = 2.5 × r. Not less. Why?',miss:S=>S.h>20?'It works, but it can be lower.':'It leaves the track before the top.',
+ pic:S=>{const v2=Math.max(0,20*(S.h-16));return ci(110,120,80,'none',`stroke="#8a3418" stroke-width="5"`)+ci(110,46,9,C.g)+arrow(110,46,110,96,C.b)+lab(118,90,'mg',C.b)+lab(215,50,'speed² at the top')+rc(215,62,Math.min(170,v2*.85),18,C.g)+ln('M283 56v32',C.i,3)+lab(283,108,'needed 80',C.i,'middle')+lab(215,140,n1(v2)+' m²/s²',C.g)},alt:'Top of the loop',sync:'h',
+ steps:[{p:'At the top the car moves on a circle. Towards the centre (down!) it needs mv²/r.',q:'Who gives it, if the track just does not push any more?',o:['Only the weight','A centripetal force','Nobody'],c:0,r:'N = 0 is the limit. Then mg alone must do the job.'},
+ {p:'mg = mv²/r, so v² = gr = <b>80</b> at the top. Less, and gravity pulls the car off the circle.'},
+ {p:'Now energy gives this speed. From the start to the top it falls h − 2r.',q:'Which equation fits?',o:['mg(h − 2r) = ½mv²','mgh = ½mv²'],c:0,r:'The top is already 2r = 16 m high.'},
+ {p:'g(h − 2r) = ½gr, so h = 2r + ½r = <b>2.5 r = 20 m</b>. Two laws together: force at the top, energy for the way there.'}],
+ res:'top: v² ≥ gr &nbsp; start from rest: h ≥ 2.5 r &nbsp; bottom: v² ≥ 5gr',
+ ck:[()=>{const r=pick([.5,.8,2,3.2,5,7.2]),s=Math.random()<.5,a=Math.sqrt((s?5:4)*10*r);return{q:`A small ball hangs on a ${s?'<b>string</b>':'light <b>rod</b>'} of ${r} m. Which least speed at the lowest point takes it round the full circle? (g = 10 m/s²)`,a,u:'m/s',h:s?'String: at the top the weight must do the whole inward job.':'A rod can also push. What is the least speed at the top now?',s:s?`Top v² = gr, bottom v² = 5gr = ${n1(50*r)}, v = ${a.toFixed(1)} m/s.`:`A rod holds it even at v = 0. ½v² = g · 2r, v² = 4gr = ${n1(40*r)}, v = ${a.toFixed(1)} m/s.`,t:[[Math.sqrt((s?4:5)*10*r),s?'That is for a rod. A string cannot push.':'That is for a string. A rod can push.'],[Math.sqrt(10*r),'That is the speed at the top of a string circle.']]}}]},
+{n:'The brakes',btn:'Brake',sec:3.4,v:{v:12,mu:.5},sl:{v:['Speed at the brakes',6,30,1,' m/s']},
+ story:'At the end a rough track (μ = 0.5) stops the car. It is 40 m long. Which speed is the highest it can stop?',
+ calc(S){S.D=S.v*S.v/10;S.T=Math.min(S.D,46)/S.v*2},keep:S=>({D:S.D}),
+ draw(S,f,{stage}){const g=300,k=11,D=Math.min(S.D,48),d=S.D>48?D*f:S.D*(1-(1-f)**2),K=S.v*S.v/2-5*d;
+  let h=sky()+rc(0,g,720,66,'#cfe3a6')+rc(0,g,120,9,'#8a3418')+rc(120,g,40*k,14,'#6b6f7d')+Array.from({length:22},(_,i)=>ln(`M${126+i*20} ${g+12}l8 -10`,'#c9ccd8',2)).join('')+[0,10,20,30,40].map(q=>mid(120+k*q,g+40,q+(q?'':' m'))).join('')+rc(120+40*k,g-44,12,44,'#d2452c')+rc(120+40*k,g-44,12,11,'#fff')+rc(120+40*k,g-22,12,11,'#fff');
+  h+=S.log.slice(-3).map(o=>rc(120,g-6,Math.min(o.D,46)*k,5,'#b3202a','opacity=".35"')).join('')+car(94+k*d,g-3);if(stage&&f<1)h+=arrow(70+k*d,g-20,20+k*d,g-20,C.g);return h+bars(Math.max(0,K),0,S.v*S.v/2,Math.min(5*d,S.v*S.v/2))},
+ read:(S,f)=>[['needed way',n1(S.D)+' m'],['there are','40 m'],['friction','μmg']],
+ key:'<span class="g">red arrow: friction. It turns motion into heat.</span>',
+ guess:{q:'The car comes twice as fast. How long must the brake track be?',o:['twice as long','four times as long','just as long'],c:1,r:'The brakes take the same energy per metre, and there is four times as much.'},
+ go:'Find the speed at which it stops exactly at 40 m.',ok:S=>S.v===20,hit:'20 m/s. Does it matter how heavy the car is?',miss:S=>S.D>40?`It needs ${n1(S.D)} m: crash into the barrier!`:`It stops after ${n1(S.D)} m. Faster is possible.`,
+ pic:S=>{const g=v=>[50+10*v,200-2*v*v/10];return ln('M50 16V200H395')+ln(poly(g,0,30),C.g,4)+ci(...g(S.v),8,C.b)+ln(`M50 120H390`,C.s,2,dash)+lab(58,24,'way to stop')+lab(390,224,'speed',C.i,'end')+lab(56,114,'40 m',C.s)+lab(g(S.v)[0]+12,g(S.v)[1]+6,n1(S.D)+' m',C.b)},alt:'Stopping distance over speed',sync:'v',
+ steps:[{p:'Force, way and speed are in the question. Nobody asks for the time.',q:'Which tool fits best?',o:['v = u + at','Energy'],c:1,r:'Work of the force = change of the kinetic energy.'},
+ {p:'Friction μmg acts along the whole way d. It takes μmg · d. The car has ½mv².'},
+ {p:'μmg · d = ½mv², so d = v²/(2μg).',q:'What happens to the mass?',o:['A heavy car needs a longer way','It goes away','A heavy car stops earlier'],c:1,r:'More energy, but also more friction.'},
+ {p:'40 = v²/10 gives v² = 400, v = <b>20 m/s</b>. The energy is not gone: the brakes are hot now.'}],
+ res:'work of all forces = change of ½mv² &nbsp; d = v²/(2μg)',
+ ck:[()=>{const [m,F,d,f]=pick([[2,20,5,11],[4,30,2,14],[5,40,10,15],[10,90,8,10]]),v=Math.sqrt(2*(F-f)*d/m);return{q:`A ${m} kg box starts from rest. You pull it flat with ${F} N over ${d} m, friction is ${f} N. How fast is it then?`,a:v,u:'m/s',h:'Work of all forces, then ½mv².',s:`(${F} − ${f}) × ${d} = ${(F-f)*d} J = ½ × ${m} × v², v = ${+v.toFixed(2)} m/s.`,t:[[Math.sqrt(2*F*d/m),'Friction takes a share, too.'],[(F-f)*d,'That is the energy in joule.'],[v*v,'That is v². Take the root.']]}}]},
+{n:'The valley track',btn:'Let it roll',sec:4,v:{h:6,hill:12,end:16},sl:{h:['Start height',4,20,1,' m']},
+ story:'A smooth track over hills. From its start height the car must cross the 12 m hill and turn round exactly at the 16 m sign.',
+ calc(S){S.T=4;const Y=this.Y;let x=0,t=0,v=0,dt=.004;const P=[0];x=0;while(Y(x,S)>S.h)x+=.002;const x0=x+.002;x=x0;P.length=0;let n=0;do{const s=(Y(x+.001,S)-Y(x,S))/.001,a=-10*s/(1+s*s)*.02;v+=a*dt*12;x+=v*dt*12;if(n%4===0)P.push(x);n++;if(x>10.6){break}}while(n<9000&&(v>0||n<20)&&x<10.6);S.P=P;S.out=x>=10.55;S.end_=Y(x,S)},keep:S=>({}),
+ Y:(x,S)=>x<2?20-9.5*(1-Math.cos(x*Math.PI/2)):x<4?1+5.5*(1-Math.cos((x-2)*Math.PI/2)):x<6?2+5*(1+Math.cos((x-4)*Math.PI/2)):2+9.2*(1-Math.cos(Math.min(x-6,5)*Math.PI/5.2)),
+ draw(S,f,{stage}){const X=x=>40+64*x,Z=y=>322-14.2*y,x=S.P[Math.min(S.P.length-1,Math.floor(f*(S.P.length-1)))],y=this.Y(x,S),e=Math.atan2(-(this.Y(x+.02,S)-y)*14.2,.02*64)*57.3;
+  let h=sky()+`<path d="M${X(0)} 366L${poly(q=>[X(q),Z(this.Y(q,S))],0,10.6,120).slice(1)}V366z" fill="#cfe3a6" stroke="#8a3418" stroke-width="6"/>`+ln(`M${X(0)} ${Z(S.h)}H${X(10.6)}`,C.g,2.5,dash)+lab(X(2.1),Z(S.h)-8,'energy line '+S.h+' m',C.g)+mid(X(4),Z(12)-22,'12 m');let q=9;while(this.Y(q,S)<16)q+=.01;h+=ln(`M${X(q)} ${Z(16)}v-46`,C.i,4)+rc(X(q)-52,Z(16)-62,54,24,'#d2452c','rx="4"')+txt(X(q)-25,Z(16)-44,'16 m','text-anchor="middle" style="fill:#fff"');return h+car(X(x),Z(y)-3,e)},
+ read(S,f){const x=S.P[Math.min(S.P.length-1,Math.floor(f*(S.P.length-1)))],y=this.Y(x,S);return[['height',n1(y)+' m'],['speed',n1(Math.sqrt(Math.max(0,20*(S.h-y))))+' m/s'],['highest',n1(S.h)+' m']]},
+ key:'The gap between the energy line and the track is the energy of motion.',
+ guess:{q:'No friction. The car starts from rest at 10 m. Can it cross the 12 m hill?',o:['Yes, it has enough speed in the valley','No, never'],c:1,r:'In the valley it is fast, but on the hill it must pay all of it back.'},
+ go:'Cross the hill and turn exactly at the 16 m sign.',ok:S=>S.h===16,hit:'It turns where the energy line meets the track. The shape between does not matter.',miss:S=>S.h<=12?'It turns before the hill.':S.h<16?`It crosses, but turns at ${S.h} m already.`:'Too much energy: it goes beyond the sign.',
+ pic:S=>{const u=x=>.5*x*x*x*x-3*x*x+6,X=x=>200+72*x,Z=y=>195-22*y,E=Math.min(7.6,S.h*.45);return ln(poly(x=>[X(x),Z(u(x))],-2.45,2.45,80),C.b,4)+ln(`M20 ${Z(E)}H380`,C.g,2.5,dash)+lab(24,Z(E)-8,'E',C.g)+arrow(X(-.7),Z(u(-.7))-14,X(-1.35),Z(u(-.7))+24,C.s)+lab(118,24,'force: downhill',C.s)+mid(X(1.73),218,'stable')+mid(200,Z(6)+22,'unstable')},alt:'Energy over place',sync:'h',
+ steps:[{p:'Draw the energy as a flat line. The track below it is the saved part U, the gap is K.',q:'What is K where line and track meet?',o:['Greatest','Zero'],c:1,r:'No gap, no motion: here the car turns round.'},
+ {p:'The force along x is the slope of U, downhill: F = −dU/dx. In the valley bottom and on the hill top the slope is zero.',q:'Where does a resting car stay, even after a small push?',o:['In the valley','On the top of the hill'],c:0,r:'Valley: pushed back every time, stable. Top: it rolls away, unstable.'},
+ {p:'Crossing the 12 m hill needs a line above 12 m. Turning at 16 m needs a line at exactly <b>16 m</b>. So start there.'},
+ {p:'This picture works for every conservative force: springs, planets, atoms in a molecule. You only need the curve of U.'}],
+ res:'F = −dU/dx &nbsp; valley: stable &nbsp; E = U: turning point',
+ ck:[()=>{const H=pick([20,25,30,45]),h=pick([5,10,15].filter(h=>h<H)),v=Math.sqrt(20*(H-h));return{q:`A car starts from rest at ${H} m on a smooth track. How fast is it on a hill of ${h} m? (g = 10 m/s²)`,a:v,u:'m/s',h:'Energy line minus track height.',s:`½v² = 10 × (${H} − ${h}) = ${10*(H-h)}, v = ${v.toFixed(1)} m/s.`,t:[[Math.sqrt(20*H),'That is the speed on the ground.'],[20*(H-h),'That is v².'],[Math.sqrt(20*h),'Use the height it has lost, not the height of the hill.']]}},
+ ()=>{const a=pick([1,2,3]),b=pick([4,8,12]);return{q:`U = ${a>1?a:''}x² − ${b}x (joule, metre). At which x is the body in balance?`,a:b/(2*a),u:'m',h:'No force: the slope of U is zero.',s:`dU/dx = ${2*a}x − ${b} = 0, x = ${+(b/(2*a)).toFixed(2)} m. A minimum, so it is stable.`,t:[[b/a,'There U = 0. But the slope counts.'],[0,'At x = 0 the slope is not zero.']]}}]},
+{n:'Bumper cars',btn:'Crash',sec:4,v:{u:10,m1:200,m2:300},sl:{u:['Speed of the red car',5,35,1,' m/s']},
+ story:'The red car (200 kg) hits the resting blue car (300 kg) and they stay coupled. Together they must just get up the 3.2 m ramp.',
+ calc(S){S.V=.4*S.u;S.H=S.V**2/20;S.T=4},keep:S=>({}),
+ draw(S,f,{stage}){const g=300,x1=420,a=Math.atan2(128,220),k=40,c=.3;let X,Y=g,r=0,b;const top=Math.min(S.H,4.2),L=top*k/Math.sin(a);
+  if(f<c){X=50+190*f/c;b=300}else{const p=(f-c)/(1-c),D=(x1-300)+L,d=D*(1-(1-p)**2);let q=300+d;b=q;X=q-60}
+  const P=x=>{if(x<=x1)return[x,g,0];const q=Math.min(x-x1,290);return[x1+q*Math.cos(a),g-q*Math.sin(a),-a*57.3]},A=P(X),B=P(b);
+  let h=sky()+rc(0,g,720,66,'#cfe3a6')+ln(`M0 ${g}H${x1}L${x1+220} ${g-128}H716`,'#8a3418',7)+lab(650,g-140,'3.2 m')+car(A[0],A[1]-3,A[2])+car(B[0],B[1]-3,B[2],'#1d5fb8');if(f>c&&f<c+.1)h+=`<path d="M270 ${g-60}l10 -22l8 20l20 -12l-10 20l22 6l-22 8z" fill="#d9a520"/>`;
+  const E0=100*S.u**2,E1=250*S.V**2,U=f>c?Math.max(0,(g-B[1])/k*5000):0;return h+bars(f<c?E0:Math.max(0,E1-U),Math.min(U,E1),E0,f<c?0:E0-E1)},
+ read:(S,f)=>[['before',n1(S.u)+' m/s'],['together',n1(S.V)+' m/s'],['height',n1(S.H)+' m']],
+ key:'grey part of the bar: lost in the crash (heat, sound, dents)',
+ guess:{q:'The cars crash and stay together. What is the same before and after?',o:['The energy of motion','The momentum','Both'],c:1,r:'Look at the bar: a big part of the energy is gone. Momentum cannot go, nobody outside pushes.'},
+ go:'Find the speed that just brings both cars up to 3.2 m.',ok:S=>Math.abs(S.H-3.2)<.1,hit:'Up there with both cars. Two laws, one after the other.',miss:S=>S.H>3.2?'Too fast.':`They come only ${n1(S.H)} m high.`,
+ pic:S=>{const k=4.6,w=S.u*k;return lab(20,30,'before')+rc(20,42,w,40,'#f6b8a6',`stroke="${C.g}" stroke-width="2"`)+lab(26,68,'200 × '+S.u)+lab(20,118,'after')+rc(20,130,w*.4,100,'#cfe6fa',`stroke="${C.b}" stroke-width="2"`)+lab(28+w*.4,184,'500 × '+n1(S.V))+lab(190,150,'same area =')+lab(190,172,'same momentum',C.s)},alt:'Momentum as an area: mass times speed',sync:'u',
+ steps:[{p:'Two parts: first the crash, then the ramp. They have different laws.',q:'Which law holds during the crash?',o:['Energy stays','Momentum stays'],c:1,r:'The crash is short, nobody pushes from outside. But energy goes into dents and heat.'},
+ {p:'200 · u = 500 · V, so V = <b>0.4 u</b>.'},
+ {p:'After the crash the ramp is smooth.',q:'Which law now?',o:['Energy stays','Momentum stays'],c:0,r:'Now gravity pulls along the ramp, so the momentum changes. But nothing is lost.'},
+ {p:'½V² = 10 × 3.2 gives V = 8 m/s. Then u = 8 ÷ 0.4 = <b>20 m/s</b>. Energy from the start would give only 8 × √2.5 = 12.6 m/s: too little.'}],
+ res:'crash: m₁u₁ + m₂u₂ = m₁v₁ + m₂v₂ &nbsp; then energy',
+ ck:[()=>{const [a,b,u]=pick([[1,2,6],[2,1,6],[1,3,8],[3,1,8],[2,3,10]]),v2=2*a*u/(a+b),v1=(a-b)*u/(a+b);return{q:`A ${a} kg ball with ${u} m/s hits a resting ${b} kg ball head-on. The hit is <b>elastic</b>. How fast is the second ball afterwards?`,a:v2,u:'m/s',h:'Two equations: momentum, and they separate as fast as they came together.',s:`${a}v₁ + ${b}v₂ = ${a*u} and v₂ − v₁ = ${u}: v₂ = ${n1(v2)} m/s, v₁ = ${n1(v1)} m/s.`,t:[[a*u/(a+b),'That is for balls that stick together.'],[u,'They swap velocities only if the masses are equal.'],[Math.abs(v1),'That is the first ball.']]}}]},
+{n:'The dragon coaster',boss:1,btn:'Start the ride',sec:4.5,v:{},
+ wait:'The dragon sits on the brake track. Three right answers wake his good mood.',won:'The dragon moves aside. Start the ride.',freed:'Everybody is safe, and the dragon wants to ride, too.',
+ make(S){const [h,v,a,b,V,mu,d]=pick([[20,20,200,300,8,.4,8],[5,10,300,200,6,.3,6],[45,30,200,400,10,.5,10],[7.2,12,100,200,4,.2,4]]);Object.assign(S,{h,v,a,b,V,mu,d});return{
+  text:`<p>A red car (<b>${a} kg</b>) rolls from rest down a smooth track, <b>${h} m</b> high. At the bottom it hits a resting blue car (<b>${b} kg</b>), and they stay coupled.</p><p>Then a rough track with <b>μ = ${mu}</b> stops them. (g = 10 m/s²)</p><p>Three hits to win. Ask each time: which law holds here?</p>`,
+  hits:[{q:'<b>Hit 1.</b> How fast is the red car at the bottom?',a:v,u:'m/s',h:'Smooth track: what stays the same (stage 4)?',s:`Energy: ½v² = 10 × ${h}, v = ${v} m/s.`,t:[[v*v,'That is v². Take the root.'],[Math.sqrt(10*h),'½mv²: the ½ is missing.']]},
+  {q:'<b>Hit 2.</b> How fast are both right after the crash?',a:V,u:'m/s',h:'In a crash energy is lost. What is not (stage 5)?',s:`Momentum: ${a} × ${v} = ${a+b} × V, V = ${V} m/s.`,t:[[v*Math.sqrt(a/(a+b)),'You kept the energy. In a crash with coupling it is not kept.'],[v*a/b,'After the crash both masses move.'],[v/2,'The masses are not equal.']]},
+  {q:'<b>Hit 3.</b> How long is the brake way?',a:d,u:'m',h:'Friction takes μmg per metre (stage 3). Which speed counts now?',s:`μg · d = ½V²: d = ${V*V} ÷ (2 × ${mu} × 10) = ${d} m. The masses go away.`,t:[[v*v/(20*mu),'That is with the speed before the crash.'],[2*d,'The ½ is missing.'],[d*a/(a+b),'Both cars press on the track, and both must be stopped.']]}]}},
+ calc(S){S.T=4},
+ draw(S,f,{boss}){const g=300,d=boss.hp>0,H=190,x0=40,x1=250;const Yt=x=>g-H*Math.cos(Math.min(1,(x-x0)/(x1-x0))*Math.PI/2)**2;let X,Y,r=0,b=350;if(f<.4){const u=(f/.4)**1.7;X=x0+(290-x0)*u;Y=X<x1?Yt(X):g;r=X<x1-3?Math.atan2(Yt(X+3)-Yt(X),3)*57.3:0}else{const p=(f-.4)/.6,D=230*(1-(1-p)**2);X=290+D;Y=g;b=350+D}
+  let h=sky(d?'#c9cfe0':'#d9eefb')+rc(0,g,720,66,'#cfe3a6')+rc(390,g,330,14,'#6b6f7d')+`<path d="M${x0-40} ${g}V${g-H}L${poly(x=>[x,Yt(x)],x0,x1,40).slice(1)}z" fill="#e3d3b0"/>`+ln(`M0 ${g-H}L${poly(x=>[x,Yt(x)],x0,x1,40).slice(1)}H716`,'#8a3418',7)+lab(8,g-H-44,S.h+' m')+car(X,Y-3,r)+car(b,g-3,0,'#1d5fb8');
+  if(d)h+=`<g transform="translate(560 220)"><path d="M90 78Q130 40 104 6Q140 40 126 86z" fill="#3f7d4a"/><path d="M-60 78Q-70 10 -20 -6Q-34 -60 10 -74Q58 -84 66 -44Q112 -10 100 78z" fill="#5fa35c" stroke="${C.i}" stroke-width="3"/><path d="M-16 78Q-24 30 20 22Q60 30 56 78z" fill="#d8e8a8"/><path d="M14 -72l6 -22l10 20M40 -72l14 -18l2 24" fill="#d9a520" stroke="${C.i}" stroke-width="2"/><path d="M8 -44Q-44 -46 -46 -28Q-44 -10 12 -14z" fill="#5fa35c" stroke="${C.i}" stroke-width="3"/>${ci(22,-46,9,'#fff')}${ci(19,-45,4,C.i)}${ci(-36,-32,3,C.i)}<path d="M-44 -22l8 7l6 -7l7 7l7 -8" fill="none" stroke="${C.i}" stroke-width="2.5"/><path d="M72 -10Q120 -74 146 -30Q120 -26 104 10z" fill="#3f7d4a" stroke="${C.i}" stroke-width="2"/>${hp(-34,-124,boss)}</g>`;return h},
+ read:(S,f,b)=>b.hp?[['bottom','?'],['after the crash','?'],['brake way','?']]:[['bottom',S.v+' m/s'],['after the crash',S.V+' m/s'],['brake way',S.d+' m']],key:''}],
+idea:'Smooth way: energy. Crash: momentum. Friction: energy minus heat.',
+teach:{q:'A friend uses energy from the top of the track right through the crash. Tell him in two sentences what is wrong.',a:'In a crash a part of the energy goes into heat and dents, and you do not know how much. So use momentum for the crash, and energy only for the smooth parts before and after.'},
+reward:{t:'Reward: why a small stone from space is dangerous',p:'Energy grows with the square of the speed. A stone of only 1 kg that meets the Earth at 20 km/s carries ½ · 1 · 20 000² = 200 million joule. That is like about 48 kg of TNT. Most of these stones burn up in the air: their energy becomes light and heat, and you see a shooting star.'}});
+
+}
+</script></body></html>
